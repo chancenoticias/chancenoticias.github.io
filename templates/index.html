@@ -32,7 +32,7 @@
   <section class="two-col">
     <div class="latest">
       <h2 class="block-title">{{ t.latest }}</h2>
-      <ul class="latest-list">
+      <ul class="latest-list cols2">
       {% for a in ultimas %}
         <li><time class="hm" data-hm="{{ a.publicado_em }}">{{ a.publicado_em[11:16] }}</time>
           <div><p class="kicker">{{ chapeu(a) }}</p><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a>
@@ -51,21 +51,21 @@
     </aside>
   </section>
 
+  <div class="temas-wrap">
   {% for k, lista in por_tema %}
   <section class="tema-block">
     <h2 class="block-title"><a href="#tema={{ k }}">{{ tema_nome(k) }}</a> <a class="see-all" href="#tema={{ k }}">{{ t.see_all }} ›</a></h2>
-    <div class="tema-grid">
-      {% set a = lista[0] %}
-      <article class="tema-lead">
-        <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
-        <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
-      </article>
-      <ul class="tema-list">
-        {% for a in lista[1:5] %}<li><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></li>{% endfor %}
-      </ul>
-    </div>
+    {% set a = lista[0] %}
+    <article class="tema-lead">
+      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
+      <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
+    </article>
+    <ul class="tema-list">
+      {% for a in lista[1:4] %}<li><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></li>{% endfor %}
+    </ul>
   </section>
   {% endfor %}
+  </div>
   {% if not destaques %}<p class="empty">{{ t.empty }}</p>{% endif %}
 </div>
 

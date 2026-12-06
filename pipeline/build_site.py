@@ -111,8 +111,13 @@ def montar_portal(artigos):
     recentes = [a for a in artigos if agora - parse_iso(a["publicado_em"]) <= timedelta(hours=24)] or artigos
     destaques = sorted(recentes, key=lambda a: ((a.get("relevancia") or 0), a["publicado_em"]), reverse=True)[:4]
     ids = {a["id"] for a in destaques}
-    ultimas = [a for a in artigos if a["id"] not in ids][:15]
-    relevantes = sorted(recentes, key=lambda a: -(a.get("relevancia") or 0))[:6]
+    ultimas = [a for a in artigos if a["id"] not in ids][:6]
+    ids |= {a["id"] for a in ultimas}
+    relevantes = [a for a in sorted(recentes or artigos, key=lambda a: (-(a.get("relevancia") or 0), a["publicado_em"]))
+                  if a["id"] not in ids][:5]
+    if len(relevantes) < 3:  # pouco material no dia: completa com mais antigas, ainda sem repetir
+        relevantes += [a for a in sorted(artigos, key=lambda a: -(a.get("relevancia") or 0))
+                       if a["id"] not in ids and a not in relevantes][:5 - len(relevantes)]
     por_tema = []
     for k in TEMAS:
         lista = [a for a in artigos if a["tema"] == k]
