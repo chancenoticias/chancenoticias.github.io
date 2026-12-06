@@ -3593,210 +3593,145 @@
   "comentario": null
  },
  {
-  "id": "copom-e-fed-definem-juros-na-ultima-supe-550bee",
-  "slug": "copom-e-fed-definem-juros-na-ultima-superquarta-de-2026-550bee",
-  "publicado_em": "2026-12-06T20:47:50Z",
-  "atualizado_em": "2026-12-06T20:47:50Z",
-  "tema": "mercados",
+  "id": "exercito-de-israel-anuncia-morte-de-lide-3ed72d",
+  "slug": "exercito-de-israel-anuncia-morte-de-lider-da-ala-armada-do-hamas-em-ga-3ed72d",
+  "publicado_em": "2026-12-06T23:06:41Z",
+  "atualizado_em": "2026-12-06T23:06:41Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Exército de Israel anuncia morte de líder da ala armada do Hamas em Gaza",
+   "linha_fina": "Forças israelenses informaram que operação resultou na morte de Nafez Sbeih na Faixa de Gaza.",
+   "corpo": [
+    "As forças armadas de Israel comunicaram neste domingo (6) a morte de Nafez Sbeih, apontado como líder da ala armada do Hamas, durante um ataque aéreo na cidade de Gaza.",
+    "Segundo relatos de moradores locais e profissionais de saúde divulgados pela Agência Brasil, a investida militar na região também atingiu outras pessoas, resultando em vítimas fatais, incluindo crianças."
+   ],
+   "por_que_importa": "Conflitos prolongados e a escalada de tensões no Oriente Médio afetam diretamente a volatilidade dos preços do petróleo e a confiança nos mercados globais.",
+   "o_que_nao_se_confirmou": [
+    "Número total de vítimas civis e feridos associados ao ataque além do líder citado."
+   ]
+  },
+  "en": {
+   "titulo": "Israeli military reports death of Hamas armed wing leader in Gaza",
+   "linha_fina": "Israeli forces stated that the operation resulted in the death of Nafez Sbeih in the Gaza Strip.",
+   "corpo": [
+    "The Israeli armed forces announced on Sunday (6) the death of Nafez Sbeih, identified as a leader of Hamas's armed wing, during an airstrike in Gaza City.",
+    "According to local residents and healthcare workers reported by Agência Brasil, the military assault in the region also impacted others, resulting in fatalities, including children."
+   ],
+   "por_que_importa": "Prolonged conflicts and escalating tensions in the Middle East directly impact oil price volatility and global market confidence.",
+   "o_que_nao_se_confirmou": [
+    "Total number of civilian casualties and injuries associated with the strike beyond the cited leader."
+   ]
+  },
+  "chapeu": {
+   "pt": "Oriente Médio",
+   "en": "Middle East"
+  },
+  "tags": [
+   "gaza",
+   "israel",
+   "hamas",
+   "conflito",
+   "oriente-medio"
+  ],
+  "entidades": [
+   "Israel",
+   "Hamas",
+   "Nafez Sbeih",
+   "Agência Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Exército israelense mata líder da ala armada do Hamas em Gaza",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Exército israelense mata líder da ala armada do Hamas em Gaza",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXRBTEszcEpIZlFTdmpwNFhKZXZPOGJmcjJFbk1uOVJwNF9IWFBPTnZGbHNOMEtZUk1zUzZIT2dXdEkwV1JhemJtdk92UTBLMHVRanRnR0hYdnV5Ylh4QjNadlZfSVFGclBhemdEaXY5NEtFdGc2WjZNWW5FVUlWM0xwaTl2OUxGMzhPZDJMU3RQNUxyeWNnU19taG1NMm1Kb3hzWGV5WENpVmNnN3FORUZObzNPY1dSU1Y0dDBmVkRFdw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "banco-do-brasil-obtem-nota-maxima-em-ava-da04f5",
+  "slug": "banco-do-brasil-obtem-nota-maxima-em-avaliacao-ambiental-internacional-da04f5",
+  "publicado_em": "2026-12-06T23:06:53Z",
+  "atualizado_em": "2026-12-06T23:06:53Z",
+  "tema": "economia",
   "regiao": "brasil",
-  "relevancia": 9,
+  "relevancia": 6,
   "tipo": "fato_simples",
   "formato": "padrao",
   "veredito": "confirmado",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Copom e Fed definem juros na última Superquarta de 2026",
-   "linha_fina": "Calendário econômico semanal reúne decisões de política monetária no Brasil e nos Estados Unidos, além de dados de inflação.",
+   "titulo": "Banco do Brasil obtém nota máxima em avaliação ambiental internacional",
+   "linha_fina": "Instituição registrou sua melhor pontuação na plataforma Carbon Disclosure Project referente a 2026.",
    "corpo": [
-    "A agenda econômica internacional e nacional é concentrada nas próximas decisões sobre taxas básicas de juros, marcando a última Superquarta do ano de 2026.",
-    "O Comitê de Política Monetária do Banco Central e o Federal Reserve nos Estados Unidos programam a divulgação de seus veredictos de juros.",
-    "Além das taxas, o período inclui a publicação de indicadores voltados à inflação e ao nível de atividade econômica."
+    "O Banco do Brasil registrou seu patamar mais alto de pontuação em uma importante plataforma internacional voltada para a gestão ambiental corporativa. O resultado faz parte da avaliação divulgada pelo Carbon Disclosure Project (CDP) para o ano de 2026.",
+    "Na categoria de mudanças climáticas, a instituição financeira manteve a nota máxima pelo terceiro ano seguido. Além disso, houve avanço nas pontuações referentes aos quesitos de Florestas e Segurança Hídrica, com os conceitos subindo de B para A- em ambas as áreas."
    ],
-   "por_que_importa": "As decisões de juros do Copom e do Federal Reserve direcionam os mercados financeiros globais e locais, influenciando o custo do crédito e a movimentação de capitais.",
+   "por_que_importa": "Avaliações de sustentabilidade influenciam decisões de investidores institucionais e o custo de captação de recursos no mercado financeiro global.",
    "o_que_nao_se_confirmou": []
   },
   "en": {
-   "titulo": "Copom and Fed set interest rates in final Super Wednesday of 2026",
-   "linha_fina": "Weekly economic calendar brings monetary policy decisions in Brazil and the United States, alongside inflation data.",
+   "titulo": "Banco do Brasil achieves top score in international environmental assessment",
+   "linha_fina": "Financial institution recorded its best performance on the Carbon Disclosure Project platform for 2026.",
    "corpo": [
-    "The domestic and international economic agenda focuses on upcoming interest rate decisions, marking the final Super Wednesday of 2026.",
-    "Brazil's Central Bank Monetary Policy Committee and the United States Federal Reserve schedule the release of their interest rate verdicts.",
-    "In addition to the rates, the period includes the publication of indicators tracking inflation and economic activity levels."
+    "Banco do Brasil recorded its highest performance level on a major international corporate environmental management platform. The result is part of the assessment released by the Carbon Disclosure Project (CDP) for 2026.",
+    "In the climate change category, the financial institution maintained the top score for the third consecutive year. In addition, scores advanced in the Forests and Water Security categories, with ratings rising from B to A- in both areas."
    ],
-   "por_que_importa": "Interest rate decisions by Copom and the Federal Reserve steer global and local financial markets, influencing borrowing costs and capital flows.",
+   "por_que_importa": "Sustainability assessments influence institutional investor decisions and the cost of raising funds in the global financial market.",
    "o_que_nao_se_confirmou": []
   },
   "chapeu": {
-   "pt": "Juros",
-   "en": "Interest Rates"
+   "pt": "Sustentabilidade",
+   "en": "Sustainability"
   },
   "tags": [
-   "juros",
-   "copom",
-   "fed",
-   "economia",
-   "inflacao"
-  ],
-  "entidades": [
-   "Copom",
-   "Federal Reserve",
-   "Banco Central",
-   "Money Times",
-   "Estadão"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Money Times",
-    "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-    "url": "https://www.moneytimes.com.br/a-ultima-superquarta-do-ano-chegou-copom-fed-e-ipca-dominam-a-agenda-da-semana-jcav/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Money Times",
-    "titulo": "A última Super Quarta do ano chegou: Copom, Fed e IPCA dominam a agenda da semana",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWtfSUhkTWtLZzRXYTBKcGdxQW5RclBtOWtxVDNtQ3JjTURGWkc0S3pwUk9YUEstcWFreWNGdXk0NnRuX2ZoT1JvbkRmc1o4ajVLckFNdUVhcFhuSmprY0hxSEtNZzFRbWIza2tUSWNrdVlVVU8yVEFTY2dZVWFfbU1qZEJDX0lqSHVzRW1vWkJNQVNHaDlvU2FnRVZ2MWIwc1Q2enBITE52U1VrLVowTmhfOHo?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "fundos-buscam-protecao-de-longo-prazo-em-f86076",
-  "slug": "fundos-buscam-protecao-de-longo-prazo-em-meio-a-volatilidade-de-acoes-f86076",
-  "publicado_em": "2026-12-06T20:48:02Z",
-  "atualizado_em": "2026-12-06T20:48:02Z",
-  "tema": "mercados",
-  "regiao": "mundo",
-  "relevancia": 8,
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "Fundos buscam proteção de longo prazo em meio à volatilidade de ações de IA",
-   "linha_fina": "Gestores recorrem a opções com vencimentos estendidos diante de incertezas no setor de tecnologia.",
-   "corpo": [
-    "Investidores e gestores de fundos aumentaram a busca por mecanismos de proteção de longo prazo no mercado de opções. A movimentação ocorre em meio a um cenário de volatilidade e oscilações nas ações ligadas à inteligência artificial.",
-    "O movimento defensivo reflete as incertezas que cercam o setor tecnológico, incluindo o desempenho de empresas como a Nvidia e as tensões geopolíticas e comerciais envolvendo Estados Unidos e China."
-   ],
-   "por_que_importa": "A busca por proteção no mercado de opções sinaliza cautela entre grandes investidores frente aos riscos geopolíticos e de avaliação no setor de tecnologia, influenciando os mercados globais.",
-   "o_que_nao_se_confirmou": []
-  },
-  "en": {
-   "titulo": "Funds seek long-term protection amid AI stock volatility",
-   "linha_fina": "Managers turn to extended-expiration options amid uncertainty in the technology sector.",
-   "corpo": [
-    "Investors and fund managers have increased their demand for long-term hedging mechanisms in the options market. The shift comes amid a backdrop of volatility and fluctuations in artificial intelligence-related equities.",
-    "This defensive posture reflects uncertainties surrounding the tech sector, including the performance of companies such as Nvidia and geopolitical and trade tensions between the United States and China."
-   ],
-   "por_que_importa": "The pursuit of hedging in the options market signals caution among large investors regarding geopolitical and valuation risks in the technology sector, impacting global markets.",
-   "o_que_nao_se_confirmou": []
-  },
-  "chapeu": {
-   "pt": "Mercados",
-   "en": "Markets"
-  },
-  "tags": [
-   "inteligencia-artificial",
+   "banco-do-brasil",
+   "sustentabilidade",
    "mercado-financeiro",
-   "tecnologia",
-   "acoes"
+   "meio-ambiente"
   ],
   "entidades": [
-   "Nvidia",
-   "Estados Unidos",
-   "China"
+   "Banco do Brasil",
+   "Carbon Disclosure Project"
   ],
   "foto": null,
   "fontes": [
    {
-    "nome": "InfoMoney",
-    "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
-    "url": "https://www.infomoney.com.br/mercados/hedge-funds-volatilidade-acoes-ia-2027/",
+    "nome": "Agência Brasil",
+    "titulo": "BB alcança resultado histórico em avaliação socioambiental",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/bb-alcanca-resultado-historico-em-avaliacao-socioambiental",
     "tipo": "noticia"
    },
    {
-    "nome": "InfoMoney",
-    "titulo": "Turbulência nas ações de IA leva fundos a buscar proteção de longo prazo",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmdBcjFFMjdEdTdKcU5nSGJHMDhtcENwVGozVjR6ZV9EUXROZkVtd19DSFMwZHQ3LTlGd2E3alRGMk1XWHRjdmRsUlhfRDhLLXp5MmZvWW9icU5RNm5ieXN4ME9KZDlHWkYwVUVlLS1iZ0hEaEdZSTBiaHFIT05SNjl5d9IBiAFBVV95cUxOaS1FNEwwTmYtNGgyVW1DNU5aUVVrX2ppUHFPT0tVanZWYk1ibTVLVWR1M0RaRjRkNUJJTk05VDVoTFR3aXVqdUY0N0JXTVZoWExzVU91VXctR2RlLXB0cHBKV25KakllVjRocFNKZnFVcThvdjR4NUhib29ZNWRMalFSclVaWVpk?oc=5",
+    "nome": "Agência Brasil",
+    "titulo": "BB alcança resultado histórico em avaliação socioambiental",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaFFWa0VEVmFlRUFVcTBQZzhoVVVrVnJqeHFxa0ZCb1o0WUk1MGpidnVUamRMaUxkdm8yN05fdlIzM3F2YTkwNzVsc2FuaC1oeTE4bHNxc1BSR3FLeWxRcVdseDlnT3g5N0d3VjNVMk95bWxRYW0xOGQxOFlIeW1QNk93aUg1M0lhSmVoRkhZZFBuajdnYTJhbjdTbU03RmZER2lUU3BxYTMxSWhaajhNNVV4UkFGT0VaY2VPbXh3?oc=5",
     "tipo": "checagem"
    },
    {
-    "nome": "Bloomberg",
-    "titulo": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV3VUcEZmaUlBN0FhVFpDMFl4UHM1bmhrWmhzTklMVjdJVlN0WnhMb2xDcnJ6Y01oTTNJaWZFT2Exc2pndkloTy01bDJiVzZzQ0ZXd2ZrNW81QmN6a3dQTHpNaVMtWW1ZcGZjVWZnamJibm5SbUVVamVUdEdFVnQtXy02VGVERktETV9JNVpPOERjTzhBNkVvbEFtWW9DZ3F1Z1VrVFU4Zk5oT2tzajlvMzlB?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "banco-do-japao-planeja-elevar-taxa-de-ju-ba414c",
-  "slug": "banco-do-japao-planeja-elevar-taxa-de-juros-para-1-5-ba414c",
-  "publicado_em": "2026-12-06T20:48:14Z",
-  "atualizado_em": "2026-12-06T20:48:14Z",
-  "tema": "mercados",
-  "regiao": "mundo",
-  "relevancia": 8,
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "Banco do Japão planeja elevar taxa de juros para 1,5%",
-   "linha_fina": "A autoridade monetária comunicou ao governo a intenção de promover um reajuste de 25 pontos-base na próxima reunião.",
-   "corpo": [
-    "O Banco do Japão sinalizou ao governo nacional que pretende elevar a taxa básica de juros da economia japonesa dos atuais 1,25% para 1,5% ao ano.",
-    "A informação foi divulgada inicialmente pela agência de notícias Kyodo e aponta que a alteração de 25 pontos-base deve ocorrer durante o próximo encontro de política monetária da instituição."
-   ],
-   "por_que_importa": "Decisões sobre a taxa básica de juros no Japão influenciam os fluxos globais de capital, o mercado de câmbio e a dinâmica de liquidez nos mercados financeiros internacionais.",
-   "o_que_nao_se_confirmou": []
-  },
-  "en": {
-   "titulo": "Bank of Japan plans to raise interest rate to 1.5%",
-   "linha_fina": "The monetary authority informed the government of its intention to implement a 25 basis point hike at its upcoming meeting.",
-   "corpo": [
-    "The Bank of Japan has communicated to the national government its plan to increase the benchmark interest rate from the current 1.25% to 1.5% per year.",
-    "The information was initially reported by the Kyodo news agency, indicating that the 25 basis point adjustment is expected to take place during the institution's next monetary policy meeting."
-   ],
-   "por_que_importa": "Interest rate decisions in Japan impact global capital flows, currency markets, and the dynamics of liquidity across international financial markets.",
-   "o_que_nao_se_confirmou": []
-  },
-  "chapeu": {
-   "pt": "Juros",
-   "en": "Interest Rates"
-  },
-  "tags": [
-   "juros",
-   "japao",
-   "banco-central",
-   "economia",
-   "mercados"
-  ],
-  "entidades": [
-   "Banco do Japão",
-   "Kyodo",
-   "Governo do Japão"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Money Times",
-    "titulo": "Banco do Japão informou ao governo que planeja elevar juros na próxima semana, diz agência",
-    "url": "https://www.moneytimes.com.br/banco-do-japao-informou-ao-governo-que-planeja-elevar-juros-na-proxima-semana-diz-agencia/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Reuters",
-    "titulo": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "InfoMoney",
-    "titulo": "Banco do Japão informou ao governo que planeja elevar juros para 1,5%",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdDJBYVdhbU9vbkR1ck9oc05DbFQ3VWFxMWNlWll5TEZyX1JfSlN1Z2dZcllWZTF3aV8wajZqMXVNX2NUNy1ZZlI3eHUweW5NZ2lGMk56dFpaNXhlcGpNV3Y1c3hkcTVZUjdMaWRibjNINVg3Zjd2UEhlek1BMTM2cDBCWllvdFpEd0NETFlxVnhtcVcwMDM2THkydGMxVTNsZGppRWZQVEliQdIBrwFBVV95cUxNNXRjLVI2TlFmZVZxU29pamJ4ckNXZ19ZeXctc0NvSlhSYWlwcUZOY1p6UVRYdjB2UVI2QXI0V2h6dlM0TUItTlNibDMzWHRTdS1wbnNCUVJKeVBZTE83Y0h6aVcwV29FWWxCU2Z5TVZNODEtNEZaRDctYVZQM290dkh6U3h5Y2hhdDQzU1B3X3RzUUVKdTlzc3JWWFdmY3BJZ2FXZmI0WWRuazlkeEsw?oc=5",
+    "nome": "Agenda do Poder",
+    "titulo": "Banco do Brasil alcança liderança nas três áreas ambientais do CDP",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNTBDQVZlVDA4U2VqZ014Y2kyZFpWZDlqN2FRYV9CQnNLdzByaFY5dEFKRFMwUy1JTHlMVTh2enFLQlB6dm9PalVjVFo1bmF6S2Flam52N2F0dXcyQ1pKa2Y2cU9oMTdQOHlvWE5MT0NwNzVt?oc=5",
     "tipo": "checagem"
    }
   ],
