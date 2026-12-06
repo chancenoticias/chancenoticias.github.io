@@ -9,11 +9,13 @@
   <section class="hero-row">
     {% set a = destaques[0] %}
     <article class="hero-main">
-      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.faixa }}?v={{ build_id }}" alt=""></a>
-      <p class="kicker">{{ chapeu(a) }}</p>
-      <h2><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h2>
-      <p class="dek">{{ a[lang].linha_fina or '' }}</p>
-      <p class="small">{% include "badge.html" %} <time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time></p>
+      <div class="hero-text">
+        <p class="kicker">{{ chapeu(a) }}</p>
+        <h2><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h2>
+        <p class="dek">{{ a[lang].linha_fina or '' }}</p>
+        <p class="small">{% include "badge.html" %} <time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time></p>
+      </div>
+      <a class="thumb" href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt=""></a>
     </article>
     <div class="hero-side">
       {% for a in destaques[1:4] %}
@@ -53,11 +55,10 @@
 
   <div class="temas-wrap">
   {% for k, lista in por_tema %}
-  <section class="tema-block">
+  <section class="tema-block" data-tema="{{ k }}">
     <h2 class="block-title"><a href="#tema={{ k }}">{{ tema_nome(k) }}</a> <a class="see-all" href="#tema={{ k }}">{{ t.see_all }} ›</a></h2>
     {% set a = lista[0] %}
     <article class="tema-lead">
-      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.faixa }}?v={{ build_id }}" alt="" loading="lazy"></a>
       <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
     </article>
     <ul class="tema-list">
