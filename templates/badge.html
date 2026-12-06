@@ -5,4 +5,5 @@
   'falso': ('bad', t.v_false),
   'dados': ('data', t.v_data)} %}
 {% set v = vmap.get(a.veredito, ('ok', t.v_confirmed)) %}
-<span class="badge {{ v[0] }}" title="{{ t.check_level }} {{ a.nivel_checagem }}/3">{{ v[1] }}</span>
+{% set icone = {'ok': '✓', 'partial': '~', 'warn': '?', 'bad': '✕', 'data': '▤'}[v[0]] %}
+<span class="badge {{ v[0] }}" title="{{ t.check_level }} {{ a.nivel_checagem }}/3">{{ icone }} {{ v[1] }}</span>

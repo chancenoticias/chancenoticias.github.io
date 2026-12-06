@@ -78,8 +78,8 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .card h2{font-size:16px;line-height:1.3;font-weight:700;margin:2px 0 4px}
 .meta{display:flex;align-items:center;gap:8px}
 .meta .kicker{margin:0}
-.badge{font-size:11px;font-weight:700;border-radius:3px;padding:1px 6px;color:#fff;white-space:nowrap;display:inline-block}
-.badge.ok{background:var(--ok)}.badge.partial{background:var(--partial)}.badge.warn{background:var(--warn)}.badge.bad{background:var(--bad)}
+.badge{font-size:11px;font-weight:500;padding:0;background:none!important;white-space:nowrap;display:inline-block;letter-spacing:.2px}
+.badge.ok{color:var(--ok)}.badge.partial{color:var(--partial)}.badge.warn{color:var(--warn)}.badge.bad{color:var(--bad);font-weight:700}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
 /* matéria */
 .story{max-width:740px;margin:0 auto;padding:20px 0 40px}
@@ -125,7 +125,7 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 @media(max-width:600px){.hero-main h2{font-size:21px}}
 .story .meta-line{margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
 
-.badge.data{background:#1b4d2e}
+.badge.data{color:#1b4d2e}
 .ticker{background:#f4f6f3;border-bottom:1px solid var(--line);font-size:13px}
 .ticker-in{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:6px 16px;scrollbar-width:none}
 .ticker-in::-webkit-scrollbar{display:none}

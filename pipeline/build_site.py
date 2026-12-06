@@ -20,7 +20,7 @@ TXT = {
                everywhere="Brasil e mundo", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
                commented="Com comentário", sources_n="fontes", editor_comment_short="comentário do editor",
                empty="As primeiras matérias aparecem após o próximo ciclo de atualização.", no_match="Nada encontrado com esses filtros.",
-               v_confirmed="Confirmado", v_partial="Parcialmente confirmado", v_unconfirmed="Não confirmado", v_false="Falso",
+               v_confirmed="Confirmado", v_partial="Confirmado em parte", v_unconfirmed="Não confirmado", v_false="Falso",
                check_level="Checagem nível", published="Publicado", updated_short="atualizado", illustrative="Imagem ilustrativa, não retrata o fato",
                why="Por que importa", check_title="Checagem", check_explain="quanto maior o nível, mais fundo foi a verificação (fontes independentes, documento original e contexto histórico).",
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
