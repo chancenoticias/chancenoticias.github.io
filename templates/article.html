@@ -29,10 +29,28 @@
     {% for p in L.corpo or [] %}<p>{{ p }}</p>{% endfor %}
   </div>
 
+  {% if a.mercado %}
+  <section class="mkt">
+    <h3>{{ t.close_table }} · {{ a.mercado.hora }} (Brasília)</h3>
+    <table><tbody>
+    {% for r in a.mercado.tabela %}<tr><td>{{ r.nome_pt if lang == 'pt' else r.nome_en }}</td><td class="num">{{ r.valor }}</td>
+      <td class="num {{ 'up' if r.sobe else 'down' }}">{{ r.pct }}</td></tr>{% endfor %}
+    </tbody></table>
+    {% if a.mercado.altas %}
+    <div class="mkt-cols">
+      <div><h4>{{ t.top_gainers }}</h4><ul>{% for r in a.mercado.altas %}<li>{{ r.ticker }} <span class="up">{{ r.pct }}</span></li>{% endfor %}</ul></div>
+      <div><h4>{{ t.top_losers }}</h4><ul>{% for r in a.mercado.baixas %}<li>{{ r.ticker }} <span class="down">{{ r.pct }}</span></li>{% endfor %}</ul></div>
+    </div>
+    <p class="small">{{ t.among_traded }}. {{ t.quotes_note }}</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
   {% if L.por_que_importa %}
   <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
   {% endif %}
 
+  {% if a.veredito != 'dados' %}
   <aside class="box check">
     <h3>{{ t.check_title }}</h3>
     <p>{% include "badge.html" %} {{ t.check_level }} {{ a.nivel_checagem }}/3 — {{ t.check_explain }}</p>
@@ -41,6 +59,7 @@
       <ul>{% for x in L.o_que_nao_se_confirmou %}<li>{{ x }}</li>{% endfor %}</ul>
     {% endif %}
   </aside>
+  {% endif %}
 
   {% if a.comentario %}
   <aside class="box editor">

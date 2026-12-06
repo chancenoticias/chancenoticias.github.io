@@ -63,6 +63,8 @@ Para CADA grupo devolva um objeto com:
 - consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
 - motivo: até 15 palavras
 
+Valorize notícias de mercado: fechamento e movimentos relevantes do Ibovespa, dólar, juros futuros, Wall Street, petróleo,
+resultados e fatos relevantes de empresas grandes, decisões de bancos centrais. Para essas, use tema "mercados".
 Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
 Devolva {{"grupos": [ ... ]}}."""
     resp, _ = ai.ask(prompt, system=SISTEMA)

@@ -26,7 +26,7 @@ TXT = {
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
                editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
                used_in_check="usada na checagem", aggregator_note="Resumo próprio do Crivo a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
-               related="Leia também", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início"),
+               related="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início"),
     "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
                method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
@@ -39,7 +39,7 @@ TXT = {
                not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
                editor_note="Editor's opinion, separate from the news above.", sources="Sources",
                used_in_check="used in verification", aggregator_note="Crivo's own summary based on the sources above. Read the original reports for full coverage.",
-               related="Related stories", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home"),
+               related="Related stories", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home"),
 }
 
 VERDE, LARANJA = "#1b4d2e", "#e8792b"   # faixas fixas da marca
@@ -172,7 +172,11 @@ def build(artigos, max_home=80):
             (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
-    comum = dict(temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
+    from .util import load_json
+    mercado = load_json("mercado.json", {})
+    for i in mercado.get("itens", []):
+        i.pop("_raw", None)
+    comum = dict(mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
 
     def render(tpl, dest, lang, root, **kw):
         html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)

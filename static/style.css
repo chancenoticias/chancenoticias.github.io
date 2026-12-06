@@ -124,3 +124,20 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .side-item{grid-template-columns:110px 1fr}
 @media(max-width:600px){.hero-main h2{font-size:21px}}
 .story .meta-line{margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+
+.badge.data{background:#1b4d2e}
+.ticker{background:#f4f6f3;border-bottom:1px solid var(--line);font-size:13px}
+.ticker-in{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding:6px 16px;scrollbar-width:none}
+.ticker-in::-webkit-scrollbar{display:none}
+.tk b{font-weight:700}.tk em{font-style:normal;font-weight:700}
+.up{color:#1f7a4d}.down{color:#b3261e}
+.tk-note{color:var(--muted);font-size:11px}
+.mkt{margin:18px 0}
+.mkt h3{font-size:14px;text-transform:uppercase;letter-spacing:.5px;margin:0 0 8px}
+.mkt table{width:100%;border-collapse:collapse;font-size:15px}
+.mkt td{padding:7px 4px;border-bottom:1px solid var(--line)}
+.mkt td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.mkt-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
+.mkt-cols h4{margin:0 0 6px;font-size:13px;text-transform:uppercase}
+.mkt-cols ul{list-style:none;margin:0;padding:0;font-size:14px}
+.mkt-cols li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--line)}

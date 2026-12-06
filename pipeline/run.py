@@ -16,6 +16,7 @@ from .ai import AIUnavailable, Gemini
 from .build_site import build
 from .collect import cluster, collect, prune_seen
 from .search import Tavily
+from . import market
 from .newsroom import montar_artigo, redigir, triage, verificar
 from .util import ROOT, iso, load_json, log, now_utc, save_json
 
@@ -147,7 +148,27 @@ def ciclo():
     except AIUnavailable as e:
         log("IA não usada neste ciclo:", e)
 
-    # 5. limpeza e gravação
+    # 5. mercado: faixa de cotações e fechamento do dia
+    try:
+        agora_brt = now_utc().astimezone(market.BRT)
+        if market.hora_do_fechamento(state) and ai.remaining() > 2:
+            art, pn = market.montar_fechamento(ai, artigos, state)
+            if pn["itens"]:
+                save_json("mercado.json", pn)
+            if art and art["id"] not in por_id:
+                artigos.append(art)
+                state["fechamento_dia"] = agora_brt.date().isoformat()
+                log("publicado:", art["pt"]["titulo"])
+        elif agora_brt.weekday() < 5 and 9 <= agora_brt.hour < 19 or not load_json("mercado.json", {}).get("itens"):
+            pn = market.painel()
+            if pn["itens"]:
+                save_json("mercado.json", pn)
+    except AIUnavailable as e:
+        log("fechamento sem IA neste ciclo:", e)
+    except Exception as e:
+        log("mercado falhou neste ciclo:", repr(e)[:200])
+
+    # 6. limpeza e gravação
     corte = iso(now_utc() - timedelta(days=KEEP_DAYS))
     artigos = [a for a in artigos if a["publicado_em"] >= corte]
     state["pool"] = list(pool.values())
