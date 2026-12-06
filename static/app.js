@@ -22,6 +22,26 @@
       { timeZone: tz, day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' }) + (pt ? ' (Brasília)' : ' (Brasília time)');
   });
 
+  // abrangência (Global / Brasil): lembrada no navegador
+  var nav = document.querySelector('.sections');
+  function lerEsc() { try { return localStorage.getItem('crivo_escopo') || 'global'; } catch (e) { return 'global'; } }
+  function gravarEsc(v) { try { localStorage.setItem('crivo_escopo', v); } catch (e) {} }
+  if (nav) {
+    var pagEsc = nav.dataset.escopo;  // 'global' ou 'brasil' nas capas; vazio nas internas
+    if (pagEsc) gravarEsc(pagEsc);
+    var esc = pagEsc || lerEsc();
+    if (!pagEsc && esc === 'brasil') {  // página interna: menu e logo levam à capa do Brasil
+      var g = nav.dataset.homeG, b = nav.dataset.homeB;
+      document.querySelectorAll('.sections a:not([data-esc]), a.logo').forEach(function (a) {
+        var h = a.getAttribute('href'); if (h.indexOf(g) === 0) a.setAttribute('href', b + h.slice(g.length));
+      });
+    }
+    nav.querySelectorAll('[data-esc]').forEach(function (a) {
+      a.classList.toggle('on', a.dataset.esc === esc);
+      a.addEventListener('click', function () { gravarEsc(a.dataset.esc); });
+    });
+  }
+
   var portal = document.getElementById('portal'), lista = document.getElementById('lista');
   var grid = document.getElementById('grid'), q = document.getElementById('q');
   if (!portal) {  // páginas internas: só marca a editoria no menu
@@ -55,7 +75,7 @@
       g.querySelectorAll('.chip').forEach(function (b) { b.classList.toggle('on', b.dataset.v === state[g.dataset.group]); });
     });
     var sec = state.formato === 'checagem' ? 'checagem' : state.tema;
-    document.querySelectorAll('.sections a').forEach(function (a) { a.classList.toggle('on', a.dataset.sec === sec); });
+    document.querySelectorAll('.sections a[data-sec]').forEach(function (a) { a.classList.toggle('on', a.dataset.sec === sec); });
     if (q.value !== state.q) q.value = state.q;
   }
   document.querySelectorAll('.chips').forEach(function (g) {

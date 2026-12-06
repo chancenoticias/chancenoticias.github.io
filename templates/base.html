@@ -27,11 +27,16 @@
     <span class="tagline">{{ t.tagline }}</span>
     <nav class="top-nav">
       <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}">{{ t.method }}</a>
-      <a class="lang" href="{% block other_lang %}{{ root }}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
+      <a class="lang" href="{% block other_lang %}{{ root }}{% if escopo == 'brasil' %}{{ 'en/brazil.html' if lang == 'pt' else 'brasil.html' }}{% else %}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endif %}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
     </nav>
   </div>
-  <nav class="sections"><div class="wrap sections-in">
-    {% set home = root ~ ('' if lang == 'pt' else 'en/') ~ 'index.html' %}
+  {% set home_g = root ~ ('' if lang == 'pt' else 'en/') ~ 'index.html' %}
+  {% set home_b = root ~ ('brasil.html' if lang == 'pt' else 'en/brazil.html') %}
+  {% set home = home_b if escopo == 'brasil' else home_g %}
+  <nav class="sections" data-home-g="{{ home_g }}" data-home-b="{{ home_b }}" data-escopo="{{ escopo or '' }}"><div class="wrap sections-in">
+    <span class="escopo" role="group" aria-label="{{ t.scope_label }}">
+      <a href="{{ home_g }}" data-esc="global" class="{{ 'on' if escopo == 'global' else '' }}">{{ t.global_ }}</a><a href="{{ home_b }}" data-esc="brasil" class="{{ 'on' if escopo == 'brasil' else '' }}">{{ t.brazil }}</a>
+    </span>
     <a href="{{ home }}#" data-sec="">{{ t.home }}</a>
     {% for k, nomes in temas.items() %}<a href="{{ home }}#tema={{ k }}" data-sec="{{ k }}">{{ nomes[0] if lang == 'pt' else nomes[1] }}</a>{% endfor %}
   </div></nav>

@@ -71,11 +71,11 @@
 </div>
 
 <div id="lista" hidden>
-  <div class="chips" data-group="regiao">
+  {% if escopo != 'brasil' %}<div class="chips" data-group="regiao">
     <button class="chip on" data-v="">{{ t.everywhere }}</button>
     <button class="chip" data-v="brasil">{{ t.brazil }}</button>
     <button class="chip" data-v="mundo">{{ t.world }}</button>
-  </div>
+  </div>{% endif %}
   <section class="grid" id="grid">
   {% for a in todas %}
     {% set L = a[lang] %}

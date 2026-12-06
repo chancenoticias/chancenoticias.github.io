@@ -21,6 +21,13 @@ a:hover{color:var(--kicker)}
 .sections-in::-webkit-scrollbar{display:none}
 .sections a{flex:none;color:#e3efe6;font-size:14px;font-weight:600;padding:10px 11px;border-bottom:3px solid transparent}
 .sections a:hover,.sections a.on{color:#fff;border-bottom-color:var(--orange)}
+.escopo{flex:none;display:flex;align-items:center;padding-right:8px;margin-right:4px;border-right:1px solid #3d6b4c}
+.sections .escopo a{padding:3px 10px;font-size:12px;border:1px solid #6f9a7d;border-bottom-width:1px;color:#e3efe6}
+.sections .escopo a:first-child{border-radius:999px 0 0 999px}
+.sections .escopo a:last-child{border-radius:0 999px 999px 0;border-left:0}
+.sections .escopo a.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.sections .escopo a:hover{border-bottom-color:#6f9a7d}
+.sections .escopo a.on:hover{border-color:var(--orange)}
 .search-row{padding:14px 0 4px}
 #q{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:var(--radius);font-size:15px;background:#f6f7f9}
 /* tipografia comum */
