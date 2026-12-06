@@ -3593,10 +3593,10 @@
   "comentario": null
  },
  {
-  "id": "exercito-de-israel-anuncia-morte-de-lide-3ed72d",
-  "slug": "exercito-de-israel-anuncia-morte-de-lider-da-ala-armada-do-hamas-em-ga-3ed72d",
-  "publicado_em": "2026-12-06T23:06:41Z",
-  "atualizado_em": "2026-12-06T23:06:41Z",
+  "id": "exercito-de-israel-relata-morte-de-lider-3ed72d",
+  "slug": "exercito-de-israel-relata-morte-de-lider-do-hamas-em-gaza-3ed72d",
+  "publicado_em": "2026-12-06T23:20:00Z",
+  "atualizado_em": "2026-12-06T23:20:00Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 7,
@@ -3605,27 +3605,27 @@
   "veredito": "confirmado",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Exército de Israel anuncia morte de líder da ala armada do Hamas em Gaza",
-   "linha_fina": "Forças israelenses informaram que operação resultou na morte de Nafez Sbeih na Faixa de Gaza.",
+   "titulo": "Exército de Israel relata morte de líder do Hamas em Gaza",
+   "linha_fina": "Forças armadas israelenses comunicaram a morte de um dirigente do braço armado do grupo em ataque na Faixa de Gaza.",
    "corpo": [
-    "As forças armadas de Israel comunicaram neste domingo (6) a morte de Nafez Sbeih, apontado como líder da ala armada do Hamas, durante um ataque aéreo na cidade de Gaza.",
-    "Segundo relatos de moradores locais e profissionais de saúde divulgados pela Agência Brasil, a investida militar na região também atingiu outras pessoas, resultando em vítimas fatais, incluindo crianças."
+    "As forças armadas de Israel informaram que mataram um líder da ala armada do Hamas durante um ataque aéreo conduzido na Faixa de Gaza. A ação ocorreu na cidade de Gaza e foi reportada por veículos de imprensa e agências internacionais.",
+    "Moradores locais e profissionais de saúde relataram que o bombardeio resultou em múltiplas vítimas, incluindo crianças, conforme os registros iniciais compilados por agências de notícias."
    ],
-   "por_que_importa": "Conflitos prolongados e a escalada de tensões no Oriente Médio afetam diretamente a volatilidade dos preços do petróleo e a confiança nos mercados globais.",
+   "por_que_importa": "Conflitos prolongados no Oriente Médio tendem a gerar volatilidade nos mercados globais de energia e impacto nas cotações de commodities.",
    "o_que_nao_se_confirmou": [
-    "Número total de vítimas civis e feridos associados ao ataque além do líder citado."
+    "Número exato e identidade de todas as vítimas civis e feridos adicionais no ataque."
    ]
   },
   "en": {
-   "titulo": "Israeli military reports death of Hamas armed wing leader in Gaza",
-   "linha_fina": "Israeli forces stated that the operation resulted in the death of Nafez Sbeih in the Gaza Strip.",
+   "titulo": "Israeli military reports death of Hamas leader in Gaza",
+   "linha_fina": "Israeli armed forces announced the death of a leader from the group's armed wing in an airstrike in the Gaza Strip.",
    "corpo": [
-    "The Israeli armed forces announced on Sunday (6) the death of Nafez Sbeih, identified as a leader of Hamas's armed wing, during an airstrike in Gaza City.",
-    "According to local residents and healthcare workers reported by Agência Brasil, the military assault in the region also impacted others, resulting in fatalities, including children."
+    "The Israeli military stated that it killed a leader of Hamas's armed wing during an airstrike carried out in the Gaza Strip. The operation took place in Gaza City and was reported by various media outlets and international agencies.",
+    "Local residents and healthcare workers reported that the bombardment resulted in multiple casualties, including children, according to initial records compiled by news agencies."
    ],
-   "por_que_importa": "Prolonged conflicts and escalating tensions in the Middle East directly impact oil price volatility and global market confidence.",
+   "por_que_importa": "Prolonged conflicts in the Middle East tend to cause volatility in global energy markets and affect commodity prices.",
    "o_que_nao_se_confirmou": [
-    "Total number of civilian casualties and injuries associated with the strike beyond the cited leader."
+    "Exact number and identity of all additional civilian casualties and injuries in the attack."
    ]
   },
   "chapeu": {
@@ -3636,13 +3636,12 @@
    "gaza",
    "israel",
    "hamas",
-   "conflito",
-   "oriente-medio"
+   "oriente-medio",
+   "conflito"
   ],
   "entidades": [
    "Israel",
    "Hamas",
-   "Nafez Sbeih",
    "Agência Brasil"
   ],
   "foto": null,
@@ -3658,21 +3657,15 @@
     "titulo": "Exército israelense mata líder da ala armada do Hamas em Gaza",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcXRBTEszcEpIZlFTdmpwNFhKZXZPOGJmcjJFbk1uOVJwNF9IWFBPTnZGbHNOMEtZUk1zUzZIT2dXdEkwV1JhemJtdk92UTBLMHVRanRnR0hYdnV5Ylh4QjNadlZfSVFGclBhemdEaXY5NEtFdGc2WjZNWW5FVUlWM0xwaTl2OUxGMzhPZDJMU3RQNUxyeWNnU19taG1NMm1Kb3hzWGV5WENpVmNnN3FORUZObzNPY1dSU1Y0dDBmVkRFdw?oc=5",
     "tipo": "checagem"
-   },
-   {
-    "nome": "Al Jazeera",
-    "titulo": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRFdZcnFlWmFVOC05ZGFOeW1YV2pCRzJiZS15eV9WbDhYMjF3c3hoR2NfV2o2aHQ1cjRYcExaalVfQTE5SUFIRkU4ZDI1WFpYU21Dalc3VVNQUU4zQ2NkcU9rZ2x2Ulh5NlB5dFF2QjZCVjJ1TVU0VUJpUWVsT1JQQXJRa3o3OHg2SjlEZ2JoWUNvd1l6dm5kbkVYY0ZjYnZmUUlaSVEtWjfSAa4BQVVfeXFMUHc0MGRlclpaeVR4MDM0M25RdV9GU0tBMHdSaXUyc0E4cGpsaXBZQ0pWRkRBcVlGQ0pFZ2hid1VDbkNva0dKM0RvZE9ZWVlPR040T1BST0t6M18yMFVtNm1ocHhBQVl0aW8tcjRxa0p3QkJuSzFnQ2lfV1FGREl2eGtDQjRGcS1zOVd0VlN2Ti1CWS1CaldzLUlMUmtDOXROZzk5SWt0d1hGMnRKTkdn?oc=5",
-    "tipo": "checagem"
    }
   ],
   "comentario": null
  },
  {
-  "id": "banco-do-brasil-obtem-nota-maxima-em-ava-da04f5",
-  "slug": "banco-do-brasil-obtem-nota-maxima-em-avaliacao-ambiental-internacional-da04f5",
-  "publicado_em": "2026-12-06T23:06:53Z",
-  "atualizado_em": "2026-12-06T23:06:53Z",
+  "id": "banco-do-brasil-atinge-recorde-em-avalia-da04f5",
+  "slug": "banco-do-brasil-atinge-recorde-em-avaliacao-socioambiental-internacion-da04f5",
+  "publicado_em": "2026-12-06T23:20:12Z",
+  "atualizado_em": "2026-12-06T23:20:12Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 6,
@@ -3681,23 +3674,23 @@
   "veredito": "confirmado",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Banco do Brasil obtém nota máxima em avaliação ambiental internacional",
-   "linha_fina": "Instituição registrou sua melhor pontuação na plataforma Carbon Disclosure Project referente a 2026.",
+   "titulo": "Banco do Brasil atinge recorde em avaliação socioambiental internacional",
+   "linha_fina": "Instituição obteve nota máxima em mudanças climáticas e avançou em florestas e segurança hídrica no CDP 2026.",
    "corpo": [
-    "O Banco do Brasil registrou seu patamar mais alto de pontuação em uma importante plataforma internacional voltada para a gestão ambiental corporativa. O resultado faz parte da avaliação divulgada pelo Carbon Disclosure Project (CDP) para o ano de 2026.",
-    "Na categoria de mudanças climáticas, a instituição financeira manteve a nota máxima pelo terceiro ano seguido. Além disso, houve avanço nas pontuações referentes aos quesitos de Florestas e Segurança Hídrica, com os conceitos subindo de B para A- em ambas as áreas."
+    "O Banco do Brasil registrou seu melhor desempenho histórico no Carbon Disclosure Project (CDP), plataforma internacional de avaliação da gestão ambiental corporativa, segundo dados divulgados em 2026.",
+    "Na avaliação mais recente, a instituição manteve a nota máxima no quesito mudanças climáticas pelo terceiro ano consecutivo. O banco também apresentou avanço nos indicadores de Florestas e Segurança Hídrica, subindo da nota B para A- em ambas as categorias."
    ],
-   "por_que_importa": "Avaliações de sustentabilidade influenciam decisões de investidores institucionais e o custo de captação de recursos no mercado financeiro global.",
+   "por_que_importa": "Avaliações internacionais de sustentabilidade influenciam decisões de investidores globais e custos de captação de recursos para instituições financeiras.",
    "o_que_nao_se_confirmou": []
   },
   "en": {
-   "titulo": "Banco do Brasil achieves top score in international environmental assessment",
-   "linha_fina": "Financial institution recorded its best performance on the Carbon Disclosure Project platform for 2026.",
+   "titulo": "Banco do Brasil hits record in international socio-environmental assessment",
+   "linha_fina": "Institution achieved top score in climate change and advanced in forests and water security in CDP 2026.",
    "corpo": [
-    "Banco do Brasil recorded its highest performance level on a major international corporate environmental management platform. The result is part of the assessment released by the Carbon Disclosure Project (CDP) for 2026.",
-    "In the climate change category, the financial institution maintained the top score for the third consecutive year. In addition, scores advanced in the Forests and Water Security categories, with ratings rising from B to A- in both areas."
+    "Banco do Brasil recorded its best historical performance in the Carbon Disclosure Project (CDP), an international platform for corporate environmental management assessment, according to data released in 2026.",
+    "In the most recent evaluation, the institution maintained the maximum score in the climate change category for the third consecutive year. The bank also advanced in the Forests and Water Security indicators, rising from a B to an A- grade in both categories."
    ],
-   "por_que_importa": "Sustainability assessments influence institutional investor decisions and the cost of raising funds in the global financial market.",
+   "por_que_importa": "International sustainability assessments influence global investor decisions and the costs of raising funds for financial institutions.",
    "o_que_nao_se_confirmou": []
   },
   "chapeu": {
@@ -3706,9 +3699,9 @@
   },
   "tags": [
    "banco-do-brasil",
+   "esg",
    "sustentabilidade",
-   "mercado-financeiro",
-   "meio-ambiente"
+   "mercado-financeiro"
   ],
   "entidades": [
    "Banco do Brasil",
@@ -3729,9 +3722,9 @@
     "tipo": "checagem"
    },
    {
-    "nome": "Agenda do Poder",
-    "titulo": "Banco do Brasil alcança liderança nas três áreas ambientais do CDP",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNTBDQVZlVDA4U2VqZ014Y2kyZFpWZDlqN2FRYV9CQnNLdzByaFY5dEFKRFMwUy1JTHlMVTh2enFLQlB6dm9PalVjVFo1bmF6S2Flam52N2F0dXcyQ1pKa2Y2cU9oMTdQOHlvWE5MT0NwNzVt?oc=5",
+    "nome": "Times Brasil | CNBC",
+    "titulo": "Banco do Brasil alcança melhor desempenho histórico em avaliação ambiental",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0ZXX1lQUHVTUS1qM0duZzNwYzZjY2d2eFI1VG5zeTU0RE9ZaFN3Q3RRb1BpbllZNmVPbF83OW1Ga1ZKRkM2bnpKUl91TlZZSHpOcHZ4YjRsWmV1STlJeENlZEZDYWxpdkFaT3d3TDlHVHU4MUNPM3V6LVlKY0tSd3F6VnFBek0zNklHUjZraUFRVWJ5UmZQa0d2MzJNdU0zOF9OZ2xXWnhKUFdlVkpJSllRTk05TjJodHRVMWdPdHZ2LTA?oc=5",
     "tipo": "checagem"
    }
   ],
