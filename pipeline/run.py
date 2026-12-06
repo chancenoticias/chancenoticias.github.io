@@ -49,6 +49,7 @@ def ciclo():
     ed = state.setdefault("editorial", {})
 
     # 1. respostas do editor no Telegram
+    editorial.informar_chat_id(state)
     editorial.processar_respostas(ai, por_id, ed)
 
     # 2. coleta

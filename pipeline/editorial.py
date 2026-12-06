@@ -47,6 +47,29 @@ def _send(text, reply_to=None):
     return _call("sendMessage", **params)["message_id"]
 
 
+def informar_chat_id(state):
+    """Só na configuração: com o token salvo e sem TELEGRAM_CHAT_ID, o bot responde a quem
+    mandou mensagem com o número do chat (nada vai para o registro público)."""
+    if not os.environ.get("TELEGRAM_BOT_TOKEN") or os.environ.get("TELEGRAM_CHAT_ID"):
+        return
+    try:
+        ups = _call("getUpdates", timeout=0, allowed_updates=["message"])
+    except Exception as e:
+        log("Telegram getUpdates falhou:", str(e)[:120])
+        return
+    avisados = state.setdefault("chat_id_avisado", [])
+    for up in ups:
+        chat = (up.get("message") or {}).get("chat") or {}
+        if chat.get("type") == "private" and chat.get("id") not in avisados:
+            _call("sendMessage", chat_id=chat["id"], text=(
+                f"Olá! Seu código de chat é:\n\n{chat['id']}\n\n"
+                "Guarde no GitHub como secret TELEGRAM_CHAT_ID para ativar os comentários do Crivo."))
+            avisados.append(chat["id"])
+            log("código de chat enviado pelo Telegram")
+    if not ups:
+        log("Telegram: nenhuma mensagem recebida ainda; mande um oi para o bot")
+
+
 def pedir_opiniao(art, motivo, ed_state, site_url):
     if not _enabled():
         return
