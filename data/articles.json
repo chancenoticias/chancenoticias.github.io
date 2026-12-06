@@ -667,6 +667,12 @@
     "titulo": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlNqYldVSFFPdFJIX3J1WlhuRnNHcVVjUjBTMkc4ZEZya1dnTWFFQXd1Nk9KbHRENUdFV2tlellYaWNObzN0bGdqeDNCeWJwNDc3S2h3ZVUzcjdxQ2d4Nk1SRWJSWHhVZHRUcXdfSW5qeEdYd3I4Z25LZFg4cTlldWFNaDFXQkdTN3c?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Torre Al Faisaliah, na Arábia Saudita, é atingida por drone, diz agência; Houthis reivindicam ataque",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/torre-faisaliah-riad-explosao.ghtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -1129,6 +1135,296 @@
     "nome": "G1",
     "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEhpNFpNd1hUNml1REc0XzdBR3RKMUhCbTYxRV8yQk1xMzhoaFQxN1lOZkJITVB3dE10NVJpRy1sR3dIWXFEMVBtWUZ4SnJPREo0OWJFWE44TFVhcW5fY09WeHdZOFlJTi1ZTVBTdkdIOTUzdkNram4zZHdKR1dsRExDSGZqVVVvaFRzLXE0Um9DR3J6aXhTWlRrTE40NVhmeTJPenFyd0M3U2pEZ0hPS24xeVh0Um1IS0QwblVURjJHajRFank3T1o1U3TSAdsBQVVfeXFMTTh1ZGhFU1REYnZSS2pueWFXalFVSFNHMnZRMG1sVEkxeWxJSFYtNklMdjF2QW1QUXo5T0FCbzI1ZDlSOFpOd3F6RHpUX2pMR0xPbnhEWm82VGlrYnloOVIzRUs4RU4xTkUyZG1Wd0xrVk90dUFtZkEyUnVkX3kyV29rdFliMEp1dWhnN1k2b0J4QXBOM0Ntb3QtOVlxbnlVNzRDZmtJOUVuUFhUVzZNUWVMY3ppdzNaSjhuN0dPenNfYzU3ckJEcHJPbkRxSkV2bFlTVnJzNkZlWFdB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "diretor-da-cia-cita-leis-chinesas-ao-com-732c96",
+  "slug": "diretor-da-cia-cita-leis-chinesas-ao-comentar-caso-nvidia-732c96",
+  "publicado_em": "2026-12-06T18:55:02Z",
+  "atualizado_em": "2026-12-06T18:55:02Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Diretor da CIA cita leis chinesas ao comentar caso Nvidia",
+   "linha_fina": "John Ratcliffe afirmou que legislações de Pequim exigem o repasse de dados por cidadãos do país.",
+   "corpo": [
+    "O diretor da Agência Central de Inteligência dos Estados Unidos (CIA), John Ratcliffe, declarou que cidadãos chineses estão sujeitos a leis que determinam o compartilhamento de informações com o governo e os serviços de inteligência de Pequim.",
+    "A declaração foi feita durante comentários públicos sobre o caso envolvendo a Nvidia e Alice Huang."
+   ],
+   "por_que_importa": "O debate sobre restrições tecnológicas e segurança de dados impacta operações de multinacionais e o comércio exterior entre Estados Unidos e China.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes operacionais específicos da investigação interna da Nvidia ou o teor completo das acusações contra Alice Huang."
+   ]
+  },
+  "en": {
+   "titulo": "CIA Director Cites Chinese Laws While Discussing Nvidia Case",
+   "linha_fina": "John Ratcliffe stated that Beijing's legislation mandates data sharing by citizens of the country.",
+   "corpo": [
+    "U.S. Central Intelligence Agency (CIA) Director John Ratcliffe stated that Chinese citizens are subject to laws requiring them to share information with Beijing's government and intelligence services.",
+    "The remarks were made during comments regarding the case involving Nvidia and Alice Huang."
+   ],
+   "por_que_importa": "Discussions surrounding technological restrictions and data security impact multinational operations and foreign trade between the United States and China.",
+   "o_que_nao_se_confirmou": [
+    "Specific operational details of Nvidia's internal investigation or the full content of the accusations against Alice Huang."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "tags": [
+   "china",
+   "eua",
+   "cia",
+   "nvidia",
+   "tecnologia"
+  ],
+  "entidades": [
+   "John Ratcliffe",
+   "Alice Huang",
+   "CIA",
+   "Nvidia",
+   "China",
+   "Estados Unidos",
+   "Pequim"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Caso Nvidia: ao comentar sobre Alice Huang, chefe da CIA diz que chineses são obrigados a compartilhar informações com Pequim",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/nvidia-alice-huang-chefe-da-cia.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Rádio Itatiaia",
+    "titulo": "Chefe da CIA diz que cidadãos chineses são obrigados a compartilhar informações com Pequim ao comentar caso Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZlFWblhuNnU5akxiU05NSDZTd2daSFh2bTRra1p2NnRyY3QtQ0lpVWFlNmlHcXNGbkxBXzZLZ1RmMWZ6cWdQelI4WGxSWVQxMC1oaGZlWmx4WEFlX2tDSW5ZYXkteGpheFNLdG12aWdZQTJlX2V1cE04Wnd4QmV3LXJ0TEpoQzVSYVhlelJReVZ6a08wcThSTGQwRDh5c2xKbENwbE90MXcwbVg3bkJYN280dnNHV2p2R2pKUzFJa2o3MVlKb0NvODhYQ3RYX2VpWUZNdlFnd24wWXNUY09CcWpVbw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "bitcoin-se-estabiliza-apos-quedas-motiva-d99ac0",
+  "slug": "bitcoin-se-estabiliza-apos-quedas-motivadas-por-temores-sobre-ia-d99ac0",
+  "publicado_em": "2026-12-06T18:55:14Z",
+  "atualizado_em": "2026-12-06T18:55:14Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bitcoin se estabiliza após quedas motivadas por temores sobre IA",
+   "linha_fina": "Criptomoeda interrompeu movimento de baixa associado a discussões sobre segurança digital e computação quântica.",
+   "corpo": [
+    "O Bitcoin registrou estabilização após passar por forte volatilidade e perdas acumuladas em quatro dias. A queda anterior levou o ativo a patamares próximos a mínimas de quase três anos.",
+    "Segundo veículos de imprensa, o movimento de baixa esteve ligado a preocupações no mercado sobre os potenciais impactos da inteligência artificial e da computação quântica na segurança dos ativos digitais."
+   ],
+   "por_que_importa": "A volatilidade em criptoativos reflete o apetite a risco dos mercados e a sensibilidade de investidores a discussões sobre segurança tecnológica.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre garantias técnicas fornecidas por desenvolvedores para neutralizar o risco."
+   ]
+  },
+  "en": {
+   "titulo": "Bitcoin stabilizes after drops driven by AI concerns",
+   "linha_fina": "Cryptocurrency halted a downward trend linked to discussions regarding digital security and quantum computing.",
+   "corpo": [
+    "Bitcoin has stabilized following high volatility and cumulative losses over four days. The previous drop pushed the asset down to near three-year lows.",
+    "According to media outlets, the downward movement was tied to market concerns regarding the potential impacts of artificial intelligence and quantum computing on digital asset security."
+   ],
+   "por_que_importa": "Volatility in crypto assets reflects market risk appetite and investor sensitivity to technological security debates.",
+   "o_que_nao_se_confirmou": [
+    "Specific details on technical guarantees provided by developers to neutralize the risk."
+   ]
+  },
+  "chapeu": {
+   "pt": "Criptomoedas",
+   "en": "Cryptocurrencies"
+  },
+  "tags": [
+   "bitcoin",
+   "criptomoedas",
+   "tecnologia",
+   "mercados",
+   "inteligencia-artificial"
+  ],
+  "entidades": [
+   "Bitcoin"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Bitcoin se estabiliza após garantias sobre ameaças da IA à criptografia",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-se-estabiliza-apos-garantias-sobre-ameacas-da-ia-a-criptografia.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Bitcoin se estabiliza após garantias sobre ameaças da IA à criptografia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOC1pNkhzeHYxZkxwbTk5YzhIc1NqT0xIVkpxbmdvMFoxNDJlYUR0Zm1Nd1BWWENWVGZtSEdNU0g4aXpMNkVvLTU1LUNuTm55NzhoQ2djYXpzQnp1czJpeTFmamNFdVRRS3ZzRjc4d3cya2I0MWpvNnUzMkFKbnRhT1RpeFU2MF9fbmxpRWgtSFJOUTVoYVoyRVFwRWlIbF8xb1FXakdIODFnOExHMjBZZ0dreXVmXzc1TlpaV0ZBYVA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Bitcoin despenca abaixo de US$ 42 mil em meio a temor de que IA possa comprometer sua segurança",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS1Z5b0R0cTRMQ1dBdTZaaG9LdFNJbUQ3NDl2M3FZUDd2amVTSTc4bDBsOFJTdDJLXzVHS0FBT1FMLTV3QUNZSlYzX1hxZWUyTlFQWXJrU0U4QURRcFlwbmd6d0NyQURVel9UaVlqRzBUNzl4TW45NzNucU5zaUo4dkpSUDF6dnp0SzZMeWhISFpSbGI0NGJ1b2FBMzVqMmdkS3VTcTdqMGNXd2VxZE5uQ2g3dnZmR1F3bHRKTVNBdkIwZDJyVERpRm1objQ3WjFJY3V1N0RVT2xiRHZRc3VF?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "estudo-aponta-impacto-de-ate-r-200-bi-ao-0d6845",
+  "slug": "estudo-aponta-impacto-de-ate-r-200-bi-ao-ano-com-pejotizacao-de-alta-r-0d6845",
+  "publicado_em": "2026-12-06T18:55:27Z",
+  "atualizado_em": "2026-12-06T18:55:27Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "checagem",
+  "veredito": "parcialmente_confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Estudo aponta impacto de até R$ 200 bi ao ano com pejotização de alta renda",
+   "linha_fina": "Levantamento aborda estimativa de perdas em tributos e encargos caso o STF libere o modelo para trabalhadores de maior rendimento.",
+   "corpo": [
+    "Um estudo recente indica que a eventual liberação pelo Supremo Tribunal Federal (STF) da contratação de trabalhadores de alta renda como Pessoas Jurídicas (PJs) pode gerar um impacto de até R$ 200 bilhões por ano.",
+    "O valor estimado engloba perdas potenciais em arrecadação de tributos, contribuições para a Previdência Social, recolhimentos de FGTS e direitos trabalhistas associados a essa modalidade de contratação."
+   ],
+   "por_que_importa": "O tema afeta diretamente as contas públicas e a arrecadação de encargos trabalhistas e previdenciários, com potenciais desdobramentos para o mercado de trabalho e para a política fiscal do país.",
+   "o_que_nao_se_confirmou": [
+    "A íntegra e a metodologia detalhada do estudo citado não foram disponibilizadas.",
+    "Não há manifestação oficial do STF acerca da estimativa apresentada."
+   ]
+  },
+  "en": {
+   "titulo": "Study points to up to R$ 200 bln annual impact from high-income PJ contracting",
+   "linha_fina": "Research addresses estimated losses in taxes and contributions if the STF allows the model for higher-earning workers.",
+   "corpo": [
+    "A recent study indicates that a potential approval by the Supreme Federal Court (STF) allowing high-income workers to be hired as legal entities (PJs) could generate an impact of up to R$ 200 billion per year.",
+    "The estimated figure encompasses potential losses in tax collection, Social Security contributions, FGTS deposits, and labor rights associated with this hiring model."
+   ],
+   "por_que_importa": "The issue directly impacts public accounts and the collection of labor and social security charges, with potential consequences for the labor market and the country's fiscal policy.",
+   "o_que_nao_se_confirmou": [
+    "The full text and detailed methodology of the cited study were not provided.",
+    "There is no official statement from the STF regarding the presented estimate."
+   ]
+  },
+  "chapeu": {
+   "pt": "Trabalho e Tributos",
+   "en": "Labor and Taxes"
+  },
+  "tags": [
+   "stf",
+   "trabalho",
+   "tributos",
+   "previdencia",
+   "economia"
+  ],
+  "entidades": [
+   "Supremo Tribunal Federal",
+   "STF",
+   "Folha de S.Paulo"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Pejotização de renda alta pode custar até R$ 200 bi ao ano em impostos, FGTS e Previdência, diz estudo",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pejotizacao-de-renda-alta-pode-custar-ate-r-200-bi-ao-ano-em-impostos-fgts-e-previdencia-diz-estudo.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Pejotização de renda alta pode custar até R$ 200 bi ao ano em impostos, FGTS e Previdência, diz estudo",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeWpMd3VObl9uc0NNUFdjTXRiLVJWYi1sYmJLMzBVaTBTeVJIRm1Ba3RTajE0UFFnaDdQNF90Qjk4VUNnZVVfVjVudUg2MkpVampLX2RZTXNFaklFd3U1U0M3RlhDcG1qMG93bDhwRXBYWkRTejhON2QyeXdVWFo0djNSSVd0SDRWQy11MUxhTG12YmNSbW9PNk5nUUFZQXhBcmJaV3FDaDRZMDVtYko2NEhMdDVnLWV2MV9ZeWpVRmhHVGdON0NyTVRhUGlFeFRhaFBuVmk1TU4wRzNnVW9RWUxWVUZVUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "mercados-de-acoes-dos-eua-iniciam-negoci-dd28c0",
+  "slug": "mercados-de-acoes-dos-eua-iniciam-negociacoes-quase-ininterruptas-dd28c0",
+  "publicado_em": "2026-12-06T18:55:38Z",
+  "atualizado_em": "2026-12-06T18:55:38Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Mercados de ações dos EUA iniciam negociações quase ininterruptas",
+   "linha_fina": "Bolsas norte-americanas passam a operar em sistema de 23 horas diárias a partir deste domingo.",
+   "corpo": [
+    "Os mercados acionários dos Estados Unidos implementam neste domingo (6) uma das maiores alterações operacionais de sua história recente.",
+    "Com o novo modelo, as negociações passam a funcionar por 23 horas diárias, substituindo o formato tradicional de horário comercial restrito.",
+    "A mudança regulatória tem como objetivo principal capitalizar o interesse global de investidores por ativos listados em Nova York."
+   ],
+   "por_que_importa": "A ampliação do horário de funcionamento busca atrair capital estrangeiro e aumentar a liquidez dos ativos globais negociados em Nova York.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "US stock markets begin near-continuous trading operations",
+   "linha_fina": "US exchanges shift to a 23-hour daily trading schedule starting this Sunday.",
+   "corpo": [
+    "United States equity markets are implementing one of the most significant operational shifts in their modern history starting Sunday (6).",
+    "Under the new framework, trading will operate for 23 hours a day, moving away from the traditional limited business-hour schedule.",
+    "The regulatory change aims primarily to capitalize on global investor interest in assets listed in New York."
+   ],
+   "por_que_importa": "Extending trading hours aims to attract foreign capital and increase the liquidity of global assets traded in New York.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "tags": [
+   "wall-street",
+   "acoes",
+   "eua",
+   "bolsa-de-valores",
+   "mercado-financeiro"
+  ],
+  "entidades": [
+   "Nova York",
+   "Estados Unidos",
+   "Wall Street"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Wall Street se prepara para virar a noite com negociações de ações",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/wall-street-se-prepara-para-virar-a-noite-com-negociacoes-de-acoes.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "As maiores bolsas de valores de Wall Street passam a operar praticamente 24 horas por dia",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRG9NenBPTWx1SHlkdHEtS0ZJZjJkUmJwN0VpZXhYSkZ1d3ZjcWhNRW10QzEzUGk5aENwckYtRmVuYTFHeGF3M2FpaVNnaDl0OC1mQXhoYmlpbEpsaVVhdUM5SklXdW83cUZHVW9hVTdfYkpGd1FCUklEdG12Zmk4QzZQdnlHbkpoSUVsWGxHRW5UUVB2My1kc1l4QlN1bzFjeGlQeXlTZGpraDFOWWFORHZkTXN6emhIVzVWbm9aM0hHMFhGRGVlazNJYjZaN2tGVlpkbndRTFo3ajdBMEJYTWV30gHwAUFVX3lxTE02QUVCeGdNSWgwY25oMEtHSU1PRTJRdDZ6NTl0Uld4SllzNV83MkJmeDVZSWY3YmFVR2N4OTE1cEdGZjhUTGNDRFJGWXpCX1JLSkNoUlJRX1hDZWREVDN0bWJrMEFxNWZ6emo1UDYyU2dnRXdoXzdSNjQ2eC15cFhaUi1MczN0a1NoSWFxM1VRZk9TQnVyQ3hOQ0NKM2N6WG1QNFlyZEFDT0xYZk1IbHhFak1fcVZZZDl3OHFQb2VUbk12UEt3bG5mZ0NUOHhETDRvWk4tMXh1WEVfN1VnbTlmenJJVjVRdW90RmxCWUtKTQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Wall Street se prepara para virar a noite com negociações de ações",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjBjc0hxVVRkUUFYbEppSWUxV2ZJaXExUDV0WUpOMVlEemd3Tl8yeFFLSXFjRlZwWEtYTDh3emx5X1B3bS1ET1NuWWxDbThKVUFNVk5SZVJLUmVoNVF2T0REVUxrYzZqTVVtenNBTFdlTWpEejNnXzdxU3A3Yk52OXlrX2xaaDhGOHRIU29JOFNIZE15RktpaUU4a3ZoeXpycDlFWUNkZkNQbDlkc3FkaDlhYVAtLV9DQmc?oc=5",
     "tipo": "checagem"
    }
   ],
