@@ -2,116 +2,116 @@
  "Agência Brasil": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-06T19:11:12Z"
+  "em": "2026-12-06T19:18:09Z"
  },
  "g1 Economia": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:13Z"
+  "em": "2026-12-06T19:18:11Z"
  },
  "g1 Política": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:16Z"
+  "em": "2026-12-06T19:18:13Z"
  },
  "g1 Mundo": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:17Z"
+  "em": "2026-12-06T19:18:14Z"
  },
  "Folha Mercado": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:18Z"
+  "em": "2026-12-06T19:18:15Z"
  },
  "Folha Poder": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:19Z"
+  "em": "2026-12-06T19:18:16Z"
  },
  "Folha Mundo": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:20Z"
+  "em": "2026-12-06T19:18:17Z"
  },
  "BBC News Brasil": {
   "ok": true,
   "itens": 31,
-  "em": "2026-12-06T19:11:20Z"
+  "em": "2026-12-06T19:18:17Z"
  },
  "InfoMoney": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-06T19:11:20Z"
+  "em": "2026-12-06T19:18:18Z"
  },
  "Valor (via Google News)": {
   "ok": true,
   "itens": 6,
-  "em": "2026-12-06T19:11:20Z"
+  "em": "2026-12-06T19:18:18Z"
  },
  "Gov.br/BC/IBGE (via Google News)": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-06T19:11:21Z"
+  "em": "2026-12-06T19:18:19Z"
  },
  "Reuters (via Google News)": {
   "ok": true,
   "itens": 18,
-  "em": "2026-12-06T19:11:21Z"
+  "em": "2026-12-06T19:18:19Z"
  },
  "AP (via Google News)": {
-  "ok": false,
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:2h+site:apnews.com+(economy+OR+politics+OR+world)&hl=en-US&gl=US&ceid=US:en",
-  "em": "2026-12-06T19:11:21Z"
+  "ok": true,
+  "itens": 29,
+  "em": "2026-12-06T19:18:19Z"
  },
  "Federal Reserve": {
   "ok": true,
   "itens": 20,
-  "em": "2026-12-06T19:11:21Z"
+  "em": "2026-12-06T19:18:19Z"
  },
  "Banco Central Europeu": {
   "ok": true,
   "itens": 15,
-  "em": "2026-12-06T19:11:22Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "BBC Business": {
   "ok": true,
   "itens": 54,
-  "em": "2026-12-06T19:11:22Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "BBC World": {
   "ok": true,
   "itens": 34,
-  "em": "2026-12-06T19:11:22Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "The Guardian Business": {
   "ok": true,
   "itens": 20,
-  "em": "2026-12-06T19:11:22Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "The Guardian World": {
   "ok": true,
   "itens": 45,
-  "em": "2026-12-06T19:11:22Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "CNBC Economy": {
   "ok": true,
   "itens": 30,
-  "em": "2026-12-06T19:11:23Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "MarketWatch": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-06T19:11:23Z"
+  "em": "2026-12-06T19:18:20Z"
  },
  "Al Jazeera": {
   "ok": true,
   "itens": 25,
-  "em": "2026-12-06T19:11:23Z"
+  "em": "2026-12-06T19:18:21Z"
  },
  "DW Business": {
   "ok": true,
   "itens": 20,
-  "em": "2026-12-06T19:11:24Z"
+  "em": "2026-12-06T19:18:21Z"
  }
 }
