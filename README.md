@@ -14,7 +14,7 @@ Roda de graça: GitHub Actions (a cada 30 min) + Gemini (cota gratuita) + GitHub
 3. **Chave do Tavily** (busca para a checagem, 1.000 buscas/mês grátis) — em https://app.tavily.com,
    crie o secret `TAVILY_API_KEY`.
 4. **Primeira rodada** — aba *Actions → Atualizar Crivo → Run workflow*.
-   O site fica em `https://gventin1-cmd.github.io/crivo/`.
+   O site fica em `https://portalcrivo.github.io/`.
 
 ### Opcional: comentário do editor pelo Telegram
 Recomendo um **bot novo** (no @BotFather, `/newbot`), porque dois sistemas lendo o mesmo bot disputam as mensagens.
