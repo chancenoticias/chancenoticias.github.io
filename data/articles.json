@@ -145,6 +145,12 @@
     "titulo": "STF forma maioria a favor da Lei da Dosimetria",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUHpiUkhwMzd2bjZYbjlIZmtSVWhidVM0ZE5scE1IOFRRM2RaVHc5ZzB6YWRiSk8wQVg3VnRkSUM1UmluU3lNcm1DLXU2Y2pUUHc0QThFMHdacUtCZy1xMFlUVTRVWERWSlhwVDFjS08wbTJnWXdRcWs3R3ktZGFDM0xWb0ladkFybjRPN3J0WU96UzdIb1l6WVNVY3lkMkx1UDdB?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "STF forma maioria a favor da Lei da Dosimetria",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-forma-maioria-favor-da-lei-da-dosimetria",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -781,6 +787,193 @@
     "nome": "Business Standard",
     "titulo": "Standard Chartered begins restoring digital banking after widespread outage",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVDZrMjBhOW42Z21MSXZ4dHB0TVB0TjAxc0h6UWFLYURJRTFlWm8tU1VHLVh2LUZUVmh2bHJyZ0lqc1lGWE5ZLV8yOXNIekdjaFVsOEdSM2luSGRmRkluVUg3MnRXT19xVkl3Q2dYNDBqdGhIOExfTWFGSGNSbVRjQ0NhUEdkMkhhNzhKc3VkcGJ1RW92SUtHZjZMWW1oRG45RzlZOUZBTVZBakg0amNuU294M2hpQ0ZmRjRUTmFheWhZdjIwd3BOMklpZGRUUklMdzZqY2lOLUzSAd4BQVVfeXFMT29MMVdtRDMyRm9GQzIyQnM0RDJVSWtLYm0ydjVSSklHajZJdDJNbHg0ZTNPM01kb3hvZk9ONXBXbmVkWHlDRndYckhlcDhXWFptMWRQNWNaYTByNEprOUlUd2FfQUV1TjI1U1M2TFNPTVZwbThyMjduYjFtSHdGcDBkV0QzMExzZndPOE5UU0RBcmZPOE1ETTRReXhDcUp5VmVzcUZVMzVTbjZfanc3bUpwWTRDbnZMZmJQcmlpSnhFRjQ1bkMzV0lPeTVmZTBaa1BiM3Y2dDRwdm5La0p3?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-critica-declaracoes-de-macron-e-apo-22cfff",
+  "slug": "lula-critica-declaracoes-de-macron-e-aponta-alinhamentos-no-mercosul-22cfff",
+  "publicado_em": "2026-12-06T18:35:04Z",
+  "atualizado_em": "2026-12-06T18:35:04Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula critica declarações de Macron e aponta alinhamentos no Mercosul",
+   "linha_fina": "Em transmissão ao vivo, o presidente brasileiro rejeitou comentários sobre a carne nacional e abordou relações diplomáticas.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva afirmou durante transmissão ao vivo neste domingo (6) que considera 'asneira' a manifestação do presidente da França, Emmanuel Macron, a respeito da carne brasileira. O mandatário participou da live de óculos escuros e chapéu, após passar por um procedimento cirúrgico nas pálpebras na véspera.",
+    "Durante a conversa em São Paulo ao lado do deputado André Janones, o chefe do Executivo também comentou sobre posturas de lideranças na América Latina e relações internacionais, direcionando críticas a alinhamentos diplomáticos na região e a líderes como Javier Milei e Donald Trump."
+   ],
+   "por_que_importa": "Declarações envolvendo parceiros comerciais e acordos multilaterais podem influenciar negativamente negociações comerciais e o ambiente de investimentos estrangeiros.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Lula criticizes Macron's statements and addresses regional alignments",
+   "linha_fina": "During a live broadcast, the Brazilian president dismissed comments about national beef and discussed diplomatic relations.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva stated during a live broadcast on Sunday (6) that he considers French President Emmanuel Macron's remarks regarding Brazilian beef to be nonsense. The leader appeared wearing sunglasses and a hat, following eyelid surgery the previous day.",
+    "During the conversation in São Paulo alongside Representative André Janones, the chief executive also commented on leadership postures in Latin America and international relations, directing criticisms at diplomatic alignments in the region and leaders such as Javier Milei and Donald Trump."
+   ],
+   "por_que_importa": "Statements involving trading partners and multilateral agreements can negatively influence trade negotiations and the foreign investment environment.",
+   "o_que_nao_se_confirmou": []
+  },
+  "tags": [
+   "mercosul",
+   "comercio-exterior",
+   "diplomacia",
+   "economia"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Emmanuel Macron",
+   "André Janones",
+   "Javier Milei",
+   "Donald Trump"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVhKUUVlLU15QmRqM0hIemJjNXJvQ21FWUtEd1ZQYUNJR3RzdFlqeF9lTXVzbXVoanYxeHpTUnlpQ1hkNWc2RExnaE8wWVhleWVTSzJnSkxjQnc0RmpUTElZZVhFckJDbXZGNWxROHNHOTVQM1Z3bTlfT24xNEt1X0JiOHlhNlFMa1JlRFQxc9IBngFBVV95cUxPaERaM0tMQURJUDdzekdWVFd3WXl2UFR1UzVpN0VPaEJGSWdOWGw5WVdSdmF5VVhWOUZCWlpocFRta3YyOXduUktqb0NvOGZ4X3pSRmpwc2FqOTh2a3lBVG9jTDNQOWdFSHdEblNaTnRNb0hfSU9SU2YzdDE2eC1CYkpHQUxISXNmeGpuWG81cEplSHNXazFOXzBvMFBlQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-projeta-recuperar-economia-e-diz-bu-f5d821",
+  "slug": "lula-projeta-recuperar-economia-e-diz-buscar-seu-melhor-mandato-f5d821",
+  "publicado_em": "2026-12-06T18:35:16Z",
+  "atualizado_em": "2026-12-06T18:35:16Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula projeta recuperar economia e diz buscar seu melhor mandato",
+   "linha_fina": "Declaração ocorreu durante transmissão ao vivo realizada neste domingo.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva afirmou que sua gestão atual tem como meta central a retomada do crescimento econômico do país, declarando a intenção de transformar este no seu período mais produtivo no cargo.",
+    "A manifestação foi feita pelo mandatário em uma transmissão ao vivo realizada no domingo (6), em conversa com o deputado André Janones. Na ocasião, o chefe do Executivo também comentou sobre composições de sua equipe de governo."
+   ],
+   "por_que_importa": "Sinais sobre diretrizes e prioridades da política econômica influenciam as expectativas de agentes financeiros e investidores quanto ao rumo fiscal e produtivo do país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Lula aims for economic recovery and calls term his best mandate",
+   "linha_fina": "Statement was made during a live broadcast held this Sunday.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva stated that his current administration's central goal is the resumption of the country's economic growth, declaring his intention to make this his most productive period in office.",
+    "The remarks were made by the president during a live broadcast on Sunday (6), in a conversation with Representative André Janones. On the occasion, the chief executive also commented on appointments to his government team."
+   ],
+   "por_que_importa": "Signals regarding economic policy guidelines and priorities influence financial agents' and investors' expectations regarding the country's fiscal and productive direction.",
+   "o_que_nao_se_confirmou": []
+  },
+  "tags": [
+   "economia",
+   "governo",
+   "brasil",
+   "mercados"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "André Janones",
+   "Agência Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelVOeVBGb2E4cXk2cVEybE9jUmRFUG9ieklsMk40eTJYbl81cURDS04wYnRuSEIwVUxZaFhzRllPR1l1UjhfX1lKQmM5bzNRZTVKTDFoR1pydXllX2pia1FNalF1NXlBNXU4Tm5tM1NCdEZDQTA0VV9Heko2X2dMV1VTNUdhaEtqWVI0dVB5cDRhWnBQS0twSl9xc0xwSW5wQV9kaDcyV0lsX3N1YjBYNEF1U3RudlI0U05F?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-do-rs-direciona-mais-de-r-665-mi-f0065b",
+  "slug": "governo-do-rs-direciona-mais-de-r-665-milhoes-para-rodovias-do-litoral-f0065b",
+  "publicado_em": "2026-12-06T18:35:28Z",
+  "atualizado_em": "2026-12-06T18:35:28Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo do RS direciona mais de R$ 665 milhões para rodovias do litoral",
+   "linha_fina": "Aporte financeiro estadual foca em estradas de acesso à região litorânea.",
+   "corpo": [
+    "O governo do Rio Grande do Sul anunciou um investimento superior a R$ 665 milhões voltado para rodovias que conduzem ao litoral gaúcho.",
+    "O montante contempla intervenções de infraestrutura viária e serviços de manutenção e sinalização nos acessos ao Litoral Norte, com foco na Operação Verão Total 2026/2027."
+   ],
+   "por_que_importa": "Obras em infraestrutura viária impactam diretamente a logística regional, o setor de serviços e o turismo durante o período de maior fluxo de visitantes.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "RS government allocates over BRL 665 million to coastal highways",
+   "linha_fina": "State financial contribution targets access roads to the coastal region.",
+   "corpo": [
+    "The government of Rio Grande of Sul announced an investment exceeding BRL 665 million directed at highways leading to the state's coast.",
+    "The funding includes road infrastructure interventions as well as maintenance and signaling services on access routes to the North Coast, aiming at the Total Summer Operation 2026/2027."
+   ],
+   "por_que_importa": "Road infrastructure works directly impact regional logistics, the service sector, and tourism during periods of peak visitor traffic.",
+   "o_que_nao_se_confirmou": []
+  },
+  "tags": [
+   "infraestrutura",
+   "transporte",
+   "economia",
+   "turismo",
+   "rs"
+  ],
+  "entidades": [
+   "Governo do Rio Grande do Sul"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Portal do Estado do Rio Grande do Sul",
+    "titulo": "Governo do Estado investe mais de R$ 665 milhões em estradas que levam ao litoral",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOElxR2tzTzlaTy1oUnkyRTFEMUxZU1JOMlBpT1A0bmROV0dsUzZIS3YyX0swQzRNZk40VFh3clM2dFJjd0ExU0JqQ3pNSjlQeEVLSHNFYVo3ODhaVEY0TTE5MmpYMUdVYWlLbnBNTGZkWFdkSjMwUjJBOGZOSmtWNTBkZHRJNGJDVGRFWHR3Mm1PM05rUUpMUHVWeU5RSXB4WEZCblZJdVk?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Portal do Estado do Rio Grande do Sul",
+    "titulo": "Governo do Estado reforça manutenção e sinalização em acessos ao Litoral Norte para a Operação Verão Total 2026/2027",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEdiZXA1ODg4c2tXRGhObG4tOVN1MTlvdnpTVVdwVWRCYTNYV2JIc1UyRGtvM1FzU1hzZ0NQR3ZpazFXWC1UbFZINTE2QXVwbG5NRWNhWGUyU3g4QnZMemVvUDNFMEdVR0pqbXNaR253aFVVMXhpUUd3ZE1vZHRieEJmQW80SHJzTGZLZjlIVElDMmJvXzVRRW50LWRFVEtDaHRRNUp1dUNCcHhGbk1KWHkxQjY5M1VxYVFOWEZJSmtudktTV2oxeTlsZVR3TDI1QnhsQlBZMGU?oc=5",
     "tipo": "checagem"
    }
   ],
