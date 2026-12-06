@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-06",
-  "chamadas": 114,
+  "chamadas": 117,
   "com_busca": 1
  },
  "editorial": {},
@@ -1057,7 +1057,44 @@
   "7edf43e306bd2d01": "2026-12-06T20:30:22Z",
   "98cdad1f46bb114d": "2026-12-06T20:30:22Z",
   "7568723311194295": "2026-12-06T20:30:22Z",
-  "5cfd1510494004aa": "2026-12-06T20:30:23Z"
+  "5cfd1510494004aa": "2026-12-06T20:30:23Z",
+  "f85866e9f29418aa": "2026-12-06T20:34:04Z",
+  "691c8ae952589b77": "2026-12-06T20:34:04Z",
+  "0d6a4b7e41d8f0fa": "2026-12-06T20:34:04Z",
+  "e8443dda8daba44b": "2026-12-06T20:34:04Z",
+  "3afa80d083eca1a4": "2026-12-06T20:34:04Z",
+  "44aafa5515c76669": "2026-12-06T20:34:04Z",
+  "5975d132e42b9b32": "2026-12-06T20:34:04Z",
+  "a240b675f577f1a8": "2026-12-06T20:34:04Z",
+  "d234bd5268e3846f": "2026-12-06T20:34:04Z",
+  "46679b899bf86f11": "2026-12-06T20:34:04Z",
+  "e53f863cb8ace4a9": "2026-12-06T20:34:04Z",
+  "d2b9e5715c0a0d1e": "2026-12-06T20:34:04Z",
+  "c03fc5abb534522e": "2026-12-06T20:34:04Z",
+  "8aac0911488d0647": "2026-12-06T20:34:04Z",
+  "d24d2b6fd66fb36d": "2026-12-06T20:34:04Z",
+  "f3b00b413f1a50eb": "2026-12-06T20:34:04Z",
+  "9921b0cd349f6d34": "2026-12-06T20:34:04Z",
+  "389deea0115068fa": "2026-12-06T20:34:04Z",
+  "8fceb776ff242943": "2026-12-06T20:34:04Z",
+  "c9a4477830f18c54": "2026-12-06T20:34:04Z",
+  "b45b8ad55909ec4c": "2026-12-06T20:34:04Z",
+  "2bfd819fc01b2fbe": "2026-12-06T20:34:04Z",
+  "525e2773350745fa": "2026-12-06T20:34:04Z",
+  "9e5bf07fdf9a1c3c": "2026-12-06T20:34:04Z",
+  "3104c3d445082215": "2026-12-06T20:34:04Z",
+  "dfabb95405ecd0ca": "2026-12-06T20:34:04Z",
+  "515b71febee61351": "2026-12-06T20:34:04Z",
+  "383697ae9b862818": "2026-12-06T20:34:04Z",
+  "e27c5c35c46ec855": "2026-12-06T20:34:04Z",
+  "edf1e825b1699294": "2026-12-06T20:34:04Z",
+  "cefc941509da9ec0": "2026-12-06T20:34:04Z",
+  "6b2199931d7f9ef7": "2026-12-06T20:34:04Z",
+  "026f5ce129bedb83": "2026-12-06T20:34:04Z",
+  "37c88b855a0cb5d0": "2026-12-06T20:34:05Z",
+  "dca44c74a119546d": "2026-12-06T20:34:05Z",
+  "0193811eee37e709": "2026-12-06T20:34:05Z",
+  "1b7beba5670f9add": "2026-12-06T20:34:05Z"
  },
  "pool": [
   {
@@ -1097,30 +1134,6 @@
    "region": "mundo"
   },
   {
-   "id": "fe90309efa10178f",
-   "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss",
-   "summary": "Fighting has erupted in Somalia’s Baidoa, leaving at least eight people wounded as rival forces clash for its control.",
-   "date": "2026-12-06T14:35:05Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "07326f914e390ec3",
-   "title": "Which teams have qualified for the FIFA Women’s World Cup 2027?",
-   "link": "https://www.aljazeera.com/sports/2026/12/6/which-teams-have-qualified-for-the-fifa-womens-world-cup-2027?traffic_source=rss",
-   "summary": "Full list of the 29 qualified teams, shock eliminations and final phase of playoffs for the 2027 World Cup in Brazil.",
-   "date": "2026-12-06T14:22:41Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "3ebc3bdcde6a03a8",
    "title": "UK protesters demand more AI oversight",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
@@ -1145,35 +1158,11 @@
    "region": "mundo"
   },
   {
-   "id": "56a5fcfd0f763522",
-   "title": "Le Pen to meet Meloni: Can Europe’s far right unite?",
-   "link": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
-   "summary": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
-   "date": "2026-12-06T13:56:54Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "2c81f48313f6d717",
    "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
    "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
    "summary": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
    "date": "2026-12-06T13:40:49Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8d9a2440f60466d0",
-   "title": "Tottenham Hotspur vs Arsenal LIVE – Premier League",
-   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
-   "summary": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game.",
-   "date": "2026-12-06T13:30:00Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -1215,30 +1204,6 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "e17cdfd0ca867dd3",
-   "title": "Australia remembers Bondi shooting victims, almost one year on",
-   "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-   "summary": "Nearly a year after attackers killed 15 people, Australia&#039;s spy agency warns of risk of &#039;copycat&#039; attacks.",
-   "date": "2026-12-06T13:02:54Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9058862e33aa1af8",
-   "title": "Governo Tarcísio repassou R$ 3,86 bilhões a municípios durante o mandato",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-tarcisio-repassou-r-386-bilhoes-a-municipios-durante-o-mandato.shtml",
-   "summary": "O governo de São Paulo repassou R$ 3,86 bilhões aos municípios do estado no atual mandato de Tarcísio de Freitas (Republicanos), uma média anual de R$ 965 milhões. As transferências são coordenadas pela Secretaria de Governo e Relações Institucionais. Leia mais (12/06/2026 - 15h00)",
-   "date": "2026-12-06T18:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "1a2e61ec1207c8d8",
@@ -2537,7 +2502,7 @@
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-06T20:30:33Z",
+ "ultimo_ciclo": "2026-12-06T20:34:24Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
