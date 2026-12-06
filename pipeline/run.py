@@ -36,7 +36,7 @@ def carregar_fotos():
 
 # Agenda em UTC (Brasília = UTC-3), espelho do cron em .github/workflows/atualizar.yml:
 # 6h-9h de hora em hora, 9h-18h a cada 30 min, 18h-22h de hora em hora, madrugada só às 3h.
-AGENDA_UTC = sorted({(h, 5) for h in [0, 1, 6] + list(range(9, 24))} | {(h, 35) for h in range(12, 21)})
+AGENDA_UTC = sorted({(h, 17) for h in [0, 1, 6] + list(range(9, 24))} | {(h, 47) for h in range(12, 21)})
 
 
 def ciclos_restantes_hoje(agora):
