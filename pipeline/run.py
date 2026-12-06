@@ -102,6 +102,8 @@ def ciclo():
                 retirar(g)
             elif d.get("decisao") == "descartar":
                 retirar(g)
+            elif not d.get("canal_impacto") and d.get("tema") != "geopolitica":
+                retirar(g)  # sem canal de impacto econômico claro: fora da linha editorial
             elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
         candidatos.sort(key=lambda x: -x[0])

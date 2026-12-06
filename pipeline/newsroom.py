@@ -52,7 +52,9 @@ Grupos:
 Para CADA grupo devolva um objeto com:
 - cid
 - decisao: "publicar" (relevante e pronto para checagem), "aguardar" (relevante, mas cedo demais ou com uma fonte só pouco confiável; reavaliar no próximo ciclo) ou "descartar"
-- relevancia: 0 a 10 (impacto em economia, mercados ou política com efeito econômico; 10 = move mercados globais)
+- relevancia: 0 a 10, pela régua abaixo (use a escala inteira; a maioria dos grupos NÃO merece 7 ou mais)
+- canal_impacto: por onde o fato afeta a economia ou os mercados: "juros", "cambio", "fiscal", "inflacao", "commodities",
+  "acoes_empresa", "cadeia_global", "regulacao", "institucional" (decisão de Poderes com efeito econômico/jurídico relevante) ou null se não houver canal claro
 - tema: um de {list(TEMAS)} (empresas, energia, commodities e tecnologia com efeito econômico entram em "economia")
 - regiao: "brasil" ou "mundo"
 - tipo: "fato_simples" (anúncio oficial, dado divulgado, decisão formal), "afirmacao_polemica" (declaração, acusação, número contestado, tema com histórico complexo) ou "boato_circulando" (alegação viral sem base clara)
@@ -65,6 +67,19 @@ Para CADA grupo devolva um objeto com:
 
 Valorize notícias de mercado: fechamento e movimentos relevantes do Ibovespa, dólar, juros futuros, Wall Street, petróleo,
 resultados e fatos relevantes de empresas grandes, decisões de bancos centrais. Para essas, use tema "mercados".
+
+Régua de relevância (âncoras):
+- 9-10: decisão de juros (Copom, Fed, BCE, BoJ), dado macro que move Ibovespa ou dólar, crise ou choque global, medida fiscal de grande porte no Brasil.
+- 7-8: decisão de governo, Congresso ou STF com efeito fiscal ou econômico concreto; resultado ou fato relevante de empresa grande;
+  conflito ou sanção com efeito em petróleo, rotas comerciais ou cadeias globais; movimento forte de mercado com causa identificada.
+- 5-6: fato político relevante sem efeito econômico claro e imediato; declarações de autoridades de primeiro escalão sem medida concreta.
+- 0-4: fato interno de outro país sem efeito fora dele; iniciativa estadual, municipal ou regional sem efeito nacional;
+  reação ou crítica de entidade, ONG ou grupo de interesse; relatório setorial de nicho; pane, curiosidade ou disputa pontual.
+Tetos obrigatórios:
+- Fato interno de outro país (mercado imobiliário local, eleição em país pequeno, política doméstica) sem efeito em juros, câmbio,
+  commodities ou mercados globais: no máximo 4. Eleições e governos de EUA, China e grandes economias da Europa podem passar disso.
+- Sem canal_impacto (null): no máximo 5, exceto geopolítica de grande porte (guerra, ataque, ruptura diplomática entre potências).
+Prioridade ao Brasil: na dúvida entre notas, dê a maior ao fato brasileiro ou ao que afeta ativos brasileiros (Ibovespa, dólar/real, DI, Petrobras, Vale, bancos).
 Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
 Devolva {{"grupos": [ ... ]}}."""
     resp, _ = ai.ask(prompt, system=SISTEMA)
