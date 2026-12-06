@@ -1,0 +1,34 @@
+# Fontes monitoradas.
+# tier A = órgão oficial ou agência de notícias (vale como confirmação sozinha para fatos simples)
+# tier B = veículo grande com redação própria
+# tier C = veículo menor/especializado (nunca confirma sozinho)
+# Feeds que falharem aparecem em data/feeds_status.json; basta corrigir ou remover a linha.
+# Linhas "news.google.com" servem para captar agências sem RSS próprio (Reuters, AP, Valor).
+
+sources:
+  # ---------- Brasil ----------
+  - {name: "Agência Brasil", url: "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", tier: A, lang: pt, region: brasil}
+  - {name: "g1 Economia", url: "https://g1.globo.com/rss/g1/economia/", tier: B, lang: pt, region: brasil}
+  - {name: "g1 Política", url: "https://g1.globo.com/rss/g1/politica/", tier: B, lang: pt, region: brasil}
+  - {name: "g1 Mundo", url: "https://g1.globo.com/rss/g1/mundo/", tier: B, lang: pt, region: mundo}
+  - {name: "Folha Mercado", url: "https://feeds.folha.uol.com.br/mercado/rss091.xml", tier: B, lang: pt, region: brasil}
+  - {name: "Folha Poder", url: "https://feeds.folha.uol.com.br/poder/rss091.xml", tier: B, lang: pt, region: brasil}
+  - {name: "Folha Mundo", url: "https://feeds.folha.uol.com.br/mundo/rss091.xml", tier: B, lang: pt, region: mundo}
+  - {name: "BBC News Brasil", url: "https://feeds.bbci.co.uk/portuguese/rss.xml", tier: B, lang: pt, region: mundo}
+  - {name: "InfoMoney", url: "https://www.infomoney.com.br/feed/", tier: C, lang: pt, region: brasil}
+  - {name: "Valor (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+site:valor.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: B, lang: pt, region: brasil}
+  - {name: "Gov.br/BC/IBGE (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+(site:bcb.gov.br+OR+site:ibge.gov.br+OR+site:gov.br)&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: A, lang: pt, region: brasil}
+
+  # ---------- Mundo ----------
+  - {name: "Reuters (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+site:reuters.com+(markets+OR+economy+OR+politics)&hl=en-US&gl=US&ceid=US:en", tier: A, lang: en, region: mundo}
+  - {name: "AP (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+site:apnews.com+(economy+OR+politics+OR+world)&hl=en-US&gl=US&ceid=US:en", tier: A, lang: en, region: mundo}
+  - {name: "Federal Reserve", url: "https://www.federalreserve.gov/feeds/press_all.xml", tier: A, lang: en, region: mundo}
+  - {name: "Banco Central Europeu", url: "https://www.ecb.europa.eu/rss/press.html", tier: A, lang: en, region: mundo}
+  - {name: "BBC Business", url: "https://feeds.bbci.co.uk/news/business/rss.xml", tier: B, lang: en, region: mundo}
+  - {name: "BBC World", url: "https://feeds.bbci.co.uk/news/world/rss.xml", tier: B, lang: en, region: mundo}
+  - {name: "The Guardian Business", url: "https://www.theguardian.com/business/rss", tier: B, lang: en, region: mundo}
+  - {name: "The Guardian World", url: "https://www.theguardian.com/world/rss", tier: B, lang: en, region: mundo}
+  - {name: "CNBC Economy", url: "https://www.cnbc.com/id/20910258/device/rss/rss.html", tier: B, lang: en, region: mundo}
+  - {name: "MarketWatch", url: "https://feeds.content.dowjones.io/public/rss/mw_topstories", tier: B, lang: en, region: mundo}
+  - {name: "Al Jazeera", url: "https://www.aljazeera.com/xml/rss/all.xml", tier: B, lang: en, region: mundo}
+  - {name: "DW Business", url: "https://rss.dw.com/rdf/rss-en-bus", tier: B, lang: en, region: mundo}

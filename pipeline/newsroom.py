@@ -1,0 +1,195 @@
+"""Triagem, checagem em até 3 níveis e redação das matérias (PT/EN)."""
+import json
+
+from .ai import AIUnavailable, resolve_redirect
+from .util import iso, log, now_utc, slugify
+
+TEMAS = {
+    "politica": ("Política", "Politics"),
+    "economia": ("Economia", "Economy"),
+    "mercados": ("Mercados", "Markets"),
+    "energia": ("Energia e commodities", "Energy & commodities"),
+    "geopolitica": ("Geopolítica", "Geopolitics"),
+    "empresas": ("Empresas", "Companies"),
+    "tecnologia": ("Tecnologia", "Technology"),
+}
+
+SISTEMA = """Você é o editor-chefe de um agregador de notícias com checagem, chamado Crivo.
+Princípios inegociáveis:
+- Não somos reportagem própria: resumimos, cruzamos e creditamos as fontes.
+- Isenção política total: sem adjetivos de valor, sem atribuir intenções, mesma régua para governo e oposição, para qualquer país ou partido.
+- Nunca invente fatos, números, datas, citações ou fontes. Na dúvida, declare que não foi confirmado.
+- Nunca copie frases das fontes; escreva com palavras próprias. Citação literal só se indispensável, com menos de 15 palavras, entre aspas e atribuída.
+- Foco: política, economia e finanças do Brasil e do mundo, quando tiverem efeito direto ou indireto na economia.
+Responda sempre apenas com JSON válido, sem texto fora dele."""
+
+
+# ---------------------------------------------------------------- triagem
+def triage(ai, clusters, recentes, max_clusters=40):
+    lote = []
+    for c in clusters[:max_clusters]:
+        lote.append({
+            "cid": c["cid"],
+            "fontes": c["publishers"],
+            "tem_fonte_oficial_ou_agencia": c["tem_tier_a"],
+            "manchetes": [i["title"] for i in c["itens"][:5]],
+            "resumo": c["itens"][0]["summary"][:300],
+        })
+    prompt = f"""Faça a triagem destes grupos de notícias recém-publicadas (cada grupo já reúne matérias parecidas).
+
+Já publicadas nas últimas 48h (para evitar repetição):
+{json.dumps(recentes, ensure_ascii=False)}
+
+Grupos:
+{json.dumps(lote, ensure_ascii=False)}
+
+Para CADA grupo devolva um objeto com:
+- cid
+- decisao: "publicar" (relevante e pronto para checagem), "aguardar" (relevante, mas cedo demais ou com uma fonte só pouco confiável; reavaliar no próximo ciclo) ou "descartar"
+- relevancia: 0 a 10 (impacto em economia, mercados ou política com efeito econômico; 10 = move mercados globais)
+- tema: um de {list(TEMAS)}
+- regiao: "brasil" ou "mundo"
+- tipo: "fato_simples" (anúncio oficial, dado divulgado, decisão formal), "afirmacao_polemica" (declaração, acusação, número contestado, tema com histórico complexo) ou "boato_circulando" (alegação viral sem base clara)
+- mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato (inclusive em outra língua) ou null
+- ja_coberto_por: id de matéria já publicada sobre o mesmo fato, ou null
+- sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
+- motivo: até 15 palavras
+
+Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
+Devolva {{"grupos": [ ... ]}}."""
+    resp, _ = ai.ask(prompt, system=SISTEMA)
+    out = {g["cid"]: g for g in resp.get("grupos", []) if isinstance(g, dict) and "cid" in g}
+    return out
+
+
+# ---------------------------------------------------------------- checagem
+NIVEIS = {
+    1: "Nível 1 — confirme o fato central em fontes independentes e confiáveis, de preferência na fonte primária (órgão oficial, documento, comunicado, dado publicado).",
+    2: "Nível 2 — aprofunde: localize o documento, lei, decreto, comunicado, ata, dado ou declaração ORIGINAL e confira se o que está sendo noticiado corresponde ao que o original diz.",
+    3: "Nível 3 — investigue o contexto e o histórico: origem antiga da informação, versões anteriores, distorções conhecidas, dados históricos que confirmem ou desmintam.",
+}
+
+
+def verificar(ai, cluster, decisao, max_nivel):
+    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300], "link": i["link"]}
+             for i in cluster["itens"][:6]]
+    historico, fontes_busca = [], []
+    resultado = None
+    for nivel in range(1, max_nivel + 1):
+        prompt = f"""{NIVEIS[nivel]}
+Use a busca do Google. Data de hoje (UTC): {iso(now_utc())}.
+
+Notícia a checar (como apareceu nos veículos):
+{json.dumps(itens, ensure_ascii=False)}
+
+Achados dos níveis anteriores:
+{json.dumps(historico, ensure_ascii=False)}
+
+Devolva JSON:
+{{"veredito": "confirmado" | "parcialmente_confirmado" | "nao_confirmado" | "falso" | "precisa_aprofundar",
+  "fato_central": "uma frase neutra",
+  "fatos_confirmados": ["..."],
+  "pontos_nao_confirmados": ["..."],
+  "distorcoes_encontradas": ["..."],
+  "evidencias": [{{"descricao": "...", "fonte": "nome do órgão ou veículo", "url": "se tiver"}}],
+  "proxima_pergunta": "o que o próximo nível precisa investigar, ou null"}}
+Use "precisa_aprofundar" apenas se a resposta depender de documento original ou contexto histórico que ainda não foi localizado."""
+        try:
+            resp, fontes = ai.ask(prompt, system=SISTEMA, search=True)
+        except AIUnavailable:
+            raise
+        fontes_busca.extend(fontes)
+        resp["nivel"] = nivel
+        historico.append(resp)
+        resultado = resp
+        v = resp.get("veredito")
+        log(f"  checagem nível {nivel}: {v}")
+        if v != "precisa_aprofundar":
+            break
+    if resultado and resultado.get("veredito") == "precisa_aprofundar":
+        resultado["veredito"] = "nao_confirmado"
+    return resultado, historico, fontes_busca
+
+
+# ---------------------------------------------------------------- redação
+def redigir(ai, cluster, decisao, checagem, fotos):
+    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:400]} for i in cluster["itens"][:6]]
+    formato = "padrao"
+    if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
+        formato = "checagem"
+    fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if decisao.get("tema") in f.get("temas", [])]
+    prompt = f"""Redija a matéria do Crivo em português e em inglês, com base SOMENTE no material abaixo.
+
+Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
+
+Material das fontes:
+{json.dumps(itens, ensure_ascii=False)}
+
+Resultado da checagem:
+{json.dumps(checagem, ensure_ascii=False)}
+
+Fotos ilustrativas genéricas disponíveis (escolha uma SOMENTE se combinar claramente com o assunto; se houver qualquer dúvida, use null):
+{json.dumps(fotos_ok, ensure_ascii=False)}
+
+Devolva JSON:
+{{"titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo",
+  "linha_fina_pt": "1 frase",
+  "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
+  "por_que_importa_pt": "1 a 2 frases sobre o efeito em economia/mercados",
+  "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
+  "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
+  "o_que_nao_se_confirmou_en": ["..."],
+  "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
+  "entidades": ["pessoas, países, empresas e órgãos citados"],
+  "foto_id": "id da foto ou null"}}"""
+    resp, _ = ai.ask(prompt, system=SISTEMA)
+    resp["formato"] = formato
+    return resp
+
+
+def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
+    agora = iso(now_utc())
+    fontes = []
+    vistos = set()
+    for i in cluster["itens"]:
+        if i["link"] in vistos:
+            continue
+        vistos.add(i["link"])
+        fontes.append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
+    for ev in checagem.get("evidencias", []) or []:
+        url = (ev.get("url") or "").strip()
+        if url.startswith("http") and url not in vistos:
+            vistos.add(url)
+            fontes.append({"nome": ev.get("fonte", ""), "titulo": ev.get("descricao", ""), "url": url, "tipo": "checagem"})
+    for fb in fontes_busca[:6]:
+        url = resolve_redirect(fb["url"])
+        if url not in vistos:
+            vistos.add(url)
+            fontes.append({"nome": fb.get("titulo", ""), "titulo": fb.get("titulo", ""), "url": url, "tipo": "checagem"})
+
+    foto = None
+    fid = texto.get("foto_id")
+    for f in fotos:
+        if f["id"] == fid and decisao.get("tema") in f.get("temas", []):
+            foto = f
+    slug_base = slugify(texto.get("titulo_pt", "materia"))
+    return {
+        "id": slug_base[:40] + "-" + cluster["itens"][0]["id"][:6],
+        "slug": slug_base + "-" + cluster["itens"][0]["id"][:6],
+        "publicado_em": agora,
+        "atualizado_em": agora,
+        "tema": decisao.get("tema", "economia"),
+        "regiao": decisao.get("regiao", "mundo"),
+        "relevancia": decisao.get("relevancia", 6),
+        "tipo": decisao.get("tipo", "fato_simples"),
+        "formato": texto.get("formato", "padrao"),
+        "veredito": checagem.get("veredito"),
+        "nivel_checagem": checagem.get("nivel", 1),
+        "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
+        "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
+        "tags": [slugify(t, 30) for t in (texto.get("tags") or [])][:6],
+        "entidades": (texto.get("entidades") or [])[:10],
+        "foto": foto,
+        "fontes": fontes[:14],
+        "comentario": None,
+    }

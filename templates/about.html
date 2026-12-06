@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ t.method }} — {{ t.site }}{% endblock %}
+{% block other_lang %}{{ root }}{{ 'en/about.html' if lang == 'pt' else 'sobre.html' }}{% endblock %}
+{% block main %}
+<article class="story about">
+{% if lang == 'pt' %}
+  <h1>Como o Crivo funciona</h1>
+  <p class="dek big">Somos um agregador com checagem: não fazemos reportagem própria. Reunimos o que os veículos publicam, conferimos e explicamos, sempre com as fontes.</p>
+  <h3>1. Coleta</h3>
+  <p>A cada 30 minutos, lemos agências de notícias, órgãos oficiais e grandes veículos do Brasil e do exterior, com foco em política, economia e finanças.</p>
+  <h3>2. Triagem</h3>
+  <p>Só entra o que tem efeito direto ou indireto na economia. Notícias repetidas são reunidas em uma só matéria, com todas as fontes.</p>
+  <h3>3. Checagem em até três níveis</h3>
+  <ul>
+    <li><strong>Nível 1:</strong> confirmação do fato em fontes independentes, de preferência a fonte primária.</li>
+    <li><strong>Nível 2:</strong> busca do documento, dado ou declaração original, para ver se a notícia corresponde ao que ele diz.</li>
+    <li><strong>Nível 3:</strong> investigação do contexto e do histórico, para casos antigos ou complexos.</li>
+  </ul>
+  <p>O que não se confirma depois do terceiro nível não é publicado. A exceção são boatos que já circulam muito: nesse caso publicamos uma checagem mostrando o que se sabe e o que não se confirmou.</p>
+  <h3>4. Redação e isenção</h3>
+  <p>Os textos são resumos próprios, sem copiar as fontes, e seguem uma régua única para qualquer governo, partido ou país.</p>
+  <h3>5. Comentário do editor</h3>
+  <p>Algumas matérias trazem um comentário do editor, sempre separado da notícia e identificado. Ele é revisado para manter sobriedade e isenção.</p>
+  <h3>6. Imagens</h3>
+  <p>Não usamos fotos de pessoas nem de eventos específicos, para evitar imagem errada ou de outra situação. As capas são ilustrações por tema; fotos, quando aparecem, são genéricas e marcadas como ilustrativas.</p>
+  <h3>Transparência</h3>
+  <p>O processo é automatizado com inteligência artificial e supervisionado pelo editor. Encontrou um erro? As fontes de cada matéria estão listadas para conferência.</p>
+{% else %}
+  <h1>How Crivo works</h1>
+  <p class="dek big">We are a fact-checked news aggregator, not an original newsroom. We gather, verify and explain what other outlets publish — always crediting the sources.</p>
+  <h3>1. Collection</h3><p>Every 30 minutes we read news agencies, official bodies and major outlets in Brazil and abroad, focused on politics, economics and finance.</p>
+  <h3>2. Triage</h3><p>Only stories with a direct or indirect economic impact make it. Duplicates are merged into one story listing every source.</p>
+  <h3>3. Up to three levels of verification</h3>
+  <ul><li><strong>Level 1:</strong> the core fact is confirmed by independent sources, preferably the primary one.</li>
+  <li><strong>Level 2:</strong> we look for the original document, data or statement and check whether the report matches it.</li>
+  <li><strong>Level 3:</strong> context and history, for old or complex cases.</li></ul>
+  <p>Anything still unconfirmed after level 3 is not published, except widely circulating rumors, which get a fact-check showing what is known and what could not be confirmed.</p>
+  <h3>4. Writing and impartiality</h3><p>Texts are original summaries and apply the same standard to every government, party or country.</p>
+  <h3>5. Editor's comment</h3><p>Some stories include a clearly labeled editor's comment, kept separate from the news and reviewed for restraint and impartiality.</p>
+  <h3>6. Images</h3><p>We do not use photos of people or specific events, to avoid wrong or misattributed images. Covers are topic illustrations; any photo is generic and labeled as illustrative.</p>
+{% endif %}
+</article>
+{% endblock %}

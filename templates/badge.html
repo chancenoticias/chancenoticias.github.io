@@ -1,0 +1,7 @@
+{% set vmap = {
+  'confirmado': ('ok', t.v_confirmed),
+  'parcialmente_confirmado': ('partial', t.v_partial),
+  'nao_confirmado': ('warn', t.v_unconfirmed),
+  'falso': ('bad', t.v_false)} %}
+{% set v = vmap.get(a.veredito, ('ok', t.v_confirmed)) %}
+<span class="badge {{ v[0] }}" title="{{ t.check_level }} {{ a.nivel_checagem }}/3">{{ v[1] }}</span>

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="filters" aria-label="{{ t.filters }}">
+  <input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}">
+  <div class="chips" data-group="tema">
+    <button class="chip on" data-v="">{{ t.all }}</button>
+    {% for k, nomes in temas.items() %}<button class="chip" data-v="{{ k }}">{{ nomes[0] if lang == 'pt' else nomes[1] }}</button>{% endfor %}
+  </div>
+  <div class="chips" data-group="regiao">
+    <button class="chip on" data-v="">{{ t.everywhere }}</button>
+    <button class="chip" data-v="brasil">{{ t.brazil }}</button>
+    <button class="chip" data-v="mundo">{{ t.world }}</button>
+  </div>
+  <div class="chips" data-group="formato">
+    <button class="chip on" data-v="">{{ t.all_news }}</button>
+    <button class="chip" data-v="checagem">{{ t.factchecks }}</button>
+    <button class="chip" data-v="comentada">{{ t.commented }}</button>
+  </div>
+</section>
+
+<section class="grid" id="grid">
+{% for a in artigos %}
+  {% set L = a[lang] %}
+  <article class="card{% if loop.index <= 1 %} lead{% endif %}" data-tema="{{ a.tema }}" data-regiao="{{ a.regiao }}"
+           data-formato="{{ a.formato }}{% if a.comentario %} comentada{% endif %}"
+           data-texto="{{ (L.titulo ~ ' ' ~ (L.linha_fina or '') ~ ' ' ~ a.tags|join(' ') ~ ' ' ~ a.entidades|join(' '))|lower }}">
+    <a href="{{ root }}{{ a.url[lang] }}">
+      <img class="cover" src="{{ root }}{{ a.capa }}" alt="" loading="lazy">
+    </a>
+    <div class="card-body">
+      <div class="meta"><span class="tema">{{ temas[a.tema][0] if lang == 'pt' else temas[a.tema][1] }}</span>
+        {% include "badge.html" %}</div>
+      <h2><a href="{{ root }}{{ a.url[lang] }}">{{ L.titulo }}</a></h2>
+      <p class="dek">{{ L.linha_fina or '' }}</p>
+      <p class="small"><time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time> · {{ a.fontes|length }} {{ t.sources_n }}{% if a.comentario %} · 💬 {{ t.editor_comment_short }}{% endif %}</p>
+    </div>
+  </article>
+  {% if adsense and loop.index % 8 == 0 %}<div class="ad-slot">{# espaço reservado para anúncio #}</div>{% endif %}
+{% else %}
+  <p class="empty">{{ t.empty }}</p>
+{% endfor %}
+</section>
+<p class="empty" id="nada" hidden>{{ t.no_match }}</p>
+{% endblock %}

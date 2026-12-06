@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% set L = a[lang] %}
+{% block title %}{{ L.titulo }} — {{ t.site }}{% endblock %}
+{% block desc %}{{ L.linha_fina or L.titulo }}{% endblock %}
+{% block head %}
+<meta property="og:title" content="{{ L.titulo }}">
+<meta property="og:description" content="{{ L.linha_fina or '' }}">
+<meta property="og:type" content="article">
+{% endblock %}
+{% block other_lang %}{{ root }}{{ a.url['en' if lang == 'pt' else 'pt'] }}{% endblock %}
+{% block main %}
+<article class="story">
+  <p class="crumb"><a href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html#tema={{ a.tema }}">{{ temas[a.tema][0] if lang == 'pt' else temas[a.tema][1] }}</a>
+    · {{ t.brazil if a.regiao == 'brasil' else t.world }}</p>
+  <h1>{{ L.titulo }}</h1>
+  <p class="dek big">{{ L.linha_fina or '' }}</p>
+  <p class="small meta-line">{% include "badge.html" %}
+    {{ t.published }} <time data-abs="{{ a.publicado_em }}">{{ a.publicado_em }}</time>
+    {% if a.atualizado_em != a.publicado_em %} · {{ t.updated_short }} <time data-abs="{{ a.atualizado_em }}">{{ a.atualizado_em }}</time>{% endif %}</p>
+
+  <figure class="hero">
+    <img src="{{ root }}{{ a.capa }}" alt="{{ a.foto.descricao if a.foto else '' }}">
+    {% if a.foto %}<figcaption>{{ t.illustrative }} · {{ a.foto.credito }}</figcaption>{% endif %}
+  </figure>
+
+  <div class="body">
+    {% for p in L.corpo or [] %}<p>{{ p }}</p>{% endfor %}
+  </div>
+
+  {% if L.por_que_importa %}
+  <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
+  {% endif %}
+
+  <aside class="box check">
+    <h3>{{ t.check_title }}</h3>
+    <p>{% include "badge.html" %} {{ t.check_level }} {{ a.nivel_checagem }}/3 — {{ t.check_explain }}</p>
+    {% if L.o_que_nao_se_confirmou %}
+      <p><strong>{{ t.not_confirmed }}</strong></p>
+      <ul>{% for x in L.o_que_nao_se_confirmou %}<li>{{ x }}</li>{% endfor %}</ul>
+    {% endif %}
+  </aside>
+
+  {% if a.comentario %}
+  <aside class="box editor">
+    <h3>💬 {{ t.editor_comment }}</h3>
+    <p>{{ a.comentario[lang] }}</p>
+    <p class="small">{{ t.editor_note }}</p>
+  </aside>
+  {% endif %}
+
+  <section class="sources">
+    <h3>{{ t.sources }}</h3>
+    <ol>
+    {% for f in a.fontes %}
+      <li><a href="{{ f.url }}" target="_blank" rel="noopener nofollow">{{ f.nome or f.url }}</a>{% if f.titulo and f.titulo != f.nome %} — {{ f.titulo }}{% endif %}
+        {% if f.tipo == 'checagem' %}<span class="tag-src">{{ t.used_in_check }}</span>{% endif %}</li>
+    {% endfor %}
+    </ol>
+    <p class="small">{{ t.aggregator_note }}</p>
+  </section>
+
+  {% if adsense %}<div class="ad-slot"></div>{% endif %}
+
+  {% if afins %}
+  <section class="related">
+    <h3>{{ t.related }}</h3>
+    <div class="rel-grid">
+    {% for r in afins %}
+      <a class="rel" href="{{ root }}{{ r.url[lang] }}">
+        <img src="{{ root }}{{ r.capa }}" alt="" loading="lazy">
+        <span>{{ r[lang].titulo }}</span>
+      </a>
+    {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,161 @@
+"""Ciclo completo: respostas do editor -> coleta -> triagem -> checagem -> redação -> site.
+
+Uso:
+  python -m pipeline.run            # ciclo normal (precisa de GEMINI_API_KEY)
+  python -m pipeline.run --build    # só regera o site com os dados atuais
+  python -m pipeline.run --mock     # gera matérias de exemplo para testar o visual (não usar em produção)
+"""
+import os
+import sys
+from datetime import timedelta
+
+import yaml
+
+from . import editorial
+from .ai import AIUnavailable, Gemini
+from .build_site import build
+from .collect import cluster, collect, prune_seen
+from .newsroom import montar_artigo, redigir, triage, verificar
+from .util import ROOT, iso, load_json, log, now_utc, save_json
+
+MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
+POOL_HOURS = 8
+KEEP_DAYS = 30
+RESERVA_COMENTARIOS = 6  # chamadas guardadas para o fluxo do editor
+
+
+def carregar_fotos():
+    p = ROOT / "config" / "fotos_aprovadas.yaml"
+    if not p.exists():
+        return []
+    fotos = (yaml.safe_load(p.read_text(encoding="utf-8")) or {}).get("fotos") or []
+    return [f for f in fotos if (ROOT / "static" / "fotos" / f["arquivo"]).exists()]
+
+
+def ciclo():
+    state = load_json("state.json", {})
+    artigos = load_json("articles.json", [])
+    por_id = {a["id"]: a for a in artigos}
+    ai = Gemini(state)
+    site_url = os.environ.get("SITE_URL", "")
+    ed = state.setdefault("editorial", {})
+
+    # 1. respostas do editor no Telegram
+    editorial.processar_respostas(ai, por_id, ed)
+
+    # 2. coleta
+    seen = state.setdefault("seen", {})
+    novos, status = collect(seen)
+    prune_seen(seen)
+    save_json("feeds_status.json", status)
+    pool = {i["id"]: i for i in state.get("pool", [])}
+    for i in novos:
+        pool[i["id"]] = i
+    limite = iso(now_utc() - timedelta(hours=POOL_HOURS))
+    pool = {k: v for k, v in pool.items() if v["date"] >= limite}
+
+    try:
+        if not pool:
+            raise AIUnavailable("nada novo")
+        if ai.remaining() < RESERVA_COMENTARIOS + 3:
+            raise AIUnavailable("cota do dia reservada")
+        grupos = cluster(list(pool.values()))
+        recentes = [{"id": a["id"], "titulo": a["pt"]["titulo"]} for a in artigos
+                    if a["publicado_em"] >= iso(now_utc() - timedelta(hours=48))][:60]
+
+        # 3. triagem
+        dec = triage(ai, grupos, recentes)
+        por_cid = {g["cid"]: g for g in grupos}
+        for cid, d in dec.items():  # funde grupos que a IA apontou como o mesmo fato
+            alvo = d.get("mesmo_fato_que")
+            if alvo and alvo in por_cid and cid in por_cid and alvo != cid:
+                por_cid[alvo]["itens"] += por_cid[cid]["itens"]
+                por_cid[alvo]["publishers"] = sorted(set(por_cid[alvo]["publishers"]) | set(por_cid[cid]["publishers"]))
+                por_cid[alvo]["tem_tier_a"] = por_cid[alvo]["tem_tier_a"] or por_cid[cid]["tem_tier_a"]
+                del por_cid[cid]
+
+        def retirar(g):
+            for i in g["itens"]:
+                pool.pop(i["id"], None)
+
+        candidatos = []
+        for cid, g in por_cid.items():
+            d = dec.get(cid)
+            if not d:
+                continue
+            coberto = d.get("ja_coberto_por")
+            if coberto and coberto in por_id:  # soma novas fontes à matéria existente
+                a = por_id[coberto]
+                urls = {f["url"] for f in a["fontes"]}
+                for i in g["itens"]:
+                    if i["link"] not in urls and len(a["fontes"]) < 14:
+                        a["fontes"].append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
+                retirar(g)
+            elif d.get("decisao") == "descartar":
+                retirar(g)
+            elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
+                candidatos.append((d.get("relevancia", 0), cid, g, d))
+        candidatos.sort(key=lambda x: -x[0])
+
+        # 4. checagem e redação
+        # ritmo: divide a cota que sobrou pelos ciclos restantes do dia (UTC), para não esgotar cedo
+        agora = now_utc()
+        min_restantes = (24 * 60) - (agora.hour * 60 + agora.minute)
+        ciclos_restantes = max(1, min_restantes // 30)
+        teto_ciclo = max(5, (ai.remaining() - RESERVA_COMENTARIOS) // ciclos_restantes)
+        inicio = ai.uso["chamadas"]
+        fotos = carregar_fotos()
+        rejeitados = state.setdefault("rejeitados", [])
+        for _, cid, g, d in candidatos[:MAX_STORIES]:
+            if ai.remaining() < RESERVA_COMENTARIOS + 4 or ai.uso["chamadas"] - inicio >= teto_ciclo:
+                break  # o que ficar no "pool" é avaliado no próximo ciclo
+            titulo = g["itens"][0]["title"]
+            log("checando:", titulo)
+            max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
+            chk, _, fontes_busca = verificar(ai, g, d, max_nivel)
+            v = chk.get("veredito")
+            publica = v in ("confirmado", "parcialmente_confirmado") or (
+                v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
+            retirar(g)
+            if not publica:
+                rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": v, "fontes": g["publishers"]})
+                log("  não publicado:", v)
+                continue
+            texto = redigir(ai, g, d, chk, fotos)
+            art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
+            if art["id"] in por_id:
+                continue
+            artigos.append(art)
+            por_id[art["id"]] = art
+            log("  publicado:", art["pt"]["titulo"])
+            if d.get("sugerir_opiniao"):
+                editorial.pedir_opiniao(art, d.get("motivo", ""), ed, site_url)
+        state["rejeitados"] = rejeitados[-200:]
+    except AIUnavailable as e:
+        log("IA não usada neste ciclo:", e)
+
+    # 5. limpeza e gravação
+    corte = iso(now_utc() - timedelta(days=KEEP_DAYS))
+    artigos = [a for a in artigos if a["publicado_em"] >= corte]
+    state["pool"] = list(pool.values())
+    state["ultimo_ciclo"] = iso(now_utc())
+    save_json("state.json", state)
+    save_json("articles.json", artigos)
+    build(artigos)
+    log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}")
+
+
+def mock():
+    from .mockdata import exemplos
+    artigos = exemplos()
+    build(artigos)
+    log(f"site de exemplo gerado com {len(artigos)} matérias em public/")
+
+
+if __name__ == "__main__":
+    if "--mock" in sys.argv:
+        mock()
+    elif "--build" in sys.argv:
+        build(load_json("articles.json", []))
+    else:
+        ciclo()

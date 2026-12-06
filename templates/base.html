@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="{{ 'pt-BR' if lang == 'pt' else 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ t.site }}{% endblock %}</title>
+<meta name="description" content="{% block desc %}{{ t.tagline }}{% endblock %}">
+<link rel="stylesheet" href="{{ root }}static/style.css?v={{ build_id }}">
+<link rel="alternate" type="application/rss+xml" title="{{ t.site }}" href="{{ root }}{{ 'feed.xml' if lang == 'pt' else 'en/feed.xml' }}">
+{% if adsense %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>{% endif %}
+{% block head %}{% endblock %}
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html"><span class="logo-mark">◎</span> {{ t.site }}</a>
+    <span class="tagline">{{ t.tagline }}</span>
+    <nav class="top-nav">
+      <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}">{{ t.method }}</a>
+      <a class="lang" href="{% block other_lang %}{{ root }}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>{{ t.footer }}</p>
+    <p class="small">{{ t.updated }} <time data-abs="{{ gerado_em }}">{{ gerado_em }}</time></p>
+  </div>
+</footer>
+<script src="{{ root }}static/app.js?v={{ build_id }}"></script>
+</body>
+</html>

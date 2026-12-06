@@ -1,0 +1,154 @@
+"""Coleta de feeds RSS/Atom e agrupamento de itens que tratam do mesmo fato."""
+import hashlib
+import re
+import xml.etree.ElementTree as ET
+from datetime import timedelta
+from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone
+
+import requests
+import yaml
+
+from .util import ROOT, clean_html, iso, log, now_utc, tokens
+
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; CrivoBot/1.0; agregador de noticias com credito as fontes)"}
+
+
+def load_sources():
+    with open(ROOT / "config" / "sources.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)["sources"]
+
+
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def _child(el, name):
+    for c in el:
+        if _local(c.tag) == name:
+            return c
+    return None
+
+
+def _text(el, *names):
+    for n in names:
+        c = _child(el, n)
+        if c is not None:
+            if n == "link" and c.get("href"):
+                return c.get("href")
+            if c.text and c.text.strip():
+                return c.text.strip()
+    return ""
+
+
+def _parse_date(s: str):
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d
+
+
+def parse_feed(xml_bytes: bytes):
+    root = ET.fromstring(xml_bytes)
+    items = []
+    for el in root.iter():
+        if _local(el.tag) not in ("item", "entry"):
+            continue
+        title = clean_html(_text(el, "title"))
+        link = _text(el, "link", "guid")
+        summary = clean_html(_text(el, "description", "summary", "content"))
+        date = _parse_date(_text(el, "pubdate", "published", "updated", "date"))
+        src = _child(el, "source")
+        publisher = (src.text or "").strip() if src is not None and src.text else ""
+        if title and link:
+            items.append({"title": title, "link": link, "summary": summary[:600],
+                          "date": date, "publisher": publisher})
+    return items
+
+
+def collect(seen: dict, max_age_hours: int = 6):
+    """Retorna itens novos e o status de cada feed."""
+    cutoff = now_utc() - timedelta(hours=max_age_hours)
+    new_items, status = [], {}
+    for s in load_sources():
+        try:
+            r = requests.get(s["url"], headers=HEADERS, timeout=20)
+            r.raise_for_status()
+            items = parse_feed(r.content)
+            status[s["name"]] = {"ok": True, "itens": len(items), "em": iso(now_utc())}
+        except Exception as e:  # um feed com problema não derruba os outros
+            status[s["name"]] = {"ok": False, "erro": str(e)[:200], "em": iso(now_utc())}
+            log("feed falhou:", s["name"], str(e)[:120])
+            continue
+        for it in items:
+            if it["date"] and it["date"] < cutoff:
+                continue
+            key = hashlib.sha1(it["link"].encode()).hexdigest()[:16]
+            if key in seen:
+                continue
+            seen[key] = iso(now_utc())
+            publisher = it["publisher"] or s["name"]
+            title = it["title"]
+            if it["publisher"] and title.endswith(" - " + it["publisher"]):
+                title = title[: -len(" - " + it["publisher"])]
+            new_items.append({
+                "id": key, "title": title, "link": it["link"], "summary": it["summary"],
+                "date": iso(it["date"] or now_utc()), "publisher": publisher,
+                "feed": s["name"], "tier": s["tier"], "lang": s["lang"], "region": s["region"],
+            })
+    log(f"{len(new_items)} itens novos de {sum(1 for v in status.values() if v['ok'])}/{len(status)} feeds")
+    return new_items, status
+
+
+def prune_seen(seen: dict, keep_days: int = 4):
+    cutoff = iso(now_utc() - timedelta(days=keep_days))
+    for k in [k for k, v in seen.items() if v < cutoff]:
+        del seen[k]
+
+
+def _similar(a: set, b: set) -> bool:
+    if not a or not b:
+        return False
+    inter = len(a & b)
+    return inter >= 3 and (inter / len(a | b) >= 0.30 or inter / min(len(a), len(b)) >= 0.6)
+
+
+def cluster(items):
+    """Agrupa itens sobre o mesmo fato (mesma língua). A IA depois funde grupos PT/EN."""
+    toks = [tokens(i["title"] + " " + i["summary"][:160]) for i in items]
+    parent = list(range(len(items)))
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            if _similar(toks[i], toks[j]):
+                parent[find(i)] = find(j)
+    groups = {}
+    for i, it in enumerate(items):
+        groups.setdefault(find(i), []).append(it)
+    clusters = []
+    for n, members in enumerate(groups.values()):
+        tier_rank = {"A": 0, "B": 1, "C": 2}
+        members.sort(key=lambda m: (tier_rank.get(m["tier"], 3), m["date"]))
+        clusters.append({
+            "cid": f"c{n}",
+            "itens": members,
+            "publishers": sorted({m["publisher"] for m in members}),
+            "tem_tier_a": any(m["tier"] == "A" for m in members),
+        })
+    # mais fontes primeiro
+    clusters.sort(key=lambda c: (-len(c["publishers"]), not c["tem_tier_a"]))
+    return clusters

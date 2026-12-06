@@ -1,0 +1,136 @@
+"""Gera o site estático (PT e EN) a partir de data/articles.json."""
+import hashlib
+import os
+import random
+import shutil
+from html import escape
+
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+from .newsroom import TEMAS
+from .related import afins
+from .util import ROOT, iso, now_utc
+
+OUT = ROOT / "public"
+
+TXT = {
+    "pt": dict(site="Crivo", tagline="Notícias de política, economia e finanças que passaram pela checagem",
+               method="Como funciona", footer="Crivo é um agregador com checagem: resume e confere notícias de outros veículos, sempre com as fontes. Não é reportagem própria.",
+               updated="Atualizado em", filters="Filtros", search="Buscar (ex.: petróleo, Copom, China)", all="Todos os temas",
+               everywhere="Brasil e mundo", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
+               commented="Com comentário", sources_n="fontes", editor_comment_short="comentário do editor",
+               empty="As primeiras matérias aparecem após o próximo ciclo de atualização.", no_match="Nada encontrado com esses filtros.",
+               v_confirmed="Confirmado", v_partial="Parcialmente confirmado", v_unconfirmed="Não confirmado", v_false="Falso",
+               check_level="Checagem nível", published="Publicado", updated_short="atualizado", illustrative="Imagem ilustrativa, não retrata o fato",
+               why="Por que importa", check_title="Checagem", check_explain="quanto maior o nível, mais fundo foi a verificação (fontes independentes, documento original e contexto histórico).",
+               not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
+               editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
+               used_in_check="usada na checagem", aggregator_note="Resumo próprio do Crivo a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
+               related="Leia também"),
+    "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
+               method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
+               updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
+               everywhere="Brazil & world", brazil="Brazil", world="World", all_news="All", factchecks="Fact-checks",
+               commented="With comment", sources_n="sources", editor_comment_short="editor's comment",
+               empty="The first stories will appear after the next update cycle.", no_match="Nothing matches these filters.",
+               v_confirmed="Confirmed", v_partial="Partly confirmed", v_unconfirmed="Unconfirmed", v_false="False",
+               check_level="Check level", published="Published", updated_short="updated", illustrative="Illustrative image, does not depict the event",
+               why="Why it matters", check_title="Verification", check_explain="the higher the level, the deeper the check (independent sources, original document and historical context).",
+               not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
+               editor_note="Editor's opinion, separate from the news above.", sources="Sources",
+               used_in_check="used in verification", aggregator_note="Crivo's own summary based on the sources above. Read the original reports for full coverage.",
+               related="Related stories"),
+}
+
+CORES = {"politica": ("#1d3557", "#457b9d"), "economia": ("#1f5f3f", "#3c9d6b"), "mercados": ("#0b3d6e", "#2b7bc0"),
+         "energia": ("#5a2a0c", "#c8701e"), "geopolitica": ("#3b1f4f", "#7b4bb3"), "empresas": ("#2f3a45", "#5f7385"),
+         "tecnologia": ("#103b44", "#1f8a99")}
+
+ICONES = {  # formas simples em coordenadas 0-100
+    "politica": '<path d="M20 78h60M26 70h48M30 40v30M42 40v30M58 40v30M70 40v30M22 40h56L50 22z"/>',
+    "economia": '<circle cx="50" cy="50" r="26"/><path d="M50 34v32M58 40c-4-4-16-4-16 3s16 5 16 12-12 7-16 3"/>',
+    "mercados": '<path d="M20 78h60M26 70V58M40 70V46M54 70V52M68 70V32M24 50l16-12 14 8 18-20"/>',
+    "energia": '<path d="M50 20c14 18 22 30 22 40a22 22 0 0 1-44 0c0-10 8-22 22-40z"/>',
+    "geopolitica": '<circle cx="50" cy="50" r="28"/><path d="M22 50h56M50 22c-12 14-12 42 0 56M50 22c12 14 12 42 0 56"/>',
+    "empresas": '<path d="M24 78V40h20v38M44 78V26h32v52M20 78h60M52 36h4M64 36h4M52 48h4M64 48h4M52 60h4M64 60h4"/>',
+    "tecnologia": '<rect x="30" y="30" width="40" height="40" rx="4"/><path d="M40 30v-8M50 30v-8M60 30v-8M40 70v8M50 70v8M60 70v8M30 40h-8M30 50h-8M30 60h-8M70 40h8M70 50h8M70 60h8"/>',
+}
+
+
+def capa_svg(a) -> str:
+    c1, c2 = CORES.get(a["tema"], CORES["economia"])
+    rnd = random.Random(int(hashlib.md5(a["id"].encode()).hexdigest()[:8], 16))
+    linhas = "".join(
+        f'<circle cx="{rnd.randint(0, 800)}" cy="{rnd.randint(0, 450)}" r="{rnd.randint(30, 160)}" fill="#fff" opacity="{rnd.uniform(.03, .09):.2f}"/>'
+        for _ in range(7))
+    nome_pt, nome_en = TEMAS.get(a["tema"], ("", ""))
+    tags = "  ".join("#" + t for t in a.get("tags", [])[:3])
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/>{linhas}
+<g transform="translate(560 120) scale(2.1)" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">{ICONES.get(a["tema"], ICONES["economia"])}</g>
+<text x="48" y="330" fill="#fff" font-family="Georgia,serif" font-size="46" font-weight="700">{escape(nome_pt)}<tspan font-size="24" opacity=".75" font-weight="400"> · {escape(nome_en)}</tspan></text>
+<text x="48" y="372" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="24">{escape(tags)}</text>
+<text x="48" y="80" fill="#fff" opacity=".85" font-family="Georgia,serif" font-size="28" font-weight="700">◎ Crivo</text>
+</svg>'''
+
+
+def _rss(artigos, lang, base):
+    itens = []
+    for a in artigos[:50]:
+        L = a[lang]
+        link = f"{base}{a['url'][lang]}"
+        itens.append(f"<item><title>{escape(L['titulo'] or '')}</title><link>{escape(link)}</link>"
+                     f"<guid>{escape(link)}</guid><description>{escape(L['linha_fina'] or '')}</description></item>")
+    t = TXT[lang]
+    return (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{t["site"]}</title>'
+            f'<link>{escape(base)}</link><description>{escape(t["tagline"])}</description>{"".join(itens)}</channel></rss>')
+
+
+def build(artigos, max_home=80):
+    site_url = os.environ.get("SITE_URL", "").rstrip("/") + "/"
+    adsense = os.environ.get("ADSENSE_CLIENT", "")
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    (OUT / "materia").mkdir(parents=True)
+    (OUT / "en" / "story").mkdir(parents=True)
+    (OUT / "img" / "capas").mkdir(parents=True)
+    shutil.copytree(ROOT / "static", OUT / "static")
+
+    artigos = sorted(artigos, key=lambda a: a["publicado_em"], reverse=True)
+    por_id = {a["id"]: a for a in artigos}
+    for a in artigos:
+        a["url"] = {"pt": f"materia/{a['slug']}.html", "en": f"en/story/{a['slug']}.html"}
+        if a.get("foto"):
+            a["capa"] = f"static/fotos/{a['foto']['arquivo']}"
+        else:
+            a["capa"] = f"img/capas/{a['id']}.svg"
+            (OUT / a["capa"]).write_text(capa_svg(a), encoding="utf-8")
+
+    env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
+    comum = dict(temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
+
+    def render(tpl, dest, lang, root, **kw):
+        html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)
+        (OUT / dest).parent.mkdir(parents=True, exist_ok=True)
+        (OUT / dest).write_text(html, encoding="utf-8")
+
+    render("index.html", "index.html", "pt", "", artigos=artigos[:max_home])
+    render("index.html", "en/index.html", "en", "../", artigos=artigos[:max_home])
+    render("about.html", "sobre.html", "pt", "")
+    render("about.html", "en/about.html", "en", "../")
+    for a in artigos:
+        rel = [por_id[i] for i in afins(a, artigos)]
+        render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel)
+        render("article.html", a["url"]["en"], "en", "../../", a=a, afins=rel)
+
+    (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
+    (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
+    urls = [site_url, site_url + "en/index.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")]
+    (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                     + "".join(f"<url><loc>{escape(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
+    (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    for a in artigos:  # não persistir campos calculados
+        a.pop("url", None)
+        a.pop("capa", None)

@@ -1,0 +1,17 @@
+# Fotos ilustrativas APROVADAS PELO EDITOR (vazio = o site usa só as capas desenhadas por tema).
+# Regras para incluir uma foto:
+#  - só imagens genéricas (barris, plataforma, cédulas, painel de cotações, porto com contêineres);
+#  - nunca pessoas identificáveis, nunca um evento específico, nunca logotipos;
+#  - licença livre (Unsplash ou Pexels) e crédito preenchido;
+#  - salve o arquivo em static/fotos/ com o mesmo nome do campo "arquivo".
+# A IA só pode escolher uma foto cujo "temas" inclua o tema da matéria; na dúvida ela usa a capa desenhada.
+# Toda foto aparece com a legenda "Imagem ilustrativa, não retrata o fato".
+#
+# Exemplo:
+# fotos:
+#   - id: barris-petroleo
+#     arquivo: barris-petroleo.jpg
+#     temas: [energia]
+#     descricao: "Barris de petróleo empilhados (genérico)"
+#     credito: "Foto: Nome do Autor / Unsplash"
+fotos: []
