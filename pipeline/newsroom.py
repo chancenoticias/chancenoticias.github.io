@@ -7,7 +7,7 @@ from .util import iso, log, now_utc, slugify
 TEMAS = {
     "politica": ("Política", "Politics"),
     "economia": ("Economia", "Economy"),
-    "mercados": ("Mercados", "Markets"),
+    "mercados": ("Finanças e mercados", "Finance & markets"),
     "energia": ("Energia e commodities", "Energy & commodities"),
     "geopolitica": ("Geopolítica", "Geopolitics"),
     "empresas": ("Empresas", "Companies"),
@@ -161,6 +161,8 @@ Devolva JSON:
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
   "o_que_nao_se_confirmou_en": ["..."],
+  "chapeu_pt": "1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)",
+  "chapeu_en": "...",
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
   "entidades": ["pessoas, países, empresas e órgãos citados"],
   "foto_id": "id da foto ou null"}}"""
@@ -207,6 +209,7 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "nivel_checagem": checagem.get("nivel", 1),
         "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
         "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
+        "chapeu": {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")},
         "tags": [slugify(t, 30) for t in (texto.get("tags") or [])][:6],
         "entidades": (texto.get("entidades") or [])[:10],
         "foto": foto,

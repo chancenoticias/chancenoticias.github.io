@@ -26,7 +26,7 @@ TXT = {
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
                editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
                used_in_check="usada na checagem", aggregator_note="Resumo próprio do Crivo a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
-               related="Leia também"),
+               related="Leia também", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início"),
     "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
                method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
@@ -39,12 +39,25 @@ TXT = {
                not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
                editor_note="Editor's opinion, separate from the news above.", sources="Sources",
                used_in_check="used in verification", aggregator_note="Crivo's own summary based on the sources above. Read the original reports for full coverage.",
-               related="Related stories"),
+               related="Related stories", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home"),
 }
 
-CORES = {"politica": ("#1d3557", "#457b9d"), "economia": ("#1f5f3f", "#3c9d6b"), "mercados": ("#0b3d6e", "#2b7bc0"),
-         "energia": ("#5a2a0c", "#c8701e"), "geopolitica": ("#3b1f4f", "#7b4bb3"), "empresas": ("#2f3a45", "#5f7385"),
-         "tecnologia": ("#103b44", "#1f8a99")}
+VERDE, LARANJA = "#1b4d2e", "#e8792b"   # faixas fixas da marca
+COR_TEMA = {  # terceira faixa, uma cor por tema
+    "economia": "#f2c230",     # amarelo
+    "mercados": "#8fd16a",     # verde-claro (finanças)
+    "politica": "#2f6fd6",     # azul
+    "energia": "#d64545",      # vermelho
+    "geopolitica": "#8a5cc7",  # roxo
+    "empresas": "#9aa5b1",     # cinza
+    "tecnologia": "#22b5c9",   # ciano
+}
+FUNDO = ("#1d2528", "#2c3639")  # fundo neutro: as cores ficam nas faixas
+
+
+def _faixa(a, b, cor):
+    return f'<polygon points="0,{a} {a},0 {b},0 0,{b}" fill="{cor}"/>'
+
 
 ICONES = {  # formas simples em coordenadas 0-100
     "politica": '<path d="M20 78h60M26 70h48M30 40v30M42 40v30M58 40v30M70 40v30M22 40h56L50 22z"/>',
@@ -58,20 +71,23 @@ ICONES = {  # formas simples em coordenadas 0-100
 
 
 def capa_svg(a) -> str:
-    c1, c2 = CORES.get(a["tema"], CORES["economia"])
+    c1, c2 = FUNDO
     rnd = random.Random(int(hashlib.md5(a["id"].encode()).hexdigest()[:8], 16))
-    linhas = "".join(
-        f'<circle cx="{rnd.randint(0, 800)}" cy="{rnd.randint(0, 450)}" r="{rnd.randint(30, 160)}" fill="#fff" opacity="{rnd.uniform(.03, .09):.2f}"/>'
-        for _ in range(7))
+    bolhas = "".join(
+        f'<circle cx="{rnd.randint(250, 800)}" cy="{rnd.randint(0, 450)}" r="{rnd.randint(30, 160)}" fill="#fff" opacity="{rnd.uniform(.02, .06):.2f}"/>'
+        for _ in range(6))
     nome_pt, nome_en = TEMAS.get(a["tema"], ("", ""))
+    cor = COR_TEMA.get(a["tema"], "#9aa5b1")
     tags = "  ".join("#" + t for t in a.get("tags", [])[:3])
+    faixas = _faixa(70, 100, VERDE) + _faixa(112, 142, LARANJA) + _faixa(154, 184, cor)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>
-<rect width="800" height="450" fill="url(#g)"/>{linhas}
-<g transform="translate(560 120) scale(2.1)" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".9">{ICONES.get(a["tema"], ICONES["economia"])}</g>
-<text x="48" y="330" fill="#fff" font-family="Georgia,serif" font-size="46" font-weight="700">{escape(nome_pt)}<tspan font-size="24" opacity=".75" font-weight="400"> · {escape(nome_en)}</tspan></text>
-<text x="48" y="372" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="24">{escape(tags)}</text>
-<text x="48" y="80" fill="#fff" opacity=".85" font-family="Georgia,serif" font-size="28" font-weight="700">◎ Crivo</text>
+<rect width="800" height="450" fill="url(#g)"/>{bolhas}{faixas}
+<g transform="translate(560 120) scale(2.1)" fill="none" stroke="{cor}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity=".95">{ICONES.get(a["tema"], ICONES["economia"])}</g>
+<text x="48" y="330" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="44" font-weight="700">{escape(nome_pt)}<tspan font-size="22" opacity=".7" font-weight="400"> · {escape(nome_en)}</tspan></text>
+<rect x="48" y="346" width="70" height="5" fill="{cor}"/>
+<text x="48" y="388" fill="#fff" opacity=".75" font-family="Helvetica,Arial,sans-serif" font-size="22">{escape(tags)}</text>
+<text x="752" y="414" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700">◎ Crivo</text>
 </svg>'''
 
 
@@ -85,6 +101,24 @@ def _rss(artigos, lang, base):
     t = TXT[lang]
     return (f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{t["site"]}</title>'
             f'<link>{escape(base)}</link><description>{escape(t["tagline"])}</description>{"".join(itens)}</channel></rss>')
+
+
+def montar_portal(artigos):
+    """Destaques: os mais relevantes das últimas 24h; depois, últimas, ranking e blocos por tema."""
+    from datetime import timedelta
+    from .util import parse_iso
+    agora = now_utc()
+    recentes = [a for a in artigos if agora - parse_iso(a["publicado_em"]) <= timedelta(hours=24)] or artigos
+    destaques = sorted(recentes, key=lambda a: ((a.get("relevancia") or 0), a["publicado_em"]), reverse=True)[:4]
+    ids = {a["id"] for a in destaques}
+    ultimas = [a for a in artigos if a["id"] not in ids][:15]
+    relevantes = sorted(recentes, key=lambda a: -(a.get("relevancia") or 0))[:6]
+    por_tema = []
+    for k in TEMAS:
+        lista = [a for a in artigos if a["tema"] == k]
+        if lista:
+            por_tema.append((k, lista[:5]))
+    return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=artigos)
 
 
 def build(artigos, max_home=80):
@@ -115,8 +149,9 @@ def build(artigos, max_home=80):
         (OUT / dest).parent.mkdir(parents=True, exist_ok=True)
         (OUT / dest).write_text(html, encoding="utf-8")
 
-    render("index.html", "index.html", "pt", "", artigos=artigos[:max_home])
-    render("index.html", "en/index.html", "en", "../", artigos=artigos[:max_home])
+    portal = montar_portal(artigos[:max_home])
+    render("index.html", "index.html", "pt", "", **portal)
+    render("index.html", "en/index.html", "en", "../", **portal)
     render("about.html", "sobre.html", "pt", "")
     render("about.html", "en/about.html", "en", "../")
     for a in artigos:
