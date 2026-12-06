@@ -2,7 +2,7 @@ name: Atualizar Crivo
 
 on:
   schedule:
-    # Horários em UTC (Brasília = UTC-3). Espelho em pipeline/run.py (AGENDA_UTC).
+    # Horários em UTC (Brasília = UTC-3), 5 min após a hora para fugir do pico do GitHub. Espelho em pipeline/run.py (AGENDA_UTC).
     # 6h-9h e 18h-22h: de hora em hora | 9h-18h: a cada 30 min | madrugada: só às 3h
     - cron: "5 0,1,6,9-23 * * *"   # 21h05, 22h05, 3h05, 6h05..20h05 de Brasília (minuto 5, fora do pico)
     - cron: "35 12-20 * * *"       # 9h35..17h35 de Brasília
