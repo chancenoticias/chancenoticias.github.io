@@ -318,6 +318,12 @@
     "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
     "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "Chuck Schumer will use the next two years to usher in ‘Rooseveltian’ era",
+    "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -2398,6 +2404,308 @@
     "nome": "Folha de S.Paulo",
     "titulo": "Painel: Grupo liberal Livres critica projeto que restringe atuação de ONGs que recebem recursos do exterior",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnZ3YktBNl9CdFJXeENDMHpXc1JfeXRHbERvNnZkc3VCR3dxQmk0a1JRNDNUYkhPOUt5TGhJckpoMWhGTC0yaEl3Wks2Vm1iOGdkYXpSZ0N1VlM3b01abVAzMDU4aS05YnJrR1hEbUNWX2J1NVJaRXo0bndIdnFMejA0R0Z3UEk1cWYxd1VwT1JNYUZVZXhlNmJKUUt3aXZsVzEtSmR6ZGNSa0lvX2dnVl9tWW0zUndHeWVNcjJwUjJlanVoRHlKZ0o5bi1CUzlXVkFwT0JnQTMwSkUzSFlCaFdBaHhqRVozNkxORE10MA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "oposicao-de-israel-anuncia-formacao-de-n-5dff74",
+  "slug": "oposicao-de-israel-anuncia-formacao-de-novo-governo-para-o-parlamento-5dff74",
+  "publicado_em": "2026-12-06T19:38:17Z",
+  "atualizado_em": "2026-12-06T19:38:17Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Oposição de Israel anuncia formação de novo governo para o Parlamento",
+   "linha_fina": "Líder oposicionista Gadi Eisenkot declarou ter formado uma nova coalizão para tentar substituir o atual premiê.",
+   "corpo": [
+    "O líder da oposição israelense, Gadi Eisenkot, afirmou ter formado um novo governo com o objetivo de obter a aprovação do Parlamento e suceder o atual premiê, Benjamin Netanyahu.",
+    "Segundo os relatos das agências AP News, Reuters e The Guardian, a nova coalizão reúne aliados alinhados pelo propósito de substituir a atual gestão em um contexto de conflitos e divisões internas."
+   ],
+   "por_que_importa": "Mudanças na liderança política de Israel podem impactar a estabilidade geopolítica no Oriente Médio, com reflexos potenciais sobre os mercados financeiros e o setor de energia.",
+   "o_que_nao_se_confirmou": [
+    "O resultado final da votação e a efetiva posse do novo governo no Parlamento."
+   ]
+  },
+  "en": {
+   "titulo": "Israeli opposition announces new government formation for parliament",
+   "linha_fina": "Opposition leader Gadi Eisenkot stated he has formed a new coalition to seek parliamentary approval.",
+   "corpo": [
+    "Israeli opposition leader Gadi Eisenkot announced that he has formed a new government to be submitted for parliamentary approval, aiming to succeed current Prime Minister Benjamin Netanyahu.",
+    "According to reports from AP News, Reuters, and The Guardian, the coalition brings together allies united by the goal of replacing the current administration amidst ongoing regional conflicts and domestic divisions."
+   ],
+   "por_que_importa": "Shifts in Israel's political leadership can influence geopolitical stability in the Middle East, with potential spillover effects on financial markets and the energy sector.",
+   "o_que_nao_se_confirmou": [
+    "The final outcome of the parliamentary vote and the official inauguration of the new government."
+   ]
+  },
+  "chapeu": {
+   "pt": "Oriente Médio",
+   "en": "Middle East"
+  },
+  "tags": [
+   "israel",
+   "netanyahu",
+   "eisenkot",
+   "politica",
+   "oriente-medio"
+  ],
+  "entidades": [
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu",
+   "AP News",
+   "Reuters",
+   "The Guardian",
+   "Parlamento"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "AP News",
+    "titulo": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "Eisenkot to become Israel’s new PM, ousting Netanyahu and promising change",
+    "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lideres-ultraortodoxos-avaliam-alianca-c-048269",
+  "slug": "lideres-ultraortodoxos-avaliam-alianca-com-eisenkot-em-israel-048269",
+  "publicado_em": "2026-12-06T19:38:29Z",
+  "atualizado_em": "2026-12-06T19:38:29Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Líderes ultraortodoxos avaliam aliança com Eisenkot em Israel",
+   "linha_fina": "Negociações ocorrem próximo ao término do prazo estabelecido para a formação de um novo governo.",
+   "corpo": [
+    "Lideranças políticas ultraortodoxas em Israel estão em negociações para integrar uma possível coalizão governista liderada por Gadi Eisenkot, principal rival do primeiro-ministro Benjamin Netanyahu.",
+    "O prazo estipulado para a conclusão das articulações políticas e formação de um governo alternativo encerra-se no domingo, conforme noticiado pela imprensa internacional com base em apurações do The Guardian."
+   ],
+   "por_que_importa": "Instabilidades políticas no Oriente Médio costumam influenciar os mercados globais, com reflexos diretos sobre a cotação do petróleo e o apetite por risco em ativos de segurança.",
+   "o_que_nao_se_confirmou": [
+    "O resultado final das negociações sobre a entrada dos partidos ultraortodoxos na coalizão."
+   ]
+  },
+  "en": {
+   "titulo": "Israeli ultra-Orthodox leaders weigh joining Eisenkot coalition",
+   "linha_fina": "Discussions take place as the deadline approaches for the formation of a new government.",
+   "corpo": [
+    "Ultra-Orthodox political leaders in Israel are discussing joining a prospective governing coalition led by Gadi Eisenkot, the chief rival to Prime Minister Benjamin Netanyahu.",
+    "The self-imposed deadline for these political negotiations and the establishment of an alternative government is set to expire on Sunday, according to reports covered by international media."
+   ],
+   "por_que_importa": "Political instability in the Middle East frequently impacts global markets, with direct effects on oil prices and investor risk sentiment.",
+   "o_que_nao_se_confirmou": [
+    "The final outcome of negotiations regarding the entry of ultra-Orthodox parties into the coalition."
+   ]
+  },
+  "chapeu": {
+   "pt": "Oriente Médio",
+   "en": "Middle East"
+  },
+  "tags": [
+   "israel",
+   "geopolitica",
+   "economia",
+   "mercados"
+  ],
+  "entidades": [
+   "Gadi Eisenkot",
+   "Benjamin Netanyahu"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+    "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQY0lvWWdjMXBfQTlhNmJJZGViakhHU21CZGxwYU1MRlBtRjlZWFNjWGZSbTRVbnJobGlzb0VwR3RPQ0RUSVBFbExkRDFDVFUtaVRDVjE3bENKYnh5MzgyUUxmY1FKSUlfTDFjZWlKLWxfMGd0T3FSYktyUVBDM01uclhNWm1vdXRra3FKb2pIZnQtNkNXT1k1b0RHUTVycG9jZUNXeGlPUV9ZMUlQS0ZIaWQwZ3J2SWdrZ0N5amNIeWpDTXowbnpnNnM1LXFQUQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "The New York Times",
+    "titulo": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHh4RGZYc1J3U0JFb2lMUGkxWE9oZkpCMnBJQ1cxNTV1UWtJc2d3dHIxSDg0cFpoZnhRRVZqUFpmbDg1X2pBRnUtQkhhV2FvTlNMNlBySVM3V3pOMXJQd2czTjNNZklzX2g3N0xWZWVwWHA0NFVzRWczZHY3VTJqZGtsb3EzemlaSDNPZEUxUm15UjAtWlIwdw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "bolsas-dos-eua-passam-a-operar-por-23-ho-f65949",
+  "slug": "bolsas-dos-eua-passam-a-operar-por-23-horas-diarias-f65949",
+  "publicado_em": "2026-12-06T19:38:40Z",
+  "atualizado_em": "2026-12-06T19:38:40Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bolsas dos EUA passam a operar por 23 horas diárias",
+   "linha_fina": "Mercados financeiros americanos adotam sessões de negociação estendidas para investidores individuais.",
+   "corpo": [
+    "As bolsas de valores nos Estados Unidos iniciaram um formato de operação estendida, viabilizando transações ao longo de 23 horas diárias.",
+    "A nova janela de funcionamento foi detalhada por veículos especializados de economia e finanças, que acompanham a adaptação do mercado acionário a esse período ampliado de atividades."
+   ],
+   "por_que_importa": "A ampliação do horário de negociação altera a dinâmica de liquidez e o acesso de investidores individuais aos mercados acionários americanos durante o período noturno.",
+   "o_que_nao_se_confirmou": [
+    "O volume exato de negociações executado durante o novo período noturno em seu primeiro dia."
+   ]
+  },
+  "en": {
+   "titulo": "US stock exchanges shift to 23-hour trading sessions",
+   "linha_fina": "American financial markets adopt extended trading hours to accommodate individual investors.",
+   "corpo": [
+    "Stock exchanges in the United States have implemented an extended operating framework, enabling transactions for 23 hours a day.",
+    "The new trading window has been covered by specialized economic and financial publications monitoring how the stock market adapts to this prolonged period of activity."
+   ],
+   "por_que_importa": "Expanding trading hours alters liquidity dynamics and individual investor access to US equity markets during the overnight period.",
+   "o_que_nao_se_confirmou": [
+    "The exact trading volume executed during the new overnight period on its first day."
+   ]
+  },
+  "chapeu": {
+   "pt": "Bolsas",
+   "en": "Markets"
+  },
+  "tags": [
+   "bolsa",
+   "eua",
+   "mercados",
+   "acoes",
+   "economia"
+  ],
+  "entidades": [
+   "MarketWatch",
+   "Barron's",
+   "The Wall Street Journal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "MarketWatch",
+    "titulo": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+    "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "MarketWatch",
+    "titulo": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJCWGdGLVhxVWpQOGpURGo5dWhIOHBQazN5T01jRXpqNkRtNGZqR3lCNkd2X3dEMnA3SGVhM1JseDJSNVVDT1hRb3g1YVhzclhYSUIwRE8wZDJ0eUVpQnJLejU5OEJiOU9JUGVaSDZEVTZ3YVhlU2dWZmpnMkRPN0Y0X1dmMGQ1c0Z5bVJqSFFJS2VMWlQtZHJpc0ZpX203bks0Q3BUWnRUbVB1aEwzdA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Barron's",
+    "titulo": "How 23-Hour Stock Trading Will Change the Market Starting Today",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUMwUVU5ZnN4SWRQb25CNlZmcTBwZzZTRXN1eHFNZzVvV3ZDeFRPUzZXd191TFNpaW4tTzQwRXY3Rmk5SFNUaFdqRDVjYUtmalg3cVRVVlRSdFFIOE5kYnBOUzhham1fOW5CckFqYWRDYUFDS1FsVy1MakJqbV9kbGI4ZWVSQ2s?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "uso-de-inteligencia-artificial-em-proble-59c08e",
+  "slug": "uso-de-inteligencia-artificial-em-problema-matematico-gera-impasse-sob-59c08e",
+  "publicado_em": "2026-12-06T19:38:53Z",
+  "atualizado_em": "2026-12-06T19:38:53Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Uso de inteligência artificial em problema matemático gera impasse sobre prêmio",
+   "linha_fina": "Matemático relata auxílio do sistema Claude para resolver um dos desafios da área, levantando debates no Instituto Clay.",
+   "corpo": [
+    "Um pesquisador afirmou ter solucionado a hipótese de Riemann com o suporte da ferramenta de inteligência artificial Claude, desenvolvida pela Anthropic.",
+    "A situação gerou discussões sobre os critérios e a elegibilidade para o recebimento de uma premiação de US$ 1 milhão oferecida pelo Instituto de Matemática Clay.",
+    "Veículos internacionais repercutiram o caso, que coloca em pauta o papel de recursos tecnológicos avançados em pesquisas acadêmicas de alta complexidade."
+   ],
+   "por_que_importa": "A discussão sobre descobertas científicas mediadas por algoritmos afeta o reconhecimento de patentes, direitos de propriedade intelectual e o financiamento de pesquisas de ponta.",
+   "o_que_nao_se_confirmou": [
+    "A decisão final do Instituto Clay sobre a concessão do prêmio de US$ 1 milhão ao autor da pesquisa mediada por IA."
+   ]
+  },
+  "en": {
+   "titulo": "AI usage in mathematical problem creates debate over award eligibility",
+   "linha_fina": "Mathematician reports assistance from the Claude system to solve a major challenge, sparking discussions at the Clay Institute.",
+   "corpo": [
+    "A researcher stated they solved the Riemann hypothesis with the support of the artificial intelligence tool Claude, developed by Anthropic.",
+    "The situation sparked discussions regarding the criteria and eligibility for receiving a $1 million prize offered by the Clay Mathematics Institute.",
+    "International outlets covered the case, highlighting the role of advanced technological resources in highly complex academic research."
+   ],
+   "por_que_importa": "Discussions on algorithm-mediated scientific discoveries impact the recognition of patents, intellectual property rights, and the funding of cutting-edge research.",
+   "o_que_nao_se_confirmou": [
+    "The final decision by the Clay Institute regarding the award of the $1 million prize to the author of the AI-mediated research."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "tags": [
+   "inteligencia-artificial",
+   "matematica",
+   "tecnologia",
+   "premio"
+  ],
+  "entidades": [
+   "Claude",
+   "Anthropic",
+   "Instituto de Matemática Clay"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "IA ajudou a solucionar 'grande mistério da matemática', mas quem fica com prêmio de US$ 1 milhão?",
+    "url": "https://www.bbc.com/portuguese/articles/cq20xk5gjmg7o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "IA ajudou a resolver mistério matemático. Quem fica com prêmio?",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52dFNHc19rWEZ6a1lUdFAwOTRVbzJWMi0wV3lQVWhJUnhFNzBsUUZDblJKdnYtTWVIbVhIV01fcGViTEFDVFVIbzBFVFo4WDQyc3ZVUzZOS252SXVUanVET3MxZ9IBaEFVX3lxTE9TbUdTUnl4aVVKazJZbkU3STZUdmhWQ3Y2R1ROS0Y4a0RDWEJlR001SHZ3OFJxa3BxMWlYbFBvbXBTX3FqMkdyU0Y1Z1g1NVk3SDk0NmdHV0NMZjJIQ1R6X3U0QmxraHNz?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Business Insider",
+    "titulo": "Claude helped crack the Riemann Hypothesis. Now comes the $1 million question.",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEpKeUJiMkQ3TGZQN0hkamNzTnA4MDZockZvN1lYRmR5WW9iX3pnQ2cxSFpDOGVqNWt5SjRlWXp2Z1pCU3RNdW9VeU9Bb1hnMGZvUG1qRHlhU1ZlSkxkd0F3QlpudmxhQnJRd1kwTXJaaWxiNmlPaWlmQVlQMGt2SFFxZGZVZ1c0RUx3UWJrd1NXaFF4S0RIQjUyYjY?oc=5",
     "tipo": "checagem"
    }
   ],

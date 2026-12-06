@@ -1,0 +1,124 @@
+{
+ "itens": [
+  {
+   "simbolo": "^BVSP",
+   "pt": "Ibovespa",
+   "en": "Ibovespa",
+   "valor": "170.284",
+   "pct": "-0,25%",
+   "sobe": false,
+   "data": "2026-12-04",
+   "hora": "18:18",
+   "_raw": {
+    "preco": 170284.48,
+    "anterior": 170703.0,
+    "variacao_pct": -0.24517436717572672,
+    "data": "2026-12-04",
+    "hora": "18:18"
+   }
+  },
+  {
+   "simbolo": "BRL=X",
+   "pt": "Dólar",
+   "en": "USD/BRL",
+   "valor": "R$ 5,6846",
+   "pct": "+0,46%",
+   "sobe": true,
+   "data": "2026-12-06",
+   "hora": "15:39",
+   "_raw": {
+    "preco": 5.6846,
+    "anterior": 5.6585001945495605,
+    "variacao_pct": 0.46124952819792675,
+    "data": "2026-12-06",
+    "hora": "15:39"
+   }
+  },
+  {
+   "simbolo": "^GSPC",
+   "pt": "S&P 500",
+   "en": "S&P 500",
+   "valor": "7.297",
+   "pct": "-1,47%",
+   "sobe": false,
+   "data": "2026-12-04",
+   "hora": "18:45",
+   "_raw": {
+    "preco": 7297.07,
+    "anterior": 7405.97998046875,
+    "variacao_pct": -1.4705681186820696,
+    "data": "2026-12-04",
+    "hora": "18:45"
+   }
+  },
+  {
+   "simbolo": "^IXIC",
+   "pt": "Nasdaq",
+   "en": "Nasdaq",
+   "valor": "24.187",
+   "pct": "-2,37%",
+   "sobe": false,
+   "data": "2026-12-04",
+   "hora": "19:15",
+   "_raw": {
+    "preco": 24186.78,
+    "anterior": 24773.01953125,
+    "variacao_pct": -2.3664435839583,
+    "data": "2026-12-04",
+    "hora": "19:15"
+   }
+  },
+  {
+   "simbolo": "^DJI",
+   "pt": "Dow Jones",
+   "en": "Dow Jones",
+   "valor": "50.761",
+   "pct": "-0,77%",
+   "sobe": false,
+   "data": "2026-12-04",
+   "hora": "18:48",
+   "_raw": {
+    "preco": 50760.79,
+    "anterior": 51156.87109375,
+    "variacao_pct": -0.7742480829684428,
+    "data": "2026-12-04",
+    "hora": "18:48"
+   }
+  },
+  {
+   "simbolo": "BZ=F",
+   "pt": "Petróleo Brent",
+   "en": "Brent crude",
+   "valor": "US$ 91,63",
+   "pct": "-1,41%",
+   "sobe": false,
+   "data": "2026-12-04",
+   "hora": "18:59",
+   "_raw": {
+    "preco": 91.63,
+    "anterior": 92.94000244140625,
+    "variacao_pct": -1.4095141026407187,
+    "data": "2026-12-04",
+    "hora": "18:59"
+   }
+  },
+  {
+   "simbolo": "BTC-USD",
+   "pt": "Bitcoin",
+   "en": "Bitcoin",
+   "valor": "US$ 46.042",
+   "pct": "-0,00%",
+   "sobe": false,
+   "data": "2026-12-06",
+   "hora": "16:38",
+   "_raw": {
+    "preco": 46041.87,
+    "anterior": 46041.87109375,
+    "variacao_pct": -2.375555052669398e-06,
+    "data": "2026-12-06",
+    "hora": "16:38"
+   }
+  }
+ ],
+ "em": "2026-12-06T19:38:55Z"
+}
