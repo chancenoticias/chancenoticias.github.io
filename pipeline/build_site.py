@@ -7,7 +7,7 @@ from html import escape
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from .newsroom import TEMAS
+from .newsroom import TEMAS, tema_valido
 from .related import afins
 from .util import ROOT, iso, now_utc
 
@@ -161,6 +161,7 @@ def build(artigos, max_home=80):
     artigos = sorted(artigos, key=lambda a: a["publicado_em"], reverse=True)
     por_id = {a["id"]: a for a in artigos}
     for a in artigos:
+        a["tema"] = tema_valido(a.get("tema"))
         a["url"] = {"pt": f"materia/{a['slug']}.html", "en": f"en/story/{a['slug']}.html"}
         if a.get("foto"):
             a["capa"] = a["faixa"] = f"static/fotos/{a['foto']['arquivo']}"

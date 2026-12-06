@@ -55,7 +55,7 @@ class Gemini:
         if r.status_code != 200:
             raise AIUnavailable(f"Groq HTTP {r.status_code}: {r.text[:300]}")
         text = r.json()["choices"][0]["message"]["content"]
-        return extract_json(text) if want_json else text
+        return como_objeto(extract_json(text)) if want_json else text
 
     def _ask_gemini(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
                     temperature: float = 0.2):
@@ -103,7 +103,19 @@ class Gemini:
                 fontes.append({"titulo": web.get("title", ""), "url": web["uri"]})
         if not want_json:
             return text, fontes
-        return extract_json(text), fontes
+        return como_objeto(extract_json(text)), fontes
+
+
+def como_objeto(v):
+    """A IA às vezes embrulha o objeto numa lista; desembrulha."""
+    if isinstance(v, list):
+        objs = [x for x in v if isinstance(x, dict)]
+        if len(objs) == 1:
+            return objs[0]
+        return {"itens": v}
+    if not isinstance(v, dict):
+        raise AIUnavailable("resposta da IA em formato inesperado")
+    return v
 
 
 def extract_json(text: str):

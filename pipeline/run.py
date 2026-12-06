@@ -116,27 +116,33 @@ def ciclo():
         for _, cid, g, d in candidatos[:MAX_STORIES]:
             if ai.remaining() < RESERVA_COMENTARIOS + 4 or ai.uso["chamadas"] - inicio >= teto_ciclo:
                 break  # o que ficar no "pool" é avaliado no próximo ciclo
-            titulo = g["itens"][0]["title"]
-            log("checando:", titulo)
-            max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
-            chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
-            v = chk.get("veredito")
-            publica = v in ("confirmado", "parcialmente_confirmado") or (
-                v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
-            retirar(g)
-            if not publica:
-                rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": v, "fontes": g["publishers"]})
-                log("  não publicado:", v)
+            try:
+                titulo = g["itens"][0]["title"]
+                log("checando:", titulo)
+                max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
+                chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
+                v = chk.get("veredito")
+                publica = v in ("confirmado", "parcialmente_confirmado") or (
+                    v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
+                retirar(g)
+                if not publica:
+                    rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": v, "fontes": g["publishers"]})
+                    log("  não publicado:", v)
+                    continue
+                texto = redigir(ai, g, d, chk, fotos)
+                art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
+                if art["id"] in por_id:
+                    continue
+                artigos.append(art)
+                por_id[art["id"]] = art
+                log("  publicado:", art["pt"]["titulo"])
+                if d.get("sugerir_opiniao"):
+                    editorial.pedir_opiniao(art, d.get("motivo", ""), ed, site_url)
+            except AIUnavailable:
+                raise
+            except Exception as e:  # uma notícia com problema não derruba o ciclo
+                log("  erro nesta notícia, pulando:", repr(e)[:200])
                 continue
-            texto = redigir(ai, g, d, chk, fotos)
-            art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
-            if art["id"] in por_id:
-                continue
-            artigos.append(art)
-            por_id[art["id"]] = art
-            log("  publicado:", art["pt"]["titulo"])
-            if d.get("sugerir_opiniao"):
-                editorial.pedir_opiniao(art, d.get("motivo", ""), ed, site_url)
         state["rejeitados"] = rejeitados[-200:]
     except AIUnavailable as e:
         log("IA não usada neste ciclo:", e)
