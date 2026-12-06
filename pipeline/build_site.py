@@ -171,12 +171,24 @@ def build(artigos, max_home=80):
             a["faixa"] = f"img/capas/{a['id']}-b.svg"
             (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
+    from . import og
+    og_site = og.gerar_capa_site(OUT)
+    for a in artigos:
+        a["og"] = {}
+        for lang in ("pt", "en"):
+            rot = ((a.get("chapeu") or {}).get(lang)) or TEMAS[a["tema"]][0 if lang == "pt" else 1]
+            try:
+                a["og"][lang] = og.gerar(a, OUT, rot, lang)
+            except Exception as e:
+                print("[crivo] imagem de prévia falhou:", a["id"], e)
+                a["og"][lang] = og_site
+
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     from .util import load_json
     mercado = load_json("mercado.json", {})
     for i in mercado.get("itens", []):
         i.pop("_raw", None)
-    comum = dict(mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
+    comum = dict(site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
 
     def render(tpl, dest, lang, root, **kw):
         html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)
@@ -204,3 +216,4 @@ def build(artigos, max_home=80):
         a.pop("url", None)
         a.pop("capa", None)
         a.pop("faixa", None)
+        a.pop("og", None)

@@ -28,6 +28,13 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Cache das imagens de prévia
+        uses: actions/cache@v4
+        with:
+          path: og-cache
+          key: og-${{ github.run_id }}
+          restore-keys: og-
+
       - name: Ciclo (coleta, triagem, checagem, redação, site)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

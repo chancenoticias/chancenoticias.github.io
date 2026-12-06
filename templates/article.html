@@ -6,6 +6,11 @@
 <meta property="og:title" content="{{ L.titulo }}">
 <meta property="og:description" content="{{ L.linha_fina or '' }}">
 <meta property="og:type" content="article">
+<meta property="og:url" content="{{ site_url }}{{ a.url[lang] }}">
+<meta property="og:image" content="{{ site_url }}{{ a.og[lang] }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ L.titulo }}">
+<link rel="canonical" href="{{ site_url }}{{ a.url[lang] }}">
 {% endblock %}
 {% block other_lang %}{{ root }}{{ a.url['en' if lang == 'pt' else 'pt'] }}{% endblock %}
 {% block main %}
