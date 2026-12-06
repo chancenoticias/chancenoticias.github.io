@@ -2,7 +2,10 @@ name: Atualizar Crivo
 
 on:
   schedule:
-    - cron: "7,37 * * * *"   # a cada 30 min (minutos 7 e 37, fora do horário de pico do GitHub)
+    # Horários em UTC (Brasília = UTC-3). Espelho em pipeline/run.py (AGENDA_UTC).
+    # 6h-9h e 18h-22h: de hora em hora | 9h-18h: a cada 30 min | madrugada: só às 3h
+    - cron: "0 0,1,6,9-23 * * *"   # 21h,22h, 3h, 6h..20h de Brasília (hora cheia)
+    - cron: "30 12-20 * * *"       # 9h30..17h30 de Brasília
   workflow_dispatch: {}       # botão "Run workflow" para rodar na hora
 
 permissions:

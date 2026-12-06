@@ -34,6 +34,18 @@ def carregar_fotos():
     return [f for f in fotos if (ROOT / "static" / "fotos" / f["arquivo"]).exists()]
 
 
+# Agenda em UTC (Brasília = UTC-3), espelho do cron em .github/workflows/atualizar.yml:
+# 6h-9h de hora em hora, 9h-18h a cada 30 min, 18h-22h de hora em hora, madrugada só às 3h.
+AGENDA_UTC = sorted({(h, 0) for h in [0, 1, 6] + list(range(9, 24))} | {(h, 30) for h in range(12, 21)})
+
+
+def ciclos_restantes_hoje(agora):
+    """Ciclos agendados até a virada do dia UTC, contando o atual (que pode ter começado atrasado)."""
+    m = agora.hour * 60 + agora.minute
+    futuros = [1 for h, mi in AGENDA_UTC if h * 60 + mi > m]
+    return 1 + len(futuros)
+
+
 def ciclo():
     state = load_json("state.json", {})
     artigos = load_json("articles.json", [])
@@ -111,8 +123,7 @@ def ciclo():
         # 4. checagem e redação
         # ritmo: divide a cota que sobrou pelos ciclos restantes do dia (UTC), para não esgotar cedo
         agora = now_utc()
-        min_restantes = (24 * 60) - (agora.hour * 60 + agora.minute)
-        ciclos_restantes = max(1, min_restantes // 30)
+        ciclos_restantes = ciclos_restantes_hoje(agora)
         teto_ciclo = max(5, (ai.remaining() - RESERVA_COMENTARIOS) // ciclos_restantes)
         inicio = ai.uso["chamadas"]
         fotos = carregar_fotos()
