@@ -8,6 +8,8 @@ import requests
 
 from .util import log, now_utc
 
+MIN_INTERVALO = float(os.environ.get("GEMINI_MIN_INTERVAL") or "6")  # segundos entre chamadas (limite por minuto)
+GROQ_API = "https://api.groq.com/openai/v1/chat/completions"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 
 
@@ -26,12 +28,37 @@ class Gemini:
             uso.clear()
             uso.update({"dia": today, "chamadas": 0, "com_busca": 0})
         self.uso = uso
+        self._ultima = 0.0
+        self.groq_key = os.environ.get("GROQ_API_KEY", "")
+        self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
 
     def remaining(self) -> int:
         return self.daily_budget - self.uso["chamadas"]
 
     def ask(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
             temperature: float = 0.2):
+        try:
+            return self._ask_gemini(prompt, system, search, want_json, temperature)
+        except AIUnavailable as e:
+            if not self.groq_key or search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
+                raise
+            log("Gemini indisponível, usando Groq:", str(e)[:120])
+            return self._ask_groq(prompt, system, want_json, temperature), []
+
+    def _ask_groq(self, prompt, system, want_json, temperature):
+        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+        body = {"model": self.groq_model, "messages": msgs, "temperature": temperature}
+        if want_json:
+            body["response_format"] = {"type": "json_object"}
+        r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
+        self.uso["chamadas"] += 1
+        if r.status_code != 200:
+            raise AIUnavailable(f"Groq HTTP {r.status_code}: {r.text[:300]}")
+        text = r.json()["choices"][0]["message"]["content"]
+        return extract_json(text) if want_json else text
+
+    def _ask_gemini(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
+                    temperature: float = 0.2):
         """Retorna (resposta, fontes_da_busca). resposta é dict/list se want_json."""
         if not self.key:
             raise AIUnavailable("GEMINI_API_KEY não configurada")
@@ -48,7 +75,11 @@ class Gemini:
         elif want_json:
             body["generationConfig"]["responseMimeType"] = "application/json"
 
+        espera = MIN_INTERVALO - (time.time() - self._ultima)
+        if espera > 0:
+            time.sleep(espera)
         for attempt in range(4):
+            self._ultima = time.time()
             r = requests.post(API.format(model=self.model), json=body, timeout=120,
                               headers={"x-goog-api-key": self.key})
             if r.status_code in (429, 500, 502, 503, 504):

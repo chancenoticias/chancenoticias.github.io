@@ -15,6 +15,7 @@ from . import editorial
 from .ai import AIUnavailable, Gemini
 from .build_site import build
 from .collect import cluster, collect, prune_seen
+from .search import Tavily
 from .newsroom import montar_artigo, redigir, triage, verificar
 from .util import ROOT, iso, load_json, log, now_utc, save_json
 
@@ -37,6 +38,7 @@ def ciclo():
     artigos = load_json("articles.json", [])
     por_id = {a["id"]: a for a in artigos}
     ai = Gemini(state)
+    tavily = Tavily(state)
     site_url = os.environ.get("SITE_URL", "")
     ed = state.setdefault("editorial", {})
 
@@ -112,7 +114,7 @@ def ciclo():
             titulo = g["itens"][0]["title"]
             log("checando:", titulo)
             max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
-            chk, _, fontes_busca = verificar(ai, g, d, max_nivel)
+            chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
             v = chk.get("veredito")
             publica = v in ("confirmado", "parcialmente_confirmado") or (
                 v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
@@ -142,7 +144,7 @@ def ciclo():
     save_json("state.json", state)
     save_json("articles.json", artigos)
     build(artigos)
-    log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}")
+    log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}; buscas Tavily: {tavily.uso} (teto hoje {tavily.teto_hoje})")
 
 
 def mock():

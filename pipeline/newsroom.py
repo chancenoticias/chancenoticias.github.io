@@ -1,7 +1,7 @@
 """Triagem, checagem em até 3 níveis e redação das matérias (PT/EN)."""
 import json
 
-from .ai import AIUnavailable, resolve_redirect
+from .search import google_news
 from .util import iso, log, now_utc, slugify
 
 TEMAS = {
@@ -53,6 +53,8 @@ Para CADA grupo devolva um objeto com:
 - mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato (inclusive em outra língua) ou null
 - ja_coberto_por: id de matéria já publicada sobre o mesmo fato, ou null
 - sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
+- consulta_busca: 3 a 8 palavras-chave para buscar o MESMO fato em outros veículos, na língua da notícia
+- consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
 - motivo: até 15 palavras
 
 Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
@@ -64,51 +66,69 @@ Devolva {{"grupos": [ ... ]}}."""
 
 # ---------------------------------------------------------------- checagem
 NIVEIS = {
-    1: "Nível 1 — confirme o fato central em fontes independentes e confiáveis, de preferência na fonte primária (órgão oficial, documento, comunicado, dado publicado).",
-    2: "Nível 2 — aprofunde: localize o documento, lei, decreto, comunicado, ata, dado ou declaração ORIGINAL e confira se o que está sendo noticiado corresponde ao que o original diz.",
-    3: "Nível 3 — investigue o contexto e o histórico: origem antiga da informação, versões anteriores, distorções conhecidas, dados históricos que confirmem ou desmintam.",
+    1: "Nível 1 — o fato central está confirmado por fontes independentes e confiáveis (agências, grandes veículos, órgãos oficiais)?",
+    2: "Nível 2 — com os resultados de busca abaixo, o documento, dado, comunicado ou declaração ORIGINAL confirma o que está sendo noticiado?",
+    3: "Nível 3 — com os resultados abaixo sobre contexto e histórico (origem antiga, versões anteriores, distorções conhecidas), o fato se sustenta?",
 }
 
 
-def verificar(ai, cluster, decisao, max_nivel):
-    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300], "link": i["link"]}
-             for i in cluster["itens"][:6]]
-    historico, fontes_busca = [], []
+def verificar(ai, tavily, cluster, decisao, max_nivel):
+    """Retorna (resultado_final, historico, resultados_de_busca_usados)."""
+    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300]} for i in cluster["itens"][:6]]
+    lang = cluster["itens"][0].get("lang", "pt")
+    consulta = decisao.get("consulta_busca") or cluster["itens"][0]["title"]
+    historico, usados = [], []
     resultado = None
     for nivel in range(1, max_nivel + 1):
+        if nivel == 1:
+            busca = google_news(consulta, lang)
+            if lang == "pt" and decisao.get("consulta_busca_en"):
+                busca += google_news(decisao["consulta_busca_en"], "en")[:6]
+        else:
+            if not tavily.disponivel():
+                log("  busca de aprofundamento indisponível hoje (cota do Tavily)")
+                break
+            q = (resultado or {}).get("proxima_consulta") or consulta
+            busca = tavily.buscar(q) or []
+        usados.extend(busca)
         prompt = f"""{NIVEIS[nivel]}
-Use a busca do Google. Data de hoje (UTC): {iso(now_utc())}.
+Data de hoje (UTC): {iso(now_utc())}.
 
-Notícia a checar (como apareceu nos veículos):
+Notícia a checar (como apareceu nos veículos monitorados):
 {json.dumps(itens, ensure_ascii=False)}
+
+Resultados de busca deste nível:
+{json.dumps(busca, ensure_ascii=False)}
 
 Achados dos níveis anteriores:
 {json.dumps(historico, ensure_ascii=False)}
 
+Critérios:
+- "confirmado": o fato central aparece em pelo menos 2 fontes independentes e confiáveis, ou numa fonte oficial/primária.
+- "parcialmente_confirmado": o núcleo se confirma, mas detalhes não.
+- "falso": há evidência clara em contrário.
+- "precisa_aprofundar": depende de documento original ou de contexto histórico que ainda não apareceu.
+- "nao_confirmado": não há base suficiente.
+Use só o que está acima; não presuma nada.
+
 Devolva JSON:
-{{"veredito": "confirmado" | "parcialmente_confirmado" | "nao_confirmado" | "falso" | "precisa_aprofundar",
+{{"veredito": "...",
   "fato_central": "uma frase neutra",
   "fatos_confirmados": ["..."],
   "pontos_nao_confirmados": ["..."],
   "distorcoes_encontradas": ["..."],
-  "evidencias": [{{"descricao": "...", "fonte": "nome do órgão ou veículo", "url": "se tiver"}}],
-  "proxima_pergunta": "o que o próximo nível precisa investigar, ou null"}}
-Use "precisa_aprofundar" apenas se a resposta depender de documento original ou contexto histórico que ainda não foi localizado."""
-        try:
-            resp, fontes = ai.ask(prompt, system=SISTEMA, search=True)
-        except AIUnavailable:
-            raise
-        fontes_busca.extend(fontes)
+  "evidencias": [{{"descricao": "...", "fonte": "...", "url": "copie EXATAMENTE uma url dos resultados acima, ou vazio"}}],
+  "proxima_consulta": "consulta curta (3 a 8 palavras) para o próximo nível buscar o documento original ou o contexto, ou null"}}"""
+        resp, _ = ai.ask(prompt, system=SISTEMA)
         resp["nivel"] = nivel
         historico.append(resp)
         resultado = resp
-        v = resp.get("veredito")
-        log(f"  checagem nível {nivel}: {v}")
-        if v != "precisa_aprofundar":
+        log(f"  checagem nível {nivel}: {resp.get('veredito')}")
+        if resp.get("veredito") != "precisa_aprofundar":
             break
     if resultado and resultado.get("veredito") == "precisa_aprofundar":
         resultado["veredito"] = "nao_confirmado"
-    return resultado, historico, fontes_busca
+    return resultado, historico, usados
 
 
 # ---------------------------------------------------------------- redação
@@ -156,16 +176,14 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
             continue
         vistos.add(i["link"])
         fontes.append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
+    permitidas = {b["url"]: b for b in fontes_busca if b.get("url")}
     for ev in checagem.get("evidencias", []) or []:
         url = (ev.get("url") or "").strip()
-        if url.startswith("http") and url not in vistos:
+        if url in permitidas and url not in vistos:  # nunca publica link que não veio da busca
             vistos.add(url)
-            fontes.append({"nome": ev.get("fonte", ""), "titulo": ev.get("descricao", ""), "url": url, "tipo": "checagem"})
-    for fb in fontes_busca[:6]:
-        url = resolve_redirect(fb["url"])
-        if url not in vistos:
-            vistos.add(url)
-            fontes.append({"nome": fb.get("titulo", ""), "titulo": fb.get("titulo", ""), "url": url, "tipo": "checagem"})
+            b = permitidas[url]
+            fontes.append({"nome": b.get("fonte") or ev.get("fonte", ""), "titulo": b.get("titulo") or ev.get("descricao", ""),
+                           "url": url, "tipo": "checagem"})
 
     foto = None
     fid = texto.get("foto_id")
