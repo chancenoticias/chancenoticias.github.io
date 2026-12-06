@@ -19,7 +19,7 @@
     {% if a.atualizado_em != a.publicado_em %} · {{ t.updated_short }} <time data-abs="{{ a.atualizado_em }}">{{ a.atualizado_em }}</time>{% endif %}</p>
 
   <figure class="hero">
-    <img src="{{ root }}{{ a.capa }}" alt="{{ a.foto.descricao if a.foto else '' }}">
+    <img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="{{ a.foto.descricao if a.foto else '' }}">
     {% if a.foto %}<figcaption>{{ t.illustrative }} · {{ a.foto.credito }}</figcaption>{% endif %}
   </figure>
 
@@ -67,7 +67,7 @@
     <div class="rel-grid">
     {% for r in afins %}
       <a class="rel" href="{{ root }}{{ r.url[lang] }}">
-        <img src="{{ root }}{{ r.capa }}" alt="" loading="lazy">
+        <img src="{{ root }}{{ r.capa }}?v={{ build_id }}" alt="" loading="lazy">
         <span>{{ r[lang].titulo }}</span>
       </a>
     {% endfor %}

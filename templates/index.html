@@ -9,7 +9,7 @@
   <section class="hero-row">
     {% set a = destaques[0] %}
     <article class="hero-main">
-      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}" alt=""></a>
+      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt=""></a>
       <p class="kicker">{{ chapeu(a) }}</p>
       <h2><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h2>
       <p class="dek">{{ a[lang].linha_fina or '' }}</p>
@@ -18,7 +18,7 @@
     <div class="hero-side">
       {% for a in destaques[1:4] %}
       <article class="side-item">
-        <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}" alt="" loading="lazy"></a>
+        <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
         <div>
           <p class="kicker">{{ chapeu(a) }}</p>
           <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
@@ -57,7 +57,7 @@
     <div class="tema-grid">
       {% set a = lista[0] %}
       <article class="tema-lead">
-        <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}" alt="" loading="lazy"></a>
+        <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
         <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
       </article>
       <ul class="tema-list">
@@ -81,7 +81,7 @@
     <article class="card" data-tema="{{ a.tema }}" data-regiao="{{ a.regiao }}"
              data-formato="{{ a.formato }}{% if a.comentario %} comentada{% endif %}"
              data-texto="{{ (L.titulo ~ ' ' ~ (L.linha_fina or '') ~ ' ' ~ a.tags|join(' ') ~ ' ' ~ a.entidades|join(' '))|lower }}">
-      <a href="{{ root }}{{ a.url[lang] }}"><img class="cover" src="{{ root }}{{ a.capa }}" alt="" loading="lazy"></a>
+      <a href="{{ root }}{{ a.url[lang] }}"><img class="cover" src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
       <div class="card-body">
         <div class="meta"><span class="kicker">{{ chapeu(a) }}</span>{% include "badge.html" %}</div>
         <h2><a href="{{ root }}{{ a.url[lang] }}">{{ L.titulo }}</a></h2>
