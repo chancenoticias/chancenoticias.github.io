@@ -8,11 +8,15 @@ TEMAS = {
     "politica": ("Política", "Politics"),
     "economia": ("Economia", "Economy"),
     "mercados": ("Finanças e mercados", "Finance & markets"),
-    "energia": ("Energia e commodities", "Energy & commodities"),
     "geopolitica": ("Geopolítica", "Geopolitics"),
-    "empresas": ("Empresas", "Companies"),
-    "tecnologia": ("Tecnologia", "Technology"),
 }
+# assuntos que entram em Economia (empresas, energia, commodities, tecnologia com efeito econômico)
+TEMA_ALIAS = {"empresas": "economia", "energia": "economia", "commodities": "economia", "tecnologia": "economia"}
+
+
+def tema_valido(t):
+    t = TEMA_ALIAS.get(t, t)
+    return t if t in TEMAS else "economia"
 
 SISTEMA = """Você é o editor-chefe de um agregador de notícias com checagem, chamado Crivo.
 Princípios inegociáveis:
@@ -49,7 +53,7 @@ Para CADA grupo devolva um objeto com:
 - cid
 - decisao: "publicar" (relevante e pronto para checagem), "aguardar" (relevante, mas cedo demais ou com uma fonte só pouco confiável; reavaliar no próximo ciclo) ou "descartar"
 - relevancia: 0 a 10 (impacto em economia, mercados ou política com efeito econômico; 10 = move mercados globais)
-- tema: um de {list(TEMAS)}
+- tema: um de {list(TEMAS)} (empresas, energia, commodities e tecnologia com efeito econômico entram em "economia")
 - regiao: "brasil" ou "mundo"
 - tipo: "fato_simples" (anúncio oficial, dado divulgado, decisão formal), "afirmacao_polemica" (declaração, acusação, número contestado, tema com histórico complexo) ou "boato_circulando" (alegação viral sem base clara)
 - mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato (inclusive em outra língua) ou null
@@ -139,7 +143,7 @@ def redigir(ai, cluster, decisao, checagem, fotos):
     formato = "padrao"
     if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
         formato = "checagem"
-    fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if decisao.get("tema") in f.get("temas", [])]
+    fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if tema_valido(decisao.get("tema")) in f.get("temas", [])]
     prompt = f"""Redija a matéria do Crivo em português e em inglês, com base SOMENTE no material abaixo.
 
 Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
@@ -200,7 +204,7 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "slug": slug_base + "-" + cluster["itens"][0]["id"][:6],
         "publicado_em": agora,
         "atualizado_em": agora,
-        "tema": decisao.get("tema", "economia"),
+        "tema": tema_valido(decisao.get("tema", "economia")),
         "regiao": decisao.get("regiao", "mundo"),
         "relevancia": decisao.get("relevancia", 6),
         "tipo": decisao.get("tipo", "fato_simples"),

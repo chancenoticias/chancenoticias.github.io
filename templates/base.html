@@ -24,7 +24,6 @@
     {% set home = root ~ ('' if lang == 'pt' else 'en/') ~ 'index.html' %}
     <a href="{{ home }}#" data-sec="">{{ t.home }}</a>
     {% for k, nomes in temas.items() %}<a href="{{ home }}#tema={{ k }}" data-sec="{{ k }}">{{ nomes[0] if lang == 'pt' else nomes[1] }}</a>{% endfor %}
-    <a href="{{ home }}#formato=checagem" data-sec="checagem">{{ t.factchecks }}</a>
   </div></nav>
 </header>
 <main class="wrap">
