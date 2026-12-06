@@ -171,17 +171,9 @@ def build(artigos, max_home=80):
             a["faixa"] = f"img/capas/{a['id']}-b.svg"
             (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
-    from . import og
-    og_site = og.gerar_capa_site(OUT)
-    for a in artigos:
-        a["og"] = {}
-        for lang in ("pt", "en"):
-            rot = ((a.get("chapeu") or {}).get(lang)) or TEMAS[a["tema"]][0 if lang == "pt" else 1]
-            try:
-                a["og"][lang] = og.gerar(a, OUT, rot, lang)
-            except Exception as e:
-                print("[crivo] imagem de prévia falhou:", a["id"], e)
-                a["og"][lang] = og_site
+    og_site = "static/og/selo-site.png"
+    for a in artigos:  # prévia de compartilhamento: selo quadrado do tema
+        a["og"] = {l: f"static/og/selo-{a['tema']}.png" for l in ("pt", "en")}
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     from .util import load_json
