@@ -91,6 +91,28 @@ def capa_svg(a) -> str:
 </svg>'''
 
 
+def faixa_svg(a) -> str:
+    """Versão baixa (metade da altura) da capa, para a manchete e os blocos de tema."""
+    c1, c2 = FUNDO
+    rnd = random.Random(int(hashlib.md5(a["id"].encode()).hexdigest()[:8], 16))
+    bolhas = "".join(
+        f'<circle cx="{rnd.randint(300, 800)}" cy="{rnd.randint(0, 225)}" r="{rnd.randint(20, 90)}" fill="#fff" opacity="{rnd.uniform(.02, .06):.2f}"/>'
+        for _ in range(5))
+    nome_pt, nome_en = TEMAS.get(a["tema"], ("", ""))
+    cor = COR_TEMA.get(a["tema"], "#9aa5b1")
+    tags = "  ".join("#" + t for t in a.get("tags", [])[:3])
+    faixas = _faixa(40, 58, VERDE) + _faixa(66, 84, LARANJA) + _faixa(92, 110, cor)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 225">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c1}"/><stop offset="1" stop-color="{c2}"/></linearGradient></defs>
+<rect width="800" height="225" fill="url(#g)"/>{bolhas}{faixas}
+<g transform="translate(610 48) scale(1.3)" fill="none" stroke="{cor}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".95">{ICONES.get(a["tema"], ICONES["economia"])}</g>
+<text x="40" y="150" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="700">{escape(nome_pt)}<tspan font-size="18" opacity=".7" font-weight="400"> · {escape(nome_en)}</tspan></text>
+<rect x="40" y="162" width="56" height="4" fill="{cor}"/>
+<text x="40" y="196" fill="#fff" opacity=".75" font-family="Helvetica,Arial,sans-serif" font-size="17">{escape(tags)}</text>
+<text x="770" y="205" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">◎ Crivo</text>
+</svg>'''
+
+
 def _rss(artigos, lang, base):
     itens = []
     for a in artigos[:50]:
@@ -141,10 +163,12 @@ def build(artigos, max_home=80):
     for a in artigos:
         a["url"] = {"pt": f"materia/{a['slug']}.html", "en": f"en/story/{a['slug']}.html"}
         if a.get("foto"):
-            a["capa"] = f"static/fotos/{a['foto']['arquivo']}"
+            a["capa"] = a["faixa"] = f"static/fotos/{a['foto']['arquivo']}"
         else:
             a["capa"] = f"img/capas/{a['id']}.svg"
             (OUT / a["capa"]).write_text(capa_svg(a), encoding="utf-8")
+            a["faixa"] = f"img/capas/{a['id']}-b.svg"
+            (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     comum = dict(temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
@@ -174,3 +198,4 @@ def build(artigos, max_home=80):
     for a in artigos:  # não persistir campos calculados
         a.pop("url", None)
         a.pop("capa", None)
+        a.pop("faixa", None)

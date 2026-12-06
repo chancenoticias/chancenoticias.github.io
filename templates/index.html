@@ -9,7 +9,7 @@
   <section class="hero-row">
     {% set a = destaques[0] %}
     <article class="hero-main">
-      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt=""></a>
+      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.faixa }}?v={{ build_id }}" alt=""></a>
       <p class="kicker">{{ chapeu(a) }}</p>
       <h2><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h2>
       <p class="dek">{{ a[lang].linha_fina or '' }}</p>
@@ -57,7 +57,7 @@
     <h2 class="block-title"><a href="#tema={{ k }}">{{ tema_nome(k) }}</a> <a class="see-all" href="#tema={{ k }}">{{ t.see_all }} ›</a></h2>
     {% set a = lista[0] %}
     <article class="tema-lead">
-      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
+      <a href="{{ root }}{{ a.url[lang] }}"><img src="{{ root }}{{ a.faixa }}?v={{ build_id }}" alt="" loading="lazy"></a>
       <h3><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a></h3>
     </article>
     <ul class="tema-list">

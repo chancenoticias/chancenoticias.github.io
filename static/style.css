@@ -34,7 +34,7 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 /* manchetes */
 .hero-row{display:grid;gap:18px;padding:12px 0 22px;border-bottom:1px solid var(--line)}
 @media(min-width:860px){.hero-row{grid-template-columns:1.7fr 1fr}}
-.hero-main img{aspect-ratio:16/9}
+.hero-main img{aspect-ratio:32/9}
 .hero-main h2{font-size:28px;line-height:1.18;font-weight:800;margin:4px 0;letter-spacing:-.3px}
 .hero-main .kicker{margin-top:10px}
 .hero-side{display:flex;flex-direction:column;gap:14px}
@@ -58,7 +58,7 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .tema-block{padding:22px 0;border-bottom:1px solid var(--line)}
 .tema-grid{display:grid;gap:16px}
 @media(min-width:700px){.tema-grid{grid-template-columns:1fr 1fr}}
-.tema-lead img{aspect-ratio:16/9}
+.tema-lead img{aspect-ratio:32/9}
 .tema-lead h3{font-size:19px;line-height:1.25;font-weight:800;margin:8px 0 0}
 .tema-list{list-style:none;margin:0;padding:0}
 .tema-list li{padding:9px 0;border-bottom:1px solid var(--line);font-weight:600;line-height:1.3}
