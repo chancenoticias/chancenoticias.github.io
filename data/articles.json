@@ -294,6 +294,12 @@
     "titulo": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
     "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
     "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Líder democrata no Senado dos EUA, Chuck Schumer vai se aposentar em 2028",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-democrata-no-senado-dos-eua-chuck-schumer-vai-se-aposentar-em-2028.ghtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -721,6 +727,12 @@
     "titulo": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjJ2MHI0SUZfZmsydGpLbTU3cjM0MENBUEVudTRZYnFWZkVpSEUxTldacWRUM1hqczVCNEtIMzFzWDdadUhVM1FrV0pCSHpIYV9ZZlJCSGtwRkpBZVBaeURVTnpwaUdfQjNyU3NtS3FnaG03X3Q3Wnhkd0NBRU9yVkVKd2xheFFONlp6Nw?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Líder da extrema-direita francesa defende aliança com Itália e Espanha para reformar União Europeia",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/lider-da-extrema-direita-francesa-defende-alianca-com-italia-e-espanha-para-reformar-uniao-europeia.ghtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -974,6 +986,149 @@
     "nome": "Portal do Estado do Rio Grande do Sul",
     "titulo": "Governo do Estado reforça manutenção e sinalização em acessos ao Litoral Norte para a Operação Verão Total 2026/2027",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTEdiZXA1ODg4c2tXRGhObG4tOVN1MTlvdnpTVVdwVWRCYTNYV2JIc1UyRGtvM1FzU1hzZ0NQR3ZpazFXWC1UbFZINTE2QXVwbG5NRWNhWGUyU3g4QnZMemVvUDNFMEdVR0pqbXNaR253aFVVMXhpUUd3ZE1vZHRieEJmQW80SHJzTGZLZjlIVElDMmJvXzVRRW50LWRFVEtDaHRRNUp1dUNCcHhGbk1KWHkxQjY5M1VxYVFOWEZJSmtudktTV2oxeTlsZVR3TDI1QnhsQlBZMGU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "fmi-e-ucrania-fecham-acordo-tecnico-para-5b02b7",
+  "slug": "fmi-e-ucrania-fecham-acordo-tecnico-para-liberacao-de-fundos-5b02b7",
+  "publicado_em": "2026-12-06T18:51:39Z",
+  "atualizado_em": "2026-12-06T18:51:39Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "FMI e Ucrânia fecham acordo técnico para liberação de fundos",
+   "linha_fina": "Entendimento envolve revisões de programa e pode disponibilizar cerca de US$ 1,6 bilhão.",
+   "corpo": [
+    "A equipe técnica do Fundo Monetário Internacional e representantes do governo ucraniano chegaram a um entendimento preliminar.",
+    "O pacto abrange a segunda e a terceira avaliações do Mecanismo Estendido de Financiamento.",
+    "Caso aprovado pelas instâncias superiores do FMI, o processo resultará na injeção de aproximadamente US$ 1,6 bilhão no país."
+   ],
+   "por_que_importa": "O fluxo de recursos externos é crucial para a sustentação das contas públicas ucranianas em meio aos elevados gastos decorrentes do conflito armado.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes exatos sobre o cumprimento final de todas as condicionantes prévias por parte de doadores externos mencionados em fontes secundárias."
+   ]
+  },
+  "en": {
+   "titulo": "IMF and Ukraine reach staff-level agreement on financing",
+   "linha_fina": "Technical deal covers program reviews and paves the way for about $1.6 billion in funds.",
+   "corpo": [
+    "IMF staff and Ukrainian authorities have reached a preliminary technical agreement.",
+    "The arrangement addresses the second and third reviews of the Extended Fund Facility program.",
+    "If endorsed by the IMF leadership, the deal will clear the disbursement of roughly $1.6 billion to Ukraine."
+   ],
+   "por_que_importa": "External financial support is vital for maintaining Ukraine's fiscal stability amid surging war-related expenditures.",
+   "o_que_nao_se_confirmou": [
+    "Exact details regarding the final fulfillment of all prior conditions by external donors mentioned in secondary sources."
+   ]
+  },
+  "chapeu": {
+   "pt": "Ucrânia",
+   "en": "Ukraine"
+  },
+  "tags": [
+   "fmi",
+   "ucrania",
+   "economia",
+   "financas",
+   "mercados"
+  ],
+  "entidades": [
+   "FMI",
+   "Ucrânia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "IMF reaches staff-level agreement with Ukraine",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzVGeHoxN3otdHZsWGJENUlHdTZDd1JBYi1yaWo0bEprcXVmMmlDa2xZYUJxOWVwVHoxcnRTMUp5LWF0Y2xMaWNWd3BUMXdZTWo4czVCbWlqaHhuXzlFOEJRaFRrbGh2Qkh5NHdZWU5CaW9RZUJJckZ2UHlIOFg0clJJdGNiY1dGbTR3TkJDVWFXZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Investing.com",
+    "titulo": "Ukraine, IMF reach staff-level deal to unlock $1.6 bln in wartime aid",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMUxLVjRodklTNGxQWTl2ZWRjVUZTOG1zMG9PVjVVNENkVnMzeTlqX0xRT3h1WXRXOGdaNENabHY3WlRsbFJyVlBzS3ZPX0s5SkJYekxCeE1MVUVfa3NYcjBROUw5b3E4bllhSUE3Zl9RYXl0REJWWmJHOEJYWVItM0lOVHotRUxOTHJRTjQxYU1MQnhnZmJLalhZeFFYeGZnbW1rTVRNdjJ5RUtoNTZDd0phc1RBaERr?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "Ukraine Gains $1.6 Billion Deal With IMF as War Spending Mounts",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa1g3Ujcwb3R2a3dzNWlTRlNJVno3WEc5WEYxNVRpSkt1TWdLNFBqNDV5SHV0VlFkX0xHcy1Qamp3R0NVZjBrM2gxWF80WDNqNnR3RXZyOWI5aWhNN0E3bGgzSnA0T0R4UE5MNE9FU2VIcEZJM2k0ZGVfMWk5NjQzSF9USlQ4X00yMW9ic3E5NzdkZ1dDeHFCOUNxN0dKRUlQM2NDTGp3QkI2UFBCSU1FblpQaw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-afirma-que-conversara-com-aliados-p-6bb33a",
+  "slug": "lula-afirma-que-conversara-com-aliados-para-estruturar-governo-6bb33a",
+  "publicado_em": "2026-12-06T18:51:51Z",
+  "atualizado_em": "2026-12-06T18:51:51Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula afirma que conversará com aliados para estruturar governo",
+   "linha_fina": "Presidente declarou que intensificará tratativas com partidos aliados para a composição ministerial.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva afirmou que intensificará nesta semana as conversas com partidos aliados. O objetivo das tratativas é avançar na montagem da Esplanada dos Ministérios.",
+    "A declaração foi feita durante transmissão ao lado do deputado reeleito André Janones, realizada em São Paulo."
+   ],
+   "por_que_importa": "A composição e a articulação ministerial influenciam diretamente a base de apoio no Congresso e a tramitação de pautas econômicas de interesse do mercado.",
+   "o_que_nao_se_confirmou": [
+    "A lista exata de nomes que serão contemplados ou quais pastas específicas serão ocupadas por cada partido aliado."
+   ]
+  },
+  "en": {
+   "titulo": "Lula states he will talk with allies to structure government",
+   "linha_fina": "The president declared he will intensify negotiations with allied parties for cabinet composition.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva stated that he will intensify talks with allied parties this week. The goal of the negotiations is to advance the formation of the cabinet.",
+    "The statement was made during a broadcast alongside re-elected deputy André Janones in São Paulo."
+   ],
+   "por_que_importa": "Cabinet composition and political alignment directly affect legislative support and the advancement of economic agendas monitored by markets.",
+   "o_que_nao_se_confirmou": [
+    "The exact list of names to be included or which specific ministries will be assigned to each allied party."
+   ]
+  },
+  "chapeu": {
+   "pt": "Governo",
+   "en": "Government"
+  },
+  "tags": [
+   "governo",
+   "ministerios",
+   "partidos",
+   "politica"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "André Janones"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/06/lula-diz-que-conversara-com-partidos-aliados-nesta-semana-para-formar-governo.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Lula diz que conversará com partidos aliados nesta semana para formar governo",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVEhpNFpNd1hUNml1REc0XzdBR3RKMUhCbTYxRV8yQk1xMzhoaFQxN1lOZkJITVB3dE10NVJpRy1sR3dIWXFEMVBtWUZ4SnJPREo0OWJFWE44TFVhcW5fY09WeHdZOFlJTi1ZTVBTdkdIOTUzdkNram4zZHdKR1dsRExDSGZqVVVvaFRzLXE0Um9DR3J6aXhTWlRrTE40NVhmeTJPenFyd0M3U2pEZ0hPS24xeVh0Um1IS0QwblVURjJHajRFank3T1o1U3TSAdsBQVVfeXFMTTh1ZGhFU1REYnZSS2pueWFXalFVSFNHMnZRMG1sVEkxeWxJSFYtNklMdjF2QW1QUXo5T0FCbzI1ZDlSOFpOd3F6RHpUX2pMR0xPbnhEWm82VGlrYnloOVIzRUs4RU4xTkUyZG1Wd0xrVk90dUFtZkEyUnVkX3kyV29rdFliMEp1dWhnN1k2b0J4QXBOM0Ntb3QtOVlxbnlVNzRDZmtJOUVuUFhUVzZNUWVMY3ppdzNaSjhuN0dPenNfYzU3ckJEcHJPbkRxSkV2bFlTVnJzNkZlWFdB?oc=5",
     "tipo": "checagem"
    }
   ],
