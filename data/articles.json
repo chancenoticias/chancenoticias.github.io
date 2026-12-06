@@ -1504,6 +1504,12 @@
     "titulo": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
     "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Round-the-clock trading debuts, bringing headaches and opportunities",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nVUNjX00td3N2Wm94eFRGZUY2VndIbXVrLUpYM0tQUF9SVTNLNElEdVVUNHV5SlJsVVFHWDhRWXRLbWprMGM1cFpJOTZKX3ZqNUNyeFlWejI4akc2YjlUaTRwT3laTTQ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -1580,6 +1586,12 @@
     "titulo": "Gambia: President Adama Barrow wins re-election",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS181REIyRDZTdXMxQVRPVXJmRzBjWEZ3eURlZzVaNmF4NG01LUJoZWJwN19mM1JPOWNXRGtNMndFWldIN1QweU5INDR6S2JxVXhIUDBQSmtCMlBVeUVmam9VWEIyQjJSV1NqQnJqc0ZmOTYySnZJbEdWeFRPTlVxcUJMNTNjQdIBhgFBVV95cUxOUjhKRHBha1ZEQ0tpWHl0NllobkdRQm1TRVl6WVlZQWxjaVJaN1FLVGQ2V0o2OHBLMDF5aXpXcEJDREpsTFQ4QVJ1YTdtZ3pybHNCMUpPWTY0VHBWazYwaTZsRExyWjZ2QlpBLVhza3VJdU5iT2VGTkUwWUV6Nk1xVy1jaDl6Zw?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Gambia's Barrow holds off six challengers to win third term as president",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -2707,6 +2719,274 @@
     "titulo": "Claude helped crack the Riemann Hypothesis. Now comes the $1 million question.",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEpKeUJiMkQ3TGZQN0hkamNzTnA4MDZockZvN1lYRmR5WW9iX3pnQ2cxSFpDOGVqNWt5SjRlWXp2Z1pCU3RNdW9VeU9Bb1hnMGZvUG1qRHlhU1ZlSkxkd0F3QlpudmxhQnJRd1kwTXJaaWxiNmlPaWlmQVlQMGt2SFFxZGZVZ1c0RUx3UWJrd1NXaFF4S0RIQjUyYjY?oc=5",
     "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "empregos-nos-eua-caem-em-novembro-e-dese-568315",
+  "slug": "empregos-nos-eua-caem-em-novembro-e-desemprego-vai-a-4-568315",
+  "publicado_em": "2026-12-06T20:15:02Z",
+  "atualizado_em": "2026-12-06T20:15:02Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Empregos nos EUA caem em novembro e desemprego vai a 4%",
+   "linha_fina": "O mercado de trabalho norte-americano registrou retração de postos no penúltimo mês de 2026, ficando abaixo das projeções.",
+   "corpo": [
+    "Os Estados Unidos registraram uma redução de 6.000 postos de trabalho em novembro de 2026, acompanhada por uma taxa de desemprego que alcançou 4,0%. Os dados foram divulgados em relatórios recentes.",
+    "O resultado da economia norte-americana veio consideravelmente abaixo das expectativas do mercado, que projetavam a criação de 86.000 vagas no período.",
+    "Paralelamente aos dados de emprego, análises apontam que a inteligência artificial continua transformando os processos de contratação e as rotinas profissionais, embora o impacto direto em demissões em massa não tenha sido o fator determinante para a retração atual."
+   ],
+   "por_que_importa": "A desaceleração inesperada no mercado de trabalho altera as perspectivas para a condução da política monetária pelo Federal Reserve.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "U.S. jobs fall in November as unemployment hits 4%",
+   "linha_fina": "The American labor market posted a payroll decline in November 2026, missing market forecasts.",
+   "corpo": [
+    "The United States economy recorded a drop of 6,000 payrolls in November 2026, with the unemployment rate reaching 4.0%, according to recent data releases.",
+    "The jobs report came in well below market expectations, which had forecast an addition of 86,000 positions for the month.",
+    "Concurrently, data indicates that artificial intelligence continues to reshape hiring practices and daily work routines, despite broad job losses remaining limited."
+   ],
+   "por_que_importa": "The unexpected cooling in the labor market complicates the economic outlook and potential policy decisions by the Federal Reserve.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Mercado de Trabalho",
+   "en": "Labor Market"
+  },
+  "tags": [
+   "empregos",
+   "eua",
+   "desemprego",
+   "fed",
+   "economia"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "CNBC Economy",
+    "titulo": "AI is changing the labor market — even if it’s not killing jobs",
+    "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CEO Economy",
+    "titulo": "U.S. payrolls fall by 6,000 in November, missing 86,000 forecast, as unemployment rate hits 4.0%",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV1ExZEV6bnUtak9UTGVEY25JRmRRSHVIaFpXUDd3TjJDbjdEY0MzU3Yyb2JrMmRZUnRBdDZ0eHhMVncxbjZlTWQtaWU0Y1M5RXdzelVCWTAwSDlXWEZ2dE93c1N5aldhNjVNaHVBMDZ4ZGdobDBuTDV1c0owSXpYZE9JQTc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "CNBC",
+    "titulo": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pesquisas-indicam-avanco-de-david-lisnar-687bd9",
+  "slug": "pesquisas-indicam-avanco-de-david-lisnard-e-lideranca-de-marine-le-pen-687bd9",
+  "publicado_em": "2026-12-06T20:15:15Z",
+  "atualizado_em": "2026-12-06T20:15:15Z",
+  "tema": "politica",
+  "regiao": "mundo",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Pesquisas indicam avanço de David Lisnard e liderança de Marine Le Pen na França",
+   "linha_fina": "Novos levantamentos mostram crescimento do prefeito de Cannes na corrida presidencial francesa, enquanto a líder oposicionista se mantém à frente.",
+   "corpo": [
+    "Pesquisas recentes sobre a sucessão presidencial na França apontam uma movimentação no cenário político com o avanço do prefeito de Cannes, David Lisnard, defensor de pautas de livre mercado.",
+    "Apesar do ganho de espaço por parte de Lisnard e de sinais de enfraquecimento na base de apoio da oposicionista Marine Le Pen, a representante do campo nacionalista continua ocupando a primeira posição nas intenções de voto."
+   ],
+   "por_que_importa": "Mudanças no panorama político francês repercutem diretamente nos mercados financeiros europeus e na percepção de estabilidade fiscal da zona do euro.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos dos percentuais exatos de cada candidato nas pesquisas citadas."
+   ]
+  },
+  "en": {
+   "titulo": "Polls show gains for David Lisnard and Marine Le Pen lead in France",
+   "linha_fina": "New surveys indicate growth for the mayor of Cannes in the French presidential race, while Le Pen remains in the lead.",
+   "corpo": [
+    "Recent surveys regarding France's presidential succession indicate a shift in the political landscape with the rise of Cannes mayor David Lisnard, a proponent of free-market policies.",
+    "Despite Lisnard's gains and signs of a weakening base for opposition figure Marine Le Pen, she continues to hold the top position in voter intentions."
+   ],
+   "por_que_importa": "Changes in the French political outlook directly impact European financial markets and perceptions of fiscal stability in the eurozone.",
+   "o_que_nao_se_confirmou": [
+    "Specific details regarding the exact vote percentages of each candidate in the cited polls."
+   ]
+  },
+  "chapeu": {
+   "pt": "Eleições na França",
+   "en": "French Elections"
+  },
+  "tags": [
+   "franca",
+   "eleicoes",
+   "mercados",
+   "economia"
+  ],
+  "entidades": [
+   "David Lisnard",
+   "Marine Le Pen",
+   "França"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Free-market Lisnard gains in French presidential race, Le Pen still ahead, poll shows",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbndUTGRKQVpCejFPMWNnYjdGc2s1VlZ3NmpfcmZCNXZpakFjMjhWdE14RE9OU2RwOC0tanpvWnBKN1drR25IeENTV3QyTG5LY3Rmd3QwTHQ3WUgycllCNDBJUThPYmFIUkQ2Yk5VMkxFN09GaEdrZXg1aXY3NmRaSnBSdTNGSUlSeDdsNVA4TUNhZXJUTzZ2UEx5d1BhNlJuR1BNTV9GNHE0VEdSLUFwcG5VRTFmYkpNU2h5aUl6WQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Le Monde.fr",
+    "titulo": "2027 French presidential election poll: Marine Le Pen's base weakens as David Lisnard gains ground",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcU9zanpyZlZVdHdqWl9TMFJLMGo4V0dyTjJibWxGRkplcVl3V3V1SU9fZ1BTajRjLVRfTDdkbVRGTUFqZFVnQXNlNVhaMnk1bW5iZ0xEdWtBbTBvbkJiQjI4c2tfQ2xJRXM1N2kyNTJSUExLUDFIeWVZazFFRF9MbDZEX1F6TzBfcHplOVBscV84Nk5JbVRra3FoOFVIaVdxNUlIQUJyOC1VZm9pcjdyWVJVZTI3ZkJZRm94azlYd3NQOXA2dWptUXlqYlMtWWRfRUZjSmdOQ0M5Y1A2aXZ3WkJrT0JjZ2dZNmRfSjVGYW8tOW95SjVQX2Zn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "nsa-avalia-restricoes-a-pesquisas-de-cri-9009b6",
+  "slug": "nsa-avalia-restricoes-a-pesquisas-de-criptografia-com-inteligencia-art-9009b6",
+  "publicado_em": "2026-12-06T20:15:26Z",
+  "atualizado_em": "2026-12-06T20:15:26Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 6,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "NSA avalia restrições a pesquisas de criptografia com inteligência artificial",
+   "linha_fina": "Gigantes da tecnologia suspenderam trabalhos sensíveis após pressão da agência norte-americana.",
+   "corpo": [
+    "A Agência de Segurança Nacional dos Estados Unidos (NSA) está avaliando a imposição de restrições a projetos de criptografia que utilizam inteligência artificial, segundo informações divulgadas pela Reuters.",
+    "Como reflexo dessa pressão exercida pelo órgão governamental, empresas do setor tecnológico, incluindo OpenAI, Anthropic e Google, optaram por paralisar pesquisas sensíveis nessa área."
+   ],
+   "por_que_importa": "O avanço de regulamentações e restrições sobre tecnologias de criptografia e inteligência artificial afeta diretamente o desenvolvimento de segurança digital e o mercado de inovação tecnológica global.",
+   "o_que_nao_se_confirmou": [
+    "Os termos específicos ou o escopo regulatório exato que a NSA pretende oficializar."
+   ]
+  },
+  "en": {
+   "titulo": "NSA weighs restrictions on AI-powered cryptography research",
+   "linha_fina": "Major tech companies have paused sensitive work following pressure from the U.S. agency.",
+   "corpo": [
+    "The U.S. National Security Agency (NSA) is currently considering restrictions on cryptography work driven by artificial intelligence, according to reports from Reuters.",
+    "Following pressure from the government agency, prominent technology firms such as OpenAI, Anthropic, and Google decided to pause sensitive research related to this field."
+   ],
+   "por_que_importa": "Increased regulation and restrictions on cryptography and artificial intelligence technologies directly impact digital security development and the global technology innovation market.",
+   "o_que_nao_se_confirmou": [
+    "The specific terms or the exact regulatory scope that the NSA intends to formalize."
+   ]
+  },
+  "chapeu": {
+   "pt": "Segurança Digital",
+   "en": "Digital Security"
+  },
+  "tags": [
+   "tecnologia",
+   "inteligencia-artificial",
+   "seguranca",
+   "eua"
+  ],
+  "entidades": [
+   "NSA",
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "Reuters"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "marketscreener.com",
+    "titulo": "Anthropic, OpenAI and Google have paused sensitive cryptography work under NSA pressure, according to sources cited by Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcjNSR2kwd3FPUGlRZWdVVGZiMEQ5WGRiajEwM0gyUW0tcjdCTGItZERuYmhoTW9nOUhEbGNNWng3ejVhMWJmc2JqMDJyTGJOejljVnRIWW13NWxhMFNObmFLN1UwNzR1ZHN2dHRUUVVlYzVaTWpIZm1raVJ5blVYZlIyZktxU1ZGRHBwbzdHNGVEQlhaWkUyVUVJTXg0MENSb2VNM2hZT2hrb05fdkVUNnZwNkREbkJTN3RZVXFBZTlhZFBkeUF0Y3pXbGRhMk0zUGl4Sl9uNkFQRUo4MjZtb0tNa0tVZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "derrotas-republicanas-alteram-cenario-pa-164b57",
+  "slug": "derrotas-republicanas-alteram-cenario-para-presidenciais-de-2028-164b57",
+  "publicado_em": "2026-12-06T20:15:38Z",
+  "atualizado_em": "2026-12-06T20:15:38Z",
+  "tema": "politica",
+  "regiao": "mundo",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Derrotas republicanas alteram cenário para presidenciais de 2028",
+   "linha_fina": "Análise aponta novos riscos e oportunidades para pré-candidatos do partido após eleições de meio de mandato.",
+   "corpo": [
+    "As derrotas sofridas pelo Partido Republicano nas eleições de meio de mandato criaram um novo panorama político nos Estados Unidos, conforme levantamento divulgado pela agência AP News.",
+    "O resultado do pleito traz tanto aberturas estratégicas quanto vulnerabilidades adicionais para figuras políticas apontadas como potenciais concorrentes à presidência em 2028."
+   ],
+   "por_que_importa": "A configuração da corrida presidencial de 2028 nos Estados Unidos afeta as expectativas de agentes econômicos e mercados globais em relação a futuras diretrizes fiscais e regulatórias.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Republican losses reshape 2028 presidential race outlook",
+   "linha_fina": "Analysis indicates new risks and opportunities for potential party candidates following midterm elections.",
+   "corpo": [
+    "Midterm election defeats for the Republican Party have created a new political landscape in the United States, according to an analysis by AP News.",
+    "The outcome presents both strategic openings and additional vulnerabilities for political figures viewed as potential contenders in the 2028 presidential race."
+   ],
+   "por_que_importa": "The shaping of the 2028 U.S. presidential race influences the expectations of economic actors and global markets regarding future fiscal and regulatory directions.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Eleições nos EUA",
+   "en": "US Elections"
+  },
+  "tags": [
+   "eua",
+   "republicanos",
+   "eleicoes",
+   "politica",
+   "economia"
+  ],
+  "entidades": [
+   "Partido Republicano",
+   "AP News"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "AP News",
+    "titulo": "Republican midterm losses mean new openings and risks for potential 2028 presidential candidates",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTBUdmIzd1lYMllLOFpGU1V1YUZaOEZNSDJIbjhSajlna2JBbHlZSGdITHYtc19IemFPc2Y0TW9KMUNsWkxjWmNsMHVjYTJHaERPUnh0VFpLaUx5WDU0WVpYbkhGMjFTY3E3VG1icEFQSWdtNUlhcEM1ODV6SG05TGtwZXBEZU44QzVSa29LbWhOOF9RQ0ctWUF1cVVxMTZXTUFDSUJlRjcwcW9MSGFmVE5vR3lxUQ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
