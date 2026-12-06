@@ -26,7 +26,7 @@ aponta o que ajustou → você responde **OK** (publica), com ajustes, ou **DESC
 ### Ajustes finos (Settings → Secrets and variables → Actions → aba *Variables*)
 | Variável | Padrão | Para quê |
 |---|---|---|
-| `GEMINI_MODEL` | `gemini-2.5-flash` | modelo usado |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | modelo usado |
 | `GEMINI_DAILY_BUDGET` | `400` | teto de chamadas/dia (confira a cota real no AI Studio) |
 | `MAX_STORIES_PER_RUN` | `4` | matérias novas por ciclo |
 | `SITE_URL` | endereço do GitHub Pages | se mudar de domínio |

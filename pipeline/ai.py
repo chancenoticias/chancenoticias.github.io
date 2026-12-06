@@ -18,7 +18,7 @@ class AIUnavailable(Exception):
 class Gemini:
     def __init__(self, state: dict):
         self.key = os.environ.get("GEMINI_API_KEY", "")
-        self.model = os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
+        self.model = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
         self.daily_budget = int(os.environ.get("GEMINI_DAILY_BUDGET") or "400")
         today = now_utc().strftime("%Y-%m-%d")
         uso = state.setdefault("uso_ia", {})
