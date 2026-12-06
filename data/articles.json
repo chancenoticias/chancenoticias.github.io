@@ -781,6 +781,12 @@
     "titulo": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
     "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Le Pen meets Meloni in Rome as Europe's conservatives and far-right weigh their next moves",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFhSNUdqaDRoa2FyY3M1eEtBWGZZa0RQbGYxVlZ3VkhYdnd0enAtU3UwSms3eUtyMmtSRVQ1bkZEaEZ6YkZnWldULVg0dFI1NEk3cmdHdnZRU2w5RmxSTUxycEVVOFRzR1dzRG9IY2pLNWFYYXQwZWF4WUJFWEVFNUprNG1vaFZBclBoV0ltT2QteWM0S2pia2NqMkpWMjdG?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -1486,6 +1492,12 @@
     "titulo": "Wall Street se prepara para virar a noite com negociações de ações",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjBjc0hxVVRkUUFYbEppSWUxV2ZJaXExUDV0WUpOMVlEemd3Tl8yeFFLSXFjRlZwWEtYTDh3emx5X1B3bS1ET1NuWWxDbThKVUFNVk5SZVJLUmVoNVF2T0REVUxrYzZqTVVtenNBTFdlTWpEejNnXzdxU3A3Yk52OXlrX2xaaDhGOHRIU29JOFNIZE15RktpaUU4a3ZoeXpycDlFWUNkZkNQbDlkc3FkaDlhYVAtLV9DQmc?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "The Guardian Business",
+    "titulo": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+    "url": "https://www.theguardian.com/business/2026/dec/06/wall-street-23-hour-trading-begins",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -2114,6 +2126,278 @@
     "nome": "BBC",
     "titulo": "China x EUA: como Pequim mantém influência na América Latina",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rWVFKbzE5c0R2NEJmUVlXdDkzWFJrVFh6MGhKdl9QNU92bjB6RDJUSmswa3lGZ19temtSU25UUklOT2VYVWxSNmxJYlZxaTd4WEtHUy0wa3BvWDBjVXltVm8xNNIBaEFVX3lxTE9WM0dpLU9sTDZHUzBobzBSbWJnd1JDMUZJczcyTHNyRU83M2NQaEpscG5ybFNfQW03TEs3aHg2S2xzZDZXQXhkdGxPWEo4WWZUTGdjUkVZdTJ1a2JXbVl1aWZoRWs1QVpB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "feijoo-defende-coalizao-com-o-vox-para-e-37af29",
+  "slug": "feijoo-defende-coalizao-com-o-vox-para-estabilidade-na-espanha-37af29",
+  "publicado_em": "2026-12-06T19:30:53Z",
+  "atualizado_em": "2026-12-06T19:30:53Z",
+  "tema": "politica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Feijóo defende coalizão com o Vox para estabilidade na Espanha",
+   "linha_fina": "Líder do Partido Popular manifesta apoio a uma aliança de governo com a legenda de ultradireita após eleições.",
+   "corpo": [
+    "O dirigente do Partido Popular (PP) na Espanha, Alberto Núñez Feijóo, declarou-se favorável à criação de um governo de coalizão envolvendo o partido Vox. A manifestação ocorreu após o resultado das eleições recentes disputadas no país.",
+    "Segundo a avaliação atribuída ao líder conservador, a união entre as duas legendas políticas tem o potencial de assegurar maior estabilidade institucional à administração espanhola."
+   ],
+   "por_que_importa": "Alterações na composição de governos na Europa podem influenciar a estabilidade fiscal e o ambiente de negócios na zona do euro.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Feijóo backs coalition with Vox for stability in Spain",
+   "linha_fina": "Popular Party leader expresses support for a government alliance with the far-right party following elections.",
+   "corpo": [
+    "The leader of Spain's People's Party (PP), Alberto Núñez Feijóo, stated his support for establishing a coalition government with the Vox party. The remarks followed the recent election results in the country.",
+    "According to the conservative leader, an alliance between the political forces would bring greater institutional stability to the Spanish administration."
+   ],
+   "por_que_importa": "Shifts in government composition in Europe can influence fiscal stability and the business environment within the eurozone.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Espanha",
+   "en": "Spain"
+  },
+  "tags": [
+   "espanha",
+   "politica",
+   "eleicoes",
+   "governo"
+  ],
+  "entidades": [
+   "Alberto Núñez Feijóo",
+   "Partido Popular",
+   "Vox",
+   "Espanha"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Líder conservador da Espanha defende governo de coalizão com a ultradireita",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lider-conservador-da-espanha-defende-governo-de-coalizao-com-a-ultradireita.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Local Spain",
+    "titulo": "Spain's conservative leader favours coalition government with far right",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSWhkSWVOam4tR1RWS2NuUHNGcVFSd0ZJOUwyVU1aNFpvQk93Ql9PSXllTm90Q3EwOUNsWGw3TjFzOWY3a2FpSkVYcUN1OHRfaDRMaUlZekdiNXBPYUNBTVh6akh6VG4xU2xITVRENEZmTzh4a2xTS1lyOFl2VTFGUFNYU2xaWi10LWtPV21aWnNobWNTWWRIWm9ORF9tRW5fbjBNVGhn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "reino-unido-deve-evitar-leis-restritivas-816a20",
+  "slug": "reino-unido-deve-evitar-leis-restritivas-para-ia-diz-secretario-816a20",
+  "publicado_em": "2026-12-06T19:31:06Z",
+  "atualizado_em": "2026-12-06T19:31:06Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Reino Unido deve evitar leis restritivas para IA, diz secretário",
+   "linha_fina": "Jonathan Reynolds afirmou que barreiras regulatórias podem privar o país de avanços tecnológicos.",
+   "corpo": [
+    "O secretário de Negócios do Reino Unido, Jonathan Reynolds, declarou ser contrariamente à imposição de leis que possam desacelerar o desenvolvimento de inteligência artificial no país.",
+    "Segundo Reynolds, tentativas de bloquear o progresso do setor resultariam na perda de acesso a novos modelos tecnológicos, enfraquecendo a competitividade britânica.",
+    "A posição foi externada em meio a debates sobre segurança digital, com o representante governamental rejeitando restrições rígidas à tecnologia."
+   ],
+   "por_que_importa": "O debate regulatório afeta diretamente investimentos em tecnologia, inovação e a competitividade de economias desenvolvidas no mercado global de inteligência artificial.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "UK should avoid restrictive AI laws, says business secretary",
+   "linha_fina": "Jonathan Reynolds stated that regulatory barriers could deprive the country of technological advancements.",
+   "corpo": [
+    "UK Business Secretary Jonathan Reynolds stated his opposition to the enactment of laws that could slow down the development of artificial intelligence in the country.",
+    "According to Reynolds, attempts to block the sector's progress would result in a loss of access to new technological models, weakening British competitiveness.",
+    "The stance was expressed amid debates over digital security, with the government representative rejecting rigid restrictions on the technology."
+   ],
+   "por_que_importa": "The regulatory debate directly impacts technology investments, innovation, and the competitiveness of developed economies in the global artificial intelligence market.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Inteligência Artificial",
+   "en": "Artificial Intelligence"
+  },
+  "tags": [
+   "inteligencia-artificial",
+   "reino-unido",
+   "tecnologia",
+   "regulacao",
+   "economia"
+  ],
+  "entidades": [
+   "Jonathan Reynolds",
+   "Reino Unido"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "BBC Business",
+    "titulo": "Business secretary warns against laws to slow AI development",
+    "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "Business secretary warns against laws to slow AI development",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX294TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Anadolu Ajansı",
+    "titulo": "UK risks falling behind in global AI race if development slows: Business secretary",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOVg4WkxjRjdpcFZBSGFQaTYyWVVnX01mSE94bzFpMEQ1aFlWSXVmUHNiMFFnOGl5M3lPb183eGduc1FQM0FyaGVfX0lWUllFLUhSUmg5WGRXQnZTSC1nT2xMZU9aVGs3dE5MSHJoeWhKN3dEUW94akNnd1RwSkZDZHIydFEtdFVHVVhrOHBNX2pFRFJKdEtoQkJPRlNLQi1ITHhsY1A1aU1aT2lLRWVlMC1MYkpHeHJ1TlNNcUxR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "leiloes-imobiliarios-em-sydney-atingem-m-ecb2ef",
+  "slug": "leiloes-imobiliarios-em-sydney-atingem-menor-patamar-em-seis-anos-ecb2ef",
+  "publicado_em": "2026-12-06T19:31:18Z",
+  "atualizado_em": "2026-12-06T19:31:18Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Leilões imobiliários em Sydney atingem menor patamar em seis anos",
+   "linha_fina": "Taxa de vendas caiu para 44,4% na semana anterior à reunião do banco central da Austrália.",
+   "corpo": [
+    "A taxa de propriedades comercializadas por meio de leilões na Austrália recuou para 44,4% na semana encerrada no domingo. Os dados, compilados pela Cotality, mostram o pior desempenho para o período em seis anos.",
+    "O resultado ocorre enquanto o mercado aguarda a decisão de política monetária do Banco da Reserva da Austrália, com expectativa de manutenção das taxas de juros em patamares elevados."
+   ],
+   "por_que_importa": "O enfraquecimento do mercado imobiliário reflete o impacto de taxas de juros restritivas sobre a atividade econômica e a demanda por crédito.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Sydney property auction clearance rate hits six-year low",
+   "linha_fina": "Sales rate dropped to 44.4% ahead of the Reserve Bank of Australia policy meeting.",
+   "corpo": [
+    "The proportion of properties successfully sold at auction in Australia fell to 44.4% in the week ending Sunday. According to Cotality figures, the outcome marks the weakest performance for the period in six years.",
+    "The data comes as financial markets await the Reserve Bank of Australia's interest rate decision, with borrowing costs anticipated to remain at restrictive levels."
+   ],
+   "por_que_importa": "A cooling property sector illustrates the broader transmission of high interest rates to domestic credit markets and asset values.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Mercado Imobiliário",
+   "en": "Real Estate"
+  },
+  "tags": [
+   "australia",
+   "juros",
+   "imoveis",
+   "economia",
+   "banco-central"
+  ],
+  "entidades": [
+   "Sydney",
+   "Cotality",
+   "Banco da Reserva da Austrália"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0ZGYzhEeE43TExzeG9DYTlYbllRVHEwRW92UHpKck1aZlBETm9mZEM0SG9jTnJIUHUxZnFxWEpiclowV3VVcThhazFhTFhwUmZKcnl5WlZnSFpWazFkakNvUlZVc3NsZXUzbTAyMTA0N0tnUm9VMGhieklRMTVwNTFaUEtVQ1RmODRkUThvQzJySUk1SkNIMDBlLVBQTmMzMlBTaGkxTXNBWmN1VFg4WjhMSW9KbG52WjEzeFRLVDREZk9IRVk5Mm5DQ2xsX1RFa0Y3dg?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Elite Agent",
+    "titulo": "Christmas rate reprieve tipped but property market pain could extend into 2027",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaktGU1JMbVBjcF9IM2V4MnQzQ1ctX3FPUjZqQ29KZGhUOWZyelN0N3lvSm96dGc5NjYxS2hRZTA1VzkzZHpXQ05ZX19FTW5PRndfdWI1Q09Zc0pCaUxGMU93emx3Q3FHcjJ2WmdBZEFMTHd2a1hXaFd2YTFnaXdNSVRzRzdOdTloRGpyeGRR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "grupo-livres-critica-projeto-sobre-ongs--03fd33",
+  "slug": "grupo-livres-critica-projeto-sobre-ongs-com-verba-externa-03fd33",
+  "publicado_em": "2026-12-06T19:31:29Z",
+  "atualizado_em": "2026-12-06T19:31:29Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Grupo Livres critica projeto sobre ONGs com verba externa",
+   "linha_fina": "Organização posicionou-se contrariamente a proposta na Câmara que limita atividades de entidades financiadas do exterior.",
+   "corpo": [
+    "O grupo liberal Livres manifestou oposição a um projeto de lei em tramitação na Câmara dos Deputados. A proposta em questão busca impor restrições à atuação de organizações não governamentais que recebem recursos financeiros de fora do país.",
+    "Em nota oficial divulgada pelo grupo, a iniciativa legislativa foi criticada por criar obstáculos ao funcionamento dessas instituições."
+   ],
+   "por_que_importa": "Regulações sobre o financiamento internacional de entidades impactam o ambiente de atuação do terceiro setor e as operações de organizações transnacionais no país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Livres Group criticizes bill on NGOs with foreign funding",
+   "linha_fina": "Liberal organization opposed a legislative proposal in the Chamber of Deputies restricting entities funded from abroad.",
+   "corpo": [
+    "The liberal group Livres expressed opposition to a bill moving through the Chamber of Deputies. The proposed legislation seeks to impose restrictions on the activities of non-governmental organizations receiving financial resources from outside the country.",
+    "In an official statement released by the group, the legislative initiative was criticized for creating obstacles to the operations of these institutions."
+   ],
+   "por_que_importa": "Regulations on international financing for entities impact the operating environment of the third sector and the activities of transnational organizations in the country.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Terceiro Setor",
+   "en": "Non-Profits"
+  },
+  "tags": [
+   "ongs",
+   "camara",
+   "financiamento",
+   "terceiro-setor",
+   "politica"
+  ],
+  "entidades": [
+   "Livres",
+   "Câmara dos Deputados"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Poder",
+    "titulo": "Grupo liberal Livres critica projeto que restringe atuação de ONGs que recebem recursos do exterior",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/grupo-liberal-livres-critica-projeto-que-restringe-atuacao-de-ongs-que-recebem-recursos-do-exterior.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Painel: Grupo liberal Livres critica projeto que restringe atuação de ONGs que recebem recursos do exterior",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnZ3YktBNl9CdFJXeENDMHpXc1JfeXRHbERvNnZkc3VCR3dxQmk0a1JRNDNUYkhPOUt5TGhJckpoMWhGTC0yaEl3Wks2Vm1iOGdkYXpSZ0N1VlM3b01abVAzMDU4aS05YnJrR1hEbUNWX2J1NVJaRXo0bndIdnFMejA0R0Z3UEk1cWYxd1VwT1JNYUZVZXhlNmJKUUt3aXZsVzEtSmR6ZGNSa0lvX2dnVl9tWW0zUndHeWVNcjJwUjJlanVoRHlKZ0o5bi1CUzlXVkFwT0JnQTMwSkUzSFlCaFdBaHhqRVozNkxORE10MA?oc=5",
     "tipo": "checagem"
    }
   ],
