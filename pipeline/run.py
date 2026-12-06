@@ -39,6 +39,7 @@ def ciclo():
     por_id = {a["id"]: a for a in artigos}
     ai = Gemini(state)
     tavily = Tavily(state)
+    log('chaves presentes:', {k: bool(os.environ.get(k)) for k in ('GEMINI_API_KEY', 'TAVILY_API_KEY', 'GROQ_API_KEY', 'TELEGRAM_BOT_TOKEN')})
     site_url = os.environ.get("SITE_URL", "")
     ed = state.setdefault("editorial", {})
 
