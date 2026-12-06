@@ -157,6 +157,12 @@
     "titulo": "Supremo entrega mais anéis no acordão de 2027",
     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/supremo-entrega-mais-aneis-no-acordao-de-2027.shtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Presidente do PT diz que validação da Lei da Dosimetria é 'retrocesso’",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMUdlanMyOHU1NlJSTWFURXNDR1NYS1VUOWYtTEkxUmlmSkF6R3NvX1dOMjhtaG1fWTlYS2l6czlxeUhjY2pvVWp2c1N4ZS1tUnpzck1yZk1temZoTzJnNmFrLVdNSmJEZkNaT1FZVzNDdkZIWWk0MWRicy03SkxTalNXOGNzZ2tnbWVfMmF0aXFkSFdLRy0tbU40TjlwaVBkSlZ1b1JKLURueUktS1kxOXJHTnFrbTljZ1BPTC0td9IBzgFBVV95cUxQS184UDVXdkFSanRyOVpPX0Y5X2lTTFkxRDBubGlEUGxTZ3FRenVUclRlYlI2OWZWa3FDZWZFdkc2bDNhY3BhY1hlTGhkc3l1T294VjZOeHhEYzRKV2xMckNpUU01Vl9uQzZpWHNXaEdTQWZnVEZGanM5RlZhM19TRjRSRThTZ0M3QnBnU1pfd0d5N0lBRzFkNmt1YzRzOUxRUW05ZkVYQlI2UVlZQ0tsalkzVDlSZ3V1R1hkdmsxS05mVHl1ZFRXQ0cycV9Wdw?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -768,6 +774,12 @@
     "nome": "InfoMoney",
     "titulo": "Meloni e Le Pen buscam refazer laços enquanto direita europeia mira ganhos eleitorais",
     "url": "https://www.infomoney.com.br/mundo/meloni-e-le-pen-buscam-refazer-lacos-enquanto-direita-europeia-mira-ganhos-eleitorais/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC World",
+    "titulo": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+    "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
     "tipo": "noticia"
    }
   ],
@@ -1833,6 +1845,275 @@
     "nome": "Vero Notícias",
     "titulo": "Sindicato de auditores da CGU repudia declarações de Boulos e cobra retratação",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjRHN2JCVEl2YU03SmEtNE1fWGQwdHJNMHlvc3FOUjJuNnlOa0NuWXpCWHltbTR1TFdabmlla1dvRFlVYVN6bkZONFBkNjk2c2N5ZWVXWFJSS09fU01PUEloOFpMWU9pcVVVbDdvSVJKcXFoZlc5ZUdnSEo3XzZmemJfNGtlX0p6a2JXWFloVnpWRDdpRksxTXZiMEJHZGJ1RlpyVkdCQXZVVjNvMHJpanRlUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "trump-cobra-corte-expressivo-de-juros-do-889835",
+  "slug": "trump-cobra-corte-expressivo-de-juros-do-fed-e-critica-mercado-imobili-889835",
+  "publicado_em": "2026-12-06T19:21:32Z",
+  "atualizado_em": "2026-12-06T19:21:32Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Trump cobra corte expressivo de juros do Fed e critica mercado imobiliário",
+   "linha_fina": "Presidente norte-americano defende redução drástica na taxa básica e responsabiliza banco central pela situação do setor imobiliário.",
+   "corpo": [
+    "O presidente dos Estados Unidos declarou que o país necessita de uma redução drástica na taxa básica de juros, em vez de um ajuste moderado. A manifestação antecede a decisão esperada do Federal Reserve sobre os rumos da política monetária.",
+    "Na ocasião, o chefe do Executivo norte-americano também criticou a atuação do banco central, apontando a instituição como responsável pelo enfraquecimento do mercado imobiliário no país."
+   ],
+   "por_que_importa": "Pressões políticas sobre o banco central influenciam as expectativas do mercado financeiro e podem alterar a percepção dos investidores sobre a independência da política monetária.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Trump demands major Fed rate cut and blames central bank for housing market",
+   "linha_fina": "US president advocates for a sharp reduction in the benchmark interest rate and holds the central bank responsible for the housing sector's weakness.",
+   "corpo": [
+    "The President of the United States stated that the country requires a drastic reduction in its benchmark interest rate rather than a modest adjustment. The statement precedes the Federal Reserve's expected decision on monetary policy.",
+    "During the remarks, the US leader also criticized the central bank's performance, pointing to the institution as the cause of the weakening housing market in the country."
+   ],
+   "por_que_importa": "Political pressures on the central bank influence financial market expectations and can alter investor perception regarding the independence of monetary policy.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "tags": [
+   "fed",
+   "juros",
+   "eua",
+   "economia",
+   "mercado-imobiliario"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "Donald Trump",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Trump: ‘Os EUA não precisam de um pequeno corte de juros, mas de um gigante’",
+    "url": "https://www.infomoney.com.br/mundo/trump-os-eua-nao-precisam-de-um-pequeno-corte-de-juros-mas-de-um-gigante/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Trump: ‘Os EUA não precisam de um pequeno corte de juros, mas de um gigante’",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaV9YcHFCVXhBTnNMVVV4RDVRbEoyaEJxSnFCTDJrSW9rUmlZLUdWeDc1S180eVMweVFGaTJqLXk3ZDZ4U3c3SnR2S0Q5NkYzeVBvOTk0b3dtc083bnJqb2JGTzJadmpJQnNoTUNYYkhHNDliRzB0OTdoMlpyc0Q3TEcwVjJ3T0gwQUxNWHUydXlkYjJGMkUyWUFmc2VVUFhiRDhpWi03dkhhTERM0gGyAUFVX3lxTE5OeG5SdXNPOTVtQ0pxQ0gyY3Q0a09oNjctUG9pc1FvM1JHM0NrRmNlU2FILUNhNzV5czBVTnJ6c3pjWnBJY0MzM1lhUjdKRkdnNEV2Ulg2OTRFcjlYZjVYS19ocnNoeFl2SlF5OTNNeG43T1kzS0JOSUtoYkdZRHBuUG1uMzhXdlNjN3djRDVZWUhYM295dS1fNFpUZGdtOVNkTWNMLVpvM1FGUElsQUNrOGc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Bloomberg",
+    "titulo": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "donald-trump-critica-federal-reserve-ant-c67e1c",
+  "slug": "donald-trump-critica-federal-reserve-antes-de-decisao-sobre-juros-c67e1c",
+  "publicado_em": "2026-12-06T19:21:44Z",
+  "atualizado_em": "2026-12-06T19:21:44Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Donald Trump critica Federal Reserve antes de decisão sobre juros",
+   "linha_fina": "Ex-presidente americano manifesta oposição ao banco central em meio a expectativa de movimentação nas taxas.",
+   "corpo": [
+    "O ex-presidente dos Estados Unidos Donald Trump expressou críticas públicas ao Federal Reserve (Fed), o banco central norte-americano.",
+    "A manifestação ocorre próximo ao momento em que autoridades monetárias avaliam uma provável elevação na taxa básica de juros do país."
+   ],
+   "por_que_importa": "Declarações de líderes políticos sobre a autoridade monetária influenciam a percepção de independência da instituição e geram volatilidade nos mercados financeiros globais.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Donald Trump criticizes Federal Reserve ahead of interest rate decision",
+   "linha_fina": "Former US president voices opposition to the central bank amid expectations of rate adjustments.",
+   "corpo": [
+    "Former US President Donald Trump has made public criticisms directed at the Federal Reserve.",
+    "The remarks come on the eve of a widely anticipated decision regarding an upward adjustment in domestic interest rates by monetary authorities."
+   ],
+   "por_que_importa": "Political commentary on monetary authorities can impact the perceived independence of the central bank and create volatility in global financial markets.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "tags": [
+   "fed",
+   "juros",
+   "eua",
+   "economia",
+   "banco-central"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Federal Reserve"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Trump critica o Fed às vésperas de provável alta de juros",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbE1BV3FEUVMxdE15c21LQ0xDSEM4N0JncnpWSnhkdzAxYkUtZTJtbHE0a2hwTGN4RFh0dEcyYVdfemwwckhOWllLVkZnRzFCaFFsOVJDbGR0WVJZamlKZlNTSU9DUDNYTGpGRG5tOUVOX0ZxWDFJUDdqNUllc2VxSDR2SzJsWEREUGN4bGtYcU5sUU1ZMjhFUUZBNHdZRXpvOGtjckozamZoaUFSWGxDS2h30gHAAUFVX3lxTE1uWXQxakpGNmZfVTNxeWtiOEFEa055endaczBEMzYxdnVSckt4UjRhZXV6Y3NGT1lLSXREaW1pNFJwU1QwTTl5SVRXX1FzZzliN1JVUzhHa1BNZDVkYjFHZkN0bllBSTYxaHZaVV9mSVRFaUk1Q21Ia2RGN2RIZlMxbnlBMmZlOXFHVzBCbFpLY3hlVVJLWUlQQW5xZjhXTkpHcU9uZkVlb1VMZUNyazNWb1ZhZmEweDRXeWlBcVU3UA?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "chefe-da-ue-afirma-que-enviado-de-trump--c97a66",
+  "slug": "chefe-da-ue-afirma-que-enviado-de-trump-assimila-narrativas-russas-c97a66",
+  "publicado_em": "2026-12-06T19:21:56Z",
+  "atualizado_em": "2026-12-06T19:21:56Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Chefe da UE afirma que enviado de Trump assimila narrativas russas",
+   "linha_fina": "Declaração ocorreu em meio a discussões internacionais envolvendo autoridades da Europa, Estados Unidos e Ucrânia.",
+   "corpo": [
+    "O chefe de política externa da União Europeia declarou publicamente que Jared Kushner, enviado de Donald Trump, assimilou narrativas associadas à Rússia.",
+    "A afirmação surge no contexto de articulações diplomáticas e reuniões entre representantes europeus, norte-americanos e ucranianos focadas em negociações de paz.",
+    "Detalhes adicionais sobre a dinâmica das conversas e as respostas dos envolvidos não foram detalhados pelas fontes originais."
+   ],
+   "por_que_importa": "Divergências diplomáticas entre aliados ocidentais podem influenciar expectativas sobre futuras negociações geopolíticas e gerar volatilidade em ativos globais.",
+   "o_que_nao_se_confirmou": [
+    "A resposta exata de Jared Kushner à declaração do representante da UE."
+   ]
+  },
+  "en": {
+   "titulo": "EU official says Trump envoy Kushner absorbs Russian narratives",
+   "linha_fina": "Statement comes amid international discussions involving European, US, and Ukrainian officials.",
+   "corpo": [
+    "The European Union's foreign policy chief stated that Donald Trump's envoy, Jared Kushner, has absorbed narratives associated with Russia.",
+    "The remark emerges amid diplomatic talks and meetings between European, American, and Ukrainian representatives focused on peace negotiations.",
+    "Further details regarding the precise dynamics of the talks or subsequent reactions were not provided by the sources."
+   ],
+   "por_que_importa": "Diplomatic friction among Western allies can influence expectations regarding geopolitical negotiations and impact global market sentiment.",
+   "o_que_nao_se_confirmou": [
+    "Jared Kushner's exact response to the EU representative's statement."
+   ]
+  },
+  "chapeu": {
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
+  },
+  "tags": [
+   "russia",
+   "eua",
+   "uniao-europeia",
+   "diplomacia"
+  ],
+  "entidades": [
+   "Jared Kushner",
+   "Donald Trump",
+   "União Europeia",
+   "Rússia",
+   "Estados Unidos",
+   "Ucrânia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "EU foreign policy chief says Trump's envoy Kushner 'takes in' Russia's narratives",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "disputa-entre-china-e-eua-por-influencia-57790f",
+  "slug": "disputa-entre-china-e-eua-por-influencia-na-america-latina-ganha-desta-57790f",
+  "publicado_em": "2026-12-06T19:22:08Z",
+  "atualizado_em": "2026-12-06T19:22:08Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Disputa entre China e EUA por influência na América Latina ganha destaque",
+   "linha_fina": "Análises internacionais apontam articulações diplomáticas e comerciais de Pequim na região.",
+   "corpo": [
+    "Veículos de imprensa destacam a movimentação geopolítica envolvendo a China e os Estados Unidos pela liderança e influência na América Latina. Líderes regionais têm mantido reuniões e acordos com representantes do governo chinês.",
+    "Entre os episódios citados em reportagens recentes estão interações diplomáticas no México, além de parcerias comerciais e financeiras envolvendo o Equador e a Argentina. Especialistas também apontam a presença de empresas asiáticas em projetos de infraestrutura e tecnologia."
+   ],
+   "por_que_importa": "A competição geopolítica entre potências afeta fluxos de comércio exterior, investimentos estrangeiros e a estabilidade de moedas de países emergentes.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos e valores exatos de acordos bilaterais mencionados no trecho original."
+   ]
+  },
+  "en": {
+   "titulo": "China and US Geopolitical Rivalry in Latin America Draws Attention",
+   "linha_fina": "International reports highlight Beijing's diplomatic and commercial maneuvering in the region.",
+   "corpo": [
+    "Media outlets highlight the geopolitical movement involving China and the United States for leadership and influence in Latin America. Regional leaders have held meetings and agreements with representatives of the Chinese government.",
+    "Among the episodes cited in recent reports are diplomatic interactions in Mexico, alongside commercial and financial partnerships involving Ecuador and Argentina. Experts also point to the presence of Asian companies in infrastructure and technology projects."
+   ],
+   "por_que_importa": "Geopolitical competition between powers affects foreign trade flows, foreign investments, and the currency stability of emerging nations.",
+   "o_que_nao_se_confirmou": [
+    "Specific details and exact values of bilateral agreements mentioned in the original excerpt."
+   ]
+  },
+  "chapeu": {
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
+  },
+  "tags": [
+   "china",
+   "eua",
+   "america-latina",
+   "comercio",
+   "geopolitica"
+  ],
+  "entidades": [
+   "China",
+   "Estados Unidos",
+   "Claudia Sheinbaum",
+   "Xi Jinping",
+   "México",
+   "Equador",
+   "Argentina"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Como a China mantém sua influência na América Latina em plena disputa geopolítica com os EUA",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/06/como-a-china-mantem-sua-influencia-na-america-latina-em-plena-disputa-geopolitica-com-os-eua.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "China x EUA: como Pequim mantém influência na América Latina",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rWVFKbzE5c0R2NEJmUVlXdDkzWFJrVFh6MGhKdl9QNU92bjB6RDJUSmswa3lGZ19temtSU25UUklOT2VYVWxSNmxJYlZxaTd4WEtHUy0wa3BvWDBjVXltVm8xNNIBaEFVX3lxTE9WM0dpLU9sTDZHUzBobzBSbWJnd1JDMUZJczcyTHNyRU83M2NQaEpscG5ybFNfQW03TEs3aHg2S2xzZDZXQXhkdGxPWEo4WWZUTGdjUkVZdTJ1a2JXbVl1aWZoRWs1QVpB?oc=5",
     "tipo": "checagem"
    }
   ],
