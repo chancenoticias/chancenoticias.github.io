@@ -3851,5 +3851,74 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "banco-central-europeu-pode-elevar-juros--b4b1e3",
+  "slug": "banco-central-europeu-pode-elevar-juros-na-proxima-reuniao-aponta-moul-b4b1e3",
+  "publicado_em": "2026-12-07T00:04:20Z",
+  "atualizado_em": "2026-12-07T00:04:20Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central Europeu pode elevar juros na próxima reunião, aponta Moulin",
+   "linha_fina": "Representante avalia que a autoridade monetária provavelmente precisará de um novo aperto monetário.",
+   "corpo": [
+    "O Banco Central Europeu (BCE) deverá enfrentar a necessidade de subir as taxas de juros no seu próximo encontro oficial. A indicação foi dada por Moulin, conforme relatado pela agência Reuters.",
+    "A avaliação aponta para a continuidade de medidas de restrição monetária por parte da instituição europeia, embora detalhes específicos sobre a magnitude de um eventual ajuste não tenham sido detalhados."
+   ],
+   "por_que_importa": "Decisões de juros do Banco Central Europeu afetam diretamente o custo de crédito na zona do euro e influenciam os mercados globais e o câmbio.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes adicionais sobre a magnitude do ajuste ou o impacto econômico projetado."
+   ]
+  },
+  "en": {
+   "titulo": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "linha_fina": "Official indicates that the European Central Bank will likely need to raise borrowing costs soon.",
+   "corpo": [
+    "The European Central Bank will likely need to increase interest rates at its upcoming gathering, according to statements cited by Reuters. The perspective was delivered by Moulin.",
+    "The remark points to potential further tightening steps by the monetary authority, while specific figures regarding the size of any adjustment remain unconfirmed."
+   ],
+   "por_que_importa": "European Central Bank monetary policy decisions impact borrowing costs across the eurozone and steer global financial markets and exchange rates.",
+   "o_que_nao_se_confirmou": [
+    "Additional details regarding the magnitude of the adjustment or projected economic impact."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "tags": [
+   "bce",
+   "juros",
+   "europa",
+   "economia",
+   "mercados"
+  ],
+  "entidades": [
+   "Moulin",
+   "Banco Central Europeu",
+   "Reuters"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlFlbGZqNzVwSzNnZFFsUlVNUF9BeHRMUmVHM2hjSlA2NDhTSC1jbzNUTGdjOXZvam12MkdkYWhoX3dOLXF0aWhLTXR4Q3lUY09ZQi1mNlpDNTg3WDNsSE9tY3paWVd0TXZsc1hBekc1S09zZ0EtN0lhQV85NzB3RXdmVDR1S2luZ1lGXzhLMlJJbGNxemxMWHZhTm41Sk41THNMNzVya1B5TWs?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Investing.com",
+    "titulo": "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5WWdVZjhIZlY1NklKVTJtT0VsWEU3ancwVUpmZWxVVFNCZVAzb2ttci04WlI1ZllUWHRCZFFkampGNGNXWXprVk1BRmEzOWpiRjhybWFmVlQyMEljcm5FU2paVzNkcmpqeGNOa3pnZ1MzdDgyQXQyWTlheWdJNG1LOVZsYnRlUy1yZ1JrRzQtNEpWMlQ4MzhnajQ2WVNzUTVSMkZkMU1pZm9uMVhKX2lDa3M5RU43?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
