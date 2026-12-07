@@ -5347,5 +5347,292 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "governo-prepara-pacote-fiscal-com-alta-d-91e926",
+  "slug": "governo-prepara-pacote-fiscal-com-alta-da-csll-para-bancos-e-cide-para-91e926",
+  "publicado_em": "2026-12-07T17:19:08Z",
+  "atualizado_em": "2026-12-07T17:19:08Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 9,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo prepara pacote fiscal com alta da CSLL para bancos e Cide para big techs",
+   "linha_fina": "Novas medidas econômicas articuladas pelo Executivo buscam alterar tributação de instituições financeiras e empresas de tecnologia.",
+   "corpo": [
+    "O governo federal incluiu em sua nova proposta de pacote fiscal a elevação da Contribuição Social sobre o Lucro Líquido aplicável ao setor bancário. A informação foi obtida junto a assessores presidenciais.",
+    "Além do impacto para os bancos, o projeto contempla a criação de um imposto específico ou da Contribuição de Intervenção no Dominínio Econômico voltada para as chamadas big techs."
+   ],
+   "por_que_importa": "Ajustes na tributação de bancos e grandes empresas de tecnologia influenciam diretamente a arrecadação do Estado e afetam os custos operacionais e margens desses setores na economia.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre alíquotas exatas e prazos de envio ao Congresso."
+   ]
+  },
+  "en": {
+   "titulo": "Government prepares fiscal package with higher bank taxes and tech levy",
+   "linha_fina": "New economic measures outlined by the executive branch aim to adjust taxation on financial institutions and technology firms.",
+   "corpo": [
+    "The federal government has included in its upcoming fiscal package an increase in the Social Contribution on Net Profits for the banking sector, according to presidential aides.",
+    "In addition to the impact on banks, the proposal also involves creating a specific tax or economic intervention contribution targeted at major technology companies."
+   ],
+   "por_que_importa": "Changes in taxation for banks and large tech firms directly affect state revenues and influence operational costs and profit margins within these economic sectors.",
+   "o_que_nao_se_confirmou": [
+    "Specific details regarding exact tax rates and timelines for submission to Congress."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "pacote-fiscal",
+   "bancos",
+   "impostos",
+   "tecnologia",
+   "economia"
+  ],
+  "entidades": [
+   "Governo Federal",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Novo pacote fiscal prevê taxação das big techs e aumento de CSLL para bancos",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTHhnSTMzeGI0UVZGdDZvYUZxb1VTbmVxX0Uzd0o4Vk1CRnN0dDJsdHJ4QWE1dURGN09uYW9rb3RoUnFoZDBBQWdEM1dJV3lpZnJELVFSSFg5UkZwOFJQRk1YZnJrNDRpWllNT0wzcFBXUXpIbURTemhVTURFTV9hTWUxSjZ4RzlzLUpmUGdmWmtaQ3VkNkk5Sk96b0JCTmRnY2NoVHhtR0F3NlRzaVIxSGk4c052RURWMGhzVURRM2xrSHczU3F5ZdIB1wFBVV95cUxNc085bnltOTZGSE5rNlFnQkxLNjVlb3Z1bFEtSWFOTmRLLTdFbjZqcmJlbnd6S0JKTFFwM29TRVBaUnBTWWV1Yno3VmhTRzV1ZUdKX1RhNEYyZzVVMnBTRkxvSnpTNjJCLS16VENWUmFVclEtSVhSRWFpZGdoSmJlSzZhM240ZFpPWlFBcEx0ZGVCZFRMOC1BNC1GdDJGZm1ndnVYU2JXNTE3LXZZdDNpODhxM2dPX0NrRFNLUDRYM1pGaWtZTlM5Y2FYd1c5X3lwSUc5RGRSRQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Novo pacote fiscal do governo prevê aumento da CSLL dos bancos e criação de Cide para bigs techs",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-fiscal-do-governo-preve-aumento-da-csll-dos-bancos-e-criacao-de-cide-para-bigs-techs.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Novo pacote fiscal do governo prevê aumento da CSLL dos bancos e criação de Cide para bigs techs",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPVjVPNC1hRU9HQ2hxRlhRSlp6WnFVcEM1TjBlaVFFV2JiU1dPbWRDS09iRU9vSURNT2c3d1hZNG5vQ1pENzVCZE1EVzRsVHQxZmNxWkJVWENXU0NraGRwNllFRWNSMXFJcWdyb1ZHR1V3YWdORlRBX0w1YXFfLWRhZU81Z2hIRjc5TVJKOHUwVnFPSVJTRHNmZE0zaXgwNlQ1RG1VbEx4RmdMWm8ya29UMmtSakxGenJ4TUZjVUpfU0J1X1hRRWh5Vjc2MjN5Z25wLVJjaGlONzJIVURUZko4WUhB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pesquisa-da-reuters-aponta-expectativa-d-bb706f",
+  "slug": "pesquisa-da-reuters-aponta-expectativa-de-alta-de-juros-na-india-em-fe-bb706f",
+  "publicado_em": "2026-12-07T17:19:52Z",
+  "atualizado_em": "2026-12-07T17:19:52Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Pesquisa da Reuters aponta expectativa de alta de juros na Índia em fevereiro",
+   "linha_fina": "Banco Central da Índia pode elevar a taxa básica em 25 pontos-base, segundo projeções de mercado.",
+   "corpo": [
+    "Uma pesquisa realizada pela Reuters indica que o Banco Central da Índia (RBI) deve implementar uma nova elevação em sua taxa básica de juros no mês de fevereiro.",
+    "A projeção aponta para um acréscimo de 25 pontos-base. O movimento ocorre na sequência de um aperto monetário anterior, quando a autoridade monetária indiana elevou a taxa em 50 pontos-base."
+   ],
+   "por_que_importa": "A trajetória de juros em grandes economias emergentes afeta os fluxos globais de capital e sinaliza os passos da luta contra a inflação internacional.",
+   "o_que_nao_se_confirmou": [
+    "A decisão efetiva da taxa de juros pelo RBI, visto que se trata de projeção de pesquisa."
+   ]
+  },
+  "en": {
+   "titulo": "Reuters poll points to expected rate hike by India central bank in February",
+   "linha_fina": "Reserve Bank of India may raise benchmark interest rates by 25 basis points, according to market projections.",
+   "corpo": [
+    "A Reuters poll indicates that the Reserve Bank of India (RBI) is expected to implement another benchmark interest rate hike in February.",
+    "The projection points to a 25 basis-point increase. This move follows a previous monetary tightening cycle in which the Indian central bank raised rates by 50 basis points."
+   ],
+   "por_que_importa": "Interest rate trajectories in major emerging economies influence global capital flows and signal ongoing efforts against international inflation.",
+   "o_que_nao_se_confirmou": [
+    "The actual interest rate decision by the RBI, as this is a survey projection."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "juros",
+   "india",
+   "banco-central",
+   "economia",
+   "reuters"
+  ],
+  "entidades": [
+   "Reuters",
+   "RBI"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "RBI seen raising rates 25 bps in February after 50 bps hike, risk of another: Reuters poll",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRUFhWXg3UWZtOVJWMkVPLWxLNXIzRVIwWWxnRTd4YTBHdjY5cHRVSG5ZZVFnWkRLOWtpVTNnNzQ2ZVI5Ui1YRHZUYjN4NEZMVFBsY2w1M1o0TEUxSExzMnRwcFMzNktNN1FPNldMRTBPWVA3QjZwN0lBdks3U3podDFWWFRTbkJHa21lQnVIQktXY1I3R1ZzNjF0N3JWS3BBRXY2cXhGeGo2YVFvaFd4Wmw5SFhwN2xMdEE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Business Standard",
+    "titulo": "RBI may raise repo rate to 6.25% in February after recent hike: Poll",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeTlJQmxDQkhBd3pTTHhwVERnLTNNWXlPdjA3OTFWdHRPbktkR0draFBfa3RUMkstVlhCSXZ6aEpmdTRvWEg2aW1KNXJuZGZsZ1pPRWhxZlI0dV9RYllfU1ppSEQ2d0lPNW9aYkdCVUd2N1RNX2tvcnkxNzl6WmhSSDAzdWRycFZhcjBRdS1XRWluRUZ6S2toNW5fYXhaeGQtay14TWtYcy1BWm1ZVi0wMHptR25oNU1XQ3Z4SmkxYWN0TVZDRlZNUFBDZi0tQdIB0wFBVV95cUxOc3h4ZUFScC1HYkdyeUxjbUVjQk5Vb1VZd2VCYUw4LVNvYjVleTlvc2xENVh2bXZDYk0yUXQwVGRvbE91WXYySWtGMUp1NVoyanJVYk1lcWdKZWxMNmdYcUNJQ05waVZ5SXR2QUNtVmZScFZzd2hibzYtcWpFUC12QUF5YTBLOWpnd2FQaV91ZUNSNUNCQ3ZMSmpEeUdvLWZDbW1EOXdTWlVPNGhOeHVmM2FFZE9NWUtnaUU5dW5weE9FRUdjMjlGQ3k4TktLbDgwQXdZ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ataques-russos-atingem-instalacoes-de-ga-1dd835",
+  "slug": "ataques-russos-atingem-instalacoes-de-gas-da-naftogaz-na-ucrania-1dd835",
+  "publicado_em": "2026-12-07T17:21:24Z",
+  "atualizado_em": "2026-12-07T17:21:24Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ataques russos atingem instalações de gás da Naftogaz na Ucrânia",
+   "linha_fina": "Investidas contra a estatal ucraniana deixaram ao menos uma pessoa morta.",
+   "corpo": [
+    "Instalações de gás da empresa estatal ucraniana Naftogaz foram alvos de ataques russos, conforme relatado por agências internacionais de notícias.",
+    "A ofensiva atingiu a produção na região de Kharkiv, resultando em pelo menos uma morte e deixando feridos na área afetada."
+   ],
+   "por_que_importa": "Conflitos que afetam a infraestrutura energética na Europa geram volatilidade nos preços globais de commodities e gás natural.",
+   "o_que_nao_se_confirmou": [
+    "O número exato de localidades atingidas varia entre relatos de duas ou três regiões."
+   ]
+  },
+  "en": {
+   "titulo": "Russian strikes hit Naftogaz gas facilities in Ukraine",
+   "linha_fina": "Attacks against the Ukrainian state company resulted in at least one death.",
+   "corpo": [
+    "Gas facilities belonging to the Ukrainian state-owned company Naftogaz were targeted by Russian attacks, according to international news reports.",
+    "The offensive hit production in the Kharkiv region, resulting in at least one fatality and leaving individuals injured in the affected area."
+   ],
+   "por_que_importa": "Conflicts impacting energy infrastructure in Europe create volatility in global commodity and natural gas prices.",
+   "o_que_nao_se_confirmou": [
+    "The exact number of targeted locations varies between reports of two or three regions."
+   ]
+  },
+  "chapeu": {
+   "pt": "Guerra na Ucrânia",
+   "en": "Ukraine War"
+  },
+  "empresa": null,
+  "tags": [
+   "ucrania",
+   "russia",
+   "energia",
+   "gas",
+   "mercados"
+  ],
+  "entidades": [
+   "Naftogaz",
+   "Russia",
+   "Ucrânia",
+   "Kharkiv"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Russia attacked Ukrainian Naftogaz gas facility, killing one person",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkVzWjZpOXU5bDB3SFk4VE5HMjNmeXFYMFptYXdvendNQzZTQ3ZtS2tIS1NFVkdmd0JveFVRUVdvMnc3WDIxSWlOdHRGbFJaWVJESGF3Q2FWSEsyazZaZDFzNndTQ0gycU9WR0ZBdFBLNjliRzk3V2dEQmhZYlIxbEY5a2ptQm9mY3VmYmdCeWVvdXJ5MFRqZVBORkpaUVpvMmhlRHdEX25PWUlVU3AyUUhOVVZWeFFwQnc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Українська правда",
+    "titulo": "Russia strikes gas production in Kharkiv Oblast: one killed and three injured",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ubHd4dHNmOC1VS1RZSEdJYnduR3I0WG1BalZZZGlPLXpVUWtjMHl3bmlUOUtfclhVV3huS1hCbVUzckZIWDVweVJIdm0xb250b0RwTUxJcXJwbFh0ZG5Kd1JNZnHSAXBBVV95cUxPUnhFcm9FVmFsQlJadnhIYzIzWmk5TU8xMGFncXBrLS1SRzZJNWpzMkgyQWEtU2ZOTjN6c3dXVWt4eUg0RWVtYkJmQVNTODFYbWQxVzBqQ3djUHBHbktuQ1FadDhXSDdhblFyWmJiZVVu?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ubs-antecipa-para-dezembro-projecao-de-a-94f8a8",
+  "slug": "ubs-antecipa-para-dezembro-projecao-de-alta-de-juros-pelo-banco-da-ing-94f8a8",
+  "publicado_em": "2026-12-07T17:21:47Z",
+  "atualizado_em": "2026-12-07T17:21:47Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "UBS antecipa para dezembro projeção de alta de juros pelo Banco da Inglaterra",
+   "linha_fina": "Instituição financeira ajustou sua estimativa para o ciclo monetário diante de pressões de mercado.",
+   "corpo": [
+    "O banco UBS revisou suas expectativas para a política monetária britânica e passou a projetar uma elevação de juros pelo Banco da Inglaterra já em dezembro.",
+    "A mudança na projeção ocorre em meio ao acúmulo de pressões observadas no mercado financeiro sobre os próximos passos da autoridade monetária do Reino Unido.",
+    "A instituição financeira detalhou a nova estimativa em relatório recente, antecipando o movimento que anteriormente era aguardado para períodos posteriores."
+   ],
+   "por_que_importa": "Alterações nas projeções de juros em grandes economias influenciam os fluxos globais de capital e as condições de liquidez internacional.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "UBS brings forward Bank of England rate hike forecast to December",
+   "linha_fina": "Financial institution adjusts its monetary policy estimate amid shifting market pressures.",
+   "corpo": [
+    "UBS has revised its outlook for British monetary policy, now projecting an interest rate increase by the Bank of England as early as December.",
+    "The adjustment in the forecast comes as market pressures build around the upcoming policy decisions of the United Kingdom's central bank.",
+    "The financial institution outlined the new estimate in a recent report, bringing forward a move that was previously expected at a later date."
+   ],
+   "por_que_importa": "Changes to rate projections in major economies influence global capital flows and international liquidity conditions.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "juros",
+   "banco-central",
+   "economia",
+   "mercado"
+  ],
+  "entidades": [
+   "UBS",
+   "Banco da Inglaterra"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "UBS sees earlier BoE rate hike, expects move in December",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1JjNVFJNEtkX0YyQ1l1SW1yRF9pRE50ZHF5ckVJenpzSERhemE2M080Wkhac3lpclY1aVdxVjhkaXlWWUowWDgzYVNyRlowMXUwQkkzTWhQOHVHMVBmUk9zcWlST1JpZXhtWkx2RGJ6Q2RwbXEyZUpRXzU1Y0dMZ0xEMkxna0VFdUFmbHVCWUlVSGRhaEFwSExoWjdXdXZSUExRdmI1aEI?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "PrimeXBT",
+    "titulo": "UBS Moves Its Bank of England Rate Hike Forecast Up to December",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY29MYnFiZmNpVHA0QlJiTWtUNGs4eU5BaEJFcWs3RlA1NWtTVmtmV1ZFeTdSaHhDVnM1ek1PcVl0Y2FOOHBuZXp3UjdlYlBrai1HaXFCSHc5R1FZSElUcllrRkg2S0N5ckVhTVZPZGlCQTN2TENnQ0ZCcEtHWkp3SXRDYkkxa2hDVmdickNNWHh5c0Ry?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Investing.com",
+    "titulo": "UBS sees Bank of England raising rates in December as market pressure builds By Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYzFSV0pUbXJPN3VpZlNwOFFkOVVWdUx3NGROVGlSdmFnNXVUVWxndnJVeXE1WVFidUFxYnBQbl9ZZ201TUFxam84NEdMbUIzUElnNjNnaGxQTlR6YVA1SlhCc2E1eTJfMzBET0ZJMm1wYng3cFBxSmp0MDduQm5GaExMdU5PNEtQNG1yRE5MQl81VndsYVpXelp6RjhBTDJ4WlFZTkthOGFwQU0?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
