@@ -53,6 +53,19 @@
     </aside>
   </section>
 
+  {% if empresas %}
+  <section class="empresas-block">
+    <h2 class="block-title"><a href="#formato=empresa">{{ t.companies }}</a> <a class="see-all" href="#formato=empresa">{{ t.see_all }} ›</a></h2>
+    <ul class="empresas-list">
+    {% for a in empresas %}
+      <li><span class="ticker-tag">{{ a.empresa }}</span>
+        <div><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a>
+        <p class="small">{{ a[lang].linha_fina or '' }} · <time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time></p></div></li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
   <div class="temas-wrap">
   {% for k, lista in por_tema %}
   <section class="tema-block" data-tema="{{ k }}">
@@ -80,8 +93,8 @@
   {% for a in todas %}
     {% set L = a[lang] %}
     <article class="card" data-tema="{{ a.tema }}" data-regiao="{{ a.regiao }}"
-             data-formato="{{ a.formato }}{% if a.comentario %} comentada{% endif %}"
-             data-texto="{{ (L.titulo ~ ' ' ~ (L.linha_fina or '') ~ ' ' ~ a.tags|join(' ') ~ ' ' ~ a.entidades|join(' '))|lower }}">
+             data-formato="{{ a.formato }}{% if a.comentario %} comentada{% endif %}{% if a.empresa %} empresa{% endif %}"
+             data-texto="{{ (L.titulo ~ ' ' ~ (L.linha_fina or '') ~ ' ' ~ a.tags|join(' ') ~ ' ' ~ a.entidades|join(' ') ~ ' ' ~ (a.empresa or ''))|lower }}">
       <a href="{{ root }}{{ a.url[lang] }}"><img class="cover" src="{{ root }}{{ a.capa }}?v={{ build_id }}" alt="" loading="lazy"></a>
       <div class="card-body">
         <div class="meta"><span class="kicker">{{ chapeu(a) }}</span>{% include "badge.html" %}</div>

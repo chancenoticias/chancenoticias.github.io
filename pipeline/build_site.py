@@ -17,7 +17,7 @@ TXT = {
     "pt": dict(site="Crivo", tagline="Notícias de política, economia e finanças que passaram pela checagem",
                method="Como funciona", footer="Crivo é um agregador com checagem: resume e confere notícias de outros veículos, sempre com as fontes. Não é reportagem própria.",
                updated="Atualizado em", filters="Filtros", search="Buscar (ex.: petróleo, Copom, China)", all="Todos os temas",
-               everywhere="Brasil e mundo", global_="Global", scope_label="Abrangência", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
+               everywhere="Brasil e mundo", global_="Global", scope_label="Abrangência", companies="Empresas do Ibovespa", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
                commented="Com comentário", sources_n="fontes", editor_comment_short="comentário do editor",
                empty="As primeiras matérias aparecem após o próximo ciclo de atualização.", no_match="Nada encontrado com esses filtros.",
                v_confirmed="Confirmado", v_partial="Confirmado em parte", v_unconfirmed="Não confirmado", v_false="Falso",
@@ -30,7 +30,7 @@ TXT = {
     "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
                method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
-               everywhere="Brazil & world", global_="Global", scope_label="Scope", brazil="Brazil", world="World", all_news="All", factchecks="Fact-checks",
+               everywhere="Brazil & world", global_="Global", scope_label="Scope", companies="Ibovespa companies", brazil="Brazil", world="World", all_news="All", factchecks="Fact-checks",
                commented="With comment", sources_n="sources", editor_comment_short="editor's comment",
                empty="The first stories will appear after the next update cycle.", no_match="Nothing matches these filters.",
                v_confirmed="Confirmed", v_partial="Partly confirmed", v_unconfirmed="Unconfirmed", v_false="False",
@@ -145,7 +145,8 @@ def montar_portal(artigos):
         lista = [a for a in artigos if a["tema"] == k]
         if lista:
             por_tema.append((k, lista[:5]))
-    return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=artigos)
+    empresas = [a for a in artigos if a.get("empresa")][:6]
+    return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=artigos, empresas=empresas)
 
 
 def build(artigos, max_home=80):

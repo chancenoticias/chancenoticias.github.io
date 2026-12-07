@@ -108,6 +108,50 @@ def collect(seen: dict, max_age_hours: int = 6):
     return new_items, status
 
 
+def load_empresas():
+    with open(ROOT / "config" / "empresas.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)["empresas"]
+
+
+EVENTOS_EMPRESA = '("fato relevante" OR resultado OR lucro OR balanço OR aquisição OR fusão OR "joint venture" OR dividendos OR "juros sobre capital" OR recompra OR CEO)'
+
+
+def collect_empresas(seen: dict, max_age_hours: int = 30):
+    """Busca no Google Notícias eventos corporativos das blue chips (em lotes, com OR)."""
+    from urllib.parse import quote_plus
+    cutoff = now_utc() - timedelta(hours=max_age_hours)
+    empresas = load_empresas()
+    novos = []
+    for k in range(0, len(empresas), 5):
+        nomes = " OR ".join(f'"{e["nome"]}"' for e in empresas[k:k + 5])
+        q = quote_plus(f"({nomes}) {EVENTOS_EMPRESA}")
+        url = f"https://news.google.com/rss/search?q={q}+when:1d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=20)
+            r.raise_for_status()
+            items = parse_feed(r.content)
+        except Exception as e:
+            log("busca de empresas falhou:", str(e)[:120])
+            continue
+        for it in items[:25]:
+            if it["date"] and it["date"] < cutoff:
+                continue
+            key = hashlib.sha1(it["link"].encode()).hexdigest()[:16]
+            if key in seen:
+                continue
+            seen[key] = iso(now_utc())
+            title = it["title"]
+            if it["publisher"] and title.endswith(" - " + it["publisher"]):
+                title = title[: -len(" - " + it["publisher"])]
+            novos.append({
+                "id": key, "title": title, "link": it["link"], "summary": it["summary"] or title,
+                "date": iso(it["date"] or now_utc()), "publisher": it["publisher"] or "Google Notícias",
+                "feed": "Empresas (Google Notícias)", "tier": "B", "lang": "pt", "region": "brasil",
+            })
+    log(f"{len(novos)} itens novos da busca de empresas")
+    return novos
+
+
 def prune_seen(seen: dict, keep_days: int = 4):
     cutoff = iso(now_utc() - timedelta(days=keep_days))
     for k in [k for k, v in seen.items() if v < cutoff]:

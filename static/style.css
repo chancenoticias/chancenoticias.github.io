@@ -148,3 +148,11 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .mkt-cols h4{margin:0 0 6px;font-size:13px;text-transform:uppercase}
 .mkt-cols ul{list-style:none;margin:0;padding:0;font-size:14px}
 .mkt-cols li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid var(--line)}
+
+.empresas-block{margin:18px 0}
+.empresas-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0 24px}
+@media(min-width:760px){.empresas-list{grid-template-columns:1fr 1fr}}
+.empresas-list li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.empresas-list a{font-weight:600;color:var(--ink)}
+.empresas-list .small{margin:3px 0 0}
+.ticker-tag{flex:none;font:700 12px/1 ui-monospace,Menlo,monospace;background:var(--brand-dark);color:#fff;border-radius:4px;padding:5px 6px;margin-top:2px}

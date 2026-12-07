@@ -2,6 +2,7 @@
 import json
 
 from .search import google_news
+from .collect import load_empresas
 from .util import iso, log, now_utc, slugify
 
 TEMAS = {
@@ -41,6 +42,7 @@ def triage(ai, clusters, recentes, max_clusters=40):
             "manchetes": [i["title"] for i in c["itens"][:5]],
             "resumo": c["itens"][0]["summary"][:300],
         })
+    TICKERS = ", ".join(f"{e['ticker']} ({e['nome']})" for e in load_empresas())
     prompt = f"""Faça a triagem destes grupos de notícias recém-publicadas (cada grupo já reúne matérias parecidas).
 
 Já publicadas nas últimas 48h (para evitar repetição):
@@ -63,6 +65,9 @@ Para CADA grupo devolva um objeto com:
 - personalidade_relevante: true se o fato central for morte, doença grave, aposentadoria, renúncia, prisão ou sucessão de figura
   de grande peso em mercados, economia ou política (ex.: Warren Buffett, presidente de banco central, CEO de empresa gigante,
   chefe de Estado de grande economia, ministro da Fazenda); false nos demais casos
+- empresa: ticker (um de {TICKERS}) se o fato central for evento corporativo relevante dessa empresa — resultado trimestral,
+  fato relevante, aquisição, fusão, joint venture, venda de ativos, dividendos ou JCP extraordinários, recompra, troca de CEO/presidente,
+  grande contrato ou investimento; null para rotina (assembleia, agenda, recomendação de analista, cotação do dia) ou outras empresas
 - sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
 - consulta_busca: 3 a 8 palavras-chave para buscar o MESMO fato em outros veículos, na língua da notícia
 - consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
@@ -82,6 +87,7 @@ Tetos obrigatórios:
 - Fato interno de outro país (mercado imobiliário local, eleição em país pequeno, política doméstica) sem efeito em juros, câmbio,
   commodities ou mercados globais: no máximo 4. Eleições e governos de EUA, China e grandes economias da Europa podem passar disso.
 - Sem canal_impacto (null): no máximo 5, exceto geopolítica de grande porte (guerra, ataque, ruptura diplomática entre potências).
+Empresas do Ibovespa: se "empresa" não for null, use tema "mercados", regiao "brasil", canal_impacto "acoes_empresa" e relevância mínima 7.
 Personalidades: se personalidade_relevante for true, relevância mínima 7, mesmo sem efeito direto nos mercados
 (a importância da pessoa para o mercado já justifica a notícia). Use tema "mercados" para investidores e executivos de mercado.
 Prioridade ao Brasil: na dúvida entre notas, dê a maior ao fato brasileiro ou ao que afeta ativos brasileiros (Ibovespa, dólar/real, DI, Petrobras, Vale, bancos).
@@ -168,6 +174,7 @@ def redigir(ai, cluster, decisao, checagem, fotos):
     fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if tema_valido(decisao.get("tema")) in f.get("temas", [])]
     prompt = f"""Redija a matéria do Crivo em português e em inglês, com base SOMENTE no material abaixo.
 
+{"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado." if decisao.get("empresa") else ""}
 Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
 
 Material das fontes:
@@ -187,7 +194,7 @@ Devolva JSON:
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
   "o_que_nao_se_confirmou_en": ["..."],
-  "chapeu_pt": "1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)",
+  "chapeu_pt": "{'tipo do evento corporativo em 1 a 3 palavras (ex.: Fato relevante, Resultado, Aquisição, Dividendos, Joint venture)' if decisao.get('empresa') else '1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)'}",
   "chapeu_en": "...",
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
   "entidades": ["pessoas, países, empresas e órgãos citados"],
@@ -195,6 +202,11 @@ Devolva JSON:
     resp, _ = ai.ask(prompt, system=SISTEMA)
     resp["formato"] = formato
     return resp
+
+
+def empresa_valida(t):
+    t = (t or "").strip().upper()
+    return t if t in {e["ticker"] for e in load_empresas()} else None
 
 
 def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
@@ -235,7 +247,9 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "nivel_checagem": checagem.get("nivel", 1),
         "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
         "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou")},
-        "chapeu": {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")},
+        "chapeu": ({"pt": f"{emp} · {texto.get('chapeu_pt') or 'Empresas'}", "en": f"{emp} · {texto.get('chapeu_en') or 'Companies'}"}
+                   if (emp := empresa_valida(decisao.get("empresa"))) else {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")}),
+        "empresa": empresa_valida(decisao.get("empresa")),
         "tags": [slugify(t, 30) for t in (texto.get("tags") or [])][:6],
         "entidades": (texto.get("entidades") or [])[:10],
         "foto": foto,

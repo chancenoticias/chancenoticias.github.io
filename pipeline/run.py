@@ -14,7 +14,7 @@ import yaml
 from . import editorial
 from .ai import AIUnavailable, Gemini
 from .build_site import build
-from .collect import cluster, collect, prune_seen
+from .collect import cluster, collect, collect_empresas, prune_seen
 from .search import Tavily
 from . import market
 from .newsroom import montar_artigo, redigir, triage, verificar
@@ -78,6 +78,12 @@ def ciclo():
     # 2. coleta
     seen = state.setdefault("seen", {})
     novos, status = collect(seen)
+    from datetime import timezone
+    agora_b = now_utc().astimezone(timezone(timedelta(hours=-3)))
+    janela = f"{agora_b.date().isoformat()}-{agora_b.hour}"
+    if agora_b.hour in (8, 12, 19) and state.get("empresas_janela") != janela:
+        state["empresas_janela"] = janela
+        novos += collect_empresas(seen)
     prune_seen(seen)
     save_json("feeds_status.json", status)
     pool = {i["id"]: i for i in state.get("pool", [])}

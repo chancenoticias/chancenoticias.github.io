@@ -1,0 +1,23 @@
+# Blue chips acompanhadas no bloco "Empresas do Ibovespa".
+# nome: como aparece nas notícias (usado na busca do Google Notícias).
+empresas:
+  - {ticker: PETR4, nome: Petrobras}
+  - {ticker: VALE3, nome: Vale}
+  - {ticker: ITUB4, nome: Itaú Unibanco}
+  - {ticker: BBDC4, nome: Bradesco}
+  - {ticker: BBAS3, nome: Banco do Brasil}
+  - {ticker: BPAC11, nome: BTG Pactual}
+  - {ticker: ITSA4, nome: Itaúsa}
+  - {ticker: B3SA3, nome: B3}
+  - {ticker: ABEV3, nome: Ambev}
+  - {ticker: WEGE3, nome: WEG}
+  - {ticker: ELET3, nome: Eletrobras}
+  - {ticker: SUZB3, nome: Suzano}
+  - {ticker: RENT3, nome: Localiza}
+  - {ticker: PRIO3, nome: PRIO}
+  - {ticker: EQTL3, nome: Equatorial}
+  - {ticker: RDOR3, nome: Rede D'Or}
+  - {ticker: SBSP3, nome: Sabesp}
+  - {ticker: VIVT3, nome: Vivo}
+  - {ticker: GGBR4, nome: Gerdau}
+  - {ticker: EMBR3, nome: Embraer}
