@@ -34,16 +34,27 @@ def carregar_fotos():
     return [f for f in fotos if (ROOT / "static" / "fotos" / f["arquivo"]).exists()]
 
 
-# Agenda em UTC (Brasília = UTC-3), espelho do cron em .github/workflows/atualizar.yml:
-# 6h-9h de hora em hora, 9h-18h a cada 30 min, 18h-22h de hora em hora, madrugada só às 3h.
-AGENDA_UTC = sorted({(h, 17) for h in [0, 1, 6] + list(range(9, 24))} | {(h, 47) for h in range(12, 21)})
+# Agenda (horário de Brasília), disparada pelo cron-job.org via workflow_dispatch:
+#   minuto 17 às 3h e das 6h às 22h, todos os dias;
+#   minuto 47 das 9h às 17h, só de segunda a sexta.
+# Se mudar no cron-job.org, mude aqui também (serve para repartir a cota do Gemini).
+HORAS_17 = [3] + list(range(6, 23))
+HORAS_47_UTEIS = list(range(9, 18))
 
 
 def ciclos_restantes_hoje(agora):
-    """Ciclos agendados até a virada do dia UTC, contando o atual (que pode ter começado atrasado)."""
-    m = agora.hour * 60 + agora.minute
-    futuros = [1 for h, mi in AGENDA_UTC if h * 60 + mi > m]
-    return 1 + len(futuros)
+    """Ciclos agendados até a virada do dia UTC (21h em Brasília), contando o atual."""
+    from datetime import timezone
+    brt = timezone(timedelta(hours=-3))
+    fim = (agora + timedelta(days=1)).replace(hour=0, minute=0, second=0, microsecond=0)
+    n, t = 0, agora.astimezone(brt).replace(second=0, microsecond=0) + timedelta(minutes=1)
+    fim = fim.astimezone(brt)
+    while t < fim:
+        if (t.minute == 17 and t.hour in HORAS_17) or \
+           (t.minute == 47 and t.hour in HORAS_47_UTEIS and t.weekday() < 5):
+            n += 1
+        t += timedelta(minutes=1)
+    return 1 + n
 
 
 def ciclo():
