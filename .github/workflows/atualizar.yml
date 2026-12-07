@@ -18,6 +18,8 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    outputs:
+      canal: ${{ steps.canal.outputs.msg }}
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -51,6 +53,11 @@ jobs:
           git add data
           git diff --cached --quiet || (git commit -m "dados $(date -u +%Y-%m-%dT%H:%MZ)" && git pull --rebase -X theirs && git push)
 
+      - name: Mensagem do canal (enviada só depois de o site ser publicado)
+        id: canal
+        run: |
+          if [ -s canal_msg.json ]; then echo "msg=$(base64 -w0 canal_msg.json)" >> "$GITHUB_OUTPUT"; fi
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -64,3 +71,14 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+      - name: Publicar no canal do Telegram
+        if: needs.atualizar.outputs.canal != ''
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MSG: ${{ needs.atualizar.outputs.canal }}
+        run: |
+          echo "$MSG" | base64 -d > payload.json
+          curl -sS -X POST -H "Content-Type: application/json" --data-binary @payload.json \
+            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" | grep -q '"ok":true' && echo "canal: enviado" || (echo "canal: falhou"; exit 1)

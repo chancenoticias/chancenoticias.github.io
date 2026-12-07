@@ -17,6 +17,7 @@ from .build_site import build
 from .collect import cluster, collect, collect_empresas, prune_seen
 from .search import Tavily
 from . import market
+from . import canal
 from .newsroom import montar_artigo, redigir, triage, verificar
 from .util import ROOT, iso, load_json, log, now_utc, save_json
 
@@ -61,6 +62,7 @@ def ciclo():
     state = load_json("state.json", {})
     artigos = load_json("articles.json", [])
     por_id = {a["id"]: a for a in artigos}
+    publicados_ciclo = []
     ai = Gemini(state)
     tavily = Tavily(state)
     if tavily.key and not state.get("tavily_validado"):  # teste único da chave (1 crédito)
@@ -166,6 +168,7 @@ def ciclo():
                 if art["id"] in por_id:
                     continue
                 artigos.append(art)
+                publicados_ciclo.append(art)
                 por_id[art["id"]] = art
                 log("  publicado:", art["pt"]["titulo"])
                 if d.get("sugerir_opiniao"):
@@ -188,6 +191,7 @@ def ciclo():
                 save_json("mercado.json", pn)
             if art and art["id"] not in por_id:
                 artigos.append(art)
+                publicados_ciclo.append(art)
                 state["fechamento_dia"] = agora_brt.date().isoformat()
                 log("publicado:", art["pt"]["titulo"])
         elif False:  # faixa de cotações desligada: não busca cotações intradiárias (o fechamento do dia continua)
@@ -207,6 +211,10 @@ def ciclo():
     save_json("state.json", state)
     save_json("articles.json", artigos)
     build(artigos)
+    try:
+        canal.preparar([a for a in publicados_ciclo if a in artigos], site_url)
+    except Exception as e:  # o canal nunca derruba o ciclo
+        log("canal falhou:", repr(e)[:200])
     log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}; buscas Tavily: {tavily.uso} (teto hoje {tavily.teto_hoje})")
 
 
