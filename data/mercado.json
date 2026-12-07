@@ -4,121 +4,121 @@
    "simbolo": "^BVSP",
    "pt": "Ibovespa",
    "en": "Ibovespa",
-   "valor": "170.284",
-   "pct": "-0,25%",
+   "valor": "168.881",
+   "pct": "-0,82%",
    "sobe": false,
-   "data": "2026-12-04",
-   "hora": "18:18",
+   "data": "2026-12-07",
+   "hora": "18:05",
    "_raw": {
-    "preco": 170284.48,
-    "anterior": 170703.0,
-    "variacao_pct": -0.24517436717572672,
-    "data": "2026-12-04",
-    "hora": "18:18"
+    "preco": 168880.73,
+    "anterior": 170285.0,
+    "variacao_pct": -0.824658660480948,
+    "data": "2026-12-07",
+    "hora": "18:05"
    }
   },
   {
    "simbolo": "BRL=X",
    "pt": "Dólar",
    "en": "USD/BRL",
-   "valor": "R$ 5,6846",
-   "pct": "+0,46%",
+   "valor": "R$ 5,6812",
+   "pct": "+0,40%",
    "sobe": true,
-   "data": "2026-12-06",
-   "hora": "15:39",
+   "data": "2026-12-07",
+   "hora": "18:20",
    "_raw": {
-    "preco": 5.6846,
+    "preco": 5.6812,
     "anterior": 5.6585001945495605,
-    "variacao_pct": 0.46124952819792675,
-    "data": "2026-12-06",
-    "hora": "15:39"
+    "variacao_pct": 0.40116293487635346,
+    "data": "2026-12-07",
+    "hora": "18:20"
    }
   },
   {
    "simbolo": "^GSPC",
    "pt": "S&P 500",
    "en": "S&P 500",
-   "valor": "7.297",
-   "pct": "-1,47%",
+   "valor": "7.223",
+   "pct": "-1,02%",
    "sobe": false,
-   "data": "2026-12-04",
-   "hora": "18:45",
+   "data": "2026-12-07",
+   "hora": "18:20",
    "_raw": {
-    "preco": 7297.07,
-    "anterior": 7405.97998046875,
-    "variacao_pct": -1.4705681186820696,
-    "data": "2026-12-04",
-    "hora": "18:45"
+    "preco": 7222.54,
+    "anterior": 7297.06982421875,
+    "variacao_pct": -1.0213664664601052,
+    "data": "2026-12-07",
+    "hora": "18:20"
    }
   },
   {
    "simbolo": "^IXIC",
    "pt": "Nasdaq",
    "en": "Nasdaq",
-   "valor": "24.187",
-   "pct": "-2,37%",
+   "valor": "23.826",
+   "pct": "-1,49%",
    "sobe": false,
-   "data": "2026-12-04",
-   "hora": "19:15",
+   "data": "2026-12-07",
+   "hora": "18:20",
    "_raw": {
-    "preco": 24186.78,
-    "anterior": 24773.01953125,
-    "variacao_pct": -2.3664435839583,
-    "data": "2026-12-04",
-    "hora": "19:15"
+    "preco": 23826.035,
+    "anterior": 24186.779296875,
+    "variacao_pct": -1.491493730715976,
+    "data": "2026-12-07",
+    "hora": "18:20"
    }
   },
   {
    "simbolo": "^DJI",
    "pt": "Dow Jones",
    "en": "Dow Jones",
-   "valor": "50.761",
-   "pct": "-0,77%",
+   "valor": "50.421",
+   "pct": "-0,67%",
    "sobe": false,
-   "data": "2026-12-04",
-   "hora": "18:48",
+   "data": "2026-12-07",
+   "hora": "18:20",
    "_raw": {
-    "preco": 50760.79,
-    "anterior": 51156.87109375,
-    "variacao_pct": -0.7742480829684428,
-    "data": "2026-12-04",
-    "hora": "18:48"
+    "preco": 50420.61,
+    "anterior": 50760.7890625,
+    "variacao_pct": -0.6701611002956409,
+    "data": "2026-12-07",
+    "hora": "18:20"
    }
   },
   {
    "simbolo": "BZ=F",
    "pt": "Petróleo Brent",
    "en": "Brent crude",
-   "valor": "US$ 91,63",
-   "pct": "-1,41%",
+   "valor": "US$ 89,59",
+   "pct": "-2,23%",
    "sobe": false,
-   "data": "2026-12-04",
-   "hora": "18:59",
+   "data": "2026-12-07",
+   "hora": "18:09",
    "_raw": {
-    "preco": 91.63,
-    "anterior": 92.94000244140625,
-    "variacao_pct": -1.4095141026407187,
-    "data": "2026-12-04",
-    "hora": "18:59"
+    "preco": 89.59,
+    "anterior": 91.62999725341797,
+    "variacao_pct": -2.2263421527515814,
+    "data": "2026-12-07",
+    "hora": "18:09"
    }
   },
   {
    "simbolo": "BTC-USD",
    "pt": "Bitcoin",
    "en": "Bitcoin",
-   "valor": "US$ 46.042",
+   "valor": "US$ 47.501",
    "pct": "-0,00%",
    "sobe": false,
-   "data": "2026-12-06",
-   "hora": "16:38",
+   "data": "2026-12-07",
+   "hora": "18:20",
    "_raw": {
-    "preco": 46041.87,
-    "anterior": 46041.87109375,
-    "variacao_pct": -2.375555052669398e-06,
-    "data": "2026-12-06",
-    "hora": "16:38"
+    "preco": 47500.62,
+    "anterior": 47500.62109375,
+    "variacao_pct": -2.3026014650540105e-06,
+    "data": "2026-12-07",
+    "hora": "18:20"
    }
   }
  ],
- "em": "2026-12-06T19:38:55Z"
+ "em": "2026-12-07T21:20:07Z"
 }
