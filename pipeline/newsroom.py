@@ -60,6 +60,9 @@ Para CADA grupo devolva um objeto com:
 - tipo: "fato_simples" (anúncio oficial, dado divulgado, decisão formal), "afirmacao_polemica" (declaração, acusação, número contestado, tema com histórico complexo) ou "boato_circulando" (alegação viral sem base clara)
 - mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato (inclusive em outra língua) ou null
 - ja_coberto_por: id de matéria já publicada sobre o mesmo fato, ou null
+- personalidade_relevante: true se o fato central for morte, doença grave, aposentadoria, renúncia, prisão ou sucessão de figura
+  de grande peso em mercados, economia ou política (ex.: Warren Buffett, presidente de banco central, CEO de empresa gigante,
+  chefe de Estado de grande economia, ministro da Fazenda); false nos demais casos
 - sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
 - consulta_busca: 3 a 8 palavras-chave para buscar o MESMO fato em outros veículos, na língua da notícia
 - consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
@@ -79,6 +82,8 @@ Tetos obrigatórios:
 - Fato interno de outro país (mercado imobiliário local, eleição em país pequeno, política doméstica) sem efeito em juros, câmbio,
   commodities ou mercados globais: no máximo 4. Eleições e governos de EUA, China e grandes economias da Europa podem passar disso.
 - Sem canal_impacto (null): no máximo 5, exceto geopolítica de grande porte (guerra, ataque, ruptura diplomática entre potências).
+Personalidades: se personalidade_relevante for true, relevância mínima 7, mesmo sem efeito direto nos mercados
+(a importância da pessoa para o mercado já justifica a notícia). Use tema "mercados" para investidores e executivos de mercado.
 Prioridade ao Brasil: na dúvida entre notas, dê a maior ao fato brasileiro ou ao que afeta ativos brasileiros (Ibovespa, dólar/real, DI, Petrobras, Vale, bancos).
 Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
 Devolva {{"grupos": [ ... ]}}."""
