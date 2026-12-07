@@ -7333,5 +7333,239 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "petrobras-e-prio-arrematam-cargas-de-pet-5fea2f",
+  "slug": "petrobras-e-prio-arrematam-cargas-de-petroleo-em-leilao-da-ppsa-5fea2f",
+  "publicado_em": "2026-12-07T23:17:57Z",
+  "atualizado_em": "2026-12-07T23:17:57Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petrobras e Prio arrematam cargas de petróleo em leilão da PPSA",
+   "linha_fina": "Empresas adquiriram lotes do campo de Búzios em disputa realizada pela Pré-Sal Petróleo SA.",
+   "corpo": [
+    "A Petrobras e a Prio arremataram cargas de petróleo do campo de Búzios durante um leilão spot conduzido pela Pré-Sal Petróleo SA (PPSA), órgão ligado ao governo federal.",
+    "A Petrobras ficou com uma carga de 500 mil barris oriunda da plataforma P-75, conforme informações divulgadas pelas fontes de mercado."
+   ],
+   "por_que_importa": "A comercialização de cargas de petróleo da União movimenta o setor de óleo e gás e envolve as principais empresas com atuação na exploração offshore no país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Petrobras and Prio secure oil cargoes in PPSA auction",
+   "linha_fina": "Companies acquire lots from the Buzios field in a spot auction held by Pre-Sal Petroleo SA.",
+   "corpo": [
+    "Petrobras and Prio won oil cargoes from the Buzios field during a spot auction conducted by Pre-Sal Petroleo SA (PPSA), according to market reports.",
+    "Petrobras secured a cargo of 500,000 barrels originating from the P-75 platform."
+   ],
+   "por_que_importa": "The commercialization of government-held oil cargoes impacts the oil and gas sector and involves the leading offshore exploration companies operating in the country.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "PETR4 · Leilão de petróleo",
+   "en": "PETR4 · Oil auction"
+  },
+  "empresa": "PETR4",
+  "tags": [
+   "petrobras",
+   "prio",
+   "petroleo",
+   "ppsa",
+   "ibovespa"
+  ],
+  "entidades": [
+   "Petrobras",
+   "Prio",
+   "PPSA"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468097",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão, diz PPSA",
+    "url": "https://www.infomoney.com.br/business/petrobras-e-prio-arrematam-cargas-de-petroleo-do-campo-de-buzios-em-leilao-diz-ppsa/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Petrobras e Prio arrematam cargas de petróleo do campo de Búzios em leilão da União, diz PPSA",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSlN4eHRXTWVrNi16UXAtVDJFX2ZnWENvbHJJSExBbUM3eW16TGJ5ak9zemNOSHVSR0ZkaDh5VXRBNXVNR0hWWmtnREZQcWN2Q0hlUXNjSDJJdWlaeWdzZWY1VlNOOFh2eVI1NDFjcFFmOV9VeUdjRzhDMm1fa05QTTZ6VDk1R01NLW1Ud2VmS1U4RkRPSS1BbkltZ3FDektJbGJ5OHNsTVhIOEJZVEx2S1dha181VWxhcUkycXZacnFOVVRHX1NPV3hETnZzaUhCSEx6NS0zZERCa1ZIaVdPS1B4aW5aWjA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "agência eixos",
+    "titulo": "Petrobras e Prio arrematam 1,5 milhão de barris de petróleo do campo de Búzios em leilão da PPSA",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNUpOOWg5UFl4d0gtdnRjbkRQS2hudG8yZVRtTGZ1LVdsODZpaHA1MTBubTlXNE0tTjZpTjUwdnFhSkdPZlZaWmYyWDQ3QUd6elZnaldPbHowM3g5aXNTR291QkhFS2tzZHR5UUVwOXZpLS1PMWVSQTYtUkJaRlFBME5aQ1JsQmczbm9CamxGUkRrbG02MnBkSnY1dWFjOUpGMXY1U1ZHZ3hpa211eHZhUVFjOUdrVHo0Umx4dnVsWUtSdHN0LW5vQzBMQzc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "nvidia-microsoft-e-openai-anunciam-conso-38007b",
+  "slug": "nvidia-microsoft-e-openai-anunciam-consorcio-para-ia-38007b",
+  "publicado_em": "2026-12-07T23:18:07Z",
+  "atualizado_em": "2026-12-07T23:18:07Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Nvidia, Microsoft e OpenAI anunciam consórcio para IA",
+   "linha_fina": "Iniciativa busca viabilizar a troca de dados e a interoperabilidade entre diferentes agentes de inteligência artificial.",
+   "corpo": [
+    "As empresas Nvidia, Microsoft e OpenAI anunciaram a criação conjunta de um consórcio voltado ao setor de inteligência artificial.",
+    "Segundo documento divulgado pela iniciativa, o projeto tem como foco principal permitir que usuários realizem a troca de dados entre distintos agentes de IA de maneira integrada.",
+    "A colaboração entre as companhias busca estabelecer padrões de interoperabilidade para o ecossistema tecnológico."
+   ],
+   "por_que_importa": "A padronização e a integração entre diferentes ferramentas de inteligência artificial podem acelerar a adoção corporativa de novas tecnologias e impactar o setor de desenvolvimento de software.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Nvidia, Microsoft and OpenAI Announce AI Consortium",
+   "linha_fina": "The initiative aims to enable data exchange and interoperability among different artificial intelligence agents.",
+   "corpo": [
+    "Companies Nvidia, Microsoft, and OpenAI announced the joint creation of a consortium focused on the artificial intelligence sector.",
+    "According to a document published by the initiative, the primary goal of the project is to allow users to exchange data between distinct AI agents in an integrated manner.",
+    "The collaboration between the firms seeks to establish interoperability standards for the technology ecosystem."
+   ],
+   "por_que_importa": "Standardization and integration among different artificial intelligence tools can accelerate corporate adoption of new technologies and impact the software development sector.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "inteligencia-artificial",
+   "tecnologia",
+   "mercado"
+  ],
+  "entidades": [
+   "Nvidia",
+   "Microsoft",
+   "OpenAI"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Nvidia, Microsoft e OpenAI criam consórcio para que agentes de IA troquem dados entre si",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONnA0MEJYODZ0UVFxUFZFZlQ2UHU4U0s1MXFKQjBpWm4wS0wwM21uYXFPX2lOQ1c4THlUQnlTc0FJVnM2SUtfWDQ0ZzFVQlRHbmxRbzJ2VnZTZVhLellOandYcEFMSERCMGJuR005OWwyWW1qNEFJd0RKZkprOGhLWTAzOHo2cjZPNjJnR2hSaFN3dDgtVWRVazZrNHBoalIwVkJCSThYWTI5d2UtbTljSG4xcW1CX0tZN3l3aTBXNHo2NFk3NV9WVlhtVHV4ZmVBWUhGV3NrNE93YU9VRlE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Nvidia, OpenAI e Microsoft formarão consórcio para tornar agentes de IA interoperáveis",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL",
+    "titulo": "Nvidia, OpenAI e Microsoft formarão consórcio para tornar agentes de IA interoperáveis",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT0Fjb2pCX2pMOGNobzlxendibzhPMTFfa2dSaVhJendLaXBWTl9KbnhRSTVMR1lSV0hOdHFybXRUNVoxRl9Ed2JaeFdDQmNpUmZoSEVqVHhBNFNlNkZycGhvalVZTFpXNlN0X3VmMERDUmM2Qm0tSDFydUlUcDB2azQ4eWlNV00wUE5vcWU3UEpwVkJOaDVteGNkS0RZaEpPU01QSVNUZ1UwYlR2dmo4cjlTTXNHRE9WRE5jUWJDVkVEazNNM0NCRmZ3NTk0cm9wcE05Vm13alVkOXo3akE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ventania-e-chuva-em-sao-paulo-deixam-cen-b65f42",
+  "slug": "ventania-e-chuva-em-sao-paulo-deixam-centenas-de-milhares-sem-luz-b65f42",
+  "publicado_em": "2026-12-07T23:18:23Z",
+  "atualizado_em": "2026-12-07T23:18:23Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ventania e chuva em São Paulo deixam centenas de milhares sem luz",
+   "linha_fina": "Rajadas de vento na madrugada desta segunda-feira provocaram quedas de árvores, desabamentos e afetaram o fornecimento de energia na Grande São Paulo.",
+   "corpo": [
+    "Entre a meia-noite e as 6h da manhã desta segunda-feira (7), chuvas intensas e rajadas de vento atingiram a Grande São Paulo, gerando 184 ocorrências de quedas de árvores, sete desabamentos e uma inundação, segundo dados divulgados pela Agência Brasil.",
+    "A concessionária Enel registrou centenas de milhares de clientes sem energia elétrica no estado até as 9h30. No interior paulista, na cidade de Tarumã, uma mulher foi dada como desaparecida em decorrência do temporal.",
+    "A frente fria associada ao fenômeno também favoreceu chuvas fortes em outras regiões, impactando a rotina de serviços e o tráfego nas áreas afetadas."
+   ],
+   "por_que_importa": "Interrupções generalizadas no fornecimento de energia e danos à infraestrutura urbana afetam diretamente a atividade comercial, a circulação de serviços e a logística em centros urbanos relevantes para a economia nacional.",
+   "o_que_nao_se_confirmou": [
+    "Número exato e definitivo de clientes afetados e de ocorrências totais, dado que os dados variam ao longo do dia conforme atualizações."
+   ]
+  },
+  "en": {
+   "titulo": "Strong winds and rain in São Paulo leave hundreds of thousands without power",
+   "linha_fina": "Gusts of wind early Monday morning caused fallen trees, collapses, and power outages across the Greater São Paulo area.",
+   "corpo": [
+    "Between midnight and 6:00 a.m. on Monday (7), heavy rains and wind gusts hit Greater São Paulo, resulting in 184 fallen trees, seven structural collapses, and one flood, according to Agência Brasil.",
+    "Power utility Enel reported hundreds of thousands of customers without electricity across São Paulo state by 9:30 a.m. In the interior town of Tarumã, a woman was reported missing following the severe weather.",
+    "The cold front driving the storms also brought heavy precipitation to other areas, disrupting local services and transportation infrastructure."
+   ],
+   "por_que_importa": "Widespread power outages and infrastructure damage directly disrupt commercial activity, services, and logistics in major urban centers crucial to the national economy.",
+   "o_que_nao_se_confirmou": [
+    "Exact and definitive figures for affected customers and total incidents, as data fluctuates throughout the day."
+   ]
+  },
+  "chapeu": {
+   "pt": "Clima",
+   "en": "Weather"
+  },
+  "empresa": null,
+  "tags": [
+   "sao-paulo",
+   "energia",
+   "clima",
+   "infraestrutura",
+   "economia"
+  ],
+  "entidades": [
+   "Agência Brasil",
+   "Enel",
+   "Tarumã"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Ventania provoca queda de árvores em SP; mulher está desaparecida",
+    "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ventania-provoca-queda-de-arvores-em-sp-mulher-esta-desaparecida",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Ventania deixa 820 mil imóveis sem luz e provoca mais de 200 ocorrências com árvores na Grande SP",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYmdoNlNnTFBVdjVZZWN2RFlqYXpvcmJ5ZFVRMlFHNHdERkMybVNhMmZJN3VpeXQxdTRSVzI4dHhuWjU1UzlNWnJyaWxhRkxQcDRLOHFISHEwLTNjLVQycFpGR2lJcmlDcGFtb0NaZWFtOUVVaFB0RmhqbGxPSVdnUENIT0tGeGpwRFFIRl9vS1JPekxIdktNNHV3TnUwU1BSNldfemhaQ09KNVBUTkxmam9wYWxyN192ZjhTM2RFQndSdEozc1YzMFY0NW9fN3NQaS1haDBuOVFHTkVPeGNMaVZfdm4wMDjSAfYBQVVfeXFMUGRnMmhweGlBY0FzV2JyR1pSSldsZTd4eFZfQzAyQWhMdS1KZEZLUldwVUZLN3h4MW42SFdWU3FnRkJFSHhaaEUzdVJFSzNtNTc1YUYwT1BUcE00ZU8tREdMZ0FOMlFZcHVNbVlXdFA0bkd4c2txaEYxYXAxeDVHTFQxTjVyeHRzV1QwLXJ4Q0pWbkE0VWw1TnctRERLVmJ0b2tVdHJBaTdvUENOOTMzM2xxbGtTVF9uNGpleWIxa0NFaDUwTU00YjJGOUUwOUpiVHNQZmg1bm4zc3dqQ0ZPVzVGQVJ2YVQwa1RVckJVRVZyUmhNSDhR?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "SBT News",
+    "titulo": "Ventania em SP causa desabamentos, falhas em trens e falta de luz",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGdLTzFIQkNMZ3ZpOERXSm9HbXp5NUFxUUFJZ1lTZHlMdGp0NWs2MlZ3YnpTT1RHcmNHUXF1cWpRMmJ5OGhZU2VUYVZMSWRaTFNrU1BKYl85UkMxRUh2Y19TTHRhTFIzUWFZOFdOMTNLaUNyR3gxVFZ2YS1JZk52Rjd6dnh5RWJ0MDI1bWg2NWJhQkQyVm1DOWg4d2RCcm8z?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
