@@ -149,6 +149,9 @@ def montar_portal(artigos):
     return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=artigos, empresas=empresas)
 
 
+MOSTRAR_COTACOES = False  # faixa de cotações no topo (desligada até haver fonte melhor)
+
+
 def build(artigos, max_home=80):
     site_url = os.environ.get("SITE_URL", "").rstrip("/") + "/"
     adsense = os.environ.get("ADSENSE_CLIENT", "")
@@ -181,7 +184,7 @@ def build(artigos, max_home=80):
     mercado = load_json("mercado.json", {})
     for i in mercado.get("itens", []):
         i.pop("_raw", None)
-    comum = dict(site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
+    comum = dict(mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
 
     def render(tpl, dest, lang, root, **kw):
         html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)

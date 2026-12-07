@@ -190,7 +190,7 @@ def ciclo():
                 artigos.append(art)
                 state["fechamento_dia"] = agora_brt.date().isoformat()
                 log("publicado:", art["pt"]["titulo"])
-        elif agora_brt.weekday() < 5 and 9 <= agora_brt.hour < 19 or not load_json("mercado.json", {}).get("itens"):
+        elif False:  # faixa de cotações desligada: não busca cotações intradiárias (o fechamento do dia continua)
             pn = market.painel()
             if pn["itens"]:
                 save_json("mercado.json", pn)

@@ -40,7 +40,8 @@
     <a href="{{ home }}#" data-sec="">{{ t.home }}</a>
     {% for k, nomes in temas.items() %}<a href="{{ home }}#tema={{ k }}" data-sec="{{ k }}">{{ nomes[0] if lang == 'pt' else nomes[1] }}</a>{% endfor %}
   </div></nav>
-  {% if mercado and mercado.itens %}
+  {# Faixa de cotações desativada (dados com atraso de 15-45 min); reativar com MOSTRAR_COTACOES em build_site.py #}
+  {% if mostrar_cotacoes and mercado and mercado.itens %}
   <div class="ticker"><div class="wrap ticker-in">
     {% for i in mercado.itens %}<span class="tk"><b>{{ i[lang] }}</b> {{ i.valor }} <em class="{{ 'up' if i.sobe else 'down' }}">{{ i.pct }}</em></span>{% endfor %}
     <span class="tk-note">{{ t.quotes_note }} · <time data-abs="{{ mercado.em }}">{{ mercado.em }}</time></span>
