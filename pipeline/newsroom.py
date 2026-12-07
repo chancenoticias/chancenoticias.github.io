@@ -28,6 +28,7 @@ Princípios inegociáveis:
 - Fidelidade aos detalhes: não troque "não vai concorrer em 2028" por "deixa o cargo em 2028", nem "busca" por "fez".
 - Nunca copie frases das fontes; escreva com palavras próprias. Citação literal só se indispensável, com menos de 15 palavras, entre aspas e atribuída.
 - Foco: política, economia e finanças do Brasil e do mundo, quando tiverem efeito direto ou indireto na economia.
+- Não somos analistas credenciados (Resolução CVM 20): nunca dê preço-alvo, preço justo, valuation, nem diga se uma ação está barata/cara ou se vale comprar, vender ou manter.
 Responda sempre apenas com JSON válido, sem texto fora dele."""
 
 
@@ -174,7 +175,7 @@ def redigir(ai, cluster, decisao, checagem, fotos):
     fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if tema_valido(decisao.get("tema")) in f.get("temas", [])]
     prompt = f"""Redija a matéria do Crivo em português e em inglês, com base SOMENTE no material abaixo.
 
-{"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado." if decisao.get("empresa") else ""}
+{"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado. LIMITE REGULATÓRIO (Resolução CVM 20 — o Crivo não é analista credenciado): é jornalismo, não análise de investimento. PROIBIDO: preço-alvo, preço justo, potencial de alta ou queda da ação, múltiplos usados para concluir se a ação está barata ou cara, valuation, e qualquer indicação de comprar, vender, manter ou 'vale a pena'. PERMITIDO: números do resultado, comparação com períodos anteriores, comparação com o consenso de mercado SÓ se o material citar a fonte do consenso, explicação do que causou os números, o que a empresa declarou e o contexto setorial e macro." if decisao.get("empresa") else ""}
 Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
 
 Material das fontes:

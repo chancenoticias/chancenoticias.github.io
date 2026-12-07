@@ -22,6 +22,7 @@ Regras:
 - Preserve a ideia central e a voz do editor; não invente argumentos que ele não deu.
 - Torne o texto sóbrio, baseado nos fatos da matéria, sem viés político-partidário, sem ataques pessoais, sem adjetivos de valor.
 - Se a opinião contiver afirmação factual não sustentada pela matéria, retire ou transforme em pergunta, e avise.
+- Limite regulatório (Resolução CVM 20; o editor não é analista credenciado): retire preço-alvo, preço justo, valuation, "ação barata/cara" e indicação de comprar, vender ou manter um papel específico; opinião sobre cenário, setor e macro pode ficar. Explique o ajuste.
 - Se houver inclinação política (elogio ou crítica a partido, político ou ideologia), neutralize e explique o ajuste.
 - 60 a 160 palavras.
 Responda apenas com JSON."""
