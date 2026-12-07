@@ -7101,5 +7101,237 @@
    "hora": "18:05",
    "data": "2026-12-07"
   }
+ },
+ {
+  "id": "governo-preve-cobrar-iof-sobre-novas-apl-c46a7a",
+  "slug": "governo-preve-cobrar-iof-sobre-novas-aplicacoes-em-lci-e-lca-c46a7a",
+  "publicado_em": "2026-12-07T22:20:06Z",
+  "atualizado_em": "2026-12-07T22:20:06Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo prevê cobrar IOF sobre novas aplicações em LCI e LCA",
+   "linha_fina": "Pacote de ajuste fiscal do governo inclui decreto para taxar títulos isentos como Letras de Crédito Imobiliário e do Agronegócio.",
+   "corpo": [
+    "O governo do presidente Luiz Inácio Lula da Silva anunciou um conjunto de medidas de ajuste fiscal com o objetivo de elevar a arrecadação e controlar a trajetória da dívida pública.",
+    "Entre as ações previstas no pacote está a edição de um decreto para instituir a cobrança do Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, a exemplo das Letras de Crédito Imobiliário (LCI) e das Letras de Crédito do Agronegócio (LCA)."
+   ],
+   "por_que_importa": "A taxação de investimentos tradicionalmente isentos pode alterar a dinâmica de captação de recursos para os setores imobiliário e do agronegócio, além de influenciar o custo de crédito para empresas.",
+   "o_que_nao_se_confirmou": [
+    "A alíquota exata que será aplicada pelo IOF nos títulos."
+   ]
+  },
+  "en": {
+   "titulo": "Government Plans IOF Tax on New Investments in LCI and LCA",
+   "linha_fina": "New fiscal adjustment package includes a presidential decree to tax exempt bonds such as real estate and agribusiness credit letters.",
+   "corpo": [
+    "The administration of President Luiz Inácio Lula da Silva announced a set of fiscal adjustment measures aimed at increasing government revenue and controlling public debt.",
+    "Among the actions included in the package is a planned decree to collect the Financial Operations Tax (IOF) on new applications in incentivized bonds, such as Real Estate Credit Letters (LCI) and Agribusiness Credit Letters (LCA)."
+   ],
+   "por_que_importa": "Taxing traditionally exempt investments may alter the funding dynamics for the real estate and agricultural sectors, while potentially impacting credit costs for companies.",
+   "o_que_nao_se_confirmou": [
+    "The exact tax rate to be applied by the IOF on the bonds."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tributação",
+   "en": "Taxation"
+  },
+  "empresa": null,
+  "tags": [
+   "economia",
+   "impostos",
+   "lci",
+   "lca",
+   "agronegocio"
+  ],
+  "entidades": [
+   "Governo Federal",
+   "Luiz Inácio Lula da Silva",
+   "Ministério da Fazenda"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Cobrança de IOF sobre títulos isentos pode encarecer crédito para empresas, dizem analistas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cobranca-de-iof-sobre-titulos-isentos-pode-encarecer-credito-para-empresas-dizem-analistas.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Pacote do governo prevê decreto presidencial para taxar títulos como LCI e LCA com IOF",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZGcxcDhnT2E3NDk5eHVjT3RKVWdJY2RUX1pBMEZoaFFHcTNmMk1zNVBDN1dvRml2Tl81MnpTWlpyOE1DZTdHWEI3X0ZrOTJWbU9NTzNvWi0xdjUtQjVyYVk4SDBxWGl3UlI2NXVrSVI3VkRGdlFSbTlMWWdkRktPZVQ4VHROLUVwY2NWdWdjS2hIQmdCTVNGSkNaVWJhWU9pWGxyZWs4UVhud0UzN1IyT1FjeHJmNnZVeUhQMGdMWWdlQWpzUDBpQ2dTN0V3MzMzbHlvUFB3cWPSAecBQVVfeXFMTktVQTRCT0NzRmdrdzlIbXJLZUVMQXg5U3ZWWTkydzNlUVlnV1Y1dDlYNE14d1B6RDJfYno0Q0FZdV9sdnhWcWt2dDF5SUdZSzZZR3JZZFBZRWhBd3ZWZTNmREFEb0RySkxWeDQyLUVoOE04WW9IYl9zcXFkZDJaZkw3R3F4Z2QxSWJwY3VNLXBtY3pwc3YzY01nX1hGbGFHNkhPUjNDdnEwamtkUVV3VkI5QklZNGFwd2QwQURhMzVIZzByZnFyLVA1Rm95OHNKbDJPWnl4MXNqOE1rLU9PNFpyX1hXNWxB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "investidor-processa-conselho-da-nvidia-p-91cc00",
+  "slug": "investidor-processa-conselho-da-nvidia-por-recontratacao-de-ceo-91cc00",
+  "publicado_em": "2026-12-07T22:20:28Z",
+  "atualizado_em": "2026-12-07T22:20:28Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Investidor processa conselho da Nvidia por recontratação de CEO",
+   "linha_fina": "Ação judicial em Delaware aponta danos financeiros e falhas de governança na reintegração de Jensen Huang.",
+   "corpo": [
+    "Um investidor acionou judicialmente o conselho de administração da Nvidia em um tribunal de Delaware, conforme relatos de agências de notícias e publicações especializadas. O processo contesta os procedimentos adotados na recontratação de Jensen Huang para o cargo de CEO.",
+    "De acordo com os registros da ação, a diretoria teria agido com má-fé e provocado prejuízos financeiros aos acionistas devido à condução do processo de reintegração e a supostas falhas de governança corporativa."
+   ],
+   "por_que_importa": "Disputas de governança envolvendo grandes empresas de tecnologia podem influenciar a percepção de risco dos acionistas e a volatilidade das ações no mercado financeiro.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos do teor integral da petição inicial não foram verificados de forma independente.",
+    "A extensão exata dos danos financeiros citados no processo."
+   ]
+  },
+  "en": {
+   "titulo": "Nvidia investor sues board over CEO rehiring process",
+   "linha_fina": "Lawsuit filed in Delaware alleges financial damages and governance failures regarding Jensen Huang's return.",
+   "corpo": [
+    "An investor has filed a lawsuit against Nvidia's board of directors in a Delaware court, according to reports from news agencies and specialized publications. The legal action challenges the procedures surrounding the rehiring of Jensen Huang as CEO.",
+    "According to the court filings, the board allegedly acted in bad faith and caused financial harm to shareholders due to the handling of the reinstatement process and alleged corporate governance failures."
+   ],
+   "por_que_importa": "Corporate governance disputes involving major technology companies can influence shareholder risk perception and stock market volatility.",
+   "o_que_nao_se_confirmou": [
+    "Specific details of the full initial petition were not independently verified.",
+    "The exact extent of the financial damages cited in the lawsuit."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "nvidia",
+   "mercados",
+   "acoes",
+   "tecnologia",
+   "eua"
+  ],
+  "entidades": [
+   "Nvidia",
+   "Jensen Huang"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlJCd3labkNmMEl0cUU2cXE3OG1Dby1WbE9pVmhBS0VIQ3JIMmQ2eHdMYWNWN2RZdFZfOTFEcGRFaF9JYzd1YUNiNnFFQVVjTVhVd0FIQmZaNFBjSEJxYzJaOVRselVZVERmU1ZVcHUteUVRc3I0dTFBeGw2STBIS1c5d2lfdk9LSko5d29sMzZOVDk0N21GUWlFN1ZmWVF2OGRkR2ItN2gxZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BigGo Finance",
+    "titulo": "Nvidia Investor Sues Board in Delaware Over Huang's Reinstatement as CEO",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56eVBnbl9CZkZmWV9pbjRKWkM1TnRVYU16UjRNMmZfWEcydG81VnpnUTlGRmlGMXc0MmEweGpPX2JqTk9CSW02MFpvX20ySUhHR1FsWmxOZnhtbnlmbV9oZzBwX19WbTRFeEtSRV9BMlFOOEctRWc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "coreweave-capta-us-3-bilhoes-em-oferta-d-ca2fbe",
+  "slug": "coreweave-capta-us-3-bilhoes-em-oferta-de-acoes-e-warrants-ca2fbe",
+  "publicado_em": "2026-12-07T22:20:43Z",
+  "atualizado_em": "2026-12-07T22:20:43Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "CoreWeave capta US$ 3 bilhões em oferta de ações e warrants",
+   "linha_fina": "A operação financeira conta com a participação da Jane Street e visa sustentar a demanda acumulada até 2027.",
+   "corpo": [
+    "A empresa de infraestrutura CoreWeave precificou uma oferta de capital no valor de US$ 3 bilhões. A transação envolve a emissão de ações e warrants.",
+    "Segundo as fontes consultadas, a operação foi estruturada com um prêmio de 25% e inclui a participação da Jane Street.",
+    "O montante levantado tem como finalidade principal o financiamento da infraestrutura da companhia e da carteira de pedidos acumulada até o ano de 2027."
+   ],
+   "por_que_importa": "Operações de grande porte no setor de infraestrutura tecnológica refletem o ritmo de investimentos e a demanda por capacidade de processamento nos mercados globais.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "CoreWeave Prices $3 Billion Equity and Warrant Offering",
+   "linha_fina": "The financial operation includes backing from Jane Street and aims to support accumulated demand through 2027.",
+   "corpo": [
+    "Infrastructure firm CoreWeave has priced a $3 billion equity offering involving shares and warrants.",
+    "According to reports, the transaction was structured with a 25% premium and features participation from Jane Street.",
+    "The capital raised is intended to finance the company's infrastructure and its order backlog through 2027."
+   ],
+   "por_que_importa": "Large-scale transactions in technology infrastructure highlight the ongoing investment pace and demand for processing capacity in global markets.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "coreweave",
+   "jane-street",
+   "mercados",
+   "tecnologia",
+   "acoes"
+  ],
+  "entidades": [
+   "CoreWeave",
+   "Jane Street"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "CoreWeave prices $3 billion equity offering to fund backlog through 2027",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUnNWQmdUVHE5YXUwWm9DVUdDS3VPWS0wQnBGczFoQVRqakNlX3pYQktMVkNzWTMzUG9nZmRXSjQ0aVh3Y3JWclBBRjBTTEkta2dhQm5FVUxkblJ4WmRxd3Y4NG9sa1ZpU3NWQXo0ejR4T3BrTm5vWi14dklaMlNWakh6MU1nNnZsdXZjd0p0LTNDbXZSZS1OMFNHT29UVjFNTFN1NkZzSEtnWTh3anhCWEN0WWk1YzNZVkFWeXYteXIxQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Proactive financial news",
+    "titulo": "CoreWeave prices $3 billion share and warrant offering at 25% premium",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNjY4UVZFbGZlY3hKdDlVd2U3VGYwa2pWcy00Z1BjVjgza3hNSkZmQVNXNlFhazNyUTQ4NkN4Tko1OFo2YWxpZ3VldEd3Q1psYWJ0am9mdVVIR3k2MjJoVFk2TmdvMVpQQW9JQjhtMnBGb2pBeFNMak9nc1lUUUhVVlREd2hzN2EtZG9BbjV0bGRhcWxWT19JTElWNHdGTlRLVDZMQlNqZUU1NTdBRmtzUF9keTA5Z0RUT3U4RGNKSXhFMFFlVjNiVTFBMk5JT3BZZExObQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Quartz",
+    "titulo": "Jane Street is putting $3 billion more into CoreWeave in stock and warrants",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jT1RzYW5fcjRQSUFlb0NLUlA1alp3ZzRSRG5sUmc1OHk3aHdNVzJhWklncFNncWM1VVhJRWdfcGMzUjBnZmt0OW1MMEstSmhaQUlJbnJJQXQwZUNKaHBMd2JQWmFXNGtaVkdRMkQ0MnNRM1RSRGVn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
