@@ -4804,5 +4804,160 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "boletim-focus-eleva-projecao-de-inflacao-17f291",
+  "slug": "boletim-focus-eleva-projecao-de-inflacao-e-reduz-pib-para-2027-17f291",
+  "publicado_em": "2026-12-07T13:49:11Z",
+  "atualizado_em": "2026-12-07T13:49:11Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Boletim Focus eleva projeção de inflação e reduz PIB para 2027",
+   "linha_fina": "Levantamento divulgado aponta ajustes nas expectativas do mercado para o horizonte econômico de 2027.",
+   "corpo": [
+    "O Boletim Focus registrou novas mudanças nas estimativas dos analistas consultados para a economia brasileira. Os dados apontam uma elevação na projeção para a inflação.",
+    "Em contrapartida, a expectativa de crescimento do Produto Interno Bruto para o ano de 2027 foi revisada para baixo, situando-se em 0,71%.",
+    "As projeções consolidadas pelo levantamento refletem a leitura do mercado financeiro diante do cenário macroeconômico projetado para o período."
+   ],
+   "por_que_importa": "As expectativas de inflação e crescimento do PIB são parâmetros monitorados pelo mercado e influenciam a formulação da política monetária e a precificação de ativos financeiros.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Focus Report raises inflation forecast and cuts 2027 GDP",
+   "linha_fina": "Survey shows market adjustments in economic expectations for the year 2027.",
+   "corpo": [
+    "The Focus Report recorded new changes in the estimates of analysts surveyed regarding the Brazilian economy. The data indicate an upward revision in the inflation forecast.",
+    "Conversely, the Gross Domestic Product growth expectation for the year 2027 was revised downward, settling at 0.71%.",
+    "The projections consolidated by the survey reflect the financial market's assessment of the macroeconomic scenario projected for the period."
+   ],
+   "por_que_importa": "Inflation and GDP growth expectations are monitored parameters that influence monetary policy formulation and financial asset pricing.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "inflacao",
+   "pib",
+   "focus",
+   "economia",
+   "mercado"
+  ],
+  "entidades": [
+   "Boletim Focus"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Mercado eleva previsão de inflação e reduz a do PIB em 2027, diz Focus",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeV9rZno0VldVcGlWN0c0ZVFNbzBSV1V6aTYtTVI4cDIzeVpuOThfaFJvaXd5d3NmbVdBeTNVMTNwcmFMU3U3ZjJsTlVzeG9nTWFaM1NMbUJUMXR0aTdVdGhmejAwWmFiMEJQdGxjaGVrWVpkZGtPWW1ERkN5VDJ4N3NyN0Z5OVdMZndQRWVHSW5Tb2oxcFRIdHdQN2tPMjhPbUFoQjJNcXptdVd2Rk9RUzl4bjhyRVg0bG9zZEo4LVVtVnPSAdIBQVVfeXFMUDlCaEJkZHlmRzF2MVRwVUlBZ05JVFczNnFPMmdtcWF3dlpTYkotSDF3ekdiTTNNRjU1WW9Ja0x3QUcxRkJORi1sR0V4NzNTWUFBSWJJLVM4OHdVbW5idlM5ZnJldDJaOVZNSU9CNzFTbUI2Vmx1SlRnSUdCUVQwS1FMV2FEWi1seUZxTUVZc1lmNDVuNmczZy1fSGlLNDRnYlB3ajVkTGVxN0lYajVEckpJZV9aaGtZOGFTRUdjeEhiU1Nsd0NBMUhocUROVUZKOFpR?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Focus corta PIB de 2027 para 0,71% e eleva IPCA para 5,32%",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaUY2UmhCclZXYTNmN1gtcnBlcTFIQVZXUkZEQ0xjQkpPUXVHa2RJbUxoSFhDTGxpX2RVZ3JRR3ItX05VTU1YcHkxbjlsRlpQbXZYYmZYOURKZ05rbE1jSjZ5VUdBc3RRbDdhMklCR0F0d2R1ZV93eHZyYkd0Y2M1RjEzNkktenhKY1Vnd0IyNWE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BM&C",
+    "titulo": "Boletim Focus eleva inflação esperada e corta projeção do PIB",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVRXa0xPeWJWYTg1M2dPSUY4eVQ1ZkNoa2VXTjlCT2k3SG5oSEFIRXBncDZHZXQ0cjVwU2szZ1R2UmdLTkdtV1RfUHI2WXduZGR4eWhWMHBlMXBCVEhhV1I2SG81dUd6TVI2cTZqOXJCY0g3ekhUT0xiUWw3UnZFQjFWMXJoNmR4M3hZTThoTmMwbjY0OTEyT1pn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pix-registra-novo-recorde-diario-com-330-805986",
+  "slug": "pix-registra-novo-recorde-diario-com-330-5-milhoes-de-transacoes-805986",
+  "publicado_em": "2026-12-07T13:49:41Z",
+  "atualizado_em": "2026-12-07T13:49:41Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Pix registra novo recorde diário com 330,5 milhões de transações",
+   "linha_fina": "Banco Central informou que o volume movimentado na última sexta-feira alcançou R$ 188,2 bilhões.",
+   "corpo": [
+    "O volume diário de operações realizadas pelo Pix alcançou um novo patamar na última sexta-feira (4), conforme dados divulgados pelo Banco Central.",
+    "A ferramenta registrou 330,5 milhões de transações em um único dia, superando a marca anterior alcançada em novembro deste ano.",
+    "O montante financeiro total movimentado nas operações durante o período somou R$ 188,2 bilhões."
+   ],
+   "por_que_importa": "A expansão contínua do uso do Pix reflete mudanças nos hábitos de pagamento da população e na digitalização das transações financeiras no país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Pix hits new daily record with 330.5 million transactions",
+   "linha_fina": "Central Bank reported that the total volume moved last Friday reached R$ 188.2 billion.",
+   "corpo": [
+    "The daily volume of operations processed through Pix reached a new level last Friday (4), according to data released by the Central Bank.",
+    "The payment system recorded 330.5 million transactions in a single day, surpassing the previous mark set in November of this year.",
+    "The total financial amount moved during the period reached R$ 188.2 billion."
+   ],
+   "por_que_importa": "The continuous growth in Pix usage reflects shifts in payment habits and the broader digitization of financial transactions in the economy.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Tecnologia e Pagamentos",
+   "en": "Technology and Payments"
+  },
+  "empresa": null,
+  "tags": [
+   "pix",
+   "banco-central",
+   "economia",
+   "pagamentos"
+  ],
+  "entidades": [
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "PIX bate novo recorde e registra 330,5 milhões de transações em um dia",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Pix tem recorde diário de 330,5 milhões de transações na sexta-feira",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYUVQMnNCekpPNGVmUGgta3JxNkNpWWZNYnpuU2M5b0E0djBaVmlob0tFRTZqWDhEZkQyR09rZjhOQURwNUdLRFVSSWtXUVNRdERtbDRHTDVpdVBCczlYZy1qQkJFZXBxcW9Hei1JUTNZbzIyMi15ZlBUYmlmS0VaR0FyUVhiWXZfUGVLaWZxSWluNEtZVTNjTHhTX2FaVFJUOFh1LWo2b1VzSUdvSVFCQl9OYnN5MUltYkEtZm9R0gHMAUFVX3lxTE9rWlVlSE1nbkFVTjVtcUFZeHJCRDc2Qm9sRWJ6LUExTHoxVlltTkRGb1I3QkdfdWRFTVBpZHhxbmhIc2dURnZWUlRPUk9VYXZ3cVFjOGVsRER5dndNX0F1ekR1WVZJbkV6OFFMOXFGX0U4RHBmMDRRYU9fR1I5TmlMLVBwTUJ0LVpWZ0NmV0FhT2M2OXNNU29FTzV6YmtqU0JpeHBLNTgwRFdKUVpVUUh4cEZubEh5ZFkwVWNtOERBOXpsQjZycFQ2djRPQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "PIX atinge 330,5 milhões de operações em dia recorde",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JU3VHYXUxb0JmcUVocFdZX1Q5aHF3SlctR3JwQjVJdk9QSHdTZHpDN0x1T2tVYlZJV2xxSE9NZDUzeUNaR0FPczM4emd1Y0dnNUU3V2JmWEFZOXZHcVVUNXFtYXVKZWx1ZTFpWXdB?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "PIX bate novo recorde e registra 330,5 milhões de transações em um dia",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGJYNFQwOVpPb0dIQlRKQ0ViMTlwOFQ3MmE5aE9vaVN0eXlyYVU2eFI2ZXEtTG5zWGIxTE1FRmtBZE5oY3F4cEllWmJxUmJKVmY4R1FrTnRUXzZSNWxKYXduR0NJUXlCRnpqdTYxbTFjdUpkSmJrVEFUanBxM2VHWUpZcW8tOHdRb05YckN3b2I4b3dRY0k4ZWpieWNWVDB2cmJWT0FGeWE3OE5TYU9OMktoVlVhTkVqZ3d0bGp6ODhDUdIB0AFBVV95cUxNVUhvMnFwSTNNNS1RUDJyY05yaUtYaGczMHFrR1did2txQW5FR3VoWWZrVEhDOXh5VFJ4ZUR4UVZjWDBNa0lwSTByRlV1R0FQV2ZaZzdCODlVQ2QwT1BQNFE2eTUwaVB2TmM5azEteWZBUl9MTEtzajg2MllRN0ZZOG1SVThrbkhxZjA5RFIyN2xjRGFXd0lhZ3h0bllua3cyTVdSRHBWdllZVTFacERMenNlMnZzWDFRZ0xSMC10UEx5VFdtdVpvR1NvM1BOVC15?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Pix bate recorde com 330,5 milhões de transações em um único dia",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlBuU1FBZmpJY19SNV92RHBiVjd4Tk54QWdMbUtZcThDeDNwTlhJb1A4MEhfaGQ4eFFJc2daRmN5M1o2dGdQSWZxZHp0eUdFczNzM3hMdTZMSW1rb255RTg3cTlobGdvNXhhWUxib05oT3hBZDZVV0R6b0hTa1RyRnhGN2w3cE5obE9ZWGwzMA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
