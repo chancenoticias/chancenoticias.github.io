@@ -11393,5 +11393,282 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "durigan-diz-que-pec-preve-corte-de-30-em-33c2ca",
+  "slug": "durigan-diz-que-pec-preve-corte-de-30-em-emendas-parlamentares-33c2ca",
+  "publicado_em": "2026-12-08T23:17:57Z",
+  "atualizado_em": "2026-12-08T23:17:57Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Durigan diz que PEC prevê corte de 30% em emendas parlamentares",
+   "linha_fina": "Secretário-executivo da Fazenda afirmou que caberá ao Congresso definir a distribuição dos cortes.",
+   "corpo": [
+    "O secretário-executivo do Ministério da Fazenda, Dario Durigan, declarou nesta terça-feira (8) que a proposta de emenda à constituição (PEC) apresentada pelo governo contempla uma redução de 30% no conjunto das emendas parlamentares.",
+    "Segundo Durigan, após reunião no Senado com o senador Eduardo Braga (MDB-AM), a definição sobre a forma como o corte será distribuído e limitado ficará a cargo do Congresso Nacional."
+   ],
+   "por_que_importa": "A discussão sobre o corte de emendas parlamentares impacta diretamente as negociações fiscais entre o Executivo e o Legislativo, influenciando o andamento das medidas de ajuste nas contas públicas.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Durigan says PEC proposes 30% cut in parliamentary amendments",
+   "linha_fina": "Treasury executive secretary stated that Congress will decide how to apply the reductions.",
+   "corpo": [
+    "Ministry of Finance executive secretary Dario Durigan stated on Tuesday (8) that the constitutional amendment proposal (PEC) put forward by the government includes a 30% reduction across all parliamentary amendments.",
+    "According to Durigan, following a meeting at the Senate with Senator Eduardo Braga, the specific method and distribution of how the cuts will be applied are matters for the National Congress to decide."
+   ],
+   "por_que_importa": "Discussions regarding parliamentary amendment cuts directly affect fiscal negotiations between the Executive and Legislative branches, influencing the progress of public spending adjustments.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Fiscal",
+   "en": "Fiscal"
+  },
+  "empresa": null,
+  "tags": [
+   "orcamento",
+   "congresso",
+   "economia",
+   "governo",
+   "brasil"
+  ],
+  "entidades": [
+   "Dario Durigan",
+   "Eduardo Braga",
+   "Congresso Nacional",
+   "Ministério da Fazenda"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Durigan: PEC vai cortar 30% de todas as emendas; definição como caberá ao Congresso",
+    "url": "https://www.infomoney.com.br/politica/durigan-pec-vai-cortar-30-de-todas-as-emendas-definicao-como-cabera-ao-congresso/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "PEC é para cortar 30% de todas as emendas; definição de como vai ser cabe ao Congresso, diz Durigan",
+    "url": "https://www.moneytimes.com.br/durigan-pec-e-para-cortar-30-de-todas-as-emendas-definicao-de-como-vai-ser-cabe-ao-congresso-ccgg/",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "camara-aprova-urgencia-para-projeto-de-a-7a76c6",
+  "slug": "camara-aprova-urgencia-para-projeto-de-ajuste-fiscal-do-governo-7a76c6",
+  "publicado_em": "2026-12-08T23:18:23Z",
+  "atualizado_em": "2026-12-08T23:18:23Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Câmara aprova urgência para projeto de ajuste fiscal do governo",
+   "linha_fina": "Proposta que inclui medidas de arrecadação pode ser votada no plenário nesta quarta-feira.",
+   "corpo": [
+    "A Câmara dos Deputados aprovou nesta terça-feira (8) o regime de urgência para a tramitação de um projeto de lei de ajuste fiscal enviado pelo governo federal.",
+    "O requerimento recebeu 318 votos favoráveis, 153 contrários e quatro abstenções. Com a aprovação, a medida ganha celeridade e dispensa a passagem por comissões temáticas.",
+    "O texto integra um pacote de medidas voltado ao aumento da arrecadação, incluindo a taxação sobre o faturamento de grandes empresas de tecnologia."
+   ],
+   "por_que_importa": "O avanço de medidas de ajuste fiscal e elevação de receitas é monitorado por agentes econômicos por impactar as contas públicas e a dinâmica fiscal do país.",
+   "o_que_nao_se_confirmou": [
+    "O resultado final da votação do mérito do pacote fiscal."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Lower House Approves Urgency for Fiscal Adjustment Bill",
+   "linha_fina": "Legislation featuring revenue-raising measures could reach the floor vote this Wednesday.",
+   "corpo": [
+    "Brazil's Chamber of Deputies approved on Tuesday an expedited review process for a fiscal adjustment bill submitted by the federal government.",
+    "The urgency motion gathered 318 affirmative votes, 153 against, and four abstentions, bypassing standard committee evaluations.",
+    "The proposal is part of a broader revenue-enhancement package that includes new tax provisions for large technology firms operating in the country."
+   ],
+   "por_que_importa": "Progress on fiscal adjustment and revenue measures is closely watched by markets due to its direct effect on public accounts and fiscal stability.",
+   "o_que_nao_se_confirmou": [
+    "The final outcome of the floor vote on the fiscal package."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "ajuste-fiscal",
+   "congresso",
+   "arrecadacao",
+   "economia"
+  ],
+  "entidades": [
+   "Câmara dos Deputados",
+   "Governo Federal",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Câmara aprova urgência de projeto de ajuste fiscal; Congresso tentará aprovar pacote nesta semana",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/08/camara-ajuste-fiscal-cide-bigtechs.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Câmara aprova votação acelerada de medidas de aumento de arrecadação em pacote do governo Lula",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-aprova-urgencia-e-projeto-de-lei-de-ajuste-fiscal-do-governo-lula-fica-pronto-para-votacao.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Câmara aprova urgência, e projeto de lei de ajuste fiscal do governo Lula fica pronto para votação",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSlJNMDBVbGpRVHoycnFUd0ZGVDhoTjZObk9GSzJrd3dFdzRuTWxHSGhNOHJpVHVkbU1CVW80dXdaQlI5bmpRQWptQXdSMzJ5aHZEdUhhRVF1aU1RVnVCWjhGY1l0ZVZXTE1velhkUlE0Yk5Pcno5REdMbDIwLWlEUmhkaXFCWTNxdlNNWEhUcG0wT0JzVzJERWx3cU55OTNWM2toY3p1b1ZYdzRwamlURnpDaDF4eGY4LWJOSTNReTc5ZHNMQUY0WTFXTHY0Rm5mVDhuSU5UeFg5dTNkanZpcDhnRQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "divida-global-atinge-recorde-de-us-372-t-90051b",
+  "slug": "divida-global-atinge-recorde-de-us-372-trilhoes-90051b",
+  "publicado_em": "2026-12-08T23:18:34Z",
+  "atualizado_em": "2026-12-08T23:18:34Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dívida global atinge recorde de US$ 372 trilhões",
+   "linha_fina": "Crescimento do endividamento é impulsionado por investimentos em inteligência artificial e demandas de governos.",
+   "corpo": [
+    "A dívida global alcançou o patamar recorde de US$ 372 trilhões, conforme dados divulgados pela Reuters.",
+    "O avanço do endividamento ocorre em um cenário de forte competição por recursos financeiros no mercado internacional.",
+    "Entre os principais motores dessa alta estão os investimentos voltados para o setor de inteligência artificial e as necessidades de financiamento de governos soberanos."
+   ],
+   "por_que_importa": "O elevado endividamento global e a disputa por capital podem pressionar as taxas de juros internacionais e aumentar os riscos de crédito para bancos e países.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Global debt hits record $372 trillion",
+   "linha_fina": "Increase in borrowing is driven by investments in artificial intelligence and demands from sovereign governments.",
+   "corpo": [
+    "Global debt reached a record level of $372 trillion, according to data reported by Reuters.",
+    "The rise in debt occurs amid intense competition for financial resources in the international market.",
+    "Key drivers behind this growth include investments directed toward artificial intelligence and financing needs of sovereign governments."
+   ],
+   "por_que_importa": "High global debt and the competition for capital can put upward pressure on international interest rates and increase credit risks for banks and nations.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Economia Global",
+   "en": "Global Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "divida-global",
+   "economia",
+   "inteligencia-artificial",
+   "mercados"
+  ],
+  "entidades": [
+   "Reuters"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "cade-aprova-venda-da-csn-cimentos-para-o-74291e",
+  "slug": "cade-aprova-venda-da-csn-cimentos-para-o-grupo-chines-huaxin-74291e",
+  "publicado_em": "2026-12-08T23:19:05Z",
+  "atualizado_em": "2026-12-08T23:19:05Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Cade aprova venda da CSN Cimentos para o grupo chinês Huaxin",
+   "linha_fina": "Operação avaliada em R$ 12,7 bilhões foi avalizada pelo órgão antitruste sem imposição de restrições.",
+   "corpo": [
+    "O Conselho Administrativo de Defesa Econômica (Cade) deu aval sem restrições à venda da CSN Cimentos para o grupo chinês Huaxin Building Materials Group.",
+    "O negócio, que envolve a transferência da segunda maior produtora de cimentos do país, havia sido anunciado ao mercado pelas companhias cerca de um mês antes.",
+    "A transação financeira foi fechada no valor de R$ 12,7 bilhões, segundo os dados divulgados pelas fontes."
+   ],
+   "por_que_importa": "A transação movimenta bilhões no setor de materiais de construção e consolide a presença de capital estrangeiro em um mercado relevante para a infraestrutura brasileira.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Cade approves sale of CSN Cimentos to China's Huaxin",
+   "linha_fina": "The transaction, valued at R$ 12.7 billion, was cleared by the antitrust regulator without any restrictions.",
+   "corpo": [
+    "Brazil's antitrust watchdog, Cade, has unconditionally approved the acquisition of CSN Cimentos by the Chinese group Huaxin Building Materials Group.",
+    "The deal, involving the country's second-largest cement producer, was initially announced to the market by the companies about a month prior.",
+    "According to reported data, the operation was agreed upon for the amount of R$ 12.7 billion."
+   ],
+   "por_que_importa": "The deal involves billions in the construction materials sector and highlights foreign investment interest in assets critical to Brazil's infrastructure market.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Fusões e Aquisições",
+   "en": "M&A"
+  },
+  "empresa": null,
+  "tags": [
+   "cade",
+   "csn",
+   "china",
+   "fusoes-e-aquisicoes",
+   "economia"
+  ],
+  "entidades": [
+   "Cade",
+   "CSN Cimentos",
+   "Huaxin Building Materials Group"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Cade aprova venda da CSN Cimentos para chinesa Huaxin sem restrições",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cade-aprova-venda-da-csn-cimentos-para-chinesa-huaxin-sem-restricoes.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Cade aprova sem restrições venda da CSN Cimentos para chinesa Huaxin",
+    "url": "https://www.moneytimes.com.br/cade-aprova-sem-restricoes-venda-da-csn-cimentos-para-chinesa-huaxin/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Forbes Brasil",
+    "titulo": "Cade Aprova Venda da CSN Cimentos para Grupo Chinês Huaxin por R$ 12,7 Bilhões",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lY2FqbUZlZWZ6ZjEwUlZsQmE3bkc2MHZHWjcwRVFPX0JucTZJeS0tdGVvMmRYcEp2MEo0S1Y5YmQ3TFIzckJPWVVsU0dGX2J4eGN3RmE4aVl2YzhYOXpYYnh6clFZYktOX2hQdXYyOTIzc1B1bmR3ZWtfNWR2QnM?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
