@@ -384,6 +384,12 @@
     "titulo": "Fresh off Senate leadership win, Schumer says he will retire in 2028",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9EbHZ4RTJ5U0hXWGh2MGVLODBhV0VGUXBURXZRNEVCUHhha1JibGdYTzBuV3l4ZGxBVy1yTlNtTnFTTUdiRXl1cEt6UVJXNGx0Smd1M3Rid3liMTBlbkg3cXVmUm5mTS1sanh0a20tcjFSaE13dHVua0hHbnF6dw?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFdSSHZCTTNORXM3bXRobXlaSlJmTUNaNHFWblNVem9QazV2ZlUwWmdGOEJscFdwQlRtdGdEMVJJV0RwNjRPQ0RnLXRnQkRFYlpBQ0gtcV94VnMxVlZyNGZ2VWlZeTJRQnk4Q0hHbk1CSGZsdTBqaWtGVXMzdG1FazhoMmphNXdhWmFMR2UyaXZHM1VF?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -8137,6 +8143,80 @@
     "titulo": "NATO's eastern positions not up for discussion in any peace talks, Rutte says",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRkxQUjRCWW5pNDc4NmNoNmItN0REdXhiY3dzQURSbUM1cnVadzBTZUM3bThoWkV3clFNYW1GVnNENkdVcWZoNExNQzlyVW1Ea1JyWk1QYk5jMzlkbEpWcXhMRXhTVXRQZkZlUXVBWkRvRnR0TnF0SWJtendjSy1vMk1sNGpOakpKejg0UmFpbGZ1YU9vQXU5R1BhZUtnQ0Y3NTNaOVZ6OUNFY2h6R0lLYmpqSEl1NWhJRE9rcDdwMDJrUVJsT210WEFFdw?oc=5",
     "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pacote-fiscal-do-governo-preve-fundo-par-e93136",
+  "slug": "pacote-fiscal-do-governo-preve-fundo-para-investimentos-e93136",
+  "publicado_em": "2026-12-08T06:18:02Z",
+  "atualizado_em": "2026-12-08T06:18:02Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Pacote fiscal do governo prevê fundo para investimentos",
+   "linha_fina": "Proposta apresentada nesta segunda-feira destina parte da economia com corte de gastos para projetos estruturantes.",
+   "corpo": [
+    "O governo federal incluiu no novo pacote fiscal a criação de um fundo de investimento voltado a projetos estruturantes. A iniciativa é financiada por recursos obtidos por meio de cortes de despesas públicas.",
+    "Segundo a proposta apresentada nesta segunda-feira (7), metade da verba economizada será direcionada ao novo fundo. O restante será aplicado na melhoria do resultado primário para auxiliar na estabilização da dívida pública."
+   ],
+   "por_que_importa": "A alocação de recursos economizados para investimentos e controle da dívida pública impacta diretamente as expectativas do mercado em relação à sustentabilidade fiscal do país.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes exatos sobre o teto de gastos ou valores específicos do fundo em diferentes projeções divulgadas por veículos variados."
+   ]
+  },
+  "en": {
+   "titulo": "Government fiscal package provides for investment fund",
+   "linha_fina": "Proposal unveiled on Monday allocates part of savings from spending cuts to infrastructure projects.",
+   "corpo": [
+    "The federal government has included the creation of an investment fund aimed at structural projects in its new fiscal package. The initiative is financed through resources obtained via public spending cuts.",
+    "According to the proposal presented on Monday (7), half of the saved funds will be directed to the new fund. The remainder will be applied toward improving the primary result to help stabilize public debt."
+   ],
+   "por_que_importa": "Allocating saved resources to investments and debt control directly impacts market expectations regarding the country's fiscal sustainability.",
+   "o_que_nao_se_confirmou": [
+    "Exact details regarding spending caps or specific values of the fund across different projections released by various outlets."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "fiscal",
+   "economia",
+   "governo",
+   "investimento",
+   "divida-publica"
+  ],
+  "entidades": [
+   "Governo Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-fundo-para-investimentos-com-economia-de-recursos",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pacote fiscal prevê fundo para investimentos com economia de recursos",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUM3TGpwVzhhVkJ0SzBYUE94NjNIczVZU2sxYmhXMHdsdW9nUnJzN2M4UEZsVTljX0s4bXY0MWRURGEwa0k4SG9CWXQ2dmFsSlBBMHhlUGgtVF9jVGpnck9ZazlsVklITVAwTFN2MEhMTkhrMzRnV1dEY3lYTFMtNkoyOFdNZERRam1lcDJVVmRCNndlOEJwSHFQX0dKRHNMejhWdHpMSm1jMDJMRFJweG9Ld1dEODlHVVhUSW5TN2pwRzZ6Q1E?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "TV Guararapes",
+    "titulo": "Governo prevê fundo de até R$ 35 bilhões para investimentos em 2027",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlEzY18wckpkSUFCb0luLWdCZnY4Zk11bFpLUWJ2WUxpRUIyUV9mY3ZaZVo3MDRRRVlVOHFQaXFYU3pWQl9OOHlmVXdxREk2MEdwWHl4Vi1zdERUb21jTXNRMWVIZmpMNkVKc2RfTi0zTHprNUZJOHJRdy0tclRWSmFpWVJSd0VuQzdmQU5ndTZ3ZW9tempyQmRmaUlKaGZaeGFVUlJVWVVHcjhXX09qMDg3R2VwaFE0eHFud2hSV0w?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
