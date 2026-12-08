@@ -9780,5 +9780,72 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "accenture-demite-ceo-das-americas-apos-i-ec276a",
+  "slug": "accenture-demite-ceo-das-americas-apos-investigacao-interna-ec276a",
+  "publicado_em": "2026-12-08T18:18:04Z",
+  "atualizado_em": "2026-12-08T18:18:04Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Accenture demite CEO das Américas após investigação interna",
+   "linha_fina": "John Walsh foi desligado após apuração concluir violação de políticas da empresa devido a relacionamento não declarado.",
+   "corpo": [
+    "A multinacional de tecnologia Accenture demitiu o diretor-presidente para as Américas, John Walsh, após uma investigação independente apontar violação das normas internas da companhia.",
+    "Segundo a apuração, Walsh manteve um relacionamento pessoal com uma funcionária sem comunicar o fato à organização, o que resultou em seu desligamento.",
+    "Com a saída de Walsh, Manish Sharma reassumiu o comando das operações da empresa na região das Américas."
+   ],
+   "por_que_importa": "Mudanças na alta gestão de grandes corporações de tecnologia repercutem no mercado corporativo e na governança de companhias globais.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Accenture dismisses Americas CEO following internal investigation",
+   "linha_fina": "John Walsh was terminated after an inquiry concluded he violated company policies regarding an undeclared relationship.",
+   "corpo": [
+    "Technology multinational Accenture has dismissed Americas CEO John Walsh following an independent investigation into internal policy violations.",
+    "According to the findings, Walsh maintained an undisclosed personal relationship with an employee, leading to his termination.",
+    "Following his departure, Manish Sharma has resumed leadership of the company's operations across the Americas."
+   ],
+   "por_que_importa": "Changes in top executive management at major tech corporations impact corporate governance and market perception.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Empresas",
+   "en": "Corporate"
+  },
+  "empresa": null,
+  "tags": [
+   "accenture",
+   "tecnologia",
+   "negocios",
+   "governanca"
+  ],
+  "entidades": [
+   "Accenture",
+   "John Walsh",
+   "Manish Sharma"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Accenture demite chefe das Américas após investigação revelar relacionamento mantido em segredo",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/08/accenture-demite-chefe-das-americas-apos-investigacao-revelar-relacionamento-mantido-em-segredo.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Accenture demite CEO das Américas por relacionamento com funcionária",
+    "url": "https://www.infomoney.com.br/business/accenture-demite-ceo-das-americas-por-relacionamento-com-funcionaria/",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
