@@ -117,6 +117,18 @@
     "titulo": "Veja as medidas previstas na segunda etapa do pacote de ajuste fiscal",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1NTeE0tOU1UbWNMWmgwN1FFYXJWV2U1NW5wSW14Q1FqeGRXVXZGSnFpdTBfLWlKVU9wWk85NzQ4UlY5WEk3TWtDSWZwdjlLQnJ3UzdCZ3BDZUtPbjhYU3NqVGZmckdjd3RJZ3d4RGl2RG5hRm54VjVUU3ZjbDdVQUJyZVlQNzcyVHVuT3JsYldxdXRvcjZJVmZVazhHN0xMSTZhWTRvZzdrOXVuSmxxd1RkcUYtRzFEZTB4ZmdWNVRqeTTSAdIBQVVfeXFMTTUzQTVneWFSUlp2MHFzSDdfTE9yNlpSaVYxbzlBTGMtZXRxbE9JNFZVY0doNkYydFNiY3pKUGk4OHJ5cEFyaXg4UDhvYkVrVDFXYmNGTHBBTTN0VklsamNoVWh2WW9aLXhGLXN6YXcyWnNIZHRpaUdPSndSXzdZQVZFSG9RUkFaZERLeGd1LWxZZ3lveHNRMmtLOHhFVGc5b3ZCd1hhRVZ3bjlCX0lUS2dKUTVHdXlHZ1NzeFhBTktqblZvODhFRlF4dEFnYmJwZTN3?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal que a Faria Lima quer prevê revisão de benefícios e mudanças em educação e saúde",
+    "url": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal que a Faria Lima quer prevê revisão de benefícios e mudanças em educação e saúde",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/08/cortar-r-3-trilhoes-em-dez-anos-ajuste-fiscal-que-a-faria-lima-quer-preve-revisao-de-beneficios-e-mudancas-em-educacao-e-saude.ghtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -8434,6 +8446,154 @@
     "nome": "CNBC",
     "titulo": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZlRLT0hrQ09HelctOTF0UXkwR3dmdndJcS1SNkwzajhmZ1NGNGdDUW9ReW83d2x0QWNWb3R3R3phR1Y5SXlMQUltYjRJY2lkbjhVd01zZ1BMTzFwSzd0a3hsUzBqZ1pUWW1yUVZVYmt5dnlFSlJvVjJB0gF6QVVfeXFMTWRmVEtPSGtDT0d6Vy05MXRReTBHd2Z2d0lxLVI2TDNqOGZnU0Y0Z0NRb1F5bzd3bHRBY1ZvdHdHemFHVjlJeUxBSW1iNEljaWRuOFV3TXNnUExPMXBLN3RreGxTMGpnWlRZbXJRVlVia3l2eUVKUm9WMkE?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pix-supera-330-milhoes-de-transacoes-em--732be0",
+  "slug": "pix-supera-330-milhoes-de-transacoes-em-um-unico-dia-732be0",
+  "publicado_em": "2026-12-08T12:47:57Z",
+  "atualizado_em": "2026-12-08T12:47:57Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Pix supera 330 milhões de transações em um único dia",
+   "linha_fina": "Sistema de pagamentos instantâneos do Banco Central registrou nova marca histórica de operações em 24 horas.",
+   "corpo": [
+    "O Pix estabeleceu um novo recorde de movimentações diárias na última sexta-feira (4), ultrapassando a marca de 330 milhões de transações em um intervalo de 24 horas.",
+    "Segundo dados divulgados pelas fontes e pelo Banco Central, a ferramenta de pagamentos instantâneos atingiu 330,5 milhões de operações direcionadas a usuários finais no período."
+   ],
+   "por_que_importa": "O volume de transações pelo Pix serve como termômetro para a atividade econômica e a digitalização dos meios de pagamento no país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Pix exceeds 330 million transactions in a single day",
+   "linha_fina": "Central Bank's instant payment system registers a new historical record of operations in 24 hours.",
+   "corpo": [
+    "The Pix system set a new daily transaction record last Friday (4), surpassing 330 million operations within a 24-hour period.",
+    "According to data released by sources and the Central Bank, the instant payment tool reached 330.5 million transfers made to end users during the day."
+   ],
+   "por_que_importa": "The volume of transactions through Pix serves as an indicator for economic activity and the digitalization of payment methods in the country.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Banco Central",
+   "en": "Central Bank"
+  },
+  "empresa": null,
+  "tags": [
+   "pix",
+   "banco-central",
+   "economia",
+   "pagamentos"
+  ],
+  "entidades": [
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um único dia",
+    "url": "https://www.moneytimes.com.br/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-unico-dia-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWpEWFRjLWZxMmN6QzFyVTE5d25Rd0phdEstRmlZQWY5RVhiTHctd0pDTm9uMDlQUmsybDZlOE5fOC1ScFB5R1pPcEFTTHZOQlBCX2htbW45N3FQUkJ3S2lDWUlzX29hMnZIcXJQTWZXc1NqWkwwSHhmZmtxTFd3SjhTa2JPcnB5aG5MZm5rOHpsdFFSUTJXVy1tcThsM2Fra3FvcGJFR0xqa1o0cWxWS0lxNmVfVFBjeE5r?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "trump-ameaca-cortar-ajuda-a-ucrania-em-i-8db0fd",
+  "slug": "trump-ameaca-cortar-ajuda-a-ucrania-em-impasse-fiscal-nos-eua-8db0fd",
+  "publicado_em": "2026-12-08T12:48:18Z",
+  "atualizado_em": "2026-12-08T12:48:18Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Trump ameaça cortar ajuda à Ucrânia em impasse fiscal nos EUA",
+   "linha_fina": "Presidente americano pressiona o Congresso por financiamento e condiciona auxílio militar e tropas.",
+   "corpo": [
+    "O presidente dos Estados Unidos, Donald Trump, declarou nesta segunda-feira (7) que poderá suspender novos pacotes de ajuda externa à Ucrânia caso o Congresso não aprove um novo projeto de gastos para evitar a paralisação do governo.",
+    "A manifestação ocorre a poucos dias do prazo final para a definição do orçamento federal. Além da assistência militar a Kiev, a medida mencionada pelo mandatário abrange o reposicionamento de tropas americanas no exterior."
+   ],
+   "por_que_importa": "Impasses fiscais nos Estados Unidos e possíveis mudanças no fluxo de ajuda externa influenciam a estabilidade geopolítica e afetam expectativas de mercado sobre gastos públicos globais.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes operacionais específicos de minutas ou ordens executivas além da declaração pública."
+   ]
+  },
+  "en": {
+   "titulo": "Trump threatens to cut aid to Ukraine amid US government funding deadlock",
+   "linha_fina": "US president presses Congress for funding and conditions military assistance and troop presence.",
+   "corpo": [
+    "US President Donald Trump stated on Monday (7) that he could suspend new foreign aid packages to Ukraine if Congress fails to pass a new spending bill to prevent a government shutdown.",
+    "The statement comes just days before the deadline for finalizing the federal budget. Beyond military assistance to Kyiv, the measure mentioned by the president includes the repositioning of American troops abroad."
+   ],
+   "por_que_importa": "Fiscal deadlocks in the United States and potential shifts in foreign aid flows influence geopolitical stability and impact market expectations regarding global public spending.",
+   "o_que_nao_se_confirmou": [
+    "Specific operational details of drafts or executive orders beyond the public statement."
+   ]
+  },
+  "chapeu": {
+   "pt": "Guerra na Ucrânia",
+   "en": "Ukraine War"
+  },
+  "empresa": null,
+  "tags": [
+   "eua",
+   "ucrania",
+   "orcamento",
+   "geopolitica",
+   "congresso"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Congresso dos EUA",
+   "Ucrânia",
+   "Estados Unidos",
+   "Valor Econômico",
+   "Folha Mundo"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Trump ameaça cortar ajuda militar à Ucrânia em caso de paralisação do governo",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUWpNWmhNcC0yWk0xYjNXWmhZMHlFZm5NaDBRWHRqUDRQOHljbmFXa3EzRGtDelRna3lUdjRPMXpoRFotQnBiRHotQ3hkN1F6c3JNdXBiOFFUR1oxVE5JZmFxQjNtblFEMnV3eF9EVTRvQm4xbDM0NU9xNlVHdFJoZ2RVTDlZWk9FQXJrTUhlQ0hESnE3blhMSUlmdkM0bHFQN180N3hYZl80NVEzZ3FEWHNTX2trdkZNYTRzUHUzVUgwRkJn0gHTAUFVX3lxTE5OdWZuN05VSW9wVzN2OHBBMkJvN2pEZ0wwZXh6VllrVUJpTHl2a0xQbUVONUhCeElvaWxmNVVCbFQ1RHNXVXlMT3UzR1ZtU3JRY21fRUEyRTZJUDJiR2hqZDlUTDFpcl9XVWVWU25WcHh2cm1wSDBqN29lLU8ya1VSVkFvZVl1TWNSY1liOXhEZzZUVWdxbU1MMnRkUm1rUVNqajZaR25OaWRPUkl0bUtEdG8zOVlrc3ZCMW9odDZsRGZWNmdURzljWE5waDlCVHpKMlU?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Trump ameaça suspender ajuda à Ucrânia em caso de paralisação de contas do governo",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-ameaca-suspender-ajuda-a-ucrania-em-caso-de-paralisacao-de-contas-do-governo.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Trump ameaça retirar tropas e cortar ajuda externa em disputa no Congresso",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZnZnLUVqc0phMkRaN0l3SlpuaE9wWm9PNkg5bS03eFRsTGpnd1Jma2djby1TaUZwU3FqSTRDOTh5WjZfZEUtYXlBanBienVkSDRRUkI4aEVVcHQtQUZVcVd4dWJPRWlCZmhkQ1RlWVRxTDh3NlVoVUZKdERNSGFnUmRTV1F5MnVHUjJoam5SZUszZEg2NWFjYzU0QzRZMXZvby1wNlVFbVlqVlVURGJwcjRSQm1USnFEeTMxWENoemNzekpzeHoxQXZvTFZxUlBRaHF3YTVrc3kydnJDd0lHOEdWMW11c28?oc=5",
     "tipo": "checagem"
    }
   ],
