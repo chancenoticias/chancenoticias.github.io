@@ -3141,6 +3141,12 @@
     "titulo": "2027 French presidential election poll: Marine Le Pen's base weakens as David Lisnard gains ground",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcU9zanpyZlZVdHdqWl9TMFJLMGo4V0dyTjJibWxGRkplcVl3V3V1SU9fZ1BTajRjLVRfTDdkbVRGTUFqZFVnQXNlNVhaMnk1bW5iZ0xEdWtBbTBvbkJiQjI4c2tfQ2xJRXM1N2kyNTJSUExLUDFIeWVZazFFRF9MbDZEX1F6TzBfcHplOVBscV84Nk5JbVRra3FoOFVIaVdxNUlIQUJyOC1VZm9pcjdyWVJVZTI3ZkJZRm94azlYd3NQOXA2dWptUXlqYlMtWWRfRUZjSmdOQ0M5Y1A2aXZ3WkJrT0JjZ2dZNmRfSjVGYW8tOW95SjVQX2Zn?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0RoTHUydk1MWVR0YVl3eUt3Tjl3d3dOM010TjRUVjBpdmlXTkNuRkZiRHBLaXJrYkk3UGR3OEJVNjdpY3Mxc0pXMkM3S3RtNVpNejVWN0lKTGxaWDI1NC12R0hmb204aUYwMzR2akxZMDI2bGVMajdXdktTLTNQMG45OXI2N0xHb0g2VDRIVTk1WDFNMFllcVRGOHdienZtd21yY1J0RHFlMFZ3RU1Ec29PbUQ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -3440,6 +3446,12 @@
     "nome": "Reuters",
     "titulo": "S&P, Dow futures drift as investors reassess AI trade before Fed meet",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Wall St futures edge up as AI firms recover; Fed in focus",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -9609,6 +9621,162 @@
     "titulo": "Zelenskiy afirma que tropas dos EUA na Europa são essenciais para dissuadir a Rússia",
     "url": "https://www.infomoney.com.br/mundo/zelenskiy-afirma-que-tropas-dos-eua-na-europa-sao-essenciais-para-dissuadir-a-russia/",
     "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-acusam-executivo-de-desviar-chips-da-50fb5c",
+  "slug": "eua-acusam-executivo-de-desviar-chips-da-nvidia-para-a-china-50fb5c",
+  "publicado_em": "2026-12-08T17:48:18Z",
+  "atualizado_em": "2026-12-08T17:48:18Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA acusam executivo de desviar chips da Nvidia para a China",
+   "linha_fina": "Departamento de Justiça afirma que empresário ligado à Megaspeed conspirou para enviar tecnologia avançada ao mercado chinês.",
+   "corpo": [
+    "O Departamento de Justiça dos Estados Unidos tornou pública nesta terça-feira (8) uma denúncia contra um executivo chinês do setor de eletrônicos.",
+    "Segundo a acusação oficial, o empresário, que atuava em nome da Megaspeed, teria conspirado com outros indivíduos para enviar à China servidores equipados com chips de inteligência artificial de alto desempenho fabricados pela Nvidia."
+   ],
+   "por_que_importa": "O caso toca em restrições comerciais e tecnológicas estratégicas entre Estados Unidos e China, com impacto direto sobre o setor de semicondutores e cadeias globais de suprimentos.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre a quantidade exata de servidores ou o valor financeiro envolvido na operação ilícita."
+   ]
+  },
+  "en": {
+   "titulo": "US charges executive with diverting Nvidia chips to China",
+   "linha_fina": "Justice Department says businessman linked to Megaspeed conspired to send advanced technology to the Chinese market.",
+   "corpo": [
+    "The United States Department of Justice made public on Tuesday (8) an indictment against a Chinese electronics executive.",
+    "According to the official complaint, the businessman, acting on behalf of Megaspeed, allegedly conspired with other individuals to ship servers equipped with high-performance artificial intelligence chips manufactured by Nvidia to China."
+   ],
+   "por_que_importa": "The case touches on strategic trade and technology restrictions between the United States and China, directly impacting the semiconductor sector and global supply chains.",
+   "o_que_nao_se_confirmou": [
+    "Specific details regarding the exact quantity of servers or the financial value involved in the illicit operation."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "eua",
+   "china",
+   "tecnologia",
+   "nvidia",
+   "justica"
+  ],
+  "entidades": [
+   "Departamento de Justiça dos EUA",
+   "Megaspeed",
+   "Nvidia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Executivo chinês desviou chips da Nvidia para a China, diz governo dos EUA",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/08/executivo-chines-desviou-chips-da-nvidia-para-a-china-diz-governo-dos-eua.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "CEO chinês que atuava em nome da Megaspeed ajudou a desviar chips da NVidia para China, diz Justiça dos EUA",
+    "url": "https://www.moneytimes.com.br/ceo-chines-que-atuava-em-nome-da-megaspeed-ajudou-a-desviar-chips-da-nvidia-para-china-diz-justica-dos-eua-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Jornal de Negócios",
+    "titulo": "Departamento de Justiça dos EUA acusa executivo ligado à Megaspeed de desvio de chips para a China",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQTRhZG5HZkNFSnRaQjVFMHhDZTYwempURkRTLVhXd2g5dnFjRVdFNTlXcWVWbkg0cTlkS0J5em5LT0dDZE43MEc2VGdiMjhZWXJ6ZklZcDNiTDYxOUhYTkhBYThYcFlOQktBTlFVUzZBYW51OVB0RWNPR1BfQnNZX1Y0S1c1RU15WE81VVQ4STBaYWV1LTd2aldYTnZvZ0pwa2tsTktZRXBaUDZYM2tkRnNFcXBleHRJUmU3X0VLa2Q3dTJyR2ZCaWxaNkdSMjZUM0xpS1pBZE8xOUU?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DV3lvbE51U3FSNU9VMGpscmxoY29fMFU3eUVTZ0J1YnN6RmEyZVhESk11dHFMdGVWVmNSWHhVdE54QTdVNmtEYzI1UTF5RERZeXhXTkF1cWRhVnc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "uniao-europeia-enquadra-amazon-e-microso-41016d",
+  "slug": "uniao-europeia-enquadra-amazon-e-microsoft-em-leis-de-grandes-techs-41016d",
+  "publicado_em": "2026-12-08T17:48:44Z",
+  "atualizado_em": "2026-12-08T17:48:44Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "União Europeia enquadra Amazon e Microsoft em leis de grandes techs",
+   "linha_fina": "Empresas foram designadas como prestadoras de serviços em nuvem sob as regras da Lei de Mercados Digitais.",
+   "corpo": [
+    "A União Europeia determinou que a Amazon e a Microsoft passem a cumprir as exigências direcionadas a grandes empresas de tecnologia, conhecidas como gatekeepers.",
+    "A medida abrange especificamente os serviços de computação em nuvem mantidos pelas companhias, correspondentes ao AWS e ao Microsoft Azure.",
+    "As normas fazem parte da Lei de Mercados Digitais, instrumento regulatório do bloco europeu voltado para o controle de plataformas com grande poder de mercado."
+   ],
+   "por_que_importa": "A regulação de grandes empresas de tecnologia afeta diretamente a operação e os modelos de negócios de multinacionais estrangeiras em mercados europeus.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "European Union orders Amazon and Microsoft to comply with tech rules",
+   "linha_fina": "Companies were designated as cloud service providers under Digital Markets Act gatekeeper rules.",
+   "corpo": [
+    "The European Union determined that Amazon and Microsoft must comply with requirements directed at major technology companies, known as gatekeepers.",
+    "The measure specifically covers the cloud computing services maintained by the companies, corresponding to AWS and Microsoft Azure.",
+    "The regulations are part of the Digital Markets Act, a European regulatory instrument aimed at controlling platforms with significant market power."
+   ],
+   "por_que_importa": "The regulation of large technology companies directly affects the operations and business models of foreign multinationals in European markets.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "uniao-europeia",
+   "amazon",
+   "microsoft",
+   "tecnologia",
+   "regulacao"
+  ],
+  "entidades": [
+   "União Europeia",
+   "Amazon",
+   "Microsoft"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa25VNVRiQ25vMXkzUjBYMVZXZTBXZ3RVdzlUMVJJWU41anljSExhSlpvWlk2bEstcjFHNWM2STFqVV81Y1hnUzRJVnpTWDlDcDVCNmpma1dGLW81MjhIbmVXYUxaTUJmRzV0clpWQW5QQUVGX0Frem16WXg3Y0ZrbG1NcGRqYThIMXNpRmJCN0xrbUxhakdNZE1IZHpwLURCUHBwSDhYN0Q2a1JT?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Firstpost",
+    "titulo": "EU designates Amazon, Microsoft as cloud gatekeepers, orders compliance with Big Tech rules",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWjlGaWwxUlNRdnBROWNVeFRweWxYV1B2RWdRcFlkRzZsdnAxR194STFtMzV6ZkhUSmZiS3N6QzduaU55R3Fkei0yOFktT3RITmNoSzdWZW96cFZ5eG93NUlzNVZFQjBvRUd4M2FncVZCUFA3VjlFejhNQWxfWUtVTmctbWdaR0luVFluMFlUUDNjZktfY1RIelE0czNEbEdHRm4zWGlzQ1BFN2NzSFlCczcwcEJaWnRVSzlaZzI2VGpnNnB6UDlUY2s4OGRvS0XSAdQBQVVfeXFMUDZVbDF5Y0VfMUpIY2UtbkcwTDkxN1pLa2E2XzAzanNJY2kzTEZYaTN4M2NMdVNDMm1tN3hBeVQ3TlRZYnM3TV9BZWp0MURfSzlFUU1TQ1JNU0NXRDh5LVhnTzJ3bjhPcHR6UTJUMUlFTG1jaEFEZDktS1Q4NG4wWENxNlVEWldUbHJiSTVxTlFVdGJPeGJxVF8zUUpsZ242X2hEd08tVDV6ZXpNemxzZ2ltYUVKQmhaYTZCNk10RE1iT2NJNjdyR2pPOFpKR3VaZEl4elQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "The Defiant",
+    "titulo": "EU Names Amazon and Microsoft Its First Cloud Gatekeepers",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWDY1ZGlSQTlBY0hmN09FdTFjNWZENXRaS1k2RHBoZk9DZzZYc1ZHdUNCUTluZDB3aEM4VXpYVU8yZnJQWFVLT3B4c1FLSzAwSVpmSW9paVllUkptdjBvZnk5dGxmSEw3UkZkdnJ0MlQxVzdoelV2YldOS2JzSFo0T00wVEVOaFFURWRXS2ZFRmIxMzcyY1VEUV9pUU95ckRh?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
