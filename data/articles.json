@@ -8818,5 +8818,313 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "dolar-sobe-e-ibovespa-recua-com-foco-em--68916d",
+  "slug": "dolar-sobe-e-ibovespa-recua-com-foco-em-pacote-fiscal-e-superquarta-68916d",
+  "publicado_em": "2026-12-08T14:48:45Z",
+  "atualizado_em": "2026-12-08T14:48:45Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dólar sobe e Ibovespa recua com foco em pacote fiscal e Superquarta",
+   "linha_fina": "Moeda americana avançou frente ao real enquanto investidores repercutem medidas fiscais e aguardam decisões de juros.",
+   "corpo": [
+    "Os mercados financeiros brasileiros operam com cautela, refletindo a repercussão em torno do pacote fiscal apresentado pelo governo. A cotação do dólar registrou alta, alcançando patamares superiores a R$ 5,70 nas negociações recentes.",
+    "Em movimento correlato, o principal índice da Bolsa de Valores brasileira, o Ibovespa, apresentou queda no pregão. O cenário de retração também acompanha a expectativa generalizada pelos anúncios de política monetária da chamada Superquarta, tanto no cenário doméstico quanto internacional."
+   ],
+   "por_que_importa": "A oscilação cambial e o recuo na bolsa refletem a leitura dos agentes econômicos sobre a sustentabilidade fiscal do país e as perspectivas para as taxas de juros.",
+   "o_que_nao_se_confirmou": [
+    "As variações exatas de fechamento consolidadas, dado o caráter intradiário das oscilações."
+   ]
+  },
+  "en": {
+   "titulo": "Dollar rises and Ibovespa falls amid fiscal package and Super Wednesday",
+   "linha_fina": "The U.S. dollar advanced against the real as investors digest fiscal measures and await interest rate decisions.",
+   "corpo": [
+    "Brazilian financial markets traded cautiously, reflecting reactions to the government's fiscal package. The U.S. dollar posted gains, surpassing R$ 5.70 in recent trading sessions.",
+    "In tandem, Brazil's benchmark stock index, the Ibovespa, declined during the trading day. The downward movement also mirrors widespread anticipation regarding monetary policy announcements on the so-called Super Wednesday, both domestically and internationally."
+   ],
+   "por_que_importa": "Currency fluctuations and the stock market drop reflect how economic agents assess the country's fiscal sustainability and the outlook for interest rates.",
+   "o_que_nao_se_confirmou": [
+    "Exact consolidated closing variations, given the intraday nature of the fluctuations."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "dolar",
+   "ibovespa",
+   "politica-fiscal",
+   "juros",
+   "economia"
+  ],
+  "entidades": [
+   "Ibovespa"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "G1",
+    "titulo": "Dólar opera em alta e bate R$ 5,77, com foco em pacote fiscal e à espera da Superquarta; Ibovespa cai",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81MWRsR0kweDAyY3FOT2N3V2FaWmJKNEVrQUIxbmxSNHRhV0MwRVB3RE5rNkRrdkNySUVkLVJtX01VQkI1ZDJYaGVYVnBWSWJ6MHYxRlVKMVVTbDYwamxINkhTQXc4Yk81V2VYVVhNRWM2N3FIaDYtedIBhwFBVV95cUxPczVPNFowMEQzYzJoalpTaWM2NFJqXzYtaEVCaDh4SkhiV1Jvc09MVEY5dEFlRW5uaGlvcm5UMm81akt6RXhuZlI1ZXZ5cV9LX3U0QllUUnRZNWF0cG5UaGR2Yk10dkdyNi1RUnNJeUtpT2xaS3RQTE1mWTVCRy1Gc0FISXFHd3c?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "MEON",
+    "titulo": "Dólar sobe mais de 1% e passa de R$ 5,76 com reação ao pacote fiscal; Ibovespa cai",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcnRSQko2RUxWNklvTkdsNlhUaXdfWkhTR3lfMVBKaVBjWnJnVGQ4MzAyUHhCcDk5SVJaOWV0cnlCcnJhb3FoeXB3SVlvZHpHWkJyRUZIbjU0TjFKaWxRZ0lZZUVLdDNma2pNMXF6WkZ4bUhXX2FwZDNnUEZjRk8wYldHWnNnQnpIZzRuTUpFQklnRzVLSF9lcTl0YmFpYjR3VDFCWkFSMjF3UTVienZUN1dXQXNwdw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "LEIAGORA",
+    "titulo": "Ibovespa futuro recua e dólar sobe a R$ 5,73 antes da Super Quarta, enquanto Ásia e Europa avançam",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGF3ZEFlUXI5WS1hR0s5RjFRSXVCbkFpcjQwM2gyOTNVRkxoQUhuVm01NXFyeG42ZDhPN2Rub2F3cExzYjNQZHhHc3hxTVlXYkxtc3Y5aEhKT1Bwa3dZMGtmMmVxbWhhZ25LejdmSWg1NHZWbVUzeXQ4Yl9fbmpXQjc0Q3gtT2xXM2hrMHJFSmhrZllGRE1WTzZFelFEQ3QyVEY5bEFIRUFBSlNlTFVsNWdScXNmUk03VmR1Yw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Portal do Agronegócio",
+    "titulo": "Ibovespa futuro recua e dólar sobe a R$ 5,73 antes da Super Quarta, enquanto Ásia e Europa avançam",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNElTTFdWN0J6dHIzRTBGN0xmWlp5RFFfVC03bkJ5Ym1qekEzaUtfTlBnYmtCVWgxQlA2WlVOcmVMbGdjSUNjYWU1WWRVX01NOGNldnZTV0tJNzAyTGgyTG5GSTcwYXB2X3BtbTU4bEd4TXJvV3FrbUZ3bTVqaHFPeHRFRzh3djRvcGRvSGhwNUxjTzNGVG1Ub3ZBX185VFB2em8wZlQ0eWVUZlhhamJ4Wi1MR0RFSmN4UTItS2plR3Y1ak14cjdZUHBPR3BVUVo4RGRRd0M4VXZLMzduTHgwZ0ctSzZ0eHE1RTRvY1E3VlltRXEzcjVhc0xsQmd3V0FXemc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Exame",
+    "titulo": "Ibovespa cai pelo 6º dia seguido e dólar dispara 1,60% antes da Superquarta",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yeWhxQnZTR2RiSlBPSU8ybDROS00wUVd4TWRFU2J0V3RCOEpBNlFfZFVFQUp3b0tLSzZkcGhUZzRFd2otMVdSV0dwU3hfUmF5cU5rUzRVSHBuYzV3dVJzSVB1UU5nNlM4T1Vv?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "varejo-brasileiro-registra-alta-de-0-1-e-7996c8",
+  "slug": "varejo-brasileiro-registra-alta-de-0-1-em-outubro-7996c8",
+  "publicado_em": "2026-12-08T14:49:15Z",
+  "atualizado_em": "2026-12-08T14:49:15Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Varejo brasileiro registra alta de 0,1% em outubro",
+   "linha_fina": "Setor comercial acumula terceiro mês consecutivo de estabilidade nas vendas, segundo dados oficiais.",
+   "corpo": [
+    "O comércio varejista brasileiro apresentou variação de 0,1% na passagem de setembro para outubro, conforme dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+    "O resultado consolida um período de três meses consecutivos de estabilidade, com variações próximas a zero que somam alta de 0,4% no patamar do setor.",
+    "No acumulado dos últimos 12 meses, o desempenho do comércio registra expansão de 1,7%, sustentado principalmente pelo segmento de supermercados no período."
+   ],
+   "por_que_importa": "O comportamento do varejo serve como termômetro para medir o ritmo do consumo interno e da atividade econômica do país.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Brazilian retail sales edge up 0.1% in October",
+   "linha_fina": "Sector marks three consecutive months of stability in sales performance, according to official data.",
+   "corpo": [
+    "Brazil's retail trade recorded a 0.1% variation from September to October, according to figures released by the Brazilian Institute of Geography and Statistics (IBGE).",
+    "The outcome marks a period of three straight months of stability, with near-zero variations adding up to a 0.4% increase in the sector's level.",
+    "Over the 12-month accumulated period, retail performance shows a 1.7% growth, supported chiefly by supermarkets during the timeframe."
+   ],
+   "por_que_importa": "Retail data acts as a key indicator to gauge domestic consumption trends and broader economic activity.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "varejo",
+   "comercio",
+   "ibge",
+   "economia",
+   "consumo"
+  ],
+  "entidades": [
+   "IBGE"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência de Notícias - IBGE",
+    "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdGJERXFWVFRDeEY4VTRKTUtyWXZnR0Z4TEREak5TLTk1SzdmTTVPbTdObGhYN1RkRXFwZUhCU2l1bWRUam5XamprZUJ3UnA1djFFTlY0c0UtZEMyWGV5U2xBcGdRWUdzVmp3NlR2SjlEOFZRX1ZGQ2N4eUNMUTF1Wk5EeGhaZFR4enp5TkwyckQtNHFaU3dUQXNrNC1ORktzS3Z2ZjBpMTFaaGw2bnlycjhiUllFNzFtTktEcDg5dnQtTG83bF9zRkluRE1FWXJTTDg0R0FJaUZQVmxMaFZNVkFzZkFQX1pPV1B0dC1EV1A?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência de Notícias - IBGE",
+    "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbEFEc09oTUZyRlhReDlVb2djQUptX0pDOS0yQWw2RXhRd0VNTjl1M0hPMElOdEF5YXkwaFB6ZENTWFhlOVB3RkI0c2VydDdWUVoxTjVhSENyMzhvSmNYY0hoZVJ5Q0hyM2xFZkZsOXhOU3RueFlfeDRpR01ZLUo4VzMtMERKQTFRaWhVQ0NhYmQ4bHNLZ25lMkQ0cU4xQUhUUFl0bzNiR1VnNDZHTWdMOXRzd2lHbWUzUUQ0U3BRUC1rUWdPV3g3T1FfbG90UnU5ano2MGQ5QnU0R3JMSEZDbnZKS2UxTlNFa08zNHRR?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Comércio varia 0,1% em outubro e soma três meses de estabilidade",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/comercio-varia-01-em-outubro-e-soma-tres-meses-de-estabilidade",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Poder360",
+    "titulo": "Vendas do varejo sobem 0,1% em outubro, diz IBGE",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXZuTnhvRDIxWDVBQjlWOFdVODR4M0p2NF9QcnJpV1RiWGJZYzgxM0dobWFOcVl0eXpBN3lzUFJoQ1N1dWJJSEl6dVowNGtSa0tjME9ud0VNakI1LUdqcW1BaXdmcE4wYVI2eEVYaDVOWjRZdWxtUUw0eVZwM0Roc2l0ZlJTZGZETFZtWnVGWDZIdm8?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-sanciona-lei-de-renegociacao-de-div-c41678",
+  "slug": "lula-sanciona-lei-de-renegociacao-de-dividas-do-agro-com-veto-c41678",
+  "publicado_em": "2026-12-08T14:49:33Z",
+  "atualizado_em": "2026-12-08T14:49:33Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula sanciona lei de renegociação de dívidas do agro com veto",
+   "linha_fina": "Presidente promulgou texto aprovado pelo Congresso, mas barrou a inclusão de títulos de crédito comum.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva sancionou a nova lei que estabelece regras para a renegociação de dívidas rurais. A sanção presidencial e os vetos aplicados ao texto foram publicados no Diário Oficial da União.",
+    "A proposta, que havia sido aprovada pelo Congresso, passou por análise do Executivo antes da promulgação. Entre as alterações promovidas pelo Palácio do Planalto está a exclusão do dispositivo que permitia a renegociação de Cédulas de Crédito Bancário (CCB)."
+   ],
+   "por_que_importa": "A regulamentação de débitos no setor agropecuário impacta diretamente o fluxo de crédito e a saúde financeira de produtores e instituições financeiras.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Lula signs rural debt renegotiation law with vetoes",
+   "linha_fina": "President enacted text approved by Congress but blocked the inclusion of common credit notes.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva signed the new law establishing rules for rural debt renegotiation. The presidential sanction and the vetoes applied to the text were published in the Official Gazette.",
+    "The proposal, previously approved by Congress, underwent executive review prior to enactment. Among the changes made by the administration was the exclusion of a provision allowing the renegotiation of Bank Credit Notes (CCB)."
+   ],
+   "por_que_importa": "The regulation of debts in the agricultural sector directly impacts credit flow and the financial health of producers and financial institutions.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Agronegócio",
+   "en": "Agribusiness"
+  },
+  "empresa": null,
+  "tags": [
+   "agro",
+   "economia",
+   "congresso",
+   "governo"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Congresso"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Lula sanciona renegociação do agro com veto a dívida comum",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/lula-sanciona-renegociacao-do-agro-com-veto-a-divida-comum.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Lula sanciona lei de renegociação de dívidas rurais com vetos",
+    "url": "https://www.moneytimes.com.br/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-vetos-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Vero Notícias",
+    "titulo": "Lula sanciona lei de renegociação de dívidas rurais e veta inclusão de Cédulas de Crédito Bancário",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcFRrSGZJNENtTHdMYnhsT2x5RUI2UGFCcWQwenhBQVBZRlhiVkliWlhCcWZydklKZGF0bnFlcGNxM3FLSzF1SlI5TEZRMmZ3aGt2cUFyTEtPWi1aS0lNd09qT0I5ZmYtR1dGaDdic0xYaTlNbHB4NXdlamtfSmdtLU9mWUpORHFPYVpjdDZ6bnp3a2xHaTR4Tmd0dTh5RHgzb2xvZ1BQRWxuM3ZOb1c1Y20ycjNoQ1lENFNyNklzU0RaZ0oxVVdWbGt5RjE1dw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "deficit-comercial-dos-eua-atinge-us-120--88b12f",
+  "slug": "deficit-comercial-dos-eua-atinge-us-120-3-bilhoes-em-outubro-88b12f",
+  "publicado_em": "2026-12-08T14:49:47Z",
+  "atualizado_em": "2026-12-08T14:49:47Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Déficit comercial dos EUA atinge US$ 120,3 bilhões em outubro",
+   "linha_fina": "Resultado foi impulsionado por um avanço expressivo nas importações norte-americanas.",
+   "corpo": [
+    "A balança comercial dos Estados Unidos registrou um déficit de US$ 120,3 bilhões no mês de outubro.",
+    "O resultado decorreu de uma alta expressiva nas importações do país, que alcançaram patamares recordes no período.",
+    "Os dados oficiais foram divulgados nesta terça-feira pelo Departamento do Comércio e pelo Census Bureau."
+   ],
+   "por_que_importa": "O desempenho do comércio exterior norte-americano afeta o cálculo do Produto Interno Bruto (PIB) e serve de indicador para a demanda interna e a dinâmica da economia global.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "US trade deficit hits $120.3 billion in October",
+   "linha_fina": "The outcome was driven by a significant surge in US imports.",
+   "corpo": [
+    "The United States trade balance posted a deficit of $120.3 billion in October.",
+    "The result was driven by a substantial increase in the country's imports, which reached record levels during the period.",
+    "The official data was released on Tuesday by the Department of Commerce and the Census Bureau."
+   ],
+   "por_que_importa": "The performance of US foreign trade impacts Gross Domestic Product (GDP) calculations and serves as an indicator of domestic demand and global economic dynamics.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Comércio Exterior",
+   "en": "Foreign Trade"
+  },
+  "empresa": null,
+  "tags": [
+   "eua",
+   "comercio",
+   "economia",
+   "importacoes",
+   "deficit"
+  ],
+  "entidades": [
+   "Estados Unidos",
+   "Departamento do Comércio dos EUA",
+   "Census Bureau"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Balança comercial dos EUA tem déficit de US$ 120,3 bilhões em outubro",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDZfdW4tQzN6bjJrUHJBTmF5VHZQV3BVRU44djZUQkxWVThBbDFMUjdqY3NKdnlMODM5QmRSRnY2MkRYSDZsNDNhbkRCUk9QZkpHdFU5M0hfc2xfaVk3bzNDd1k2Mll4NGcwQVI1TVdXVjFQd283Z2pSWUx3SEJtS3pLM3Fnd1p2eUhLQ1AzN0JySElwak5GZVRJYTFXekZmQlRMQ3JwSnViTW1OZ0F6aGxGWWNZenVP0gHHAUFVX3lxTE1WY0pxU2ZmZEhVcmdRQVBNWVBmRHFqMWJFN3ZrNVNYQTNVNnpacExXTlFOaVdDeTM3YVQyckxSU1BEWG1SVHZ2WXo4bWU0TG9rcjRra2tLdFM4QnhiLVdLQzk1WHBadDdzbWFGekhHUWV2ZlJTVERMOWpNMXdXRTFaR2FQWGtXMl9LS0hHOUlmaVRyTklCVVdjTU0xRVJCUVAwZFEzX2xISUtUOC1lM2lWZWdDUnY2Wk40ekg2b2J6QUhNRFVRV0k?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Déficit comercial dos EUA sobe em outubro com salto de importações a máxima recorde",
+    "url": "https://www.infomoney.com.br/economia/deficit-comercial-dos-eua-sobe-em-outubro-com-salto-de-importacoes-a-maxima-recorde/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Déficit comercial dos EUA sobe em outubro com salto de importações a máxima recorde",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTU9tWVlUbGZ6b091X0E4NldldHBBbndSdlBZZERMVDhTMlE0aHAyUXdZLWdTQ0hucTE0VzllX09yYllIbTVTUWN5VlNMZmhISW9UdThVQTJBUU5zRFprUi1HdkdkcVY4SjVDZ29menBuQmRlbHFaMHFidXVWai1OSFA1ZG9iWG5vWXc2NXJfemxkYmZvMVNreHBjVzlHNDhwaDlpbDNYSnJxZTdxODllMTEyTlhYcEkxd2t5LUNZWdIBxAFBVV95cUxOMG9CVnNqand3cEFkd3k4UGswVnRDc2xZRXI1LUZmcU5ZZVlncjZaR3VQNXdNUnhFc2xSM1k1ZVRCOUI0NTVUMEt5NjM5NlBybXNtRTRhRVJ4RlVHLXAyWFRvZUF2REtoM2lQc1FsVlN4OTZ2T1BkdHk3UzNWLTFRcU1aVjkxanRNZVRJdDNUVExYd1ZvakxNRlNZdkVtaDdXM0d5bUVPQkNtcE05Ull4ZmJHX3BjRWxlRzFnWUtmMHBtYmpt?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
