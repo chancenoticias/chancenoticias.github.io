@@ -9126,5 +9126,85 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "governo-brasileiro-propoe-imposto-de-5-s-f047d9",
+  "slug": "governo-brasileiro-propoe-imposto-de-5-sobre-receita-de-big-techs-f047d9",
+  "publicado_em": "2026-12-08T15:48:20Z",
+  "atualizado_em": "2026-12-08T15:48:20Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo brasileiro propõe imposto de 5% sobre receita de Big Techs",
+   "linha_fina": "Medida integra novo pacote fiscal apresentado pela gestão federal para tentar conter o déficit nas contas públicas.",
+   "corpo": [
+    "O governo do Brasil apresentou um pacote de medidas fiscais que contempla a aplicação de uma alíquota de 5% sobre a receita de grandes empresas de tecnologia.",
+    "Segundo veículos internacionais de imprensa, a iniciativa faz parte de um conjunto de ações que buscam gerar novas receitas e conter despesas para equilibrar o orçamento.",
+    "O plano também abrange o setor bancário e busca responder a preocupações econômicas relacionadas ao cenário fiscal do país."
+   ],
+   "por_que_importa": "A criação de novas fontes de arrecadação impacta diretamente o ambiente de negócios e as perspectivas para o equilíbrio das contas públicas.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos e o texto integral do projeto de lei encaminhado ao Legislativo."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian government proposes 5% tax on Big Tech revenue",
+   "linha_fina": "The measure is part of a new fiscal package introduced by the federal administration to address public accounts.",
+   "corpo": [
+    "The Brazilian government has unveiled a fiscal package that includes a proposed 5 percent tax on the revenue of major technology companies.",
+    "According to international media outlets, the initiative is part of a broader set of actions aimed at generating revenue and cutting spending to stabilize the budget.",
+    "The plan also targets the banking sector as part of ongoing efforts to address fiscal concerns."
+   ],
+   "por_que_importa": "New revenue streams directly affect the business environment and projections for public debt and fiscal balance.",
+   "o_que_nao_se_confirmou": [
+    "Specific details and the full text of the bill submitted to the legislature."
+   ]
+  },
+  "chapeu": {
+   "pt": "Fiscal",
+   "en": "Fiscal"
+  },
+  "empresa": null,
+  "tags": [
+   "brasil",
+   "fiscal",
+   "imposto",
+   "tecnologia",
+   "economia"
+  ],
+  "entidades": [
+   "Brasil",
+   "Lula da Silva",
+   "Reuters",
+   "Al Jazeera",
+   "Bloomberg"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Brazil proposes 5% tax on big tech revenue in fiscal package",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEcxOGgxcFE4YlZOT0Nnay02REtpV2N0ZUJNM1lYeUhKMWpDY2FIZ1g2OUlrMkR1QkxNcllRT1ExWEFCbzhyQmRSWHUwcG9kTnJWUF9PR3B3NmhMWGx3aHgzdURpYlVFeHQ5VTJldGdNX1hwTEJFeUplRENtTHpfZkQtTEJBc1ZDUkJVdFJsRHVsTFJfRjJCb1dfd3M2TVUwdTNfS2Y4S2NUdGFtLUE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Brazil proposes tax on Big Tech companies",
+    "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Brazil proposes tax on Big Tech companies",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWWtOWDM5dElGZ2t3aVVTWERUcjlaUUs4eC1idGJqeW16eTRsTV8xRzJRVFNhc2ZCTTVPTnNyeXRpX3FwcjF5YzBrZllfTnl5Yk52TEpneFlXRnFvaDdhdTZhSEZuR2VnX1dQLVlycFZ2OF9VZHkwYXZrSlBXZXpybVNzVnZYVFZacXfSAY8BQVVfeXFMT0Ytem1nQ3NhblhQSk95OFA2dXRvTHVJRUdHY2p4bmFxZUlfNkZZTmFEQnlIOVpVLVJhLURxVlJ2OUlMWGczSmVYbC11TDhvSTVCOGRyR0tGc3RSVmNQd1d4V24xZ1VyRFlpbG51c3ZDN2xBamtHbkxlMEEtMENWZ3Uyc3dsRlBhcjFNNkV6YUU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
