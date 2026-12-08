@@ -3490,6 +3490,12 @@
     "titulo": "Gold falls as firm dollar shifts focus to Fed meeting",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Gold subdued as markets await Fed decision",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -8216,6 +8222,218 @@
     "nome": "TV Guararapes",
     "titulo": "Governo prevê fundo de até R$ 35 bilhões para investimentos em 2027",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZlEzY18wckpkSUFCb0luLWdCZnY4Zk11bFpLUWJ2WUxpRUIyUV9mY3ZaZVo3MDRRRVlVOHFQaXFYU3pWQl9OOHlmVXdxREk2MEdwWHl4Vi1zdERUb21jTXNRMWVIZmpMNkVKc2RfTi0zTHprNUZJOHJRdy0tclRWSmFpWVJSd0VuQzdmQU5ndTZ3ZW9tempyQmRmaUlKaGZaeGFVUlJVWVVHcjhXX09qMDg3R2VwaFE0eHFud2hSV0w?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-anuncia-pacote-fiscal-e-centrao--842cc2",
+  "slug": "governo-anuncia-pacote-fiscal-e-centrao-articula-mudancas-842cc2",
+  "publicado_em": "2026-12-08T09:18:27Z",
+  "atualizado_em": "2026-12-08T09:18:27Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo anuncia pacote fiscal e Centrão articula mudanças",
+   "linha_fina": "Propostas do Executivo incluem cortes de gastos e tributação de investimentos, motivando reação no Congresso.",
+   "corpo": [
+    "O governo do presidente Luiz Inácio Lula da Silva apresentou um novo pacote de ações voltado ao equilíbrio das contas públicas, combinando contenção de despesas e elevação de receitas.",
+    "Entre as medidas anunciadas estão o aumento de tributos aplicados a bancos, grandes empresas de tecnologia, produtores rurais de alta renda e instrumentos específicos de renda fixa, como LCI e LCA.",
+    "Em resposta às iniciativas, uma ala do Centrão passou a articular alterações no texto para inserir o Judiciário no rol de cortes de gastos, além de manifestar resistência à taxação de títulos do setor imobiliário e do agronegócio."
+   ],
+   "por_que_importa": "O pacote fiscal impacta diretamente a dinâmica das contas públicas e gera debates legislativos que afetam o mercado financeiro e setores específicos da economia.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes exatos da tramitação e o teor definitivo de eventuais emendas articuladas pelo Centrão no Congresso."
+   ]
+  },
+  "en": {
+   "titulo": "Government announces fiscal package and Centrão pushes changes",
+   "linha_fina": "Executive proposals include spending cuts and investment taxation, sparking reactions in Congress.",
+   "corpo": [
+    "The administration of President Luiz Inácio Lula da Silva unveiled a new set of measures aimed at balancing public accounts, combining expenditure controls with revenue increases.",
+    "The announced actions involve higher taxes on banks, major technology firms, high-income rural producers, and specific investment instruments such as LCI and LCA mortgage and agribusiness notes.",
+    "In response to the initiatives, a faction of the Centrão coalition is organizing amendments to the text to include the Judiciary in the spending cuts, alongside expressing resistance to the taxation of specific rural and real estate fixed-income assets."
+   ],
+   "por_que_importa": "The fiscal package directly influences public accounts dynamics and triggers legislative debates that affect financial markets and specific economic sectors.",
+   "o_que_nao_se_confirmou": [
+    "Exact procedural details and the definitive content of potential amendments discussed by Centrão in Congress."
+   ]
+  },
+  "chapeu": {
+   "pt": "Fiscal",
+   "en": "Fiscal"
+  },
+  "empresa": null,
+  "tags": [
+   "fiscal",
+   "congresso",
+   "impostos",
+   "economia",
+   "governo"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Centrão",
+   "Judiciário"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Centrão articula incluir Judiciário em novo pacote de ajuste fiscal e resiste à tributação de LCI e LCA",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/centrao-articula-incluir-judiciario-em-novo-pacote-de-ajuste-fiscal-e-resiste-a-tributacao-de-lci-e-lca.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Centrão articula incluir Judiciário em novo pacote de ajuste fiscal e resiste à tributação de LCI e LCA",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTzVzU1diTExTNW1palItMUpodzZVYjFZZzVRSUozOXM1TEJxZ2pwMWZORXhPTkxoZUVHS21Ib1ZMaExzQjBlQURnc01DaHhMQ2RQWUdFVGdTXzJrd3hERmlESFFVNzV2dGN4cC1aMlBsT2dsRDl4cG00VVQ4OVM1ZHRHRzg1T3RtZ3Q1U3RwblBnaGdRQnhfU2Y1TWdVbGVOdjN5UTBnTmJCWGtWT0xER1hMRnhoYjJ6Zlk2bUFRSVdHcU9rZ3NjSHJ0QW5uM0VXNzNCMlhVVF9IZThuZkdjaHRQV2xCbmtIeE0w?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Gazeta do Povo",
+    "titulo": "Governo Lula tenta novamente taxar LCI e LCA no novo pacote de ajuste fiscal",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSU1qeDFwRjlOdFVLR2ZEWlg2REF0QlB5ZmFOVi1LLXhnbGxaZGlPT0V1Tzg2VE0zX1FjZnVUa1IxT1JvdE1ic0RKaVVMVkpFUHBsU2V4RHo4cVdCQjM1R1hYX2NPVEZwcEdhYW5SRnlEbXBxOU1QUDlMXzNHak92cG9nQkNHd294MUw5VTRYZDYtalJ6QXVNNXZ3SDBPVVc4SGVrVDFPSGF3VWRVV2dB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "superavit-comercial-da-china-atinge-reco-e8c8d3",
+  "slug": "superavit-comercial-da-china-atinge-recorde-de-us-1-16-tri-com-avanco-e8c8d3",
+  "publicado_em": "2026-12-08T09:18:54Z",
+  "atualizado_em": "2026-12-08T09:18:54Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Superávit comercial da China atinge recorde de US$ 1,16 tri com avanço de IA",
+   "linha_fina": "O saldo positivo foi impulsionado pelo forte crescimento das exportações puxadas pela demanda tecnológica.",
+   "corpo": [
+    "O superávit comercial da China alcançou a marca recorde de 1,16 trilhão de dólares, conforme dados divulgados pela Reuters.",
+    "O desempenho histórico das contas externas chinesas foi impulsionado pelo avanço das exportações, alimentadas principalmente pela alta demanda global por inteligência artificial."
+   ],
+   "por_que_importa": "O indicador reflete a força da indústria exportadora chinesa e sua conexão com a cadeia global de tecnologia, impactando fluxos comerciais e mercados internacionais.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "China's trade surplus hits record $1.16T driven by AI demand",
+   "linha_fina": "The positive balance was powered by strong export growth driven by technological demand.",
+   "corpo": [
+    "China's trade surplus reached a record high of 1.16 trillion dollars, according to data reported by Reuters.",
+    "The historic performance in external accounts was fueled by rising exports, supported primarily by strong global demand for artificial intelligence."
+   ],
+   "por_que_importa": "The indicator highlights the strength of China's export sector and its integration into the global technology supply chain, influencing trade flows and international markets.",
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Comércio Exterior",
+   "en": "Foreign Trade"
+  },
+  "empresa": null,
+  "tags": [
+   "china",
+   "comercio",
+   "exportacoes",
+   "tecnologia",
+   "economia"
+  ],
+  "entidades": [
+   "China",
+   "Reuters"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Yahoo Finance",
+    "titulo": "China's trade surplus hits record $1.16 trillion as AI demand powers exports",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXNrZnpBdG50RXVNMnpzODI1RGJQVVFNYWw0TVZlWkxrclF5OGZPV1g3QTlSZmt5a0xhaGFHQUZiVV83M0dqcjlLYVBYbXZlOFFka2tiZXdjZWNHWGgxcTNxdzhyWDlVZHpsSUlKTXZzSUVJc0hJOVgxWENaeE9QeHAtV0tfVHVMYjNiQXdqT3VmYVU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petroleo-amplia-queda-com-foco-em-oferta-4ab1a0",
+  "slug": "petroleo-amplia-queda-com-foco-em-oferta-excedente-4ab1a0",
+  "publicado_em": "2026-12-08T09:19:08Z",
+  "atualizado_em": "2026-12-08T09:19:08Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petróleo amplia queda com foco em oferta excedente",
+   "linha_fina": "Cotações recuam na sessão diante de temores sobre excesso de suprimento no mercado global.",
+   "corpo": [
+    "Os preços do petróleo registraram nova baixa nos mercados internacionais. A tendência de desvalorização foi estendida com o foco dos investidores voltado para o cenário de oferta excedente.",
+    "A avaliação predominante entre os agentes financeiros é de que as preocupações com o excesso de suprimento superam, no momento, os riscos associados ao transporte marítimo na região do Estreito de Ormuz."
+   ],
+   "por_que_importa": "A oscilação nos preços do petróleo impacta diretamente os custos de energia e a inflação global, influenciando as decisões de política monetária e os mercados financeiros.",
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Oil extends decline as surplus concerns outweigh supply risks",
+   "linha_fina": "Crude prices retreat as worries over excess supply outweigh shipping risks in the Strait of Hormuz.",
+   "corpo": [
+    "Oil prices extended their downward trajectory in international markets. The decline deepened as market participants focused on growing surpluses of supply.",
+    "According to financial assessments, concerns regarding oversupply currently outweigh potential disruptions to maritime shipping through the Strait of Hormuz."
+   ],
+   "por_que_importa": "Fluctuations in crude prices affect global energy costs and inflation, directly influencing monetary policy decisions and financial markets.",
+   "o_que_nao_se_confirmou": null
+  },
+  "chapeu": {
+   "pt": "Petróleo",
+   "en": "Oil"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "mercados",
+   "energia",
+   "economia"
+  ],
+  "entidades": [
+   "Estreito de Ormuz"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNBC",
+    "titulo": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kZlRLT0hrQ09HelctOTF0UXkwR3dmdndJcS1SNkwzajhmZ1NGNGdDUW9ReW83d2x0QWNWb3R3R3phR1Y5SXlMQUltYjRJY2lkbjhVd01zZ1BMTzFwSzd0a3hsUzBqZ1pUWW1yUVZVYmt5dnlFSlJvVjJB0gF6QVVfeXFMTWRmVEtPSGtDT0d6Vy05MXRReTBHd2Z2d0lxLVI2TDNqOGZnU0Y0Z0NRb1F5bzd3bHRBY1ZvdHdHemFHVjlJeUxBSW1iNEljaWRuOFV3TXNnUExPMXBLN3RreGxTMGpnWlRZbXJRVlVia3l2eUVKUm9WMkE?oc=5",
     "tipo": "checagem"
    }
   ],
