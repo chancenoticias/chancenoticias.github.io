@@ -10119,5 +10119,93 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "camara-define-relator-e-preve-votacao-de-010f35",
+  "slug": "camara-define-relator-e-preve-votacao-de-ajuste-fiscal-para-quarta-010f35",
+  "publicado_em": "2026-12-08T19:18:25Z",
+  "atualizado_em": "2026-12-08T19:18:25Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Câmara define relator e prevê votação de ajuste fiscal para quarta",
+   "linha_fina": "Presidente da Casa indicou deputado para relatar medidas de arrecadação do governo federal.",
+   "corpo": [
+    "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), declarou nesta terça-feira (8) que o projeto de lei de ajuste fiscal enviado pelo governo federal pode ser votado já na quarta-feira (9).",
+    "Durante reunião com lideranças partidárias, Motta definiu o deputado Cláudio Cajado (PP-BA) como relator das medidas voltadas para a ampliação da arrecadação na Casa."
+   ],
+   "por_que_importa": "Medidas de ajuste fiscal e arrecadação influenciam diretamente as contas públicas e as expectativas de agentes econômicos em relação à trajetória da dívida e ao orçamento.",
+   "o_que_nao_se_confirmou": [
+    "A confirmação da aprovação efetiva do texto na votação prevista para quarta-feira."
+   ]
+  },
+  "en": {
+   "titulo": "Câmara sets rapporteur and plans fiscal adjustment vote for Wednesday",
+   "linha_fina": "House speaker appointed lawmaker to review federal government revenue-raising measures.",
+   "corpo": [
+    "The speaker of the Chamber of Deputies, Hugo Motta (Republicanos-PB), stated on Tuesday (8) that the fiscal adjustment bill submitted by the federal government could be voted on as early as Wednesday (9).",
+    "During a meeting with party leaders, Motta appointed Deputy Cláudio Cajado (PP-BA) as the rapporteur for the measures aimed at increasing government revenue in the lower house."
+   ],
+   "por_que_importa": "Fiscal adjustment and revenue measures directly impact public accounts and market expectations regarding the trajectory of public debt and the budget.",
+   "o_que_nao_se_confirmou": [
+    "Confirmation of the actual approval of the text during the vote scheduled for Wednesday."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "ajuste-fiscal",
+   "congresso",
+   "economia",
+   "governo-federal"
+  ],
+  "entidades": [
+   "Hugo Motta",
+   "Cláudio Cajado",
+   "Câmara dos Deputados",
+   "Governo Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Motta define relator de projeto de ajuste fiscal; votação do texto deve ocorrer na quarta",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/08/motta-define-relator-de-projeto-de-ajuste-fiscal-votacao-do-texto-deve-ocorrer-na-quarta.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira (9), diz Motta",
+    "url": "https://www.moneytimes.com.br/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira, diz Motta",
+    "url": "https://www.infomoney.com.br/politica/projeto-de-ajuste-fiscal-pode-ser-votado-na-camara-na-quarta-feira-diz-motta/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Projeto de ajuste fiscal pode ser votado na Câmara na quarta-feira, diz Motta",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUmpkc05RVElIanlDVlhyOThHdmVQZXdDWm9PR2JNdUlSYldvVE52bEN4cXhPRk9NVVVxbmZvSlM2STRNWWptYUxXb3Z3bmtwRURsMm03MGxiMG1sTzgwcHZDOFNCRjUwUnFNSFd6M3pxT2JnaVJCY2FkVHFaVmFXYXRJa3B6NThkZW5MVnNzVGZzRkdmNmhXQmYzZTdXaEcyUlJQSm1BVUZHYlNzYU1wcDFhY0xtZ3VkQ2RodVpHdEN4OWpoMUVBeTh0X093RXJuc0YxTldWX3lMTF9q?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Metrópoles",
+    "titulo": "Motta define relatores do ajuste fiscal na Câmara e quer votação na quarta",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTC1yQUZzMkEybFB4aXdVTzFGRG1iSHAyVHJCSk9IbXBteFhkWmZEYlMxNWNJWVFzSWUzR1Bob3dZSHF1NHd4emlhOXNpdk5wVEtVMmtvNFUyeHQzd19YRk1EUkhtb0pqb2tjN0RpSktCMms0T1otWlNBb2cxdzFJVnpPZ1RSVFpQZElHZmZaUXJ2c2owVUdNLTlZWmVWYmQ1X1pDanNzcFBRSlJD?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
