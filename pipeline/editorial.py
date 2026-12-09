@@ -17,7 +17,7 @@ from .util import iso, log, now_utc
 
 TG = "https://api.telegram.org/bot{token}/{method}"
 
-SISTEMA_COMENTARIO = """Você ajuda o editor do Crivo a transformar a opinião dele em um comentário publicável.
+SISTEMA_COMENTARIO = """Você ajuda o editor do Chance a transformar a opinião dele em um comentário publicável.
 Regras:
 - Preserve a ideia central e a voz do editor; não invente argumentos que ele não deu.
 - Torne o texto sóbrio, baseado nos fatos da matéria, sem viés político-partidário, sem ataques pessoais, sem adjetivos de valor.
@@ -53,7 +53,7 @@ def boas_vindas(state):
     if not _enabled() or state.get("editor_conectado"):
         return
     try:
-        _send("👋 Oi, Glauco! O Crivo Editor está conectado.\n\nQuando uma matéria merecer comentário, eu te mando aqui. "
+        _send("👋 Oi, Glauco! O editor do Chance está conectado.\n\nQuando uma matéria merecer comentário, eu te mando aqui. "
               "Responda à mensagem com a sua opinião, do seu jeito; devolvo uma versão sóbria para você aprovar com OK, ajustar ou DESCARTAR.")
         state["editor_conectado"] = True
         log("Telegram: chat do editor conectado (boas-vindas enviada)")
@@ -77,7 +77,7 @@ def informar_chat_id(state):
         if chat.get("type") == "private" and chat.get("id") not in avisados:
             _call("sendMessage", chat_id=chat["id"], text=(
                 f"Olá! Seu código de chat é:\n\n{chat['id']}\n\n"
-                "Guarde no GitHub como secret TELEGRAM_CHAT_ID para ativar os comentários do Crivo."))
+                "Guarde no GitHub como secret TELEGRAM_CHAT_ID para ativar os comentários do Chance."))
             avisados.append(chat["id"])
             log("código de chat enviado pelo Telegram")
     if not ups:

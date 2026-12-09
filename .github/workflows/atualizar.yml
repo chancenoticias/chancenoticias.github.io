@@ -1,4 +1,4 @@
-name: Atualizar Crivo
+name: Atualizar Chance
 
 on:
   # Agenda externa: cron-job.org chama a API (workflow_dispatch) nos horários de Brasília:
@@ -12,7 +12,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: crivo
+  group: chance
   cancel-in-progress: false
 
 jobs:
@@ -48,8 +48,8 @@ jobs:
 
       - name: Salvar dados no repositório
         run: |
-          git config user.name "crivo-bot"
-          git config user.email "crivo-bot@users.noreply.github.com"
+          git config user.name "chance-bot"
+          git config user.email "chance-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || (git commit -m "dados $(date -u +%Y-%m-%dT%H:%MZ)" && git pull --rebase -X theirs && git push)
 

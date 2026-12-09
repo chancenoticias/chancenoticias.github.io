@@ -1,4 +1,4 @@
-# Crivo — notícias que passaram pela checagem
+# Chance — Checagem Apurada de Notícias, Contexto e Economia
 
 Agregador automático de notícias de política, economia e finanças (Brasil e mundo), com checagem em até 3 níveis,
 textos próprios em português e inglês, matérias afins e comentário do editor aprovado pelo Telegram.
@@ -13,8 +13,8 @@ Roda de graça: GitHub Actions (a cada 30 min) + Gemini (cota gratuita) + GitHub
 2. **Ativar o site** — *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
 3. **Chave do Tavily** (busca para a checagem, 1.000 buscas/mês grátis) — em https://app.tavily.com,
    crie o secret `TAVILY_API_KEY`.
-4. **Primeira rodada** — aba *Actions → Atualizar Crivo → Run workflow*.
-   O site fica em `https://portalcrivo.github.io/`.
+4. **Primeira rodada** — aba *Actions → Atualizar Chance → Run workflow*.
+   O site fica em `https://chancenoticias.github.io/`.
 
 ### Opcional: comentário do editor pelo Telegram
 Recomendo um **bot novo** (no @BotFather, `/newbot`), porque dois sistemas lendo o mesmo bot disputam as mensagens.

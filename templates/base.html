@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="{{ root }}static/style.css?v={{ build_id }}">
 <link rel="alternate" type="application/rss+xml" title="{{ t.site }}" href="{{ root }}{{ 'feed.xml' if lang == 'pt' else 'en/feed.xml' }}">
 {% if adsense %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ adsense }}" crossorigin="anonymous"></script>{% endif %}
-<meta property="og:site_name" content="Crivo">
+<meta property="og:site_name" content="Chance">
 <meta name="twitter:card" content="summary">
 {% block head %}
 <meta property="og:title" content="{{ t.site }}">
@@ -23,8 +23,7 @@
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html"><span class="logo-mark">◎</span> {{ t.site }}</a>
-    <span class="tagline">{{ t.tagline }}</span>
+    <a class="logo" href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html"><span class="logo-word">CHANCE<span class="logo-dot">.</span></span><span class="logo-sig"><b>CH</b>ecagem <b>A</b>purada de <b>N</b>otícias, <b>C</b>ontexto e <b>E</b>conomia</span></a>
     <nav class="top-nav">
       <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}">{{ t.method }}</a>
       <a class="lang" href="{% block other_lang %}{{ root }}{% if escopo == 'brasil' %}{{ 'en/brazil.html' if lang == 'pt' else 'brasil.html' }}{% else %}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endif %}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>

@@ -20,7 +20,7 @@ def tema_valido(t):
     t = TEMA_ALIAS.get(t, t)
     return t if t in TEMAS else "economia"
 
-SISTEMA = """Você é o editor-chefe de um agregador de notícias com checagem, chamado Crivo.
+SISTEMA = """Você é o editor-chefe de um agregador de notícias com checagem, chamado Chance (Checagem Apurada de Notícias, Contexto e Economia), com foco em mercado.
 Princípios inegociáveis:
 - Não somos reportagem própria: resumimos, cruzamos e creditamos as fontes.
 - Isenção política total: sem adjetivos de valor, sem atribuir intenções, mesma régua para governo e oposição, para qualquer país ou partido.
@@ -178,9 +178,9 @@ def redigir(ai, cluster, decisao, checagem, fotos):
     if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
         formato = "checagem"
     fotos_ok = [{"id": f["id"], "descricao": f["descricao"]} for f in fotos if tema_valido(decisao.get("tema")) in f.get("temas", [])]
-    prompt = f"""Redija a matéria do Crivo em português e em inglês, com base SOMENTE no material abaixo.
+    prompt = f"""Redija a matéria do Chance em português e em inglês, com base SOMENTE no material abaixo.
 
-{"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado. LIMITE REGULATÓRIO (Resolução CVM 20 — o Crivo não é analista credenciado): é jornalismo, não análise de investimento. PROIBIDO: preço-alvo, preço justo, potencial de alta ou queda da ação, múltiplos usados para concluir se a ação está barata ou cara, valuation, e qualquer indicação de comprar, vender, manter ou 'vale a pena'. PERMITIDO: números do resultado, comparação com períodos anteriores, comparação com o consenso de mercado SÓ se o material citar a fonte do consenso, explicação do que causou os números, o que a empresa declarou e o contexto setorial e macro." if decisao.get("empresa") else ""}
+{"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado. LIMITE REGULATÓRIO (Resolução CVM 20 — o Chance não é analista credenciado): é jornalismo, não análise de investimento. PROIBIDO: preço-alvo, preço justo, potencial de alta ou queda da ação, múltiplos usados para concluir se a ação está barata ou cara, valuation, e qualquer indicação de comprar, vender, manter ou 'vale a pena'. PERMITIDO: números do resultado, comparação com períodos anteriores, comparação com o consenso de mercado SÓ se o material citar a fonte do consenso, explicação do que causou os números, o que a empresa declarou e o contexto setorial e macro." if decisao.get("empresa") else ""}
 Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
 
 Material das fontes:

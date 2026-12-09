@@ -11,7 +11,7 @@ import yaml
 
 from .util import ROOT, clean_html, iso, log, now_utc, tokens
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; CrivoBot/1.0; agregador de noticias com credito as fontes)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ChanceNoticiasBot/1.0; agregador de noticias com credito as fontes)"}
 
 
 def load_sources():

@@ -10,8 +10,12 @@ a:hover{color:var(--kicker)}
 .top{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 1px 0 var(--line)}
 .top::before{content:"";position:absolute;left:0;top:0;width:54px;height:54px;pointer-events:none;background:linear-gradient(135deg,transparent 0 24%,#1b4d2e 24% 38%,transparent 38% 44%,#e8792b 44% 58%,transparent 58%)}
 .top-in{display:flex;align-items:center;gap:14px;height:54px}
-.logo{font:800 24px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:-.5px;color:var(--brand-dark)}
-.logo-mark{color:var(--kicker)}
+.logo{display:flex;flex-direction:column;gap:3px;color:var(--brand-dark);text-decoration:none}
+.logo-word{font:900 28px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:2px}
+.logo-dot{color:var(--orange)}
+.logo-sig{font:400 10.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:.3px;color:var(--muted)}
+.logo-sig b{color:var(--brand-dark);font-weight:800}
+@media(max-width:520px){.logo-sig{display:none}.logo-word{font-size:25px}}
 .tagline{color:var(--muted);font-size:13px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .top-nav{display:flex;gap:12px;font-size:13px;margin-left:auto}
 .top-nav a{color:var(--muted)}
@@ -181,6 +185,7 @@ a.ticker-tag:hover{color:#fff;background:var(--orange)}
   .badge.single{color:#c9b98a}
   img{background:#222831}
   a.logo,.logo{color:#e6e8eb}
+  .logo-sig b{color:#8fd18a}
 }
 [id]{scroll-margin-top:120px}
 

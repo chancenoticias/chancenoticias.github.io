@@ -15,8 +15,8 @@ from .util import ROOT, iso, now_utc
 OUT = ROOT / "public"
 
 TXT = {
-    "pt": dict(site="Crivo", tagline="Notícias de política, economia e finanças que passaram pela checagem",
-               method="Como funciona", footer="Crivo é um agregador com checagem: resume e confere notícias de outros veículos, sempre com as fontes. Não é reportagem própria.",
+    "pt": dict(site="Chance", tagline="Checagem Apurada de Notícias, Contexto e Economia",
+               method="Como funciona", footer="Chance — Checagem Apurada de Notícias, Contexto e Economia. Agregador com checagem: resume e confere notícias de outros veículos, sempre com as fontes. Não é reportagem própria.",
                updated="Atualizado em", filters="Filtros", search="Buscar (ex.: petróleo, Copom, China)", all="Todos os temas",
                everywhere="Brasil e mundo", global_="Global", scope_label="Abrangência", companies="Empresas do Ibovespa", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
                commented="Com comentário", sources_n="fontes", editor_comment_short="comentário do editor",
@@ -26,7 +26,7 @@ TXT = {
                why="Por que importa", check_title="Checagem", check_explain="quanto maior o nível, mais fundo foi a verificação (fontes independentes, documento original e contexto histórico).",
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
                editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
-               used_in_check="usada na checagem", aggregator_note="Resumo próprio do Crivo a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
+               used_in_check="usada na checagem", aggregator_note="Resumo próprio do Chance a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
                related="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início",
                b_official="Fonte oficial", b_outlets="veículos", b_agency="Agência", b_single="Fonte única", b_partial="Em parte",
                tip_official="Confirmado em fonte oficial ou primária (órgão público, banco central, documento original).",
@@ -39,8 +39,8 @@ TXT = {
                known="O que sabemos", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
                corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
-    "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
-               method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
+    "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
+               method="How it works", footer="Chance — Checagem Apurada de Notícias, Contexto e Economia (checked news, context and economy). A fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
                everywhere="Brazil & world", global_="Global", scope_label="Scope", companies="Ibovespa companies", brazil="Brazil", world="World", all_news="All", factchecks="Fact-checks",
                commented="With comment", sources_n="sources", editor_comment_short="editor's comment",
@@ -50,7 +50,7 @@ TXT = {
                why="Why it matters", check_title="Verification", check_explain="the higher the level, the deeper the check (independent sources, original document and historical context).",
                not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
                editor_note="Editor's opinion, separate from the news above.", sources="Sources",
-               used_in_check="used in verification", aggregator_note="Crivo's own summary based on the sources above. Read the original reports for full coverage.",
+               used_in_check="used in verification", aggregator_note="Chance's own summary based on the sources above. Read the original reports for full coverage.",
                related="Related stories", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home",
                b_official="Official source", b_outlets="outlets", b_agency="Wire service", b_single="Single source", b_partial="Partly",
                tip_official="Confirmed by an official or primary source (public body, central bank, original document).",
@@ -110,7 +110,7 @@ def capa_svg(a) -> str:
 <text x="48" y="330" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="44" font-weight="700">{escape(nome_pt)}<tspan font-size="22" opacity=".7" font-weight="400"> · {escape(nome_en)}</tspan></text>
 <rect x="48" y="346" width="70" height="5" fill="{cor}"/>
 <text x="48" y="388" fill="#fff" opacity=".75" font-family="Helvetica,Arial,sans-serif" font-size="22">{escape(tags)}</text>
-<text x="752" y="414" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700">◎ Crivo</text>
+<text x="752" y="414" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="700">CHANCE<tspan fill="#e8792b">.</tspan></text>
 </svg>'''
 
 
@@ -132,7 +132,7 @@ def faixa_svg(a) -> str:
 <text x="40" y="150" fill="#fff" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="700">{escape(nome_pt)}<tspan font-size="18" opacity=".7" font-weight="400"> · {escape(nome_en)}</tspan></text>
 <rect x="40" y="162" width="56" height="4" fill="{cor}"/>
 <text x="40" y="196" fill="#fff" opacity=".75" font-family="Helvetica,Arial,sans-serif" font-size="17">{escape(tags)}</text>
-<text x="770" y="205" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">◎ Crivo</text>
+<text x="770" y="205" text-anchor="end" fill="#fff" opacity=".8" font-family="Helvetica,Arial,sans-serif" font-size="16" font-weight="700">CHANCE<tspan fill="#e8792b">.</tspan></text>
 </svg>'''
 
 

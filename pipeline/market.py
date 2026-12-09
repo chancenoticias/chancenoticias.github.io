@@ -127,7 +127,7 @@ def montar_fechamento(ai, artigos, state):
     noticias = google_news("Ibovespa fecha hoje", "pt", horas=24)[:8] + google_news("stocks close Wall Street today", "en", horas=24)[:6]
     do_dia = [a["pt"]["titulo"] for a in artigos if a["publicado_em"][:10] >= hoje and a["tema"] in ("mercados", "economia")][:15]
 
-    prompt = f"""Escreva o FECHAMENTO DOS MERCADOS de hoje ({hoje}) para o Crivo, em português e inglês.
+    prompt = f"""Escreva o FECHAMENTO DOS MERCADOS de hoje ({hoje}) para o Chance, em português e inglês.
 
 Números oficiais do dia (use EXATAMENTE estes valores, sem arredondar nem inventar outros):
 {numeros}
@@ -137,7 +137,7 @@ Maiores baixas: {[(a['ticker'], a['pct']) for a in baixas]}
 
 Manchetes do dia sobre o pregão (para explicar o que moveu o mercado; use só o que estiver aqui):
 {[{'fonte': n['fonte'], 'titulo': n['titulo']} for n in noticias]}
-Matérias do Crivo de hoje: {do_dia}
+Matérias do Chance de hoje: {do_dia}
 
 Regras: tom neutro; não faça recomendação de investimento; não cite número que não esteja acima;
 se as manchetes não explicarem o movimento, diga apenas que não houve um fator único identificado.

@@ -22,7 +22,7 @@ def preparar(novos, site_url):
     if not novos or not site_url:
         return
     novos = sorted(novos, key=lambda a: -(a.get("relevancia") or 0))
-    linhas = ["<b>Crivo</b> · novas matérias", ""]
+    linhas = ["<b>CHANCE.</b> · novas matérias", ""]
     for a in novos[:MAX_ITENS]:
         tema = a.get("tema", "economia")
         chapeu = (a.get("chapeu") or {}).get("pt") or NOMES.get(tema, "")

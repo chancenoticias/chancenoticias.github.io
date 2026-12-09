@@ -4,7 +4,7 @@
 {% block main %}
 <article class="story about">
 {% if lang == 'pt' %}
-  <h1>Como o Crivo funciona</h1>
+  <h1>Como o Chance funciona</h1>
   <p class="dek big">Somos um agregador com checagem: não fazemos reportagem própria. Reunimos o que os veículos publicam, conferimos e explicamos, sempre com as fontes.</p>
   <h3>1. Coleta</h3>
   <p>Ao longo do dia (a cada 30 minutos no horário comercial), lemos agências de notícias, órgãos oficiais e grandes veículos do Brasil e do exterior, com foco em política, economia e finanças.</p>
@@ -30,9 +30,9 @@
   <h3>6. Imagens</h3>
   <p>Não usamos fotos de pessoas nem de eventos específicos, para evitar imagem errada ou de outra situação. As capas são ilustrações por tema; fotos, quando aparecem, são genéricas e marcadas como ilustrativas.</p>
   <h3>7. Mercado e investimentos</h3>
-  <p>O Crivo faz jornalismo, não análise de investimento: não publica preço-alvo, preço justo, valuation nem recomendação de compra ou venda de ativos (Resolução CVM 20).</p>
+  <p>O Chance faz jornalismo, não análise de investimento: não publica preço-alvo, preço justo, valuation nem recomendação de compra ou venda de ativos (Resolução CVM 20).</p>
   <h3 id="expediente">Expediente</h3>
-  <p>O Crivo é um projeto independente. A coleta, a checagem e a redação são automatizadas com inteligência artificial, sob supervisão de um editor responsável, que decide a linha editorial, revisa casos sensíveis e assina os comentários identificados como “Comentário do editor”. Não há vínculo com partidos, governos, corretoras ou empresas citadas.</p>
+  <p>O Chance é um projeto independente. A coleta, a checagem e a redação são automatizadas com inteligência artificial, sob supervisão de um editor responsável, que decide a linha editorial, revisa casos sensíveis e assina os comentários identificados como “Comentário do editor”. Não há vínculo com partidos, governos, corretoras ou empresas citadas.</p>
   <p>Contato: <a href="mailto:{{ contato }}">{{ contato }}</a></p>
   <h3 id="correcoes">Política de correções</h3>
   <p>Erros de fato são corrigidos assim que identificados. A matéria corrigida ganha uma nota de correção com data e o que mudou, e a correção entra no registro abaixo. Não apagamos matérias para esconder erros. Encontrou um problema? Escreva para <a href="mailto:{{ contato }}">{{ contato }}</a> com o link da matéria.</p>
@@ -40,7 +40,7 @@
   {% if correcoes %}<ul>{% for c in correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — <a href="{{ root }}{{ c.a.url.pt }}">{{ c.a.pt.titulo }}</a>: {{ c.pt }}</li>{% endfor %}</ul>
   {% else %}<p class="small">Nenhuma correção registrada até agora.</p>{% endif %}
 {% else %}
-  <h1>How Crivo works</h1>
+  <h1>How Chance works</h1>
   <p class="dek big">We are a fact-checked news aggregator, not an original newsroom. We gather, verify and explain what other outlets publish — always crediting the sources.</p>
   <h3>1. Collection</h3><p>Throughout the day (every 30 minutes in business hours) we read news agencies, official bodies and major outlets in Brazil and abroad, focused on politics, economics and finance.</p>
   <h3>2. Triage</h3><p>Only stories with a direct or indirect economic impact make it. Duplicates are merged into one story listing every source.</p>
@@ -59,9 +59,9 @@
   <h3>4. Writing and impartiality</h3><p>Texts are original summaries and apply the same standard to every government, party or country.</p>
   <h3>5. Editor's comment</h3><p>Some stories include a clearly labeled editor's comment, kept separate from the news and reviewed for restraint and impartiality.</p>
   <h3>6. Images</h3><p>We do not use photos of people or specific events, to avoid wrong or misattributed images. Covers are topic illustrations; any photo is generic and labeled as illustrative.</p>
-  <h3>7. Markets and investing</h3><p>Crivo does journalism, not investment research: no price targets, fair values, valuations or buy/sell recommendations (CVM Resolution 20).</p>
+  <h3>7. Markets and investing</h3><p>Chance does journalism, not investment research: no price targets, fair values, valuations or buy/sell recommendations (CVM Resolution 20).</p>
   <h3 id="expediente">Masthead</h3>
-  <p>Crivo is an independent project. Collection, verification and writing are automated with AI under the supervision of a responsible editor, who sets the editorial line, reviews sensitive cases and signs the labeled “Editor's comment”. It has no ties to parties, governments, brokers or the companies it covers.</p>
+  <p>Chance is an independent project. Collection, verification and writing are automated with AI under the supervision of a responsible editor, who sets the editorial line, reviews sensitive cases and signs the labeled “Editor's comment”. It has no ties to parties, governments, brokers or the companies it covers.</p>
   <p>Contact: <a href="mailto:{{ contato }}">{{ contato }}</a></p>
   <h3 id="correcoes">Corrections policy</h3>
   <p>Factual errors are corrected as soon as they are found. The story gets a dated correction note and the correction is listed below. We do not delete stories to hide mistakes. Found a problem? Write to <a href="mailto:{{ contato }}">{{ contato }}</a> with the story link.</p>
