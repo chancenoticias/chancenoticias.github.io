@@ -39,7 +39,7 @@ TXT = {
                tip_partial="O núcleo se confirmou, mas há detalhes sem confirmação.",
                tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
                basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
-               known="O que sabemos", note_it="Para anotar", explain="Entenda", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
+               known="O que sabemos", note_it="Para anotar", explain="Entenda", context="Em detalhe", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
                corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
@@ -63,7 +63,7 @@ TXT = {
                tip_partial="The core is confirmed, but some details are not.",
                tip_data="Market figures from a data provider, not a journalistic check.",
                basis="Verification basis", official_src="Official source", independent="Independent outlets",
-               known="What we know", note_it="Key details", explain="Explainer", open_q="Still to be confirmed", earlier="Earlier on this story",
+               known="What we know", note_it="Key details", explain="Explainer", context="In detail", open_q="Still to be confirmed", earlier="Earlier on this story",
                corrections="Corrections", contact="Contact", m_links="Links checked", m_outlets="Outlets", m_origins="Independent origins",
                m_primary="Primary source", m_found="found", m_not_found="not found", m_reproduced="Reproducing a wire", how_we_check="How we verify", see_company="all about"),
 }
@@ -211,7 +211,7 @@ def limpar_redundancia(a):
             return tk and len(tk & corpo) / len(tk) < limite
         if a.get("formato") != "checagem":
             L["sabemos"] = []
-        for k in ("anote", "em_aberto", "entenda", "sabemos"):
+        for k in ("anote", "em_aberto", "entenda", "sabemos", "contexto"):
             if L.get(k):
                 L[k] = [x for x in L[k] if novo(x)]
         if L.get("por_que_importa") and not novo(L["por_que_importa"], 0.75):

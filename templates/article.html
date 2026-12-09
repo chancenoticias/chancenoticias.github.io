@@ -55,6 +55,13 @@
   <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
   {% endif %}
 
+  {% if L.contexto %}
+  <aside class="box contexto">
+    <h3>🔎 {{ t.context }}</h3>
+    <ul>{% for x in L.contexto %}<li>{{ x }}</li>{% endfor %}</ul>
+  </aside>
+  {% endif %}
+
   {% if L.entenda %}
   <aside class="box entenda">
     <h3>💡 {{ t.explain }}</h3>

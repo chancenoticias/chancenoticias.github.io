@@ -207,8 +207,11 @@ Seja COMPLETO com o que o material traz: inclua todos os números relevantes (ta
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
 
-REGRA DOS QUADROS (muito importante): cada quadro tem de SOMAR, nunca repetir o corpo. Se uma informação já está no corpo,
-ela NÃO entra em quadro nenhum. Quadro sem nada novo = lista vazia ou null (é melhor não ter quadro do que repetir).
+REGRA DOS QUADROS (muito importante): os quadros são COMPLEMENTO útil, nunca eco do corpo. Cada item tem de fazer pelo menos uma destas:
+(a) DETALHAR — o número ou fato do corpo visto mais de perto (composição, quem votou como, faixa anterior, tamanho em reais);
+(b) SOMAR — informação do material que não coube no corpo (comparação histórica, o que mudou desde a última vez, próximos passos);
+(c) ENSINAR — explicar um conceito para quem não é do mercado.
+Pergunte-se: "o leitor que acabou de ler o corpo aprende algo novo aqui?". Se não, o item sai. Quadro sem item bom = lista vazia ou null.
 
 Material das fontes:
 {json.dumps(itens, ensure_ascii=False)}
@@ -227,12 +230,13 @@ Devolva JSON:
   "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
   "por_que_importa_pt": "1 a 2 frases que o corpo NÃO diz: o que muda na prática e por qual mecanismo (juros, inflação, câmbio, contas públicas, crédito, setor); efeitos em termos gerais, sem prever preço de ativo nem citar ação específica",
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
+  "contexto_pt": ["0 a 3 itens que APROFUNDAM: comparação histórica, o que mudou em relação à última decisão/dado, trajetória recente, tamanho do efeito em números — SÓ com dados do material ou da checagem; lista vazia se o material não trouxer"],
   "entenda_pt": ["0 a 3 explicações curtas para o leitor leigo sobre conceitos da notícia que o corpo NÃO explica (ex.: o que significa a 'faixa' de juros do Fed; por que juros americanos mexem com o dólar no Brasil; o que é CSLL). Conhecimento geral e estável é permitido aqui, mas SEM números ou fatos novos sobre o caso. Lista vazia se o assunto for autoexplicativo"],
   "anote_pt": ["0 a 4 itens de SERVIÇO que NÃO estão no corpo que poupam o leitor de pesquisar: quando (data e hora SEMPRE em horário de Brasília, com o horário local entre parênteses, ex.: 'Decisão do Fed: 09/12, 16h (14h em Nova York)' — sempre a DATA, nunca 'hoje' ou 'amanhã', porque a matéria é lida depois), onde/quem anuncia, o número esperado e quem espera (ex.: 'Expectativa: manutenção entre 3,50% e 3,75%, segundo a CME'), valores e prazos-chave. SÓ com dados que estão no material ou na checagem; se o horário não estiver no material, NÃO invente — omita. Lista vazia se não houver nada útil"],
   "sabemos_pt": ["SÓ no formato checagem: 2 a 4 fatos confirmados; no formato padrão, lista vazia (o corpo já diz o que se sabe)"],
   "em_aberto_pt": ["0 a 3 pontos que AINDA dependem de confirmação ou de próximos passos concretos (votação, regulamentação, efeito final, números não divulgados); nunca especule sobre preços de ativos; lista vazia se não houver"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
-  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "anote_en": ["mesmo conteúdo; horário de Brasília com o local entre parênteses"], "entenda_en": ["..."], "em_aberto_en": ["..."],
+  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "anote_en": ["mesmo conteúdo; horário de Brasília com o local entre parênteses"], "entenda_en": ["..."], "contexto_en": ["..."], "em_aberto_en": ["..."],
   "chapeu_pt": "{'tipo do evento corporativo em 1 a 3 palavras (ex.: Fato relevante, Resultado, Aquisição, Dividendos, Joint venture)' if decisao.get('empresa') else '1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)'}",
   "chapeu_en": "...",
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
@@ -290,8 +294,8 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "origem_unica": bool(checagem.get("origem_unica")),
         "origem": checagem.get("origem"),
         "nivel_checagem": checagem.get("nivel", 1),
-        "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda")},
-        "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda")},
+        "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda", "contexto")},
+        "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda", "contexto")},
         "chapeu": ({"pt": f"{emp} · {texto.get('chapeu_pt') or 'Empresas'}", "en": f"{emp} · {texto.get('chapeu_en') or 'Companies'}"}
                    if (emp := empresa_valida(decisao.get("empresa"))) else {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")}),
         "empresa": empresa_valida(decisao.get("empresa")),
@@ -306,11 +310,11 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
 def atualizar(ai, art, itens_novos):
     """Reescreve uma matéria já publicada quando chegam fontes com fatos NOVOS (desdobramento, números, reação do mercado).
     Devolve True se mudou. Mantém id, url e data de publicação; marca atualizado_em."""
-    atual = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda")}
+    atual = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda", "contexto")}
     novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in itens_novos[:8]]
     prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
 (números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
-não remova fatos corretos, não invente nada. Quadros só com o que NÃO está no corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
+não remova fatos corretos, não invente nada. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
 Hoje (Brasília): {_hoje_brasilia()}. Fusos: {_fusos()}
 
 Matéria atual (PT):
@@ -323,15 +327,15 @@ Devolva JSON:
 {{"mudou": true ou false,
   "titulo_pt": "...", "linha_fina_pt": "...", "corpo_pt": ["parágrafos, incorporando o novo"], "por_que_importa_pt": "...",
   "em_aberto_pt": ["..."], "anote_pt": ["só serviço que NÃO está no corpo; data (nunca 'hoje') e horário de Brasília com o local entre parênteses"],
-  "entenda_pt": ["explicações para leigo que o corpo não traz"],
+  "entenda_pt": ["explicações para leigo que o corpo não traz"], "contexto_pt": ["detalhe, comparação ou histórico que aprofunda"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
-  "em_aberto_en": ["..."], "anote_en": ["..."], "entenda_en": ["..."]}}
+  "em_aberto_en": ["..."], "anote_en": ["..."], "entenda_en": ["..."], "contexto_en": ["..."]}}
 Se "mudou" for false, os demais campos podem ser omitidos."""
     r, _ = ai.ask(prompt, system=SISTEMA)
     if not isinstance(r, dict) or not r.get("mudou") or not r.get("corpo_pt"):
         return False
     for lang in ("pt", "en"):
-        for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda"):
+        for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda", "contexto"):
             v = r.get(f"{k}_{lang}")
             if v:
                 art[lang][k] = v
