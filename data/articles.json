@@ -11966,5 +11966,146 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "ans-aponta-queda-no-lucro-do-setor-de-sa-cc29f5",
+  "slug": "ans-aponta-queda-no-lucro-do-setor-de-saude-suplementar-cc29f5",
+  "publicado_em": "2026-12-09T01:17:52Z",
+  "atualizado_em": "2026-12-09T01:17:52Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "ANS aponta queda no lucro do setor de saúde suplementar",
+   "linha_fina": "Agência Nacional de Saúde Suplementar divulgou dados econômico-financeiros referentes aos primeiros nove meses do ano.",
+   "corpo": [
+    "A Agência Nacional de Saúde Suplementar (ANS) divulgou os dados econômico-financeiros referentes aos primeiros nove meses do ano. As informações apontam um recuo nos resultados financeiros das operadoras de planos de saúde no período.",
+    "O lucro líquido acumulado do setor apresentou queda em comparação com o mesmo intervalo do ano anterior, conforme os registros oficiais disponibilizados pela agência reguladora."
+   ],
+   "por_que_importa": "O desempenho financeiro das operadoras de planos de saúde impacta diretamente o mercado de saúde suplementar e a dinâmica de custos e reajustes que afetam consumidores e empresas.",
+   "o_que_nao_se_confirmou": [
+    "Os valores exatos e percentuais variam levemente entre as publicações monitoradas (queda de 12,7% com lucro líquido de R$ 15,6 bilhões, segundo a Folha; ou queda de 17,6% para R$ 7 bilhões no lucro operacional, conforme o Valor Econômico)."
+   ]
+  },
+  "en": {
+   "titulo": "ANS reports drop in health insurance sector profits",
+   "linha_fina": "National Supplementary Health Agency released economic and financial data for the first nine months of the year.",
+   "corpo": [
+    "The National Supplementary Health Agency (ANS) released economic and financial data covering the first nine months of the year. The figures indicate a decline in the financial results of health insurance operators during the period.",
+    "The sector's accumulated net income showed a decrease compared to the same timeframe of the previous year, according to official records published by the regulatory agency."
+   ],
+   "por_que_importa": "The financial performance of health insurance operators directly impacts the supplementary health market as well as the cost dynamics affecting consumers and businesses.",
+   "o_que_nao_se_confirmou": [
+    "Exact figures and percentages vary slightly among monitored publications (a 12.7% drop with net income of R$ 15.6 billion, according to Folha; or a 17.6% drop to R$ 7 billion in operating profit, according to Valor Econômico)."
+   ]
+  },
+  "chapeu": {
+   "pt": "Saúde Suplementar",
+   "en": "Health Insurance"
+  },
+  "empresa": null,
+  "tags": [
+   "ans",
+   "saude",
+   "economia",
+   "planos-de-saude"
+  ],
+  "entidades": [
+   "ANS"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "ANS: Lucro operacional das operadoras de planos de saúde cai 17,6%, para R$ 7 bilhões, em nove meses",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOakIwRFhmdWdwNEQ2OFUtdmVWMHA5MXk4WThKREJ4RzZaaDIwc3hqWTJEN0Zyelg2Z3dQSFNwdjNUQlVXcWpsaVR2dUVfUl9ZUXpoT1RBNktlazJuZUM1bVRvNzhPOUk1Q3ZnTlU2WXB3LW9yWjVTaFp6cFFaMktwbWUtRlp0RTNDejZIdW1RQ2pKOTBISDFhcXdYYXoxd0xFdy1oR19CcUEyX1RDQ2lrVWh3bExndl91MTd5YkJWOWdtRGU0YklQZ2x2RnJWdGtTTmtyRkhwamJDbkYwdHJ0TVFRMG1BXzdSdzBkMmM4TVXSAf8BQVVfeXFMTTBZWkVZYUNDMHVBeU9KaUlBNTdJUW9MY1BGVXoybG9NN1NyWjhibXU1aWpac3hHMmQ0SE9INEg2Tnp4M0dLa0VaZ0ZpZTJEcU1GUXhndW9KTm1nd1N0Wi0xNkZiWER4VkpzWWdGQU9HLWN1U1RHWk85eXUzNHJXTng5X0tLR1pIVFN1d0w2b29TOVNWeFlHVE85bElNbVcwY080SFltMU5MRmFzQ2VOVE5UbTNadEJTNWdVOTE3TG40UzJfT0VyeU13N0N0VVZQcjJiRFkxeko4RVROeVVJTWdkVjNTQmd4b2cxejRZMi1EQkdTV1ZNNjh5dFJkdktF?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Lucro dos planos de saúde cai 12,7% nos primeiros nove meses do ano, aponta ANS",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/lucro-dos-planos-de-saude-cai-127-nos-primeiros-nove-meses-do-ano-aponta-ans.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Governo Federal",
+    "titulo": "ANS divulga dados econômico-financeiros do 3° trimestre de 2026 — Agência Nacional de Saúde Suplementar",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm0yVm9XUmFLVjZscFEtMzlMMkJST3B6NE9XdDdsc3RtVWgtemlVYzNfZXl0UWdGZFoyWHNVemx4OUJnVlRDRHJPSi1Nd0VZejJjQmFqM29zNFI3WkxTUGJBak91T3YxUVMybWtCbEx0NWh6LWw3OXFXYmtMa1dSREV6WnJTX29OVGp4TzVyX1hnSlhZOUtZTW5TWHBWaFNXYm0wb0tiWmtTZHV4OWZvaUlMNHM4eng5TlE0Z3dRSVQyVnUyaGlxdg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "aneel-aprova-metodologia-para-prorrogaca-d35c9b",
+  "slug": "aneel-aprova-metodologia-para-prorrogacao-de-outorgas-hidreletricas-d35c9b",
+  "publicado_em": "2026-12-09T01:18:03Z",
+  "atualizado_em": "2026-12-09T01:18:03Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Aneel aprova metodologia para prorrogação de outorgas hidrelétricas",
+   "linha_fina": "Agência reguladora definiu novas diretrizes para estender concessões do setor elétrico.",
+   "corpo": [
+    "A Agência Nacional de Energia Elétrica (Aneel) aprovou uma nova metodologia que possibilita a prorrogação de outorgas para usinas hidrelétricas no país.",
+    "Pelas regras estabelecidas, a extensão do prazo de concessão fica vinculada à necessidade de quitação de investimentos ou à realização de projetos que ampliem a capacidade de geração de potência das instalações."
+   ],
+   "por_que_importa": "A decisão impacta o planejamento de longo prazo do setor elétrico e a previsibilidade de investimentos em infraestrutura energética.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos de prazos máximos para cada tipo de usina."
+   ]
+  },
+  "en": {
+   "titulo": "Aneel approves methodology for hydroelectric permit extensions",
+   "linha_fina": "Regulatory agency defines new guidelines to extend electricity sector concessions.",
+   "corpo": [
+    "Brazil's National Electric Energy Agency (Aneel) has approved a new methodology allowing the extension of operating permits for hydroelectric power plants.",
+    "Under the established rules, the extended concession period is linked to the time required to settle investments or to undertake projects that expand the generation capacity of the facilities."
+   ],
+   "por_que_importa": "The decision impacts the long-term planning of the electricity sector and the predictability of investments in energy infrastructure.",
+   "o_que_nao_se_confirmou": [
+    "Specific details regarding maximum deadlines for each type of plant."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "aneel",
+   "energia",
+   "hidreletricas",
+   "infraestrutura",
+   "economia"
+  ],
+  "entidades": [
+   "Aneel"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "www.gov.br",
+    "titulo": "ANEEL aprova metodologia para prorrogação de outorgas hidrelétricas",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUxjT3c5ZjRfcFFRTDBRRkhjOWd2UmNrbEppNG9kSXpLMUxOTWVtU3VYdjc5UmVkNWN6T09Yek1rWklncUxycm5xUnEwNXBNYWxRQlFyUmRmektGZ2lCcE8xdjN0Mlg1RUtPYTZzZXNMNWN6aDlXWTRzZEVWd3RIOWdDUVJGcXFVcjlHLXUxdkxKYTdzblh1a0R0enA2RFVGVS10bTJXV1NScDFPdGZPejdESUtkcl84WlVNSTV3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Aneel limita prazo extra de hidrelétricas ao tempo para quitar investimentos",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUG9EOUFBNzdWb0pNV2JvdzZCdW56MXB5Z2JSZzRyck5MQmIzT2llbzA1cHJ3WWJ3Y1VpV2UyZml1RUxOYUt2V2RJWFpHdy1tMFRxc3B0UHdkSXNjQ0ZscFVxUmxnbUhWYXpUakhVY09uSEpuUGNxVXZPU09nZ2J6OXo2bFo5OHJHSUJnVUcxV3ZTZlhvaVlGdHQtTlpOeDVPcWVpV0lwTmt0eXNVNHY3cXRMM05jbFVtdTI5NGQweG5OTU1DVFZKODBEVDF3d0RzU2ow?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
