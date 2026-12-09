@@ -1,4 +1,4 @@
-"""Canal público no Telegram (@crivonoticias): um resumo por ciclo com as matérias novas.
+"""Canal público no Telegram (@chancenoticias): um resumo por ciclo com as matérias novas.
 
 O ciclo só monta a mensagem (canal_msg.json). Quem envia é o workflow, DEPOIS que o site
 foi publicado, para o link nunca abrir uma página que ainda não existe.
@@ -34,7 +34,7 @@ def preparar(novos, site_url):
         linhas.append(f'+ {len(novos) - MAX_ITENS} no <a href="{site_url}">site</a>')
     hora = now_utc().astimezone(timezone(timedelta(hours=-3))).hour
     payload = {
-        "chat_id": os.environ.get("TELEGRAM_CANAL") or "@crivonoticias",
+        "chat_id": os.environ.get("TELEGRAM_CANAL") or "@chancenoticias",
         "text": "\n".join(linhas).strip()[:4000],
         "parse_mode": "HTML",
         "disable_web_page_preview": len(novos) > 1,   # com uma matéria só, mostra a prévia (selo do tema)
