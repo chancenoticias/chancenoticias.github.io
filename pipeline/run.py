@@ -21,7 +21,7 @@ from . import canal
 from .fontes import base_checagem
 from .related import duplicado
 from .newsroom import atualizar, montar_artigo, redigir, triage, verificar
-from .util import ROOT, iso, load_json, log, now_utc, parse_iso, save_json
+from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
 POOL_HOURS = 8
@@ -43,6 +43,19 @@ def carregar_fotos():
 # Se mudar no cron-job.org, mude aqui também (serve para repartir a cota do Gemini).
 HORAS_17 = [3] + list(range(6, 23))
 HORAS_47_UTEIS = list(range(9, 18))
+
+
+GRANDES = {"brasil", "estados unidos", "eua", "china", "japao", "alemanha", "franca", "reino unido", "italia", "espanha",
+           "zona do euro", "uniao europeia", "europa", "india", "russia", "ucrania", "israel", "ira", "arabia saudita", "canada",
+           "mexico", "argentina", "coreia do sul", "taiwan", "global", "mundo", ""}
+
+
+def fora_do_radar(d):
+    """Teto da régua aplicado no código: fato de país fora das grandes economias/conflitos só passa com efeito global."""
+    if d.get("regiao") != "mundo" or d.get("personalidade_relevante") or d.get("empresa"):
+        return False
+    pais = strip_accents((d.get("pais") or "").lower()).strip()
+    return pais not in GRANDES and not d.get("efeito_global")
 
 
 def ciclos_restantes_hoje(agora):
@@ -146,6 +159,8 @@ def ciclo():
                 retirar(g)
             elif not d.get("canal_impacto") and d.get("tema") != "geopolitica" and not d.get("personalidade_relevante"):
                 retirar(g)  # sem canal de impacto econômico claro: fora da linha editorial
+            elif fora_do_radar(d):
+                retirar(g)  # fato interno de país pequeno, sem efeito fora dele
             elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
         candidatos.sort(key=lambda x: -x[0])
