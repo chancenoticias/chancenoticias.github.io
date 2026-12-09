@@ -9063,6 +9063,12 @@
     "titulo": "Vendas do varejo sobem 0,1% em outubro, diz IBGE",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMXZuTnhvRDIxWDVBQjlWOFdVODR4M0p2NF9QcnJpV1RiWGJZYzgxM0dobWFOcVl0eXpBN3lzUFJoQ1N1dWJJSEl6dVowNGtSa0tjME9ud0VNakI1LUdqcW1BaXdmcE4wYVI2eEVYaDVOWjRZdWxtUUw0eVZwM0Roc2l0ZlJTZGZETFZtWnVGWDZIdm8?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Agência de Notícias do Acre",
+    "titulo": "Comércio acreano avança acima da média nacional e lidera crescimento no país",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHZPdFZvUzQ3cnpMaURnWkg4SEhtSU5ZUFd2bVVRdmFCWnBoY0tLM2JfVUxXanBjNUp1dDRhLTgtREJ0dDZ6QmpmRGNWOFNkREpjUmtjNEdxN3Z3SE5UWjE1bXN6bkZqbWdzY1E3d2FBcXl0RThxVGdEWFlhdkJLX1JleXhkeUdjT0VrVE1PbjYzellTdHg0dTJiUjJfME95aFBGdzVB?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -12103,6 +12109,93 @@
     "nome": "UOL Economia",
     "titulo": "Aneel limita prazo extra de hidrelétricas ao tempo para quitar investimentos",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUG9EOUFBNzdWb0pNV2JvdzZCdW56MXB5Z2JSZzRyck5MQmIzT2llbzA1cHJ3WWJ3Y1VpV2UyZml1RUxOYUt2V2RJWFpHdy1tMFRxc3B0UHdkSXNjQ0ZscFVxUmxnbUhWYXpUakhVY09uSEpuUGNxVXZPU09nZ2J6OXo2bFo5OHJHSUJnVUcxV3ZTZlhvaVlGdHQtTlpOeDVPcWVpV0lwTmt0eXNVNHY3cXRMM05jbFVtdTI5NGQweG5OTU1DVFZKODBEVDF3d0RzU2ow?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "mottu-atinge-status-de-unicornio-apos-ap-7ee025",
+  "slug": "mottu-atinge-status-de-unicornio-apos-aporte-liderado-pela-uber-7ee025",
+  "publicado_em": "2026-12-09T02:28:05Z",
+  "atualizado_em": "2026-12-09T02:28:05Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Mottu atinge status de unicórnio após aporte liderado pela Uber",
+   "linha_fina": "Empresa brasileira de locação de motos captou 125 milhões de dólares em nova rodada de financiamento.",
+   "corpo": [
+    "A Mottu passou a integrar o grupo de empresas avaliadas em mais de 1 bilhão de dólares, após concluir uma captação de recursos no valor de 125 milhões de dólares.",
+    "A operação financeira foi liderada pela Uber, que passa a integrar a base de investidores do negócio voltado ao aluguel de motocicletas.",
+    "Com o aporte, o valor de mercado da companhia brasileira alcançou a marca de 1,2 bilhão de dólares."
+   ],
+   "por_que_importa": "A entrada de grandes corporações internacionais em rodadas de investimento no país indica o apetite por ativos locais de tecnologia e serviços de mobilidade, impactando o fluxo de capital estrangeiro para o ecossistema de inovação.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "A Mottu captou 125 milhões de dólares em nova rodada de financiamento.",
+    "A rodada elevou o valuation da empresa para 1,2 bilhão de dólares.",
+    "A Uber participou como investidora na rodada."
+   ],
+   "em_aberto": []
+  },
+  "en": {
+   "titulo": "Mottu achieves unicorn status following Uber-led funding round",
+   "linha_fina": "Brazilian motorcycle rental company raised 125 million dollars in a new financing round.",
+   "corpo": [
+    "Mottu has joined the group of companies valued at over 1 billion dollars after securing a 125 million dollar fundraising round.",
+    "The financial transaction was led by Uber, which joins the investor base of the motorcycle rental business.",
+    "Following the investment, the Brazilian company's market valuation reached 1.2 billion dollars."
+   ],
+   "por_que_importa": "The entry of major international corporations into local investment rounds reflects ongoing foreign capital interest in domestic technology and mobility services.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "Mottu raised 125 million dollars in a new financing round.",
+    "The round elevated the company's valuation to 1.2 billion dollars.",
+    "Uber participated as an investor in the round."
+   ],
+   "em_aberto": []
+  },
+  "chapeu": {
+   "pt": "Startups",
+   "en": "Startups"
+  },
+  "empresa": null,
+  "tags": [
+   "mottu",
+   "uber",
+   "startups",
+   "investimentos",
+   "brasil"
+  ],
+  "entidades": [
+   "Mottu",
+   "Uber"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Brazil gains new unicorn as Uber-backed funding values Mottu at $1.2 billion",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMTNXLXdEY2pZVEtTNVgtV0JldzRyNjA5eGZNS2EtcTRON1BncEdpVzNFdzc1YVpVaFFQdnIzYUZrTlNUMDF2OGl6NTZ6Z0VkYk5RVDFxRlV2R01kMl9zdHpxOTAtcU9hUDhJQ1JtTFZQTDVGV1hQZFNHZGxBSUdXZHdqT293SkhySlRyREw3QjlubEZ3T1RlMWxqTG5kNVZBclhjSFB0TEk0UWZVRlI2eVc2cGNzN1F1Z2RVYkhR?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Yahoo Finance",
+    "titulo": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnR2X2dNZW9SYzlKTjVIM283WkhIWFA0SjBGLU9iaHE3OUgwdGxZWE4wZzJ2X2g3WURDS2J1TGt4VW5WRkxnS3JwRGdlN1NTUFZMUmJsQVVuWmp2ZXUwcXdXUlBVRkJDajN1UzRERy0xMWR6RlJTUkRudm1Ea21laEVma0h5R1dxNHlKcUJ1N1JvV0VFMjc0cUtxWG12Zw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "StreetInsider",
+    "titulo": "Founded with 50 motorcycles in a garage, Mottu becomes a unicorn with US$ 125 million round at US$ 1.2 billion valuation",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOa3c3NWVNNjUyVmJTVnZZRzVYd3lNZ0xOU0ljQmlwRGRRYW9fT0VPZU5XZ09FLVhnT0tvVjBmN3E4QzYwYmlWZkhlcUU0WXpBOTYxQ3VPSkpVTTVCQzFLUGpLSVpzUWN6UzIwTE54V01OaXNXd1JyQU4wMGlvdl9DbU94dHV2NlVXQUxidWhFMG5UWHNkdDZucjc3U2s5ZERLd2lkcVNYa2xiQ25seTV1UzZxSlBXY3FnVW90TnlTMERLRlZJRktSYzRmNnplSUU0MWJvSFpnUTA4XzZkR0NXQ2N2MDNvNVFXcnBjMDU3UkJsYkx0VG0xTjBtQ01BRmxWd041aGNRTnlxSjd5b0E?oc=5",
     "tipo": "checagem"
    }
   ],
