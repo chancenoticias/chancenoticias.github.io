@@ -13624,5 +13624,202 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "relator-propoe-aliquota-de-10-5-para-a-c-ac68a5",
+  "slug": "relator-propoe-aliquota-de-10-5-para-a-cbs-apos-acordo-com-a-fazenda-ac68a5",
+  "publicado_em": "2026-12-09T14:55:59Z",
+  "atualizado_em": "2026-12-09T14:55:59Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Relator propõe alíquota de 10,5% para a CBS após acordo com a Fazenda",
+   "linha_fina": "Senador Eduardo Braga informou que nova taxa federal sobre consumo ficará abaixo do patamar indicado pelo TCU.",
+   "corpo": [
+    "O senador Eduardo Braga (MDB-AM), relator da matéria no Senado Federal, informou que vai propor a fixação da alíquota de referência da Contribuição sobre Bens e Serviços (CBS) em 10,5% a partir de 2027.",
+    "A definição ocorre após um acordo com o Ministério da Fazenda. O patamar anunciado situa-se abaixo da taxa de 11,3% que havia sido apontada anteriormente pelo Tribunal de Contas da União (TCU).",
+    "A comissão competente da Casa legislativa tem previsão de analisar a proposta, que estabelece os parâmetros do novo imposto federal sobre o consumo."
+   ],
+   "por_que_importa": "A definição da alíquota de referência do novo imposto sobre o consumo afeta a carga tributária geral e o desenho da reforma tributária, com reflexos diretos sobre a estrutura de preços e a arrecadação do governo federal.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "O senador Eduardo Braga (MDB-AM) atua como relator da matéria no Senado.",
+    "Houve acordo entre o relator e o Ministério da Fazenda para definir a alíquota da CBS em 10,5%.",
+    "A alíquota proposta é inferior aos 11,3% apontados pelo Tribunal de Contas da União."
+   ],
+   "em_aberto": [
+    "A aprovação definitiva da alíquota pelo plenário ou comissão competente do Senado."
+   ]
+  },
+  "en": {
+   "titulo": "Senator Proposes 10.5% Rate for CBS Tax After Deal with Ministry",
+   "linha_fina": "Lawmaker Eduardo Braga announced the new federal consumption tax rate will sit below the level previously pointed out by the Federal Court of Accounts.",
+   "corpo": [
+    "Senator Eduardo Braga (MDB-AM), the bill's rapporteur in the Federal Senate, announced he will propose setting the reference rate for the Contribution on Goods and Services (CBS) at 10.5% starting in 2027.",
+    "The decision follows an agreement reached with the Ministry of Finance. The proposed rate is lower than the 11.3% figure previously indicated by the Federal Court of Accounts (TCU).",
+    "The relevant Senate committee is scheduled to vote on the proposal, which establishes the parameters for the new federal consumption tax."
+   ],
+   "por_que_importa": "Establishing the reference rate for the new consumption tax influences the overall tax burden and the framework of the tax reform, directly impacting price structures and federal government revenue.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "Senator Eduardo Braga (MDB-AM) is the rapporteur for the legislation in the Senate.",
+    "An agreement was reached between the rapporteur and the Ministry of Finance to set the CBS rate at 10.5%.",
+    "The proposed rate is lower than the 11.3% level indicated by the Federal Court of Accounts."
+   ],
+   "em_aberto": [
+    "The final approval of the rate by the Senate floor or the competent committee."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tributos",
+   "en": "Taxes"
+  },
+  "empresa": null,
+  "tags": [
+   "tributos",
+   "reforma-tributaria",
+   "congresso",
+   "economia"
+  ],
+  "entidades": [
+   "Eduardo Braga",
+   "Ministério da Fazenda",
+   "Tribunal de Contas da União",
+   "Senado Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Relator propõe reduzir para 10,5% alíquota do novo imposto sobre consumo do governo; comissão do Senado deve votar nesta quarta",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/09/relator-propoe-reduzir-para-105percent-aliquota-do-novo-imposto-sobre-consumo-do-governo-comissao-do-senado-deve-votar-nesta-quarta.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Relator propõe CBS de 10,5% em 2027, abaixo dos 11,3% propostos pelo TCU",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/relator-propoe-cbs-de-105-em-2027-abaixo-dos-113-propostos-pelo-tcu.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "CBS vai ser 10,5%, e não 11,3% como propôs TCU, diz relator após acordo com governo",
+    "url": "https://www.moneytimes.com.br/cbs-vai-ser-105-e-nao-113-como-propos-tcu-diz-relator-apos-acordo-com-governo-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Relator diz que alíquota da CBS será de 10,5% após acordo com a Fazenda",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNc01JWlY2ajdqREh0Q1AxbGZHaHZ3RmM4a0pXZ1lhWnNrbkV0bEg2RU9ZdnQyN0gtRjE5aGllQVJFYzRidWlGVVcxRWM2REJmQlJZbWEwc2pzRWdDaGwwazllNWxRd3NJMklYeEMyQWZicnFpU2NRcV83dG5uOXhIZFVqa3lEZEFDZ0FiSlhRYlRMdVZ5N21lV1VOU2ZsSHpIcHE4TjJLUUFtVFdZU1ZtcXFiMmZldHVjVkxvUFFETlFqN01oV24zWVJfNnI5QnPSAd4BQVVfeXFMTVhRMmdib0RPWG4xWTJfei1VaFVjUXFacHk5NUpaZUNYeElWaE9yMG9rb3IzWVN1TEVwdkh0Y2Y2SENfck9LMVJuZHdhZVZYWUNUc2llVW1HQ2dJX0Fuamp2cFpIRUpXZzV6cGF6VlRlVnFJRlQ4cWRMNXN3Q0pZZUZhMXpkajNvSHBDS0dSQjhKWXFQQlM1Y0FOY1hSTDdZRVF3ZkJ3Ym1seDN2MmJ2VUJqSDE0YWVDT1hmQW9ocnRSWmRhdWtkcFM4QWdueW9nQ2VuS280OVlTcDhiRkl3?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Fazenda e relator no Senado fecham acordo para fixar alíquota de referência da CBS em 10,5%",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa0R1ZXJTcEpzR2FMNWt0ODJLaXpQcnVndmlXdlFLd2RTSFRGbnFSMFFpSnBMeHZGV1ItRXNyczItYTBLQ1A0QVBpVEFNTHByVXZacExEdjBoMUxwUm8tRDQzUXZ2RkZSNG9La3p6VlFFZEtWSkdhbW15SG1VeFlKNXE5RTA1bWdsQ0HSAY8BQVVfeXFMTi1zdkQzTGZvOXMwVnRCYjhDNXA1NDB4c3pEZFVqUU03ZGRUOFl6TmNEUHc5aU5KOUdWUWN3UXhiTVZGek1pM0JUeGpPMml4RGlxOC1aNHdBdjRsMFZCRDZHZ1NTZDhTaFVvSHVBQlNvVl8tUjBYLTFDOXJ3QVByTUFSZDltOGhXWWtrU0hNcUU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "poupanca-tem-pior-novembro-da-historia-e-962cb7",
+  "slug": "poupanca-tem-pior-novembro-da-historia-em-saques-962cb7",
+  "publicado_em": "2026-12-09T14:56:24Z",
+  "atualizado_em": "2026-12-09T14:56:24Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Banco Central",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Poupança tem pior novembro da história em saques",
+   "linha_fina": "Dados do Banco Central apontam que as retiradas líquidas superaram os depósitos em R$ 14,74 bilhões no mês passado.",
+   "corpo": [
+    "A caderneta de poupança registrou o pior desempenho para o mês de novembro desde o início da série histórica do Banco Central, em 1995. O resultado líquido negativo alcançou R$ 14,74 bilhões.",
+    "Segundo o relatório divulgado nesta quarta-feira (9) pela autoridade monetária, os depósitos totalizaram R$ 344,43 bilhões, enquanto os saques somaram R$ 359,17 bilhões no período."
+   ],
+   "por_que_importa": "O fluxo negativo na caderneta reflete a movimentação de recursos das famílias, influenciando a liquidez disponível no sistema financeiro e o custo de captação para o crédito imobiliário vinculado à modalidade.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "A caderneta de poupança teve retirada líquida de R$ 14,74 bilhões em novembro.",
+    "O resultado representa o pior desempenho para o mês de novembro desde o início da série histórica, em 1995."
+   ],
+   "em_aberto": []
+  },
+  "en": {
+   "titulo": "Savings Accounts Record Highest November Outflows Since 1995",
+   "linha_fina": "Central Bank data shows net withdrawals reached R$ 14.74 billion last month.",
+   "corpo": [
+    "Brazil's traditional savings accounts posted their worst November performance on record since the historical series began in 1995, with net outflows totaling R$ 14.74 billion.",
+    "According to a report released on Wednesday (9) by the Central Bank, depositors deposited R$ 344.43 billion while total withdrawals reached R$ 359.17 billion during the month."
+   ],
+   "por_que_importa": "The outflow of funds from savings accounts reflects household liquidity shifts and affects the funding base available for mortgage credit.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "Savings accounts recorded a net withdrawal of R$ 14.74 billion in November.",
+    "The result marks the worst performance for the month of November since the historical series began in 1995."
+   ],
+   "em_aberto": []
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "poupanca",
+   "banco-central",
+   "economia",
+   "bancos"
+  ],
+  "entidades": [
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Poupança tem maior retirada em novembro desde 1995",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bora Investir B3",
+    "titulo": "Poupança tem maior retirada em novembro desde 1995",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkNfR2NkbTFCdHZaQnlMeEFhT1NsVzk5cjZXR2FxUy02ZHlHdUptcWE0S2xGUm00YXFQVkp5TF8zZWFzX0NaV3lnVWkwUnZKRHFHRFNXUldlNzgtM1JNMzJCcGhuOVZ3M21tY2NWa3ZSOGVUVXpWb3JPNVh4dTFrRkRxWWJ6bE9GSi1QRGVXdXpEODFQSWFoYXJ0V21HOGtLVWJjSGNHLVBGQmhwdE1Dc09xS0ZTa2c?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Poupança tem maior retirada em novembro desde 1995",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVhQUVRCRU4teWw2d01RdDhlNENPWDFjR21UN0dFN3Niakk2S2lHcm94cWFyMG4xVDVpYzNrdFpwTXlYVlRNOGRlem1fQ001dVVCdGZrbS1sNGZ3M3dpWmFWUXNhQkNaaFpTXzZ5T0FPcTIyTHRreDh3ZjNuYVBvVnNRRGNFZ3BGQ1F0TEhndW4wZnNiSG5pUS1JSTctTlJEXy1TX1hXRzIzS0JM?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Claudio Dantas",
+    "titulo": "BC: Poupança tem maior retirada em novembro desde 1995",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyX3Q0Qnc1c21xejctYlhvbWJaQ252RmRPQ3hQZDYxdkxIbnh6RXFJYk55eFJ1S3hQSkNXR2RjREVrTUF6ZGdFQmhOUW0wOWFqR0RhY0xKNEUxUWktZTBkbFNfN041T3BleHZLTWxPckllSHZVNE9iMEVn?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Fato Paulista",
+    "titulo": "Poupança registra o pior mês de novembro da história com saque líquido de r$ 14,74 bilhões",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYWZHblYzclY0T2dERW1yU2xjSjBmbWRHYkNNTTBydkxPVVExRFgtdTZIRkxTNEFFaXdjUms3Q0dFTXRHaEN2NjJtMVVIbUtHSWtlSFI3ci1HblBJcFR0Z052eDhyYTE2OHFVLVRYVTQzMk92RkpHUVAta3haNHFJTFZoVlZkdw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
