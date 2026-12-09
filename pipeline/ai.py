@@ -66,7 +66,7 @@ class Gemini:
             raise AIUnavailable("cota diária configurada esgotada")
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": temperature},
+            "generationConfig": {"temperature": temperature, "maxOutputTokens": 8192},
         }
         if system:
             body["systemInstruction"] = {"parts": [{"text": system}]}
@@ -103,7 +103,18 @@ class Gemini:
                 fontes.append({"titulo": web.get("title", ""), "url": web["uri"]})
         if not want_json:
             return text, fontes
-        return como_objeto(extract_json(text)), fontes
+        try:
+            return como_objeto(extract_json(text)), fontes
+        except AIUnavailable as e:
+            if getattr(self, "_retentando", False):
+                raise
+            # JSON quebrado (às vezes cortado no meio): tenta mais uma vez antes de desistir
+            log("JSON inválido da IA (fim:", cand.get("finishReason"), "); nova tentativa")
+            self._retentando = True
+            try:
+                return self._ask_gemini(prompt, system, search, want_json, max(0.0, temperature - 0.1))
+            finally:
+                self._retentando = False
 
 
 def como_objeto(v):
