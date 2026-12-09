@@ -3,6 +3,7 @@ import json
 
 from .search import google_news
 from .collect import load_empresas
+from .fontes import grupo, via_agencia
 from .util import iso, log, now_utc, slugify
 
 TEMAS = {
@@ -140,6 +141,8 @@ Achados dos níveis anteriores:
 
 Critérios:
 - "confirmado": o fato central aparece em pelo menos 2 fontes independentes e confiáveis, ou numa fonte oficial/primária.
+  Atenção: veículos que reproduzem o mesmo despacho de agência NÃO são independentes; e fonte oficial confirma que houve o anúncio/dado,
+  não que o efeito prometido (economia, arrecadação, resultado) já aconteceu — isso vai em pontos_nao_confirmados.
 - "parcialmente_confirmado": o núcleo se confirma, mas detalhes não.
 - "falso": há evidência clara em contrário.
 - "precisa_aprofundar": depende de documento original ou de contexto histórico que ainda não apareceu.
@@ -152,6 +155,8 @@ Devolva JSON:
   "fatos_confirmados": ["..."],
   "pontos_nao_confirmados": ["..."],
   "distorcoes_encontradas": ["..."],
+  "origem_unica": true se todo o material parece vir de UMA só apuração (mesmo despacho de agência ou um veículo citado pelos demais), senão false,
+  "origem": "quem apurou originalmente, se identificável, ou null",
   "evidencias": [{{"descricao": "...", "fonte": "...", "url": "copie EXATAMENTE uma url dos resultados acima, ou vazio"}}],
   "proxima_consulta": "consulta curta (3 a 8 palavras) para o próximo nível buscar o documento original ou o contexto, ou null"}}"""
         resp, _ = ai.ask(prompt, system=SISTEMA)
@@ -220,7 +225,11 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         if i["link"] in vistos:
             continue
         vistos.add(i["link"])
-        fontes.append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
+        f = {"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"}
+        via = via_agencia(f"{i['title']} {i.get('summary', '')}")
+        if via and grupo(i["publisher"]) != via:
+            f["via"] = via
+        fontes.append(f)
     permitidas = {b["url"]: b for b in fontes_busca if b.get("url")}
     for ev in checagem.get("evidencias", []) or []:
         url = (ev.get("url") or "").strip()
@@ -247,6 +256,8 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "tipo": decisao.get("tipo", "fato_simples"),
         "formato": texto.get("formato", "padrao"),
         "veredito": checagem.get("veredito"),
+        "origem_unica": bool(checagem.get("origem_unica")),
+        "origem": checagem.get("origem"),
         "nivel_checagem": checagem.get("nivel", 1),
         "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto")},
         "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto")},

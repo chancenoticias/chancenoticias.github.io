@@ -66,8 +66,15 @@
   <aside class="box check">
     <h3>{{ t.basis }}</h3>
     <p>{% include "badge.html" %}</p>
-    {% if a.base.oficiais %}<p><strong>{{ t.official_src }}:</strong> {{ a.base.oficiais|join(', ') }}</p>{% endif %}
-    {% if a.base.nomes %}<p><strong>{{ t.independent }} ({{ a.base.veiculos }}):</strong> {{ a.base.nomes|join(', ') }}</p>{% endif %}
+    <table class="basis"><tbody>
+      <tr><td>{{ t.m_links }}</td><td class="num">{{ a.base.links }}</td></tr>
+      <tr><td>{{ t.m_outlets }}</td><td class="num">{{ a.base.veiculos }}</td></tr>
+      <tr><td>{{ t.m_origins }}</td><td class="num">{{ a.base.origens }}</td></tr>
+      <tr><td>{{ t.m_primary }}</td><td class="num">{{ t.m_found if a.base.oficiais else t.m_not_found }}</td></tr>
+    </tbody></table>
+    {% if a.base.oficiais %}<p class="small"><strong>{{ t.official_src }}:</strong> {{ a.base.oficiais|join(', ') }}</p>{% endif %}
+    {% if a.base.nomes %}<p class="small"><strong>{{ t.m_outlets }}:</strong> {{ a.base.nomes|join(', ') }}</p>{% endif %}
+    {% if a.base.reproduzidas %}<p class="small"><strong>{{ t.m_reproduced }}:</strong> {{ a.base.reproduzidas|join(', ')|title }}</p>{% endif %}
     <p class="small">{{ t.check_level }} {{ a.nivel_checagem }}/3 · <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}#criterios">{{ t.how_we_check }} ›</a></p>
     {% if L.o_que_nao_se_confirmou %}
       <p><strong>{{ t.not_confirmed }}</strong></p>

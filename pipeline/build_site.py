@@ -37,7 +37,8 @@ TXT = {
                tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
                basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
                known="O que sabemos", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
-               corrections="Correções", contact="Contato", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
+               corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
+               m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
                method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
@@ -60,7 +61,8 @@ TXT = {
                tip_data="Market figures from a data provider, not a journalistic check.",
                basis="Verification basis", official_src="Official source", independent="Independent outlets",
                known="What we know", open_q="Still to be confirmed", earlier="Earlier on this story",
-               corrections="Corrections", contact="Contact", how_we_check="How we verify", see_company="all about"),
+               corrections="Corrections", contact="Contact", m_links="Links checked", m_outlets="Outlets", m_origins="Independent origins",
+               m_primary="Primary source", m_found="found", m_not_found="not found", m_reproduced="Reproducing a wire", how_we_check="How we verify", see_company="all about"),
 }
 
 VERDE, LARANJA = "#1b4d2e", "#e8792b"   # faixas fixas da marca

@@ -41,6 +41,25 @@ OFICIAIS_DOMINIOS = [
 ]
 
 
+VIA_PADROES = [
+    (re.compile(r"estad[aã]o conte[uú]do|ag[eê]ncia estado", re.I), "estadao"),
+    (re.compile(r"ag[eê]ncia brasil", re.I), "agencia brasil"),
+    (re.compile(r"(com informa[cç][oõ]es d[aeo]s?|segundo a|according to|\(|—|-)\s*(reuters)\b", re.I), "reuters"),
+    (re.compile(r"(com informa[cç][oõ]es d[aeo]s?|segundo a|\(|—|-)\s*(afp|france presse)\b", re.I), "afp"),
+    (re.compile(r"(com informa[cç][oõ]es d[aeo]s?|segundo a|\(|—|-)\s*(efe)\b", re.I), "efe"),
+    (re.compile(r"(com informa[cç][oõ]es d[aeo]s?|segundo a|according to|\(|—|-)\s*(associated press|ap)\b", re.I), "ap"),
+    (re.compile(r"(com informa[cç][oõ]es d[aeo]s?|segundo a|according to|\(|—|-)\s*(bloomberg)\b", re.I), "bloomberg"),
+]
+
+
+def via_agencia(texto):
+    """Agência de onde o texto foi reproduzido, se ele disser (ex.: 'com informações da Reuters')."""
+    for rx, ag in VIA_PADROES:
+        if rx.search(texto or ""):
+            return ag
+    return None
+
+
 def _norm(s):
     return re.sub(r"\s+", " ", strip_accents((s or "").lower())).strip()
 
@@ -86,14 +105,25 @@ def base_checagem(art):
         if not e_oficial(f) and g not in vistos:
             vistos.add(g)
             nomes.append(f.get("nome"))
+    # origens: veículos que só reproduzem uma agência contam como a própria agência
+    origens = []
+    for f in fontes:
+        if e_oficial(f):
+            continue
+        o = f.get("via") or grupo(f.get("nome"))
+        if o and o not in origens:
+            origens.append(o)
+    if art.get("origem_unica"):  # a checagem viu que todo o material vem de uma só apuração
+        origens = origens[:1]
     if art.get("veredito") == "dados":
         tipo = "dados"
     elif oficiais:
         tipo = "oficial"
-    elif len(grupos) >= 2:
+    elif len(origens) >= 2:
         tipo = "independentes"
     elif grupos and (grupos[0] in AGENCIAS or _norm(nomes[0]) in AGENCIAS):
         tipo = "agencia"
     else:
         tipo = "fonte_unica"
-    return {"tipo": tipo, "veiculos": len(grupos), "nomes": nomes, "oficiais": oficiais}
+    return {"tipo": tipo, "veiculos": len(grupos), "origens": len(origens), "links": len(fontes),
+            "nomes": nomes, "oficiais": oficiais, "reproduzidas": sorted({f["via"] for f in fontes if f.get("via")})}

@@ -7,7 +7,7 @@
 {%- elif a.veredito == 'nao_confirmado' -%}
   {%- set cls, ico, txt, tip = 'warn', '?', t.v_unconfirmed, t.tip_single -%}
 {%- else -%}
-  {%- if b.tipo == 'oficial' -%}{%- set base_txt, tip = t.b_official, t.tip_official -%}
+  {%- if b.tipo == 'oficial' -%}{%- set base_txt, tip = t.b_official, t.tip_official -%}{%- set oficial = true -%}
   {%- elif b.tipo == 'independentes' -%}{%- set base_txt, tip = b.veiculos ~ ' ' ~ t.b_outlets, t.tip_outlets.replace('{n}', b.veiculos|string) -%}
   {%- elif b.tipo == 'agencia' -%}{%- set base_txt, tip = t.b_agency, t.tip_agency -%}
   {%- else -%}{%- set base_txt, tip = t.b_single, t.tip_single -%}{%- endif -%}
@@ -16,7 +16,7 @@
   {%- elif b.tipo in ('agencia', 'fonte_unica') -%}
     {%- set cls, ico, txt = 'single', '○', base_txt -%}
   {%- else -%}
-    {%- set cls, ico, txt = 'ok', '✓', base_txt -%}
+    {%- set cls, ico, txt = ('ok official' if b.tipo == 'oficial' else 'ok'), '✓', base_txt -%}
   {%- endif -%}
 {%- endif -%}
 <span class="badge {{ cls }}" title="{{ tip }}">{{ ico }} {{ txt }}</span>
