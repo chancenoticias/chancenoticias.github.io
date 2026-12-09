@@ -253,10 +253,14 @@ def build(artigos, max_home=80):
             "k": " ".join(a.get("tags", []) + a.get("entidades", []) + [a.get("empresa") or ""]).replace("-", " ")}
            for a in artigos]
     (OUT / "busca.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    limite = now_utc() - timedelta(days=7)
-    cont = Counter(e for a in artigos if parse_iso(a["publicado_em"]) >= limite for e in a.get("entidades", [])[:4])
     veiculos = {"reuters", "bloomberg", "ap", "afp", "associated press", "cnn", "bbc", "g1", "folha", "valor", "infomoney", "estadão", "agência brasil"}
-    sugestoes = [e for e, n in cont.most_common(20) if n >= 2 and e.lower() not in veiculos][:10]
+    # assuntos em alta: últimos 3 dias; se der menos de 6, amplia para 5 dias
+    for dias in (3, 5):
+        limite = now_utc() - timedelta(days=dias)
+        cont = Counter(e for a in artigos if parse_iso(a["publicado_em"]) >= limite for e in a.get("entidades", [])[:4])
+        sugestoes = [e for e, n in cont.most_common(20) if n >= 2 and e.lower() not in veiculos][:10]
+        if len(sugestoes) >= 6:
+            break
     render("busca.html", "busca.html", "pt", "", sugestoes=sugestoes)
     render("busca.html", "en/search.html", "en", "../", sugestoes=sugestoes)
 
