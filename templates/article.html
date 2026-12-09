@@ -55,6 +55,13 @@
   <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
   {% endif %}
 
+  {% if L.anote %}
+  <aside class="box anote">
+    <h3>📌 {{ t.note_it }}</h3>
+    <ul>{% for x in L.anote %}<li>{{ x }}</li>{% endfor %}</ul>
+  </aside>
+  {% endif %}
+
   {% if L.sabemos or L.em_aberto %}
   <aside class="box known">
     {% if L.sabemos %}<h3>✓ {{ t.known }}</h3><ul>{% for x in L.sabemos %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}

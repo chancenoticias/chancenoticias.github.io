@@ -213,3 +213,6 @@ table.basis td.num{text-align:right;font-weight:600}
 @media (prefers-color-scheme:dark){
   #q,#bq{background:#1b2027;color:#e6e8eb;-webkit-text-fill-color:#e6e8eb;caret-color:#e6e8eb;border-color:#3a414b}
 }
+.box.anote{border-left:4px solid var(--orange)}
+.box.anote ul{margin:4px 0 0;padding-left:20px}
+.box.anote li{margin:3px 0}

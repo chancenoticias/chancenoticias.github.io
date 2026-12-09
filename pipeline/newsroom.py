@@ -172,6 +172,24 @@ Devolva JSON:
 
 
 # ---------------------------------------------------------------- redação
+def _hoje_brasilia():
+    from datetime import timezone, timedelta as _td
+    return now_utc().astimezone(timezone(_td(hours=-3))).strftime("%d/%m/%Y, %H:%M")
+
+
+def _fusos():
+    """Diferença de horário de várias praças para Brasília, calculada agora (considera horário de verão de lá)."""
+    from zoneinfo import ZoneInfo
+    agora = now_utc()
+    br = agora.astimezone(ZoneInfo("America/Sao_Paulo")).utcoffset()
+    out = []
+    for nome, tz in [("Nova York/Washington", "America/New_York"), ("Londres", "Europe/London"), ("Frankfurt/Bruxelas", "Europe/Berlin"),
+                     ("Pequim", "Asia/Shanghai"), ("Tóquio", "Asia/Tokyo")]:
+        h = (agora.astimezone(ZoneInfo(tz)).utcoffset() - br).total_seconds() / 3600
+        out.append(f"{nome}: {'+' if h >= 0 else ''}{h:g}h")
+    return "; ".join(out) + " (ex.: 14h em Nova York = " + f"{14 - ((agora.astimezone(ZoneInfo('America/New_York')).utcoffset() - br).total_seconds() / 3600):g}h em Brasília)"
+
+
 def redigir(ai, cluster, decisao, checagem, fotos):
     itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:400]} for i in cluster["itens"][:6]]
     formato = "padrao"
@@ -189,6 +207,8 @@ Material das fontes:
 Resultado da checagem:
 {json.dumps(checagem, ensure_ascii=False)}
 
+Hoje (Brasília): {_hoje_brasilia()}. Diferenças de horário em relação a Brasília neste momento (use para converter): {_fusos()}
+
 Fotos ilustrativas genéricas disponíveis (escolha uma SOMENTE se combinar claramente com o assunto; se houver qualquer dúvida, use null):
 {json.dumps(fotos_ok, ensure_ascii=False)}
 
@@ -198,10 +218,11 @@ Devolva JSON:
   "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
   "por_que_importa_pt": "1 a 2 frases: o que muda na prática e por qual mecanismo (juros, inflação, câmbio, contas públicas, crédito, setor); efeitos em termos gerais, sem prever preço de ativo nem citar ação específica",
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
+  "anote_pt": ["0 a 4 itens de SERVIÇO que poupam o leitor de pesquisar: quando (data e hora SEMPRE em horário de Brasília, com o horário local entre parênteses, ex.: 'Decisão do Fed: hoje, 16h (14h em Nova York)'), onde/quem anuncia, o número esperado e quem espera (ex.: 'Expectativa: manutenção entre 3,50% e 3,75%, segundo a CME'), valores e prazos-chave. SÓ com dados que estão no material ou na checagem; se o horário não estiver no material, NÃO invente — omita. Lista vazia se não houver nada útil"],
   "sabemos_pt": ["2 a 4 fatos confirmados pela checagem, curtos e objetivos (use fatos_confirmados da checagem)"],
   "em_aberto_pt": ["0 a 3 pontos que AINDA dependem de confirmação ou de próximos passos concretos (votação, regulamentação, efeito final, números não divulgados); nunca especule sobre preços de ativos; lista vazia se não houver"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
-  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "em_aberto_en": ["..."],
+  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "anote_en": ["mesmo conteúdo; horário de Brasília com o local entre parênteses"], "em_aberto_en": ["..."],
   "chapeu_pt": "{'tipo do evento corporativo em 1 a 3 palavras (ex.: Fato relevante, Resultado, Aquisição, Dividendos, Joint venture)' if decisao.get('empresa') else '1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)'}",
   "chapeu_en": "...",
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
@@ -259,8 +280,8 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "origem_unica": bool(checagem.get("origem_unica")),
         "origem": checagem.get("origem"),
         "nivel_checagem": checagem.get("nivel", 1),
-        "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto")},
-        "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto")},
+        "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote")},
+        "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote")},
         "chapeu": ({"pt": f"{emp} · {texto.get('chapeu_pt') or 'Empresas'}", "en": f"{emp} · {texto.get('chapeu_en') or 'Companies'}"}
                    if (emp := empresa_valida(decisao.get("empresa"))) else {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")}),
         "empresa": empresa_valida(decisao.get("empresa")),
