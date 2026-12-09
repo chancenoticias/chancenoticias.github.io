@@ -45,6 +45,7 @@
   info.textContent = T.hint;
   fetch(ROOT + 'busca.json?v={{ build_id }}').then(function (r) { return r.json(); }).then(function (j) {
     dados = j.map(function (a) { a._txt = norm([a.t.pt, a.t.en, a.l.pt, a.l.en, a.c.pt, a.c.en, a.k].join(' ')); return a; });
+    dados.sort(function (x, y) { return x.d < y.d ? 1 : x.d > y.d ? -1 : 0; });  // mais recente primeiro
     buscar();
   }).catch(function () { info.textContent = 'Erro ao carregar a busca.'; });
 })();
