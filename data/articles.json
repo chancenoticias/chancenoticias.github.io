@@ -12200,5 +12200,188 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "eua-autorizam-ativos-privados-e-criptomo-0c0942",
+  "slug": "eua-autorizam-ativos-privados-e-criptomoedas-em-planos-de-aposentadori-0c0942",
+  "publicado_em": "2026-12-09T02:35:42Z",
+  "atualizado_em": "2026-12-09T02:35:42Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Departamento do Trabalho dos EUA",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA autorizam ativos privados e criptomoedas em planos de aposentadoria",
+   "linha_fina": "Medida do Departamento do Trabalho busca flexibilizar opções de investimento e reduzir riscos para empregadores.",
+   "corpo": [
+    "O Departamento do Trabalho dos Estados Unidos emitiu uma regra final que viabiliza a inclusão de ativos alternativos em planos de aposentadoria do tipo 401(k).",
+    "A diretriz regulatória contempla a inserção de opções como participações privadas e criptoativos na composição desses fundos de previdência.",
+    "Segundo o órgão regulador, a mudança tem o propósito de diminuir a exposição a processos judiciais para os empregadores que disponibilizarem tais alternativas de aplicação aos trabalhadores."
+   ],
+   "por_que_importa": "A decisão amplia o leque de investimentos disponíveis para a previdência privada nos Estados Unidos, permitindo o direcionamento de recursos para mercados antes restritos a investidores institucionais.",
+   "o_que_nao_se_confirmou": [
+    "O impacto financeiro de longo prazo para os poupadores de aposentadoria."
+   ],
+   "sabemos": [
+    "O Departamento do Trabalho dos Estados Unidos emitiu uma regra final sobre planos de aposentadoria 401(k).",
+    "A diretriz aborda a inclusão de ativos alternativos, como participações privadas (private equity) e criptoativos.",
+    "A medida busca reduzir riscos de litígio para empregadores ao oferecer essas opções de investimento."
+   ],
+   "em_aberto": []
+  },
+  "en": {
+   "titulo": "US allows private assets and crypto in 401(k) retirement plans",
+   "linha_fina": "Labor Department rule aims to ease litigation risks for employers offering alternative investment choices.",
+   "corpo": [
+    "The United States Department of Labor has finalized a regulation enabling the inclusion of alternative assets within 401(k) retirement plans.",
+    "The directive addresses the addition of options such as private equity and crypto assets to these pension portfolios.",
+    "According to the regulatory body, the measure aims to lower litigation risks for employers that provide these investment alternatives to workers."
+   ],
+   "por_que_importa": "The decision broadens the range of investments available within US retirement savings, opening channels for capital allocation into markets previously limited to institutional investors.",
+   "o_que_nao_se_confirmou": [
+    "The long-term financial impact on retirement savers."
+   ],
+   "sabemos": [
+    "The US Department of Labor issued a final rule regarding 401(k) retirement plans.",
+    "The guideline addresses the inclusion of alternative assets, such as private equity and crypto assets.",
+    "The measure seeks to reduce litigation risks for employers offering these investment options."
+   ],
+   "em_aberto": []
+  },
+  "chapeu": {
+   "pt": "Previdência",
+   "en": "Pensions"
+  },
+  "empresa": null,
+  "tags": [
+   "aposentadoria",
+   "criptomoedas",
+   "regulacao",
+   "eua",
+   "mercados"
+  ],
+  "entidades": [
+   "Departamento do Trabalho dos Estados Unidos",
+   "Reuters",
+   "InvestmentNews"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "US allows private assets to be included in 401(k) retirement plans",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblpEM3JEMmc0UGxFaElZN1RuWlE5RFA1dnJjZXN1a3pxNm5kU1BJRFpOOHdjLXppYUMzXzlnbjBFazVfNVp3N3dDWHYzeklRMHFvSFJZWm5ObHN0aGI5cHYtNTBQbXJiNC1INVFOT0QxMlFrRlRLRlVzNGFrQjVjTERWSlljd01hRUtBSFZJM2Y3OUp0eElPQzhPT2hFeV9NTWF4QlliSHhVUEJiWFJiMw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InvestmentNews",
+    "titulo": "DOL finalizes 401(k) rule easing path to private market investments",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVkV1OWFiVEhXc19hM3hUSHNqOW1hbzdVV0RKdW94QUk3UEo3bU1ibEJKbUhJeVYzdVU5Y2RMLXk5X2pLWXQyS016d1RkUWZ4ZVQ4Q2MydUcyeTcyaDBFWFZ3dXZPLWswc05fb3BCSFpyY2Q0YTROc3JtdXg4ZUpmWHVadm82R1ZOMnl2N3lwbFJRZHRqaUFWbVEzeDEwamJldjZsOFpENlJQZ3B5UXM5RHoySkl2ZkpLS1lDTE1PVk4?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "reguladores-dos-eua-mantem-citigroup-sob-8a9bf8",
+  "slug": "reguladores-dos-eua-mantem-citigroup-sob-ordens-de-consentimento-8a9bf8",
+  "publicado_em": "2026-12-09T02:35:53Z",
+  "atualizado_em": "2026-12-09T02:35:53Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Financial Times",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Reguladores dos EUA mantêm Citigroup sob ordens de consentimento",
+   "linha_fina": "Medida ocorre após avaliação indicar que o avanço do banco em relatórios regulatórios ficou abaixo do esperado.",
+   "corpo": [
+    "Autoridades regulatórias dos Estados Unidos decidiram manter o Citigroup sob ordens de consentimento vigentes, conforme noticiado pelo setor financeiro.",
+    "A decisão reflete a avaliação de que a instituição financeira apresentou um progresso inferior ao almejado na melhoria de seus processos de dados regulatórios.",
+    "Após a divulgação da informação, os papéis da instituição financeira registraram perdas no mercado acionário."
+   ],
+   "por_que_importa": "A manutenção de sanções regulatórias sobre grandes bancos afeta a percepção de risco do setor e pode influenciar a disponibilidade de crédito e os custos operacionais dessas instituições na economia.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos do relatório do Financial Times que embasou inicialmente a notícia.",
+    "O impacto de longo prazo na reestruturação e nos planos estratégicos do banco."
+   ],
+   "sabemos": [
+    "Reguladores norte-americanos mantêm o Citigroup sob ordens de consentimento.",
+    "A decisão ocorre após avaliação de que o progresso do banco em dados regulatórios ficou aquém do esperado.",
+    "Ações do Citigroup registraram queda após a divulgação da informação."
+   ],
+   "em_aberto": [
+    "Desdobramentos práticos sobre os prazos e exigências adicionais dos órgãos reguladores para a instituição."
+   ]
+  },
+  "en": {
+   "titulo": "US regulators keep Citigroup under consent orders",
+   "linha_fina": "Decision follows an evaluation showing the bank's progress on regulatory data fell short of expectations.",
+   "corpo": [
+    "United States regulatory authorities decided to keep Citigroup under existing consent orders, according to financial sector reports.",
+    "The decision reflects the assessment that the financial institution has made less progress than desired in improving its regulatory data processes.",
+    "Following the disclosure, the institution's shares recorded losses in the stock market."
+   ],
+   "por_que_importa": "The continuation of regulatory sanctions on major banks affects the sector's risk perception and can influence the availability of credit and operational costs for these institutions.",
+   "o_que_nao_se_confirmou": [
+    "Specific details from the Financial Times report that initially supported the news.",
+    "The long-term impact on the bank's restructuring and strategic plans."
+   ],
+   "sabemos": [
+    "US regulators are keeping Citigroup under consent orders.",
+    "The decision comes after an evaluation that the bank's progress on regulatory data fell short of expectations.",
+    "Citigroup shares dropped following the disclosure."
+   ],
+   "em_aberto": [
+    "Practical developments regarding deadlines and additional regulatory requirements for the institution."
+   ]
+  },
+  "chapeu": {
+   "pt": "Bancos",
+   "en": "Banking"
+  },
+  "empresa": null,
+  "tags": [
+   "citigroup",
+   "reguladores",
+   "eua",
+   "bancos",
+   "mercado"
+  ],
+  "entidades": [
+   "Citigroup",
+   "Financial Times"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "US regulators keep Citigroup under consent orders, FT reports",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnV6aFh6blFUemRXRkpFWFFVeUlweDJSeF9uMjMydVpDT3JmZkNzSlQtSUFHTmNlVklWa2RRUk9KOWluWEdOdVZrUkdfM1o1U0xCaFlaZk9HTlRHM0k0MF9la21HbUZHLTNWcXQ2cEY0VkFzd09iVlVFSlFRVHBzV2YtMDNTWkxuVkNFUDE1Ui1wYzU5SWxVT3E3aDg1Wk9TMmxLanNDTXhjdU51NzVBZkVjcw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "PYMNTS.com",
+    "titulo": "US Regulators Keep Citi Under Consent Orders Due to Data Reporting Issues",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcGlYbjBLYVNOMnVDQlpBOGhGTTVhNDJCRXZWNWVfQTZBY3luWUM3dUJOR29uUWdMNDZ5LVFjTU1LSnpfNVdkWWVkTlVLRFAxYWFqaFlodzcwWXViLUxPbWlLRHQteHp2VzFLblFxSnBSbWwwaE01VHVzeHNwaVZQQkJvNU02dXgwSS13Y2hyWnc1SzVOcmFfbXotaXg4emxlQWJkNEp1MUFfSE1PcUVhQ0RWcTVPX3NobTR2cnc2SnRlUQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "marketscreener.com",
+    "titulo": "Citigroup to Remain Under US Consent Orders as Regulators Seek More Progress",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTdYVlczcF9Mdlo5NV9aelpXazgxdzgwT015RURsNi02S1JPOXo3QVFGMnhKNEZjdHhONVRaVXBZV3lIQVo4eGN0eDI2cVFsbnlpLU1CZ0ZTNFpWZjZGRUtWWG5EQ3FNUnBEUmxudG16RVQ3a2pubWZDa3B4aEVoYmlkOU45NTZLbGh5MjRGOGdNMHo2clA1dDBuclVVN05ROTRjQzFENzM4eVZwd3BLSnFEdDc5a2VXVEFwTGNsMnRIRzNSUUJzMQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
