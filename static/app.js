@@ -59,6 +59,12 @@
       .map(function (k) { return k + '=' + encodeURIComponent(state[k]); }).join('&');
     history.replaceState(null, '', h ? '#' + h : location.pathname);
   }
+  // busca por início de palavra, sem acento ("fed" acha "Fed", mas não "federal"... só se a palavra começar assim)
+  function semAcento(x) { return (x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function casa(texto, q) {
+    var t = ' ' + semAcento(texto).replace(/[^a-z0-9]+/g, ' ') + ' ';
+    return semAcento(q).split(/[^a-z0-9]+/).filter(Boolean).every(function (p) { return t.indexOf(' ' + p + (p.length <= 3 ? ' ' : '')) !== -1; });
+  }
   function apply() {
     var filtrando = !!(state.tema || state.formato || state.q || state.regiao);
     portal.hidden = filtrando; lista.hidden = !filtrando;
@@ -67,7 +73,7 @@
       var ok = (!state.tema || c.dataset.tema === state.tema) &&
                (!state.regiao || c.dataset.regiao === state.regiao) &&
                (!state.formato || c.dataset.formato.split(' ').indexOf(state.formato) !== -1) &&
-               (!state.q || c.dataset.texto.indexOf(state.q.toLowerCase()) !== -1);
+               (!state.q || casa(c.dataset.texto, state.q));
       c.hidden = !ok; if (ok) shown++;
     });
     document.getElementById('nada').hidden = !filtrando || shown > 0;

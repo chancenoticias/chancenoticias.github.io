@@ -29,8 +29,8 @@
     sug.hidden = !!q;
     if (!q) { lista.innerHTML = ''; info.textContent = T.hint; return; }
     if (!dados) { info.textContent = '…'; return; }
-    var termos = norm(q).split(/\s+/).filter(Boolean);
-    var achados = dados.filter(function (a) { return termos.every(function (t) { return a._txt.indexOf(t) !== -1; }); });
+    var termos = norm(q).split(/[^a-z0-9]+/).filter(Boolean);
+    var achados = dados.filter(function (a) { return termos.every(function (t) { return a._txt.indexOf(' ' + t + (t.length <= 3 ? ' ' : '')) !== -1; }); });
     info.textContent = !achados.length ? T.none.replace('{q}', q) : (achados.length === 1 ? T.res1 : T.res).replace('{n}', achados.length).replace('{q}', q);
     lista.innerHTML = achados.slice(0, 200).map(function (a) {
       return '<li><span class="kicker">' + esc(a.c[L] || '') + '</span>' +
@@ -44,7 +44,7 @@
   inp.value = q0;
   info.textContent = T.hint;
   fetch(ROOT + 'busca.json?v={{ build_id }}').then(function (r) { return r.json(); }).then(function (j) {
-    dados = j.map(function (a) { a._txt = norm([a.t.pt, a.t.en, a.l.pt, a.l.en, a.c.pt, a.c.en, a.k].join(' ')); return a; });
+    dados = j.map(function (a) { a._txt = ' ' + norm([a.t.pt, a.t.en, a.l.pt, a.l.en, a.c.pt, a.c.en, a.k].join(' ')).replace(/[^a-z0-9]+/g, ' ') + ' '; return a; });
     dados.sort(function (x, y) { return x.d < y.d ? 1 : x.d > y.d ? -1 : 0; });  // mais recente primeiro
     buscar();
   }).catch(function () { info.textContent = 'Erro ao carregar a busca.'; });

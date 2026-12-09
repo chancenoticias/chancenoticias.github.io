@@ -206,3 +206,10 @@ table.basis td.num{text-align:right;font-weight:600}
 #bsug a.chip{text-decoration:none}
 .top-nav a{white-space:nowrap}
 #bsug{flex-wrap:wrap;overflow:visible}
+
+/* campo de busca legível nos dois modos */
+#q,#bq{color:var(--ink);-webkit-text-fill-color:var(--ink);caret-color:var(--ink)}
+#q::placeholder,#bq::placeholder{color:var(--muted);-webkit-text-fill-color:var(--muted);opacity:1}
+@media (prefers-color-scheme:dark){
+  #q,#bq{background:#1b2027;color:#e6e8eb;-webkit-text-fill-color:#e6e8eb;caret-color:#e6e8eb;border-color:#3a414b}
+}
