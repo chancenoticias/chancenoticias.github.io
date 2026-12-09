@@ -77,6 +77,7 @@ def ciclo():
 
     # 1. respostas do editor no Telegram
     editorial.informar_chat_id(state)
+    editorial.boas_vindas(state)
     editorial.processar_respostas(ai, por_id, ed)
 
     # 2. coleta

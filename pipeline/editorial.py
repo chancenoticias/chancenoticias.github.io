@@ -48,6 +48,19 @@ def _send(text, reply_to=None):
     return _call("sendMessage", **params)["message_id"]
 
 
+def boas_vindas(state):
+    """Uma única mensagem quando o chat do editor é conectado, para confirmar que está tudo certo."""
+    if not _enabled() or state.get("editor_conectado"):
+        return
+    try:
+        _send("👋 Oi, Glauco! O Crivo Editor está conectado.\n\nQuando uma matéria merecer comentário, eu te mando aqui. "
+              "Responda à mensagem com a sua opinião, do seu jeito; devolvo uma versão sóbria para você aprovar com OK, ajustar ou DESCARTAR.")
+        state["editor_conectado"] = True
+        log("Telegram: chat do editor conectado (boas-vindas enviada)")
+    except Exception as e:
+        log("Telegram: boas-vindas falhou:", str(e)[:160])
+
+
 def informar_chat_id(state):
     """Só na configuração: com o token salvo e sem TELEGRAM_CHAT_ID, o bot responde a quem
     mandou mensagem com o número do chat (nada vai para o registro público)."""
