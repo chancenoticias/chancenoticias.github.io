@@ -1,6 +1,7 @@
 """Gera o site estático (PT e EN) a partir de data/articles.json."""
 import hashlib
 import json
+import re
 from datetime import timedelta
 import os
 import random
@@ -12,7 +13,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from .newsroom import TEMAS, tema_valido
 from .related import afins, desdobramentos, duplicado
 from .fontes import base_checagem
-from .util import ROOT, iso, now_utc, parse_iso
+from .util import strip_accents, ROOT, iso, now_utc, parse_iso
 
 OUT = ROOT / "public"
 
@@ -38,7 +39,7 @@ TXT = {
                tip_partial="O núcleo se confirmou, mas há detalhes sem confirmação.",
                tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
                basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
-               known="O que sabemos", note_it="Para anotar", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
+               known="O que sabemos", note_it="Para anotar", explain="Entenda", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
                corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
@@ -62,7 +63,7 @@ TXT = {
                tip_partial="The core is confirmed, but some details are not.",
                tip_data="Market figures from a data provider, not a journalistic check.",
                basis="Verification basis", official_src="Official source", independent="Independent outlets",
-               known="What we know", note_it="Key details", open_q="Still to be confirmed", earlier="Earlier on this story",
+               known="What we know", note_it="Key details", explain="Explainer", open_q="Still to be confirmed", earlier="Earlier on this story",
                corrections="Corrections", contact="Contact", m_links="Links checked", m_outlets="Outlets", m_origins="Independent origins",
                m_primary="Primary source", m_found="found", m_not_found="not found", m_reproduced="Reproducing a wire", how_we_check="How we verify", see_company="all about"),
 }
@@ -193,6 +194,29 @@ def load_json_safe(nome):
 
 CONTATO = "supwhta@gmail.com"
 
+_STOP = set("a o e de da do das dos em no na nos nas para por com que se um uma ao à as os é foi será the of and to in on for".split())
+
+
+def _tokens(t):
+    return {w for w in re.findall(r"[a-z0-9]+", strip_accents((t or "").lower())) if len(w) > 2 and w not in _STOP}
+
+
+def limpar_redundancia(a):
+    """Quadros não repetem o corpo: tira itens que já estão no texto (vale também para matérias antigas)."""
+    for lang in ("pt", "en"):
+        L = a.get(lang) or {}
+        corpo = _tokens(" ".join(L.get("corpo") or []) + " " + (L.get("linha_fina") or "") + " " + (L.get("titulo") or ""))
+        def novo(x, limite=0.7):
+            tk = _tokens(x)
+            return tk and len(tk & corpo) / len(tk) < limite
+        if a.get("formato") != "checagem":
+            L["sabemos"] = []
+        for k in ("anote", "em_aberto", "entenda", "sabemos"):
+            if L.get(k):
+                L[k] = [x for x in L[k] if novo(x)]
+        if L.get("por_que_importa") and not novo(L["por_que_importa"], 0.75):
+            L["por_que_importa"] = None
+
 
 def build(artigos, max_home=80):
     site_url = os.environ.get("SITE_URL", "").rstrip("/") + "/"
@@ -217,6 +241,8 @@ def build(artigos, max_home=80):
             a["faixa"] = f"img/capas/{a['id']}-b.svg"
             (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
+    for a in artigos:
+        limpar_redundancia(a)
     correcoes = load_json_safe("correcoes.json")
     for a in artigos:
         a["base"] = base_checagem(a)

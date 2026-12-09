@@ -216,3 +216,6 @@ table.basis td.num{text-align:right;font-weight:600}
 .box.anote{border-left:4px solid var(--orange)}
 .box.anote ul{margin:4px 0 0;padding-left:20px}
 .box.anote li{margin:3px 0}
+.box.entenda{border-left:4px solid #6aa7d8}
+.box.entenda ul{margin:4px 0 0;padding-left:20px}
+.box.entenda li{margin:4px 0}
