@@ -2,7 +2,7 @@
 {% macro tema_nome(k) %}{{ temas[k][0] if lang == 'pt' else temas[k][1] }}{% endmacro %}
 {% macro chapeu(a) %}{{ (a.chapeu or {}).get(lang) or tema_nome(a.tema) }}{% endmacro %}
 {% block main %}
-<div class="search-row"><input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}"></div>
+<div class="search-row"><input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}" data-busca="{{ root }}{{ 'busca.html' if lang == 'pt' else 'en/search.html' }}"></div>
 
 <div id="portal">
   {% if destaques %}
@@ -58,7 +58,7 @@
     <h2 class="block-title"><a href="#formato=empresa">{{ t.companies }}</a> <a class="see-all" href="#formato=empresa">{{ t.see_all }} ›</a></h2>
     <ul class="empresas-list">
     {% for a in empresas %}
-      <li><a class="ticker-tag" href="#q={{ a.empresa }}" title="{{ t.see_company }} {{ a.empresa }}">{{ a.empresa }}</a>
+      <li><a class="ticker-tag" href="{{ root }}{{ 'busca.html' if lang == 'pt' else 'en/search.html' }}?q={{ a.empresa }}" title="{{ t.see_company }} {{ a.empresa }}">{{ a.empresa }}</a>
         <div><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a>
         <p class="small">{{ a[lang].linha_fina or '' }} · <time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time></p></div></li>
     {% endfor %}

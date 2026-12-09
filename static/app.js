@@ -85,6 +85,8 @@
     });
   });
   q.addEventListener('input', function () { state.q = q.value.trim(); writeHash(); apply(); });
+  // Enter: busca em todas as matérias (página de busca)
+  q.addEventListener('keydown', function (e) { if (e.key === 'Enter' && q.value.trim()) { location.href = q.dataset.busca + '?q=' + encodeURIComponent(q.value.trim()); } });
   window.addEventListener('hashchange', function () { readHash(); apply(); window.scrollTo(0, 0); });
   readHash(); apply();
 })();

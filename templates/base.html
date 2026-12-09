@@ -31,6 +31,7 @@
   <div class="wrap top-in">
     <a class="logo" href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html"><span class="logo-word">CHANCE<span class="logo-dot">.</span></span><span class="logo-sig"><b>CH</b>ecagem <b>A</b>purada de <b>N</b>otícias, <b>C</b>ontexto e <b>E</b>conomia</span></a>
     <nav class="top-nav">
+      <a class="search-ico" href="{{ root }}{{ 'busca.html' if lang == 'pt' else 'en/search.html' }}" aria-label="{{ t.search_title }}" title="{{ t.search_title }}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
       <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}">{{ t.method }}</a>
       <a class="lang" href="{% block other_lang %}{{ root }}{% if escopo == 'brasil' %}{{ 'en/brazil.html' if lang == 'pt' else 'brasil.html' }}{% else %}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endif %}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
     </nav>

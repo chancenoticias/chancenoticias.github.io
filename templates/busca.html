@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{{ t.search_title }} — {{ t.site }}{% endblock %}
+{% block other_lang %}{{ root }}{{ 'en/search.html' if lang == 'pt' else 'busca.html' }}{% endblock %}
+{% block main %}
+<section class="busca">
+  <h1>{{ t.search_title }}</h1>
+  <form class="search-row" id="bform" action="" onsubmit="return false">
+    <input id="bq" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}" autocomplete="off">
+  </form>
+  <p class="small" id="bres-info"></p>
+  <div id="bsug" class="chips">{% for s in sugestoes %}<a class="chip" href="?q={{ s|urlencode }}">{{ s }}</a>{% endfor %}</div>
+  <ol id="bres" class="busca-lista"></ol>
+</section>
+<script>
+(function () {
+  var L = '{{ lang }}', ROOT = '{{ root }}';
+  var T = {res1: {{ t.result_one|tojson }}, res: {{ t.results_for|tojson }}, none: {{ t.no_results|tojson }}, hint: {{ t.search_hint|tojson }}};
+  var inp = document.getElementById('bq'), lista = document.getElementById('bres'),
+      info = document.getElementById('bres-info'), sug = document.getElementById('bsug'), dados = null;
+  function norm(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
+  function esc(s) { return (s || '').replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function data(iso) {
+    try { return new Date(iso).toLocaleDateString(L === 'pt' ? 'pt-BR' : 'en-US', {day: '2-digit', month: 'short', year: 'numeric'}); }
+    catch (e) { return iso.slice(0, 10); }
+  }
+  function buscar() {
+    var q = inp.value.trim();
+    try { history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname); } catch (e) {}
+    sug.hidden = !!q;
+    if (!q) { lista.innerHTML = ''; info.textContent = T.hint; return; }
+    if (!dados) { info.textContent = '…'; return; }
+    var termos = norm(q).split(/\s+/).filter(Boolean);
+    var achados = dados.filter(function (a) { return termos.every(function (t) { return a._txt.indexOf(t) !== -1; }); });
+    info.textContent = !achados.length ? T.none.replace('{q}', q) : (achados.length === 1 ? T.res1 : T.res).replace('{n}', achados.length).replace('{q}', q);
+    lista.innerHTML = achados.slice(0, 200).map(function (a) {
+      return '<li><span class="kicker">' + esc(a.c[L] || '') + '</span>' +
+             '<a href="' + ROOT + a.u[L] + '">' + esc(a.t[L]) + '</a>' +
+             (a.l[L] ? '<p class="small">' + esc(a.l[L]) + '</p>' : '') +
+             '<p class="small meta"><time>' + data(a.d) + '</time>' + '</p></li>';
+    }).join('');
+  }
+  inp.addEventListener('input', buscar);
+  var q0 = new URLSearchParams(location.search).get('q') || '';
+  inp.value = q0;
+  info.textContent = T.hint;
+  fetch(ROOT + 'busca.json?v={{ build_id }}').then(function (r) { return r.json(); }).then(function (j) {
+    dados = j.map(function (a) { a._txt = norm([a.t.pt, a.t.en, a.l.pt, a.l.en, a.c.pt, a.c.en, a.k].join(' ')); return a; });
+    buscar();
+  }).catch(function () { info.textContent = 'Erro ao carregar a busca.'; });
+})();
+</script>
+{% endblock %}

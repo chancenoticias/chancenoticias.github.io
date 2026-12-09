@@ -1,5 +1,7 @@
 """Gera o site estático (PT e EN) a partir de data/articles.json."""
 import hashlib
+import json
+from datetime import timedelta
 import os
 import random
 import shutil
@@ -10,14 +12,14 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from .newsroom import TEMAS, tema_valido
 from .related import afins, desdobramentos, duplicado
 from .fontes import base_checagem
-from .util import ROOT, iso, now_utc
+from .util import ROOT, iso, now_utc, parse_iso
 
 OUT = ROOT / "public"
 
 TXT = {
     "pt": dict(site="Chance", tagline="Checagem Apurada de Notícias, Contexto e Economia",
                method="Como funciona", footer="Chance — Checagem Apurada de Notícias, Contexto e Economia. Agregador com checagem: resume e confere notícias de outros veículos, sempre com as fontes. Não é reportagem própria.",
-               updated="Atualizado em", filters="Filtros", search="Buscar (ex.: petróleo, Copom, China)", all="Todos os temas",
+               updated="Atualizado em", filters="Filtros", search="Buscar (ex.: petróleo, Copom, China)", search_title="Buscar notícias", results_for="{n} matérias com “{q}”", result_one="1 matéria com “{q}”", no_results="Nenhuma matéria com “{q}”.", search_hint="Digite uma palavra, empresa (ex.: PETR4) ou assunto. Ou escolha um tema em alta:", search_all="Buscar em todas as matérias", all="Todos os temas",
                everywhere="Brasil e mundo", global_="Global", scope_label="Abrangência", companies="Empresas do Ibovespa", brazil="Brasil", world="Mundo", all_news="Tudo", factchecks="Checagens",
                commented="Com comentário", sources_n="fontes", editor_comment_short="comentário do editor",
                empty="As primeiras matérias aparecem após o próximo ciclo de atualização.", no_match="Nada encontrado com esses filtros.",
@@ -41,7 +43,7 @@ TXT = {
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
                method="How it works", footer="Chance — Checagem Apurada de Notícias, Contexto e Economia (checked news, context and economy). A fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
-               updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
+               updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", search_title="Search news", results_for="{n} stories matching “{q}”", result_one="1 story matching “{q}”", no_results="No stories matching “{q}”.", search_hint="Type a word, company ticker (e.g. PETR4) or topic. Or pick a trending subject:", search_all="Search all stories", all="All topics",
                everywhere="Brazil & world", global_="Global", scope_label="Scope", companies="Ibovespa companies", brazil="Brazil", world="World", all_news="All", factchecks="Fact-checks",
                commented="With comment", sources_n="sources", editor_comment_short="editor's comment",
                empty="The first stories will appear after the next update cycle.", no_match="Nothing matches these filters.",
@@ -243,6 +245,21 @@ def build(artigos, max_home=80):
     portal_br = montar_portal([a for a in artigos if a.get("regiao") == "brasil"][:max_home])
     render("index.html", "brasil.html", "pt", "", escopo="brasil", **portal_br)
     render("index.html", "en/brazil.html", "en", "../", escopo="brasil", **portal_br)
+    # busca: índice leve de TODAS as matérias + página de busca
+    from collections import Counter
+    idx = [{"u": a["url"], "t": {l: a[l]["titulo"] for l in ("pt", "en")}, "l": {l: a[l].get("linha_fina") or "" for l in ("pt", "en")},
+            "c": {l: (a.get("chapeu") or {}).get(l) or TEMAS.get(a.get("tema"), ("", ""))[0 if l == "pt" else 1] for l in ("pt", "en")},
+            "d": a["publicado_em"],
+            "k": " ".join(a.get("tags", []) + a.get("entidades", []) + [a.get("empresa") or ""]).replace("-", " ")}
+           for a in artigos]
+    (OUT / "busca.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    limite = now_utc() - timedelta(days=7)
+    cont = Counter(e for a in artigos if parse_iso(a["publicado_em"]) >= limite for e in a.get("entidades", [])[:4])
+    veiculos = {"reuters", "bloomberg", "ap", "afp", "associated press", "cnn", "bbc", "g1", "folha", "valor", "infomoney", "estadão", "agência brasil"}
+    sugestoes = [e for e, n in cont.most_common(20) if n >= 2 and e.lower() not in veiculos][:10]
+    render("busca.html", "busca.html", "pt", "", sugestoes=sugestoes)
+    render("busca.html", "en/search.html", "en", "../", sugestoes=sugestoes)
+
     todas_corr = sorted(({**c, "a": por_id[c["id"]]} for c in correcoes if c.get("id") in por_id), key=lambda c: c.get("em", ""), reverse=True)
     render("about.html", "sobre.html", "pt", "", correcoes=todas_corr)
     render("about.html", "en/about.html", "en", "../", correcoes=todas_corr)
@@ -254,7 +271,7 @@ def build(artigos, max_home=80):
 
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
-    urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")]
+    urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html", site_url + "busca.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{escape(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
