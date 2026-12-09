@@ -55,15 +55,39 @@
   <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
   {% endif %}
 
+  {% if L.sabemos or L.em_aberto %}
+  <aside class="box known">
+    {% if L.sabemos %}<h3>✓ {{ t.known }}</h3><ul>{% for x in L.sabemos %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+    {% if L.em_aberto %}<h3>… {{ t.open_q }}</h3><ul>{% for x in L.em_aberto %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+  </aside>
+  {% endif %}
+
   {% if a.veredito != 'dados' %}
   <aside class="box check">
-    <h3>{{ t.check_title }}</h3>
-    <p>{% include "badge.html" %} {{ t.check_level }} {{ a.nivel_checagem }}/3 — {{ t.check_explain }}</p>
+    <h3>{{ t.basis }}</h3>
+    <p>{% include "badge.html" %}</p>
+    {% if a.base.oficiais %}<p><strong>{{ t.official_src }}:</strong> {{ a.base.oficiais|join(', ') }}</p>{% endif %}
+    {% if a.base.nomes %}<p><strong>{{ t.independent }} ({{ a.base.veiculos }}):</strong> {{ a.base.nomes|join(', ') }}</p>{% endif %}
+    <p class="small">{{ t.check_level }} {{ a.nivel_checagem }}/3 · <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}#criterios">{{ t.how_we_check }} ›</a></p>
     {% if L.o_que_nao_se_confirmou %}
       <p><strong>{{ t.not_confirmed }}</strong></p>
       <ul>{% for x in L.o_que_nao_se_confirmou %}<li>{{ x }}</li>{% endfor %}</ul>
     {% endif %}
   </aside>
+  {% endif %}
+
+  {% if a.correcoes %}
+  <aside class="box corr">
+    <h3>{{ t.corrections }}</h3>
+    <ul>{% for c in a.correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — {{ c[lang] or c.pt }}</li>{% endfor %}</ul>
+  </aside>
+  {% endif %}
+
+  {% if antes %}
+  <section class="box thread">
+    <h3>{{ t.earlier }}</h3>
+    <ul>{% for o in antes %}<li><a href="{{ root }}{{ o.url[lang] }}">{{ o[lang].titulo }}</a> <span class="small">· <time data-rel="{{ o.publicado_em }}">{{ o.publicado_em }}</time></span></li>{% endfor %}</ul>
+  </section>
   {% endif %}
 
   {% if a.comentario %}

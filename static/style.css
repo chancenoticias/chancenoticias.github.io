@@ -156,3 +156,30 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .empresas-list a{font-weight:600;color:var(--ink)}
 .empresas-list .small{margin:3px 0 0}
 .ticker-tag{flex:none;font:700 12px/1 ui-monospace,Menlo,monospace;background:var(--brand-dark);color:#fff;border-radius:4px;padding:5px 6px;margin-top:2px}
+/* selos de base da checagem */
+.badge.single{color:#7a6a3a}
+.about .badge{font-size:12px}
+.box.known{border-left:4px solid var(--ok)}
+.box.known h3+ul{margin-top:4px}
+.box.known ul{margin:0 0 10px;padding-left:20px}
+.box.corr{border-left:4px solid var(--bad)}
+.box.thread{border-left:4px solid var(--line)}
+.box.thread ul{margin:0;padding-left:18px}
+.box.thread li{margin:4px 0}
+a.ticker-tag:hover{color:#fff;background:var(--orange)}
+.foot a{text-decoration:underline}
+/* modo escuro automático (segue o sistema do leitor) */
+@media (prefers-color-scheme:dark){
+  :root{--ink:#e6e8eb;--muted:#9aa3ad;--line:#2b3038;--bg:#12151a;--kicker:#f0a060;--ok:#5cc08a;--partial:#e0a838;--warn:#e0a838;--bad:#ef6a60}
+  .top{background:#171b21}
+  #q,.box,.foot,.ticker{background:#1b2027}
+  .chip{background:#1b2027}
+  .box.editor{background:#221c2b}
+  .tag-src{background:#3a2a1c}
+  .block-title{box-shadow:0 3px 0 -0px var(--bg),0 5px 0 0 var(--orange)}
+  .badge.data{color:#8fd18a}
+  .badge.single{color:#c9b98a}
+  img{background:#222831}
+  a.logo,.logo{color:#e6e8eb}
+}
+[id]{scroll-margin-top:120px}

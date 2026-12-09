@@ -8,7 +8,8 @@ from html import escape
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from .newsroom import TEMAS, tema_valido
-from .related import afins
+from .related import afins, desdobramentos, duplicado
+from .fontes import base_checagem
 from .util import ROOT, iso, now_utc
 
 OUT = ROOT / "public"
@@ -26,7 +27,17 @@ TXT = {
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
                editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
                used_in_check="usada na checagem", aggregator_note="Resumo próprio do Crivo a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
-               related="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início"),
+               related="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início",
+               b_official="Fonte oficial", b_outlets="veículos", b_agency="Agência", b_single="Fonte única", b_partial="Em parte",
+               tip_official="Confirmado em fonte oficial ou primária (órgão público, banco central, documento original).",
+               tip_outlets="Confirmado por {n} veículos independentes (veículos do mesmo grupo contam como um).",
+               tip_agency="Informação de agência de notícias, sem segunda confirmação independente até agora.",
+               tip_single="Só uma fonte até agora; trate com cautela.",
+               tip_partial="O núcleo se confirmou, mas há detalhes sem confirmação.",
+               tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
+               basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
+               known="O que sabemos", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
+               corrections="Correções", contact="Contato", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Crivo", tagline="Fact-checked politics, economy and finance news",
                method="How it works", footer="Crivo is a fact-checked aggregator: it summarizes and verifies other outlets' reporting, always crediting sources. It is not an original newsroom.",
                updated="Updated", filters="Filters", search="Search (e.g. oil, Fed, China)", all="All topics",
@@ -39,7 +50,17 @@ TXT = {
                not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
                editor_note="Editor's opinion, separate from the news above.", sources="Sources",
                used_in_check="used in verification", aggregator_note="Crivo's own summary based on the sources above. Read the original reports for full coverage.",
-               related="Related stories", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home"),
+               related="Related stories", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home",
+               b_official="Official source", b_outlets="outlets", b_agency="Wire service", b_single="Single source", b_partial="Partly",
+               tip_official="Confirmed by an official or primary source (public body, central bank, original document).",
+               tip_outlets="Confirmed by {n} independent outlets (outlets from the same group count as one).",
+               tip_agency="Wire-service report, with no independent second confirmation so far.",
+               tip_single="Only one source so far; treat with caution.",
+               tip_partial="The core is confirmed, but some details are not.",
+               tip_data="Market figures from a data provider, not a journalistic check.",
+               basis="Verification basis", official_src="Official source", independent="Independent outlets",
+               known="What we know", open_q="Still to be confirmed", earlier="Earlier on this story",
+               corrections="Corrections", contact="Contact", how_we_check="How we verify", see_company="all about"),
 }
 
 VERDE, LARANJA = "#1b4d2e", "#e8792b"   # faixas fixas da marca
@@ -130,6 +151,12 @@ def montar_portal(artigos):
     from datetime import timedelta
     from .util import parse_iso
     agora = now_utc()
+    unicos = []
+    for a in artigos:  # artigos vêm do mais novo para o mais antigo
+        if not any(duplicado(a, b) for b in unicos[-60:]):
+            unicos.append(a)
+    todas = artigos
+    artigos = unicos
     recentes = [a for a in artigos if agora - parse_iso(a["publicado_em"]) <= timedelta(hours=24)] or artigos
     destaques = sorted(recentes, key=lambda a: ((a.get("relevancia") or 0), a["publicado_em"]), reverse=True)[:4]
     ids = {a["id"] for a in destaques}
@@ -146,10 +173,21 @@ def montar_portal(artigos):
         if lista:
             por_tema.append((k, lista[:5]))
     empresas = [a for a in artigos if a.get("empresa")][:6]
-    return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=artigos, empresas=empresas)
+    return dict(destaques=destaques, ultimas=ultimas, relevantes=relevantes, por_tema=por_tema, todas=todas, empresas=empresas)
 
 
 MOSTRAR_COTACOES = False  # faixa de cotações no topo (desligada até haver fonte melhor)
+
+
+def load_json_safe(nome):
+    from .util import load_json
+    try:
+        return load_json(nome, [])
+    except Exception:
+        return []
+
+
+CONTATO = "supwhta@gmail.com"
 
 
 def build(artigos, max_home=80):
@@ -175,6 +213,11 @@ def build(artigos, max_home=80):
             a["faixa"] = f"img/capas/{a['id']}-b.svg"
             (OUT / a["faixa"]).write_text(faixa_svg(a), encoding="utf-8")
 
+    correcoes = load_json_safe("correcoes.json")
+    for a in artigos:
+        a["base"] = base_checagem(a)
+        a["correcoes"] = [c for c in correcoes if c.get("id") == a["id"]]
+
     og_site = "static/og/selo-site.png"
     for a in artigos:  # prévia de compartilhamento: selo quadrado do tema
         a["og"] = {l: f"static/og/selo-{a['tema']}.png" for l in ("pt", "en")}
@@ -184,7 +227,7 @@ def build(artigos, max_home=80):
     mercado = load_json("mercado.json", {})
     for i in mercado.get("itens", []):
         i.pop("_raw", None)
-    comum = dict(mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
+    comum = dict(contato=CONTATO, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense)
 
     def render(tpl, dest, lang, root, **kw):
         html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)
@@ -198,12 +241,14 @@ def build(artigos, max_home=80):
     portal_br = montar_portal([a for a in artigos if a.get("regiao") == "brasil"][:max_home])
     render("index.html", "brasil.html", "pt", "", escopo="brasil", **portal_br)
     render("index.html", "en/brazil.html", "en", "../", escopo="brasil", **portal_br)
-    render("about.html", "sobre.html", "pt", "")
-    render("about.html", "en/about.html", "en", "../")
+    todas_corr = sorted(({**c, "a": por_id[c["id"]]} for c in correcoes if c.get("id") in por_id), key=lambda c: c.get("em", ""), reverse=True)
+    render("about.html", "sobre.html", "pt", "", correcoes=todas_corr)
+    render("about.html", "en/about.html", "en", "../", correcoes=todas_corr)
     for a in artigos:
-        rel = [por_id[i] for i in afins(a, artigos)]
-        render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel)
-        render("article.html", a["url"]["en"], "en", "../../", a=a, afins=rel)
+        antes = desdobramentos(a, artigos)
+        rel = [por_id[i] for i in afins(a, artigos) if por_id[i] not in antes]
+        render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel, antes=antes)
+        render("article.html", a["url"]["en"], "en", "../../", a=a, afins=rel, antes=antes)
 
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
@@ -217,3 +262,5 @@ def build(artigos, max_home=80):
         a.pop("capa", None)
         a.pop("faixa", None)
         a.pop("og", None)
+        a.pop("base", None)
+        a.pop("correcoes", None)

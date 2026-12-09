@@ -7,37 +7,67 @@
   <h1>Como o Crivo funciona</h1>
   <p class="dek big">Somos um agregador com checagem: não fazemos reportagem própria. Reunimos o que os veículos publicam, conferimos e explicamos, sempre com as fontes.</p>
   <h3>1. Coleta</h3>
-  <p>A cada 30 minutos, lemos agências de notícias, órgãos oficiais e grandes veículos do Brasil e do exterior, com foco em política, economia e finanças.</p>
+  <p>Ao longo do dia (a cada 30 minutos no horário comercial), lemos agências de notícias, órgãos oficiais e grandes veículos do Brasil e do exterior, com foco em política, economia e finanças.</p>
   <h3>2. Triagem</h3>
   <p>Só entra o que tem efeito direto ou indireto na economia. Notícias repetidas são reunidas em uma só matéria, com todas as fontes.</p>
-  <h3>3. Checagem em até três níveis</h3>
+  <h3 id="criterios">3. Checagem e selos</h3>
+  <p>A checagem vai até três níveis: confirmação em fontes independentes; busca do documento, dado ou declaração original; e, nos casos complexos, contexto e histórico. O que não se confirma não é publicado — a exceção são boatos que já circulam muito, que viram matéria de checagem.</p>
+  <p>O selo de cada matéria diz <strong>em que ela se apoia</strong>, calculado a partir das fontes listadas (não é a IA que decide):</p>
   <ul>
-    <li><strong>Nível 1:</strong> confirmação do fato em fontes independentes, de preferência a fonte primária.</li>
-    <li><strong>Nível 2:</strong> busca do documento, dado ou declaração original, para ver se a notícia corresponde ao que ele diz.</li>
-    <li><strong>Nível 3:</strong> investigação do contexto e do histórico, para casos antigos ou complexos.</li>
+    <li><span class="badge ok">✓ Fonte oficial</span> — há fonte primária: órgão público, banco central, tribunal, documento original.</li>
+    <li><span class="badge ok">✓ 3 veículos</span> — veículos independentes publicaram o fato. Veículos do mesmo grupo (por exemplo, g1, O Globo e Valor) contam como um.</li>
+    <li><span class="badge single">○ Agência</span> — informação de agência de notícias (Reuters, AP, Agência Brasil…), ainda sem segunda confirmação independente.</li>
+    <li><span class="badge single">○ Fonte única</span> — uma só fonte. Desde dezembro de 2026, notícias assim não são mais publicadas, exceto checagens de boatos.</li>
+    <li><span class="badge partial">~ Em parte</span> — o núcleo se confirmou, mas detalhes não; eles aparecem em “O que ainda falta confirmar”.</li>
+    <li><span class="badge data">▤ Dados de mercado</span> — números de fonte de dados (fechamento do dia), não checagem jornalística.</li>
   </ul>
-  <p>O que não se confirma depois do terceiro nível não é publicado. A exceção são boatos que já circulam muito: nesse caso publicamos uma checagem mostrando o que se sabe e o que não se confirmou.</p>
+  <p>Limite do método: quando vários veículos reproduzem a mesma nota de agência, eles não são confirmações realmente independentes, e isso nem sempre é detectável automaticamente. Por isso a lista completa de fontes fica em cada matéria.</p>
+  <p>As matérias trazem ainda <strong>“O que sabemos”</strong> e <strong>“O que ainda falta confirmar”</strong>, para não confundir anúncio com resultado.</p>
   <h3>4. Redação e isenção</h3>
   <p>Os textos são resumos próprios, sem copiar as fontes, e seguem uma régua única para qualquer governo, partido ou país.</p>
   <h3>5. Comentário do editor</h3>
   <p>Algumas matérias trazem um comentário do editor, sempre separado da notícia e identificado. Ele é revisado para manter sobriedade e isenção.</p>
   <h3>6. Imagens</h3>
   <p>Não usamos fotos de pessoas nem de eventos específicos, para evitar imagem errada ou de outra situação. As capas são ilustrações por tema; fotos, quando aparecem, são genéricas e marcadas como ilustrativas.</p>
-  <h3>Transparência</h3>
-  <p>O processo é automatizado com inteligência artificial e supervisionado pelo editor. Encontrou um erro? As fontes de cada matéria estão listadas para conferência.</p>
+  <h3>7. Mercado e investimentos</h3>
+  <p>O Crivo faz jornalismo, não análise de investimento: não publica preço-alvo, preço justo, valuation nem recomendação de compra ou venda de ativos (Resolução CVM 20).</p>
+  <h3 id="expediente">Expediente</h3>
+  <p>O Crivo é um projeto independente. A coleta, a checagem e a redação são automatizadas com inteligência artificial, sob supervisão de um editor responsável, que decide a linha editorial, revisa casos sensíveis e assina os comentários identificados como “Comentário do editor”. Não há vínculo com partidos, governos, corretoras ou empresas citadas.</p>
+  <p>Contato: <a href="mailto:{{ contato }}">{{ contato }}</a></p>
+  <h3 id="correcoes">Política de correções</h3>
+  <p>Erros de fato são corrigidos assim que identificados. A matéria corrigida ganha uma nota de correção com data e o que mudou, e a correção entra no registro abaixo. Não apagamos matérias para esconder erros. Encontrou um problema? Escreva para <a href="mailto:{{ contato }}">{{ contato }}</a> com o link da matéria.</p>
+  <h4>Registro de correções</h4>
+  {% if correcoes %}<ul>{% for c in correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — <a href="{{ root }}{{ c.a.url.pt }}">{{ c.a.pt.titulo }}</a>: {{ c.pt }}</li>{% endfor %}</ul>
+  {% else %}<p class="small">Nenhuma correção registrada até agora.</p>{% endif %}
 {% else %}
   <h1>How Crivo works</h1>
   <p class="dek big">We are a fact-checked news aggregator, not an original newsroom. We gather, verify and explain what other outlets publish — always crediting the sources.</p>
-  <h3>1. Collection</h3><p>Every 30 minutes we read news agencies, official bodies and major outlets in Brazil and abroad, focused on politics, economics and finance.</p>
+  <h3>1. Collection</h3><p>Throughout the day (every 30 minutes in business hours) we read news agencies, official bodies and major outlets in Brazil and abroad, focused on politics, economics and finance.</p>
   <h3>2. Triage</h3><p>Only stories with a direct or indirect economic impact make it. Duplicates are merged into one story listing every source.</p>
-  <h3>3. Up to three levels of verification</h3>
-  <ul><li><strong>Level 1:</strong> the core fact is confirmed by independent sources, preferably the primary one.</li>
-  <li><strong>Level 2:</strong> we look for the original document, data or statement and check whether the report matches it.</li>
-  <li><strong>Level 3:</strong> context and history, for old or complex cases.</li></ul>
-  <p>Anything still unconfirmed after level 3 is not published, except widely circulating rumors, which get a fact-check showing what is known and what could not be confirmed.</p>
+  <h3 id="criterios">3. Verification and labels</h3>
+  <p>Verification goes up to three levels: confirmation by independent sources; the original document, data or statement; and, for complex cases, context and history. Anything unconfirmed is not published, except widely circulating rumors, which get a fact-check.</p>
+  <p>Each story's label states <strong>what it rests on</strong>, computed from the listed sources (not decided by the AI):</p>
+  <ul>
+    <li><span class="badge ok">✓ Official source</span> — a primary source exists: public body, central bank, court, original document.</li>
+    <li><span class="badge ok">✓ 3 outlets</span> — independent outlets reported it; outlets from the same media group count as one.</li>
+    <li><span class="badge single">○ Wire service</span> — a news-agency report (Reuters, AP…), with no independent second confirmation yet.</li>
+    <li><span class="badge single">○ Single source</span> — only one source. Since December 2026 such stories are no longer published, except rumor fact-checks.</li>
+    <li><span class="badge partial">~ Partly</span> — the core is confirmed, some details are not; they appear under “Still to be confirmed”.</li>
+    <li><span class="badge data">▤ Market data</span> — figures from a data provider (daily close), not a journalistic check.</li>
+  </ul>
+  <p>Limitation: when several outlets reproduce the same wire story they are not truly independent, and this cannot always be detected automatically — so every story lists all its sources.</p>
   <h3>4. Writing and impartiality</h3><p>Texts are original summaries and apply the same standard to every government, party or country.</p>
   <h3>5. Editor's comment</h3><p>Some stories include a clearly labeled editor's comment, kept separate from the news and reviewed for restraint and impartiality.</p>
   <h3>6. Images</h3><p>We do not use photos of people or specific events, to avoid wrong or misattributed images. Covers are topic illustrations; any photo is generic and labeled as illustrative.</p>
+  <h3>7. Markets and investing</h3><p>Crivo does journalism, not investment research: no price targets, fair values, valuations or buy/sell recommendations (CVM Resolution 20).</p>
+  <h3 id="expediente">Masthead</h3>
+  <p>Crivo is an independent project. Collection, verification and writing are automated with AI under the supervision of a responsible editor, who sets the editorial line, reviews sensitive cases and signs the labeled “Editor's comment”. It has no ties to parties, governments, brokers or the companies it covers.</p>
+  <p>Contact: <a href="mailto:{{ contato }}">{{ contato }}</a></p>
+  <h3 id="correcoes">Corrections policy</h3>
+  <p>Factual errors are corrected as soon as they are found. The story gets a dated correction note and the correction is listed below. We do not delete stories to hide mistakes. Found a problem? Write to <a href="mailto:{{ contato }}">{{ contato }}</a> with the story link.</p>
+  <h4>Corrections log</h4>
+  {% if correcoes %}<ul>{% for c in correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — <a href="{{ root }}{{ c.a.url.en }}">{{ c.a.en.titulo }}</a>: {{ c.en or c.pt }}</li>{% endfor %}</ul>
+  {% else %}<p class="small">No corrections logged so far.</p>{% endif %}
 {% endif %}
 </article>
 {% endblock %}

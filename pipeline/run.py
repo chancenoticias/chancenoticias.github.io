@@ -18,6 +18,8 @@ from .collect import cluster, collect, collect_empresas, prune_seen
 from .search import Tavily
 from . import market
 from . import canal
+from .fontes import base_checagem
+from .related import duplicado
 from .newsroom import montar_artigo, redigir, triage, verificar
 from .util import ROOT, iso, load_json, log, now_utc, save_json
 
@@ -166,6 +168,20 @@ def ciclo():
                 texto = redigir(ai, g, d, chk, fotos)
                 art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
                 if art["id"] in por_id:
+                    continue
+                base = base_checagem(art)
+                if base["tipo"] == "fonte_unica" and d.get("tipo") != "boato_circulando":
+                    rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "fonte_unica", "fontes": g["publishers"]})
+                    log("  não publicado: fonte única (sem confirmação independente nem oficial)")
+                    continue
+                limite = iso(now_utc() - timedelta(hours=36))
+                igual = next((o for o in artigos if o["publicado_em"] >= limite and duplicado(art, o)), None)
+                if igual:  # o mesmo fato já está no ar: soma as fontes, não publica de novo
+                    urls = {f["url"] for f in igual["fontes"]}
+                    for f in art["fontes"]:
+                        if f["url"] not in urls and len(igual["fontes"]) < 14:
+                            igual["fontes"].append(f)
+                    log("  já publicado como:", igual["pt"]["titulo"])
                     continue
                 artigos.append(art)
                 publicados_ciclo.append(art)

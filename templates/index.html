@@ -58,7 +58,7 @@
     <h2 class="block-title"><a href="#formato=empresa">{{ t.companies }}</a> <a class="see-all" href="#formato=empresa">{{ t.see_all }} ›</a></h2>
     <ul class="empresas-list">
     {% for a in empresas %}
-      <li><span class="ticker-tag">{{ a.empresa }}</span>
+      <li><a class="ticker-tag" href="#q={{ a.empresa }}" title="{{ t.see_company }} {{ a.empresa }}">{{ a.empresa }}</a>
         <div><a href="{{ root }}{{ a.url[lang] }}">{{ a[lang].titulo }}</a>
         <p class="small">{{ a[lang].linha_fina or '' }} · <time data-rel="{{ a.publicado_em }}">{{ a.publicado_em }}</time></p></div></li>
     {% endfor %}

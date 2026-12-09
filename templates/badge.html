@@ -1,9 +1,22 @@
-{% set vmap = {
-  'confirmado': ('ok', t.v_confirmed),
-  'parcialmente_confirmado': ('partial', t.v_partial),
-  'nao_confirmado': ('warn', t.v_unconfirmed),
-  'falso': ('bad', t.v_false),
-  'dados': ('data', t.v_data)} %}
-{% set v = vmap.get(a.veredito, ('ok', t.v_confirmed)) %}
-{% set icone = {'ok': '✓', 'partial': '~', 'warn': '?', 'bad': '✕', 'data': '▤'}[v[0]] %}
-<span class="badge {{ v[0] }}" title="{{ t.check_level }} {{ a.nivel_checagem }}/3">{{ icone }} {{ v[1] }}</span>
+{#- Selo: diz em que se apoia a matéria (calculado das fontes, não da IA) -#}
+{%- set b = a.base or {} -%}
+{%- if a.veredito == 'dados' or b.tipo == 'dados' -%}
+  {%- set cls, ico, txt, tip = 'data', '▤', t.v_data, t.tip_data -%}
+{%- elif a.veredito == 'falso' -%}
+  {%- set cls, ico, txt, tip = 'bad', '✕', t.v_false, t.check_title -%}
+{%- elif a.veredito == 'nao_confirmado' -%}
+  {%- set cls, ico, txt, tip = 'warn', '?', t.v_unconfirmed, t.tip_single -%}
+{%- else -%}
+  {%- if b.tipo == 'oficial' -%}{%- set base_txt, tip = t.b_official, t.tip_official -%}
+  {%- elif b.tipo == 'independentes' -%}{%- set base_txt, tip = b.veiculos ~ ' ' ~ t.b_outlets, t.tip_outlets.replace('{n}', b.veiculos|string) -%}
+  {%- elif b.tipo == 'agencia' -%}{%- set base_txt, tip = t.b_agency, t.tip_agency -%}
+  {%- else -%}{%- set base_txt, tip = t.b_single, t.tip_single -%}{%- endif -%}
+  {%- if a.veredito == 'parcialmente_confirmado' -%}
+    {%- set cls, ico, txt, tip = 'partial', '~', t.b_partial ~ ' · ' ~ base_txt, t.tip_partial ~ ' ' ~ tip -%}
+  {%- elif b.tipo in ('agencia', 'fonte_unica') -%}
+    {%- set cls, ico, txt = 'single', '○', base_txt -%}
+  {%- else -%}
+    {%- set cls, ico, txt = 'ok', '✓', base_txt -%}
+  {%- endif -%}
+{%- endif -%}
+<span class="badge {{ cls }}" title="{{ tip }}">{{ ico }} {{ txt }}</span>
