@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}{{ t.corrections }} — {{ t.site }}{% endblock %}
+{% block other_lang %}{{ root }}{{ 'en/corrections.html' if lang == 'pt' else 'correcoes.html' }}{% endblock %}
+{% block main %}
+<article class="story about">
+{% if lang == 'pt' %}
+  <h1>Correções</h1>
+  <h3>Política de correções</h3>
+  <p>Erros de fato são corrigidos assim que identificados. A matéria corrigida ganha uma nota de correção com data e o que mudou, e a correção entra no registro abaixo. Não apagamos matérias para esconder erros.</p>
+  <p>Encontrou um problema? Escreva para <a href="mailto:{{ contato }}">{{ contato }}</a> com o link da matéria.</p>
+  <h3>Registro de correções</h3>
+  {% if correcoes %}<ul>{% for c in correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — <a href="{{ root }}{{ c.a.url.pt }}">{{ c.a.pt.titulo }}</a>: {{ c.pt }}</li>{% endfor %}</ul>
+  {% else %}<p class="small">Nenhuma correção registrada até agora.</p>{% endif %}
+  <p class="small"><a href="{{ root }}sobre.html#criterios">Como checamos as notícias ›</a></p>
+{% else %}
+  <h1>Corrections</h1>
+  <h3>Corrections policy</h3>
+  <p>Factual errors are corrected as soon as they are found. The story gets a dated correction note and the correction is listed below. We do not delete stories to hide mistakes.</p>
+  <p>Found a problem? Write to <a href="mailto:{{ contato }}">{{ contato }}</a> with the story link.</p>
+  <h3>Corrections log</h3>
+  {% if correcoes %}<ul>{% for c in correcoes %}<li><time data-abs="{{ c.em }}">{{ c.em }}</time> — <a href="{{ root }}{{ c.a.url.en }}">{{ c.a.en.titulo }}</a>: {{ c.en or c.pt }}</li>{% endfor %}</ul>
+  {% else %}<p class="small">No corrections logged so far.</p>{% endif %}
+  <p class="small"><a href="{{ root }}en/about.html#criterios">How we verify ›</a></p>
+{% endif %}
+</article>
+{% endblock %}

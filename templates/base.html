@@ -61,7 +61,7 @@
 <footer class="foot">
   <div class="wrap">
     <p>{{ t.footer }}</p>
-    <p>{{ t.contact }}: <a href="mailto:{{ contato }}">{{ contato }}</a> · <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}#correcoes">{{ t.corrections }}</a></p>
+    <p>{{ t.contact }}: <a href="mailto:{{ contato }}">{{ contato }}</a> · <a href="{{ root }}{{ 'correcoes.html' if lang == 'pt' else 'en/corrections.html' }}">{{ t.corrections }}</a></p>
     <p class="small">{{ t.updated }} <time data-abs="{{ gerado_em }}">{{ gerado_em }}</time></p>
   </div>
 </footer>

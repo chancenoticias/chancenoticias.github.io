@@ -293,6 +293,8 @@ def build(artigos, max_home=80):
     todas_corr = sorted(({**c, "a": por_id[c["id"]]} for c in correcoes if c.get("id") in por_id), key=lambda c: c.get("em", ""), reverse=True)
     render("about.html", "sobre.html", "pt", "", correcoes=todas_corr)
     render("about.html", "en/about.html", "en", "../", correcoes=todas_corr)
+    render("correcoes.html", "correcoes.html", "pt", "", correcoes=todas_corr)
+    render("correcoes.html", "en/corrections.html", "en", "../", correcoes=todas_corr)
     for a in artigos:
         antes = desdobramentos(a, artigos)
         rel = [por_id[i] for i in afins(a, artigos) if por_id[i] not in antes]
