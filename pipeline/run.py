@@ -7,7 +7,7 @@ Uso:
 """
 import os
 import sys
-from datetime import timedelta
+from datetime import timedelta, timezone
 
 import yaml
 
@@ -21,7 +21,7 @@ from . import canal
 from .fontes import base_checagem
 from .related import duplicado
 from .newsroom import atualizar, montar_artigo, redigir, triage, verificar
-from .util import ROOT, iso, load_json, log, now_utc, save_json
+from .util import ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
 POOL_HOURS = 8
@@ -134,8 +134,10 @@ def ciclo():
                 for i in novos_itens:
                     if len(a["fontes"]) < 14:
                         a["fontes"].append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
-                # desdobramento de matéria recente e relevante: reescreve com os fatos novos (no máx. 2 por ciclo)
-                recente = a["publicado_em"] >= iso(now_utc() - timedelta(hours=10))
+                # desdobramento de matéria do dia e relevante: reescreve com os fatos novos (no máx. 2 por ciclo)
+                # só no mesmo dia (horário de Brasília); no dia seguinte, fato novo vira matéria nova, ligada à anterior
+                brt = timezone(timedelta(hours=-3))
+                recente = parse_iso(a["publicado_em"]).astimezone(brt).date() == now_utc().astimezone(brt).date()
                 if novos_itens and recente and (a.get("relevancia") or 0) >= 7 and a.get("formato") != "fechamento" \
                         and len(atualizacoes) < 2 and a["id"] not in {x[0]["id"] for x in atualizacoes}:
                     atualizacoes.append((a, novos_itens))
