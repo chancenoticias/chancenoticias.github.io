@@ -20,7 +20,7 @@ from . import market
 from . import canal
 from .fontes import base_checagem
 from .related import duplicado
-from .newsroom import montar_artigo, redigir, triage, verificar
+from .newsroom import atualizar, montar_artigo, redigir, triage, verificar
 from .util import ROOT, iso, load_json, log, now_utc, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -121,7 +121,7 @@ def ciclo():
             for i in g["itens"]:
                 pool.pop(i["id"], None)
 
-        candidatos = []
+        candidatos, atualizacoes = [], []
         for cid, g in por_cid.items():
             d = dec.get(cid)
             if not d:
@@ -130,9 +130,15 @@ def ciclo():
             if coberto and coberto in por_id:  # soma novas fontes à matéria existente
                 a = por_id[coberto]
                 urls = {f["url"] for f in a["fontes"]}
-                for i in g["itens"]:
-                    if i["link"] not in urls and len(a["fontes"]) < 14:
+                novos_itens = [i for i in g["itens"] if i["link"] not in urls]
+                for i in novos_itens:
+                    if len(a["fontes"]) < 14:
                         a["fontes"].append({"nome": i["publisher"], "titulo": i["title"], "url": i["link"], "tipo": "noticia"})
+                # desdobramento de matéria recente e relevante: reescreve com os fatos novos (no máx. 2 por ciclo)
+                recente = a["publicado_em"] >= iso(now_utc() - timedelta(hours=10))
+                if novos_itens and recente and (a.get("relevancia") or 0) >= 7 and a.get("formato") != "fechamento" \
+                        and len(atualizacoes) < 2 and a["id"] not in {x[0]["id"] for x in atualizacoes}:
+                    atualizacoes.append((a, novos_itens))
                 retirar(g)
             elif d.get("decisao") == "descartar":
                 retirar(g)
@@ -141,6 +147,14 @@ def ciclo():
             elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
         candidatos.sort(key=lambda x: -x[0])
+        for a, novos_itens in atualizacoes:
+            try:
+                if atualizar(ai, a, novos_itens):
+                    log("  atualizada com fatos novos:", a["pt"]["titulo"])
+            except AIUnavailable:
+                raise
+            except Exception as e:
+                log("  atualização falhou:", repr(e)[:160])
 
         # 4. checagem e redação
         # ritmo: divide a cota que sobrou pelos ciclos restantes do dia (UTC), para não esgotar cedo

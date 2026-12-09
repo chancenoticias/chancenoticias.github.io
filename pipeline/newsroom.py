@@ -191,7 +191,7 @@ def _fusos():
 
 
 def redigir(ai, cluster, decisao, checagem, fotos):
-    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:400]} for i in cluster["itens"][:6]]
+    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in cluster["itens"][:8]]
     formato = "padrao"
     if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
         formato = "checagem"
@@ -200,6 +200,10 @@ def redigir(ai, cluster, decisao, checagem, fotos):
 
 {"Evento corporativo de empresa do Ibovespa: resuma o que foi anunciado, números principais (só os que estão no material) e o efeito esperado para a empresa e o acionista; não reproduza o comunicado. LIMITE REGULATÓRIO (Resolução CVM 20 — o Chance não é analista credenciado): é jornalismo, não análise de investimento. PROIBIDO: preço-alvo, preço justo, potencial de alta ou queda da ação, múltiplos usados para concluir se a ação está barata ou cara, valuation, e qualquer indicação de comprar, vender, manter ou 'vale a pena'. PERMITIDO: números do resultado, comparação com períodos anteriores, comparação com o consenso de mercado SÓ se o material citar a fonte do consenso, explicação do que causou os números, o que a empresa declarou e o contexto setorial e macro." if decisao.get("empresa") else ""}
 Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não se confirmou e o que é falso" if formato == "checagem" else "PADRÃO — notícia resumida e contextualizada"}
+
+Seja COMPLETO com o que o material traz: inclua todos os números relevantes (taxas, variações, projeções, valores), a reação dos mercados
+se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
+O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
 
 Material das fontes:
 {json.dumps(itens, ensure_ascii=False)}
@@ -291,3 +295,38 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "fontes": fontes[:14],
         "comentario": None,
     }
+
+
+def atualizar(ai, art, itens_novos):
+    """Reescreve uma matéria já publicada quando chegam fontes com fatos NOVOS (desdobramento, números, reação do mercado).
+    Devolve True se mudou. Mantém id, url e data de publicação; marca atualizado_em."""
+    atual = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "sabemos", "em_aberto", "anote")}
+    novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in itens_novos[:8]]
+    prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
+(números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
+não remova fatos corretos, não invente nada. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
+Hoje (Brasília): {_hoje_brasilia()}. Fusos: {_fusos()}
+
+Matéria atual (PT):
+{json.dumps(atual, ensure_ascii=False)}
+
+Material novo:
+{json.dumps(novos, ensure_ascii=False)}
+
+Devolva JSON:
+{{"mudou": true ou false,
+  "titulo_pt": "...", "linha_fina_pt": "...", "corpo_pt": ["parágrafos, incorporando o novo"], "por_que_importa_pt": "...",
+  "sabemos_pt": ["..."], "em_aberto_pt": ["..."], "anote_pt": ["horário de Brasília com o local entre parênteses"],
+  "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
+  "sabemos_en": ["..."], "em_aberto_en": ["..."], "anote_en": ["..."]}}
+Se "mudou" for false, os demais campos podem ser omitidos."""
+    r, _ = ai.ask(prompt, system=SISTEMA)
+    if not isinstance(r, dict) or not r.get("mudou") or not r.get("corpo_pt"):
+        return False
+    for lang in ("pt", "en"):
+        for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "sabemos", "em_aberto", "anote"):
+            v = r.get(f"{k}_{lang}")
+            if v:
+                art[lang][k] = v
+    art["atualizado_em"] = iso(now_utc())
+    return True
