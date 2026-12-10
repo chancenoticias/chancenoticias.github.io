@@ -16666,7 +16666,7 @@
   "id": "orcamento-de-2027-comissao-aprova-ldo-se-2cdf03",
   "slug": "orcamento-de-2027-comissao-aprova-ldo-sem-travar-emendas-2cdf03",
   "publicado_em": "2026-12-10T00:18:06Z",
-  "atualizado_em": "2026-12-10T00:18:06Z",
+  "atualizado_em": "2026-12-10T06:17:16Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 8,
@@ -16783,13 +16783,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": {
+   "pt": "A aprovação do texto-base da LDO de 2027 mantém a possibilidade de o Executivo conter emendas parlamentares para cumprir metas fiscais. Analistas apontam, contudo, que o controle do ritmo de despesas ainda não aborda a estrutura dos gastos obrigatórios ou medidas de enxugamento da máquina pública. Com a arrecadação em patamares elevados, a sustentabilidade fiscal exigirá debates sobre a eficácia das despesas de longo prazo, de forma a garantir o equilíbrio das contas públicas sem depender exclusivamente de novas receitas.",
+   "en": "The approval of the 2027 Budget Guidelines Law (LDO) baseline text maintains the Executive branch's ability to freeze parliamentary amendments to meet fiscal targets. Analysts point out, however, that controlling the pace of spending still does not address the structure of mandatory expenditures or measures to streamline the public apparatus. With tax revenues at high levels, fiscal sustainability will require debates on the efficiency of long-term spending to ensure the balance of public accounts without relying solely on new revenues.",
+   "em": "2026-12-10T06:17:16Z"
+  }
  },
  {
   "id": "governo-e-congresso-negociam-corte-menor-791b12",
   "slug": "governo-e-congresso-negociam-corte-menor-em-emendas-791b12",
   "publicado_em": "2026-12-10T00:18:18Z",
-  "atualizado_em": "2026-12-10T00:18:18Z",
+  "atualizado_em": "2026-12-10T06:17:15Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 8,
@@ -16881,7 +16885,11 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": {
+   "pt": "As negociações entre governo e Congresso apontam para um corte menor nas emendas parlamentares no âmbito do ajuste fiscal, passando de uma redução estimada inicialmente em R$ 17,2 bilhões para cerca de R$ 5,7 bilhões. O debate evidencia o desafio de conciliar a necessidade de equilíbrio nas contas públicas com a articulação política. Especialistas apontam que, além do volume dos recursos cortados, o debate sobre o orçamento exige critérios mais claros de alocação, foco em entregas mensuráveis e maior rigor na fiscalização e na responsabilização por eventuais falhas na execução das obras, visando a eficiência do gasto público.",
+   "en": "Negotiations between the government and Congress point to a smaller cut in parliamentary amendments within the scope of fiscal adjustment, moving from an initially estimated reduction of R$ 17.2 billion to about R$ 5.7 billion. The debate highlights the challenge of balancing the need for public accounts equilibrium with political articulation. Experts point out that, beyond the volume of resources cut, the debate on the budget requires clearer allocation criteria, a focus on measurable deliveries, and greater rigor in oversight and accountability for any flaws in project execution, aiming for public spending efficiency.",
+   "em": "2026-12-10T06:17:15Z"
+  }
  },
  {
   "id": "nvidia-entrega-relatorio-atrasado-e-redu-39a104",
@@ -17199,6 +17207,222 @@
     "nome": "Variety",
     "titulo": "China's Tencent to Invest $487 Million More Into Ubisoft, Upping Its Ownership Stake in Vantage Studios",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3d5Qmdnc0RWcmRhNXpWV1FOMENSRDZFa09GX3JiajFheUt6TVN3Wnd1VUNEd1R3MUVISnhjMDVJWE9XVFNHT2huZU5rYzN4d1BJT3ZKSVBfb1VCOGdvTmJwWENlbU4wM2g3UDhZSGh4N2ZMY19WSlR2Rk1MbE8wYUpFUHFfbWRLQWxoNzE0TXJjYnZQc1Q3LUFKdzY2UEVfdk00?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "camara-aprova-texto-base-de-pacote-fisca-55c663",
+  "slug": "camara-aprova-texto-base-de-pacote-fiscal-com-taxas-sobre-big-techs-e-55c663",
+  "publicado_em": "2026-12-10T06:17:48Z",
+  "atualizado_em": "2026-12-10T06:17:48Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 10,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Câmara aprova texto-base de pacote fiscal com taxas sobre big techs e bancos",
+   "linha_fina": "Proposta defendida pelo governo federal passou pelo plenário com 361 votos favoráveis e 122 contrários.",
+   "corpo": [
+    "A Câmara dos Deputados aprovou na noite de quarta-feira (9) o texto-base do projeto de lei que integra o pacote fiscal do governo federal. A proposta foi aprovada por 361 votos a favor e 122 votos contrários, além de duas abstenções.",
+    "O projeto original enviado pelo Executivo previa uma arrecadação de R$ 18 bilhões no próximo ano, mas o texto modificado pelo relator estima um ingresso de R$ 17,5 bilhões. A projeção de receita acumulada até 2030 alcança R$ 74,1 bilhões.",
+    "Entre as principais medidas de arrecadação estão a tributação das grandes plataformas digitais, conhecidas como big techs, e a elevação da contribuição sobre o lucro das instituições bancárias."
+   ],
+   "por_que_importa": "Medidas de arrecadação e ajuste fiscal influenciam diretamente as contas públicas, servindo de sinalização para o mercado sobre a trajetória da dívida e a responsabilidade fiscal do governo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A análise de destaques e trechos do projeto votados separadamente pela Câmara dos Deputados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Big techs: Grandes empresas de tecnologia que operam plataformas digitais globais.",
+    "Texto-base: A versão principal de um projeto aprovada antes da análise de destaques e emendas que podem alterar pontos específicos."
+   ],
+   "contexto": [
+    "O projeto de lei faz parte de um conjunto de iniciativas enviadas ao Congresso com o objetivo de melhorar as contas públicas e buscar maior equilíbrio fiscal."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Lower House Approves Fiscal Package Text Targeting Big Tech and Banks",
+   "linha_fina": "The legislative proposal advanced in the chamber with 361 votes in favor and 122 against.",
+   "corpo": [
+    "The Brazilian Chamber of Deputies approved on Wednesday night (9) the base text of a bill that is part of the federal government's fiscal package. The proposal passed with 361 favorable votes and 122 against, alongside two abstentions.",
+    "The original proposal submitted by the administration estimated revenues of R$ 18 billion for the next year, but the text adjusted by the rapporteur projects R$ 17.5 billion. The accumulated revenue estimate through 2030 reaches R$ 74.1 billion.",
+    "Key revenue-raising measures in the text include the taxation of major technology platforms, known as big techs, and an increase in the contribution levied on banking profits."
+   ],
+   "por_que_importa": "Fiscal adjustment measures directly impact public accounts and serve as a key signal to markets regarding government commitment to fiscal responsibility and debt sustainability.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The separate voting of specific amendments and provisions of the project by the Chamber of Deputies."
+   ],
+   "anote": [],
+   "entenda": [
+    "Big techs: Large technology corporations that operate global digital platforms.",
+    "Base text: The primary version of a bill approved prior to the separate voting of specific amendments and provisions."
+   ],
+   "contexto": [
+    "The bill is part of a series of legislative proposals sent to Congress aimed at improving public finances and seeking greater fiscal balance."
+   ]
+  },
+  "chapeu": {
+   "pt": "Fiscal",
+   "en": "Fiscal Policy"
+  },
+  "empresa": null,
+  "tags": [
+   "pacote-fiscal",
+   "camara-dos-deputados",
+   "impostos",
+   "big-techs",
+   "bancos",
+   "economia"
+  ],
+  "entidades": [
+   "Câmara dos Deputados",
+   "Governo Federal",
+   "Paulo Pimenta",
+   "Claudio Cajado",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Câmara aprova projeto de pacote fiscal do governo",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-camara-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-veja-pontos.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos: como votaram os deputados",
+    "url": "https://g1.globo.com/politica/votacoes-no-congresso/noticia/2026/12/09/camara-aprova-texto-base-de-projeto-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-legaliza-vapes-como-votaram-os-deputados.ghtml",
+    "tipo": "noticia",
+    "via": "ap"
+   },
+   {
+    "nome": "Canal MyNews",
+    "titulo": "Câmara aprova imposto para big techs e bancos, mas legaliza os \"vapes\"",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PSmplMk5RV2pMS0dvNHlpS1pCWkRnTWwzOWZoMkdOVFpPWXBCcjVlcGNhNXdtZ0JPYUl1T2xKd0twOEhMb1pPTUM4NXprZ0ZZdkRpVmhn?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Veja como votaram os deputados no projeto de ajuste com tributos sobre big techs, LCIs e LCAs",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-votaram-os-deputados-no-projeto-de-ajuste-com-tributos-sobre-big-techs-lcis-e-lcas.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Câmara aprova projeto de pacote fiscal do governo",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORUp6b0VXZGNaeTVPeUJRR1VES0M5S3pRVGVHQzh6eXFONmdlSVQwM3NvcE5hNmU5WlN1TF9PR0V4XzFfUURJZ0JvMEo3S3RQTHBYQmh0NlRTc2FmbndFTGlZV0twZE9CZmpXbUh3bDNQSHJ6dlNVTTFrbUc1TjI1NWlnN3FNcENpMlNuLTJmWThGYVZ2ZmpPM3BLejVMalN1RS1ic3FlU0p4cDA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Ajuste fiscal: Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos; veja pontos",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSHJpYmNKSUk5eUJvOU5pa0xyQ2Z2QjVlNWJhN0VScThiZHdrYWxORUd2eHFTZUh3UFQwd3c0emlSMUM0OFE5NWk0YlVLeEc0VjVPTUdtZFFWY0Y3VUo1aUgzT0tXTGxJbENuaUVkWkFERkktN1lwN0NwNXgyZ2lqbnZnOXJGdEZSaGhkQjR4TThkamZzNlBtcnd0U0VpNllwT1Q1N2dFNWdhQlVhaVZ1X0w3MkxPQ1NQLThfb2tOMWEtVldzNU5uNi1EQUlOa2RWQTZNcWcyN1hsa29EazVHZ2ZMRkVEV0tNNThmZWxjZkNZZ9IBgAJBVV95cUxQaE04RmZwOVV5dmlmZ1VjVzA1SjNha0YzSm1Uc0h6LXZrSE0ycVRhMTBGOEtaOXhpX3dQejVVZzF0SFdQSVdvNHhHS09HckF6bWhzaW8wTUdnTjh0TzJMbXVUMDFKNUd0RkFReV95QWRuM0xvSjI1MWtvalh1aTk1ZEtzM2VUZ0p3c0VZVDZDazlWQUlnb3dlSGpmaFJ2dk1SNzRkaHdBVF9wWEtMR291OUMtZ3hwaHNxY05JU24wS2M5bFRJYUROTWo2dkVUMFh5ejBsd0RzWEc3NnVnUmwzd0pjeXFYdlJDSlhyN2xHRDBjZ0p1REU4RTEtMWZXSjVj?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "gilberto-gil-recebe-titulo-de-doutor-hon-a61471",
+  "slug": "gilberto-gil-recebe-titulo-de-doutor-honoris-causa-da-usp-a61471",
+  "publicado_em": "2026-12-10T06:17:59Z",
+  "atualizado_em": "2026-12-10T06:17:59Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil e veículos de imprensa",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Gilberto Gil recebe título de doutor honoris causa da USP",
+   "linha_fina": "Cerimônia ocorreu na Cidade Universitária e homenageou o cantor e compositor.",
+   "corpo": [
+    "O cantor, compositor e ex-ministro da Cultura Gilberto Gil recebeu nesta quarta-feira (9) o título de doutor honoris causa pela Universidade de São Paulo (USP).",
+    "A concessão da honraria foi aprovada pelo Conselho Universitário em agosto e teve proposta apresentada pela Escola de Comunicações e Artes (ECA), por meio de seu departamento de cinema, rádio e televisão.",
+    "A solenidade de entrega da honraria acadêmica aconteceu no auditório do Centro de Difusão Internacional, situado na Cidade Universitária."
+   ],
+   "por_que_importa": "O reconhecimento acadêmico a figuras de destaque cultural reforça o papel de instituições públicas de ensino na valorização da produção artística nacional.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A proposta de homenagem destacou a relevância de Gilberto Gil como uma das principais personalidades da cultura do país."
+   ]
+  },
+  "en": {
+   "titulo": "Gilberto Gil receives honorary doctorate from USP",
+   "linha_fina": "Ceremony took place at the University City honoring the singer and songwriter.",
+   "corpo": [
+    "Singer, songwriter, and former Minister of Culture Gilberto Gil received an honorary doctorate from the University of São Paulo (USP) on Wednesday (9).",
+    "The award was approved by the University Council in August following a proposal from the School of Communications and Arts (ECA).",
+    "The academic distinction ceremony was held at the International Diffusion Center auditorium located in the University City."
+   ],
+   "por_que_importa": "Academic recognition of prominent cultural figures reinforces the role of public educational institutions in valuing national artistic production.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The nomination highlighted Gilberto Gil's relevance as one of the country's most significant cultural personalities."
+   ]
+  },
+  "chapeu": {
+   "pt": "Cultura",
+   "en": "Culture"
+  },
+  "empresa": null,
+  "tags": [
+   "gilberto-gil",
+   "usp",
+   "cultura",
+   "universidade"
+  ],
+  "entidades": [
+   "Gilberto Gil",
+   "Universidade de São Paulo"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
+    "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/gilberto-gil-recebe-da-usp-titulo-de-doutor-honoris-causa",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Gilberto Gil recebe da USP título de doutor honoris causa",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWXJIalVqbktQdUtpNVM1NmRLVDU0VUluV0o1MEZPWmwzX2ltcnRFVHdEWUt6cGo0Z1V3SHZRdUJrWVlzTG5QWVNfckdXT0czU1FVd19KRGFweElsM2dia1ZIN2MyWWdjSUJId2Z6YnY5cHpPX3hqaWdfT1hQdkIwbGZOakVYYVZrQ0J1RmtHc0xjV2xodEp5UjVsX0pVLVQzaGdjWmNGUzl5VmpEU2JlcThPakY?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVElMeGFZVlIxRE8wcVJnS3lOUF9wb25hdTd0c3A4Tm5raThUUms2Z1VTUnhERHdtNGxIakVmWlBCZGRoM1pGanZ3QmozbV9NUmpmSlo4WWhuWUQyeEdLZTlVY2J6R0Ztc21vSG5hRkN2NWx2Rmo3ZzNUQWFvTFp5aXFySWw3VE5uYXVDZXVLVXFkaWNEa0NkaURXUnRGalptZFdVcEV3MGRJTF9YajI0dmthSkJ4c0VxV0IyTklRcUI3TkhUZ2UyZVlLX2cwczjSAd4BQVVfeXFMT3p6UHNFQlRKYVI1akNWYkQyeVdpSmdNNzFHTVh6LWlzYkhoS3RRNFpqRGwzX1Frb3pUNmdnLWttaXhvNDRQU1FDOGE2MFZWbkxJS1UxcnFVdkx6MkJEd1VDTGFMTTE5Vks5OU5IbEpZaHBfcTIzVDhpanJ4cDJfajdJSmRWaUFXY3AzaGdsVWFVUk84THBKdDRIT2tSc0J1V0ZycWJFXzVYeG5GMTY2VGZWNDc1V3hyc3ZMeFkzMi1lZHlPblF3bHJJVEV1NWtvb0t6cnF4RWI4cFlfVW5B?oc=5",
     "tipo": "checagem"
    }
   ],
