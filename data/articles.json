@@ -15215,52 +15215,7 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null,
-  "impacto": {
-   "gerado_em": "2026-12-10T09:51:58Z",
-   "setores": [
-    {
-     "setor_pt": "Consumo e Varejo",
-     "setor_en": "Consumer and Retail",
-     "empresas": [
-      "MGLU3"
-     ],
-     "tendencia": "neutro",
-     "mecanismo_pt": "A fixação da alíquota em 10,5% pode influenciar a formação de preços para o consumidor final, embora regimes diferenciados previstos na reforma possam mitigar impactos diretos nas margens das empresas.",
-     "mecanismo_en": "Setting the reference rate at 10.5% could influence consumer pricing, although differentiated regimes under the reform may mitigate direct impacts on corporate margins.",
-     "fonte": null
-    },
-    {
-     "setor_pt": "Indústria",
-     "setor_en": "Industrials",
-     "empresas": [
-      "WEGE3",
-      "SUZB3"
-     ],
-     "tendencia": "favoravel",
-     "mecanismo_pt": "A expectativa de maior eficiência arrecadatória e a autofiscalização incentivada pelo novo modelo tributário podem trazer maior previsibilidade operacional para o setor produtivo.",
-     "mecanismo_en": "The expectation of greater collection efficiency and self-inspection incentivized by the new tax model could bring greater operational predictability for the industrial sector.",
-     "fonte": null
-    }
-   ],
-   "fontes": [],
-   "pt": {
-    "resumo": "A aprovação da alíquota de referência da CBS pelo Senado pode gerar reações mistas na B3, com foco na dinâmica de repasse de preços e na carga tributária corporativa a partir de 2027. O avanço da reforma tributária exige monitoramento setorial, sem configurar tendência generalizada de alta ou baixa.",
-    "observar": [
-     "Apreciação do texto da CBS no plenário do Senado Federal.",
-     "Detalhes sobre os regimes diferenciados e alíquotas reduzidas para setores específicos.",
-     "Alinhamento final das projeções fiscais com o Orçamento de 2027."
-    ]
-   },
-   "en": {
-    "resumo": "The Senate's approval of the CBS reference rate may generate mixed reactions on B3, focusing on price-passing dynamics and corporate tax burdens starting in 2027. The advancement of the tax reform requires sector-specific monitoring without driving a generalized market trend.",
-    "observar": [
-     "Senate floor vote on the CBS legislative text.",
-     "Details regarding differentiated regimes and reduced rates for specific sectors.",
-     "Final alignment of fiscal projections with the 2027 Budget."
-    ]
-   }
-  }
+  "comentario": null
  },
  {
   "id": "camara-dos-eua-aprova-financiamento-temp-f1e627",
@@ -17467,75 +17422,7 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null,
-  "impacto": {
-   "gerado_em": "2026-12-10T09:47:47Z",
-   "setores": [
-    {
-     "setor_pt": "Bancos e Instituições Financeiras",
-     "setor_en": "Banks and Financial Institutions",
-     "empresas": [
-      "ITUB4",
-      "BBDC4",
-      "SANB11",
-      "BBAS3"
-     ],
-     "tendencia": "desfavoravel",
-     "mecanismo_pt": "A proposta eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) aplicável ao setor bancário, o que pode pressionar os resultados financeiros das instituições.",
-     "mecanismo_en": "The proposal raises the CSLL tax rate on banks from 20% to 25%, which could pressure the financial results of these institutions.",
-     "fonte": "Gazeta do Povo"
-    },
-    {
-     "setor_pt": "Agronegócio",
-     "setor_en": "Agribusiness",
-     "empresas": [
-      "AGXY3"
-     ],
-     "tendencia": "desfavoravel",
-     "mecanismo_pt": "O texto estabelece a inclusão da renda agrícola de pessoas físicas no imposto mínimo para rendas anuais superiores a R$ 600 mil, podendo impactar produtores de alta renda.",
-     "mecanismo_en": "The text includes the agricultural income of individuals in the minimum tax for annual incomes above R$ 600,000, which may impact high-income producers.",
-     "fonte": "O Globo"
-    }
-   ],
-   "fontes": [
-    {
-     "nome": "Instagram",
-     "titulo": "A quarta-feira (9) foi marcada pela \"Superquarta\", com o mercado de olho nas taxas de juros do Brasil e dos Estados Unidos, além do novo pacote de corte de gastos do governo brasileiro. Confira o resumo do fechamento do mercado de forma simples: 💵 Dó",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54R0tmOGdWWEhaangtNHp0MXVCc05KWnhpV3JpX1I5Rm5CLXVuU0hTd0VwOEFaSUFOV29mbnFhNldlSGtZUXRneTdoRTNIY21HWjY0M19n?oc=5"
-    },
-    {
-     "nome": "Gazeta Mercantil",
-     "titulo": "Pacote fiscal: Câmara aprova urgência para taxar big techs, bancos e altas rendas do agro",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0lQd0t2blJWN29wVnFHM1F0alRmNjNQZEdXOGRvRkY5NXdKTXRrWXN6ZW5FMFl0cmRTQmp2RlUxTEdIemYteGF5SDVBeFhyMlkyUWh5a3NSYUV6N2tqMndrdVppcTBLc1Vqc0VOTkstVk1IYjZTMmRfM0hSc1AwRQ?oc=5"
-    },
-    {
-     "nome": "www.youtube.com",
-     "titulo": "Taxação das big techs e bancos: o que muda com o PL 6155/2026",
-     "url": "https://www.youtube.com/watch?v=b0Lks5cOQjE"
-    },
-    {
-     "nome": "tmc.com.br",
-     "titulo": "Câmara aprova urgência de pacote fiscal que tributa big techs e bancos",
-     "url": "https://tmc.com.br/politica/camara-urgencia-pl-6155-pacote-fiscal-big-techs-bancos"
-    }
-   ],
-   "pt": {
-    "resumo": "A aprovação do texto-base do pacote fiscal tende a gerar reações mistas na B3, com foco nos impactos específicos sobre os setores diretamente tributados. O andamento das medidas de arrecadação serve como sinalização para a trajetória fiscal do país.",
-    "observar": [
-     "A votação de eventuais destaques e emendas na Câmara dos Deputados.",
-     "A tramitação subsequente do projeto no Senado Federal.",
-     "A efetivação das estimativas de arrecadação fiscal informadas pelo governo."
-    ]
-   },
-   "en": {
-    "resumo": "The approval of the fiscal package's base text tends to generate mixed reactions on the B3, focusing on the specific impacts on directly taxed sectors. The progress of revenue measures serves as a signal for the country's fiscal trajectory.",
-    "observar": [
-     "The voting on potential amendments in the Chamber of Deputies.",
-     "The subsequent progress of the bill in the Federal Senate.",
-     "The realization of the fiscal revenue estimates provided by the government."
-    ]
-   }
-  }
+  "comentario": null
  },
  {
   "id": "gilberto-gil-recebe-titulo-de-doutor-hon-a61471",

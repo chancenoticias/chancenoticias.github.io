@@ -95,7 +95,9 @@ Devolva JSON:
         s["empresas"] = _tickers_validos(s.get("empresas") or [], state)[:4]
         s["fonte"] = nomes.get((s.get("fonte") or "").strip().lower())  # só vale fonte que está no material
         setores.append({k: s.get(k) for k in ("setor_pt", "setor_en", "empresas", "tendencia", "mecanismo_pt", "mecanismo_en", "fonte")})
-    if len(setores) < 2:
+    # qualidade mínima: 3 setores e ao menos uma avaliação atribuída a fonte real; senão, melhor não publicar
+    if len(setores) < 3 or not any(s.get("fonte") for s in setores):
+        log("  impacto descartado: material fraco (setores:", len(setores), ")")
         return False
     usados = {s["fonte"] for s in setores if s.get("fonte")}
     fontes = []
