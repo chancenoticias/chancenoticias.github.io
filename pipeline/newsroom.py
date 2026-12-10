@@ -207,6 +207,10 @@ Seja COMPLETO com o que o material traz: inclua todos os números relevantes (ta
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
 
+TÍTULO E LINHA FINA SÃO PROMESSAS: o corpo tem de entregar exatamente o que eles anunciam (se o título diz "detalha",
+o corpo traz os detalhes; se cita um número, o corpo explica de onde ele vem). Escreva o corpo primeiro e o título
+depois; se o material não sustentar uma promessa, troque o título pelo que o material sustenta.
+
 PROVENTOS (dividendos, JCP, recompra): o leitor quer o serviço — valor por ação, divisão entre JCP e dividendos,
 data-com (último dia com direito), data ex e datas de pagamento; ponha as datas no "anote". Se o material não trouxer
 algum desses dados, NÃO invente: liste o que falta em "em_aberto".
@@ -319,7 +323,7 @@ def atualizar(ai, art, itens_novos):
     novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in itens_novos[:8]]
     prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
 (números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
-não remova fatos corretos, não invente nada. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
+não remova fatos corretos, não invente nada. O corpo tem de entregar o que o título e a linha fina anunciam; se mudar o título, mude para o que o corpo sustenta. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
 Hoje (Brasília): {_hoje_brasilia()}. Fusos: {_fusos()}
 
 Matéria atual (PT):
