@@ -287,6 +287,26 @@ def ciclo():
         log("mercado falhou neste ciclo:", repr(e)[:200])
 
     # 6. limpeza e gravação
+    # junção manual de duas matérias sobre o mesmo fato (JUNTAR="fica,sai", partes dos endereços)
+    juntar = [x.strip() for x in (os.environ.get("JUNTAR") or "").split(",") if x.strip()]
+    if len(juntar) == 2 and ai is not None:
+        fica = next((a for a in artigos if juntar[0] in a["slug"]), None)
+        sai = next((a for a in artigos if juntar[1] in a["slug"]), None)
+        if fica and sai and fica is not sai:
+            item = {"publisher": ", ".join(f.get("nome") or f.get("veiculo") or "" for f in sai.get("fontes", [])[:4]),
+                    "title": sai["pt"]["titulo"], "summary": " ".join(sai["pt"].get("corpo") or [])}
+            try:
+                atualizar(ai, fica, [item])
+            except Exception as e:
+                log("junção: texto não reescrito:", repr(e)[:120])
+            urls = {f["url"] for f in fica.get("fontes", [])}
+            fica.setdefault("fontes", []).extend(f for f in sai.get("fontes", []) if f["url"] not in urls)
+            artigos = [a for a in artigos if a is not sai]
+            redir = load_json("redirecionamentos.json", {}) or {}
+            redir[sai["slug"]] = fica["slug"]
+            save_json("redirecionamentos.json", redir)
+            log("junção:", sai["pt"]["titulo"], "->", fica["pt"]["titulo"])
+
     # página "Impacto no mercado (B3)" para as notícias grandes do dia (no máx. 2 por dia)
     try:
         b3.atualizar()  # carteiras da B3: no máx. 1x por semana

@@ -292,6 +292,14 @@ def build(artigos, max_home=80):
         (OUT / dest).parent.mkdir(parents=True, exist_ok=True)
         (OUT / dest).write_text(html, encoding="utf-8")
 
+    # matérias juntadas/retiradas: o endereço antigo leva à matéria que ficou (links já compartilhados não quebram)
+    for velho, novo in (load_json("redirecionamentos.json", {}) or {}).items():
+        for dest, alvo in ((f"materia/{velho}.html", f"{novo}.html"), (f"en/story/{velho}.html", f"{novo}.html")):
+            (OUT / dest).parent.mkdir(parents=True, exist_ok=True)
+            (OUT / dest).write_text(f'<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex">'
+                                    f'<meta http-equiv="refresh" content="0; url={alvo}"><link rel="canonical" href="{alvo}">'
+                                    f'<a href="{alvo}">Esta matéria foi incorporada a outra. Abrir.</a>', encoding="utf-8")
+
     portal = montar_portal(artigos[:max_home])
     render("index.html", "index.html", "pt", "", escopo="global", **portal)
     render("index.html", "en/index.html", "en", "../", escopo="global", **portal)
