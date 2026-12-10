@@ -15215,7 +15215,74 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "impacto": {
+   "gerado_em": "2026-12-10T09:47:02Z",
+   "setores": [
+    {
+     "setor_pt": "Consumo e Varejo",
+     "setor_en": "Consumer and Retail",
+     "empresas": [
+      "MGLU3",
+      "AMER3",
+      "ASAI3"
+     ],
+     "tendencia": "neutro",
+     "mecanismo_pt": "A definição da alíquota efetiva para a cesta padrão de consumo pode influenciar os custos repassados ao consumidor final, embora tratamentos diferenciados previstos na reforma possam mitigar impactos.",
+     "mecanismo_en": "The definition of the effective rate for the standard consumption basket may influence costs passed on to the final consumer, although differentiated treatments provided in the reform could mitigate impacts.",
+     "fonte": "O Globo"
+    },
+    {
+     "setor_pt": "Indústria e Bens de Capital",
+     "setor_en": "Industry and Capital Goods",
+     "empresas": [
+      "WEGE3"
+     ],
+     "tendencia": "favoravel",
+     "mecanismo_pt": "A substituição de tributos e a expectativa de autofiscalização com foco no aproveitamento de créditos tributários tendem a conferir maior previsibilidade operacional.",
+     "mecanismo_en": "The replacement of taxes and the expectation of self-inspection focused on the use of tax credits tend to provide greater operational predictability.",
+     "fonte": "Migalhas"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "G1",
+     "titulo": "Dólar reduz queda e fecha a R$ 5,69 após anúncio do novo pacote fiscal; Ibovespa inverte sinal e cai",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xUVdFNjZnUlBxNVhqLVdSM1lsYmx6NHFITDg4YVRsVy02WHl4X25ZMW5CMkFQSF9NRG1ETFkyWnZlQ29WNXNUeXNhb09UUU5tMmxQMkhTNjFNZks0TW9venkwT2hQb2h3TjFuUkUwSDZJM2dOUHowM9IBhwFBVV95cUxPbVo0TWlHcUxVelNSYnZCV3NLd2ZKMHRxQmlhb1Z6VFVPeUNCMG41ekY3dWhsTWtoOWE2X01SbGRNdUF1S1JOMXNkXzJiZ2s3UUdFOGJTenNOYWZTZEVudTNuaDFtNkpLSXhXVGZmMFlmODNZVzZkb3FaTUMxVUlwRlJRTjdhRDQ?oc=5"
+    },
+    {
+     "nome": "Exame",
+     "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% da CBS",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzNlQ0F0MWc1ZGtrcFJPYmhMZGJETlV1UFJZRXYtOE5pb2xYaUFFbWQ1emZhMUUtTWduWkRGdzZIemJaLUllRzJlcU1UMWFBQUpCQzZJMklqb1VkTFJvcjZ5WHJ1eW9xNGZBX216d1hPYll5OUtUUElNVHkzdWdXN3ZJOTUwR3IxZlZR?oc=5"
+    },
+    {
+     "nome": "Money Times",
+     "titulo": "Tempo real: Ibovespa interrompe sequência de quedas e fecha no azul à espera de Copom",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5"
+    },
+    {
+     "nome": "g1.globo.com",
+     "titulo": "Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário | G1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml"
+    }
+   ],
+   "pt": {
+    "resumo": "A aprovação da alíquota de referência de 10,5% para a CBS no Senado tende a influenciar o planejamento tributário das empresas a partir de 2027. O desdobramento pode gerar reações distintas por setor, dependendo de regimes diferenciados e da eficiência na arrecadação.",
+    "observar": [
+     "Apreciação e votação da matéria no plenário do Senado.",
+     "Detalhes sobre os regimes diferenciados e alíquotas reduzidas para setores específicos.",
+     "Monitoramento das contas públicas e projeções de arrecadação para o orçamento de 2027."
+    ]
+   },
+   "en": {
+    "resumo": "The approval of the 10.5% reference rate for the CBS in the Senate tends to influence corporate tax planning starting in 2027. The development may trigger different reactions by sector, depending on differentiated regimes and collection efficiency.",
+    "observar": [
+     "Deliberation and voting on the matter in the Senate plenary.",
+     "Details on differentiated regimes and reduced rates for specific sectors.",
+     "Monitoring of public accounts and revenue projections for the 2027 budget."
+    ]
+   }
+  }
  },
  {
   "id": "camara-dos-eua-aprova-financiamento-temp-f1e627",
@@ -17422,7 +17489,75 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "impacto": {
+   "gerado_em": "2026-12-10T09:47:47Z",
+   "setores": [
+    {
+     "setor_pt": "Bancos e Instituições Financeiras",
+     "setor_en": "Banks and Financial Institutions",
+     "empresas": [
+      "ITUB4",
+      "BBDC4",
+      "SANB11",
+      "BBAS3"
+     ],
+     "tendencia": "desfavoravel",
+     "mecanismo_pt": "A proposta eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) aplicável ao setor bancário, o que pode pressionar os resultados financeiros das instituições.",
+     "mecanismo_en": "The proposal raises the CSLL tax rate on banks from 20% to 25%, which could pressure the financial results of these institutions.",
+     "fonte": "Gazeta do Povo"
+    },
+    {
+     "setor_pt": "Agronegócio",
+     "setor_en": "Agribusiness",
+     "empresas": [
+      "AGXY3"
+     ],
+     "tendencia": "desfavoravel",
+     "mecanismo_pt": "O texto estabelece a inclusão da renda agrícola de pessoas físicas no imposto mínimo para rendas anuais superiores a R$ 600 mil, podendo impactar produtores de alta renda.",
+     "mecanismo_en": "The text includes the agricultural income of individuals in the minimum tax for annual incomes above R$ 600,000, which may impact high-income producers.",
+     "fonte": "O Globo"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Instagram",
+     "titulo": "A quarta-feira (9) foi marcada pela \"Superquarta\", com o mercado de olho nas taxas de juros do Brasil e dos Estados Unidos, além do novo pacote de corte de gastos do governo brasileiro. Confira o resumo do fechamento do mercado de forma simples: 💵 Dó",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54R0tmOGdWWEhaangtNHp0MXVCc05KWnhpV3JpX1I5Rm5CLXVuU0hTd0VwOEFaSUFOV29mbnFhNldlSGtZUXRneTdoRTNIY21HWjY0M19n?oc=5"
+    },
+    {
+     "nome": "Gazeta Mercantil",
+     "titulo": "Pacote fiscal: Câmara aprova urgência para taxar big techs, bancos e altas rendas do agro",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX0lQd0t2blJWN29wVnFHM1F0alRmNjNQZEdXOGRvRkY5NXdKTXRrWXN6ZW5FMFl0cmRTQmp2RlUxTEdIemYteGF5SDVBeFhyMlkyUWh5a3NSYUV6N2tqMndrdVppcTBLc1Vqc0VOTkstVk1IYjZTMmRfM0hSc1AwRQ?oc=5"
+    },
+    {
+     "nome": "www.youtube.com",
+     "titulo": "Taxação das big techs e bancos: o que muda com o PL 6155/2026",
+     "url": "https://www.youtube.com/watch?v=b0Lks5cOQjE"
+    },
+    {
+     "nome": "tmc.com.br",
+     "titulo": "Câmara aprova urgência de pacote fiscal que tributa big techs e bancos",
+     "url": "https://tmc.com.br/politica/camara-urgencia-pl-6155-pacote-fiscal-big-techs-bancos"
+    }
+   ],
+   "pt": {
+    "resumo": "A aprovação do texto-base do pacote fiscal tende a gerar reações mistas na B3, com foco nos impactos específicos sobre os setores diretamente tributados. O andamento das medidas de arrecadação serve como sinalização para a trajetória fiscal do país.",
+    "observar": [
+     "A votação de eventuais destaques e emendas na Câmara dos Deputados.",
+     "A tramitação subsequente do projeto no Senado Federal.",
+     "A efetivação das estimativas de arrecadação fiscal informadas pelo governo."
+    ]
+   },
+   "en": {
+    "resumo": "The approval of the fiscal package's base text tends to generate mixed reactions on the B3, focusing on the specific impacts on directly taxed sectors. The progress of revenue measures serves as a signal for the country's fiscal trajectory.",
+    "observar": [
+     "The voting on potential amendments in the Chamber of Deputies.",
+     "The subsequent progress of the bill in the Federal Senate.",
+     "The realization of the fiscal revenue estimates provided by the government."
+    ]
+   }
+  }
  },
  {
   "id": "gilberto-gil-recebe-titulo-de-doutor-hon-a61471",
