@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-10",
-  "chamadas": 120,
+  "chamadas": 121,
   "com_busca": 0
  },
  "editorial": {
@@ -13924,7 +13924,27 @@
   "81a42884bcc310bc": "2026-12-10T23:15:02Z",
   "e6faf21ed60e0517": "2026-12-10T23:15:03Z",
   "76318b90e46fefb6": "2026-12-10T23:15:03Z",
-  "328f37ab4c98d8bf": "2026-12-10T23:15:03Z"
+  "328f37ab4c98d8bf": "2026-12-10T23:15:03Z",
+  "b4c1865f94c639a2": "2026-12-10T23:17:19Z",
+  "364ab5e14875817f": "2026-12-10T23:17:30Z",
+  "f272479650b8f854": "2026-12-10T23:17:30Z",
+  "203a784401e0585f": "2026-12-10T23:17:30Z",
+  "29c30db07f8c6b16": "2026-12-10T23:17:30Z",
+  "cb2f2f9f4607e0e4": "2026-12-10T23:17:30Z",
+  "8f8366552449fcab": "2026-12-10T23:17:30Z",
+  "672270e513defb3a": "2026-12-10T23:17:30Z",
+  "04081dd8855c4ba5": "2026-12-10T23:17:30Z",
+  "8e3ea6249284b63d": "2026-12-10T23:17:30Z",
+  "03a7e944d6ea28f1": "2026-12-10T23:17:30Z",
+  "67de78ed94ea7f09": "2026-12-10T23:17:30Z",
+  "0969c3f2acdb2d55": "2026-12-10T23:17:30Z",
+  "4649ef9ba6917b50": "2026-12-10T23:17:30Z",
+  "75cb46fd1601f2c1": "2026-12-10T23:17:30Z",
+  "532c53874b1a7e0a": "2026-12-10T23:17:30Z",
+  "0912cf5522c7d583": "2026-12-10T23:17:30Z",
+  "2bb4b9d8feb57913": "2026-12-10T23:17:30Z",
+  "bb04a55413057738": "2026-12-10T23:17:31Z",
+  "50c989efc9803bd7": "2026-12-10T23:17:32Z"
  },
  "pool": [
   {
@@ -13986,18 +14006,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "187045177525bc6e",
-   "title": "OpenAI ignorou alertas sobre ataque a escola no Canadá meses antes de massacre, diz jornal",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/openai-ignorou-alertas-sobre-ataque-a-escola-no-canada-meses-antes-de-massacre-diz-jornal.shtml",
-   "summary": "A OpenAI , empresa responsável pelo ChatGPT , decidiu não avisar a polícia canadense sobre conversas em que uma adolescente descrevia planos de cometer assassinatos em massa . Meses depois, ela atacou uma escola na província da Colúmbia Britânica , no Canadá , matando seis pessoas. A informação é de uma investigação publicada pelo jornal The Wall Street Journal nesta segunda-feira (8). Leia mais (12/10/2026 - 12h17)",
-   "date": "2026-12-10T15:17:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "f0bdd1ca31c9add3",
@@ -14852,210 +14860,6 @@
    "region": "brasil"
   },
   {
-   "id": "d5f074a59702520f",
-   "title": "Lista de participantes ativos do Pix.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORjdyZ2E2eW9jU2JHdXE5aUpqNklicG42cWcxb0Q1QXZWZXZUeXFMTXpqSHNBYlUxeDRIN29kZ0J1RnpSUHBXb0wyRWNEUXFid3RhS0RFV1ltam5fd1ZsWF90dlQ4SnZGX1ZFa0VaOE1CckI0bnQ3YWJlLW8xRDNVWDdIcEJqLVpRV1AyMEZnWGc2NFBzcnVKUDg2anFsQzl4WkdHUHljc0lweFpmZ2d4TlpVWmdQU3ZkLVBuaDEwWUpCOFFTdkk2XzZ5Rlh4c3Rx?oc=5",
-   "summary": "Lista de participantes ativos do Pix. Banco Central do Brasil",
-   "date": "2026-12-10T15:16:23Z",
-   "publisher": "Banco Central do Brasil",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2815ed8c5b6ab2d4",
-   "title": "Soluções Baseadas na Natureza é tema de encontro entre equipes técnicas de São Paulo e Guarulhos",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPLXhGaVJHR0d1YjJKMEpUckxUV3V6Zm5NZVp2b1JvU2YtYXcwU1FjSnkyX0tDQ0VNQ3RueHBKbnVyOGxFSVZzUC1oUnZucV9HVjRQYmdkTTlxTGMtZTRiYlVYSDZpYktpeENfcFQ2WXRZOTNaelRPa3VzOFpfVGZkd2FncjdXSGxxOFlXaDdjRkljMnhHTkxPUWtIT2lDQ2VjNWIyNk10cFZUVVVCNXRUUk4xTGRsaGZEcWNveGptRW5MYUxhZ2FCQ1pvdXVlVlVRNEY5a1JURFhSV0dRMnFMbTFyNFhNSGYtbHFxczZVVjJzN05SYUdGUzRQNEExYWs?oc=5",
-   "summary": "Soluções Baseadas na Natureza é tema de encontro entre equipes técnicas de São Paulo e Guarulhos Prefeitura de São Paulo",
-   "date": "2026-12-10T16:22:07Z",
-   "publisher": "Prefeitura de São Paulo",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "62724ee7094e262c",
-   "title": "Acervo de Carolina Maria de Jesus passa por ação de restauro, conservação e digitalização",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZklyZmU5VGNMSkVjZWJkVzBWSWtReGJybDFBRVlnSkM3NDJOa19kMDNGejdoNHdFNGQ1NFYzRHk4Wk8wYjg3QlpjMWZjS0hydnJVTUl3S0doYlpWSkNqOG1OSTJ1SUMtbGhhZkV1emxmVzF2dndURl9SdFg3MjhKcW1JNW9zRHViRVdBcUxJX2V4YkpSSjdMMFg2N3dJalVNcUwwZk5hOW1sdUh1Wldhc1RIUWR5TldLYUw1VVhLTFpvVjZwQkFaZ3pXV1RhdTNHWHBEV21B?oc=5",
-   "summary": "Acervo de Carolina Maria de Jesus passa por ação de restauro, conservação e digitalização www.gov.br",
-   "date": "2026-12-10T16:01:48Z",
-   "publisher": "www.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c03f9fbd51f6ca0f",
-   "title": "WhatsApp Image 2026-12-10 at 11.51.25.jpeg — Ministério da Justiça e Segurança Pública",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNWxrd0wybExNNzJGcUxQa0E4Si1nbHNqcVQxZmlLYUdCYUEtZWRSRFdjYTAtMUhwSjR2bHp3T3ozMTJvbXNaZ3FXQThPNlJyalc1R19xZFE3aUxHQ3pqeUhCbThIdHpINUFkUU9rMjh3bWRKVWdwVTRmRzF1aVRHNHdRNk9JVi0tbUpINnpvRmlqcmUxc2h2TkYwNXNad0ZUX1NnYmJNRHBUNjRpbjdOUVBOQlZoYklLM2xhNDVIa1RlYWJzTkZPMGx3ZUcyMzZ2Sm03QTZYMDVOMjZvcF9wdUlvUV9VODB2TmQ3OXV1Y2k4alVQaGhla3N0bnJKb29Vb21vRkJ0bUNZZDNqdUpsV3JmRDZ5MGlwOGhN?oc=5",
-   "summary": "WhatsApp Image 2026-12-10 at 11.51.25.jpeg — Ministério da Justiça e Segurança Pública www.gov.br",
-   "date": "2026-12-10T15:49:00Z",
-   "publisher": "www.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1217580369faeabd",
-   "title": "Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxNOTZTWVk1LVdEVDA2ckRKN0N5aXZUWjBKdnNHZVpSMkNIcGZrM3dsOVFDMUpBenozWGJvYzJzekZ1b0xpNnBSTU5mN1VOSURYNDBWbEhYYWVmNWxldGR3VzBNRjJ6RUh3UU9XVXkzbFU0Wk5MQzZXV3VIQWtaMTV3aHdmbHBtSk5adzN3UGN4Sm9CeGpmUEQzT3duS0dTa05ybVdESEVDb3RYby1LOFc0M25jSVdsU3pyV2ZGSVdWRGFWR19XOFhRcnVaSXBLWFVFNWFQVllDSjNJNWRPM1h3THRUbnk2YXh4dFczSXVWM3I3WjRBd09vRUxqbjNRMktpcURIazlTM2xZelBreXNJQkM5RHBhUF9MUkZieGxsTnFmbVZKN2wxSXY5SzgxVzl2UHpicFRxV3BFY0RCb295RHJYSUZLdy1hR2g5T1Y5YW13enNmUGxCVHBxcXFnaGRhaFJnMUwzZ1ZreXdJMHhKLW81cVl3TktNUU82bTRTN2Vkd0h5em5vcHFmN1dCLTRFS3NyVm5oazU3LXhCMjhpLXVvYm9nYTkzbjVkaG1ocTVQUWNMNXVHOTZUaVMydzAzc3RickZONHBzX1YtQk1jaEtiN0xoVU9BaEM5aUFlUWlBaTdva1pQN3VrRFlWSXl6VnZ1ckhtMTU?oc=5",
-   "summary": "Notícias Secretaria da Educação de SP",
-   "date": "2026-12-10T16:20:39Z",
-   "publisher": "Secretaria da Educação de SP",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3797d2381163e1c8",
-   "title": "Liberte Nosso Sagrado: MDHC realiza lançamento de dossiê que detalha perseguição do Estado aos povos de terreiro durante a Era Vargas",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSEpoMlFzc2liWHlxOHpFeHMzSEJWOWRjY2E4SDlFQ0lJU1otQnJIVnNrRWlHcjNMZ24yRlpoeXh1YWVDa3JtN3JGU3lGRUZWLXZNVFN6UlNPUWJUd1hnX3lIQm5yYWk3V2ZUYUI2UTdqV3lUNk9Ga0xTdV9SeXFGb2x4eXNHcHRJN0kwSmFNT0ctM0tzVFVtMTE2REFYYkF3Rlg1cEk4b2lCdmUyOG5pS1JHaWVqZTlNZi1zLUk1SnhoOEpaOVNtTmlvbkZsbk9yR0d4MU5vZVVCMDN0WFNnWmZweTZVV215VEhYc1VUR2Z4TjRzTmNJMGFEZ1FMcTFTZWhJMHpEcWRPUXV4MHE3dFZ6TzRmZUdjVC1XVGRB?oc=5",
-   "summary": "Liberte Nosso Sagrado: MDHC realiza lançamento de dossiê que detalha perseguição do Estado aos povos de terreiro durante a Era Vargas www.gov.br",
-   "date": "2026-12-10T15:19:00Z",
-   "publisher": "www.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5e1a9ced2623d6f1",
-   "title": "Assinada ordens de serviço para reforma de cobertura de 3 UBSs; quarta está em fase de licitação",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPY3dNOTdWVUNuY1BkNHBpR0NfWEtoRkFITVJmeXk1emN3bFY5aEwwYU9IZmxWeXIyNlhnZUdsQU1uM05jNnBBSVlqdDVLZHdTU1hISXhVTGxkV3cwcjIxTmI3NUp1eHZLMWhPUVlsT3lZZ3RIcnVQOVc2emdDVGFWYzEyLXRZRTFiZzdzbFhDdDdBZXNZaTg5N3RLY183MURZRnVjWWZTSUM4eWVOQzRDRzM0VG1WeEV5ZENuZER2TnNLTldDcDdIVXQ1R0J2YTQ3dDVicDdHaEwyRTVsRGpMZmptQWNocUo3YVhLaHJJdDU?oc=5",
-   "summary": "Assinada ordens de serviço para reforma de cobertura de 3 UBSs; quarta está em fase de licitação Prefeitura de Sarandi",
-   "date": "2026-12-10T16:25:47Z",
-   "publisher": "Prefeitura de Sarandi",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e0f089b9d91dfa2d",
-   "title": "PMGO desarticula garimpo ilegal com apreensões superiores a R$ 3 milhões – Secretaria de Segurança Pública",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmdCWWJrREQxblFHNGM2TzlqRDFpX3RIbUFUc1FoSnUtWEV3d2VQOXN6c2gzYUFkd3dsZ1hGVnllUTl1MXhCMWNNZWZhY1VRMHliSHlPV1ltbHFjV1lLYWRvdVhUODNvRDdfaXhlZVhjbVk4UlQ3QVhDZXFwRVFXc3hiQlMtanFHTWp0V2VvT2hZeklYYUlSYjFEci02ZWdyTk43NDNB?oc=5",
-   "summary": "PMGO desarticula garimpo ilegal com apreensões superiores a R$ 3 milhões – Secretaria de Segurança Pública Goias.GOV",
-   "date": "2026-12-10T16:22:03Z",
-   "publisher": "Goias.GOV",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c9fd15d5b139fa08",
-   "title": "ÁUDIO: Bahia conquista cinco medalhas no Campeonato Sul-Americano de Wrestling 2026",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelVRcnpYVlZPZ0hWNzAydmZORzYwNUV1Tm1sbFBsRG5JeFB6ZmlJcEdYeWh0Xy1SX2ZSLUVjaVJtRE5pSnlPNWdmYTNxdHFwRmxsMThoNDgwSFBvVmdfWG1zWE5FM01TTnBqMlVKTFowM1pLb2hTU1M5VEp2V3d2R1B6eDdDaF82QU5zczFVajJNaWQ0YncyU2ZyRzZ5eWxCWGd0SzlUb1E1Z0s0VkhlZnQ5ZWx5MmdCYjB1WXl1UkxQa2s?oc=5",
-   "summary": "ÁUDIO: Bahia conquista cinco medalhas no Campeonato Sul-Americano de Wrestling 2026 ba.gov.br",
-   "date": "2026-12-10T16:42:10Z",
-   "publisher": "ba.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e261c0066bd14608",
-   "title": "SEI_7220396_Termo_Aditivo_01_2026.pdf — Ministério da Integração e do Desenvolvimento Regional",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb3Q1Yzc0Tk5BZ3F5dVR4MkRJcjR3d3MyMGZzT09COTJraTJZOUlDamNCMldCRGpHaml4NzNScmtOWXk1S29rM19OWkJ5VFdJd3liU3Z4SGFTZHA3ejFnbmpzREhaME8xT1RrUnd1bUZCdkY4S2d4czZfVjZLWTVZLVN6MjdUMFpJZXNub0NsMHNzd0o0MEE3WFZyOFE0QURpQmRkTjdUWVROa054dFI0bTBkcGJRLVpwQ3BMQVFCcExWQkx6Q1JTc2lkZWEydGpTLU50M0J4SlB6V0o3Q1pZRGlsdVRyUQ?oc=5",
-   "summary": "SEI_7220396_Termo_Aditivo_01_2026.pdf — Ministério da Integração e do Desenvolvimento Regional www.gov.br",
-   "date": "2026-12-10T15:42:00Z",
-   "publisher": "www.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e8730cd44586fbec",
-   "title": "Inscrições para candidaturas aos Conselhos Gestores de sete Parques Naturais e do Refúgio de Vida Silvestre Anhanguera estão abertas",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUTBtb1RqMk5kY1ltU29jamk0TGlwdTMtbi1xcUhkVHg4QVdnYVVxcS1JM2FXU1RzejNQY1o4RDl2bm1MS0lJNFE0TjBDQkN0ZnRuUnloMlgyOU9icFBUdzhXNTBWSjVIa3MtbExuSDJYWlpjSHkwUjhaMXpwQVA1cXZqaFZBZG9YVkc2NXpGTW9WTjhBbzRvWTByaUZHQi1Wd2lmbEJOUndVaXpKcWNyX3FGbS04U3BmWFVSRHp6NkFOR0lMbm5IdUNUUHpJVGhjbnVHbEhLd2hvZ3ZYMnVIaDdWRVNmeW4ydzlNUm41NU9CdXFvN1l1dHFQa09xTjhSMU1RcE10R0Zva05wZWoxbC1xY3hrdzhzeFZWYnREMnk5ZmY1X0xGcQ?oc=5",
-   "summary": "Inscrições para candidaturas aos Conselhos Gestores de sete Parques Naturais e do Refúgio de Vida Silvestre Anhanguera estão abertas Prefeitura de São Paulo",
-   "date": "2026-12-10T16:31:49Z",
-   "publisher": "Prefeitura de São Paulo",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b2a0aac499ef3ca6",
-   "title": "Escola Leôncio recebe Selo Azul, maior reconhecimento da cert...",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUhzVmo0YTVBazA5ZkwxMlV3MFg4Y0lhY2Vxaml3SmJaRVVxQ3ZTUGxrS2lHR2wyRmRTWE9BYXVhSXVwY0VKZ1lEVmJWYU9NWi16NEN0enNOMFNZX2wtRE1PUC15Z3h5LW5EWDB1Q2xiZ1pHLXdZRmJRSE1Dc0NmX1VTZWpGTThLeVBVTW0tXy1pd0ZveHFEWFdxdDV1dVBhQXo1cnJPODQtT2ZBdTJQcEpndUowQ3E5ekk3RkRBeVZMNEZzNlhfRDI4bw?oc=5",
-   "summary": "Escola Leôncio recebe Selo Azul, maior reconhecimento da cert... Prefeitura Municipal de Sorriso",
-   "date": "2026-12-10T15:33:00Z",
-   "publisher": "Prefeitura Municipal de Sorriso",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ad3cb140f51cbda9",
-   "title": "CAPS",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YMGFVTHNySTdLUDVLdzN0RHBVeDJIUWZRZnY4QURtWVExMkVMWGQtVlg3TjhtMi1fMnByQUhJN3VZTERJbk9RaDdoMG83Y09SREI3LU13LXFMRG5scm42ZDdlVFowbXFna0s4TDNrcw?oc=5",
-   "summary": "CAPS Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T16:28:00Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "114b44a76b04a6c1",
-   "title": "Prefeitura realiza serviços de cata-treco, capina e roçagem nesta quinta (10)",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFBJV1phWWZtRGMxaGRGa29mUENOSi10ekdqUHZxT20wb09Iby1PeHFtRlo3M0MxOWNEeTNZeTFoRlpzT3ljZkFwbTA1SDdmLUZYcG1QeWUxc0RCSXAzdm05NjBlWk93ckZxZW1jTFpjbEc1Q1dnMlMzQ2hFczJEZUVuUldmeGpQLVFSRWpUdW9JNUh5Sl94NEZGVENYcl8xdHlST0F3YzVOMi1henBnakY0eXRCOFlpODdsazN3?oc=5",
-   "summary": "Prefeitura realiza serviços de cata-treco, capina e roçagem nesta quinta (10) Portal da Prefeitura de Uberlândia",
-   "date": "2026-12-10T16:10:24Z",
-   "publisher": "Portal da Prefeitura de Uberlândia",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e48334f14225a86c",
-   "title": "Governo do Estado entrega farinheiras móveis para ampliar a produção e renda de famílias rurais da Bahia",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZkhOd0k5QU5JZFhIM3ZXSFkwWGNBaGY5TDNPTm8zMGg5SGVrM1MzbE5TQWtwaksyM202X0Fqd29rTTAzaldCdGNTd1dzRUxMRVNLakxXYVJ5SjA1YnB4UFZVUXRCa0YwVFppNUs5RkdWN2wxeU1kWVhYbkxjSVM4dlIyWUhPSEpzVF9mSUpsYWtNQjVSLXZHdGxxWENFSUxWdkJfWDBGcEQ0UF9FMnR1ZVI4U1EwOVltS0RfSzlBNi1OeEh4bG1jTE91TFg?oc=5",
-   "summary": "Governo do Estado entrega farinheiras móveis para ampliar a produção e renda de famílias rurais da Bahia ba.gov.br",
-   "date": "2026-12-10T16:30:04Z",
-   "publisher": "ba.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1d4819d177d95ebc",
-   "title": "Ibama é reconhecido por atuação na modernização do comércio exterior brasileiro",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3AzU3lhMTNhRjBrcVc4MkNERDJiXy1pWDNkRjVDYlJNUGhqNlh4LTFfaGpaUl9DUkdHbWtiWU4zTlNfUmRzdEhQYjNxTDRRZUdJZmVFRHAyaTRyamgyT2tuQmt5UXJEZWFoM0duZExmVF9kaWEyVjNrUnMydHRzYm1mYXUzTmhqV3o2QU9PQXR4ekR2TFV6WmFSWHRxblRaMEozbDREVjJVWno1NlgtUGQ3bFBBYWFBRUExUWNXVUxYQU9nR3FkVjU5V1hYZw?oc=5",
-   "summary": "Ibama é reconhecido por atuação na modernização do comércio exterior brasileiro Governo Federal",
-   "date": "2026-12-10T16:36:42Z",
-   "publisher": "Governo Federal",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "37646d6bc40bc925",
-   "title": "ITAJAÍ TEM ALERTA PARA TEMPESTADES SEVERAS ENTRE ESTA QUINTA (10) E SEXTA-FEIRA (11)",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQXNiX0dkYzhuMEVaTjFkbV9JY1htb09WTjhfTTFTQWFLSERKWDFSa0h1Y0JWMnNKLW9TZ1daaG1XUDZFSllqY0k5cUUyb0NrbTV2M0xqckluWFhodXk5QXVmOThQdGZDbnBYRU9qVUtENHlaYjFCQW5tQkRIQ1FMTml0UVV6eDFNYTJqYms2OFprM0dEY2VTVEVPQ0RwV1ZoVlFaX19lTzBPYXZkTE9fT1ZCZXJiY3V3R0wtUQ?oc=5",
-   "summary": "ITAJAÍ TEM ALERTA PARA TEMPESTADES SEVERAS ENTRE ESTA QUINTA (10) E SEXTA-FEIRA (11) Município de Itajaí",
-   "date": "2026-12-10T16:40:23Z",
-   "publisher": "Município de Itajaí",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d3b2617b0d9230f9",
    "title": "Tupy dá novo passo para fortalecer governança após eleger novo presidente do conselho",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGZReGdMSHhJMEVRRWxGTjZEUVZ3bjhmcDNSNlN1VUJ1THpiM0tibVdCbGRJSnFfVjFTRlU0RmRMVnlfSFZtMnBsbmlQMVpESm5IN3RnRHBYMEllYUVnT2FEQjFtY2pMaG85d1dtTEZuaC1pZVNlZHRXYjdnX0dKNjl1SjV6cW03ckJ2bnlMbF9fTjg0MXhweHpnS3o3enJDQ3VDZC1EU25aZGJid3V4VHphbWhGeE9tTHJGRjcxNTkwd9IBxwFBVV95cUxPYVp5U3R5R0k5V21yMlBZZmxhX2d6bndwS25RaURYd0lTd0EyZTNsRldtTFllbzVkUFphRmhCQm9jUWh4NHhiYmQzb2M5MERYMUlSN0htOFFEMzJ1NjJpOWxEMnRHWmlIMEthR2FpWWR3YTNJWmxZUEdTd0d6Slo4aUxQVEJZQjlJdWJTOEp3bHZYejF1Y0s0Y3c0S1ZkTkhEVllEMnFTeEhIZTlwbXVfc3FKeE9FNWpJMzV4UFJIZEhRSlJnQ01R?oc=5",
@@ -15116,18 +14920,6 @@
    "region": "mundo"
   },
   {
-   "id": "086c5298d695020e",
-   "title": "iShares Prime Money Market ETF (PMMF.N) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCcE9YXzRfRWNsR19kUHdiSGZiX1JDYUo4M3QweHpITU9qX1EzMFVIb0NLdHVhaHBDSnJfV3pPbVlQZVdJdEVsS05LUzc4SzJyTVJ3NVFxSnM?oc=5",
-   "summary": "iShares Prime Money Market ETF (PMMF.N) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T15:36:02Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fd43f15430f3f109",
    "title": "US and Canada made no progress in trade talks since last month, says Carney",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZVp0cjVIM21xUXZfSGlsVXBfOGZ1M2J5amZTLXIycXo1MWFUbjhDZzA0cEQxb2NpN1NsV0xQaHlKdUplaHowUHNIV2wxZlMxUHpETUJTOGN2WkNCTkNUckxLM2w3bXZ6UWJEY1pHVDhzSXJRMk1fSUc1LVV6OHlwTG1xWVlPZy1OdFIyejkwRlZkZEhuWEFrUkx3a1hPY0xVVUlXTXIzWUNnR2h4ZHFiMGx4VkJudU03aXc?oc=5",
@@ -15152,30 +14944,6 @@
    "region": "mundo"
   },
   {
-   "id": "0db2b76d0acf9c3f",
-   "title": "Trump praises Ocasio-Cortez for rise from bartender to possible US senator",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGZUTk5HVFM4Mm9aVTdqMC1FOERNTWtPQ1UxZjNacUg0MkZtSWs1QWZkN1ZwRnpteVNRLTQzazVtaHBlanZSVFU1NVVsYUJYVGNvcVFCOWh4OXN5amhqV2FsSGZOMzFBSlhGV2pFZUotZ1A3bnNHUFpjemNqRFhxQm1Hak5lZDRHZXB0akFFUFdIbmFWM1hmZVcyOWZTYTAyYXNwME5hbXV4eVVIOHpDcVI0azFDZw?oc=5",
-   "summary": "Trump praises Ocasio-Cortez for rise from bartender to possible US senator Reuters",
-   "date": "2026-12-10T16:17:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b69a48c57db07f95",
-   "title": "Nvidia filing calms investor fears over restatement, but worries linger",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdlc2NTdfVDlLcUQ2SERrLXVVbnh4WlV2Z0hERHhyazJnbFRqNUxKVTlSaTR3R19WNC11c2t0bXhFQzZveFZ2dndUZlRGeGs2LXRpeF9aZng4aUhnbUxiajhhQnFmODBOQ01wajRiWTNJb2V1ejhpT1RLMXl6cVludkhBZlladXQzR1VrNzNxZC1hRVhCbll1d2ljdFFLSjF3ZE9LemoyRHR5OHgzRHF1eg?oc=5",
-   "summary": "Nvidia filing calms investor fears over restatement, but worries linger Reuters",
-   "date": "2026-12-10T16:24:34Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "b2d3772286771a6a",
    "title": "PACCAR names president Kevin Baney as next CEO",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXNiUmJ6OU1yZ3pOZVU3TV9UUTlkaWJQOWlycmlhb1hpMlJyamt6YmRxZHNsRXc4d0dKYkxmdnUyNEVWRTg3bmtLZDVtYVRnMVNOSU83WllYZ3dxeG9VcUVReUkzQ2pPWmVyZEJ6bkJPd0RLQXlSZDBpOUdKeDdfRHdobFFYc3FIeTRMVTZGTlE1bmRsZElSNy1HU2dmallH?oc=5",
@@ -15188,59 +14956,11 @@
    "region": "mundo"
   },
   {
-   "id": "283d17478b442b6b",
-   "title": "US terminating deportation protections for Lebanese nationals",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
-   "summary": "US terminating deportation protections for Lebanese nationals Reuters",
-   "date": "2026-12-10T16:40:01Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "91797890fbb25fdb",
-   "title": "Saints work out QB Jalen Kitna 4 years after arrest",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTHE3S2JoamJyZEpYdVFkVml5Q3dETWpGWFMzY25kY0IwZ09fUEJoT0x6RElPbktNU3NFcGNlZWo5T3B5d09wZzViTVhoUzg4a0lQVVVPcEhGMXJPLXgyTlZBZkhSMGZkdy1zXzhIV0tjbEIzY1JiYUpNeGN3dGZHRWFldmdrMnUwRi1EejZOTHVHT3QzTFFfYWhhNW5pbmFh?oc=5",
-   "summary": "Saints work out QB Jalen Kitna 4 years after arrest Reuters",
-   "date": "2026-12-10T16:33:34Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "68646f593430823c",
-   "title": "Boxing-Fury v Joshua big in Britain but punters are divided and US interest muted",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEJtb3hvb0dlVDhLRnhkSDRIQlpGNVFvSmozTkRHaEthcmFIT3p3UVlJaGRBTUlZd1RUdkZBVU0tLUJfY1hOTEhrZzE2UzJheHhBVVI4RjA5bE9nMW1jMTM0c3A2UGVuYzRRbHZCOGdraDJxR21Zb0pzN2VtWi1vLVdKS3BudHFUSlZnckU2bTlfXzdPaFFYRTF2UnptSFB4X1FlR09EU1NXMFhJUTZVcHVZaw?oc=5",
-   "summary": "Boxing-Fury v Joshua big in Britain but punters are divided and US interest muted Reuters",
-   "date": "2026-12-10T16:15:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "1951a25147164b1b",
    "title": "BepiColombo spacecraft successfully separates into two in Mercury orbit",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNck1FdEYzZTU0eGUtTmNoUE0zS3Rqd1VzTThrTUtOZ203TzVwaU5UR2FUanNNYnBPZWJtOTRpb2pMRklBRXlVUWRwV2hmeWJnZ242aVMteWVfZTBSVXVta0FCSVp1MzJ3c3FvbU9ySFBKU3JuSUNBS3RNbnRfNmtvSW5fMUMwbVo4WUwtVlhtZERtdWw3ZXZwNm1RcGtGV1UxWnlNd0l3OXpvdWhUSkNfX2h3?oc=5",
    "summary": "BepiColombo spacecraft successfully separates into two in Mercury orbit Reuters",
    "date": "2026-12-10T16:09:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0639f3990ddf0ea7",
-   "title": "Hope and fear grip Rome as derby revives memories of Scudetto glory",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSTJWY1JyZjQ4Ml9pU2FXU1FmczdWU25DWGdTd2ZkZ3IzVGxZNEQ4ZEhlSEJ5U2pXdVB0c3lQX3NJZ2xOMkhFY3BUbV9KQmVLZGNjbXhoWFNWb0c0dkRHTTNRMzg1XzltdkxHNFR2VlVWay1XbnowTkVkVS01TUdtcDF0dlJ4cU9fVUFFNjlCLTFNMnBOeHFydmpWQlhiMWg4VlF3LWxKZjJQbXZyUzRF?oc=5",
-   "summary": "Hope and fear grip Rome as derby revives memories of Scudetto glory Reuters",
-   "date": "2026-12-10T16:21:07Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -15303,18 +15023,6 @@
    "date": "2026-12-10T16:26:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ff4e9915d4f0e869",
-   "title": "Avantis CIBC World Equity ETF (CAGX.TO) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aWXlmbG1UN3gtZkI2eFJVQW5QTjk3bnB4eHQ0V2RCRk1FS2RKbjlMVk9nSnFLNFJuQjFiVkFDOXBiS21TQkdycXlpZkdXLVRhU1ZlUHVjeVNOLWJJaW1Cc1c3bm1iTDlWMkc5X1F3?oc=5",
-   "summary": "Avantis CIBC World Equity ETF (CAGX.TO) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T15:32:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -16304,18 +16012,6 @@
    "region": "brasil"
   },
   {
-   "id": "63ed712f8a4c714c",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VUDNQdzRzdlZjRHdmWGRIWWwzLTlPbm9mRkxtbWVGbkdkaUZKdFhZQUdFUmJxX3FwdGQ0Rll1ZktaV00yUGFNckdieG5obVN5d0NSUU5LX0FEQmdzLUpiZURnME9WcjhKZl8tYUF0Q1ZyUQ?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T17:24:36Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "aa5cae7aa77ec4cd",
    "title": "Grandes conquistas do esporte reverenciadas na Noite dos Campeões",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IQlRjdUVLU1JnemNoa0RCR2tEb05xcC1lbVd0V0JTLUdiRjRiY1JJRkJpX0xDMkNqRUpaQ08tbFNZYTlxa2w5VG5xNEhhUDg0emc?oc=5",
@@ -16358,18 +16054,6 @@
    "summary": "Exercício 2026 Terracap",
    "date": "2026-12-10T17:19:55Z",
    "publisher": "Terracap",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f88eafa7de561eaa",
-   "title": "Notícias",
-   "link": "https://news.google.com/rss/articles/CBMioARBVV95cUxNbktYRkU3MzdJUnFxYkNQaGpkR0JqTE85WG0zRlpXZ2FVVnhUV1RiNGhGUFBCOEtBNzl3X3pzQnBicHhUOHdvRFppdDlGRkhDb3RrcEZfaWdqRUlBWGViUFl1VUFxdWs5V2l4VDFOam53NVNVckM0VnNWdUh1LW40RDlwTkZtVWE2ZDBNckttUUJKeWhxanZJcnpBcF95Z2dYMHF6OFloZll3VzNhQzNfUGt3WmNyelZod2FyRlBCUzB2Y2pWZnNqUHh2b0U5Ry1zREZId2Q2OFcxWGx4b3ZnNTVaZVplVWI1VTk1NU93UnhVTHBydE1uOEYtWXpRTWFySHZCRFctVHJWbHl5eTk1TVQtdG5oWGRLSnRfSFJ3ZmRWV25GNkw2RGQ1NGxaNkh1UFRKWnR6MmFxUDB1clVfS0VmU1pScE5nZURmT3FrZDJpQzEzVUxxUWh1UnQ1dlI1WkxDOFpDRktnWHFpNEg2NG5pLWlFZmstc1gzZjJ1TEp1VXhEQUFLczVXUUdzQXp0LWhKcFJrajRBMHpKdVlPZjVMVDBFRDF2WTItbEYwOTZFdUFwaS1UMEcwZmZpVm9sdW9ac3ctYVV2bjExM3lzSTFFdHY1NDhFb0RLTkpiUldsZkdQTVBnSW9jak1Zdmdndm1RX01wMkJGT1JheUc1N3J5S0ZVdnVKYUhhWFBrOWxBeWtNaGtHamQzX05UcmZB?oc=5",
-   "summary": "Notícias Secretaria da Educação de SP",
-   "date": "2026-12-10T17:47:07Z",
-   "publisher": "Secretaria da Educação de SP",
    "feed": "Gov.br/BC/IBGE (via Google News)",
    "tier": "A",
    "lang": "pt",
@@ -18572,18 +18256,6 @@
    "region": "brasil"
   },
   {
-   "id": "419e164a462a3361",
-   "title": "Bahia conquista 65 medalhas na Copa Nordeste de Orientação 2026, em Pernambuco",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNk16S1V3WnY4NGEtYzEzQXNodnJ1SFhUdEEyX091ZzBER01zMmVpYzVpZ2tPOXBFbmVfQmkwSmR0eWdFMjhZZVl6NlRYQlQ2bmh3cUdYWnM0REhnei1xaTB5ckhJZjBhdXpTMTNwWi1VMGFCSTdnWkdIMFgzTFdiR1RNVjl5LXozbThMaVltWGdYRTEtb2NRMUFlTndSOTN0RXJXeml1TkVRdU9vS3kzWTF1QmluT3BoWXFMNnUyQl9vUmpPU05TdQ?oc=5",
-   "summary": "Bahia conquista 65 medalhas na Copa Nordeste de Orientação 2026, em Pernambuco ba.gov.br",
-   "date": "2026-12-10T17:45:05Z",
-   "publisher": "ba.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "35d5697ac3e8abe7",
    "title": "CMAS realiza última reunião do biênio 2024/2026 com discussão sobre acessibilidade",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDJESDkzeS1fdGVnLVRfNTJZU1ZOeENVelROejFUUHFHVW9VZFF1blRTQW9XTzh6dTBQX2tSYUVVVDNHTE53azlNTktrN1RUbUwwNWhEbUlUaUVPRE1KWHU3cWhBMmo3OVN5T3VvVU4tdGZlVWM0UEQyWmxWLXlnbVh4ZmlvZ0h0OXB4LW1QeHlKLTY5cGhxWjlDTHZUTU40aVlqeklXR29KNGxvZGw0MjQ2eGFfd2s?oc=5",
@@ -18843,18 +18515,6 @@
    "date": "2026-12-10T19:02:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9d5eb82bef92f378",
-   "title": "1966ta.HK - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlBqaDdHQkxRVEJkbUJXUXBsdWp3UjA5b3N3VC1qaXFMS3VEV0oxYzV4TzZseFpyVFVqYm9BblA4SGdTampmQnNUYlViaDYzQWdTSF9aa2JKWm5JSGlsVzNPTjR3UFdSOFowM2RFY1dadDNqVnhKZVhQdHVtQmxUcTZLcTJIcHRvLVlYNE1RdUVHVFk?oc=5",
-   "summary": "1966ta.HK - | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T15:45:07Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -19286,18 +18946,6 @@
    "summary": "Parque de Natal da Prefeitura de Maceió encanta famílias e recebe aprovação do público Prefeitura de Maceió",
    "date": "2026-12-10T19:15:00Z",
    "publisher": "Prefeitura de Maceió",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a83c89ac4f98c1e1",
-   "title": "Notícias",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDFtdGQyazltaDBYdEVBeDFnYUI0NzdYVnVibFJSdEtrUHh2cTZDWlJRTUdpR09xazJHWFB1UzFRQUxVVVA5d3MyUEt1cko5b0tWbmFmLUx5OE1pY0xlS2xKREtjNndSZlE2SU1hTGRwczRwOFV3UDFuWVZYbnRnWW9ZWjU1c1liUVd2RUx5SE8wZ1Zyemd1Tw?oc=5",
-   "summary": "Notícias Secretaria da Educação de SP",
-   "date": "2026-12-10T19:25:42Z",
-   "publisher": "Secretaria da Educação de SP",
    "feed": "Gov.br/BC/IBGE (via Google News)",
    "tier": "A",
    "lang": "pt",
@@ -20612,18 +20260,6 @@
    "region": "mundo"
   },
   {
-   "id": "5e1983dc11436c4b",
-   "title": "CLPIn.JK - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3pxOFNIVEEwSlNRRkhWZWo3MkxNVTRPeDB6bEFoZGR4SGVuZVpTa1BVTUdDRkJReDgwNUJaRjFPZFFENHNqNVp6NHVyUm1sN1BPRG5PUk5qc0k5WjhoS0xjOVUtTmlzdkstMzRob20wTjl3TENhYS11NVBmRFpETTZhSll0TXNJWDdRLW9rd3lPQQ?oc=5",
-   "summary": "CLPIn.JK - | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T15:45:36Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "1c1e50ae857a07d5",
    "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
    "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
@@ -21387,18 +21023,6 @@
    "date": "2026-12-10T20:18:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d100c9fbfe383b9c",
-   "title": "Xiamen Amoytop Biotech Co Ltd (688278.SS) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX2EzSWVrUjhJQ2hjUm9ZWHdaUU5mUDl4ckJwZkc0NGt6Qk96alpTUi1sbVE3a1gxNDNNbmxaZWRXZ2ZZUEZBS0NfMHFFdjJCQzlYSWZfa0FQWmJ6bjlDVzZBRE92c0tmYmMw?oc=5",
-   "summary": "Xiamen Amoytop Biotech Co Ltd (688278.SS) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T16:30:33Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -24500,30 +24124,6 @@
    "region": "mundo"
   },
   {
-   "id": "02690d86a7353c63",
-   "title": "Wacker Neuson SE (WACGn.H) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SWXlvRGx3VnRoUW9DQnpOYTl2bmg1ekFQa1BKLXJTX1BLTXdQY1pRUENINTZROVAxS3NHWHBxa0VMQkZwOUYxLXgtbEFDX1RqSV91MGViWml5UDVyd3NFR1NNX2stOW1wOFpySA?oc=5",
-   "summary": "Wacker Neuson SE (WACGn.H) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T18:41:12Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "12b37b6c7e8ab0cf",
-   "title": "ETC Cabana Target Leading Sector Moderate ETF (CLSM.O) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wcnFTTlplMmhmWEF5N3hNcUlNUU15b3hNekhTamlNTUNucGd0RXJYdFF5bXhTVUx5RDBkOGRacjUySlpISUlLdWFjc0ZlbDdwSHdsbFY1VW5BTHJ5UXBQLTRxWWdZS01hWmhF?oc=5",
-   "summary": "ETC Cabana Target Leading Sector Moderate ETF (CLSM.O) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T17:24:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "508ab1d971f13fed",
    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
    "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
@@ -25148,18 +24748,6 @@
    "region": "brasil"
   },
   {
-   "id": "f0e2bbeccd57e3b4",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3dFZyU0tKY0pzazBtU0FkaXQ5OTlqcVVaMjZsWldjRm5hQmYxTEVPcHZUUFdyNHdoV0ZLUlZ1LTE1Qm1qaE5TLW41ZUxkM0Rod1JGTUpfVVpNMEctYkZ2S3I5MzRhNXZYX0JXRUVqbjV0TVgyWS1iQTdnY3RLZw?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:41Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3730ef0c4b0c1e00",
    "title": "- Tribunal de Contas do Município de São Paulo",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZHp3TDdaWGV0am1JVmVwRVdOaE5GbTdlYTNXQWplVEs4b1d3MFl5bzVJZHgzelVBU2p4eVFmRV9NT2dsUXFMSnVaX3hGUkZLR2Q1N2F1a25CRktEcXdGU0ZmMUQ0MGZjd29lSnpIX0ZjT3VMMXVYcjRGRkNVX2l1ckJXZ1BSbld2Q2xCakNCY1B5QldjT0RtSlVzZURRNS1oaXAzbUpBTUd0Ynl3dXc?oc=5",
@@ -25268,30 +24856,6 @@
    "region": "brasil"
   },
   {
-   "id": "b70aee851edd0dfb",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92ZjQ1Y0QxTElOVDBFYkRtbEF4cko4enNZZXVjaEVMc0F0V0NMTGJMR241LVJBeE43RjV5b0FtNlg1QnhrMWFlNEdLSkhuRTZxSFZoRk55cGRRaW1QSG9fZHRzOU5kS0RqSXZDZEpCbFl4YzY3Y3BaRktlNGg?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:40Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6fe43d38ffab6c6a",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yYzdUTzMwMldhUV9XMjh4dXBfdGxoSVRteXN2R0lZQlNjN0hvR3d6LThTWjJkT05qSUMzS1M2ZVBGQkVkTlZoS3hSbG0wUGVwd1h3OTBEUGtHOUhsSjEwYmdRSVAzTVdqNExHQnFSSmlpaDViR3A0WmpoNUpXUQ?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:42Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4f1997884fa2b71c",
    "title": "- Tribunal de Contas do Município de São Paulo",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFBsYjZ0dFNFTkZLTTRpMkdmTlRsXy1COXdFaHJSR1l3UGpvS2pPOHJlSFUwVGcxaF9TTm92Y0lPUUlwYnZfTThJT0ZWdWdjMWVjVUkzb3Q0ZENpZ29FUmRMZTE3cUNwVkN6SHdZTkdFX3IyOUtoRnpGREFEeXFPbE16Rjg4aG1XeU9wYkE4RXhZN2MtSjQ4a3NVeGJpMHc2eHBNcTNld3BIeVY5Z2c?oc=5",
@@ -25334,18 +24898,6 @@
    "summary": "AOS 71 ANOS, ROLANDENSE COM PARKINSON SUPERA DESAFIOS E CONCLUI PROVA DE 5 KM EM LONDRINA Prefeitura Municipal de Rolândia",
    "date": "2026-12-10T21:44:51Z",
    "publisher": "Prefeitura Municipal de Rolândia",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7471679316e5e594",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MRTlobzZvU3RraGJkMGJHdjRSbl9HQ0lDc0xKQ3JVaHJ6ZUJsbTVwMVlTb0dZV2ZjU3JsT1lZQWFleGhSaV9XZzNkMkN1U2wwMjNnbkYtMl80SjFRZTFhOWpJVGdCYV91MUI3a3FTYjlzQmRlZUpkU1drbHU?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:41Z",
-   "publisher": "Prefeitura do Município de Adamantina",
    "feed": "Gov.br/BC/IBGE (via Google News)",
    "tier": "A",
    "lang": "pt",
@@ -25808,18 +25360,6 @@
    "region": "mundo"
   },
   {
-   "id": "637367238e8109e9",
-   "title": "Nomadar Corp (NOMA.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxWUxEeGxVUHk5MkdtSW9sNG5kX3pNTm5JYTdQX1dlZ0d6elNUNF9CNjJSaVpHUEZ4S1ptblI2N0NQX3JycHdGZThQTEVOa0pvTWQzNUhGa1dUbUxiaExqRzdvMWNFenFwN1VSaw?oc=5",
-   "summary": "Nomadar Corp (NOMA.OQ) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T19:27:50Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "ad433707115d5ec8",
    "title": "Thomas Markle, Meghan’s father, pleads not guilty to child sexual abuse material charges",
    "link": "https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea",
@@ -26108,18 +25648,6 @@
    "region": "brasil"
   },
   {
-   "id": "f42a5d410680afb1",
-   "title": "Programacao08 2.pdf",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ1VCOWw5UzJIWWV0bjhNdXd1SWRVdlZ4NUJSZlFLcTdjNVpTUEZqMzhYWkIzS3Y1YTZsTDNabGNMS18zZVZTNUFIR0ZYcmdISHR3UEpZY25qdDZGOG4wNHVXaC1aUkhESVZHN0dDWkhTUU1lWUZURkYybVpNdFB0T3lMejJUXzgwWW5ibzZSaWdTUnc?oc=5",
-   "summary": "Programacao08 2.pdf www.gov.br",
-   "date": "2026-12-10T22:37:23Z",
-   "publisher": "www.gov.br",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "43a968af5cc31dd6",
    "title": "Jogo 51",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IMHFELS01U19BcG43MDdYa2hwMkx3YzNUZ1VlREpVUlFYMmFvM3p1aGhSMEhXN0tqNWJCRUVuSThxNERoNHNRT2JhSTV0SHVVM1FOVzJybUJKS1lFQ1dBbU5ITmJWMmJvdF82MmVSek54dw?oc=5",
@@ -26174,30 +25702,6 @@
    "summary": "Tribunal de Contas do Município de São Paulo",
    "date": "2026-12-10T21:39:43Z",
    "publisher": "Tribunal de Contas do Município de São Paulo",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7a802ca6a21a7cb7",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GelBHRzJxcjYxOVJNT2N1OFNkZG9qa1JidGRCanNIaEtDdFU0NkU4QXB3WEJBY2p1UnRrY1UtMUFabV9RMzBLTEFISUpadXN4bFRURW05LTBpRVA1bTQ0MVF0NlpFRGZzaWJRN0RnUHhHdUtTS0FHSVp4M0Uwdw?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:41Z",
-   "publisher": "Prefeitura do Município de Adamantina",
-   "feed": "Gov.br/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7dfb42e173ee2a54",
-   "title": "- Prefeitura do Município de Adamantina",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56YnZaNlZwQ3BCVm1SbE00c0RqdEJ2cFNzTUZfc0NjREpoX1JjZ29hRGlkN3NUVUVwQXd1d0RPUjFqTTJiRVdmaVA5QnYtUkFFdlE4MWIzVkV2U01pbzRpeldWbjZwX2poSThpWmpyOEcyN01FUWlqTDI3MjU?oc=5",
-   "summary": "Prefeitura do Município de Adamantina",
-   "date": "2026-12-10T21:27:40Z",
-   "publisher": "Prefeitura do Município de Adamantina",
    "feed": "Gov.br/BC/IBGE (via Google News)",
    "tier": "A",
    "lang": "pt",
@@ -26264,19 +25768,223 @@
    "region": "mundo"
   },
   {
-   "id": "328f37ab4c98d8bf",
-   "title": "DoubleDown Interactive Co Ltd (DDIy.F) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90RVlTazh4YmVXaGVWbHZJSm9YTWFGdDJ0MmM0WjlxbWpWblVWbVd4RUphRjhRUjJOT0Q0NFV3RUxlSmJNd2JxWTU5OW02emNVbWlyMElnWWtBSFozOWdEZ2JfRVdsWF9qcFQzVmd3?oc=5",
-   "summary": "DoubleDown Interactive Co Ltd (DDIy.F) | Stock Price & Latest News Reuters",
-   "date": "2026-12-10T18:59:56Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
+   "id": "b4c1865f94c639a2",
+   "title": "Lula diz que enviará projeto para regular supersalários de servidores",
+   "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+   "summary": "O presidente Luiz Inácio Lula da Silva afirmou nesta quinta-feira (10) que enviará ao Congresso Nacional um projeto de lei para regular os supersalários no serviço público . Os supersalários se referem às remunerações que ultrapassam o teto constitucional, atualmente em R$ 46.366,19 mensais, equivalente ao salário dos ministros do Supremo Tribunal Federal (STF). A declaração foi dada em discurso após ser diplomado para o novo mandato no Tribunal Superior Eleitoral (TSE), em Brasília. \"Esta semana ainda vou aproveitar o trabalho intenso que o Senado e a Câmara estão fazendo e mandar um projeto ",
+   "date": "2026-12-10T22:40:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "364ab5e14875817f",
+   "title": "O FNDCT",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WY1RwaXE3Wk1SelJhNVhqM0ozMXA2OE93V3FTWmFabks0cFdMRkRManoyNFFQeTY1YldjM25rTFFnYkZ0LUVKR3V4eU1Nd2daZ045UkNUdTQ5NUVQWEdOaDlybE1OUQ?oc=5",
+   "summary": "O FNDCT Finep",
+   "date": "2026-12-10T22:26:38Z",
+   "publisher": "Finep",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f272479650b8f854",
+   "title": "58 Pandabet",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9abG5zYmtPdURDQjJjQ2NDVVNrSGJwRExkMFhrLUl5N2hodjlmYWtMZERKU0VNTktzdjN0NGExdWIwZFBoWTg5a3pFWWs1aXBsYk15LWY4YnRkQTNScVNENENBaHI?oc=5",
+   "summary": "58 Pandabet Prefeitura de Cuiabá",
+   "date": "2026-12-10T21:34:13Z",
+   "publisher": "Prefeitura de Cuiabá",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "203a784401e0585f",
+   "title": "- Prefeitura Municipal de Iguape - SP",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JLXdPZnJ5ZzRyNlBCdnYzWk5zQ3RKcVFvSzRsM2YxSXNmT1FnMkZZTENIYlFrS3ZkQUZKd1NYQ0ZoTjZQSGU3d1FmMHMyN0Z0WFM4aTJxZXlzQ1k1UFJ6RjBpMTYyUTF4RzY2TEZR?oc=5",
+   "summary": "Prefeitura Municipal de Iguape - SP",
+   "date": "2026-12-10T21:50:23Z",
+   "publisher": "Prefeitura Municipal de Iguape - SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "29c30db07f8c6b16",
+   "title": "- Prefeitura de Cerrito",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94anhid2h2S0dLQU9XZGpRN1lhVlQxVHIycTQzUlk2djRMTlF2a2k0cjhlVGtUellneHpUZEg3bzNkT1ZaQ3p0VkdCQXhUck5YWEhkSjl6dF80ZjZ6OTNldjQ2ZXhCQkszN0pJVjV3?oc=5",
+   "summary": "Prefeitura de Cerrito",
+   "date": "2026-12-10T21:51:48Z",
+   "publisher": "Prefeitura de Cerrito",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cb2f2f9f4607e0e4",
+   "title": "- Prefeitura Municipal de Arapeí - SP",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fOTRrY1ltYU10RmxjQ1FmZkJiOXRuWGVBREgzZjlXT2FHLWdva3cxRWRtQjgydEd0Z2EyM0hnOVVrWUZzRVJsNnNfdWRnMHNneUh6ZTFlT1ZIMkxrZjlHU3BzbDJOX1hPeWVrVllQU1JMU21iWW5j?oc=5",
+   "summary": "Prefeitura Municipal de Arapeí - SP",
+   "date": "2026-12-10T21:41:29Z",
+   "publisher": "Prefeitura Municipal de Arapeí - SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "672270e513defb3a",
+   "title": "Condenado por estupro de vulnerável é preso em Jacaraci",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTdmZnlUMVJTemg0S3U3cjJLSnBwa1R5S0hxWk1SYTQ4bDB6Z0EzTmRsVVB0S29rSWFzYkZ1S1J4UmRIa3JMVVhCLTFOX2RfQy1wZ1g1YnlkbVZaVUR3d1oxQ2UwMDhrWm1QYk5xckUxYk9uQmdPQ2RJazFud2oteWlIYTNoOTNfZkZiMnJ2MnZmQWpsZGtKNE5ZZTdfbm81ZGZHb3V3ZVJ5MFRuTGpaanFpdw?oc=5",
+   "summary": "Condenado por estupro de vulnerável é preso em Jacaraci ba.gov.br",
+   "date": "2026-12-10T21:54:06Z",
+   "publisher": "ba.gov.br",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "04081dd8855c4ba5",
+   "title": "- Prefeitura de Carapicuíba/SP",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sOWg5TG9sQ1Y0cVpZLWZzbHJoTFlBQkJubFdkTkhnUlEtQ19DdGRvd1FyMWs1b1FYdE04WTRTeUV2SVpKckZWUVFVWkt3c09Xbng3SUtoNDEwcDFnNU55R014ZDV1UWNweXFMX1RGQkY3aGRxaHlj?oc=5",
+   "summary": "Prefeitura de Carapicuíba/SP",
+   "date": "2026-12-10T22:09:33Z",
+   "publisher": "Prefeitura de Carapicuíba/SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8e3ea6249284b63d",
+   "title": "- Prefeitura de Maracaí - SP",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40a0VNSWl4NGZzSUx0SUJaeWt1VVZXS01OLVdHWS10TEZNZGs2a0tPTmNWR2VQUFVDRDV5Zng4WlM2OEIxaEtZakdscUhVc0JvU0J2NVF0WUNLbFpnbDZvdXJMSk1rSHpia05pVy1lVXNQREk?oc=5",
+   "summary": "Prefeitura de Maracaí - SP",
+   "date": "2026-12-10T21:48:06Z",
+   "publisher": "Prefeitura de Maracaí - SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "03a7e944d6ea28f1",
+   "title": "- Prefeitura de Cláudio",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RVjZfMWlwYzdUNEoyVWRJMTBkczBmWHZzMGI4OWtQeUd2TGZBMUV1Y2pwVlBIemRYZUs1c01Db1lKekFWbzdxc2tEYk9OS2gtaDZTN0NhUHZkb3RSeWY2NExNMUFEcDdsM2NxX1hkdkVxTW8?oc=5",
+   "summary": "Prefeitura de Cláudio",
+   "date": "2026-12-10T22:11:34Z",
+   "publisher": "Prefeitura de Cláudio",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "67de78ed94ea7f09",
+   "title": "- Prefeitura Municipal de Morro Agudo",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wSW9MOGlzUmJLVFo2UWZzWDE1ZjItYms3WjZ3aUFucDVkQkZDdFhqbGMwYV82X09zZ2o0VG0xTTJqMjEzQlpOTzFUWDRoajB6TTQxVkRwb29YT3dyVVJQOE9VOV9vTExValhxNDBHOVJnZzN5dkdGa3p3Tzg?oc=5",
+   "summary": "Prefeitura Municipal de Morro Agudo",
+   "date": "2026-12-10T22:09:58Z",
+   "publisher": "Prefeitura Municipal de Morro Agudo",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0969c3f2acdb2d55",
+   "title": "- Prefeitura Municipal de Paulínia - SP",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfVy12YnVPR3VUZEFDVTlaRjM4TGtOTHh3TVdLU2NhcDNVdkhpTjl6bk5ZS0wweXpmX2xYRzZFUlRBd0dzYkRxTkRJeGkycW5JLWh1OHBYcktjbVdCaTh2VUZNZkVfMURrbTRCTklIQkg?oc=5",
+   "summary": "Prefeitura Municipal de Paulínia - SP",
+   "date": "2026-12-10T22:11:52Z",
+   "publisher": "Prefeitura Municipal de Paulínia - SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4649ef9ba6917b50",
+   "title": "- Prefeitura Municipal de Iguape - SP",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zanZNLVhDb29lZFlEeUlud1BnX21rcjd4c2xHTkN6bkhrdFdjUlJaVWdtRldFOVVKNk5kd0l4QzRxNE9Qb2pjMi1tRi0wVzJsOGhFOGJQVGJLVG96MjR0OHczR2VESHF6RnNkS2RB?oc=5",
+   "summary": "Prefeitura Municipal de Iguape - SP",
+   "date": "2026-12-10T21:27:14Z",
+   "publisher": "Prefeitura Municipal de Iguape - SP",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "532c53874b1a7e0a",
+   "title": "- Prefeitura de Valinhos",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sOFFNSXdORDl4WEcxM05GaVU5ZUItRExoaTVHRUpFMWhTbm9kTzlVVW5jbHNXR3lzbk1kd1Z1eDRBVHh4M0IwcnhvOXlnbDRPaUJpSEVCNVZnd1BKZ01GeFlqYm9ZanNTMUJiYjBJbWI?oc=5",
+   "summary": "Prefeitura de Valinhos",
+   "date": "2026-12-10T21:33:05Z",
+   "publisher": "Prefeitura de Valinhos",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0912cf5522c7d583",
+   "title": "Dispensa nº 016/2026",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWNnY1bG1FQzQ4OUxzZFM3VTJkS19WUDRzazRrRDI3dXAtUmdOdUs1R093NHpKSzFkQkdyOGJnVjkza09BTnE3RlFrdVUwMHdpc1QyeTVnZ1RJZ2VoRTB4VQ?oc=5",
+   "summary": "Dispensa nº 016/2026 Câmara Municipal de Três Marias",
+   "date": "2026-12-10T21:35:31Z",
+   "publisher": "Câmara Municipal de Três Marias",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "2bb4b9d8feb57913",
+   "title": "Untitled",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56UXJnMHV5aTdLNFUwOUFsWXZWUHVxV2xybG1xNGhKUFJjV0hTOFZPWXcwTTZud1d3NmRQeV9ldGtncjl4Z09Qam9yeWJDVmFPOEdvY2xzSXpUa01ZOXJrQ3NRT3FpT1VGSDUtUXBodGdnSXdoakkzMURfUUg0WlU?oc=5",
+   "summary": "Untitled Prefeitura da Estância Turística de Salto",
+   "date": "2026-12-10T21:36:55Z",
+   "publisher": "Prefeitura da Estância Turística de Salto",
+   "feed": "Gov.br/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "bb04a55413057738",
+   "title": "Ibovespa despenca com pacote fiscal e Fed; CSN e Cosan caem mais de 8%",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nNTgxM0ZMR2tyb3p3Q2g5UEtGTGJlZGczMkhNdjFsZGVpRWV2eUJKc2NWM2h0UGxGRFl6R2x4SG5DZ1I0WE9ocVRBLXBmRG1VdjlTam1xT3FoOUlJSS12ZTltUV9zbzdna3c?oc=5",
+   "summary": "Ibovespa despenca com pacote fiscal e Fed; CSN e Cosan caem mais de 8% ADVFN",
+   "date": "2026-12-10T21:35:40Z",
+   "publisher": "ADVFN",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "50c989efc9803bd7",
+   "title": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjhOMHhFT214TU5vbHBJWmVhU2Y0X0JTaDhmY25uU2dLb05rSTg4ZlQ1b0FWVHNRR1pibzlSYzZ4c05HWTJBVjY1RHR1X0UwZGI3TUx2YUwxTGYybGNWWFhZaENIeXBaREtDQWRZckstTTlVTkVsZWVmYm8tbFBPWV8wdmh6MnBKb1phaEhsYkFfTU1va2s0aW9LZUhVZw?oc=5",
+   "summary": "Saudi crown prince will skip G20 summit in Florida as Houthi attacks on kingdom escalate AP News",
+   "date": "2026-12-10T23:12:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-10T23:15:18Z",
+ "ultimo_ciclo": "2026-12-10T23:17:46Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
