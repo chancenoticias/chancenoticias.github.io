@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% set I = a.impacto %}
+{% block title %}{{ t.impact }}: {{ a[lang].titulo }} — {{ t.site }}{% endblock %}
+{% block other_lang %}{{ root }}{{ ('en/impact/' if lang == 'pt' else 'impacto/') ~ a.slug ~ '.html' }}{% endblock %}
+{% block main %}
+<article class="story impacto">
+  <p class="kicker">📊 {{ t.impact }}</p>
+  <h1>{{ a[lang].titulo }}</h1>
+  <p class="small"><a href="{{ root }}{{ a.url[lang] }}">‹ {{ t.back_story }}</a></p>
+  {% if I[lang].resumo %}<p class="dek">{{ I[lang].resumo }}</p>{% endif %}
+
+  <div class="setores">
+  {% for s in I.setores %}
+    <section class="setor {{ s.tendencia }}">
+      <div class="setor-top">
+        <h3>{{ s['setor_' ~ lang] or s.setor_pt }}</h3>
+        <span class="tend {{ s.tendencia }}">{{ t['tend_' ~ s.tendencia] }}</span>
+      </div>
+      {% if s.empresas %}<p class="empresas">{{ t.companies_in }}: {% for e in s.empresas %}<span class="ticker-tag">{{ e }}</span>{% endfor %}</p>{% endif %}
+      <p>{{ s['mecanismo_' ~ lang] or s.mecanismo_pt }}</p>
+      <p class="small">{% if s.fonte %}{{ t.per_source }} {{ s.fonte }}{% else %}{{ t.own_reading }}{% endif %}</p>
+    </section>
+  {% endfor %}
+  </div>
+
+  {% if I[lang].observar %}
+  <aside class="box anote"><h3>👀 {{ t.watch }}</h3><ul>{% for x in I[lang].observar %}<li>{{ x }}</li>{% endfor %}</ul></aside>
+  {% endif %}
+
+  {% if I.fontes %}
+  <h3>{{ t.sources }}</h3>
+  <ul class="fontes">{% for f in I.fontes %}<li><a href="{{ f.url }}" rel="nofollow noopener" target="_blank">{{ f.nome }}</a>{% if f.titulo %} — {{ f.titulo }}{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+
+  <aside class="box aviso"><p>{{ t.impact_disclaimer }}</p></aside>
+</article>
+{% endblock %}

@@ -55,6 +55,10 @@
   <aside class="box why"><h3>{{ t.why }}</h3><p>{{ L.por_que_importa }}</p></aside>
   {% endif %}
 
+  {% if a.impacto %}
+  <a class="btn-impacto" href="{{ root }}{{ ('impacto/' if lang == 'pt' else 'en/impact/') ~ a.slug ~ '.html' }}">📊 {{ t.see_impact }} <span>›</span></a>
+  {% endif %}
+
   {% if L.contexto %}
   <aside class="box contexto">
     <h3>🔎 {{ t.context }}</h3>

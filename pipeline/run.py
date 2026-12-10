@@ -18,9 +18,10 @@ from .collect import cluster, collect, collect_empresas, prune_seen
 from .search import Tavily
 from . import market
 from . import canal
+from . import impacto
 from .fontes import base_checagem
 from .related import duplicado
-from .newsroom import atualizar, montar_artigo, redigir, triage, verificar
+from .newsroom import SISTEMA, atualizar, montar_artigo, redigir, triage, verificar
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -252,6 +253,14 @@ def ciclo():
         log("mercado falhou neste ciclo:", repr(e)[:200])
 
     # 6. limpeza e gravação
+    # página "Impacto no mercado (B3)" para as notícias grandes do dia (no máx. 2 por dia)
+    try:
+        impacto.rodar(ai, tavily, artigos, state, SISTEMA)
+    except AIUnavailable as e:
+        log("impacto: IA indisponível:", str(e)[:120])
+    except Exception as e:
+        log("impacto falhou:", repr(e)[:160])
+
     corte = iso(now_utc() - timedelta(days=KEEP_DAYS))
     artigos = [a for a in artigos if a["publicado_em"] >= corte]
     state["pool"] = list(pool.values())

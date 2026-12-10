@@ -288,6 +288,7 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "tema": tema_valido(decisao.get("tema", "economia")),
         "regiao": decisao.get("regiao", "mundo"),
         "relevancia": decisao.get("relevancia", 6),
+        "canal_impacto": decisao.get("canal_impacto"),
         "tipo": decisao.get("tipo", "fato_simples"),
         "formato": texto.get("formato", "padrao"),
         "veredito": checagem.get("veredito"),

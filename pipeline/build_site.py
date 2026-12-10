@@ -39,7 +39,7 @@ TXT = {
                tip_partial="O núcleo se confirmou, mas há detalhes sem confirmação.",
                tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
                basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
-               known="O que sabemos", note_it="Para anotar", explain="Entenda", context="Em detalhe", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
+               known="O que sabemos", impact="Impacto no mercado (B3)", back_story="voltar à matéria", tend_favoravel="tende a ser favorável", tend_desfavoravel="tende a pressionar", tend_neutro="efeito neutro ou incerto", companies_in="Principais empresas do setor", per_source="Avaliação atribuída a:", own_reading="Leitura do mecanismo econômico feita pelo Chance a partir da notícia.", watch="O que acompanhar", sources_label="Fontes", impact_disclaimer="Conteúdo informativo, com avaliações por setor e em linguagem condicional. Os tickers apenas identificam as principais empresas de cada setor. Não é recomendação de compra, venda ou manutenção de ativos (Resolução CVM 20).", see_impact="Impacto no mercado (B3)", note_it="Para anotar", explain="Entenda", context="Em detalhe", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
                corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
@@ -63,7 +63,7 @@ TXT = {
                tip_partial="The core is confirmed, but some details are not.",
                tip_data="Market figures from a data provider, not a journalistic check.",
                basis="Verification basis", official_src="Official source", independent="Independent outlets",
-               known="What we know", note_it="Key details", explain="Explainer", context="In detail", open_q="Still to be confirmed", earlier="Earlier on this story",
+               known="What we know", impact="Market impact (B3)", back_story="back to the story", tend_favoravel="tends to be favorable", tend_desfavoravel="tends to weigh", tend_neutro="neutral or uncertain", companies_in="Main listed companies in the sector", per_source="Assessment attributed to:", own_reading="Chance's reading of the economic mechanism, based on the story.", watch="What to watch", sources_label="Sources", impact_disclaimer="Informational content, with sector-level assessments in conditional language. Tickers only identify the main companies in each sector. Not a recommendation to buy, sell or hold any asset (CVM Resolution 20).", see_impact="Market impact (B3)", note_it="Key details", explain="Explainer", context="In detail", open_q="Still to be confirmed", earlier="Earlier on this story",
                corrections="Corrections", contact="Contact", m_links="Links checked", m_outlets="Outlets", m_origins="Independent origins",
                m_primary="Primary source", m_found="found", m_not_found="not found", m_reproduced="Reproducing a wire", how_we_check="How we verify", see_company="all about"),
 }
@@ -320,6 +320,9 @@ def build(artigos, max_home=80):
     render("correcoes.html", "correcoes.html", "pt", "", correcoes=todas_corr)
     render("correcoes.html", "en/corrections.html", "en", "../", correcoes=todas_corr)
     for a in artigos:
+        if a.get("impacto"):
+            render("impacto.html", f"impacto/{a['slug']}.html", "pt", "../", a=a)
+            render("impacto.html", f"en/impact/{a['slug']}.html", "en", "../../", a=a)
         antes = desdobramentos(a, artigos)
         rel = [por_id[i] for i in afins(a, artigos) if por_id[i] not in antes]
         render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel, antes=antes)
