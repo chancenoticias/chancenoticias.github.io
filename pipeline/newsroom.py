@@ -225,7 +225,7 @@ Fotos ilustrativas genéricas disponíveis (escolha uma SOMENTE se combinar clar
 {json.dumps(fotos_ok, ensure_ascii=False)}
 
 Devolva JSON:
-{{"titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo",
+{{"titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo; frase gramatical com sujeito claro — se começar por um rótulo (ex.: Petróleo russo), separe com dois-pontos: 'Petróleo russo: Vostok Oil muda rota...'; nunca empilhe substantivos",
   "linha_fina_pt": "1 frase",
   "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
   "por_que_importa_pt": "1 a 2 frases que o corpo NÃO diz: o que muda na prática e por qual mecanismo (juros, inflação, câmbio, contas públicas, crédito, setor); efeitos em termos gerais, sem prever preço de ativo nem citar ação específica",
