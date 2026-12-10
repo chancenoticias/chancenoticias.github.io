@@ -4,7 +4,12 @@ on:
   # Agenda externa: cron-job.org chama a API (workflow_dispatch) nos horários de Brasília:
   #   minuto 17 às 3h e das 6h às 22h (todo dia) | minuto 47 das 9h às 17h (seg-sex).
   # O agendador do próprio GitHub (schedule) não disparava neste repositório.
-  workflow_dispatch: {}       # botão "Run workflow" para rodar na hora
+  workflow_dispatch:          # botão "Run workflow" para rodar na hora
+    inputs:
+      impacto:
+        description: "Gerar 'Impacto no mercado' para a matéria (parte do endereço/slug)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -43,6 +48,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
+          IMPACTO_FORCAR: ${{ inputs.impacto }}
           SITE_URL: ${{ vars.SITE_URL || (endsWith(github.event.repository.name, '.github.io') && format('https://{0}/', github.event.repository.name) || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name)) }}
         run: python -m pipeline.run
 

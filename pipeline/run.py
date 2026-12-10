@@ -255,6 +255,13 @@ def ciclo():
     # 6. limpeza e gravação
     # página "Impacto no mercado (B3)" para as notícias grandes do dia (no máx. 2 por dia)
     try:
+        forcar = (os.environ.get("IMPACTO_FORCAR") or "").strip()
+        if forcar:
+            for a in artigos:
+                if forcar in a["slug"]:
+                    a.pop("impacto", None)
+                    log("impacto (manual):", a["pt"]["titulo"], "->", impacto.gerar(ai, tavily, a, state, SISTEMA))
+                    break
         impacto.rodar(ai, tavily, artigos, state, SISTEMA)
     except AIUnavailable as e:
         log("impacto: IA indisponível:", str(e)[:120])

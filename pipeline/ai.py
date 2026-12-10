@@ -21,6 +21,8 @@ class Gemini:
     def __init__(self, state: dict):
         self.key = os.environ.get("GEMINI_API_KEY", "")
         self.model = os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+        # modelo reserva quando o principal está sobrecarregado (503) — ex.: 6h17 de 10/12 não publicou nada
+        self.reserva = os.environ.get("GEMINI_FALLBACK") or "gemini-flash-latest"
         self.daily_budget = int(os.environ.get("GEMINI_DAILY_BUDGET") or "400")
         today = now_utc().strftime("%Y-%m-%d")
         uso = state.setdefault("uso_ia", {})
@@ -80,9 +82,13 @@ class Gemini:
             time.sleep(espera)
         for attempt in range(4):
             self._ultima = time.time()
-            r = requests.post(API.format(model=self.model), json=body, timeout=120,
+            modelo = self.model if attempt < 2 else self.reserva
+            r = requests.post(API.format(model=modelo), json=body, timeout=120,
                               headers={"x-goog-api-key": self.key})
             if r.status_code in (429, 500, 502, 503, 504):
+                if attempt == 1 and r.status_code != 429:
+                    log(f"Gemini {r.status_code} em {self.model}; tentando o modelo reserva {self.reserva}")
+                    continue
                 wait = 15 * (attempt + 1)
                 log(f"Gemini {r.status_code}; nova tentativa em {wait}s")
                 time.sleep(wait)
