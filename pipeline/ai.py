@@ -68,7 +68,7 @@ class Gemini:
             raise AIUnavailable("cota diária configurada esgotada")
         body = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": temperature, "maxOutputTokens": 8192},
+            "generationConfig": {"temperature": temperature, "maxOutputTokens": 16384},
         }
         if system:
             body["systemInstruction"] = {"parts": [{"text": system}]}
