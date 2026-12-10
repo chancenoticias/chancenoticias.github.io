@@ -163,7 +163,11 @@ def montar_portal(artigos):
     todas = artigos
     artigos = unicos
     recentes = [a for a in artigos if agora - parse_iso(a["publicado_em"]) <= timedelta(hours=24)] or artigos
-    destaques = sorted(recentes, key=lambda a: ((a.get("relevancia") or 0), a["publicado_em"]), reverse=True)[:4]
+    def peso(a):
+        # relevância perde 1 ponto a cada 4 horas: notícia grande de ontem não fica presa na manchete o dia todo
+        horas = (agora - parse_iso(a.get("atualizado_em") or a["publicado_em"])).total_seconds() / 3600
+        return (a.get("relevancia") or 0) - horas / 4
+    destaques = sorted(recentes, key=peso, reverse=True)[:4]
     ids = {a["id"] for a in destaques}
     ultimas = [a for a in artigos if a["id"] not in ids][:6]
     ids |= {a["id"] for a in ultimas}
