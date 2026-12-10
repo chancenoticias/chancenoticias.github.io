@@ -7,6 +7,7 @@ import json
 import re
 from datetime import timedelta, timezone
 
+from . import b3
 from .market import cotacao
 from .search import google_news
 from .util import iso, log, now_utc, parse_iso
@@ -33,12 +34,19 @@ def elegivel(a):
     return rel >= 9 or (rel >= 8 and a.get("canal_impacto") in CANAIS)
 
 
-def _tickers_validos(tickers, state):
+def _permitidos():
+    """Tickers aceitos: carteira do Ibovespa baixada da B3; na falta dela, a lista manual em config/ibovespa.txt."""
+    d = b3.atualizar()
+    return set(d.get("ibovespa") or []) or IBOV, d
+
+
+def _tickers_validos(tickers, state, permitidos=None):
+    permitidos = permitidos if permitidos is not None else IBOV
     cache = state.setdefault("tickers_ok", {})
     ok = []
     for t in tickers:
         t = (t or "").strip().upper()
-        if not re.fullmatch(r"[A-Z]{4}\d{1,2}", t) or (IBOV and t not in IBOV):
+        if not re.fullmatch(r"[A-Z]{4}\d{1,2}", t) or (permitidos and t not in permitidos):
             continue
         if t not in cache:
             cache[t] = cotacao(f"{t}.SA") is not None
@@ -58,6 +66,10 @@ def gerar(ai, tavily, art, state, sistema):
             material.append({"fonte": r["fonte"], "titulo": r["titulo"], "trecho": r["trecho"][:600], "url": r["url"]})
     material = [m for m in material if m.get("fonte") and not any(x in (m["fonte"] + " " + (m.get("url") or "")).lower() for x in SOCIAIS)]
     nomes = {m["fonte"].lower(): m["fonte"] for m in material}
+    permitidos, carteiras = _permitidos()
+    referencia = carteiras.get("indices_setoriais") or {}
+    if carteiras.get("ibov_por_setor"):
+        referencia = {"Ibovespa por setor de atuação (B3)": carteiras["ibov_por_setor"], "Índices setoriais da B3 (maior peso primeiro)": referencia}
     noticia = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa")}
     prompt = f"""Monte a página "Impacto no mercado (B3)" para a notícia abaixo, em português e em inglês.
 
@@ -66,6 +78,9 @@ Notícia:
 
 Análises e notícias encontradas (use para atribuir avaliações; cite a fonte quando a avaliação vier delas):
 {json.dumps(material[:12], ensure_ascii=False)}
+
+Empresas por setor segundo as carteiras teóricas da B3 (escolha os tickers SOMENTE daqui):
+{json.dumps(referencia, ensure_ascii=False) if referencia else "(indisponível — use só tickers do Ibovespa que você conheça com segurança)"}
 
 REGRAS (Resolução CVM 20 — o Chance não é analista credenciado):
 - A avaliação é sempre do SETOR, nunca de uma empresa: "tende a ser favorável para empresas do setor", "pode pressionar o setor".
@@ -92,7 +107,7 @@ Devolva JSON:
     for s in r["setores"][:6]:
         if s.get("tendencia") not in TENDENCIAS or not s.get("setor_pt") or not s.get("mecanismo_pt"):
             continue
-        s["empresas"] = _tickers_validos(s.get("empresas") or [], state)[:4]
+        s["empresas"] = _tickers_validos(s.get("empresas") or [], state, permitidos)[:4]
         s["fonte"] = nomes.get((s.get("fonte") or "").strip().lower())  # só vale fonte que está no material
         setores.append({k: s.get(k) for k in ("setor_pt", "setor_en", "empresas", "tendencia", "mecanismo_pt", "mecanismo_en", "fonte")})
     # qualidade mínima: 3 setores e ao menos uma avaliação atribuída a fonte real; senão, melhor não publicar

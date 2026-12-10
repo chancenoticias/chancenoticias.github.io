@@ -19,6 +19,7 @@ from .search import Tavily
 from . import market
 from . import canal
 from . import impacto
+from . import b3
 from .fontes import base_checagem
 from .related import duplicado
 from .newsroom import SISTEMA, atualizar, montar_artigo, redigir, triage, verificar
@@ -255,6 +256,7 @@ def ciclo():
     # 6. limpeza e gravação
     # página "Impacto no mercado (B3)" para as notícias grandes do dia (no máx. 2 por dia)
     try:
+        b3.atualizar()  # carteiras da B3: no máx. 1x por semana
         forcar = (os.environ.get("IMPACTO_FORCAR") or "").strip()
         if forcar:
             for parte in [x.strip() for x in forcar.split(",") if x.strip()]:
