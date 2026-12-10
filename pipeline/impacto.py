@@ -15,6 +15,12 @@ BRT = timezone(timedelta(hours=-3))
 CANAIS = {"fiscal", "juros", "regulacao", "cambio", "inflacao", "commodities"}
 TENDENCIAS = {"favoravel", "desfavoravel", "neutro"}
 MAX_POR_DIA = 2
+SOCIAIS = ("instagram", "youtube", "facebook", "tiktok", "twitter", "x.com", "linkedin", "kwai", "threads")
+try:
+    IBOV = set(open("config/ibovespa.txt", encoding="utf-8").read().split()) - {"#"}
+    IBOV = {t for t in IBOV if re.fullmatch(r"[A-Z]{4}\d{1,2}", t)}
+except OSError:
+    IBOV = set()
 
 
 def elegivel(a):
@@ -32,7 +38,7 @@ def _tickers_validos(tickers, state):
     ok = []
     for t in tickers:
         t = (t or "").strip().upper()
-        if not re.fullmatch(r"[A-Z]{4}\d{1,2}", t):
+        if not re.fullmatch(r"[A-Z]{4}\d{1,2}", t) or (IBOV and t not in IBOV):
             continue
         if t not in cache:
             cache[t] = cotacao(f"{t}.SA") is not None
@@ -50,6 +56,8 @@ def gerar(ai, tavily, art, state, sistema):
     if tavily and tavily.disponivel():
         for r in (tavily.buscar(f"impacto {titulo} setores bolsa B3 empresas análise", max_resultados=5) or []):
             material.append({"fonte": r["fonte"], "titulo": r["titulo"], "trecho": r["trecho"][:600], "url": r["url"]})
+    material = [m for m in material if m.get("fonte") and not any(x in (m["fonte"] + " " + (m.get("url") or "")).lower() for x in SOCIAIS)]
+    nomes = {m["fonte"].lower(): m["fonte"] for m in material}
     noticia = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa")}
     prompt = f"""Monte a página "Impacto no mercado (B3)" para a notícia abaixo, em português e em inglês.
 
@@ -62,10 +70,12 @@ Análises e notícias encontradas (use para atribuir avaliações; cite a fonte 
 REGRAS (Resolução CVM 20 — o Chance não é analista credenciado):
 - A avaliação é sempre do SETOR, nunca de uma empresa: "tende a ser favorável para empresas do setor", "pode pressionar o setor".
 - Linguagem condicional; nada de "vai subir/cair", preço-alvo, compra/venda/manter, "oportunidade".
-- "empresas": 2 a 4 tickers das PRINCIPAIS empresas listadas do setor (por tamanho/representatividade), só para o leitor
-  identificar o setor — NÃO escolha empresas pelo efeito esperado. Se não souber os tickers com segurança, lista vazia.
+- "empresas": 2 a 4 tickers das MAIORES empresas do setor que fazem parte do Ibovespa, só para o leitor identificar o
+  setor — NÃO escolha empresas pelo efeito esperado; nunca empresas pequenas, ilíquidas ou em recuperação judicial.
+  Se não souber os tickers com segurança, lista vazia.
+- Só inclua um setor se o efeito atingir as EMPRESAS LISTADAS dele (não pessoas físicas, produtores ou consumidores em geral).
 - Números só se estiverem na notícia ou no material. Nada inventado.
-- "fonte": nome do veículo/casa de análise quando a avaliação do setor vier do material; null quando for leitura do
+- "fonte": nome EXATO de um veículo do material quando a avaliação do setor vier dele; null quando for leitura do
   mecanismo econômico feita a partir da notícia.
 - 3 a 6 setores, os mais afetados; inclua setores favorecidos e pressionados quando houver.
 
@@ -83,13 +93,14 @@ Devolva JSON:
         if s.get("tendencia") not in TENDENCIAS or not s.get("setor_pt") or not s.get("mecanismo_pt"):
             continue
         s["empresas"] = _tickers_validos(s.get("empresas") or [], state)[:4]
+        s["fonte"] = nomes.get((s.get("fonte") or "").strip().lower())  # só vale fonte que está no material
         setores.append({k: s.get(k) for k in ("setor_pt", "setor_en", "empresas", "tendencia", "mecanismo_pt", "mecanismo_en", "fonte")})
     if len(setores) < 2:
         return False
     usados = {s["fonte"] for s in setores if s.get("fonte")}
     fontes = []
     for m in material:
-        if m.get("url") and m.get("fonte") and (m["fonte"] in usados or len(fontes) < 4) and m["url"] not in {f["url"] for f in fontes}:
+        if m.get("url") and m["fonte"] in usados and m["fonte"] not in {f["nome"] for f in fontes}:
             fontes.append({"nome": m["fonte"], "titulo": m.get("titulo"), "url": m["url"]})
     art["impacto"] = {"gerado_em": iso(now_utc()), "setores": setores, "fontes": fontes[:8],
                       "pt": {"resumo": r.get("resumo_pt"), "observar": r.get("observar_pt") or []},

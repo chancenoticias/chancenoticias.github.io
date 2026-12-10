@@ -257,11 +257,15 @@ def ciclo():
     try:
         forcar = (os.environ.get("IMPACTO_FORCAR") or "").strip()
         if forcar:
-            for a in artigos:
-                if forcar in a["slug"]:
-                    a.pop("impacto", None)
-                    log("impacto (manual):", a["pt"]["titulo"], "->", impacto.gerar(ai, tavily, a, state, SISTEMA))
-                    break
+            for parte in [x.strip() for x in forcar.split(",") if x.strip()]:
+                for a in artigos:
+                    if parte in a["slug"]:
+                        antigo = a.pop("impacto", None)
+                        ok = impacto.gerar(ai, tavily, a, state, SISTEMA)
+                        if not ok and antigo:
+                            a["impacto"] = antigo
+                        log("impacto (manual):", a["pt"]["titulo"], "->", ok)
+                        break
         impacto.rodar(ai, tavily, artigos, state, SISTEMA)
     except AIUnavailable as e:
         log("impacto: IA indisponível:", str(e)[:120])
