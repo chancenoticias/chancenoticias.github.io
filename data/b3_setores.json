@@ -1,0 +1,363 @@
+{
+ "atualizado_em": "2026-12-10T10:19:46Z",
+ "ibovespa": [
+  "VALE3",
+  "ITUB4",
+  "PETR4",
+  "PETR3",
+  "AXIA3",
+  "SBSP3",
+  "EMBJ3",
+  "ITSA4",
+  "B3SA3",
+  "BBDC4",
+  "WEGE3",
+  "BPAC11",
+  "ABEV3",
+  "ENEV3",
+  "BBAS3",
+  "PRIO3",
+  "CPLE3",
+  "EQTL3",
+  "VBBR3",
+  "RDOR3",
+  "UGPA3",
+  "GGBR4",
+  "SUZB3",
+  "RENT3",
+  "VIVT3",
+  "CSMG3",
+  "BBSE3",
+  "RAIL3",
+  "RADL3",
+  "CMIG4",
+  "BBDC3",
+  "ENGI11",
+  "TIMS3",
+  "TOTS3",
+  "MOTV3",
+  "ASAI3",
+  "ALOS3",
+  "MBRF3",
+  "ISAE4",
+  "KLBN11",
+  "EGIE3",
+  "SMFT3",
+  "CXSE3",
+  "SANB11",
+  "FLRY3",
+  "GOAU4",
+  "MULT3",
+  "LREN3",
+  "TAEE11",
+  "CPFE3",
+  "CSAN3",
+  "CMIN3",
+  "PSSA3",
+  "HYPE3",
+  "CYRE3",
+  "IGTI11",
+  "BRAP4",
+  "CURY3",
+  "AURE3",
+  "NATU3",
+  "MGLU3",
+  "COGN3",
+  "BRAV3",
+  "DIRR3",
+  "YDUQ3",
+  "USIM5",
+  "CSNA3",
+  "POMO4",
+  "MRVE3",
+  "HAPV3",
+  "AZZA3",
+  "VIVA3",
+  "TEND3",
+  "BEEF3",
+  "CEAB3",
+  "VAMO3"
+ ],
+ "nomes": {
+  "VALE3": "VALE",
+  "ITUB4": "ITAUUNIBANCO",
+  "PETR4": "PETROBRAS",
+  "PETR3": "PETROBRAS",
+  "AXIA3": "AXIA ENERGIA",
+  "SBSP3": "SABESP",
+  "EMBJ3": "EMBRAER",
+  "ITSA4": "ITAUSA",
+  "B3SA3": "B3",
+  "BBDC4": "BRADESCO",
+  "WEGE3": "WEG",
+  "BPAC11": "BTGP BANCO",
+  "ABEV3": "AMBEV S/A",
+  "ENEV3": "ENEVA",
+  "BBAS3": "BRASIL",
+  "PRIO3": "PRIO",
+  "CPLE3": "COPEL",
+  "EQTL3": "EQUATORIAL",
+  "VBBR3": "VIBRA",
+  "RDOR3": "REDE D OR",
+  "UGPA3": "ULTRAPAR",
+  "GGBR4": "GERDAU",
+  "SUZB3": "SUZANO S.A.",
+  "RENT3": "LOCALIZA",
+  "VIVT3": "TELEF BRASIL",
+  "CSMG3": "COPASA",
+  "BBSE3": "BBSEGURIDADE",
+  "RAIL3": "RUMO S.A.",
+  "RADL3": "RAIADROGASIL",
+  "CMIG4": "CEMIG",
+  "BBDC3": "BRADESCO",
+  "ENGI11": "ENERGISA",
+  "TIMS3": "TIM",
+  "TOTS3": "TOTVS",
+  "MOTV3": "MOTIVA SA",
+  "ASAI3": "ASSAI",
+  "ALOS3": "ALLOS",
+  "MBRF3": "MARFRIG",
+  "ISAE4": "ISA ENERGIA",
+  "KLBN11": "KLABIN S/A",
+  "EGIE3": "ENGIE BRASIL",
+  "SMFT3": "SMART FIT",
+  "CXSE3": "CAIXA SEGURI",
+  "SANB11": "SANTANDER BR",
+  "FLRY3": "FLEURY",
+  "GOAU4": "GERDAU MET",
+  "MULT3": "MULTIPLAN",
+  "LREN3": "LOJAS RENNER",
+  "TAEE11": "TAESA",
+  "CPFE3": "CPFL ENERGIA",
+  "CSAN3": "COSAN",
+  "CMIN3": "CSNMINERACAO",
+  "PSSA3": "PORTO SEGURO",
+  "HYPE3": "HYPERA",
+  "CYRE3": "CYRELA REALT",
+  "IGTI11": "IGUATEMI S.A",
+  "BRAP4": "BRADESPAR",
+  "CURY3": "CURY S/A",
+  "AURE3": "AUREN",
+  "NATU3": "NATURA",
+  "MGLU3": "MAGAZ LUIZA",
+  "COGN3": "COGNA ON",
+  "BRAV3": "BRAVA",
+  "DIRR3": "DIRECIONAL",
+  "YDUQ3": "YDUQS PART",
+  "USIM5": "USIMINAS",
+  "CSNA3": "SID NACIONAL",
+  "POMO4": "MARCOPOLO",
+  "MRVE3": "MRV",
+  "HAPV3": "HAPVIDA",
+  "AZZA3": "AZZAS 2154",
+  "VIVA3": "VIVARA S.A.",
+  "TEND3": "TENDA",
+  "BEEF3": "MINERVA",
+  "CEAB3": "CEA MODAS",
+  "VAMO3": "VAMOS"
+ },
+ "ibov_por_setor": {
+  "Mats Básicos / Mineração": [
+   "VALE3",
+   "CMIN3",
+   "BRAP4"
+  ],
+  "Financ e Outros / Interms Financs": [
+   "ITUB4",
+   "BBDC4",
+   "BPAC11",
+   "BBAS3",
+   "BBDC3",
+   "SANB11"
+  ],
+  "Petróleo, Gás e Biocombustíveis": [
+   "PETR4",
+   "PETR3",
+   "PRIO3",
+   "VBBR3",
+   "UGPA3",
+   "CSAN3",
+   "BRAV3"
+  ],
+  "Utilidade Públ / Energ Elétrica": [
+   "AXIA3",
+   "ENEV3",
+   "CPLE3",
+   "EQTL3",
+   "CMIG4",
+   "ENGI11",
+   "ISAE4",
+   "EGIE3",
+   "TAEE11",
+   "CPFE3",
+   "AURE3"
+  ],
+  "Utilidade Públ / Água Saneamento": [
+   "SBSP3",
+   "CSMG3"
+  ],
+  "Bens Indls / Mat Transporte": [
+   "EMBJ3",
+   "POMO4"
+  ],
+  "Financ e Outros / Holdings Divers": [
+   "ITSA4"
+  ],
+  "Financeiro e Outros/Serviços Financeiros Diversos": [
+   "B3SA3"
+  ],
+  "Bens Indls / Máqs e Equips": [
+   "WEGE3"
+  ],
+  "Cons N Cíclico / Bebidas": [
+   "ABEV3"
+  ],
+  "Saúde/SM Hosp An.Diag": [
+   "RDOR3",
+   "FLRY3",
+   "HAPV3"
+  ],
+  "Mats Básicos / Sid Metalurgia": [
+   "GGBR4",
+   "GOAU4",
+   "USIM5",
+   "CSNA3"
+  ],
+  "Mats Básicos / Madeira e Papel": [
+   "SUZB3",
+   "KLBN11"
+  ],
+  "Diversos": [
+   "RENT3",
+   "COGN3",
+   "YDUQ3",
+   "VAMO3"
+  ],
+  "Telecomunicação": [
+   "VIVT3",
+   "TIMS3"
+  ],
+  "Financ e Outros / Previd  Seguros": [
+   "BBSE3",
+   "CXSE3",
+   "PSSA3"
+  ],
+  "Bens Indls/Transporte": [
+   "RAIL3",
+   "MOTV3"
+  ],
+  "Saúde/Comércio Distr.": [
+   "RADL3",
+   "HYPE3"
+  ],
+  "Tec.Informação/Programas Servs": [
+   "TOTS3"
+  ],
+  "Cons N Cíclico / Comércio Distr.": [
+   "ASAI3"
+  ],
+  "Financ e Outros / Explor Imóveis": [
+   "ALOS3",
+   "MULT3",
+   "IGTI11"
+  ],
+  "Cons N  Básico / Alimentos Processados": [
+   "MBRF3",
+   "BEEF3"
+  ],
+  "Consumo Cíclico/Viagens e Lazer": [
+   "SMFT3"
+  ],
+  "Consumo Cíclico / Comércio": [
+   "LREN3",
+   "MGLU3",
+   "AZZA3",
+   "CEAB3"
+  ],
+  "Consumo Cíclico/Constr Civil": [
+   "CYRE3",
+   "CURY3",
+   "DIRR3",
+   "MRVE3",
+   "TEND3"
+  ],
+  "Cons N Cíclico / Pr Pessoal Limp": [
+   "NATU3"
+  ],
+  "Consumo Cíclico / Tecid Vest Calç": [
+   "VIVA3"
+  ]
+ },
+ "indices_setoriais": {
+  "Financeiro (IFNC)": [
+   "ITUB4",
+   "B3SA3",
+   "BPAC11",
+   "BBDC4",
+   "BBAS3",
+   "BBSE3",
+   "BBDC3",
+   "CXSE3"
+  ],
+  "Consumo (ICON)": [
+   "ABEV3",
+   "RDOR3",
+   "RENT3",
+   "RADL3",
+   "ASAI3",
+   "MBRF3",
+   "SMFT3",
+   "FLRY3"
+  ],
+  "Materiais básicos (IMAT)": [
+   "SUZB3",
+   "GGBR4",
+   "VALE3",
+   "KLBN11",
+   "GOAU4",
+   "CMIN3",
+   "BRAP4",
+   "USIM5"
+  ],
+  "Industrial (INDX)": [
+   "EMBJ3",
+   "WEGE3",
+   "ABEV3",
+   "GGBR4",
+   "SUZB3",
+   "MBRF3",
+   "KLBN11",
+   "GOAU4"
+  ],
+  "Energia elétrica (IEEX)": [
+   "ENEV3",
+   "CPLE3",
+   "EQTL3",
+   "AXIA3",
+   "CMIG4",
+   "ENGI11",
+   "ISAE4",
+   "EGIE3"
+  ],
+  "Utilidade pública (UTIL)": [
+   "SBSP3",
+   "AXIA3",
+   "ENEV3",
+   "CPLE3",
+   "EQTL3",
+   "CSMG3",
+   "CMIG4",
+   "ENGI11"
+  ],
+  "Imobiliário (IMOB)": [
+   "ALOS3",
+   "MULT3",
+   "IGTI11",
+   "CYRE3",
+   "CURY3",
+   "DIRR3",
+   "JHSF3",
+   "MRVE3"
+  ]
+ }
+}
