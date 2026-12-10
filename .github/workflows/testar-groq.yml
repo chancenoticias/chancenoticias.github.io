@@ -1,0 +1,22 @@
+name: Testar Groq (temporário)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          python - <<'PY'
+          from pipeline.ai import Gemini
+          g = Gemini({})
+          print("chave presente:", bool(g.groq_key), "modelo:", g.groq_model)
+          r = g._ask_groq('Responda em JSON: {"ok": true, "capital_do_brasil": "..."}', "", True, 0.2)
+          print("resposta da Groq:", r)
+          PY
