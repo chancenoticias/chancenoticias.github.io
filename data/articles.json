@@ -15217,69 +15217,47 @@
   ],
   "comentario": null,
   "impacto": {
-   "gerado_em": "2026-12-10T09:47:02Z",
+   "gerado_em": "2026-12-10T09:51:58Z",
    "setores": [
     {
      "setor_pt": "Consumo e Varejo",
      "setor_en": "Consumer and Retail",
      "empresas": [
-      "MGLU3",
-      "AMER3",
-      "ASAI3"
+      "MGLU3"
      ],
      "tendencia": "neutro",
-     "mecanismo_pt": "A definição da alíquota efetiva para a cesta padrão de consumo pode influenciar os custos repassados ao consumidor final, embora tratamentos diferenciados previstos na reforma possam mitigar impactos.",
-     "mecanismo_en": "The definition of the effective rate for the standard consumption basket may influence costs passed on to the final consumer, although differentiated treatments provided in the reform could mitigate impacts.",
-     "fonte": "O Globo"
+     "mecanismo_pt": "A fixação da alíquota em 10,5% pode influenciar a formação de preços para o consumidor final, embora regimes diferenciados previstos na reforma possam mitigar impactos diretos nas margens das empresas.",
+     "mecanismo_en": "Setting the reference rate at 10.5% could influence consumer pricing, although differentiated regimes under the reform may mitigate direct impacts on corporate margins.",
+     "fonte": null
     },
     {
-     "setor_pt": "Indústria e Bens de Capital",
-     "setor_en": "Industry and Capital Goods",
+     "setor_pt": "Indústria",
+     "setor_en": "Industrials",
      "empresas": [
-      "WEGE3"
+      "WEGE3",
+      "SUZB3"
      ],
      "tendencia": "favoravel",
-     "mecanismo_pt": "A substituição de tributos e a expectativa de autofiscalização com foco no aproveitamento de créditos tributários tendem a conferir maior previsibilidade operacional.",
-     "mecanismo_en": "The replacement of taxes and the expectation of self-inspection focused on the use of tax credits tend to provide greater operational predictability.",
-     "fonte": "Migalhas"
+     "mecanismo_pt": "A expectativa de maior eficiência arrecadatória e a autofiscalização incentivada pelo novo modelo tributário podem trazer maior previsibilidade operacional para o setor produtivo.",
+     "mecanismo_en": "The expectation of greater collection efficiency and self-inspection incentivized by the new tax model could bring greater operational predictability for the industrial sector.",
+     "fonte": null
     }
    ],
-   "fontes": [
-    {
-     "nome": "G1",
-     "titulo": "Dólar reduz queda e fecha a R$ 5,69 após anúncio do novo pacote fiscal; Ibovespa inverte sinal e cai",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xUVdFNjZnUlBxNVhqLVdSM1lsYmx6NHFITDg4YVRsVy02WHl4X25ZMW5CMkFQSF9NRG1ETFkyWnZlQ29WNXNUeXNhb09UUU5tMmxQMkhTNjFNZks0TW9venkwT2hQb2h3TjFuUkUwSDZJM2dOUHowM9IBhwFBVV95cUxPbVo0TWlHcUxVelNSYnZCV3NLd2ZKMHRxQmlhb1Z6VFVPeUNCMG41ekY3dWhsTWtoOWE2X01SbGRNdUF1S1JOMXNkXzJiZ2s3UUdFOGJTenNOYWZTZEVudTNuaDFtNkpLSXhXVGZmMFlmODNZVzZkb3FaTUMxVUlwRlJRTjdhRDQ?oc=5"
-    },
-    {
-     "nome": "Exame",
-     "titulo": "Reforma tributária: Senado aprova alíquota de 10,5% da CBS",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzNlQ0F0MWc1ZGtrcFJPYmhMZGJETlV1UFJZRXYtOE5pb2xYaUFFbWQ1emZhMUUtTWduWkRGdzZIemJaLUllRzJlcU1UMWFBQUpCQzZJMklqb1VkTFJvcjZ5WHJ1eW9xNGZBX216d1hPYll5OUtUUElNVHkzdWdXN3ZJOTUwR3IxZlZR?oc=5"
-    },
-    {
-     "nome": "Money Times",
-     "titulo": "Tempo real: Ibovespa interrompe sequência de quedas e fecha no azul à espera de Copom",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcDFlTDRWMUowbkFEUHlSdUo4UWtydGo3TWJGNl9ENFhRT0hYYlpSZnNkZlVGbzM2dTFMcHpXc0xQa3hIcjZjenl0Wm5PeGU5dWRESjMzaTl5ME5IVU1KSXpXY3B6aWlYbS1kY21pRXZfVFNOZGVscw?oc=5"
-    },
-    {
-     "nome": "g1.globo.com",
-     "titulo": "Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário | G1",
-     "url": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml"
-    }
-   ],
+   "fontes": [],
    "pt": {
-    "resumo": "A aprovação da alíquota de referência de 10,5% para a CBS no Senado tende a influenciar o planejamento tributário das empresas a partir de 2027. O desdobramento pode gerar reações distintas por setor, dependendo de regimes diferenciados e da eficiência na arrecadação.",
+    "resumo": "A aprovação da alíquota de referência da CBS pelo Senado pode gerar reações mistas na B3, com foco na dinâmica de repasse de preços e na carga tributária corporativa a partir de 2027. O avanço da reforma tributária exige monitoramento setorial, sem configurar tendência generalizada de alta ou baixa.",
     "observar": [
-     "Apreciação e votação da matéria no plenário do Senado.",
+     "Apreciação do texto da CBS no plenário do Senado Federal.",
      "Detalhes sobre os regimes diferenciados e alíquotas reduzidas para setores específicos.",
-     "Monitoramento das contas públicas e projeções de arrecadação para o orçamento de 2027."
+     "Alinhamento final das projeções fiscais com o Orçamento de 2027."
     ]
    },
    "en": {
-    "resumo": "The approval of the 10.5% reference rate for the CBS in the Senate tends to influence corporate tax planning starting in 2027. The development may trigger different reactions by sector, depending on differentiated regimes and collection efficiency.",
+    "resumo": "The Senate's approval of the CBS reference rate may generate mixed reactions on B3, focusing on price-passing dynamics and corporate tax burdens starting in 2027. The advancement of the tax reform requires sector-specific monitoring without driving a generalized market trend.",
     "observar": [
-     "Deliberation and voting on the matter in the Senate plenary.",
-     "Details on differentiated regimes and reduced rates for specific sectors.",
-     "Monitoring of public accounts and revenue projections for the 2027 budget."
+     "Senate floor vote on the CBS legislative text.",
+     "Details regarding differentiated regimes and reduced rates for specific sectors.",
+     "Final alignment of fiscal projections with the 2027 Budget."
     ]
    }
   }
