@@ -232,11 +232,11 @@ Devolva JSON:
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
   "contexto_pt": ["1 a 3 itens que APROFUNDAM, somando NO MÁXIMO 6 linhas no total (cerca de 90 palavras) — um item pode ocupar as 6 linhas se precisar. Prioridade: (1) dados do material ou da checagem — comparação histórica, o que mudou desde a última decisão/dado, trajetória, tamanho do efeito; (2) se o material não trouxer isso, uma contextualização breve: a causa por trás do fato e os cenários possíveis para o Brasil, em linguagem condicional ('tende a', 'pode', 'se... então'), ex.: 'Juros mais altos nos EUA tendem a atrair capital para lá; se o movimento se mantiver, pode pressionar o dólar e a bolsa brasileira.' Sem números novos inventados, sem previsão categórica, sem citar ação específica. É quadrinho, não outra matéria"],
   "entenda_pt": ["0 a 3 explicações curtas para o leitor leigo sobre conceitos da notícia que o corpo NÃO explica (ex.: o que significa a 'faixa' de juros do Fed; por que juros americanos mexem com o dólar no Brasil; o que é CSLL). Conhecimento geral e estável é permitido aqui, mas SEM números ou fatos novos sobre o caso. Lista vazia se o assunto for autoexplicativo"],
-  "anote_pt": ["0 a 4 itens de SERVIÇO que NÃO estão no corpo que poupam o leitor de pesquisar: quando (data e hora SEMPRE em horário de Brasília, com o horário local entre parênteses, ex.: 'Decisão do Fed: 09/12, 16h (14h em Nova York)' — sempre a DATA, nunca 'hoje' ou 'amanhã', porque a matéria é lida depois), onde/quem anuncia, o número esperado e quem espera (ex.: 'Expectativa: manutenção entre 3,50% e 3,75%, segundo a CME'), valores e prazos-chave. SÓ com dados que estão no material ou na checagem; se o horário não estiver no material, NÃO invente — omita. Lista vazia se não houver nada útil"],
+  "anote_pt": [{"quando": "data e hora do evento em ISO com fuso de Brasília (ex.: 2026-12-09T16:00:00-03:00), ou null se não for evento datado", "texto": "item de SERVIÇO que NÃO está no corpo: próximo evento, horário (Brasília, com o local entre parênteses), quem anuncia, número esperado e quem espera. Sempre DATA ABSOLUTA (ex.: '10/12, 16h'), nunca 'hoje', 'amanhã' ou 'nesta quarta'. SÓ com dados do material; 0 a 4 itens; lista vazia se nada útil"}],
   "sabemos_pt": ["SÓ no formato checagem: 2 a 4 fatos confirmados; no formato padrão, lista vazia (o corpo já diz o que se sabe)"],
   "em_aberto_pt": ["0 a 3 pontos que AINDA dependem de confirmação ou de próximos passos concretos (votação, regulamentação, efeito final, números não divulgados); nunca especule sobre preços de ativos; lista vazia se não houver"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
-  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "anote_en": ["mesmo conteúdo; horário de Brasília com o local entre parênteses"], "entenda_en": ["..."], "contexto_en": ["..."], "em_aberto_en": ["..."],
+  "o_que_nao_se_confirmou_en": ["..."], "sabemos_en": ["..."], "anote_en": [{"quando": "mesmo ISO", "texto": "mesmo conteúdo em inglês"}], "entenda_en": ["..."], "contexto_en": ["..."], "em_aberto_en": ["..."],
   "chapeu_pt": "{'tipo do evento corporativo em 1 a 3 palavras (ex.: Fato relevante, Resultado, Aquisição, Dividendos, Joint venture)' if decisao.get('empresa') else '1 a 3 palavras que situam o assunto, estilo chapéu de jornal (ex.: Petróleo, STF, Juros, Guerra na Ucrânia)'}",
   "chapeu_en": "...",
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
@@ -326,10 +326,10 @@ Material novo:
 Devolva JSON:
 {{"mudou": true ou false,
   "titulo_pt": "...", "linha_fina_pt": "...", "corpo_pt": ["parágrafos, incorporando o novo"], "por_que_importa_pt": "...",
-  "em_aberto_pt": ["..."], "anote_pt": ["só serviço que NÃO está no corpo; data (nunca 'hoje') e horário de Brasília com o local entre parênteses"],
+  "em_aberto_pt": ["..."], "anote_pt": [{"quando": "ISO com fuso de Brasília ou null", "texto": "serviço que NÃO está no corpo; data absoluta, nunca 'hoje'"}],
   "entenda_pt": ["explicações para leigo que o corpo não traz"], "contexto_pt": ["detalhe, comparação ou histórico que aprofunda"],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
-  "em_aberto_en": ["..."], "anote_en": ["..."], "entenda_en": ["..."], "contexto_en": ["..."]}}
+  "em_aberto_en": ["..."], "anote_en": [{"quando": "...", "texto": "..."}], "entenda_en": ["..."], "contexto_en": ["..."]}}
 Se "mudou" for false, os demais campos podem ser omitidos."""
     r, _ = ai.ask(prompt, system=SISTEMA)
     if not isinstance(r, dict) or not r.get("mudou") or not r.get("corpo_pt"):

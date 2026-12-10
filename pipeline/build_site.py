@@ -2,7 +2,7 @@
 import hashlib
 import json
 import re
-from datetime import timedelta
+from datetime import timedelta, timezone
 import os
 import random
 import shutil
@@ -211,6 +211,30 @@ def limpar_redundancia(a):
             return tk and len(tk & corpo) / len(tk) < limite
         if a.get("formato") != "checagem":
             L["sabemos"] = []
+        # "Para anotar": evento que já passou sai do quadro (o texto não pode falar no futuro de algo que já aconteceu)
+        if L.get("anote"):
+            agora = now_utc()
+            brt_hoje = agora.astimezone(timezone(timedelta(hours=-3))).date()
+            pub = parse_iso(a["publicado_em"]).astimezone(timezone(timedelta(hours=-3))).date()
+            itens = []
+            for x in L["anote"]:
+                if isinstance(x, dict):
+                    q = x.get("quando")
+                    try:
+                        from datetime import datetime as _dt
+                        quando = _dt.fromisoformat(q.replace("Z", "+00:00")) if q else None
+                        if quando and quando.tzinfo is None:
+                            quando = quando.replace(tzinfo=timezone(timedelta(hours=-3)))
+                        if quando and quando < agora:
+                            continue
+                    except Exception:
+                        if pub != brt_hoje:  # data ilegível: só mantém no dia da matéria
+                            continue
+                    if x.get("texto"):
+                        itens.append(x["texto"])
+                elif pub == brt_hoje:  # formato antigo (texto solto, às vezes relativo): só no dia da matéria
+                    itens.append(x)
+            L["anote"] = itens
         for k in ("anote", "em_aberto", "entenda", "sabemos", "contexto"):
             if L.get(k):
                 L[k] = [x for x in L[k] if novo(x)]
