@@ -343,3 +343,25 @@ Se "mudou" for false, os demais campos podem ser omitidos."""
         art[lang]["sabemos"] = [] if art.get("formato") != "checagem" else art[lang].get("sabemos")
     art["atualizado_em"] = iso(now_utc())
     return True
+
+
+def mesmo_fato(ai, cluster, recentes):
+    """Pergunta à IA se o grupo novo trata do MESMO fato de alguma matéria recente (títulos diferentes, mesmo acontecimento).
+    Devolve o id da matéria ou None. Só é chamada quando há matérias recentes com palavras-chave em comum."""
+    if not recentes:
+        return None
+    novos = [i["title"] for i in cluster["itens"][:5]]
+    lista = [{"id": a["id"], "titulo": a["pt"]["titulo"], "linha_fina": a["pt"].get("linha_fina")} for a in recentes[:12]]
+    prompt = f"""Notícias novas (mesmo assunto entre si):
+{json.dumps(novos, ensure_ascii=False)}
+
+Matérias já publicadas nas últimas 36 horas:
+{json.dumps(lista, ensure_ascii=False)}
+
+Alguma matéria publicada trata do MESMO acontecimento das notícias novas (o mesmo fato contado com outras palavras,
+ou um detalhe novo do mesmo evento no mesmo dia)? Desdobramento com fato novo relevante e distinto (ex.: votação
+depois da proposta, resultado depois da expectativa) NÃO é o mesmo acontecimento.
+Devolva JSON: {{"mesmo_fato": "id da matéria ou null"}}"""
+    r, _ = ai.ask(prompt, system=SISTEMA)
+    mid = r.get("mesmo_fato") if isinstance(r, dict) else None
+    return mid if mid in {a["id"] for a in recentes} else None

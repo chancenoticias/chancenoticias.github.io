@@ -1,3 +1,4 @@
+import re
 """Ciclo completo: respostas do editor -> coleta -> triagem -> checagem -> redação -> site.
 
 Uso:
@@ -21,8 +22,8 @@ from . import canal
 from . import impacto
 from . import b3
 from .fontes import base_checagem
-from .related import duplicado
-from .newsroom import SISTEMA, atualizar, montar_artigo, redigir, triage, verificar
+from .related import GENERICAS, _palavras, duplicado
+from .newsroom import SISTEMA, atualizar, mesmo_fato, montar_artigo, redigir, triage, verificar
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -50,6 +51,18 @@ HORAS_47_UTEIS = list(range(9, 18))
 GRANDES = {"brasil", "estados unidos", "eua", "china", "japao", "alemanha", "franca", "reino unido", "italia", "espanha",
            "zona do euro", "uniao europeia", "europa", "india", "russia", "ucrania", "israel", "ira", "arabia saudita", "canada",
            "mexico", "argentina", "coreia do sul", "taiwan", "global", "mundo", ""}
+
+
+COMUNS = {"sobre", "apos", "entre", "contra", "durante", "meio", "visita", "anuncia", "anunciam", "afirma", "diz", "dizem",
+          "aprova", "aprovam", "nesta", "neste", "ainda", "mais", "menos", "novo", "nova", "novos", "novas", "para",
+          "pode", "deve", "devem", "segundo", "ano", "anos", "mes", "semana", "hoje", "taxa", "alta", "queda", "recua",
+          "sobe", "cai", "mercado", "mercados", "governo", "presidente", "brasil", "estados", "unidos"}
+
+
+def _chaves(t):
+    """Palavras que identificam o fato (sem pontuação, sem palavras genéricas)."""
+    t = re.sub(r"[^\w\s-]", " ", strip_accents((t or "").lower()))
+    return {w for w in t.split() if len(w) >= 4 and w not in COMUNS and w not in GENERICAS}
 
 
 def fora_do_radar(d):
@@ -189,6 +202,26 @@ def ciclo():
             try:
                 titulo = g["itens"][0]["title"]
                 log("checando:", titulo)
+                # mesmo fato com título diferente (ex.: duas matérias sobre a ida do CEO da Nvidia ao Congresso)
+                chave = _chaves(" ".join(i["title"] for i in g["itens"][:5]))
+                lim36 = iso(now_utc() - timedelta(hours=36))
+                parecidas = [o for o in reversed(artigos) if o["publicado_em"] >= lim36 and o.get("formato") != "fechamento"
+                             and len(chave & _chaves(o["pt"]["titulo"] + " " + (o["pt"].get("linha_fina") or ""))) >= 2]
+                igual_id = mesmo_fato(ai, g, parecidas) if parecidas else None
+                if igual_id:
+                    igual = por_id.get(igual_id) or next(o for o in artigos if o["id"] == igual_id)
+                    retirar(g)
+                    log("  mesmo fato de:", igual["pt"]["titulo"])
+                    hoje_brt = (now_utc() - timedelta(hours=3)).date()
+                    if (parse_iso(igual["publicado_em"]) - timedelta(hours=3)).date() == hoje_brt and (igual.get("relevancia") or 0) >= 7:
+                        try:
+                            if atualizar(ai, igual, g["itens"]):
+                                log("  matéria atualizada com o material novo")
+                        except AIUnavailable:
+                            raise
+                        except Exception as e:
+                            log("  atualização falhou:", repr(e)[:120])
+                    continue
                 max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
                 chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
                 v = chk.get("veredito")
