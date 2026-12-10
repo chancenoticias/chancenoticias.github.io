@@ -19516,7 +19516,7 @@
   "id": "petrobras-detalha-pagamento-de-r-15-3-bi-af1cda",
   "slug": "petrobras-detalha-pagamento-de-r-15-3-bilhoes-em-proventos-af1cda",
   "publicado_em": "2026-12-10T23:10:59Z",
-  "atualizado_em": "2026-12-10T23:10:59Z",
+  "atualizado_em": "2026-12-10T23:27:21Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -19529,40 +19529,72 @@
   "nivel_checagem": 1,
   "pt": {
    "titulo": "Petrobras detalha pagamento de R$ 15,3 bilhões em proventos",
-   "linha_fina": "A estatal informou a distribuição referente ao terceiro trimestre de 2026.",
+   "linha_fina": "Remuneração do 3º trimestre será paga em duas parcelas, em fevereiro e março de 2027; tem direito quem tiver ações até 21 de dezembro.",
    "corpo": [
-    "A Petrobras detalhou nesta quinta-feira (10) as condições para a distribuição de R$ 15,3 bilhões em remuneração aos acionistas, valor que havia sido aprovado pelo conselho de administração da estatal em novembro.",
-    "O montante total corresponde a R$ 1,18732774 por ação ordinária e preferencial em circulação, englobando o pagamento de dividendos e juros sobre capital próprio (JCP) referentes ao desempenho do terceiro trimestre de 2026."
+    "A Petrobras detalhou nesta quinta-feira (10) como serão pagos os R$ 15,3 bilhões em remuneração aos acionistas aprovados pelo conselho de administração em 10 de novembro, com base no balanço do terceiro trimestre de 2026.",
+    "O valor total é de R$ 1,18732774 por ação ordinária (PETR3) e preferencial (PETR4) em circulação, dividido em duas parcelas iguais de R$ 0,59366387 por ação.",
+    "A primeira parcela, paga em 22 de fevereiro de 2027, será integralmente em juros sobre capital próprio (JCP). A segunda, em 22 de março de 2027, combina R$ 0,23172427 por ação em JCP e R$ 0,36193960 em dividendos. No total, são R$ 0,82538814 por ação em JCP e R$ 0,36193960 em dividendos.",
+    "Têm direito os acionistas com posição na B3 ao fim do pregão de 21 de dezembro de 2026; a partir de 22 de dezembro, as ações passam a ser negociadas sem o direito (ex-direitos). Cada parcela será corrigida pela variação da Selic de 31 de dezembro de 2026 até a data do pagamento, e os valores estão sujeitos a Imposto de Renda conforme a legislação vigente."
    ],
-   "por_que_importa": "A distribuição de proventos por empresas de grande porte injeta liquidez nos mercados financeiros e afeta os fluxos de renda dos investidores institucionais e individuais.",
+   "por_que_importa": "A divisão entre JCP e dividendos muda o valor líquido que chega ao acionista: o JCP sofre retenção de Imposto de Renda na fonte, enquanto o dividendo segue outra regra de tributação.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-21T18:00:00-03:00",
+     "texto": "21/12/2026: último dia para ter PETR3/PETR4 e receber os proventos (data-com)."
+    },
+    {
+     "quando": "2027-02-22T10:00:00-03:00",
+     "texto": "22/02/2027: 1ª parcela, R$ 0,59366387 por ação, toda em JCP."
+    },
+    {
+     "quando": "2027-03-22T10:00:00-03:00",
+     "texto": "22/03/2027: 2ª parcela, R$ 0,59366387 por ação (R$ 0,23172427 em JCP e R$ 0,36193960 em dividendos)."
+    }
+   ],
    "entenda": [
-    "Dividendos e JCP são formas de distribuição de parte do lucro de uma empresa aos seus acionistas proporcionalmente à quantidade de ações detidas."
+    "JCP (juros sobre capital próprio) é uma forma de distribuir lucro que a empresa pode abater como despesa no próprio imposto; por isso o acionista paga Imposto de Renda retido na fonte sobre ele.",
+    "Data-com é o último dia em que é preciso ter a ação para receber o provento; no dia seguinte (ex-direitos), a cotação costuma ser ajustada."
    ],
    "contexto": [
-    "O conselho de administração da Petrobras aprovou em novembro o montante global de R$ 15,3 bilhões em proventos relativos ao terceiro trimestre de 2026."
+    "O montante, anunciado com o balanço do 3º trimestre, ficou abaixo do que parte do mercado esperava, e as ações preferenciais recuaram cerca de 3% no dia seguinte ao anúncio."
    ]
   },
   "en": {
    "titulo": "Petrobras Details Payment of R$ 15.3 Billion in Dividends",
-   "linha_fina": "The state-owned company announced the distribution regarding the third quarter of 2026.",
+   "linha_fina": "Third-quarter payout will be paid in two installments, in February and March 2027; shareholders of record on December 21 are entitled.",
    "corpo": [
-    "Petrobras detailed on Thursday (10) the conditions for distributing R$ 15.3 billion in shareholder remuneration, an amount previously approved by the company's board of directors in November.",
-    "The total amount corresponds to R$ 1.18732774 per outstanding common and preferred share, encompassing both dividends and interest on equity (JCP) related to the third quarter of 2026 performance."
+    "Petrobras detailed on Thursday (10) how it will pay the R$15.3 billion in shareholder remuneration approved by its board on November 10, based on third-quarter 2026 results.",
+    "The total is R$1.18732774 per outstanding common (PETR3) and preferred (PETR4) share, split into two equal installments of R$0.59366387 per share.",
+    "The first installment, paid on February 22, 2027, will be entirely interest on equity (JCP). The second, on March 22, 2027, combines R$0.23172427 per share in JCP and R$0.36193960 in dividends. In total, R$0.82538814 per share is JCP and R$0.36193960 is dividends.",
+    "Shareholders with positions on B3 at the close of December 21, 2026 are entitled; from December 22, the shares trade ex-rights. Each installment will be adjusted by the Selic rate from December 31, 2026 to the payment date, and amounts are subject to income tax under current law."
    ],
-   "por_que_importa": "The distribution of earnings by large corporations injects liquidity into financial markets and impacts the income streams of both institutional and retail investors.",
+   "por_que_importa": "The split between JCP and dividends changes the net amount shareholders receive: JCP is subject to income tax withheld at source, while dividends follow a different tax rule.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-21T18:00:00-03:00",
+     "texto": "Dec 21, 2026: last day to hold PETR3/PETR4 to receive the payout (record date)."
+    },
+    {
+     "quando": "2027-02-22T10:00:00-03:00",
+     "texto": "Feb 22, 2027: 1st installment, R$0.59366387 per share, all JCP."
+    },
+    {
+     "quando": "2027-03-22T10:00:00-03:00",
+     "texto": "Mar 22, 2027: 2nd installment, R$0.59366387 per share (R$0.23172427 JCP and R$0.36193960 dividends)."
+    }
+   ],
    "entenda": [
-    "Dividends and interest on equity (JCP) are ways companies distribute a portion of their profits to shareholders proportionally to the number of shares held."
+    "JCP (interest on equity) is a way of distributing profit that the company can deduct as an expense; shareholders therefore have income tax withheld on it.",
+    "The record date is the last day you must hold the share to receive the payout; on the next day (ex-rights) the price is usually adjusted."
    ],
    "contexto": [
-    "The board of directors of Petrobras approved the global amount of R$ 15.3 billion in earnings related to the third quarter of 2026 back in November."
+    "The amount, announced with third-quarter results, came in below what part of the market expected, and the preferred shares fell about 3% the day after the announcement."
    ]
   },
   "chapeu": {
@@ -19598,6 +19630,18 @@
     "titulo": "Petrobras (PETR4) detalha pagamento de R$ 15,3 bilhões em dividendos e JCP; veja as datas",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRERtMEZTQmtxZG1zS1Vta1A4eTYxOTFtNDhRaVFFLWZCV3ptUUhSN2N5TWhVd2lpY0laeVk2QklvLTRiNGk5Z3N3b3RsWEFKVVJzMTI4VC1PZmpsZlpYZGZSTm5mZHVfOVdWQlpQcWYwdjQ5TDNDQ2JKTkljMTNIbFNzVllDNkxjT2ZqUlJJMkp2SHVkUFNVNUliVjE3ODdLdWxHeGJ1dmQxaWRfVERsWk03YXZXQQ?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Atlas Público (fato relevante de 10/11)",
+    "titulo": "Petrobras aprova antecipação de R$ 15,3 bilhões",
+    "url": "https://atlaspublico.com.br/cvm/noticias/petrobras-aprova-antecipacao-de-rs-15-3-bilhoes-em-100485",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InvestNews",
+    "titulo": "Petrobras aprova dividendos de R$ 15 bilhões, mas o mercado esperava mais",
+    "url": "https://investnews.com.br/investimentos/petrobras-aprova-dividendos-de-r-15-bilhoes-mas-o-mercado-esperava-mais/amp/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null

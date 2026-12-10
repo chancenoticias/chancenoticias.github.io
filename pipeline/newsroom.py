@@ -207,6 +207,10 @@ Seja COMPLETO com o que o material traz: inclua todos os números relevantes (ta
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
 
+PROVENTOS (dividendos, JCP, recompra): o leitor quer o serviço — valor por ação, divisão entre JCP e dividendos,
+data-com (último dia com direito), data ex e datas de pagamento; ponha as datas no "anote". Se o material não trouxer
+algum desses dados, NÃO invente: liste o que falta em "em_aberto".
+
 REGRA DOS QUADROS (muito importante): os quadros são COMPLEMENTO útil, nunca eco do corpo. Cada item tem de fazer pelo menos uma destas:
 (a) DETALHAR — o número ou fato do corpo visto mais de perto (composição, quem votou como, faixa anterior, tamanho em reais);
 (b) SOMAR — informação do material que não coube no corpo (comparação histórica, o que mudou desde a última vez, próximos passos);
