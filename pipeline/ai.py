@@ -52,7 +52,10 @@ class Gemini:
         body = {"model": self.groq_model, "messages": msgs, "temperature": temperature}
         if want_json:
             body["response_format"] = {"type": "json_object"}
-        r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
+        try:
+            r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
+        except requests.exceptions.RequestException as e:
+            raise AIUnavailable(f"Groq sem resposta: {e.__class__.__name__}")
         self.uso["chamadas"] += 1
         if r.status_code != 200:
             raise AIUnavailable(f"Groq HTTP {r.status_code}: {r.text[:300]}")
@@ -83,8 +86,16 @@ class Gemini:
         for attempt in range(4):
             self._ultima = time.time()
             modelo = self.model if attempt < 2 else self.reserva
-            r = requests.post(API.format(model=modelo), json=body, timeout=120,
-                              headers={"x-goog-api-key": self.key})
+            try:
+                r = requests.post(API.format(model=modelo), json=body, timeout=120,
+                                  headers={"x-goog-api-key": self.key})
+            except requests.exceptions.RequestException as e:
+                # tempo esgotado ou queda de conexão: trata como sobrecarga (antes derrubava o ciclo inteiro)
+                log(f"Gemini sem resposta ({e.__class__.__name__}); nova tentativa")
+                if attempt == 3:
+                    raise AIUnavailable(f"Gemini sem resposta: {e.__class__.__name__}")
+                time.sleep(15 * (attempt + 1))
+                continue
             if r.status_code in (429, 500, 502, 503, 504):
                 if attempt == 1 and r.status_code != 429:
                     log(f"Gemini {r.status_code} em {self.model}; tentando o modelo reserva {self.reserva}")
