@@ -135,7 +135,19 @@ def ciclo():
                     if a["publicado_em"] >= iso(now_utc() - timedelta(hours=48))][:60]
 
         # 3. triagem
-        dec = triage(ai, grupos, recentes)
+        dec = triage(ai, grupos[:30], recentes)
+        if len(grupos) > 30 and ai.remaining() > RESERVA_COMENTARIOS + 10:
+            # fila grande: um segundo lote, para notícia importante não ficar esperando atrás de assunto menor
+            try:
+                dec.update(triage(ai, grupos[30:60], recentes))
+            except AIUnavailable:
+                raise
+            except Exception as e:
+                log("segundo lote da triagem falhou:", repr(e)[:120])
+        for g in grupos[:60]:
+            d = dec.get(g["cid"]) or {}
+            if (d.get("relevancia") or 0) >= 7:
+                log(f"  triagem: {d.get('decisao')} rel {d.get('relevancia')} — {g['itens'][0]['title'][:80]}")
         por_cid = {g["cid"]: g for g in grupos}
         for cid, d in dec.items():  # funde grupos que a IA apontou como o mesmo fato
             alvo = d.get("mesmo_fato_que")
