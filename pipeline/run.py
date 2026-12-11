@@ -265,6 +265,14 @@ def ciclo():
                     log(f"  segurada (incompleta, tentativa {tent[chave]}/3): {str(texto.get('falta'))[:120]}")
                     continue
                 retirar(g)
+                # trava de coerência: o título redigido precisa falar do mesmo assunto das manchetes do grupo
+                # (o texto completo das fontes pode trazer outro assunto; ex.: Treasuries virando "pacote fiscal")
+                ch_grupo = _chaves(" ".join(i["title"] + " " + i.get("summary", "")[:200] for i in g["itens"][:6]))
+                ch_texto = _chaves((texto.get("titulo_pt") or "") + " " + (texto.get("titulo_en") or "") + " " + (texto.get("linha_fina_pt") or ""))
+                if not _parecidas(ch_grupo, ch_texto):
+                    rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "assunto_trocado", "fontes": g["publishers"]})
+                    log("  não publicado: texto redigido fala de outro assunto:", texto.get("titulo_pt"))
+                    continue
                 art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
                 if art["id"] in por_id:
                     continue
