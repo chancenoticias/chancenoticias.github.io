@@ -36,6 +36,7 @@
   ]
 } | tojson }}</script>
 {% endblock %}
+{% if cf_beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cf_beacon }}"}'></script>{% endif %}
 </head>
 <body>
 <header class="top">

@@ -54,6 +54,7 @@ jobs:
           ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
           IMPACTO_FORCAR: ${{ inputs.impacto }}
           JUNTAR: ${{ inputs.juntar }}
+          CF_BEACON: ${{ vars.CF_BEACON }}
           SITE_URL: ${{ vars.SITE_URL || 'https://chancenoticias.com.br/' }}
         run: python -m pipeline.run
 
