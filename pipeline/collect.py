@@ -213,9 +213,20 @@ def cluster(items):
     # mais fontes primeiro, com bônus para o que é recente (notícia de agora não pode ficar atrás de assunto velho)
     agora = now_utc()
 
+    # "assunto quente": palavra forte que aparece em vários itens da fila, mesmo com títulos diferentes
+    # (ex.: oito manchetes sobre a queda do petróleo que não se agruparam por texto)
+    def fortes(t):
+        return {w for w in tokens(t) if len(w) >= 5}
+    df = {}
+    for it in items:
+        for w in fortes(it["title"]):
+            df[w] = df.get(w, 0) + 1
+
     def peso(c):
         horas = min((agora - parse_iso(m["date"])).total_seconds() / 3600 for m in c["itens"])
         recente = 1.5 if horas <= 3 else (0.5 if horas <= 6 else 0)
-        return len(c["publishers"]) + (0.5 if c["tem_tier_a"] else 0) + recente
+        calor = max((df.get(w, 0) for m in c["itens"][:3] for w in fortes(m["title"]) if df.get(w, 0) <= 25), default=0)
+        quente = min(3.0, max(0, calor - 2) / 2)
+        return len(c["publishers"]) + (0.5 if c["tem_tier_a"] else 0) + recente + quente
     clusters.sort(key=peso, reverse=True)
     return clusters
