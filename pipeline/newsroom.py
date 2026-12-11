@@ -192,20 +192,21 @@ def _fusos():
     return "; ".join(out) + " (ex.: 14h em Nova York = " + f"{14 - ((agora.astimezone(ZoneInfo('America/New_York')).utcoffset() - br).total_seconds() / 3600):g}h em Brasília)"
 
 
-def aprofundar(tavily, cluster, consulta=None):
+def aprofundar(tavily, cluster, consulta=None, forte=False):
     """Texto completo das fontes (os feeds só trazem um resumo curto). Primeiro as páginas do próprio grupo;
-    se forem poucas, uma busca de notícias pelo fato. Usado nas notícias de relevância 7+."""
+    se forem poucas, uma busca de notícias pelo fato. forte=True (relevância 9+): faz sempre a busca também,
+    para cruzar mais veículos."""
     if not tavily or not tavily.disponivel():
         return []
     out = []
     for e in tavily.extrair([i.get("link") for i in cluster["itens"][:6]]):
         out.append({"fonte": e["fonte"], "titulo": "", "texto": e["texto"]})
-    if len(out) < 2:
+    if (len(out) < 2 or forte) and tavily.disponivel():
         q = consulta or " ".join(i["title"] for i in cluster["itens"][:2])
         for r in tavily.buscar(q, topico="news", max_resultados=4, texto_completo=True, dias=2) or []:
             if r["texto"] or r["trecho"]:
                 out.append({"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]})
-    return out[:4]
+    return out[:6 if forte else 4]
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):

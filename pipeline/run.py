@@ -67,6 +67,17 @@ def _chaves(t):
     return {w for w in t.split() if len(w) >= 4 and w not in COMUNS and w not in GENERICAS}
 
 
+def _vale_aprofundar(tavily, rel):
+    """Esforço proporcional à relevância, dentro do teto diário do Tavily:
+    8+ sempre (enquanto houver cota); 7 só se ainda sobrar mais de 60% da cota do dia,
+    para não gastar de manhã o que as notícias mais importantes da tarde vão precisar."""
+    if rel >= 8:
+        return True
+    if rel == 7 and tavily:
+        return tavily.uso["hoje"] < tavily.teto_hoje * 0.4
+    return False
+
+
 def _parecidas(a, b):
     """Vale perguntar à IA se é o mesmo fato: 2 palavras-chave em comum, ou 1 palavra forte (6+ letras, ex.: petroleo)."""
     comum = a & b
@@ -235,7 +246,8 @@ def ciclo():
                     hoje_brt = (now_utc() - timedelta(hours=3)).date()
                     if (parse_iso(igual["publicado_em"]) - timedelta(hours=3)).date() == hoje_brt and (igual.get("relevancia") or 0) >= 7:
                         try:
-                            mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in aprofundar(tavily, g)]
+                            fundo = aprofundar(tavily, g) if _vale_aprofundar(tavily, igual.get("relevancia") or 0) else []
+                            mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in fundo]
                             if atualizar(ai, igual, g["itens"] + mais):
                                 log("  matéria atualizada com o material novo")
                         except AIUnavailable:
@@ -253,7 +265,8 @@ def ciclo():
                     rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": v, "fontes": g["publishers"]})
                     log("  não publicado:", v)
                     continue
-                extra = aprofundar(tavily, g) if (d.get("relevancia") or 0) >= 7 else []
+                rel = d.get("relevancia") or 0
+                extra = aprofundar(tavily, g, forte=rel >= 9) if _vale_aprofundar(tavily, rel) else []
                 texto = redigir(ai, g, d, chk, fotos, extra)
                 if isinstance(texto, dict) and texto.get("completo") is False:
                     chave = g["itens"][0]["id"]
