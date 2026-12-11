@@ -249,8 +249,9 @@ quem é afetado). Ex.: numa votação que corta itens de um projeto de economia,
 um fazia, porque isso muda os valores. Um item secundário pode ser só mencionado se a menção basta para o leitor
 entender (ex.: "também caiu um trecho sobre pagamento de precatórios"). O que NÃO pode é mencionar algo que deixa
 o leitor sem entender o essencial ("a votação também envolveu pontos relacionados a X"). Detalhes acessórios —
-qual partido apresentou o destaque, placar de cada destaque, número da lei, nome de cada deputado — só entram se
-forem o centro da notícia; normalmente ficam de fora.
+qual partido apresentou o destaque, placar de cada destaque, número da lei, nome de cada deputado — normalmente
+ficam de fora. Exceção: quando a matéria trata da atuação de um partido ou político no tema (ex.: o centrão
+articulou a derrubada de um trecho, um partido muda de posição), cite-o, porque aí ele é parte do fato.
 
 PROVENTOS (dividendos, JCP, recompra): o leitor quer o serviço — valor por ação, divisão entre JCP e dividendos,
 data-com (último dia com direito), data ex e datas de pagamento; ponha as datas no "anote". Se o material não trouxer
