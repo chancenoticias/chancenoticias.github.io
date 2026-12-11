@@ -228,5 +228,7 @@ def cluster(items):
         calor = max((df.get(w, 0) for m in c["itens"][:3] for w in fortes(m["title"]) if df.get(w, 0) <= 25), default=0)
         quente = min(3.0, max(0, calor - 2) / 2)
         return len(c["publishers"]) + (0.5 if c["tem_tier_a"] else 0) + recente + quente
-    clusters.sort(key=peso, reverse=True)
+    for c in clusters:
+        c["peso"] = round(peso(c), 2)
+    clusters.sort(key=lambda c: c["peso"], reverse=True)
     return clusters

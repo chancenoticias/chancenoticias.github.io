@@ -366,6 +366,9 @@ def mesmo_fato(ai, cluster, recentes):
 Matérias já publicadas nas últimas 36 horas:
 {json.dumps(lista, ensure_ascii=False)}
 
+Seja rigoroso: "mesmo acontecimento" é o mesmo agente fazendo a mesma coisa (a mesma votação, o mesmo anúncio, a mesma
+visita). Dois movimentos de mercado diferentes (ex.: ouro caindo e bolsas da Ásia caindo) NÃO são o mesmo acontecimento,
+mesmo que tenham a mesma causa. Na dúvida, responda null.
 Alguma matéria publicada trata do MESMO acontecimento das notícias novas (o mesmo fato contado com outras palavras,
 ou um detalhe novo do mesmo evento no mesmo dia)? Desdobramento com fato novo relevante e distinto (ex.: votação
 depois da proposta, resultado depois da expectativa) NÃO é o mesmo acontecimento.

@@ -56,7 +56,9 @@ GRANDES = {"brasil", "estados unidos", "eua", "china", "japao", "alemanha", "fra
 COMUNS = {"sobre", "apos", "entre", "contra", "durante", "meio", "visita", "anuncia", "anunciam", "afirma", "diz", "dizem",
           "aprova", "aprovam", "nesta", "neste", "ainda", "mais", "menos", "novo", "nova", "novos", "novas", "para",
           "pode", "deve", "devem", "segundo", "ano", "anos", "mes", "semana", "hoje", "taxa", "alta", "queda", "recua",
-          "sobe", "cai", "mercado", "mercados", "governo", "presidente", "brasil", "estados", "unidos"}
+          "sobe", "cai", "mercado", "mercados", "governo", "presidente", "brasil", "estados", "unidos",
+          "juros", "dolar", "bolsa", "bolsas", "acoes", "forte", "fecha", "fecham", "fechou", "semanal", "dados",
+          "pressao", "pressionadas", "pressionados", "tecnologia", "investidores", "economia", "preco", "precos"}
 
 
 def _chaves(t):
@@ -190,7 +192,7 @@ def ciclo():
                 retirar(g)  # fato interno de país pequeno, sem efeito fora dele
             elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
-        candidatos.sort(key=lambda x: -x[0])
+        candidatos.sort(key=lambda x: (-x[0], -x[2].get("peso", 0)))  # empate de relevância: o assunto mais quente primeiro
         for a, novos_itens in atualizacoes:
             try:
                 if atualizar(ai, a, novos_itens):
