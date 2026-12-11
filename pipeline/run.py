@@ -67,6 +67,12 @@ def _chaves(t):
     return {w for w in t.split() if len(w) >= 4 and w not in COMUNS and w not in GENERICAS}
 
 
+def _parecidas(a, b):
+    """Vale perguntar à IA se é o mesmo fato: 2 palavras-chave em comum, ou 1 palavra forte (6+ letras, ex.: petroleo)."""
+    comum = a & b
+    return len(comum) >= 2 or any(len(w) >= 6 for w in comum)
+
+
 def fora_do_radar(d):
     """Teto da régua aplicado no código: fato de país fora das grandes economias/conflitos só passa com efeito global."""
     if d.get("regiao") != "mundo" or d.get("personalidade_relevante") or d.get("empresa"):
@@ -220,7 +226,7 @@ def ciclo():
                 chave = _chaves(" ".join(i["title"] for i in g["itens"][:5]))
                 lim36 = iso(now_utc() - timedelta(hours=36))
                 parecidas = [o for o in reversed(artigos) if o["publicado_em"] >= lim36 and o.get("formato") != "fechamento"
-                             and len(chave & _chaves(o["pt"]["titulo"] + " " + (o["pt"].get("linha_fina") or ""))) >= 2]
+                             and _parecidas(chave, _chaves(o["pt"]["titulo"] + " " + (o["pt"].get("linha_fina") or "")))]
                 igual_id = mesmo_fato(ai, g, parecidas) if parecidas else None
                 if igual_id:
                     igual = por_id.get(igual_id) or next(o for o in artigos if o["id"] == igual_id)
