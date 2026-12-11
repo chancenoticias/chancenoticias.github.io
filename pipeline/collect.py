@@ -81,7 +81,7 @@ SPAM_FONTE = re.compile(r"prefeitura|c[aâ]mara municipal|munic[ií]pio|\.pm\.|p
 
 RESUMO = re.compile(r"manh[ãa] no mercado|tempo real|ao vivo|agenda (econ[ôo]mica|de empresas|do dia)|p[íi]lulas da economia|"
                     r"day trade hoje|o que pode mexer|destaques dest[ae]|o que esperar|resumo do dia|abertura de mercado|"
-                    r"\bpodcast\b|live\b|newsletter", re.I)
+                    r"\bpodcast\b|newsletter", re.I)
 
 
 def parece_lixo(titulo, fonte, link=""):
