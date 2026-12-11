@@ -246,6 +246,12 @@ def limpar_redundancia(a):
             L["por_que_importa"] = None
 
 
+def _token_cf(v):
+    """Aceita só o token ou o código inteiro da Cloudflare colado na variável; devolve só o token (hexadecimal)."""
+    m = re.search(r'"token"\s*:\s*"([0-9a-fA-F]{16,64})"', v or "") or re.fullmatch(r"\s*([0-9a-fA-F]{16,64})\s*", v or "")
+    return m.group(1) if m else ""
+
+
 def build(artigos, max_home=80):
     site_url = os.environ.get("SITE_URL", "").rstrip("/") + "/"
     adsense = os.environ.get("ADSENSE_CLIENT", "")
@@ -285,7 +291,7 @@ def build(artigos, max_home=80):
     mercado = load_json("mercado.json", {})
     for i in mercado.get("itens", []):
         i.pop("_raw", None)
-    comum = dict(contato=CONTATO, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense, cf_beacon=os.environ.get("CF_BEACON", "").strip())
+    comum = dict(contato=CONTATO, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense, cf_beacon=_token_cf(os.environ.get("CF_BEACON", "")))
 
     def render(tpl, dest, lang, root, **kw):
         html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)
