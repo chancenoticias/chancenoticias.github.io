@@ -342,10 +342,23 @@ def build(artigos, max_home=80):
 
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
+    lastmod = {site_url + a["url"][l]: (a.get("atualizado_em") or a["publicado_em"]) for a in artigos for l in ("pt", "en")}
     urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html", site_url + "busca.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                     + "".join(f"<url><loc>{escape(u)}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
+                                     + "".join(f"<url><loc>{escape(u)}</loc>{('<lastmod>' + lastmod[u] + '</lastmod>') if u in lastmod else ''}</url>" for u in urls) + "</urlset>", encoding="utf-8")
+    # sitemap de notícias (Google News): só as matérias das últimas 48 horas
+    lim48 = iso(now_utc() - timedelta(hours=48))
+    itens_news = []
+    for a in artigos:
+        if a["publicado_em"] < lim48:
+            continue
+        for l, idioma in (("pt", "pt"), ("en", "en")):
+            itens_news.append(f"<url><loc>{escape(site_url + a['url'][l])}</loc><news:news><news:publication><news:name>Chance</news:name>"
+                              f"<news:language>{idioma}</news:language></news:publication><news:publication_date>{a['publicado_em']}</news:publication_date>"
+                              f"<news:title>{escape(a[l]['titulo'])}</news:title></news:news></url>")
+    (OUT / "sitemap-news.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                                          'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(itens_news) + "</urlset>", encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}sitemap.xml\nSitemap: {site_url}sitemap-news.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for a in artigos:  # não persistir campos calculados
         a.pop("url", None)

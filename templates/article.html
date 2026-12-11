@@ -11,6 +11,24 @@
 <meta property="og:image:width" content="600"><meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="{{ L.titulo }}">
 <link rel="canonical" href="{{ site_url }}{{ a.url[lang] }}">
+<meta property="article:published_time" content="{{ a.publicado_em }}">
+{% if a.atualizado_em %}<meta property="article:modified_time" content="{{ a.atualizado_em }}">{% endif %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": L.titulo[:110],
+  "description": L.linha_fina or L.titulo,
+  "image": [site_url ~ a.og[lang]],
+  "datePublished": a.publicado_em,
+  "dateModified": a.atualizado_em or a.publicado_em,
+  "inLanguage": "pt-BR" if lang == "pt" else "en",
+  "isAccessibleForFree": true,
+  "mainEntityOfPage": site_url ~ a.url[lang],
+  "articleSection": temas[a.tema][0] if lang == "pt" else temas[a.tema][1],
+  "author": {"@type": "Organization", "name": "Chance", "url": site_url ~ ("sobre.html" if lang == "pt" else "en/about.html")},
+  "publisher": {"@type": "Organization", "name": "Chance", "url": site_url,
+                "logo": {"@type": "ImageObject", "url": site_url ~ "static/icons/icon-512.png", "width": 512, "height": 512}}
+} | tojson }}</script>
 {% endblock %}
 {% block other_lang %}{{ root }}{{ a.url['en' if lang == 'pt' else 'pt'] }}{% endblock %}
 {% block main %}
