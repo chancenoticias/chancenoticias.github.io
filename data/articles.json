@@ -14996,6 +14996,12 @@
     "titulo": "AGU cobra R$ 29,5 milhões de influenciadores por propaganda ilegal de bets",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT2V1NU9pbUVQcHRaeXBHenRwQnNETjFFTnV6azROa1RKcmpURTdqSGRLTml5cElsTVliYWRrUmpQUVotMjFKdG1rczJUNmFJQkgwQkg5TnN1U1BHeXFWSXhGU3ZuZFZJODFpMUoxYWFtT09HVXhtY24yNjFoc3Fia182a29KdGVzOHZHWEd2bDZGdFRRMy1QV250UV9XV0N4WGY0LVU5djAyTm12LURKeHBtUzY?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Governo notifica Meta para barrar propagandas de bets camufladas nas plataformas",
+    "url": "https://www.infomoney.com.br/business/governo-notifica-meta-para-barrar-propagandas-de-bets-camufladas-nas-plataformas/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -18327,6 +18333,12 @@
     "nome": "Reuters",
     "titulo": "US lawmakers say concerns remain after classified Nvidia CEO hearing",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGRXZ6M25aVUw3TWtNVERXLWJxemtBb0J1Tno2MnFRNnZjcHdRdXVyVDlPb0ZHeWVGa2VEMWpQYjl1aXN2dkQxaDh5OGh1akxmblhYbnV3ZXgzT18tN1BNOWljX19GOFNmTFVXMzdpVUlvVnVoS2lqV1c5bWFrZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "CEO da Nvidia pede desculpas na Câmara mas não acalma insatisfação de legisladores",
+    "url": "https://www.infomoney.com.br/mercados/ceo-da-nvidia-pede-desculpas-na-camara-mas-nao-acalma-insatisfacao-de-legisladores/",
     "tipo": "noticia"
    }
   ],
@@ -22196,7 +22208,7 @@
   "id": "petroleo-recua-apos-votacao-nos-eua-e-mu-1942f3",
   "slug": "petroleo-recua-apos-votacao-nos-eua-e-mudanca-em-israel-1942f3",
   "publicado_em": "2026-12-11T11:57:43Z",
-  "atualizado_em": "2026-12-11T11:57:43Z",
+  "atualizado_em": "2026-12-11T12:06:14Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 9,
@@ -22208,51 +22220,65 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Petróleo recua após votação nos EUA e mudança em Israel",
-   "linha_fina": "Cotações caíram com redução do prêmio de risco geopolítico ligada a debates sobre conflito e liderança.",
+   "titulo": "Petróleo recua com alívio geopolítico e Fed eleva juros nos EUA",
+   "linha_fina": "Cotações caíram em meio a debates legislativos e nova composição de governo em Israel, enquanto o banco central americano aumentou a taxa básica para a faixa de 4% a 4,25%.",
    "corpo": [
-    "Os preços do petróleo registraram queda de cerca de 5% após eventos políticos nos Estados Unidos e em Israel.",
+    "Os preços do petróleo registraram queda de cerca de 5% após eventos políticos nos Estados Unidos e em Israel, com reflexos na percepção de risco e na inflação.",
     "O movimento ocorreu na sequência de uma votação na Câmara dos Representantes dos Estados Unidos voltada para conter ações relacionadas à guerra com o Irã.",
-    "Além disso, o mercado repercutiu a mudança na liderança em Israel envolvendo Benjamin Netanyahu, o que influenciou a percepção de risco na região."
+    "O mercado também repercutiu a transição na liderança em Israel, com a articulação de um novo governo liderado por Gadi Eisenkot.",
+    "Nos Estados Unidos, o Federal Reserve elevou a taxa básica de juros em 25 pontos-base para a faixa de 4,00% a 4,25%, com novas projeções indicando altas adicionais de pelo menos 0,5 ponto percentual em 2027.",
+    "O chair do Fed, Kevin Warsh, declarou que a inflação está alta demais e que o banco central precisa estar confiante na trajetória de desaceleração dos preços."
    ],
-   "por_que_importa": "A retração nos preços do petróleo alivia pressões inflacionárias globais, o que pode influenciar a trajetória de custos de energia e decisões de política monetária em diferentes economias.",
+   "por_que_importa": "A retração nos preços do petróleo alivia parcialmente custos de energia, mas a inflação ainda elevada e os sinais de novas altas de juros pelo Fed mantêm a cautela sobre a política monetária global.",
    "o_que_nao_se_confirmou": [
     "O percentual exato da queda variou entre publicações, indo de 2% a cerca de 5% conforme o momento da cotação e a referência."
    ],
    "sabemos": [],
    "em_aberto": [
-    "A confirmação da magnitude exata da oscilação nos preços de referência e os desdobramentos futuros das votações no Congresso americano."
+    "A confirmação dos desdobramentos futuros das votações no Congresso americano e a votação final para a formação do novo governo em Israel."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-10T00:00:00-03:00",
+     "texto": "Divulgação do índice de preços ao consumidor nos EUA referente a novembro pelo BLS."
+    }
+   ],
    "entenda": [
     "Prêmio de risco geopolítico é a parcela do preço de um ativo que reflete o temor de instabilidades ou conflitos armados capazes de interromper o fornecimento de commodities."
    ],
    "contexto": [
-    "Variações na cotação do petróleo costumam refletir diretamente a volatilidade do prêmio de risco geopolítico no Oriente Médio e decisões legislativas em grandes potências."
+    "O preço médio da gasolina nos EUA caiu cerca de 11% em novembro, contribuindo para a retração mensal do índice de preços ao consumidor antes da nova decisão de juros do Fed."
    ]
   },
   "en": {
-   "titulo": "Oil falls after US vote and leadership change in Israel",
-   "linha_fina": "Prices dropped as geopolitical risk premiums decreased following legislative and political developments.",
+   "titulo": "Oil falls on geopolitical relief as Fed raises U.S. interest rates",
+   "linha_fina": "Prices dropped amid legislative debates and leadership changes in Israel, while the U.S. central bank raised its benchmark interest rate to a range of 4% to 4.25%.",
    "corpo": [
-    "Oil prices declined by about 5% following political developments in the United States and Israel.",
-    "The movement followed a vote in the US House of Representatives aimed at curbing actions related to the war with Iran.",
-    "Additionally, markets reacted to the leadership change in Israel involving Benjamin Netanyahu, which impacted regional risk assessment."
+    "Oil prices fell by about 5% following political events in the United States and Israel, impacting risk perception and inflation dynamics.",
+    "The movement followed a vote in the U.S. House of Representatives aimed at curbing actions related to the conflict with Iran.",
+    "The market also reacted to leadership changes in Israel, centered around efforts to form a new government led by Gadi Eisenkot.",
+    "In the United States, the Federal Reserve raised its benchmark interest rate by 25 basis points to a range of 4.00% to 4.25%, with projections pointing to further rate hikes of at least 0.5 percentage point in 2027.",
+    "Fed Chair Kevin Warsh stated that inflation remains too high and that the central bank needs confidence in the downward trajectory of underlying prices."
    ],
-   "por_que_importa": "Lower oil prices help alleviate global inflationary pressures, potentially influencing energy costs and monetary policy decisions worldwide.",
+   "por_que_importa": "Lower oil prices ease energy cost pressures, but persistent inflation and signals of continued monetary tightening by the Fed sustain caution across global markets.",
    "o_que_nao_se_confirmou": [
     "The exact percentage drop varied across publications, ranging from 2% to nearly 5% depending on quotation timing and benchmarks."
    ],
    "sabemos": [],
    "em_aberto": [
-    "The confirmation of the exact magnitude of price shifts and future developments regarding US congressional votes."
+    "The confirmation of upcoming legislative outcomes in the U.S. Congress and the final parliamentary approval for Israel's new government."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-10T00:00:00-03:00",
+     "texto": "Release of the U.S. Consumer Price Index report for November by the BLS."
+    }
+   ],
    "entenda": [
-    "Geopolitical risk premium is the portion of an asset's price reflecting the fear of instability or armed conflict that could disrupt commodity supplies."
+    "Geopolitical risk premium is the portion of an asset's price reflecting fear of instability or armed conflict that could disrupt commodity supplies."
    ],
    "contexto": [
-    "Oil price fluctuations often reflect the volatility of geopolitical risk premiums in the Middle East and legislative decisions in major economies."
+    "The average U.S. gasoline price dropped by approximately 11% in November, contributing to the monthly consumer price decline prior to the Fed's latest rate decision."
    ]
   },
   "chapeu": {
@@ -22484,6 +22510,314 @@
     "nome": "Estadão",
     "titulo": "Embraer aprova distribuição de R$ 106 milhões em JCP; confira valor por ação",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2RjakdLUEZtWFZ0VldGOG5NYWxYUFpaRzZXVDd4dGFrdGlwdnhzRjFtU2NMdlFPOVN2VVJkQUpYcVZBbDA0MjdjeFdyUWpkVFo4TjNvR3U3VG1meWZjLXNiM212ckdJQnVJOVFnZ0NKLXFMQUhzaG9NQlc4TWFLUTNVTnF4QUxtNkZ1ZHZxaElfcFBmWjJURXdyUC1mZWZsUnR3dnBHMkVvNlhkR1ozYjBXSS03bG5mM1FXY0QxRTNITGRNZzdGRVRLc0ZQVk1kUmRF0gHTAUFVX3lxTE5LZGNqR0tQRm1YVnRWV0Y4bk1hbFhQWlpHNldUN3h0YWt0aXB2eHNGMW1TY0x2UU85U3ZVUmRBSlhxVkFsMDQyN2N4V3JRamRUWjhOM29HdTdUbWZ5ZmMtc2IzbXZyR0lCdUk5UWdnQ0otcUxBSHNob01CVzhNYUtRM1VOcXhBTG02RnVkdnFoSV9wUGZaMlRFd3JQLWZlZmxSdHd2cEcyRW82WGRHWjNiMFdJLTdsbmYzUVdjRDFFM0hMZE1nN0ZFVEtzRlBWTWRSZEU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ipca-inflacao-oficial-sobe-0-36-em-novem-35ecb1",
+  "slug": "ipca-inflacao-oficial-sobe-0-36-em-novembro-e-fica-em-linha-com-a-proj-35ecb1",
+  "publicado_em": "2026-12-11T12:05:15Z",
+  "atualizado_em": "2026-12-11T12:05:15Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 10,
+  "canal_impacto": "inflacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência de Notícias - IBGE",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "IPCA: Inflação oficial sobe 0,36% em novembro e fica em linha com a projeção",
+   "linha_fina": "O índice oficial de preços avançou no penúltimo mês do ano, enquanto a inflação acumulada em 12 meses anteriores estava em 4,63%.",
+   "corpo": [
+    "O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, registrou alta de 0,36% em novembro, conforme divulgado nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado veio praticamente em linha com as expectativas do mercado financeiro.",
+    "No mês anterior, em outubro, o índice oficial havia subido 0,14%, acumulando alta de 4,63% em 12 meses até aquele período. A meta de inflação estabelecida pelo Banco Central é de 3%, com margem de tolerância que varia de 1,5% a 4,5%."
+   ],
+   "por_que_importa": "O resultado da inflação oficial baliza as expectativas do mercado quanto aos próximos passos da política monetária e à trajetória das taxas de juros no país.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Abertura detalhada por grupos de produtos e serviços da leitura oficial de novembro."
+   ],
+   "anote": [],
+   "entenda": [
+    "O IPCA mede a variação de preços de uma cesta de produtos e serviços consumida pelas famílias, servindo como o principal termômetro oficial da inflação no Brasil."
+   ],
+   "contexto": [
+    "A prévia da inflação oficial, o IPCA-15, havia subido 0,22% em novembro, alcançando 4,64% no acumulado de 12 meses."
+   ]
+  },
+  "en": {
+   "titulo": "IPCA: Official inflation rises 0.36% in November, matching expectations",
+   "linha_fina": "Brazil's official consumer price index advanced in the penultimate month of the year, following a 4.63% annualized rate in the previous month.",
+   "corpo": [
+    "The Broad National Consumer Price Index (IPCA), considered the country's official inflation gauge, rose 0.36% in November, according to data released on Friday (11) by the Brazilian Institute of Geography and Statistics (IBGE). The result came largely in line with market expectations.",
+    "In the previous month, October, the official index had risen 0.14%, accumulating a 4.63% increase over the preceding 12 months. The central bank's inflation target is set at 3%, with a tolerance band ranging from 1.5% to 4.5%."
+   ],
+   "por_que_importa": "Official inflation data guides market expectations regarding the future path of monetary policy and domestic interest rates.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detailed breakdown by groups of goods and services for the official November reading."
+   ],
+   "anote": [],
+   "entenda": [
+    "The IPCA measures price changes across a basket of goods and services consumed by families, serving as Brazil's primary official inflation barometer."
+   ],
+   "contexto": [
+    "The mid-month inflation preview, known as IPCA-15, had risen 0.22% in November, reaching 4.64% over a 12-month horizon."
+   ]
+  },
+  "chapeu": {
+   "pt": "Inflação",
+   "en": "Inflation"
+  },
+  "empresa": null,
+  "tags": [
+   "ipca",
+   "inflacao",
+   "ibge",
+   "economia",
+   "precos"
+  ],
+  "entidades": [
+   "IBGE",
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "IPCA: inflação sobe 0,36% em novembro, praticamente em linha com o esperado",
+    "url": "https://www.infomoney.com.br/economia/ipca-inflacao-novembro-2026-dados-ibge/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência de Notícias - IBGE",
+    "titulo": "IPCA fica em 0,36% em novembro",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNVRTQXdnMDZ4elAtUm5KZmZQREZKUUNqYUpTbXlaWmQyaDNlSVkyNmJyb1FycDdUdk5IbEdteXR5SkdTV0pXT3BBOW5YUENRWlFEX04yT1NpX1BkcmVCVXFwVXNfTldoQWZHVWtiRVZoTGluWU5BZG1sdmhlaTJfTWVHdmxFUWtpMjhYVDF3Ri10QkpFdFlydEVQV2lUTnU1LTAyelpNcWo4YzdjQXFIbDItaVdKSjNrNlAxU0VHemdTd3E0Q01OLThJeHQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "IPCA: inflação fica em 0,36% em novembro, diz IBGE",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "IPCA, IBC-Br e avanço do ajuste fiscal são destaques desta sexta",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1pLV2tHQzNVdFlsa3lBdmZCZVAxRFdvMnhUYmR2b19KQ2lMLUdDM1dSVGNFTzIzNkozVVBaQmY1MGJqYkJBV3J5dFEzTURnS2JEcEpSdmhkWjFOOG82V1hnR3FMOG5aQ3k3R0RvRHJLSUhoZHFtaXYyeUFEVzY4Wjhaa1JfSXdoZWZza2FFV1I4d9IBlwFBVV95cUxOc1Y1VC1aVzRQWEJRRHdiMVd6Ul82cWlYd0NMamxMdFFndTlmS3EzNmpkSTBiNl9rOVJpN0dPU0dHWGl5YTU4dENnSkpwaThPSERzOS1kUU5rc18zdnlXMWhHV2ItQmppV0U1em1LcHRabkNXRWZjNGFXUHkwRzZ6Vmt2Y2x1QkI3ellHeV85WlR1azBHX1RB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "wall-street-fecha-em-queda-de-3-pression-29d81f",
+  "slug": "wall-street-fecha-em-queda-de-3-pressionada-por-ia-e-juros-29d81f",
+  "publicado_em": "2026-12-11T12:05:44Z",
+  "atualizado_em": "2026-12-11T12:05:44Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Wall Street fecha em queda de 3% pressionada por IA e juros",
+   "linha_fina": "Principais índices de Nova York recuaram com incertezas sobre financiamento tecnológico e inflação.",
+   "corpo": [
+    "As bolsas de Nova York fecharam em forte queda nesta quinta-feira (10), com os três principais índices registrando perdas de cerca de 3%. O movimento foi impulsionado por uma onda de vendas em ações ligadas à inteligência artificial, em meio a novos temores sobre custos e financiamento de projetos do setor.",
+    "O índice Dow Jones Industrial Average caiu 3,13%, aos 49.148,59 pontos. O S&P 500 recuou 2,91%, encerrando aos 7.046,57 pontos, enquanto o Nasdaq Composite registrou baixa de 3,03%, para 23.334,34 pontos. Todos os 11 principais índices setoriais do S&P 500 fecharam no campo negativo.",
+    "Os mercados também repercutiram a decisão do Federal Reserve de elevar a taxa de juros em um quarto de ponto percentual, acompanhada de projeções para mais dois aumentos em 2027. Dados recentes mostraram que o índice de preços ao consumidor (CPI) dos EUA recuou 0,1% em novembro, mas acumulou alta de 12 meses em 3,7%, mantendo preocupações sobre a inflação persistente."
+   ],
+   "por_que_importa": "Incertezas sobre a política monetária dos Estados Unidos e o encarecimento do crédito afetam o apetite ao risco globalmente. Juros mais altos nos EUA tendem a fortalecer o dólar e pressionar mercados emergentes e ativos de maior risco.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Desdobramentos sobre a estabilidade de financiamentos para o setor de inteligência artificial.",
+    "Próximos passos da política de juros do Federal Reserve diante dos dados de inflação."
+   ],
+   "anote": [],
+   "entenda": [
+    "O CPI (Índice de Preços ao Consumidor) é um dos principais indicadores utilizados para medir a inflação ao consumidor nos Estados Unidos.",
+    "Empresas de neocloud fornecem infraestrutura de computação em nuvem e têm forte ligação com a cadeia de investimentos em inteligência artificial."
+   ],
+   "contexto": [
+    "A inflação acumulada de 3,7% nos EUA permanece acima da meta de 2% perseguida pelo Federal Reserve, mantendo operadores atentos a potenciais novos apertos monetários.",
+    "A suspensão de atividades em projetos de infraestrutura de tecnologia e data centers elevou a cautela dos investidores em relação ao ritmo de expansão do setor de inteligência artificial."
+   ]
+  },
+  "en": {
+   "titulo": "Wall Street drops 3% on AI doubts and rate concerns",
+   "linha_fina": "Major New York indices fell as tech financing fears and persistent inflation weighed on markets.",
+   "corpo": [
+    "New York stock exchanges closed sharply lower on Thursday, with the three major indices dropping by about 3%. The sell-off was driven by renewed concerns over tech financing and project costs in the artificial intelligence sector.",
+    "The Dow Jones Industrial Average fell 3.13% to 49,148.59 points. The S&P 500 dropped 2.91% to 7,046.57 points, and the Nasdaq Composite declined 3.03% to 23,334.34 points. All 11 major sectors of the S&P 500 finished in negative territory.",
+    "Markets also digested the Federal Reserve's recent quarter-point interest rate hike and projections for two additional rate increases in 2027. Although the US Consumer Price Index fell 0.1% in November, the 12-month inflation rate remained at 3.7%, keeping investors focused on monetary tightening risks."
+   ],
+   "por_que_importa": "Uncertainty surrounding US monetary policy and higher borrowing costs impact global risk appetite, potentially strengthening the US dollar and pressuring emerging markets and risk assets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Future stability of financing arrangements within the artificial intelligence sector.",
+    "Upcoming Federal Reserve decisions regarding interest rate trajectories based on inflation data."
+   ],
+   "anote": [],
+   "entenda": [
+    "The CPI (Consumer Price Index) is a key metric used to track consumer inflation in the United States.",
+    "Neocloud companies provide cloud computing infrastructure closely tied to artificial intelligence investments."
+   ],
+   "contexto": [
+    "US inflation at 3.7% over 12 months remains above the Federal Reserve's 2% target, keeping markets sensitive to future rate decisions.",
+    "The suspension of technology infrastructure projects heightened investor caution regarding the pace of expansion in the artificial intelligence sector."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "wall-street",
+   "nasdaq",
+   "juros",
+   "inflacao",
+   "fed",
+   "eua"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "Nvidia",
+   "Nscale",
+   "CoreWeave",
+   "Nebius",
+   "Caterpillar",
+   "Broadcom",
+   "Humana",
+   "Adobe"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Nasdaq cai 3% com dúvidas sobre IA e inflação nos EUA",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHBYUkNpRVRxMkNFQkZpUjVINEtOWVlqOFVkRWlhUDJKbzhiaTRSck5PLUFnbHhoUEdOSG9LaW9yNFpmaHhZWXYzSjB0R1pxY1pKelNnZS1VdFh2YXRveUxTU0YwN2cyS2phejVwTVhGR3FCZ18wTHh6bERqQkcxY19tRjhrdVZZRUJFVlVWNU5lMk1IaXdPN3J5cVdYVjV3TjVTNXhtMnFJMWo4aEFF0gG-AUFVX3lxTE1BWGoxVVZXMDZmMUFCR3BJUVh1VXY5NklxOXNPaDlxT2VXVjdDWEZIU1A1QUdaWElmTkNEQjhaV1AwT2c5bWkxZzczTWswa3ZQeVB5MmkwSlZidnhRSl9Dc0d0VVAxOHpDTGhZTG9zSXUxUFBsMmFwYUZ1VDhEdEdDbFhMTEpZdGlhX1hDc3pUTmc4RTQtLTRvR09zdko3MDV5RmJ1WjFiNUVWR3M1VE1VeHI5ajk2TERva0NFQkE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "japao-instala-misseis-de-longo-alcance-n-7c4aaf",
+  "slug": "japao-instala-misseis-de-longo-alcance-na-ilha-de-hokkaido-7c4aaf",
+  "publicado_em": "2026-12-11T12:05:55Z",
+  "atualizado_em": "2026-12-11T12:05:55Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Ministério da Defesa do Japão",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Japão instala mísseis de longo alcance na ilha de Hokkaido",
+   "linha_fina": "Ministério da Defesa nipônico afirma que medida busca reforçar capacidade de dissuasão.",
+   "corpo": [
+    "O Ministério da Defesa do Japão anunciou a instalação de mísseis de longo alcance na ilha de Hokkaido, situada na região norte do país. A iniciativa ocorre em meio a tensões diplomáticas com a Rússia.",
+    "A medida estava previamente planejada no âmbito dos esforços de Tóquio para ampliar sua capacidade de contra-ataque e dissuasão diante de potenciais ameaças externas. Moscou classificou a movimentação como inaceitável e prometeu adotar medidas de neutralização."
+   ],
+   "por_que_importa": "A escalada de tensões geopolíticas na Ásia afeta o clima de segurança internacional e pode influenciar as cadeias globais de suprimento e o apetite por risco nos mercados financeiros.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes sobre o alcance exato do equipamento instalado.",
+    "Quais serão as contramedidas específicas adotadas por Moscou."
+   ],
+   "anote": [],
+   "entenda": [
+    "Sistemas de mísseis de longo alcance permitem atingir alvos a centenas de quilômetros de distância, alterando a dinâmica de defesa regional."
+   ],
+   "contexto": [
+    "A ilha de Hokkaido está localizada próxima a territórios reivindicados por ambos os países, mantendo um histórico de atrito diplomático entre Tóquio e Moscou."
+   ]
+  },
+  "en": {
+   "titulo": "Japan installs long-range missiles on Hokkaido island",
+   "linha_fina": "Japanese Defense Ministry states the move aims to strengthen deterrence capabilities.",
+   "corpo": [
+    "Japan's Defense Ministry announced the installation of long-range missiles on the northern island of Hokkaido amid ongoing diplomatic tensions with Russia.",
+    "The deployment was previously planned as part of Tokyo's efforts to enhance its counterattack capabilities and deter potential threats. Moscow has classified the initiative as unacceptable and vowed to take countermeasures."
+   ],
+   "por_que_importa": "Escalating geopolitical tensions in Asia impact international security and can influence global supply chains and investor risk sentiment.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Specific details regarding the exact range of the deployed equipment.",
+    "The specific countermeasures to be adopted by Moscow."
+   ],
+   "anote": [],
+   "entenda": [
+    "Long-range missile systems allow forces to strike targets hundreds of kilometers away, shifting regional defense dynamics."
+   ],
+   "contexto": [
+    "Hokkaido is located near disputed territories, maintaining a history of diplomatic friction between Tokyo and Moscow."
+   ]
+  },
+  "chapeu": {
+   "pt": "Defesa",
+   "en": "Defense"
+  },
+  "empresa": null,
+  "tags": [
+   "japao",
+   "russia",
+   "defesa",
+   "geopolitica",
+   "asia"
+  ],
+  "entidades": [
+   "Japão",
+   "Rússia",
+   "Hokkaido",
+   "Ministério da Defesa do Japão"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Japão instala mísseis de longo alcance perto da Rússia",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/11/japao-instala-misseis-de-longo-alcance-perto-da-russia.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Japão instala mísseis de longo alcance perto da Rússia",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHE4aHA4eURnbGEyTXkzbTJmRVlaU0hPZHRlbUxHMkktdWlOTmNBS2JlOTY4OHRWU2NhSTljS1loYWxuSDh3eTJKS0F5MTFaYWYwb09iMEtRdnM3b3FTaEZDZ3dsN2dLVE9pVk1VUGhudmNUV216amlVRGFQUUJfTmxiSmMxT05pOURMNW8yVlNlN3dfMV9fU3JoemJfSVp4UEJPRnBNYnRVd9IBuAFBVV95cUxPekg4YlBYYkh1Umx6RVNNMG90TDdpNWZxd2pGVk5kMFVrV1RRLUJFTFpDWmd4X0kzbE90MHpBeTBndDBJOU5vZURWR2QwVnB2VVlmNHNjbGpyTTFyWkZFWDA0RzRKamx0aW54bS0yMy0tZDRfamM2ZFlxaHRJZDBuY3hyY2VhUnd0NE5FZFRQMkpibFVrR19TVG0wV0ZuTXctZkt2Uy1WN3NXQV83VW9PTzlWWXczclY1?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQczJkejl3Q0hjZTVrcGZHNmNDSGF3aGV6Tnk2ZlRDY1N0cnhCaldlSVhIbnVVQXpLM1E3RjNVUGZrZnowbTZQQm44RW9Cb3BUR05LWlpKUXhGWXBVaVM1YWJaTGNIV3lPYVRaaG5aNXFnNlppWEg2Q05HVEFHM1Y1V2EwdFpyczhmY1Uyb3BuR1Q1RW1JMU52d2JBd3JIQkNrSk5lanZmNEhJLXBZY2dIUjRxNWxBeEJJLXItWWdwVGs4Zw?oc=5",
     "tipo": "checagem"
    }
   ],
