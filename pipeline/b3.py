@@ -13,7 +13,7 @@ URL = "https://sistemaswebb3-listados.b3.com.br/indexProxy/indexCall/GetPortfoli
 ARQ = "b3_setores.json"
 SETORIAIS = {"IFNC": "Financeiro", "ICON": "Consumo", "IMAT": "Materiais básicos", "INDX": "Industrial",
              "IEEX": "Energia elétrica", "UTIL": "Utilidade pública", "IMOB": "Imobiliário"}
-HEADERS = {"User-Agent": "Mozilla/5.0 (ChanceNoticiasBot/1.0; +https://chancenoticias.github.io)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (ChanceNoticiasBot/1.0; +https://chancenoticias.com.br)"}
 
 
 def _num(x):
