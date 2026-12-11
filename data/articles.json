@@ -15571,6 +15571,12 @@
     "titulo": "Senado dos EUA deve aprovar projeto de gastos para evitar paralisação do governo",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVXhoZ3VrMmx1Y005S0ZXUFdIalNvUUZ0SDNWS1JjeHYtYlUtbmYxejd3REZONFAxaVVqNFFQdnYySkJJZ3U2SHcyOThJeHJfZlMzM3Nva2VFZ05VYTZXVjJZZ0Jod2lTUGNNWlpTekdUU3VlQ3BablRoSDZCNWJtak9aeXlGOHA3OW0zT0p2N1R4aU1LLWpuUU1JZjR3X2FVdEFsT0FKVnVZUFVDcDJYeC1MRUQ0cTVWZHlOY0Y3RnBLN3lRY0lPTThsdXMxQdIB3AFBVV95cUxPSDF0Nlc1N2lMcDVwRHFLVzN6R2xBVDhYbWEtOE9LZEtXcVdqcjEzT0NUN0U4WGZKLUxVNFZHdEc3bVlaSGtCSHdLM2xKaDBzMFRUaHk5dk1RRngxbWw2MXdpRnlCMWViaFBJLU9famN5aTZZTHZXTDhrNjF4NURIekYxQ0tySzM3M1A4RHhSenlzYTR3b1BVY0ZzMjgtQXNFQTlfZUU3VmhGNVR6ejVYOHRkaEt2bmVGcm16QWk2Z0ZFdVZIWURsVEZtWmk0c0daUnlPNGRDa0lHX3Rk?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "US Senate advances spending bill to avert government shutdown",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NQmcyclVlRXlvelRUdnlZLVRWaG1MUzRHbXRvYXBqMmZCWkNWZ1FOVUxqR0I4VGJfcVF1bDNRRmV3VmF2WHJweWpuemFhejdKZm5lWXd0YXdJZlVsLWN6UW93UTR0UUk?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -20431,7 +20437,7 @@
   "id": "ouro-metais-registram-queda-semanal-com--c5aaf6",
   "slug": "ouro-metais-registram-queda-semanal-com-dolar-forte-e-juros-nos-eua-c5aaf6",
   "publicado_em": "2026-12-11T11:13:55Z",
-  "atualizado_em": "2026-12-11T11:52:34Z",
+  "atualizado_em": "2026-12-11T19:48:26Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -20443,13 +20449,14 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ouro e bolsas da Ásia recuam com cautela sobre juros nos EUA e tecnologia",
+   "titulo": "Bolsas da Europa e Ásia e ouro recuam com cautela sobre juros nos EUA e tecnologia",
    "linha_fina": "Mercados globais reagem à perspectiva de aperto monetário pelo Federal Reserve e à pressão sobre ações de tecnologia associadas a financiamento de inteligência artificial.",
    "corpo": [
     "Os preços do ouro caminham para fechar a semana em baixa, pressionados pela força do dólar e pelas expectativas de que o Federal Reserve mantenha uma política de juros restritiva.",
     "O movimento reflete o comportamento dos investidores diante de sinais de aperto monetário nos Estados Unidos, o que reduz a atratividade de ativos sem rendimento fixo, como os metais preciosos.",
     "A alta da moeda norte-americana encarece a commodity para detentores de outras moedas, intensificando a pressão vendedora ao longo da semana.",
-    "As bolsas da Ásia fecharam em forte queda nesta sexta-feira (11), acompanhando o movimento de baixa em Wall Street, com o setor de tecnologia pressionado por preocupações com o financiamento de projetos de inteligência artificial."
+    "As bolsas da Ásia fecharam em forte queda nesta sexta-feira (11), acompanhando o movimento de baixa em Wall Street, com o setor de tecnologia pressionado por preocupações com o financiamento de projetos de inteligência artificial.",
+    "Na Europa, as principais bolsas também encerraram a sessão desta sexta-feira (11) em forte baixa, influenciadas pela perspectiva de novos apertos monetários e pelas incertezas em torno de investimentos em inteligência artificial."
    ],
    "por_que_importa": "A política de juros do Federal Reserve e o desempenho do setor de tecnologia afetam as condições globais de liquidez e o apetite ao risco. Juros elevados nos Estados Unidos tendem a fortalecer o dólar e atrair capital para o mercado americano, influenciando os preços de commodities e ações globalmente.",
    "o_que_nao_se_confirmou": [
@@ -20462,7 +20469,7 @@
    "anote": [
     {
      "quando": "2026-12-11T00:00:00-03:00",
-     "texto": "Fechamento dos mercados asiáticos com perdas no setor de tecnologia e reflexo de expectativas de juros nos EUA."
+     "texto": "Fechamento dos mercados asiáticos e europeus com perdas no setor de tecnologia e reflexo de expectativas de juros nos EUA."
     }
    ],
    "entenda": [
@@ -20473,30 +20480,31 @@
    ]
   },
   "en": {
-   "titulo": "Gold and Asian Markets Drop Amid US Rate Concerns and Tech Selloff",
-   "linha_fina": "Global markets react to expectations of Federal Reserve monetary tightening and pressures on technology stocks linked to artificial intelligence funding.",
+   "titulo": "European and Asian stocks and gold fall amid caution over US interest rates and technology",
+   "linha_fina": "Global markets react to the outlook for monetary tightening by the Federal Reserve and pressure on technology stocks associated with artificial intelligence funding.",
    "corpo": [
-    "Gold prices are heading toward a weekly decline, pressured by a strong dollar and expectations that the Federal Reserve will maintain a restrictive interest rate policy.",
-    "The movement reflects investor behavior amid signs of monetary tightening in the United States, which reduces the appeal of non-yielding assets such as precious metals.",
+    "Gold prices are heading toward a weekly close in negative territory, pressured by dollar strength and expectations that the Federal Reserve will maintain a restrictive interest rate policy.",
+    "The movement reflects investor behavior amid signs of monetary tightening in the United States, which reduces the appeal of non-yield-bearing assets such as precious metals.",
     "The appreciation of the US currency makes the commodity more expensive for holders of other currencies, intensifying selling pressure throughout the week.",
-    "Asian stock markets closed sharply lower on Friday, December 11, following a selloff on Wall Street, with the technology sector pressured by concerns over the funding of artificial intelligence projects."
+    "Asian stock markets closed sharply lower on Friday (11), following the downward trend in Wall Street, with the technology sector pressured by concerns over artificial intelligence project funding.",
+    "In Europe, major stock exchanges also ended Friday's session sharply lower, influenced by the outlook for further monetary tightening and uncertainties surrounding investments in artificial intelligence."
    ],
-   "por_que_importa": "Federal Reserve interest rate policy and technology sector performance affect global liquidity conditions and risk appetite. High interest rates in the US tend to strengthen the dollar and attract capital to the American market, influencing commodity and equity prices globally.",
+   "por_que_importa": "The Federal Reserve's interest rate policy and the performance of the technology sector affect global liquidity conditions and risk appetite. High interest rates in the United States tend to strengthen the dollar and attract capital to the American market, influencing commodity prices and equities globally.",
    "o_que_nao_se_confirmou": [
     "Long-term effects on the commodities and foreign exchange markets."
    ],
    "sabemos": [],
    "em_aberto": [
-    "Developments regarding the definitive impact of Federal Reserve monetary policy on upcoming economic indicators and the spillover effects on global equity markets."
+    "Developments regarding the definitive impact of the Federal Reserve's monetary policy on upcoming economic indicators and the reaction in global stock markets."
    ],
    "anote": [
     {
      "quando": "2026-12-11T00:00:00-03:00",
-     "texto": "Asian markets close with losses in the technology sector amid expectations of US interest rates."
+     "texto": "Asian and European stock markets closed with losses in the technology sector reflecting US interest rate expectations."
     }
    ],
    "entenda": [
-    "Monetary tightening: A set of measures adopted by a central bank to curb inflation, typically including the raising of benchmark interest rates."
+    "Monetary tightening: A set of measures adopted by a central bank to curb inflation, which generally includes raising the economy's benchmark interest rates."
    ],
    "contexto": [
     "Expectations of monetary tightening by the US central bank usually raise government bond yields, increasing the opportunity cost of holding gold, which pays no interest or dividends."
@@ -20536,6 +20544,12 @@
     "titulo": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRVZwdkNfYlBWb1JGdjhNU0VXaVdYaUF1TE42U2tDWEo2bm5VSVkyaFg4TjZ4ODlDcGZtbjNlclF2cW12cWgxMzQtbmJhMHRJTWxrakJRX0NtdGM5MGE3NWpWYXU1akxSM29EeWt3YWE5OUxZY19jMFBWRTBENXFzT1NLY0JnZEZEOXM1TFZxQmFldTFVTFZxZ2J3QlcxNFlSejk40gGoAUFVX3lxTE5hc1pQV2hXYVBvaWpCNnlwLWs4VGpzZnZGU05ubUxyWm00VC13c0ExVWVSR1FiSFJDaHZBNDM2Q2g4T0tCWVVmM0dGLWlPOEI1X1FDS3l6VllHMThnVjgyMi1MVFpTa3d5VGFwRDY5NFlJalFFTVM5c1NiTkRSNlF0NjBCVWlrUVRoNGtJb2JRd1RjbDlOQU9USVZicWlVVEpOdzgyMkhnOA?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Bolsas da Europa caem com perspectiva de juros mais altos",
+    "url": "https://www.moneytimes.com.br/europa-11-12-26-lils/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -25481,6 +25495,429 @@
     "nome": "Valor Econômico",
     "titulo": "Dólar e juros futuros sobem com decepção com pacote; corte de emendas cai de R$ 17 bi para R$ 11 bi",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRjlDNnRTRlU1VDliVS1Oa2VlWVRuZDk5dkFCcmRkQ01oYWtVVmtRNjZNWTRGU25kcDR2d3h0U3NHaVBwMllxeFRXOTNGTlNWVC1OQ3llUXNMT2I1WUhMaDl1OHFKLXVmQVZ6a2ZvWnNsdVdadzJra2I4QmFGSTFHZG0zbUgzYVJ0ZV8td3JqMm0xai1jVmRmTlRGVUxIWk1sLW44VFpKTzVxU2gzT1hPTDNueWpZV25WNkFUOExLVWNGOXFZVUZxTXptNW8xbklPY05oTVh2czNpaS0tM1RNVTFCVC1zYzlDZEHSAfgBQVVfeXFMUFhEcG5IcmFYcmIyRUFTaWpvVVFtSVZKRGRsb1BUOXZnLUZhUDBYLUpZTDJKQWR1RVZWeU1jcmtRMnBHRWlUc0h1d0xlc2dQOTZLczJrWlh3TFo2YzJYdENaOXZCNVlfdUtobU1ERHdCVWRZbFVLbzB6MUdONmEwNjVFVC1oU0U2UzIzT3BJTkxYRDRXMFVUS1ZqOVpiOUV5bm43OHVfS2VRWkxRNUVKTTZTNW1kd2U5cldxTXljVVk2Y3A1S1BOSEU2WWhtYTJMQWlKN3ZfUmdRNWhZOTRUUXBpVnZnMVFLV2Y0cFJiV25pelFzdDJhSXA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "goolsbee-ve-risco-de-fed-ficar-para-tras-227a82",
+  "slug": "goolsbee-ve-risco-de-fed-ficar-para-tras-no-controle-da-inflacao-227a82",
+  "publicado_em": "2026-12-11T19:48:43Z",
+  "atualizado_em": "2026-12-11T19:48:43Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Goolsbee vê risco de Fed ficar para trás no controle da inflação",
+   "linha_fina": "Dirigente afirma que banco central americano pode precisar de postura mais agressiva se o cenário inflacionário piorar.",
+   "corpo": [
+    "O Federal Reserve corre o risco de ficar para trás no combate à inflação e pode precisar adotar uma postura mais agressiva caso o cenário piore, afirmou Austan Goolsbee.",
+    "A declaração aponta para a possibilidade de novas altas de juros se a inflação continuar pressionada nos Estados Unidos, segundo veículos como Reuters e Valor Econômico."
+   ],
+   "por_que_importa": "A condução dos juros pelo Federal Reserve impacta diretamente as condições globais de liquidez e o fluxo de capitais para mercados emergentes, influenciando o câmbio e a dinâmica de financiamento externo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Ficar para trás na curva de juros ocorre quando o banco central eleva as taxas em ritmo inferior ao necessário para conter a inflação, exigindo depois aperto monetário mais drástico."
+   ],
+   "contexto": [
+    "Juros mais altos nos Estados Unidos tendem a atrair capital global para o mercado americano; se o movimento se mantiver, pode pressionar o dólar e ativos de risco em outras economias."
+   ]
+  },
+  "en": {
+   "titulo": "Goolsbee sees risk of Fed falling behind on inflation control",
+   "linha_fina": "Official says the U.S. central bank may need to adopt a more aggressive stance if inflation worsens.",
+   "corpo": [
+    "The Federal Reserve risks falling behind in the fight against inflation and may need to adopt a more aggressive posture if conditions deteriorate, Austan Goolsbee stated.",
+    "The remarks indicate that further interest rate hikes could become necessary if inflationary pressures persist in the United States, according to reports by Reuters and Valor Econômico."
+   ],
+   "por_que_importa": "The path of U.S. interest rates directly shapes global liquidity and capital flows to emerging markets, influencing exchange rates and external financing conditions.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Falling behind the curve happens when a central bank raises rates slower than needed to curb inflation, later requiring steeper monetary tightening."
+   ],
+   "contexto": [
+    "Higher U.S. interest rates tend to attract global capital to American markets; if this trend persists, it can exert upward pressure on the dollar and weigh on risk assets globally."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros nos EUA",
+   "en": "U.S. Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "fed",
+   "juros",
+   "inflacao",
+   "eua",
+   "goolsbee"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "Austan Goolsbee",
+   "Reuters",
+   "Valor Econômico"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Goolsbee vê risco de que Fed esteja ficando para trás no controle da inflação",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXZlSVg2N19NUHhTaV8zOV92bEUtR1FEcEhVTlg0V19Nakt0VUdsNjRUeFNsclp5WDh2eXJ0QmdvWDlKMDZzbTM4UnRwemxDd2pjbUc0dVg1czJzUE1QczJaelVCRk5KdVFnSWs2UXp1M3NQOWxkdjBaR3dUYUdOZC0xU3ltbmg3UWpHWk9MTFlsRlNVZHQ3aGJzVHhWMzlnc2FjNTRlQzdtc2dXU3R4VUhDTXV4RmpBZnFfbUpLcE8yYXNTRGVNUjgxZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Goolsbee vê risco de que Fed esteja ficando para trás no controle da inflação",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeXZlSVg2N19NUHhTaV8zOV92bEUtR1FEcEhVTlg0V19Nakt0VUdsNjRUeFNsclp5WDh2eXJ0QmdvWDlKMDZzbTM4UnRwemxDd2pjbUc0dVg1czJzUE1QczJaelVCRk5KdVFnSWs2UXp1M3NQOWxkdjBaR3dUYUdOZC0xU3ltbmg3UWpHWk9MTFlsRlNVZHQ3aGJzVHhWMzlnc2FjNTRlQzdtc2dXU3R4VUhDTXV4RmpBZnFfbUpLcE8yYXNTRGVNUjgxZ9IB2gFBVV95cUxQak41VEhLN3I4M0I1ZE1WVWlpWVJqb3RxRmxXRjBTdHUyR1NnelhDVzlhdWVZZFpZS1R3Z2szUHVycWdENjVoMTFvUkNiVmFMLVRVVHUxcDMzUlhsbXh5OV9KbzdpQkY3TWRzc1Y3Q21MTjJNbHd4OC1hUmRDWlREa2Fmc0o1bkowMFQzR1ZMZzZxSWYyRlR3YUd4eUgydWZ0U1dFLTlON2VWZ0NxQ1V0eHNYSmtyX0FaNzlmRkJuSGxpWlJuY1IyS2JYTGdmcGk3NS14cWxQTEpQZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Yahoo Finance",
+    "titulo": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbEVzbC13cTJVUDlNcXFndWFQZm1qVGVnY1dwQmF1dzRJb2FiQUlQYnN5QVpNR21pN1ZTUUt4UE9Pem5LYWFEMmtuWWpuNzVhdG9Kaks2WTh1UTQydnZKMTRkM2lIbzdSZ21VdXFVWkg2YnNQMk50U0FtVWNEalJES18zRXFmbGxvQ0w1YVJGWDBhS2xkQXFsbzVuenMzNTR4LXY3N3B4NGVIMEU5M0RjZ251UXB3QW5JT1g1TVE3UGpEYnpLNXNwQ1VJdTRqRGZCZkxhd0JSRFdIR01tbmJhVHV1Y0poMzRSVHF2aURCckV3QQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "federal-reserve-eleva-taxa-de-juros-e-si-9d6963",
+  "slug": "federal-reserve-eleva-taxa-de-juros-e-sinaliza-novos-aumentos-9d6963",
+  "publicado_em": "2026-12-11T19:48:55Z",
+  "atualizado_em": "2026-12-11T19:48:55Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "AP News, Bloomberg, The Hill, NPR",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Federal Reserve eleva taxa de juros e sinaliza novos aumentos",
+   "linha_fina": "Decisão ocorreu em meio à persistência da inflação e apesar de pressões públicas da administração americana por cortes.",
+   "corpo": [
+    "O Federal Reserve elevou a taxa básica de juros em um quarto de ponto percentual e indicou a possibilidade de novas altas no futuro. A medida foi adotada para conter a inflação nos Estados Unidos, que se mantém em patamares elevados.",
+    "Autoridades do banco central americano apontaram a inflação persistente e efeitos de transbordamento como motivações para a postura mais firme na política monetária.",
+    "A decisão foi implementada apesar de pressões públicas e de comunicações da administração liderada por Donald Trump em favor de reduções nas taxas de juros."
+   ],
+   "por_que_importa": "Taxas de juros mais altas nos Estados Unidos influenciam os custos globais de financiamento e tendem a atrair capitais para o mercado americano, impactando moedas e condições financeiras em diversas economias.",
+   "o_que_nao_se_confirmou": [
+    "A eficácia dos modelos internos do Fed para conter a inflação por meio de altas adicionais de juros."
+   ],
+   "sabemos": [
+    "O Federal Reserve elevou a taxa de juros.",
+    "Autoridades do Fed apontaram a inflação e efeitos de transbordamento como motivações para a postura mais firme.",
+    "A decisão ocorreu apesar de pressão pública e de comunicações da administração liderada por Donald Trump em favor de cortes nas taxas."
+   ],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O Federal Reserve atua como o banco central dos Estados Unidos, definindo a política monetária e a taxa básica de juros do país."
+   ],
+   "contexto": [
+    "A atuação do banco central americano reflete o esforço para conter pressões inflacionárias que persistem há mais de um ano na economia dos Estados Unidos."
+   ]
+  },
+  "en": {
+   "titulo": "Federal Reserve raises interest rates and signals further hikes",
+   "linha_fina": "Decision came amid persistent inflation and despite public pressure from the U.S. administration for rate cuts.",
+   "corpo": [
+    "The Federal Reserve raised its benchmark interest rate by a quarter percentage point and signaled the possibility of further hikes ahead. The move was implemented to curb inflation in the United States, which has remained at stubborn levels.",
+    "U.S. central bank officials pointed to persistent inflation and spillover effects as the motivations behind the firmer stance on monetary policy.",
+    "The decision went forward despite public pressure and communications from the administration led by Donald Trump favoring interest rate reductions."
+   ],
+   "por_que_importa": "Higher interest rates in the United States influence global financing costs and tend to attract capital to the American market, impacting currencies and financial conditions across various economies.",
+   "o_que_nao_se_confirmou": [
+    "The effectiveness of the Fed's internal models in curbing inflation through additional rate hikes."
+   ],
+   "sabemos": [
+    "The Federal Reserve raised interest rates.",
+    "Fed officials pointed to inflation and spillover effects as motivations for the firmer stance.",
+    "The decision occurred despite public pressure and communications from the administration led by Donald Trump favoring rate cuts."
+   ],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "The Federal Reserve acts as the central bank of the United States, setting monetary policy and the country's benchmark interest rate."
+   ],
+   "contexto": [
+    "The actions of the U.S. central bank reflect ongoing efforts to address inflation pressures that have persisted for over a year in the American economy."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "fed",
+   "juros",
+   "eua",
+   "inflacao",
+   "banco-central"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "Donald Trump"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "MarketWatch",
+    "titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+    "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "The Hill",
+    "titulo": "Federal Reserve raises interest rates by quarter point to combat inflation",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjlQXzlKTExPVDBxNGlZb0RDbDRGV29RV0d0VmhjLXlEbjdSTE5T?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "dirigente-do-fed-aponta-pressao-de-preco-8567fa",
+  "slug": "dirigente-do-fed-aponta-pressao-de-precos-e-repasse-corporativo-8567fa",
+  "publicado_em": "2026-12-11T19:49:13Z",
+  "atualizado_em": "2026-12-11T19:49:13Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "inflacao",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dirigente do Fed aponta pressão de preços e repasse corporativo",
+   "linha_fina": "Tom Barkin afirma que empresas enfrentam custos elevados e transferem alta aos clientes.",
+   "corpo": [
+    "O dirigente do Federal Reserve Tom Barkin alertou para a persistência de pressões de preços enfrentadas pelas empresas.",
+    "Segundo a autoridade monetária, as companhias mantêm a disposição de repassar esses aumentos de custos diretamente aos consumidores finais."
+   ],
+   "por_que_importa": "A capacidade das empresas de repassar custos ao consumidor mantém a inflação aquecida, fator monitorado pelo Federal Reserve para definir os próximos passos da taxa de juros nos Estados Unidos.",
+   "o_que_nao_se_confirmou": [
+    "O impacto exato dessas pressões sobre futuras decisões de política monetária do Fed."
+   ],
+   "sabemos": [
+    "Tom Barkin declarou que as empresas enfrentam pressões de preços amplas.",
+    "O dirigente do Fed destacou a disposição das companhias em repassar esses aumentos aos consumidores."
+   ],
+   "em_aberto": [
+    "O reflexo prático desse comportamento corporativo nas próximas leituras de inflação dos Estados Unidos."
+   ],
+   "anote": [],
+   "entenda": [
+    "O repasse de custos ocorre quando empresas elevam os preços de seus produtos e serviços aos consumidores finais para proteger margens de lucro diante da alta de despesas operacionais ou de insumos."
+   ],
+   "contexto": [
+    "Altas pressões inflacionárias corporativas tendem a manter juros elevados por mais tempo; se o movimento persistir, pode influenciar o fluxo global de capitais e os mercados financeiros."
+   ]
+  },
+  "en": {
+   "titulo": "Fed official Barkin warns of corporate price pressures",
+   "linha_fina": "Tom Barkin states that companies face elevated costs and transfer increases to clients.",
+   "corpo": [
+    "Federal Reserve official Tom Barkin warned about persistent price pressures faced by businesses.",
+    "According to the monetary authority, companies maintain the willingness to pass these cost increases directly on to final consumers."
+   ],
+   "por_que_importa": "The ability of companies to pass costs on to consumers keeps inflation elevated, a factor monitored by the Federal Reserve to determine the next steps for interest rates in the United States.",
+   "o_que_nao_se_confirmou": [
+    "The exact impact of these pressures on future monetary policy decisions by the Fed."
+   ],
+   "sabemos": [
+    "Tom Barkin stated that companies face broad price pressures.",
+    "The Fed official highlighted the willingness of companies to pass these increases on to consumers."
+   ],
+   "em_aberto": [
+    "The practical reflection of this corporate behavior on upcoming United States inflation readings."
+   ],
+   "anote": [],
+   "entenda": [
+    "Cost pass-through occurs when companies raise the prices of their products and services to final consumers to protect profit margins in the face of rising operational expenses or input costs."
+   ],
+   "contexto": [
+    "High corporate inflationary pressures tend to keep interest rates elevated for longer; if the trend persists, it can influence global capital flows and financial markets."
+   ]
+  },
+  "chapeu": {
+   "pt": "EUA",
+   "en": "USA"
+  },
+  "empresa": null,
+  "tags": [
+   "fed",
+   "juros",
+   "inflacao",
+   "eua",
+   "economia"
+  ],
+  "entidades": [
+   "Tom Barkin",
+   "Federal Reserve"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Barkin, do Fed, alerta para pressões de preços nas empresas e repasse a clientes",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOalQ3ZUhBY3NpaHNPa3AxQzJsaDEyeUpZcXd5N3M2R2s1ak8zVC10QkJNY3NIc25rMW54M05ERUlRWFpZYnVkVXkzelRYRHFMdms2WEFYbVFISU5uMktBaGlNNlB4bEYwTWxuakpvcll1OVN5Q08xT1ZZcHo4YlV6VHl2aDloRm9Gb0V5ZjZmSEZxWk9Fc3haZTR3VGNXRWNRYnpHSEVOTkktM1JpNmp4YmpyQ1U3QXFpMVQyNDJlWklyaUs2VDJHZllEVTdxZXR0ZkE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "titulo": "Tom Barkin, do Fed, alerta para pressões de preços nas empresas e repasse aos clientes Por Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOejJNOHR2WTdEaGwzVlU3SVV0Yl9FZWJ0cndwQ1c4QTgwSm82X1lfRlBUVTlmUHFjenFqMnduc1p2NGVqYnVheWJsOTR0elpqVjJWcFVFMXgxdTRYdkJUbEY0QkdINU9VWTlhMHc1QTBocmJxZ0RjZC1pMlNHMm5TRVFuMk1xNE1mY1J4TG1rdEg2eGpFdWN5dkFEaDdEVGpJOEstYWM5c01kMi1JSmxIX2JXN1RBSHZLYms4M1pwNUxzdzAwMlI4dXU0VlRIX2R4?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "santander-eleva-recomendacao-da-jbs-e-de-89e594",
+  "slug": "santander-eleva-recomendacao-da-jbs-e-destaca-brf-no-setor-de-proteina-89e594",
+  "publicado_em": "2026-12-11T19:49:37Z",
+  "atualizado_em": "2026-12-11T19:49:37Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Relatório de análise de mercado do Santander",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Santander eleva recomendação da JBS e destaca BRF no setor de proteínas",
+   "linha_fina": "Banco atualizou avaliações para o segmento, mantendo Minerva com recomendação neutra.",
+   "corpo": [
+    "O Santander atualizou suas recomendações para o setor de proteínas, elevando a avaliação da JBS e destacando a BRF entre as preferências dos analistas no segmento.",
+    "A mudança nas perspectivas para a JBS e a BRF reflete avaliações recentes do banco sobre a dinâmica da indústria. No mesmo relatório, a instituição financeira manteve a Minerva com recomendação neutra."
+   ],
+   "por_que_importa": "Atualizações de grandes instituições financeiras sobre grandes empresas de setores específicos servem de referência para investidores na alocação de recursos em companhias de capital aberto.",
+   "o_que_nao_se_confirmou": [
+    "O impacto exato das mudanças na indústria dos Estados Unidos sobre o desempenho futuro das empresas citadas."
+   ],
+   "sabemos": [
+    "O Santander elevou a recomendação para a JBS.",
+    "O banco indicou a BRF como uma das preferências no setor de proteínas.",
+    "A Minerva foi mantida com recomendação neutra."
+   ],
+   "em_aberto": [
+    "O impacto exato das mudanças na indústria dos Estados Unidos sobre o desempenho futuro das empresas."
+   ],
+   "anote": [],
+   "entenda": [
+    "Recomendação neutra: Indicação de que o ativo tem perspectiva de desempenho alinhada à média do mercado, sem sinalização clara para compra ou venda."
+   ],
+   "contexto": [
+    "As análises do setor de proteínas consideram frequentemente o cenário operacional nos Estados Unidos e as condições de oferta e demanda global para carne bovina, suína e de frango."
+   ]
+  },
+  "en": {
+   "titulo": "Santander upgrades JBS and highlights BRF in protein sector",
+   "linha_fina": "Bank updated ratings for the segment, keeping Minerva at neutral.",
+   "corpo": [
+    "Santander has updated its recommendations for the protein sector, upgrading JBS and highlighting BRF among analysts' preferences in the segment.",
+    "The change in outlook for JBS and BRF reflects recent bank assessments regarding industry dynamics. In the same report, the financial institution kept Minerva at a neutral rating."
+   ],
+   "por_que_importa": "Upgrades from major financial institutions regarding large companies in specific sectors serve as a reference for investors when allocating capital.",
+   "o_que_nao_se_confirmou": [
+    "The exact impact of changes in the United States industry on the future performance of the mentioned companies."
+   ],
+   "sabemos": [
+    "Santander upgraded its recommendation for JBS.",
+    "The bank indicated BRF as one of its preferences in the protein sector.",
+    "Minerva was maintained with a neutral recommendation."
+   ],
+   "em_aberto": [
+    "The exact impact of United States industry changes on the future performance of the companies."
+   ],
+   "anote": [],
+   "entenda": [
+    "Neutral rating: An indication that an asset is expected to perform in line with the market average, without a clear signal to buy or sell."
+   ],
+   "contexto": [
+    "Protein sector analyses frequently consider operational scenarios in the United States and global supply and demand conditions for beef, pork, and poultry."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercado",
+   "en": "Market"
+  },
+  "empresa": null,
+  "tags": [
+   "jbs",
+   "brf",
+   "minerva",
+   "santander",
+   "proteinas",
+   "mercado"
+  ],
+  "entidades": [
+   "Santander",
+   "JBS",
+   "BRF",
+   "Minerva"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Proteínas: Santander eleva JBS e destaca MBRF como uma das favoritas no setor",
+    "url": "https://www.infomoney.com.br/mercados/proteinas-santander-eleva-jbs-e-destaca-mbrf-como-uma-das-favoritas-no-setor/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Proteínas: Santander eleva JBS e destaca MBRF como uma das favoritas no setor",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2hrZ0lEU3dOZFZJbU55d0dGRHZubHRtaEV6cHNhT1o1UGticV9mQ1ZRZkNDY3EyXzJ0dUpGOUFndjhNVTRBTkpOSnl5Y2tfVjZWZHVGMWhnNS1RZEs4a0cycHdEVE9lSTZWX1QwVG1JLXJOS01RcTNYa1VMdExUSjZVN0w4aUcxZW5lVDluNzN6SjQycTU5VmdPbUhNR0VnQnlBb3M2Sk9mR09kMVJ5QmVCT0xaUdIBuwFBVV95cUxOTWVucThjQWVtQVlyM2ozWmxVZnhDT196NlBTLUZIcFl2Zi15Zzl6cGxYZjJxWGNYOFU5ZlhHT2N5cjBHUjk5b04zTVlqRGhfS2ZuZzJFZEkwcU5ZMHZUaU15OGVzN0ZzY2I1OTlNRWx2Z1FhZ1hrdkxkUk1CWEE0S3VQTktyZkkxSUszWUFlUWpFOW1ZVXQ2OEwxYUxTa2k0RG90eUNheWZka2Yyei1mazZtVkUzOXlzWXB3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BPMoney",
+    "titulo": "Santander eleva JBS para compra e aponta MBRF como preferida no setor de proteínas",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWk1aZHB6WFFTZ3hLZjVfdmxXTEdRazBvZEdVZGozeWZPSkNPWlkwRkRSTUtaYi1zQnhROER4cC1jeFlvTWxSN2dvYXJxSVJNTUMyVUgzcFpodVVrMS0yczdWT19PdTFOeTYzVVFIVkFMR2pWWk40dTN2dFJmcmxxbnNkQmhIUGlxd2xZeVU4UlFWc184UjFQV3dRclVjbklqdTVlRg?oc=5",
     "tipo": "checagem"
    }
   ],
