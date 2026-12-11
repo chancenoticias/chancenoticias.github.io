@@ -17,7 +17,7 @@ sources:
   - {name: "BBC News Brasil", url: "https://feeds.bbci.co.uk/portuguese/rss.xml", tier: B, lang: pt, region: mundo}
   - {name: "InfoMoney", url: "https://www.infomoney.com.br/feed/", tier: C, lang: pt, region: brasil}
   - {name: "Valor (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+site:valor.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: B, lang: pt, region: brasil}
-  - {name: "Gov.br/BC/IBGE (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+(site:bcb.gov.br+OR+site:ibge.gov.br+OR+site:gov.br)&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: A, lang: pt, region: brasil}
+  - {name: "Governo federal/BC/IBGE (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+(site:bcb.gov.br+OR+site:ibge.gov.br+OR+site:gov.br/fazenda+OR+site:gov.br/planalto+OR+site:gov.br/tesouronacional+OR+site:gov.br/mme+OR+site:gov.br/mdic)&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: A, lang: pt, region: brasil}
 
   - {name: "InfoMoney Mercados (via Google News)", url: "https://news.google.com/rss/search?q=when:2h+site:infomoney.com.br/mercados&hl=pt-BR&gl=BR&ceid=BR:pt-419", tier: C, lang: pt, region: brasil}
   - {name: "Money Times", url: "https://www.moneytimes.com.br/feed/", tier: C, lang: pt, region: brasil}

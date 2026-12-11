@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 import requests
 import yaml
 
-from .util import ROOT, clean_html, iso, log, now_utc, tokens
+from .util import parse_iso, ROOT, clean_html, iso, log, now_utc, tokens
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ChanceNoticiasBot/1.0; agregador de noticias com credito as fontes)"}
 
@@ -74,6 +74,21 @@ def parse_feed(xml_bytes: bytes):
     return items
 
 
+SPAM_TITULO = re.compile(r"cassino|casino|apostas online|casa de apostas|esporte da sorte|betano|bet365|rabet\b|slots?\b|fortune tiger|"
+                         r"fortune rabbit|lottery|loteria|bingo|crackstream|roleta|aviator|\b\d{6,}\b|\b[24]d\b", re.I)
+SPAM_FONTE = re.compile(r"prefeitura|c[aâ]mara municipal|munic[ií]pio|\.pm\.|pm\.[a-z]{2}\.gov\.br|\.[a-z]{2}\.gov\.br$", re.I)
+
+
+def parece_lixo(titulo, fonte, link=""):
+    """Páginas de cassino/apostas em sites públicos invadidos e manchetes sem sentido (vêm sobretudo da busca em .gov.br)."""
+    t = (titulo or "").strip()
+    if len(t) < 20 or len(re.findall(r"[A-Za-zÀ-ÿ]{4,}", t)) < 3:
+        return True
+    if SPAM_TITULO.search(t) or t.startswith("- "):
+        return True
+    return bool(SPAM_FONTE.search(fonte or "")) or bool(re.search(r"https?://[^/]*\.(pm|cm)\.[a-z]{2}\.gov\.br", link or ""))
+
+
 def collect(seen: dict, max_age_hours: int = 6):
     """Retorna itens novos e o status de cada feed."""
     cutoff = now_utc() - timedelta(hours=max_age_hours)
@@ -99,6 +114,8 @@ def collect(seen: dict, max_age_hours: int = 6):
             title = it["title"]
             if it["publisher"] and title.endswith(" - " + it["publisher"]):
                 title = title[: -len(" - " + it["publisher"])]
+            if parece_lixo(title, publisher, it["link"]):
+                continue
             new_items.append({
                 "id": key, "title": title, "link": it["link"], "summary": it["summary"],
                 "date": iso(it["date"] or now_utc()), "publisher": publisher,
@@ -193,6 +210,12 @@ def cluster(items):
             "publishers": sorted({m["publisher"] for m in members}),
             "tem_tier_a": any(m["tier"] == "A" for m in members),
         })
-    # mais fontes primeiro
-    clusters.sort(key=lambda c: (-len(c["publishers"]), not c["tem_tier_a"]))
+    # mais fontes primeiro, com bônus para o que é recente (notícia de agora não pode ficar atrás de assunto velho)
+    agora = now_utc()
+
+    def peso(c):
+        horas = min((agora - parse_iso(m["date"])).total_seconds() / 3600 for m in c["itens"])
+        recente = 1.5 if horas <= 3 else (0.5 if horas <= 6 else 0)
+        return len(c["publishers"]) + (0.5 if c["tem_tier_a"] else 0) + recente
+    clusters.sort(key=peso, reverse=True)
     return clusters
