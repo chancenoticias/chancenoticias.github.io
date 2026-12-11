@@ -244,6 +244,11 @@ TÍTULO E LINHA FINA SÃO PROMESSAS: o corpo tem de entregar exatamente o que el
 o corpo traz os detalhes; se cita um número, o corpo explica de onde ele vem). Escreva o corpo primeiro e o título
 depois; se o material não sustentar uma promessa, troque o título pelo que o material sustenta.
 
+NADA DE MENÇÃO VAGA: tudo o que a matéria menciona tem de ser explicado — o quê, e o que mudou. Proibido frases como
+"a votação também envolveu pontos relacionados a X e Y" ou "outras mudanças foram aprovadas" sem dizer quais e o que
+decidiram. Se o material não traz o conteúdo, NÃO mencione o assunto (nem no corpo, nem nos boxes). Isso vale para
+destaques de votação, medidas de um pacote, itens de um acordo, nomes de envolvidos: cite e explique, ou omita.
+
 PROVENTOS (dividendos, JCP, recompra): o leitor quer o serviço — valor por ação, divisão entre JCP e dividendos,
 data-com (último dia com direito), data ex e datas de pagamento; ponha as datas no "anote". Se o material não trouxer
 algum desses dados, NÃO invente: liste o que falta em "em_aberto".

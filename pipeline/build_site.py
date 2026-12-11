@@ -282,9 +282,9 @@ def build(artigos, max_home=80):
         a["base"] = base_checagem(a)
         a["correcoes"] = [c for c in correcoes if c.get("id") == a["id"]]
 
-    og_site = "static/og/selo-site.png"
-    for a in artigos:  # prévia de compartilhamento: selo quadrado do tema
-        a["og"] = {l: f"static/og/selo-{a['tema']}.png" for l in ("pt", "en")}
+    og_site = "static/og/selo-site-p.png"
+    for a in artigos:  # prévia de compartilhamento: selo pequeno (256px) — o WhatsApp mostra miniatura ao lado do título, não um cartão grande
+        a["og"] = {l: f"static/og/selo-{a['tema']}-p.png" for l in ("pt", "en")}
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["html"]))
     from .util import load_json
