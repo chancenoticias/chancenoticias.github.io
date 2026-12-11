@@ -15553,6 +15553,18 @@
     "titulo": "Senado dos EUA deve aprovar projeto de lei para evitar paralisação do governo",
     "url": "https://www.infomoney.com.br/mundo/senado-dos-eua-deve-aprovar-projeto-de-lei-para-evitar-paralisacao-do-governo/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "US Senate advances stopgap bill to avert weekend government shutdown",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "US Senate advances short-term funding bill to avert government shutdown",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -24732,6 +24744,203 @@
     "titulo": "Ibovespa opera em alta com ambiente doméstico positivo",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SSkdDUERpTkFMMmhWTnlBMS1mZmZDN20zRloyTDY4R2syMnlIcEdheG9VbHRpYmxsMDBUeW1UVE1tb3BRZDhhS1ZPV2hzcUs1Y1BxTTYxbVdSYWxWS1FuV2k1eG94cWRPbElxMlpQTFRmaFNaUDdn?oc=5",
     "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "inpc-acumula-alta-de-4-89-em-12-meses-at-bbc789",
+  "slug": "inpc-acumula-alta-de-4-89-em-12-meses-ate-novembro-bbc789",
+  "publicado_em": "2026-12-11T18:19:06Z",
+  "atualizado_em": "2026-12-11T18:19:06Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 9,
+  "canal_impacto": "inflacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "INPC acumula alta de 4,89% em 12 meses até novembro",
+   "linha_fina": "O Índice Nacional de Preços ao Consumidor subiu 0,41% em novembro, impulsionado pelo encarecimento dos alimentos.",
+   "corpo": [
+    "O Índice Nacional de Preços ao Consumidor (INPC) registrou variação de 0,41% no mês de novembro, conforme dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE).",
+    "Com o resultado, o acumulado em 12 meses passou para 4,89%. No mês anterior, em outubro, a inflação medida pelo índice em um período de um ano estava em 4,49%.",
+    "A alta foi pressionada principalmente pelo grupo de produtos alimentícios, que apresentou avanço de 1,73% no período. Em contrapartida, os itens não alimentícios registraram recuo de 0,02%."
+   ],
+   "por_que_importa": "O INPC serve como referência direta para a correção de salários e o reajuste de benefícios previdenciários no país.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O impacto definitivo sobre o valor do salário mínimo e os reajustes de benefícios do INSS."
+   ],
+   "anote": [],
+   "entenda": [
+    "O INPC (Índice Nacional de Preços ao Consumidor) mede a variação do custo de vida para famílias com rendimentos de um a cinco salários mínimos, servindo como base para negociações salariais."
+   ],
+   "contexto": [
+    "O índice de preços funciona como um termômetro oficial para medir o poder de compra das famílias de menor renda, refletindo de forma direta o impacto da oscilação de itens essenciais como a alimentação."
+   ]
+  },
+  "en": {
+   "titulo": "INPC inflation accumulates 4.89% in 12 months through November",
+   "linha_fina": "The National Consumer Price Index rose 0.41% in November, driven by higher food prices.",
+   "corpo": [
+    "The National Consumer Price Index (INPC) recorded a 0.41% variation in November, according to data released by the Brazilian Institute of Geography and Statistics (IBGE).",
+    "With this result, the 12-month accumulated figure rose to 4.89%. In the previous month, October, the inflation measured by the index over a one-year period stood at 4.49%.",
+    "The increase was mainly driven by food products, which advanced 1.73% in the period. Meanwhile, non-food items declined by 0.02%."
+   ],
+   "por_que_importa": "The INPC serves as a direct benchmark for wage corrections and adjustments to social security benefits in the country.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The definitive impact on the minimum wage value and adjustments for social security benefits."
+   ],
+   "anote": [],
+   "entenda": [
+    "The INPC measures the cost-of-living variation for families earning from one to five minimum wages, acting as a baseline for wage negotiations."
+   ],
+   "contexto": [
+    "The price index acts as an official barometer to measure the purchasing power of lower-income households, directly reflecting the impact of fluctuations in essential items such as food."
+   ]
+  },
+  "chapeu": {
+   "pt": "Inflação",
+   "en": "Inflation"
+  },
+  "empresa": null,
+  "tags": [
+   "inpc",
+   "inflacao",
+   "ibge",
+   "salarios",
+   "economia"
+  ],
+  "entidades": [
+   "IBGE",
+   "Agência Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "INPC: inflação que corrige salários acumula 4,89% em 12 meses",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRkJ4NGFIVWZ2cmFzVnhQY0pZLVRISFVvc2RRX3NHSnNISGJpbGU2MFBLclBnbXIwckU1bXdSb043S3NhTXctWl9Bb3VVLTZiY3ZmZU9SM3Fvck9YNGdZbFgxeVF4YmdWSDJtSVg4UDYyUkZLWkE5Z0RQVHhyZFZDZ2Y1RVN0bjhCcWptTkdtUEFuQzd6UHpuTmx0bWJHSnNnaWh1bDRJQXI2cHVtRllvOXFIQUphWnc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Exame",
+    "titulo": "Salário mínimo em 2027 terá alta de R$ 122 com INPC de novembro; entenda o valor",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQS1RTnBvNmFac2w5M2hmSFZqN2hLM2xSWE1VVzlEYVQ1RWtKZkM3RWl4SXBZTUdRZkY5Tm5SSG5KTy01Zko3Qkg0NlJ2NFI1c2hNRkVlUWRYRlhtOVRFYnJ5MEpKYktxNXl4MG5ZTFJDS0YwUVpNSnViLTFnZGFEU0dLWFAzY1lvQ0t2UWE0SkVaSTZSTDl3RnN6ZFprWHd4RDBJZEh5bw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petroleo-russo-refino-atinge-menor-nivel-31d42b",
+  "slug": "petroleo-russo-refino-atinge-menor-nivel-desde-o-fim-da-era-sovietica-31d42b",
+  "publicado_em": "2026-12-11T18:19:57Z",
+  "atualizado_em": "2026-12-11T18:19:57Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Internacional de Energia (AIE) / Bloomberg",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petróleo russo: Refino atinge menor nível desde o fim da era soviética",
+   "linha_fina": "Volume processado caiu após impacto de ataques recentes, segundo dados da Agência Internacional de Energia.",
+   "corpo": [
+    "O refino de petróleo na Rússia recuou ao seu patamar mais baixo desde o término da era soviética. A contração decorre de impactos recentes provocados por ataques na região.",
+    "Os dados foram indicados pela Agência Internacional de Energia e corroborados por levantamentos internacionais sobre a capacidade de processamento do setor energético russo."
+   ],
+   "por_que_importa": "Reduções na capacidade de refino de grandes produtores globais podem alterar os fluxos comerciais de derivados de petróleo e pressionar a oferta internacional da commodity.",
+   "o_que_nao_se_confirmou": [
+    "Impacto de longo prazo na arrecadação russa e na dinâmica global de preços para o próximo ano."
+   ],
+   "sabemos": [
+    "O refino de petróleo russo atingiu o nível mais baixo desde o fim da era soviética.",
+    "A Agência Internacional de Energia (AIE) apontou que o volume foi impactado por ataques."
+   ],
+   "em_aberto": [
+    "Desdobramentos sobre a recuperação da capacidade operacional das refinarias afetadas."
+   ],
+   "anote": [],
+   "entenda": [
+    "Refino de petróleo é o processo industrial que transforma o petróleo bruto extraído da terra em produtos comercializáveis, como gasolina, diesel e querosene."
+   ],
+   "contexto": [
+    "A queda no refino reflete restrições operacionais e logísticas decorrentes de episódios recentes de conflito, reduzindo a conversão de petróleo bruto em combustíveis dentro do território russo."
+   ]
+  },
+  "en": {
+   "titulo": "Russian Oil: Refining falls to lowest level since end of Soviet era",
+   "linha_fina": "Processing volume dropped following recent attacks, according to data from the International Energy Agency.",
+   "corpo": [
+    "Oil refining in Russia fell to its lowest level since the end of the Soviet era. The contraction stems from recent impacts caused by attacks in the region.",
+    "The data was indicated by the International Energy Agency and corroborated by international surveys regarding the processing capacity of the Russian energy sector."
+   ],
+   "por_que_importa": "Reductions in refining capacity among major global producers can alter petroleum product trade flows and pressure international commodity supply.",
+   "o_que_nao_se_confirmou": [
+    "Long-term impact on Russian revenues and global price dynamics for the upcoming year."
+   ],
+   "sabemos": [
+    "Russian oil refining reached its lowest level since the end of the Soviet era.",
+    "The International Energy Agency (IEA) pointed out that the volume was impacted by attacks."
+   ],
+   "em_aberto": [
+    "Developments regarding the recovery of operational capacity at the affected refineries."
+   ],
+   "anote": [],
+   "entenda": [
+    "Oil refining is the industrial process that transforms raw crude oil extracted from the ground into marketable products such as gasoline, diesel, and kerosene."
+   ],
+   "contexto": [
+    "The decline in refining reflects operational and logistical constraints resulting from recent conflict episodes, reducing the conversion of crude oil into fuels within Russian territory."
+   ]
+  },
+  "chapeu": {
+   "pt": "Petróleo",
+   "en": "Oil"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "russia",
+   "energia",
+   "geopolitica"
+  ],
+  "entidades": [
+   "Agência Internacional de Energia",
+   "Rússia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Refino de petróleo na Rússia cai ao menor nível desde fim da era soviética",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTlsNy0xRFFnbG56NlZVLWZzZDByV0NpZ0F3TjUxV0RnYmtqeFduaXp0eHU1ajZiV2Myc3gwa1BZNF9tS245dGZ1VFQ2WnJiT0NETHhEVTg2TmFNWUc4ZlZ4aDU4SnIyMW83SExtalRHeDJuRUlCQ1g3M0xpaUNFdVBoUUVkbmNqUkJ4VVdoTC16bTExZHlpd0RobFdaTWhLTmdzaHhZUDVrWlpZZXR0YjViLXVUc3lUX3lNVUk2MHBFR1k?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "IEA Sees Russian Refining at Decades Low After Ukrainian Attacks",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUkZ0QUFVUllKSzN1LThRUkROSHJDckJ6ejI1cTQ4Vk1ocnpRR1BCX1lNb3ZCQUtuZVNzRktpSWh3UkhCNEFDNWJTdUdDVnc5QnlScm93SXhpOU5BSzh3Qkg5M2NBUnVhWkVGSmJ5MS1DLUMtazJYcmx4TDl3UURTcTJoSTJJQWRDdDIzSlBoc3NBUWlSUkctOVVzck9JeTR5dDhIZlJ2ZTAwU2hlSjRDaHYzWWNJdw?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
