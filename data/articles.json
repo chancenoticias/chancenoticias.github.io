@@ -19862,5 +19862,233 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "senado-aprova-pacote-de-ajuste-fiscal-e--c5ca51",
+  "slug": "senado-aprova-pacote-de-ajuste-fiscal-e-texto-retorna-a-camara-c5ca51",
+  "publicado_em": "2026-12-11T00:18:04Z",
+  "atualizado_em": "2026-12-11T00:18:04Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Senado Federal e agências de notícias",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Senado aprova pacote de ajuste fiscal e texto retorna à Câmara",
+   "linha_fina": "Senadores aprovaram a PEC e o projeto de lei de reequilíbrio das contas, com alterações que modificam emendas e receitas.",
+   "corpo": [
+    "O Senado Federal aprovou nesta quinta-feira (10) o projeto de lei e a Proposta de Emenda à Constituição (PEC) que compõem o pacote de ajuste fiscal do governo. O projeto de lei foi aprovado por 47 votos a 25, enquanto a PEC passou em dois turnos pelo plenário.",
+    "As deliberações no Senado incluíram modificações no texto original apresentado pelo governo na última segunda-feira (7). Entre as alterações promovidas pelos parlamentares estão mudanças que reduziram o impacto estimado do corte de emendas parlamentares e da área de educação.",
+    "Com as modificações introduzidas pelos senadores, a proposta retorna para nova análise na Câmara dos Deputados, que começou a examinar o texto na noite desta quinta-feira (10)."
+   ],
+   "por_que_importa": "A tramitação de medidas fiscais define o ritmo do reequilíbrio das contas públicas e afeta diretamente as expectativas para a trajetória da dívida e da inflação.",
+   "o_que_nao_se_confirmou": [
+    "A efetividade da arrecadação esperada para o ano de 2027 a partir das medidas aprovadas.",
+    "O teor exato das mudanças promovidas nas emendas parlamentares durante a votação no Senado."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "O cálculo oficial consolidado do impacto fiscal após as alterações realizadas pelo Senado.",
+    "A votação final do texto revisado na Câmara dos Deputados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Proposta de Emenda à Constituição (PEC): instrumento legislativo que exige quórum qualificado de votos para alterar o texto constitucional.",
+    "Emendas parlamentares: recursos do orçamento público indicados por deputados e senadores para aplicação em obras e projetos em suas bases eleitorais."
+   ],
+   "contexto": [
+    "O pacote de ajuste fiscal foi enviado pelo governo para tentar reequilibrar as contas públicas, com impacto inicialmente previsto em R$ 78,4 bilhões em 2027 e R$ 297,8 bilhões até 2030."
+   ]
+  },
+  "en": {
+   "titulo": "Senate approves fiscal adjustment package and text returns to Chamber",
+   "linha_fina": "Senators approved the PEC and the public accounts rebalancing bill, with amendments changing parliamentary grants and revenues.",
+   "corpo": [
+    "The Federal Senate approved on Thursday (10) the bill and the Constitutional Amendment Proposal (PEC) that make up the government's fiscal adjustment package. The bill was approved by 47 votes to 25, while the PEC passed two rounds in the plenary.",
+    "The deliberations in the Senate included modifications to the original text presented by the government last Monday (7). Among the changes promoted by lawmakers were adjustments that reduced the estimated impact of cuts to parliamentary amendments and the education sector.",
+    "Due to the modifications introduced by the senators, the proposal returns for a new review in the Chamber of Deputies, which began examining the text on Thursday night (10)."
+   ],
+   "por_que_importa": "The progress of fiscal measures shapes the pace of public accounts rebalancing and directly affects expectations for the trajectory of debt and inflation.",
+   "o_que_nao_se_confirmou": [
+    "The effectiveness of the revenue expected for the year 2027 from the approved measures.",
+    "The exact content of the changes made to parliamentary amendments during the Senate vote."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "The consolidated official calculation of the fiscal impact following the changes made by the Senate.",
+    "The final vote on the revised text in the Chamber of Deputies."
+   ],
+   "anote": [],
+   "entenda": [
+    "Constitutional Amendment Proposal (PEC): a legislative instrument that requires a qualified quorum of votes to alter the constitutional text.",
+    "Parliamentary amendments: public budget funds designated by deputies and senators for application in projects within their electoral bases."
+   ],
+   "contexto": [
+    "The fiscal adjustment package was submitted by the government to rebalance public accounts, with an impact initially projected at R$ 78.4 billion in 2027 and R$ 297.8 billion through 2030."
+   ]
+  },
+  "chapeu": {
+   "pt": "Fiscal",
+   "en": "Fiscal"
+  },
+  "empresa": null,
+  "tags": [
+   "ajuste-fiscal",
+   "senado",
+   "camara",
+   "economia",
+   "orcamento"
+  ],
+  "entidades": [
+   "Senado Federal",
+   "Câmara dos Deputados",
+   "Governo Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Senado começa a analisar projeto de lei do ajuste fiscal, que já passou pela Câmara",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-comeca-a-analisar-projeto-de-lei-do-ajuste-fiscal-que-ja-passou-pela-camara.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Limite de gastos, cortes de emendas, investimentos e mudanças no Fundeb; veja o ponto a ponto da PEC do ajuste fiscal",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/10/limite-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-veja-ponto-a-ponto-da-pec-do-ajuste-fiscal.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Câmara começa a analisar PEC do ajuste fiscal após desidratação em corte de emendas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Senado Federal",
+    "titulo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara — Senado Notícias",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUXNiMmI0ZV9RSGxQQkpXWFRIT2Y1cGJTR1haaHhFZHlZemlGMFlhUXZEVm9naDd6UkhWSGYwNjFMUVZaQkFMUXpPZ1k1Z1NheHJscE9Gd2sxbDR4bVZsdDhxckt4MGtSdTQwWE5qUDlPSU5PYXZ4aFdLZ3dnNmZsUWxNZzk3a2wyejF3UVRMbnZJdEpuaVBULV8xd2FsQUhvWkN6U1NVNDZvYWF6OF9V?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Congresso em Foco",
+    "titulo": "Senado aprova projeto de lei do ajuste fiscal por 47 votos a 25",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3g5b05JZmxZcDN6UEQ2ZE1VZlNuang4WDBIMkMzZXdUZVpkRng4NW5wdXo3eGRXTDFHV2NrLUxFbW1HOVNoUG1BRDdhOWhiV0xrYXhZZzRFY19aWktXSlVhV3J2b056TUZ6TjU1VEU2TzB5SjNZdmxualRBYTdHVXk3T19IOVM3VEZCZUZpUi1yYmJXeVdDNEpUc09leTVHRHVqSWFETm1EbVZUZVhkWXZNamNZb2U3?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Senado muda PL que taxa plataformas digitais e texto voltará à Câmara",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTndCT21Rc3lSakxRMjFvaDJBZFFMZnUtQ2o1d1dhZUdfb090ZS1VTTNNcF9WQVNDSVJMdkl6LUdKam4tcVFlWlJWSkNtbmZDSFpZeWpxV2pJTC1UYVhiOHZPOWtBZnNrUVNrcGpnc3d6VlpxWWkyRzFBR1Z5U2VCM1BSNlZpdGYzRTc3M09GUFNXTUlLMTRwT2Fhc3VaaWFMS01SbG9XNm1CVUNzYmJ0Nk4zVzZVc1UxZzh1S3JvZDAzUlk?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "bahia-lidera-leilao-federal-de-baterias--51fbde",
+  "slug": "bahia-lidera-leilao-federal-de-baterias-com-r-4-4-bilhoes-em-investime-51fbde",
+  "publicado_em": "2026-12-11T00:18:31Z",
+  "atualizado_em": "2026-12-11T00:18:31Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Governo do Estado da Bahia / Veículos regionais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bahia lidera leilão federal de baterias com R$ 4,4 bilhões em investimentos",
+   "linha_fina": "Estado capta montante expressivo em certame inédito para o setor energético.",
+   "corpo": [
+    "A Bahia destacou-se no leilão federal voltado para sistemas de armazenamento de energia em baterias, garantindo um volume estimado entre R$ 4,3 bilhões e R$ 4,4 bilhões em aportes.",
+    "O certame inédito atraiu recursos para o estado nordestino, fortalecendo a infraestrutura para a integração de fontes renováveis na matriz elétrica regional."
+   ],
+   "por_que_importa": "A expansão da infraestrutura de armazenamento em baterias amplia a segurança e a flexibilidade do sistema elétrico, mitigando gargalos na transmissão de energia renovável e reduzindo custos operacionais sistêmicos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O cronograma exato de desembolso dos recursos e a efetivação de todos os projetos previstos."
+   ],
+   "anote": [],
+   "entenda": [
+    "Sistemas de armazenamento em baterias: Tecnologias usadas para guardar eletricidade gerada em momentos de alta produção e injetá-la na rede quando a demanda é maior ou a geração intermitente cai."
+   ],
+   "contexto": [
+    "O leilão federal de baterias representa um marco regulatório e de infraestrutura para o setor elétrico brasileiro, buscando soluções para o armazenamento de excedentes de energia eólica e solar."
+   ]
+  },
+  "en": {
+   "titulo": "Bahia leads federal battery auction with R$ 4.4 billion in investments",
+   "linha_fina": "State captures significant funding in an unprecedented auction for the energy sector.",
+   "corpo": [
+    "Bahia stood out in the federal auction focused on battery energy storage systems, securing an estimated volume between R$ 4.3 billion and R$ 4.4 billion in investments.",
+    "The unprecedented bidding process attracted resources to the northeastern state, strengthening infrastructure for the integration of renewable sources into the regional power grid."
+   ],
+   "por_que_importa": "The expansion of battery storage infrastructure enhances power system security and flexibility, mitigating bottlenecks in renewable energy transmission and reducing systemic operational costs.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact disbursement schedule and the implementation of all planned projects."
+   ],
+   "anote": [],
+   "entenda": [
+    "Battery energy storage systems: Technologies used to store electricity generated during peak production and inject it back into the grid when demand is higher or intermittent generation drops."
+   ],
+   "contexto": [
+    "The federal battery auction represents a regulatory and infrastructural milestone for the Brazilian electricity sector, seeking solutions to store surplus wind and solar energy."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "bahia",
+   "energia",
+   "baterias",
+   "investimentos",
+   "leilao"
+  ],
+  "entidades": [
+   "Bahia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "ba.gov.br",
+    "titulo": "Bahia lidera leilão federal de baterias e garante R$ 4,4 bilhões em investimentos",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVG9LZWFVU05DMUZhSXkyX3UwMkI5dEpJbU9MYmdzUVhHb3VlSHFXUVNzLTVYVEt4VnJDTko3dUFfRUlYazZNNHZneTdiR1ZQbnZ0MUJwMFRZcVJVOVhoY284SjZUSjlZTVczZmJUQ0F0ajQ1Ujg0SHNOQzY3LTUwS2ZUQmtsUkFJcER2Uy1nZlc5TVJQdGlpNnFDLTlXMVMwLTNiQVNnZHBZbFMzbzU4a3IxN09jWm9fbVhHTjRPcUg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "ba.gov.br",
+    "titulo": "ÁUDIO: Bahia lidera leilão federal de baterias e garante R$ 4,4 bilhões em investimentos",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQldiN2M3aVljNVRSR19HclUzQkM3ZjRVd2FrX2FOUUx5TWdQcUp1OVphZkxLNVpsLUNjOTA2NzY1SEtfWms3R3cxc0pCS09IcGlsOGtUazJ4aGxTcGlLMkx1UUIyZ2ZuS3hucVhsc1YzYU9fdnlQY1o4cWxwV2pYSGZ6dHI1UU9OR25NYk85UDRwRUhaaXFXQjFlSzdOUGR3N0t4MWVzU0s2RDdRMXJ5enlaT3dMa3otcmhpa2hrWm5OVHdJYWZYSw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Portal N1N",
+    "titulo": "Bahia capta R$ 4,36 bilhões em leilão inédito de baterias",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUpiU0tCcS05dlB3dk4zSnJTMXFnd0UtaC1rUV9XSEt3MWx6R3JJd1BYUEVhVmRaWDhGNWVWdUp6SlhleVk2eHVGZlUtSEZwZmV2YW9LSm5BbUJNNWljMkhYbFNwSF90MjFNdTZwcVg1cmFzVk1NLVRaOVQ4d2ttd012WQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "A TARDE",
+    "titulo": "Bahia recebe R$ 4,3 bilhões em investimentos após leilão de baterias",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzhHN0dwM2pRMVA1bEgyQmtNVFl0dExRbzh2aUNvS05BMHdXZ1FrRDFpcnctZ0dEcmlELWFUdkM3NXItSXJyd3cyTWZGTmVwUW9ZbVJtd1VaU1d1LWtxTml1WlplUzdZR1ZIbGxjU3lYaU1wRUV5ejE3aVJOVFpZdjZfTTFKZFh1OEkwazlISlBra3BtNmJ5TzVUU0R4R0hCbEJud9IBrAFBVV95cUxPRjVpZldwbmlfSG12VkhuNzJHQnd0QVRRUGFnRXlhaGdzeFBFV3hiUlJPNFY0aVZkZWx6dFpCSl8zcEt4V3pnMkZJcjZ0Y2F0dGQtNktBY1VtcjdIaWgtZFZFTWNLMmR5N01BdW9feWdEWWJXRVFUTDByLUc1RVVfa0RLNm9rVVUxTEJiSGlULWVlRGp2R1ZHY083dW5VckkwLWZlNjFDN0RwaWdi?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
