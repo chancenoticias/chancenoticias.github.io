@@ -1,0 +1,12 @@
+name: Testar DNS (temporário)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "== NS"; dig +short NS chancenoticias.com.br
+          for ns in $(dig +short NS chancenoticias.com.br); do echo "== autoritativo $ns"; dig +short A chancenoticias.com.br @$ns; dig +short CNAME www.chancenoticias.com.br @$ns; done
+          echo "== Google"; dig +short A chancenoticias.com.br @8.8.8.8; dig +short www.chancenoticias.com.br @8.8.8.8
