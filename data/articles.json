@@ -21512,7 +21512,7 @@
   "id": "russia-putin-realiza-coletiva-de-fim-de--aba739",
   "slug": "russia-putin-realiza-coletiva-de-fim-de-ano-e-aborda-conflito-e-arsena-aba739",
   "publicado_em": "2026-12-11T11:45:17Z",
-  "atualizado_em": "2026-12-11T11:45:17Z",
+  "atualizado_em": "2026-12-11T20:30:08Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 7,
@@ -21524,43 +21524,63 @@
   "origem": "AP News, CBS News, The Washington Post, Reuters e outros",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Rússia: Putin realiza coletiva de fim de ano e aborda conflito e arsenal",
-   "linha_fina": "Presidente russo tratou da situação das forças militares na Ucrânia e das capacidades nucleares do país.",
+   "titulo": "Putin afirma que Trump concordou com liberação de jornalista russo detido nos EUA",
+   "linha_fina": "Durante coletiva de fim de ano, presidente da Rússia tratou do caso de correspondente preso em Washington e abordou o conflito na Ucrânia.",
    "corpo": [
-    "O presidente da Rússia, Vladimir Putin, realizou sua entrevista coletiva de fim de ano. Durante o evento, o mandatário abordou a situação das forças russas no conflito na Ucrânia.",
-    "Na mesma ocasião, Putin discutiu o arsenal nuclear do país perante os jornalistas presentes, conforme relatórios de veículos internacionais divulgados sobre o evento anual."
+    "O presidente da Rússia, Vladimir Putin, afirmou nesta sexta-feira (11) que o presidente eleito dos Estados Unidos, Donald Trump, concordou com a libertación de um repórter russo detido em território americano, de acordo com informações da agência Interfax.",
+    "Mikhail Akinchenko, correspondente da emissora estatal Channel One, foi preso em Washington no dia 2 de dezembro por agentes do Departamento de Segurança Interna dos Estados Unidos, segundo veículos internacionais.",
+    "Na mesma entrevista coletiva de fim de ano, Putin também tratou da situação das forças militares russas envolvidas no conflito na Ucrânia e das capacidades nucleares do país."
    ],
-   "por_que_importa": "Declarações de líderes de potências sobre conflitos geopolíticos e armamentos nucleares influenciam o sentimento de risco nos mercados globais, com reflexos potenciais sobre a cotação de commodities e moedas.",
+   "por_que_importa": "Declarações de líderes sobre negociações diplomáticas e tensões geopolíticas afetam o sentimento de risco nos mercados globais, com potenciais reflexos sobre o câmbio e a cotação de commodities.",
    "o_que_nao_se_confirmou": [
     "A veracidade das avaliações feitas por Putin sobre o sucesso militar no front não foi verificada de forma independente.",
     "A real intenção por trás das menções ao arsenal nuclear não foi verificada de forma independente."
    ],
    "sabemos": [],
-   "em_aberto": [],
-   "anote": [],
-   "entenda": [],
+   "em_aberto": [
+    "Detalhes adicionais sobre os termos e o cronograma da eventual soltura do jornalista mencionado não foram detalhados."
+   ],
+   "anote": [
+    {
+     "quando": "2025-12-02T00:00:00-03:00",
+     "texto": "Prisão do jornalista Mikhail Akinchenko em Washington pelo Departamento de Segurança Interna dos EUA."
+    }
+   ],
+   "entenda": [
+    "A coletiva de imprensa anual de fim de ano reúne jornalistas nacionais e estrangeiros para questionar o governo russo sobre temas de segurança e política externa."
+   ],
    "contexto": [
-    "A conferência de imprensa anual de fim de ano é um evento recorrente em que o governo russo expõe sua visão sobre temas de segurança nacional e política externa."
+    "O evento ocorre tradicionalmente no final de dezembro, servindo para o governo russo expor sua postura oficial sobre os principais acontecimentos do ano."
    ]
   },
   "en": {
-   "titulo": "Russia: Putin holds year-end press conference addressing conflict and arsenal",
-   "linha_fina": "Russian president discussed the situation of military forces in Ukraine and the country's nuclear capabilities.",
+   "titulo": "Putin says Trump agreed to release jailed Russian journalist",
+   "linha_fina": "During year-end press conference, Russian president addressed the detention of a state TV correspondent in Washington and the conflict in Ukraine.",
    "corpo": [
-    "Russian President Vladimir Putin held his year-end news conference. During the event, the leader addressed the situation of Russian forces in the conflict in Ukraine.",
-    "On the same occasion, Putin discussed the country's nuclear arsenal in front of attending journalists, according to international media reports covering the annual event."
+    "Russian President Vladimir Putin stated on Friday (11) that Donald Trump agreed to release a Russian journalist detained in the United States, according to the Interfax news agency.",
+    "Mikhail Akinchenko, a correspondent for state broadcaster Channel One, was arrested in Washington on December 2 by U.S. Department of Homeland Security agents, international reports noted.",
+    "During the same year-end news conference, Putin also discussed the situation of Russian military forces in Ukraine and the country's nuclear capabilities."
    ],
-   "por_que_importa": "Statements by leaders of major powers regarding geopolitical conflicts and nuclear weaponry influence global risk sentiment, with potential repercussions for commodity prices and currencies.",
+   "por_que_importa": "Statements by leaders on diplomatic negotiations and geopolitical tensions influence global market risk sentiment, with potential impacts on exchange rates and commodities.",
    "o_que_nao_se_confirmou": [
     "The veracity of Putin's assessments regarding military success on the front lines was not independently verified.",
     "The actual intent behind the mentions of the nuclear arsenal was not independently verified."
    ],
    "sabemos": [],
-   "em_aberto": [],
-   "anote": [],
-   "entenda": [],
+   "em_aberto": [
+    "Additional details regarding the terms and timeline of the journalist's potential release were not specified."
+   ],
+   "anote": [
+    {
+     "quando": "2025-12-02T00:00:00-03:00",
+     "texto": "Arrest of journalist Mikhail Akinchenko in Washington by U.S. Homeland Security."
+    }
+   ],
+   "entenda": [
+    "The annual year-end press conference brings together domestic and foreign journalists to question the Russian leadership on security and foreign policy."
+   ],
    "contexto": [
-    "The annual year-end news conference is a recurring event where the Russian government outlines its perspective on national security and foreign policy issues."
+    "The event traditionally takes place at the end of December, serving as a platform for the Russian government to outline its official stance on major developments."
    ]
   },
   "chapeu": {
@@ -21599,6 +21619,12 @@
     "titulo": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Putin diz que Trump concordou em liberar jornalista russo preso nos EUA",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/11/putin-diz-trump-concordou-em-liberar-jornalista-preso-nos-eua.ghtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -26135,6 +26161,303 @@
     "nome": "ADVFN",
     "titulo": "Inadimplência atinge 75,93 milhões de brasileiros e chega a 45,13% da população adulta em novembro",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ3prbTJqT3puTlVNMjBhWEQzZ3U0VDNhQVNKUWhnZWhib3Aya3ZDS0VsY25aX1V5RzRpRXMzcG1QdjExVkxCOERzeVBjVnlJc2daY1VvOHhjYUNmOVRpdlNaQzBqdGtQbW04RWx1Tk1nS1BFRHF0dHE4TXgxMjVZV25BMC0wNllaMmxtZXRUbGt1UWZhYjFDTW9mSDNEWjBWNnN2UW5hUURKRERaVG1qR21xZXJjcjJHRTk1cExrLXZOMXhHMXM4Ympkc3ZZZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "juros-futuros-taxas-recuam-no-mercado-co-1b32bd",
+  "slug": "juros-futuros-taxas-recuam-no-mercado-com-queda-nos-precos-do-petroleo-1b32bd",
+  "publicado_em": "2026-12-11T20:30:39Z",
+  "atualizado_em": "2026-12-11T20:30:39Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico / Estadão / Agências de notícias",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Juros futuros: Taxas recuam no mercado com queda nos preços do petróleo",
+   "linha_fina": "Movimento reflete alívio nas cotações da commodity e repercussão de indicadores econômicos recentes.",
+   "corpo": [
+    "As taxas de juros futuros registraram baixa nos mercados financeiros, impulsionadas pelo recuo acentuado nos preços internacionais do petróleo. A variação da commodity repercutiu ao longo da sessão.",
+    "O movimento na curva de juros também esteve associado à absorção de dados recentes de inflação, como o Índice Nacional de Preços ao Consumidor Amplo (IPCA), que influenciaram as expectativas dos agentes econômicos."
+   ],
+   "por_que_importa": "A trajetória dos juros futuros afeta diretamente as condições de crédito e o custo de captação para empresas e governo, além de influenciar a precificação de ativos financeiros e a atratividade de investimentos.",
+   "o_que_nao_se_confirmou": [
+    "Impacto duradouro da queda do petróleo na curva de juros de longo prazo."
+   ],
+   "sabemos": [
+    "Juros futuros tiveram queda no mercado financeiro.",
+    "Preços do petróleo registraram forte queda.",
+    "Movimento ocorreu em dia de repercussão de indicadores de inflação como o IPCA."
+   ],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Juros futuros refletem as expectativas do mercado financeiro para as taxas de juros em prazos determinados, servindo de referência para contratos e empréstimos de longo prazo."
+   ],
+   "contexto": [
+    "A queda nos preços do petróleo tende a aliviar pressões inflacionárias globais, o que pode abrir espaço para uma postura menos restritiva de bancos centrais caso o movimento se sustente."
+   ]
+  },
+  "en": {
+   "titulo": "Futures Interest Rates: Yields drop amid falling oil prices",
+   "linha_fina": "Market movement reflects lower commodity prices and the ongoing digestion of recent inflation data.",
+   "corpo": [
+    "Futures interest rates declined in financial markets, driven by a sharp drop in international oil prices. The movement in the commodity echoed throughout the trading session.",
+    "The shift in the yield curve was also associated with the digestion of recent inflation data, such as the IPCA index, which influenced economic agents' expectations."
+   ],
+   "por_que_importa": "The trajectory of future interest rates directly impacts credit conditions, corporate and government borrowing costs, asset pricing, and investment attractiveness.",
+   "o_que_nao_se_confirmou": [
+    "Lasting impact of the oil price drop on the long-term yield curve."
+   ],
+   "sabemos": [
+    "Futures interest rates fell in the financial market.",
+    "Oil prices recorded a sharp drop.",
+    "The movement occurred on a day of reaction to inflation indicators such as the IPCA."
+   ],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Futures interest rates reflect the financial market's expectations for interest rates over specific timeframes, serving as a benchmark for long-term contracts and loans."
+   ],
+   "contexto": [
+    "Lower oil prices tend to ease global inflationary pressures, which may allow central banks to adopt less restrictive stances if the trend is sustained."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "juros",
+   "petroleo",
+   "inflacao",
+   "ipca",
+   "mercado"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Juros futuros têm queda em dia de tombo dos preços do petróleo",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHhIcl9QX3YyS0pHY1FyWWl5SFdEU1BBRVJlTTRlVE1HcTlaTExzN1hRdEJmam85YWg0ZXMyV2lrOWY4YTV4bVRpLUlsTGVCNE9FTFZ4d3M3RGo5OFg2WEdwcDVPX09CNTlkaWQwU2d2NjIxckZWbUxzWmF3V1V5SDF1bUxEMnA5ZGVIQk1yc082V24tSGg1dnU4TGZVckhDV1pSZk5Yd2lBazRyM2FGcW9zRXdIdklueTVSaNIBywFBVV95cUxPcktNZTFGQWJPREluNjNfcUc1eHB3dFYxdlJVRWJmYzJ0b0IyMVpBRTlWNS1rNURmb2QyblA1UnhXMHVBdHZBYzd1Q0xoUHRJWUxZanRxQjJ4ODR5UFp3TkRUSnM5aHRPaDBNNHQ4RGxBWXpEWGkyUDBEOENSTzZrWU9rS0JfV2FUMm1feHUwVk1NYVY5QzdyMnZxZzgzVTIxRk9iNFhvMVlpczNBNnY5cWZRTUItSnhiQ0otY2FLN3djZnZ3Q1MtSFotSQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Dow Jones hoje: Wall Street recupera perdas com tombo do petróleo e alívio nas tensões com Irã",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdkgxOWZIdEllNm9ualZvbmYtbUM3NktiRk5BVGNqa1laeXJ5STlRQXRBdVN3QU1MNlRKb3VOSnpneWxwN1ZpVU1sQjFHNmZtTXZESXB3RUVZMG1NQTBkT0VwODhJRVJBdXowbjhNNjVPOU1weXh2ZHpnNW5yV1EzYjNPMzZZV3h3TlBDdXp5bk5DVzNPR0hCeHczeFVwVEdmMjN3OHdxSll6N2dVSzhNZHRTOTVSanFZV3RSMFpWRjNZeDd4U0RXbnRHcWVhMzjSAdQBQVVfeXFMT1pQMDFzdXFlMEtGYk9EQ1NtYk5WcnV5alVoSXpnbXhtbEIyNElwQkJzSmhJVklQRHd0b1F1XzlKWTdLdjlyOUt4OTF0Ym9ycTVsVEtVS1U0MUpUeFUyYWk0bFdWbXlab19fVHJienFIRk4tcGY0eng2MXo5amc5eUhOb0xCeUlja3pZODZKdHU5eDBwalVQa0hlR2FCMzZnSGRTMU5lMzE3VDRCQ19YZHRfWkN3SF9OSV9IaF9vV1FiLVc1UlhjN1dpWXctZ1haMmxxTXk?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Tribuna do Agreste",
+    "titulo": "Expectativa de queda nos juros futuros após IPCA e recuo nos preços do petróleo",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeWFQSmgybjh3eFJxckZQNmNERlJUWXRYaVlvZ3lvejVkdVFXcHRwLXY2Q1VjaGRDS05qYXBNUGZjNFpveTJlSHJLeG5KVF9FNGtzbVRueF9PT3VwZzZRMjFNUTRUZ242U25nYWtmV0pSdUZJQ3I4alRwaDYtVkRKX2F0MmVQWGw3NUdlaVhzYWRhbEJ4bUlsTFRsSlVnVGtjZlZ1N1lkTnExTDZmTkZEaVVXdHVXRnREd0dTWmpsMWhJSFVMeDFkN3RXLW9taXhCcHZDZm1uUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "dolar-fecha-em-queda-a-r-5-75-acompanhan-0c9fed",
+  "slug": "dolar-fecha-em-queda-a-r-5-75-acompanhando-alivio-externo-0c9fed",
+  "publicado_em": "2026-12-11T20:30:57Z",
+  "atualizado_em": "2026-12-11T20:30:57Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "cambio",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dólar fecha em queda a R$ 5,75 acompanhando alívio externo",
+   "linha_fina": "Moeda norte-americana recua na sessão com desvalorização global da divisa, enquanto a Bolsa opera em baixa influenciada pelo petróleo.",
+   "corpo": [
+    "O dólar à vista encerrou a sessão de sexta-feira (11) em baixa de 0,54%, cotado a R$ 5,7506. O movimento acompanhou a desvalorização global da moeda norte-americana frente a outras divisas.",
+    "Segundo Emerson Junior, head de câmbio e contas internacionais da Convexa Investimentos, a divisa caiu de modo geral e o real apenas acompanhou o movimento internacional.",
+    "Em paralelo, a Bolsa de Valores registrou recuo no pregão, pressionada pela baixa nas cotações do petróleo."
+   ],
+   "por_que_importa": "A variação do câmbio e o comportamento dos ativos internacionais influenciam custos de importação e preços internos no Brasil, impactando a inflação e a dinâmica de investimentos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Alívio externo refere-se a um cenário internacional em que a pressão sobre o dólar diminui frente a outras moedas, reduzindo sua cotação globalmente."
+   ],
+   "contexto": [
+    "A cotação do dólar reflete tanto o fluxo global de capitais quanto expectativas em torno de pautas econômicas domésticas e externas."
+   ]
+  },
+  "en": {
+   "titulo": "Dollar closes down at R$ 5.75 following external relief",
+   "linha_fina": "U.S. currency drops in the session amid global depreciation, while the Stock Exchange falls pressured by oil prices.",
+   "corpo": [
+    "The spot dollar closed Friday's session (11) down 0.54%, traded at R$ 5.7506. The movement followed the global devaluation of the U.S. currency against other currencies.",
+    "According to Emerson Junior, head of foreign exchange and international accounts at Convexa Investimentos, the currency fell generally and the real merely followed the international movement.",
+    "In parallel, the Stock Exchange recorded a drop during the trading session, pressured by lower oil prices."
+   ],
+   "por_que_importa": "Exchange rate variations and international asset behavior influence import costs and domestic prices in Brazil, impacting inflation and investment dynamics.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "External relief refers to an international scenario where pressure on the dollar decreases against other currencies, reducing its quotation globally."
+   ],
+   "contexto": [
+    "The dollar quotation reflects both global capital flows and expectations regarding domestic and external economic agendas."
+   ]
+  },
+  "chapeu": {
+   "pt": "Câmbio",
+   "en": "Exchange"
+  },
+  "empresa": null,
+  "tags": [
+   "dolar",
+   "cambio",
+   "bolsa",
+   "petroleo",
+   "mercados"
+  ],
+  "entidades": [
+   "Convexa Investimentos",
+   "Emerson Junior"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "UOL Economia",
+    "titulo": "Dólar fecha em queda, a R$ 5,75; Bolsa recua com baixa do petróleo",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOUZBSl9rT1NheUVvMVFNeFVzNklTNHdOZ0dUcjZ2YTFxWW52eV81d3NSbEhzcm9KSlpHNGlKZlNXYUw2STZqZUhDMEVWNFBydkFGODI2QVFuNHZvQTJtVUVDYmZXeFQ0eWsza2NmT3hibWRYdlJuQnVhejVKUjRORUp1VzBTSzBYZGJMdHE1N21QazVMQ0w3NWtrVjRBcUN2RnFydEFlNDc5SlNIVkxIQzB3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYUluZm9xVlhHUFh2LThaR0VsRUQzdEJDN3RreWZqNE1CeWFkXzRFZkowbGNqeC1hMkpyZGRvWXZyTWthVi1oSVlKZkc0dTBCRzdaVkljVWI5S0lTLWUtT2JfWTRCdWFaU3lacTVsbkdHTzVKMjVTaFQ4SXhORzRFMTFVMTZhY0tQdlA3S2E5ZWNmOW5tNk14eGpHc0t5eklJZ3Ffb2p3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Dólar fecha em queda de 0,54% com alívio externo; na semana, moeda americana subiu",
+    "url": "https://www.moneytimes.com.br/dolar-fecha-em-queda-de-054-e-recua-para-r-57506-com-alivio-externo-davs/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Tempo real: Ibovespa perde fôlego com aprovação da PEC fiscal na Câmara; dólar cai",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrQm9LQTltWnhZdW12LTBqSU1LcDFwbGotRW9kWERCREJwVXVFYTJRazUwZGV0bFJ4MU5lVUF5a3IyQk9YcFJVYzNRaVZSOU1mbTZQSVNCa2tFaUVUN3NyYVNjOFlOOHk1bk5WdnFyQjZ6RUtCZ0t6Sw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "uber-diz-que-cide-digital-e-reforma-pode-968308",
+  "slug": "uber-diz-que-cide-digital-e-reforma-podem-elevar-impostos-em-95-968308",
+  "publicado_em": "2026-12-11T20:31:15Z",
+  "atualizado_em": "2026-12-11T20:31:15Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Folha de S.Paulo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Uber diz que Cide-Digital e reforma podem elevar impostos em 95%",
+   "linha_fina": "Empresa aponta que nova contribuição somada à reforma tributária duplicará a carga efetiva.",
+   "corpo": [
+    "A Uber declarou que a combinação da Cide-Digital com a reforma tributária pode elevar em 95% a sua alíquota efetiva de impostos no Brasil. A estimativa foi divulgada pela companhia após a aprovação da nova taxa pelo Congresso dentro do pacote de ajuste fiscal.",
+    "A Cide-Digital foi concebida como uma contribuição de intervenção no domínio econômico voltada especificamente a grandes empresas de tecnologia."
+   ],
+   "por_que_importa": "Mudanças na carga tributária de empresas de tecnologia e plataformas de transporte podem impactar a formação de preços de serviços digitais e a margem operacional do setor.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Impacto real e efetivo de 95% na carga tributária, que representa uma estimativa apresentada pela empresa."
+   ],
+   "anote": [],
+   "entenda": [
+    "Cide-Digital: Contribuição de Intervenção no Domínio Econômico incidente sobre atividades digitais de grandes empresas de tecnologia."
+   ],
+   "contexto": [
+    "A Cide-Digital integra o pacote de ajuste fiscal aprovado pelo Congresso para taxar grandes empresas de tecnologia."
+   ]
+  },
+  "en": {
+   "titulo": "Uber says Cide-Digital and tax reform could raise taxes by 95%",
+   "linha_fina": "Company states that the new levy combined with tax reform will double its effective tax rate.",
+   "corpo": [
+    "Uber stated that the combination of the Cide-Digital and the tax reform could increase its effective tax rate in Brazil by 95%. The estimate was released by the company following Congress approval of the new tax within the fiscal adjustment package.",
+    "The Cide-Digital was designed as an economic intervention contribution targeting large technology companies."
+   ],
+   "por_que_importa": "Changes in the tax burden of tech companies and transport platforms can impact digital service pricing and operational margins in the sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The actual and effective 95% tax impact, which represents an estimate presented by the company."
+   ],
+   "anote": [],
+   "entenda": [
+    "Cide-Digital: Economic intervention contribution levied on digital activities of major technology firms."
+   ],
+   "contexto": [
+    "The Cide-Digital is part of the fiscal adjustment package approved by Congress to tax large technology firms."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tributos",
+   "en": "Taxes"
+  },
+  "empresa": null,
+  "tags": [
+   "uber",
+   "impostos",
+   "reforma-tributaria",
+   "cide",
+   "congresso"
+  ],
+  "entidades": [
+   "Uber",
+   "Congresso Nacional"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "O que é a Cide-Digital? Entenda a taxa de 5% sobre big techs",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU2tTNEFxSjEzdmxoLUx0ZngwTEpXVjlaNEo2aWp3Ykw3MTZ0cjFTY1lXeldKV0tlVDdGOFIzRjJ1akl1NVhWV3FmZWNrUHlJR0lQZXlYdWxLYWxEeFdfeGlITWJfUHBsMEFVWHp4VEJZazduenExZDhDVkN1WmwtU0RHMjFocHo1M0hSSEo3TnU1c0NXX19XQlhyNHlLLV9YRmNRdTFZdzdxTkcxMS1TWVVhTG9Jc3dyR0o1aUw4RTVydknSAdIBQVVfeXFMTlJEa2hDNkhsaHV0RERtYWNvQUJfeWYwOUFYZlF0UVhNQ2daWHF3QUpNdjVkaEpPaE40RXRSaXpJRV9WZnZjLThrd045UlRjLWI4bzkwYXpjQndiODMxR0l5b1V4ekhmVm4wNWNocmx4cjJ2V0xJNkdqRDBBWFV3aklxTFdUb0NlNXN6elZuRW9wTzJrTFdGYUVNbWxORmpRdE1JaFQ2V3pjMDNlN3NwWGYyNnhPVElrbU05M1YwWHFZbHNveFVqZWFtS0VXT0dyS2pn?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Uber diz que Cide e reforma vão elevar em 95% a carga de impostos da empresa",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/uber-diz-que-cide-e-reforma-vao-elevar-em-95-a-carga-de-impostos-da-empresa.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Painel S.A.: Uber diz que Cide e reforma vão elevar em 95% a carga de impostos da empresa",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRzBHdWFMcWx5dU1qX0lmTk11dmdyVDZXNXBzQVZ6c0xRWnVMWkg2M3JTWGE0YlhEdF8wXzBHRFdaaVRPX0xoWVNzaWNiblR3dlNsZTBZWHZ0Tk1VSzU4MGdQM2kwOGxIZ0Z1ZThuQXRVVGxQVWs2YWwzZUVJTUJleUMwQmY3UUV1M1dCZzU0akJrYk1kYVBUV3VDN1dIMXYzTHI4SXRyVmxweEY1U1BfWDdfUG8yNWhwRVUwV05EZkM1bmN4V1BzVERRZ09ET0JfUlE?oc=5",
     "tipo": "checagem"
    }
   ],
