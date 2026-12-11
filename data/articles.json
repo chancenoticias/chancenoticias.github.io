@@ -23235,6 +23235,18 @@
     "titulo": "Ibovespa perde mais de 1%, com pacote fiscal desidratado; dólar dispara a R$ 5,78",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTZmbEwwZFpMMDdPdnZZc0NBZ2hpS0JHSVdHbFBraDlqbEp3YVVSRUQtcGN5OWdrVTlkVE9DcHVHSFltajhwZm1IQWRIOUJGMmt4eU5BVkpmTE5wS2pnc2RLaGxQVjV3MTQ4bHZOQ2Zvd2ZNOG5QdEJJVGJSMlNyRGFnSVA4cDVCZm5aTmQ0Zw?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Dólar fecha sessão em baixa sob influência do exterior, mas acumula alta na semana",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ00xZGtzUURfZk9TeUxpcC1yejYwZGhsZnotYXlqMFdqRlA3c3J2LWhnOE02WTNJc0RUUy1YU1lGRElOREd5cVF0eG0tbTRPOGd4bW41TkhsQnIyZkxNUE13Z0YyeElWM3QxR2FRVEJOT2NONzJQUV9VelpCVjFEQ2ZkSFJLRW83Ti1YbGVMX3RTMnVBSFpWaU9PZVdBbF9rMzl2S2NDUDRJb0RwV0NaWUlSOA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "Dólar fecha em baixa: pacote fiscal ajuda, mas cenário externo dita movimento da moeda",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeHlqSWNUSllhd1N4bWlSTHpCZGxwdnlIQ2poMXlLNUpNM3l5UVVFOTNxSGRra1BzU1g2bE16aEhHQU5ZenV0QmhTWi1fOXpFMWFRcndrbmhTdWdTNWlmSXgzRG5RVDVneUtqaDY4WEJJaEdrdkliRGJZYk1qTGliOXN1N19HSmlZLWJrYk96bEo0TXQ5eXhCVF92eVhnY2w4UFdnOFBIaVMwb3Znc0V1ZjA2dVpUZHp0MmNmc2xZTjY2eE1OcXBsb2ZkS0dtUG11d0VDUFAtaFhXUHo1RDY3SDFn0gHwAUFVX3lxTFByRzdYSHhnV0h2VlIwNzhPNk9KcmgyN0FCZXl5eVA4X2UxZzRpR3hNNkFvWlRwMlMwOE9CYjIwZXNLZGk2cDVWS05BWTV1M0lqeDkxdWRYWW5LbVpySjhlelRsbU1yNmd2SGIySzRoWkZnOXBnNG1sakZYUXBfV2JHS082aFFITTJHYWlNTE1JRENVblc1SWtNNkVGdzlRQTRNYS1jcDZWTzlCc2JNNG9VTkhYLVV4d1NhZC1mVVRKNnZHN1RDSldKcW5HcTJieVdOUFBJQVM4OXUzcjlwOFQ1eHlDRzMydkpsX3prazFZVw?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -27675,5 +27687,316 @@
    "hora": "18:03",
    "data": "2026-12-11"
   }
+ },
+ {
+  "id": "aneel-aprova-tarifa-hora-certa-para-gran-23a87a",
+  "slug": "aneel-aprova-tarifa-hora-certa-para-grandes-consumidores-de-baixa-tens-23a87a",
+  "publicado_em": "2026-12-11T22:18:29Z",
+  "atualizado_em": "2026-12-11T22:18:29Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Aneel aprova Tarifa Hora Certa para grandes consumidores de baixa tensão a partir de 2028",
+   "linha_fina": "Nova modalidade de cobrança de energia elétrica variará conforme o horário do consumo e deve abranger cerca de 5,7 milhões de unidades consumidoras.",
+   "corpo": [
+    "A Agência Nacional de Energia Elétrica (Aneel) aprovou nesta sexta-feira (11) a criação da Tarifa Hora Certa, um modelo que altera a cobrança da conta de luz de acordo com o horário do dia. A decisão foi tomada em reunião da autarquia reguladora.",
+    "A nova modalidade tarifária será aplicada a partir de 2028 a grandes consumidores conectados na baixa tensão que registram consumo igual ou superior a 500 quilowatts-hora por mês (kWh/mês). O público afetado inclui estabelecimentos como comércios, bares, mercados e frigoríficos.",
+    "Segundo os cálculos divulgados pela Aneel, o novo formato de cobrança deve atingir aproximadamente 5,7 milhões de unidades consumidoras em todo o país."
+   ],
+   "por_que_importa": "A mudança busca incentivar o deslocamento do uso da eletricidade para horários de menor demanda, o que pode reduzir os custos gerais do sistema elétrico e impactar as despesas operacionais de comércios e empresas de médio porte.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A regulamentação detalhada com os horários exatos e os valores aplicados em cada faixa ainda será definida pela Aneel."
+   ],
+   "anote": [],
+   "entenda": [
+    "Baixa tensão: categoria que atende a maioria dos consumidores residenciais, comerciais e pequenos estabelecimentos, com fornecimento em menor voltagem em comparação com grandes indústrias.",
+    "Horário de pico: período do dia em que há maior demanda simultânea por energia elétrica na rede, elevando os custos de geração e distribuição."
+   ],
+   "contexto": [
+    "A medida altera a estrutura tradicional de cobrança residencial e comercial ao introduzir preços variáveis ao longo do dia, alinhando-se a práticas adotadas em outros mercados para conter picos de consumo."
+   ]
+  },
+  "en": {
+   "titulo": "Aneel approves time-of-use electricity tariff for large low-voltage consumers starting in 2028",
+   "linha_fina": "New pricing model will vary electricity costs according to consumption time and is expected to reach about 5.7 million consumer units.",
+   "corpo": [
+    "Brazil's National Electric Energy Agency (Aneel) approved on Friday (11) the creation of the 'Hora Certa' tariff, a model that alters electricity billing based on the time of day.",
+    "The new tariff structure will be implemented starting in 2028 for large low-voltage consumers with a monthly usage of 500 kilowatt-hours (kWh) or more, affecting businesses such as shops, bars, markets, and cold storage facilities.",
+    "According to Aneel's estimates, the new billing system is projected to impact roughly 5.7 million consumer units nationwide."
+   ],
+   "por_que_importa": "The measure aims to encourage shifting electricity use away from peak hours, which can reduce overall power system costs and influence operating expenses for commercial establishments.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detailed regulations outlining the exact hourly brackets and specific tariff values remain to be defined by Aneel."
+   ],
+   "anote": [],
+   "entenda": [
+    "Low voltage: the electrical grid category that supplies homes, small businesses, and commercial facilities at lower voltage levels than heavy industries.",
+    "Peak hours: the times of day when simultaneous electricity demand across the grid is highest, driving up generation and distribution costs."
+   ],
+   "contexto": [
+    "The regulation modifies traditional flat-rate billing structures by introducing variable pricing throughout the day, aligning with practices used in other markets to manage system constraints."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "aneel",
+   "energia",
+   "tarifa",
+   "economia",
+   "eletricidade"
+  ],
+  "entidades": [
+   "Aneel",
+   "Agência Nacional de Energia Elétrica"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Aneel aprova nova tarifa que varia preço conforme horário do dia e deve atingir 5,7 milhões de clientes",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/aneel-aprova-nova-tarifa-que-varia-preco-conforme-horario-do-dia-e-deve-atingir-57-milhoes-de-clientes.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+    "tipo": "noticia",
+    "via": "agencia brasil"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckl2VGVJRDYwWl96Sl95a05yeUZLOG1EdFFHOURjOVhFVWJYR09ZQmFsRDhkcDI3VzJJaHg1RGR1Uy1LdkN0VzN4TnR2QVU4ZndxQ1JpTmxIdkQ1engtNnUyYjI4Z1dpNHhuUUpNeGQzZlZZYXN4MWlLZEttd2F0V05jZzUyRmdmU05VczBPelN6TWZRRU5lTFR1Z1MtYjFiM0VWR1pkWWF3WTBVNktXQnBnSFJYUzJSSzZ0dw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOXhjR25xbktMTGI0dlJRSGVhUUtoa1RyZF9xU2RFYW1BWkVJZGlicEJOcDgtZzN3YXhkREtpWFJtQzRTWGMycjcwcExVc1JqUUR5SUJWb09HT1p4QjQ4WXRNdXk1Z2FqMnAzWktremZseDR4eDNzNjNCNFh4VGJWejZsMVlmUXEwSnJhSksyVXlCQjBWRG1CLXIzLUI3ZXIyd3h5OEJOdm1YaGR6TFlxek9QaDcyN1ZndnVHb3B5REd5RXptSU9FREVCdW42eHdU0gHfAUFVX3lxTE9sb0RJSEJlYXZrSGs5eEZadnJTVjlDbERDdjhhMVJPSXR6MTdQSkl0SnZncGFVUExPakZteEloMnBYMlRORWtDM3FKaUNUS2dQbWpUOXliNzRrd3B4Y2dkZVhZMjBmNDJYTjRMQzItanFrZkpKXzlwRWNMZHFoTTJtU2lzd1VqTTUzWHdNd2ZDb09TUVRTQWw3aXgwbnoxdzJQYkRSNDh6dVpBcUFhZ3M3dWt2MDNSNnJobHZxX2dFVGZuSXpiSHJSOXBnMjV1aGpiMlludi1TcjF3U29EYVU?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Aneel aprova tarifa de luz que varia conforme o horário para 5,7 milhões de unidades",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT1NuWm84anVBcmxVY3pSSWdVUGVldXFvZW9PTjMtbjJKN0tzYV8wWjc0WEFZSkJsVkFnX1NVLTFKNXBwb2MwLVVFOTdMQWs5Y3FUUjBYY0VmR2xKQ2U0RWt5dlpENEZqMjBVaXRHM1Btam03ZDdvZ3lUUS13MVdMQ1pqNlI5cHl5cHBoOVB2T2U3VFV2ZFV5WlF3ZExObjczVk44NjIzMmxvNXdMcks1YVZ4SzlVb0trcVdRMF91Z1VtWE1xRVczVdIBzgFBVV95cUxPYmppbDNDYWZZMkg1MnlFc2Z6cWhWTVNKaFY3NGhnNkEwRVhGRF9tLVRHalBRTnRjd0loS3p6V1EtMzdibU1xeFE0NGJKQV9wZEJwbTdtWWQ1UEs0WXBzLUg1Nm1Ybm84dXF6d1N1WWF3SjJ3dTh0a0xlcklZVjVSY1Y0M3VnWk5NM2xWNHJ4NTB2NS1UWk5rQUhYbzhJYjJJT2hHS243d1o3aE9jc1ktdWFTWjNPQ2RDQkpYTVNKN2t5eURKWnBoT0thb2UxQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "parlamentares-do-pl-votam-a-favor-do-pac-75fcb6",
+  "slug": "parlamentares-do-pl-votam-a-favor-do-pacote-de-ajuste-fiscal-no-congre-75fcb6",
+  "publicado_em": "2026-12-11T22:18:46Z",
+  "atualizado_em": "2026-12-11T22:18:46Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "G1",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Parlamentares do PL votam a favor do pacote de ajuste fiscal no Congresso",
+   "linha_fina": "Vinte deputados e oito senadores da legenda de oposição apoiaram a proposta defendida pelo governo nas votações concluídas nesta sexta-feira.",
+   "corpo": [
+    "Vinte deputados e oito senadores do Partido Liberal (PL), principal legenda de oposição ao governo no Congresso, votaram a favor do pacote de ajuste fiscal. O processo de votação da proposta foi concluído nesta sexta-feira (11).",
+    "Na Câmara dos Deputados, cerca de um em cada cinco parlamentares da sigla apoiou a medida no segundo turno, grupo que inclui cinco vice-líderes do partido. No Senado Federal, o número de votos favoráveis foi o dobro dos contrários entre os filiados à agremiação, com a participação de nomes como Sergio Moro, Jorge Seif e outros parlamentares."
+   ],
+   "por_que_importa": "O apoio de parlamentares da principal legenda de oposição sinaliza alinhamento pontual em pautas econômicas de interesse do governo, o que pode influenciar a governabilidade e a tramitação de futuras propostas fiscais no Congresso.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "O Partido Liberal é a principal bancada de oposição ao governo atual no Poder Legislativo, tornando o apoio de parte de seus membros um fator relevante para a composição de maiorias em pautas fiscais."
+   ]
+  },
+  "en": {
+   "titulo": "PL lawmakers vote in favor of fiscal adjustment package in Congress",
+   "linha_fina": "Twenty deputies and eight senators from the opposition party supported the government-backed proposal in votes concluded this Friday.",
+   "corpo": [
+    "Twenty deputies and eight senators from the Liberal Party (PL), the main opposition faction in Congress, voted in favor of the fiscal adjustment package. The voting process for the proposal concluded this Friday (11).",
+    "In the Chamber of Deputies, approximately one in five party members backed the measure in the second runoff, a group that includes five deputy leaders of the party. In the Federal Senate, favorable votes were double the opposing ones among the party's members, including names such as Sergio Moro and Jorge Seif."
+   ],
+   "por_que_importa": "The support from members of the primary opposition party indicates selective alignment on fiscal proposals backed by the administration, potentially influencing governability and the legislative path for future economic measures.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The Liberal Party holds the largest opposition caucus in the legislative branch, making the backing from a fraction of its members a notable factor in building majorities for fiscal agendas."
+   ]
+  },
+  "chapeu": {
+   "pt": "Política Fiscal",
+   "en": "Fiscal Policy"
+  },
+  "empresa": null,
+  "tags": [
+   "congresso",
+   "ajuste-fiscal",
+   "pl",
+   "camara",
+   "senado",
+   "governo"
+  ],
+  "entidades": [
+   "Partido Liberal",
+   "PL",
+   "Sergio Moro",
+   "Jorge Seif"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/11/deputados-e-senadores-do-pl-votaram-a-favor-do-pacote-de-ajuste-fiscal-veja-quem-sao.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHNIZnNXTXdaNnY2OVhfLWdUNTZPaUdUeWxYb2hlZlpobWhEVUpreDRjZjhwQ3JYTEJIRnJQRV9EclU0RVlEVEN4bzlrN1hqWmxyMjY4LWJoSXVWLWV2QzVHWEx2ZFNIV1FEVFJuSVp2cmQ3MlJfSGgzVWl6TGdnaWx6Y1hiNHdrOUpLMlJybmVYaU1KTFBDaUlad1ZGVy10SlNQdEFiLU9yZ2ZIaU5Ec2k3ZVhIcGozNk5EZFZWS210UE45eXhsc1p6bGt5dGk4S2FEcjZ30gHkAUFVX3lxTE03b1h1Qk01WWoyclNzWWlIbGJlSTZZNTctNjB5Q1lITGVreGx2d3ViNTVvRjU3UkxNY1hIN29tN0NFRDEzcnBNaXZYbVdUZWtRMGxlYmxROVVTZHZwbmlJNmFkX0NJejYzbFFuOFZqd2xnTk9hRXF0Z0kyT2NTNHN0LXUyQUpkQkgzUF9zWkU3dFFPZ1lURFZzR2pHWjdyOHFiX1hXeXlXSEdnbGpkQlE0RzUtaHdOdGV5OGtST2JFNzJ0a3JESHRlRmppRk1idGdvMXVCbGlmZUVkV0J4Uk9LLVBiNw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Congresso em Foco",
+    "titulo": "Votos do PL a favor do ajuste fiscal de Lula quase triplicam na Câmara",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQWNFWWV0c3JzTVA5UGlnUk43QUlfVzJGeDdiUkQyZ3FuclhHa3h3dm9vNEdJM3l1ckdRQUo3bEFuTVB6WHBUcDdPVkVTWm00cTdDS29XVTNFRF8zbFUwelRoWVRRbm55XzRKRWhwYU12WmRIRkZLWTBENWdacEdhZmdyWmJIUnRqT0lZZTlJR19nYUwwamVKd185SE5DbHlGd3ZaNkNVb1c0ODN0aVk5emFEQkpzMlVLU20wbg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "monsanto-fecha-acordo-superior-a-us-64-m-c8a22a",
+  "slug": "monsanto-fecha-acordo-superior-a-us-64-milhoes-em-processo-de-pcb-no-m-c8a22a",
+  "publicado_em": "2026-12-11T22:18:58Z",
+  "atualizado_em": "2026-12-11T22:18:58Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Monsanto fecha acordo superior a US$ 64 milhões em processo de PCB no Minnesota",
+   "linha_fina": "Empresa do grupo Bayer encerra contencioso ambiental nos Estados Unidos sem admitir responsabilidade.",
+   "corpo": [
+    "A Monsanto, unidade da Bayer, firmou um acordo financeiro superior a 64 milhões de dólares para encerrar reivindicações relacionadas à contaminação por bifenilos policlorados (PCB) no estado norte-americano de Minnesota.",
+    "O acerto encerra litígios sobre os impactos da substância na região, embora os termos detalhados da composição e o impacto de longo prazo nas finanças da companhia não tenham sido integralmente detalhados pelas fontes."
+   ],
+   "por_que_importa": "Acordos dessa magnitude afetam o caixa de grandes companhias globais e servem de precedente para litígios ambientais semelhantes em tribunais internacionais.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes adicionais sobre os termos de pagamento e o impacto financeiro de longo prazo para a empresa."
+   ],
+   "sabemos": [
+    "A Monsanto fechou acordo sobre acusações de PCB no estado de Minnesota.",
+    "O valor do acordo supera 64 milhões de dólares."
+   ],
+   "em_aberto": [
+    "Termos finais de pagamento e eventuais desdobramentos em outros estados americanos sobre o mesmo tema."
+   ],
+   "anote": [],
+   "entenda": [
+    "PCB refere-se a bifenilos policlorados, substâncias químicas industriais associadas a riscos ambientais e à saúde humana, cujos resíduos persistem no solo e na água."
+   ],
+   "contexto": [
+    "Bifenilos policlorados (PCBs) são compostos químicos sintéticos amplamente banidos a partir das décadas de 1970 e 1980 devido à persistência ambiental e toxicidade."
+   ]
+  },
+  "en": {
+   "titulo": "Monsanto settles Minnesota PCB claims for over $64 million",
+   "linha_fina": "Bayer's subsidiary resolves environmental litigation in the United States.",
+   "corpo": [
+    "Monsanto, a subsidiary of Bayer, has reached a settlement exceeding 64 million dollars to resolve claims regarding polychlorinated biphenyls (PCBs) in the US state of Minnesota.",
+    "The agreement concludes regional litigation concerning the substance, although full details regarding payment terms and long-term financial impacts were not disclosed."
+   ],
+   "por_que_importa": "Large-scale settlements impact the cash flow of global corporations and set precedents for similar environmental litigation in international courts.",
+   "o_que_nao_se_confirmou": [
+    "Additional details regarding payment terms and long-term financial impacts for the company."
+   ],
+   "sabemos": [
+    "Monsanto settled claims regarding PCBs in the state of Minnesota.",
+    "The settlement amount exceeds 64 million dollars."
+   ],
+   "em_aberto": [
+    "Final payment terms and potential developments in other US states concerning the same matter."
+   ],
+   "anote": [],
+   "entenda": [
+    "PCBs are synthetic chemical compounds widely banned due to environmental persistence and toxicity."
+   ],
+   "contexto": [
+    "Polychlorinated biphenyls were extensively used in industrial applications before being restricted globally due to environmental and health concerns."
+   ]
+  },
+  "chapeu": {
+   "pt": "Justiça",
+   "en": "Legal"
+  },
+  "empresa": null,
+  "tags": [
+   "monsanto",
+   "bayer",
+   "eua",
+   "justica",
+   "meio-ambiente"
+  ],
+  "entidades": [
+   "Monsanto",
+   "Bayer",
+   "Minnesota"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Bayer's Monsanto settles Minnesota PCB claims for over $64 million",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRjNSWi1Db04wX3YwTG14andhZHY3N0R1NHBBRXRoZ1JqelRvb0EzMW5uWW5mYmV4Sk9ZTkFrYTJRX1hwUDZaUHBBMk1wNlN1S1EtNVJwMGZCSVBMMUppX2xFRUpwanZNRWpuellMM2M3MzBvUVdsRFZrSGJWeEcwdUt0U2FKNUY5Uk93TnhPSEMtOXpKLTVkd05ia2pJLUd5MlFLcEQycmE2V051MDRxd1Z0OA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "TradingView",
+    "titulo": "Bayer's Monsanto settles Minnesota PCB claims for over $64 million",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSXJMVGRlc2d1Znk2OUtVSzhaNm9jYndHVEx2SERuNGp5dE9VUDhwdWZybGd2UXBHTE9fNjhERlg2bXM3R251V1hVMjRSMnE0MXI4U05CaEowcll0TzUyZVVNSHJabGdYOVRtSFVLWDJUOGtYemw5ZXBzMVlGbG94R0ltX1N6LVNOSjNhb2lfakRPT2pHTENJdEY1NnZ3M3JIU1JKSzJ4NGxfQjBNdWJmb3EzWERlU2dfeTJpRy1qVndVMGJWWW53YU5IQmJYSllW?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
