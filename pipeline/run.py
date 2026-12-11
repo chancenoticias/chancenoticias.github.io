@@ -23,7 +23,7 @@ from . import impacto
 from . import b3
 from .fontes import base_checagem
 from .related import GENERICAS, _palavras, duplicado
-from .newsroom import SISTEMA, atualizar, mesmo_fato, montar_artigo, redigir, triage, verificar
+from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, triage, verificar
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -229,7 +229,8 @@ def ciclo():
                     hoje_brt = (now_utc() - timedelta(hours=3)).date()
                     if (parse_iso(igual["publicado_em"]) - timedelta(hours=3)).date() == hoje_brt and (igual.get("relevancia") or 0) >= 7:
                         try:
-                            if atualizar(ai, igual, g["itens"]):
+                            mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in aprofundar(tavily, g)]
+                            if atualizar(ai, igual, g["itens"] + mais):
                                 log("  matéria atualizada com o material novo")
                         except AIUnavailable:
                             raise
@@ -241,12 +242,23 @@ def ciclo():
                 v = chk.get("veredito")
                 publica = v in ("confirmado", "parcialmente_confirmado") or (
                     v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
-                retirar(g)
                 if not publica:
+                    retirar(g)
                     rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": v, "fontes": g["publishers"]})
                     log("  não publicado:", v)
                     continue
-                texto = redigir(ai, g, d, chk, fotos)
+                extra = aprofundar(tavily, g) if (d.get("relevancia") or 0) >= 7 else []
+                texto = redigir(ai, g, d, chk, fotos, extra)
+                if isinstance(texto, dict) and texto.get("completo") is False:
+                    chave = g["itens"][0]["id"]
+                    tent = state.setdefault("incompletos", {})
+                    tent[chave] = tent.get(chave, 0) + 1
+                    if tent[chave] >= 3:
+                        retirar(g)
+                        rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "incompleto", "fontes": g["publishers"]})
+                    log(f"  segurada (incompleta, tentativa {tent[chave]}/3): {str(texto.get('falta'))[:120]}")
+                    continue
+                retirar(g)
                 art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
                 if art["id"] in por_id:
                     continue
@@ -301,6 +313,18 @@ def ciclo():
         log("mercado falhou neste ciclo:", repr(e)[:200])
 
     # 6. limpeza e gravação
+    # reescrita manual de uma matéria fraca com o texto completo das fontes (REESCREVER="parte do endereço")
+    reescrever = (os.environ.get("REESCREVER") or "").strip()
+    if reescrever and ai is not None:
+        alvo = next((a for a in artigos if reescrever in a["slug"]), None)
+        if alvo:
+            grupo = {"itens": [{"title": alvo["pt"]["titulo"]}]}
+            mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in aprofundar(tavily, grupo)]
+            try:
+                log("reescrita:", alvo["pt"]["titulo"], "->", atualizar(ai, alvo, mais) if mais else "sem material")
+            except Exception as e:
+                log("reescrita falhou:", repr(e)[:120])
+
     # junção manual de duas matérias sobre o mesmo fato (JUNTAR="fica,sai", partes dos endereços)
     juntar = [x.strip() for x in (os.environ.get("JUNTAR") or "").split(",") if x.strip()]
     if len(juntar) == 2 and ai is not None:
@@ -344,6 +368,7 @@ def ciclo():
     corte = iso(now_utc() - timedelta(days=KEEP_DAYS))
     artigos = [a for a in artigos if a["publicado_em"] >= corte]
     state["pool"] = list(pool.values())
+    state["incompletos"] = {k: v for k, v in state.get("incompletos", {}).items() if k in pool}
     state["ultimo_ciclo"] = iso(now_utc())
     save_json("state.json", state)
     save_json("articles.json", artigos)

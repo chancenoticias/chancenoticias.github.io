@@ -192,8 +192,19 @@ def _fusos():
     return "; ".join(out) + " (ex.: 14h em Nova York = " + f"{14 - ((agora.astimezone(ZoneInfo('America/New_York')).utcoffset() - br).total_seconds() / 3600):g}h em Brasília)"
 
 
-def redigir(ai, cluster, decisao, checagem, fotos):
+def aprofundar(tavily, cluster):
+    """Texto completo das melhores fontes (feeds só trazem um resumo curto). Usado nas notícias de relevância 7+."""
+    if not tavily or not tavily.disponivel():
+        return []
+    consulta = cluster["itens"][0]["title"]
+    res = tavily.buscar(consulta, topico="news", max_resultados=4, texto_completo=True, dias=2) or []
+    return [{"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]} for r in res if (r["texto"] or r["trecho"])][:4]
+
+
+def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
     itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in cluster["itens"][:8]]
+    if extra:
+        itens += [{"fonte": e["fonte"], "titulo": e["titulo"], "texto_completo": e["texto"]} for e in extra]
     formato = "padrao"
     if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
         formato = "checagem"
@@ -206,6 +217,11 @@ Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não s
 Seja COMPLETO com o que o material traz: inclua todos os números relevantes (taxas, variações, projeções, valores), a reação dos mercados
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
+
+PADRÃO DE REFERÊNCIA: o Chance só publica matéria completa. Antes de redigir, confira se o material responde ao
+essencial do fato — o quê, quem, quanto (os números centrais: preço, variação, valor, placar da votação), quando e por
+quê. Se faltar algo essencial que o leitor esperaria encontrar (ex.: queda do petróleo sem o preço do barril), devolva
+"completo": false e diga em "falta" o que falta; nesse caso os demais campos podem vir vazios.
 
 TÍTULO E LINHA FINA SÃO PROMESSAS: o corpo tem de entregar exatamente o que eles anunciam (se o título diz "detalha",
 o corpo traz os detalhes; se cita um número, o corpo explica de onde ele vem). Escreva o corpo primeiro e o título
@@ -233,7 +249,8 @@ Fotos ilustrativas genéricas disponíveis (escolha uma SOMENTE se combinar clar
 {json.dumps(fotos_ok, ensure_ascii=False)}
 
 Devolva JSON:
-{{"titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo; frase gramatical com sujeito claro — se começar por um rótulo (ex.: Petróleo russo), separe com dois-pontos: 'Petróleo russo: Vostok Oil muda rota...'; nunca empilhe substantivos",
+{{"completo": true, "falta": "",
+"titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo; frase gramatical com sujeito claro — se começar por um rótulo (ex.: Petróleo russo), separe com dois-pontos: 'Petróleo russo: Vostok Oil muda rota...'; nunca empilhe substantivos",
   "linha_fina_pt": "1 frase",
   "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
   "por_que_importa_pt": "1 a 2 frases que o corpo NÃO diz: o que muda na prática e por qual mecanismo (juros, inflação, câmbio, contas públicas, crédito, setor); efeitos em termos gerais, sem prever preço de ativo nem citar ação específica",
@@ -320,7 +337,7 @@ def atualizar(ai, art, itens_novos):
     """Reescreve uma matéria já publicada quando chegam fontes com fatos NOVOS (desdobramento, números, reação do mercado).
     Devolve True se mudou. Mantém id, url e data de publicação; marca atualizado_em."""
     atual = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda", "contexto")}
-    novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in itens_novos[:8]]
+    novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:3000]} for i in itens_novos[:8]]
     prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
 (números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
 não remova fatos corretos, não invente nada. O corpo tem de entregar o que o título e a linha fina anunciam; se mudar o título, mude para o que o corpo sustenta. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.

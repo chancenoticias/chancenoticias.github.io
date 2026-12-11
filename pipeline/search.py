@@ -61,11 +61,15 @@ class Tavily:
     def disponivel(self) -> bool:
         return bool(self.key) and self.uso["hoje"] < self.teto_hoje
 
-    def buscar(self, consulta: str, topico: str = "general", dominios=None, max_resultados: int = 6):
+    def buscar(self, consulta: str, topico: str = "general", dominios=None, max_resultados: int = 6, texto_completo=False, dias=None):
         if not self.disponivel():
             return None
         body = {"query": consulta[:380], "search_depth": "basic", "topic": topico,
                 "max_results": max_resultados, "include_answer": False}
+        if texto_completo:
+            body["include_raw_content"] = True
+        if dias and topico == "news":
+            body["days"] = dias
         if dominios:
             body["include_domains"] = dominios
         try:
@@ -81,5 +85,6 @@ class Tavily:
             return None
         return [{"fonte": res.get("url", "").split("/")[2] if res.get("url", "").count("/") >= 2 else "",
                  "titulo": res.get("title", ""), "url": res.get("url", ""),
-                 "trecho": clean_html(res.get("content", ""))[:700], "data": res.get("published_date", "")}
+                 "trecho": clean_html(res.get("content", ""))[:700], "data": res.get("published_date", ""),
+                 "texto": clean_html(res.get("raw_content") or "")[:3500] if texto_completo else ""}
                 for res in r.json().get("results", [])]
