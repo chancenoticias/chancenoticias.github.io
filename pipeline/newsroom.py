@@ -64,7 +64,7 @@ Para CADA grupo devolva um objeto com:
 - pais: país principal do fato, nome em português (ex.: "Brasil", "Estados Unidos", "Quênia", "Romênia"); "global" se não for de um país
 - efeito_global: true se o fato de outro país mexe com mercados fora dele (petróleo, rotas, grande empresa global, banco central grande); senão false
 - tipo: "fato_simples" (anúncio oficial, dado divulgado, decisão formal), "afirmacao_polemica" (declaração, acusação, número contestado, tema com histórico complexo) ou "boato_circulando" (alegação viral sem base clara)
-- mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato (inclusive em outra língua) ou null
+- mesmo_fato_que: cid de outro grupo desta lista que trate do MESMO fato específico (inclusive em outra língua) ou null. Seja rigoroso: dois fatos diferentes citados na mesma manchete-resumo não são o mesmo fato
 - ja_coberto_por: id de matéria já publicada sobre o mesmo fato, ou null
 - personalidade_relevante: true se o fato central for morte, doença grave, aposentadoria, renúncia, prisão ou sucessão de figura
   de grande peso em mercados, economia ou política (ex.: Warren Buffett, presidente de banco central, CEO de empresa gigante,

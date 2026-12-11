@@ -79,12 +79,17 @@ SPAM_TITULO = re.compile(r"cassino|casino|apostas online|casa de apostas|esporte
 SPAM_FONTE = re.compile(r"prefeitura|c[aâ]mara municipal|munic[ií]pio|\.pm\.|pm\.[a-z]{2}\.gov\.br|\.[a-z]{2}\.gov\.br$", re.I)
 
 
+RESUMO = re.compile(r"manh[ãa] no mercado|tempo real|ao vivo|agenda (econ[ôo]mica|de empresas|do dia)|p[íi]lulas da economia|"
+                    r"day trade hoje|o que pode mexer|destaques dest[ae]|o que esperar|resumo do dia|abertura de mercado|"
+                    r"\bpodcast\b|live\b|newsletter", re.I)
+
+
 def parece_lixo(titulo, fonte, link=""):
     """Páginas de cassino/apostas em sites públicos invadidos e manchetes sem sentido (vêm sobretudo da busca em .gov.br)."""
     t = (titulo or "").strip()
     if len(t) < 20 or len(re.findall(r"[A-Za-zÀ-ÿ]{4,}", t)) < 3:
         return True
-    if SPAM_TITULO.search(t) or t.startswith("- "):
+    if SPAM_TITULO.search(t) or t.startswith("- ") or RESUMO.search(t):  # resumo/agenda junta vários fatos: não é um fato
         return True
     return bool(SPAM_FONTE.search(fonte or "")) or bool(re.search(r"https?://[^/]*\.(pm|cm)\.[a-z]{2}\.gov\.br", link or ""))
 
