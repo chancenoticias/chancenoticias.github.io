@@ -20496,7 +20496,7 @@
   "id": "stf-fachin-devolve-relatoria-do-caso-mas-171739",
   "slug": "stf-fachin-devolve-relatoria-do-caso-master-a-andre-mendonca-171739",
   "publicado_em": "2026-12-11T11:14:10Z",
-  "atualizado_em": "2026-12-11T11:14:10Z",
+  "atualizado_em": "2026-12-11T14:48:12Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -20508,45 +20508,45 @@
   "origem": "Agência Brasil e veículos da imprensa",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "STF: Fachin devolve relatoria do Caso Master a André Mendonça",
-   "linha_fina": "Presidente do Supremo Tribunal Federal determinou o retorno da investigação principal ao relator original antes do fim do prazo provisório.",
+   "titulo": "STF: Fachin consulta ministros sobre retomada de julgamento de questão de ordem do Caso Master",
+   "linha_fina": "Presidente do Supremo Tribunal Federal articula com os demais magistrados os próximos passos sobre a pauta suspensa.",
    "corpo": [
-    "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, determinou a devolução da investigação principal da Operação Compliance Zero ao relator original, ministro André Mendonça.",
-    "A apuração investiga fraudes ligadas ao Banco Master. O despacho foi emitido um dia antes de se encerrar o prazo máximo de 90 dias estipulado por Fachin para manter os autos sob a responsabilidade provisória da presidência da Corte."
+    "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, informou que consultará os demais ministros para decidir sobre a retomada do julgamento de uma questão de ordem referente ao Caso Master.",
+    "A discussão havia sido iniciada em sessão anterior e foi interrompida após um pedido de vista, mantendo o tema em análise no âmbito da Corte."
    ],
-   "por_que_importa": "A definição sobre a condução de investigações de grande repercussão no Supremo traz previsibilidade aos ritos processuais e jurídicos da Corte, impactando o andamento de apurações sobre o sistema financeiro.",
+   "por_que_importa": "A definição sobre a tramitação de questões de ordem de grande repercussão impacta a pauta e a previsibilidade dos julgamentos no Supremo Tribunal Federal.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Desdobramentos processuais e futuros passos da investigação sob a condução do relator André Mendonça."
+    "Definição da data exata para a retomada do julgamento da questão de ordem após a consulta aos ministros."
    ],
    "anote": [],
    "entenda": [
-    "Relator: Ministro do tribunal responsável por conduzir o processo, analisar pedidos e preparar o caso para julgamento pelo plenário ou turmas."
+    "Questão de ordem: Dúvida ou incidente processual levantado durante o julgamento ou expediente para resolver matéria sobre a aplicação do regimento interno ou da lei."
    ],
    "contexto": [
-    "A Operação Compliance Zero apura fraudes e irregularidades associadas ao Banco Master, mantendo o foco de autoridades regulatórias e judiciais sobre o setor financeiro."
+    "O Caso Master envolve apurações sobre o Banco Master e tem gerado debates processuais e pedidos de vista entre os ministros da Corte."
    ]
   },
   "en": {
-   "titulo": "STF: Fachin returns Master case reporting to André Mendonça",
-   "linha_fina": "President of Brazil's Supreme Court ordered the return of the main investigation to the original rapporteur ahead of the provisional deadline.",
+   "titulo": "STF: Fachin to consult justices on resuming procedural motion trial in Master Case",
+   "linha_fina": "Supreme Court President coordinates with colleagues regarding the next steps for the suspended agenda.",
    "corpo": [
-    "The president of Brazil's Supreme Court (STF), Justice Edson Fachin, ordered the return of the main investigation of Operation Compliance Zero to the original rapporteur, Justice André Mendonça.",
-    "The inquiry investigates frauds linked to Banco Master. The ruling was issued one day before the expiration of the 90-day maximum period set by Fachin to keep the case files provisionally under the court presidency's responsibility."
+    "Supreme Court (STF) President Edson Fachin stated he will consult fellow justices to decide on resuming the trial of a procedural motion concerning the Master Case.",
+    "The discussion had started in a previous session and was suspended following a request for review, keeping the topic under analysis at the Court."
    ],
-   "por_que_importa": "Clarity regarding the handling of high-profile investigations in the Supreme Court brings predictability to judicial procedures, affecting the progress of inquiries involving the financial system.",
+   "por_que_importa": "Decisions on the progress of high-profile procedural motions impact the Supreme Court's agenda and trial predictability.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Procedural developments and next steps of the investigation under Justice André Mendonça."
+    "Determination of the exact date for resuming the procedural motion trial following consultations with the justices."
    ],
    "anote": [],
    "entenda": [
-    "Rapporteur: Justice responsible for conducting the case, reviewing requests, and preparing it for trial."
+    "Procedural motion: A question or incident raised during a trial or session to resolve matters regarding internal regulations or the law."
    ],
    "contexto": [
-    "Operation Compliance Zero investigates irregularities tied to Banco Master, keeping regulatory and judicial authorities focused on the financial sector."
+    "The Master Case involves investigations into Banco Master and has prompted procedural debates and requests for review among the Court's justices."
    ]
   },
   "chapeu": {
@@ -20603,6 +20603,18 @@
     "nome": "g1 Política",
     "titulo": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master",
     "url": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/grupo-de-moraes-reage-e-quer-mendonca-fora-da-relatoria-do-master.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Fachin marca retomada de julgamento de ações sobre escala 5x2",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Fachin vai consultar ministros para decidir se retoma julgamento de questão de ordem sobre Master",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-vai-consultar-ministros-para-decidir-se-retoma-julgamento-de-questao-de-ordem-sobre-master.ghtml",
     "tipo": "noticia"
    }
   ],
@@ -23790,7 +23802,7 @@
   "id": "gadi-eisenkot-assume-governo-de-israel-a-05c833",
   "slug": "gadi-eisenkot-assume-governo-de-israel-apos-votacao-no-knesset-05c833",
   "publicado_em": "2026-12-11T13:20:16Z",
-  "atualizado_em": "2026-12-11T13:20:16Z",
+  "atualizado_em": "2026-12-11T14:56:35Z",
   "tema": "politica",
   "regiao": "mundo",
   "relevancia": 8,
@@ -23807,42 +23819,64 @@
    "corpo": [
     "O líder da oposição em Israel, Gadi Eisenkot, assumiu o cargo de primeiro-ministro nesta quinta-feira (11), após vencer uma votação de confiança no Parlamento, o Knesset, por 58 votos a 50. A mudança no comando encerra a gestão de Benjamin Netanyahu, que liderou o país por 17 anos quase ininterruptos e comandava o governo mais à direita na história israelense.",
     "Para viabilizar a nova gestão, Eisenkot articulou apoios que incluíram acordos de última hora com o partido ultra-ortodoxo United Torah Judaism e contou com votos externos de legendas lideradas por árabes. O arranjo político evitou novas eleições, mas deixou pendente o debate sobre a isenção de serviço militar para homens ultra-ortodoxos, tema central na campanha.",
-    "O novo premiê assume em meio a divisões internas e conflitos em curso na região. Em seu discurso, Eisenkot defendeu a união do país e a segurança nacional, prometendo uma investigação sobre as falhas de segurança relacionadas aos ataques de 7 de outubro de 2023."
+    "O novo premiê assume em meio a divisões internas e conflitos em curso na região. Em seu discurso, Eisenkot defendeu a união do país e a segurança nacional, prometendo uma investigação sobre as falhas de segurança relacionadas aos ataques de 7 de outubro de 2023.",
+    "O chefe de política externa da União Europeia, Josep Borrell, afirmou que o novo governo israelense tem potencial para alterar a dinâmica regional, destacando a importância de um diálogo renovado para a estabilidade do Oriente Médio.",
+    "Após a confirmação da vitória de Eisenkot, os contratos de petróleo Brent e West Texas Intermediate registraram quedas de cerca de 5% — as maiores variações percentuais diárias desde o início de novembro, segundo a MarketWatch, refletindo expectativas de redução das tensões com o Irã.",
+    "Segundo a Al Jazeera, nas primeiras horas após a posse de Eisenkot, forças israelenses intensificaram ataques em Gaza e na Cisjordânia, aumentando as preocupações de que a mudança de liderança não trará alívio imediato ao conflito."
    ],
-   "por_que_importa": "Mudanças na liderança de Israel e na composição de sua base política influenciam diretamente a estabilidade geopolítica do Oriente Médio, com reflexos potenciais sobre rotas comerciais, fluxo de energia e o cenário de segurança global.",
+   "por_que_importa": "A mudança de governo pode influenciar a estabilidade regional, afetando preços de energia e fluxos comerciais; a reação imediata nos mercados de petróleo demonstra a sensibilidade dos investidores a desenvolvimentos geopolíticos.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "A definição de prazos e termos definitivos sobre a isenção do serviço militar para ultra-ortodoxos."
+    "Continuação da violência em Gaza e na Cisjordânia",
+    "Evolução dos preços do petróleo após a mudança de liderança israelense"
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-11T11:15:00-03:00",
+     "texto": "Queda dos preços do petróleo Brent e WTI registrada."
+    }
+   ],
    "entenda": [
-    "O Knesset é o parlamento unicameral de Israel, composto por 120 assentos, onde são votadas as leis e a aprovação dos gabinetes de governo."
+    "Hedging de petróleo: investidores reduzem posições compradas quando percebem menor risco de conflito, o que pressiona os preços para baixo.",
+    "O papel do chefe de política externa da UE é comunicar a posição da União sobre desenvolvimentos no Oriente Médio e influenciar a diplomacia multilateral."
    ],
    "contexto": [
-    "Benjamin Netanyahu permaneceu no poder por 17 anos quase ininterruptos, período que marcou profundamente a política interna e externa de Israel."
+    "Desde o início da guerra entre Israel e o Hamas, os preços do petróleo têm sido voláteis, reagindo a cada escalada ou tentativa de negociação.",
+    "A UE tem buscado mediar a paz no Oriente Médio e costuma avaliar mudanças de governo como oportunidades para reiniciar diálogos."
    ]
   },
   "en": {
-   "titulo": "Gadi Eisenkot becomes Israel's prime minister after Knesset vote",
-   "linha_fina": "Former military chief won a 58-50 confidence vote, ending Benjamin Netanyahu's long tenure in office.",
+   "titulo": "Gadi Eisenkot takes office as Israel's prime minister after Knesset vote",
+   "linha_fina": "Former military chief wins confidence vote 58‑50, ending Benjamin Netanyahu's long tenure.",
    "corpo": [
-    "Israeli opposition leader Gadi Eisenkot took office as prime minister on Thursday after winning a 58-50 confidence vote in the Knesset. The transition ends the tenure of Benjamin Netanyahu, who led the country for nearly 17 unbroken years at the head of Israel's most right-wing government.",
-    "To secure the new administration, Eisenkot reached last-minute agreements with the ultra-Orthodox United Torah Judaism party and relied on external support from Arab-led lawmakers. The arrangement averted fresh elections but postponed contentious decisions regarding mandatory military service exemptions for ultra-Orthodox men.",
-    "Eisenkot steps into power amid internal divisions and ongoing regional conflicts, having pledged to foster national unity and launch an official inquiry into security failures tied to the October 7, 2023 attacks."
+    "Opposition leader Gadi Eisenkot became Israel's prime minister on Thursday (Dec 11) after winning a confidence vote in the Knesset by 58 to 50. The shift ends Benjamin Netanyahu's nearly 17‑year rule, during which he led the country's most right‑wing government.",
+    "To secure the new administration, Eisenkot struck last‑minute deals with the ultra‑orthodox United Torah Judaism party and received external support from Arab‑led lists. The political arrangement avoided fresh elections but left the exemption of ultra‑orthodox men from military service unresolved, a key campaign issue.",
+    "The new premier takes office amid internal divisions and ongoing regional conflicts. In his speech, Eisenkot called for national unity and security, pledging an investigation into security lapses linked to the Oct. 7, 2023 attacks.",
+    "EU foreign policy chief Josep Borrell said the new Israeli government could change the regional dynamics, emphasizing the need for renewed dialogue to maintain Middle‑East stability.",
+    "Following Eisenkot's victory, Brent and West Texas Intermediate crude prices fell about 5%—the biggest single‑day percentage drops since early November, according to MarketWatch—reflecting expectations of reduced Iran‑related tensions.",
+    "Al Jazeera reported that in the hours after Eisenkot assumed office, Israeli forces intensified attacks in Gaza and the West Bank, raising concerns that the leadership change will not immediately improve the on‑ground situation."
    ],
-   "por_que_importa": "Shifts in Israel's leadership and governing coalition impact Middle Eastern geopolitical stability, which can directly affect international trade, energy markets, and global security conditions.",
+   "por_que_importa": "The leadership change may affect regional stability, influencing energy prices and trade flows; the swift drop in oil prices shows how investors react to geopolitical shifts.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The final resolution and timeline regarding military service exemptions for ultra-Orthodox citizens."
+    "Ongoing violence in Gaza and the West Bank",
+    "Future movements in oil prices after Israel's political transition"
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-11T11:15:00-03:00",
+     "texto": "Recorded drop in Brent and WTI crude prices."
+    }
+   ],
    "entenda": [
-    "The Knesset is Israel's unicameral parliament with 120 seats, responsible for passing legislation and confirming government cabinets."
+    "Oil hedging: investors reduce long positions when they perceive lower conflict risk, pushing prices down.",
+    "The EU foreign policy chief's role is to convey the Union's stance on Middle‑East developments and influence multilateral diplomacy."
    ],
    "contexto": [
-    "Benjamin Netanyahu served as Israel's prime minister for nearly 17 unbroken years, significantly reshaping the country's political landscape."
+    "Since the Israel‑Hamas war began, oil prices have been volatile, reacting to each escalation or diplomatic effort.",
+    "The EU has sought to mediate peace in the Middle East and often views government changes as chances to restart dialogue."
    ]
   },
   "chapeu": {
