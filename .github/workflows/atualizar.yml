@@ -10,6 +10,10 @@ on:
         description: "Reescrever matéria fraca com o texto completo das fontes (parte do endereço)"
         required: false
         default: ""
+      reescrever_busca:
+        description: "(opcional) termos de busca para a reescrita"
+        required: false
+        default: ""
       juntar:
         description: "Juntar duas matérias do mesmo fato: 'fica,sai' (partes dos endereços)"
         required: false
@@ -59,6 +63,7 @@ jobs:
           IMPACTO_FORCAR: ${{ inputs.impacto }}
           JUNTAR: ${{ inputs.juntar }}
           REESCREVER: ${{ inputs.reescrever }}
+          REESCREVER_BUSCA: ${{ inputs.reescrever_busca }}
           CF_BEACON: ${{ vars.CF_BEACON }}
           SITE_URL: ${{ vars.SITE_URL || 'https://chancenoticias.com.br/' }}
         run: python -m pipeline.run

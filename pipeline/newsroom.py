@@ -192,13 +192,20 @@ def _fusos():
     return "; ".join(out) + " (ex.: 14h em Nova York = " + f"{14 - ((agora.astimezone(ZoneInfo('America/New_York')).utcoffset() - br).total_seconds() / 3600):g}h em Brasília)"
 
 
-def aprofundar(tavily, cluster):
-    """Texto completo das melhores fontes (feeds só trazem um resumo curto). Usado nas notícias de relevância 7+."""
+def aprofundar(tavily, cluster, consulta=None):
+    """Texto completo das fontes (os feeds só trazem um resumo curto). Primeiro as páginas do próprio grupo;
+    se forem poucas, uma busca de notícias pelo fato. Usado nas notícias de relevância 7+."""
     if not tavily or not tavily.disponivel():
         return []
-    consulta = cluster["itens"][0]["title"]
-    res = tavily.buscar(consulta, topico="news", max_resultados=4, texto_completo=True, dias=2) or []
-    return [{"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]} for r in res if (r["texto"] or r["trecho"])][:4]
+    out = []
+    for e in tavily.extrair([i.get("link") for i in cluster["itens"][:6]]):
+        out.append({"fonte": e["fonte"], "titulo": "", "texto": e["texto"]})
+    if len(out) < 2:
+        q = consulta or " ".join(i["title"] for i in cluster["itens"][:2])
+        for r in tavily.buscar(q, topico="news", max_resultados=4, texto_completo=True, dias=2) or []:
+            if r["texto"] or r["trecho"]:
+                out.append({"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]})
+    return out[:4]
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
@@ -218,7 +225,16 @@ Seja COMPLETO com o que o material traz: inclua todos os números relevantes (ta
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
 
-PADRÃO DE REFERÊNCIA: o Chance só publica matéria completa. Antes de redigir, confira se o material responde ao
+PADRÃO DE REFERÊNCIA: o Chance só publica matéria completa. Use só material sobre ESTE fato; ignore trechos de
+outros assuntos que vieram junto no texto completo das fontes.
+Mínimo por tipo de notícia (se o material não tiver, "completo": false):
+- indicador econômico (IPCA, PIB, desemprego, varejo...): resultado do período, acumulado em 12 meses, comparação com a
+  expectativa do mercado e com o período anterior, e os principais componentes que puxaram o número;
+- juros/banco central: decisão, placar da votação se houver, taxa nova e anterior, o que o comunicado sinaliza;
+- cotação/commodity/bolsa: nível (preço ou pontos), variação do dia, o que causou, e comparação relevante (menor desde…);
+- resultado de empresa: lucro/receita/Ebitda com comparação anual; proventos: valor por ação e datas;
+- votação/lei: placar, o que muda, próximo passo e prazo.
+ Antes de redigir, confira se o material responde ao
 essencial do fato — o quê, quem, quanto (os números centrais: preço, variação, valor, placar da votação), quando e por
 quê. Se faltar algo essencial que o leitor esperaria encontrar (ex.: queda do petróleo sem o preço do barril), devolva
 "completo": false e diga em "falta" o que falta; nesse caso os demais campos podem vir vazios.
@@ -340,7 +356,7 @@ def atualizar(ai, art, itens_novos):
     novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:3000]} for i in itens_novos[:8]]
     prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
 (números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
-não remova fatos corretos, não invente nada. O corpo tem de entregar o que o título e a linha fina anunciam; se mudar o título, mude para o que o corpo sustenta. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
+não remova fatos corretos, não invente nada. Use só material sobre o MESMO fato da matéria; ignore e REMOVA trechos de outro assunto. O corpo tem de entregar o que o título e a linha fina anunciam; se mudar o título, mude para o que o corpo sustenta. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
 Hoje (Brasília): {_hoje_brasilia()}. Fusos: {_fusos()}
 
 Matéria atual (PT):

@@ -61,6 +61,25 @@ class Tavily:
     def disponivel(self) -> bool:
         return bool(self.key) and self.uso["hoje"] < self.teto_hoje
 
+    def extrair(self, urls):
+        """Texto completo de páginas específicas (as próprias fontes do grupo). 1 crédito a cada 5 endereços."""
+        urls = [u for u in urls if u and "news.google.com" not in u][:5]
+        if not urls or not self.disponivel():
+            return []
+        try:
+            r = requests.post(TAVILY_URL.replace("/search", "/extract"), json={"urls": urls}, timeout=60,
+                              headers={"Authorization": f"Bearer {self.key}"})
+        except Exception as e:
+            log("Tavily extract falhou:", str(e)[:120])
+            return []
+        self.uso["hoje"] += 1
+        self.uso["total"] += 1
+        if r.status_code != 200:
+            log(f"Tavily extract HTTP {r.status_code}: {r.text[:200]}")
+            return []
+        return [{"url": x.get("url", ""), "fonte": x.get("url", "").split("/")[2] if x.get("url", "").count("/") >= 2 else "",
+                 "texto": clean_html(x.get("raw_content") or "")[:4000]} for x in r.json().get("results", []) if x.get("raw_content")]
+
     def buscar(self, consulta: str, topico: str = "general", dominios=None, max_resultados: int = 6, texto_completo=False, dias=None):
         if not self.disponivel():
             return None
