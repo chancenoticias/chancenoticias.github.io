@@ -24452,6 +24452,18 @@
     "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
     "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula se diz contra adiar escala 5×2 e não vê necessidade de judicialização",
+    "url": "https://www.infomoney.com.br/politica/lula-se-diz-contra-adiar-escala-5x2-e-nao-ve-necessidade-de-judicializacao/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Lula rejeita adiamento da jornada 5x2 e cobra diálogo com empresários",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-rejeita-adiamento-da-jornada-5x2-e-cobra-dialogo-com-empresarios.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -31581,6 +31593,364 @@
     "nome": "BPMoney",
     "titulo": "Stellantis mantém fábrica de Brampton após acordo de 477 mi de dólares canadenses",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXZTQTBHNVFVZzlWQWEwTkxMNzA0aVB5UlJiUUowTEFlNjktNnV4WlEwNVN5eHhMeFp0TmxPRnNMcXB1RDRXSnk3QUpwTHQyWldtT3ctaGxneFZQdVlfRUVhODU3QVRUQzhEclFfVnNMMFVlSXFMaUlIaE9pTkpNSldBY1B6VXU0d05SZXViajhjVjFELVBoR2hnMlY?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "belgica-governo-renuncia-apos-colapso-em-035888",
+  "slug": "belgica-governo-renuncia-apos-colapso-em-negociacoes-orcamentarias-035888",
+  "publicado_em": "2026-12-12T19:18:10Z",
+  "atualizado_em": "2026-12-12T19:18:10Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "The Guardian / Reuters / Al Jazeera",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bélgica: Governo renuncia após colapso em negociações orçamentárias",
+   "linha_fina": "Primeiro-ministro Bart De Wever entregou o cargo ao rei após impasse para cortar gastos.",
+   "corpo": [
+    "O governo da Bélgica renunciou depois que a coalizão liderada pelo primeiro-ministro Bart De Wever não conseguiu fechar um acordo para o orçamento de corte de gastos. O grupo político, formado por cinco partidos, tentava viabilizar um pacote de economia fiscal após meses de impasses e negociações travadas.",
+    "Apesar de ter estabelecido um prazo para o final do ano, o premiê entregou a renúncia do governo ao rei Philippe em audiência no palácio real em Bruxelas. De Wever já havia tentado deixar o cargo anteriormente em novembro, diante da resistência interna da coalizão em torno das metas de austeridade."
+   ],
+   "por_que_importa": "Crises políticas na Europa afetam a estabilidade institucional da zona do euro e a previsibilidade fiscal dos países membros, o que reverbera na confiança dos mercados de dívida soberana.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Próximos passos políticos e a definição sobre a convocação de novas eleições ou formação de nova coalizão permanecem em aberto."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "O plano fiscal em discussão previa cortes na ordem de bilhões de euros para equilibrar as contas públicas belgas."
+   ]
+  },
+  "en": {
+   "titulo": "Belgium: Government resigns following budget negotiations collapse",
+   "linha_fina": "Primeiro-ministro Bart De Wever handed his resignation to the king after failing to agree on spending cuts.",
+   "corpo": [
+    "The Belgian government resigned after the five-party coalition led by Prime Minister Bart De Wever failed to reach an agreement on a cost-cutting budget. The political alliance had spent months locked in wrangling over fiscal austerity measures.",
+    "Despite setting a year-end deadline, the prime minister submitted the government's resignation to King Philippe at the royal palace in Brussels. De Wever had previously attempted to tender his resignation in November amid persistent budget deadlocks."
+   ],
+   "por_que_importa": "Political instability in European nations impacts regional fiscal predictability and sovereign debt market sentiment.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Next political steps and potential new elections or government formation talks remain unconfirmed."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The discussions involved large-scale austerity packages aimed at balancing public finances in Belgium."
+   ]
+  },
+  "chapeu": {
+   "pt": "Europa",
+   "en": "Europe"
+  },
+  "empresa": null,
+  "tags": [
+   "belgica",
+   "economia",
+   "politica",
+   "europa",
+   "orcamento"
+  ],
+  "entidades": [
+   "Bart De Wever",
+   "Rei Philippe",
+   "Bélgica"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "Belgian government resigns after failure to agree cost-cutting budget",
+    "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "Belgian government resigns after failure to agree cost-cutting budget",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEhRTWUzNTEtZ1BkNkJkR1FxX3JVYzNPamlyY1R1dkEyamRlN1BrRWNUd1F5OExTVkdUMDJ4YURKS0FTOG02T0dsdE1uVURyb3Y1MVd3UTJZcDk3di1GaVN3V003c0s0aXFnRUE3MU5EU2NQZURPM0ZlTTN3Y2NwU2pBcDJhc0FjVWZXOWY4ZUJUanIxLUJCcE9SUUp0VFMyWGVNaC1STEVsQQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Belgium in crisis as government collapses amid months-long budget spat",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Belgian government collapses as king accepts prime minister’s resignation",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUkzQ0l0YjlMTFJlVDBkTVVlTVphYU5WRFZKbGQ0U3V0ZjVjVGdORDhSbHBfVkNaNlg0T3o2ZjZpN0lwNDhrZngtWnlpdDI1UXZOU2dlYlV1Tno0bzZwbWZmZlpwYUNhcElma2l0Q2ZwSGx5YnNQdUtBcnp0RjFzLXhVVnhFcnVLRTFERWVJVU52Ukt4bmM0bHYyWVbSAaIBQVVfeXFMTl9qVS0xV0Z4ZmMyQjdHam5VWnpSeHVxTHp3Z1dyNU84Rkl2Y0lUU0JJSERGUlZNZ0pxMTZvRUNPVGRBVHJRdUVFTy1lYmFuNDNBLWYwMWx0M2hQQ0dldXZ5OFdXak9xdV9aUzhIRmowZEE0Y3c0Ynh2Mk9jaXIwcWJkOWVWNlBQQTVhaHlSVnZ0blhaVlhuWHJIVnN1VDZGYk1n?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "itau-bba-aponta-impacto-da-reforma-tribu-94b23f",
+  "slug": "itau-bba-aponta-impacto-da-reforma-tributaria-na-inflacao-em-2027-94b23f",
+  "publicado_em": "2026-12-12T19:18:28Z",
+  "atualizado_em": "2026-12-12T19:18:28Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "inflacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Money Times / BlockTrends",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Itaú BBA aponta impacto da reforma tributária na inflação em 2027",
+   "linha_fina": "Relatório estima que a substituição de tributos pela CBS pode adicionar 0,55 ponto percentual ao IPCA.",
+   "corpo": [
+    "A transição tributária prevista para o Brasil pode adicionar pressão inflacionária ao Índice Nacional de Preços ao Consumidor Amplo (IPCA) em 2027. Em relatório divulgado recentemente, o Itaú BBA estimou que a substituição do PIS/Cofins pela Contribuição sobre Bens e Serviços (CBS) deve acrescentar 0,55 ponto percentual à inflação do próximo ano, considerando uma alíquota de 10,5% para o novo tributo.",
+    "O cenário-base do banco projeta que as empresas repassem aos consumidores 80% dos aumentos de carga tributária, mas apenas 50% das reduções. No cenário de repasse integral tanto de altas quanto de quedas, o efeito líquido seria de 0,58 ponto percentual, podendo chegar a 0,99 ponto percentual caso nenhum desconto seja repassado.",
+    "O Itaú BBA aponta que a pressão inflacionária deve se concentrar nos serviços, enquanto a alimentação tende a registrar alívio nos preços devido à alíquota zero sobre itens da cesta básica. Cerca de 60% do impacto total previsto deve ocorrer logo no primeiro trimestre de 2027."
+   ],
+   "por_que_importa": "O ritmo de repasse de tributos pelas empresas afeta diretamente o poder de compra das famílias e a trajetória da inflação oficial, influenciando o horizonte de política monetária.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O percentual efetivo de repasse que será adotado pelas empresas na prática e as alíquotas finais da regulamentação."
+   ],
+   "anote": [],
+   "entenda": [
+    "A Contribuição sobre Bens e Serviços (CBS) é o imposto federal criado pela reforma tributária para substituir o PIS e a Cofins."
+   ],
+   "contexto": [
+    "A alíquota de referência considerada para a CBS nos cálculos do relatório é de 10,5%."
+   ]
+  },
+  "en": {
+   "titulo": "Itaú BBA projects tax reform impact on inflation in 2027",
+   "linha_fina": "Report estimates that replacing taxes with CBS could add 0.55 percentage point to Brazil's IPCA inflation.",
+   "corpo": [
+    "Brazil's upcoming tax transition could exert upward pressure on the official consumer price index (IPCA) in 2027. In a recent report, Itaú BBA estimates that replacing PIS/Cofins taxes with the Goods and Services Contribution (CBS) should add 0.55 percentage point to next year's inflation, based on a 10.5% rate for the new tax.",
+    "The bank's baseline scenario assumes companies will pass on 80% of tax increases to consumers, but only 50% of tax cuts. In a scenario where all hikes and cuts are fully passed through, the net effect would be 0.58 percentage point, potentially reaching 0.99 percentage point if no discounts are passed along.",
+    "Itaú BBA notes that inflationary pressure should concentrate on services, whereas food prices tend to experience relief due to zero-rate provisions for basic food basket items. Approximately 60% of the total estimated impact is expected to occur in the first quarter of 2027."
+   ],
+   "por_que_importa": "The pace at which companies pass on tax changes directly affects household purchasing power and official inflation paths, guiding monetary policy horizons.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The effective pass-through rate companies will implement in practice and the final regulatory tax rates."
+   ],
+   "anote": [],
+   "entenda": [
+    "The Goods and Services Contribution (CBS) is the federal tax created by the tax reform to replace PIS and Cofins."
+   ],
+   "contexto": [
+    "The reference rate considered for CBS in the report's calculations is 10.5%."
+   ]
+  },
+  "chapeu": {
+   "pt": "Reforma Tributária",
+   "en": "Tax Reform"
+  },
+  "empresa": null,
+  "tags": [
+   "reforma-tributaria",
+   "inflacao",
+   "ipca",
+   "cbs",
+   "itau-bba"
+  ],
+  "entidades": [
+   "Itaú BBA"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+    "url": "https://www.moneytimes.com.br/comida-mais-barata-contas-mais-caras-o-efeito-colateral-da-reforma-tributaria-em-2027-na-inflacao-jcav/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Comida mais barata, contas mais caras: o efeito colateral da reforma tributária em 2027 na inflação",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWlNoajFTcjd6eXZ6Tm40RlJiRGc4aVFfUVdhS3VIcG5taEZvXzJVcURCTE1hZ0s0NDJSMnZSMzF5eXE4cXVDWUJGTmp3dnpWUFNtUXhnN3RHRjYtWWdMTzNDVFNKbzNOX1k0VVlnbkZWS184b3pQYTg5c2xYeGJtY2Y0OGNxb2JkTk5JMXh5bTAxaGU2TG1HQUxXdTB3T2w3cmZzbEIwTF9WWDNNM0tpdnZGTEtBSlphOVd0RS1KcHl5Q0dfUUxmSHN2WjFyUQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "BlockTrends",
+    "titulo": "Reforma tributária pode adicionar 1 ponto ao IPCA em 2027",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWdtM1NqQnhiakxxMmhyc3pmRmMtYWtVcmZtQXJQekFmWlA2bG5vX3R0bkJGY2FRMTIxYmMtamI5V1BHZ1ZzLU9EMEFaYUdZNl9HTkhCaEhxYldFaHlUZWluM3NLVXhJenMtcmJVZkt4NFBkdVh0SlYwQ0JLMVVEb0h6bDI5Tk1iN0JDMA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null,
+  "impacto": {
+   "gerado_em": "2026-12-12T19:18:58Z",
+   "setores": [
+    {
+     "setor_pt": "Consumo e Varejo",
+     "setor_en": "Consumer and Retail",
+     "empresas": [
+      "LREN3",
+      "MGLU3",
+      "ASAI3"
+     ],
+     "tendencia": "desfavoravel",
+     "mecanismo_pt": "A substituição de tributos e a expectativa de repasse de custos pelas empresas podem pressionar as margens e o poder de compra, afetando o setor.",
+     "mecanismo_en": "The replacement of taxes and expectations of cost pass-through by companies may pressure margins and purchasing power, affecting the sector.",
+     "fonte": null
+    },
+    {
+     "setor_pt": "Alimentos Processados",
+     "setor_en": "Processed Foods",
+     "empresas": [
+      "MBRF3",
+      "BEEF3"
+     ],
+     "tendencia": "favoravel",
+     "mecanismo_pt": "A previsão de alíquota zero sobre itens da cesta básica pode gerar alívio nos preços do segmento, conforme apontado pelo Itaú BBA.",
+     "mecanismo_en": "The expectation of a zero tax rate on basic basket items may provide price relief for the segment, as indicated by Itaú BBA.",
+     "fonte": "bpmoney.com.br"
+    },
+    {
+     "setor_pt": "Serviços Financeiros e Bancos",
+     "setor_en": "Financial Services and Banks",
+     "empresas": [
+      "ITUB4",
+      "BBDC4",
+      "BBAS3"
+     ],
+     "tendencia": "neutro",
+     "mecanismo_pt": "A projeção de inflação mais alta para 2027 e a manutenção de taxas de juros elevadas influenciam o horizonte de política monetária monitorado pelo mercado.",
+     "mecanismo_en": "The higher inflation projection for 2027 and the maintenance of high interest rates influence the monetary policy horizon monitored by the market.",
+     "fonte": "mundoba.com.br"
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "bpmoney.com.br",
+     "titulo": "Itaú BBA: Selic a 13,75% e inflação de 6% em 2027",
+     "url": "https://bpmoney.com.br/economia/itau-bba-selic-1375-inflacao-6-projecoes-2027"
+    },
+    {
+     "nome": "mundoba.com.br",
+     "titulo": "Itaú eleva projeção de inflação para 6,1% e reduz expectativa de crescimento do PIB em 2027",
+     "url": "https://mundoba.com.br/economia/itau-eleva-projecao-de-inflacao-para-61-e-reduz-expectativa-de-crescimento-do-pib-em-2027"
+    }
+   ],
+   "pt": {
+    "resumo": "As projeções de impacto da reforma tributária sobre a inflação indicam variações nos custos corporativos, com foco na pressão sobre os preços ao consumidor. O efeito tende a repercutir de forma desigual entre os setores listados na B3, conforme o ritmo de repasse e a estrutura tributária.",
+    "observar": [
+     "Divulgação de novas estimativas sobre o ritmo de repasse de tributos pelas empresas.",
+     "Evolução das projeções oficiais para a inflação e a trajetória da taxa básica de juros.",
+     "Detalhes regulamentares adicionais sobre a implementação da CBS a partir de 2027."
+    ]
+   },
+   "en": {
+    "resumo": "Projections regarding the tax reform's impact on inflation indicate variations in corporate costs, focusing on pressure on consumer prices. The effect is expected to impact B3 listed sectors unevenly, depending on the pace of pass-through and the tax structure.",
+    "observar": [
+     "Release of new estimates regarding the pace of tax pass-through by companies.",
+     "Evolution of official projections for inflation and the path of the benchmark interest rate.",
+     "Additional regulatory details regarding the implementation of the CBS starting in 2027."
+    ]
+   }
+  }
+ },
+ {
+  "id": "b3-volume-de-cprs-publicas-cresce-90-e-a-3bbb8e",
+  "slug": "b3-volume-de-cprs-publicas-cresce-90-e-atinge-r-11-4-bilhoes-3bbb8e",
+  "publicado_em": "2026-12-12T19:18:51Z",
+  "atualizado_em": "2026-12-12T19:18:51Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "mercados",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "B3: Volume de CPRs públicas cresce 90% e atinge R$ 11,4 bilhões",
+   "linha_fina": "Emissões do título voltado ao financiamento do agronegócio registraram forte alta ao longo do período.",
+   "corpo": [
+    "O volume de Cédulas de Produto Rural (CPRs) públicas negociadas na B3 registrou alta de 90% em 2026.",
+    "Com o avanço, o montante alcançado pelas emissões do título voltado ao financiamento do setor agropecuário somou R$ 11,4 bilhões."
+   ],
+   "por_que_importa": "A expansão das CPRs públicas na bolsa amplia as alternativas de captação de recursos para o agronegócio, oferecendo maior transparência e liquidez na estruturação de crédito para o setor produtivo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "A CPR pública diferencia-se por contar com registro em entidades autorizadas, como a B3, o que traz maior padronização, segurança jurídica e facilidade na negociação para investidores e emissores."
+   ],
+   "contexto": [
+    "A Cédula de Produto Rural (CPR) é um título representativo de promessa de entrega de produtos agropecuários, funcionando como importante instrumento de financiamento para produtores e cooperativas."
+   ]
+  },
+  "en": {
+   "titulo": "B3: Public CPR volume grows 90% to reach R$ 11.4 billion",
+   "linha_fina": "Issuances of the agricultural funding instrument recorded a sharp increase over the period.",
+   "corpo": [
+    "The volume of public Rural Product Notes (CPRs) traded on the B3 registered a 90% increase in 2026.",
+    "With this growth, the total amount reached by the issuances of the agricultural funding instrument totaled R$ 11.4 billion."
+   ],
+   "por_que_importa": "The expansion of public CPRs on the exchange broadens funding alternatives for agribusiness, offering greater transparency and liquidity in credit structuring for the productive sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "The public CPR differs by being registered with authorized entities such as B3, which brings greater standardization, legal certainty, and ease of trading for investors and issuers."
+   ],
+   "contexto": [
+    "The Rural Product Note (CPR) is an instrument representing a promise to deliver agricultural products, serving as an important financing tool for producers and cooperatives."
+   ]
+  },
+  "chapeu": {
+   "pt": "Agronegócio",
+   "en": "Agribusiness"
+  },
+  "empresa": null,
+  "tags": [
+   "cpr",
+   "b3",
+   "agronegocio",
+   "credito",
+   "mercado"
+  ],
+  "entidades": [
+   "B3"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Let's Money",
+    "titulo": "Volume de CPRs públicas na B3 cresce 90% e alcança R$ 11,4 bilhões",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zVjQ3NmFkNG91bWJhblBxb3l6OU1qUUJEUU1uY0tjd0RheERZX2NoVktvcVdLcmVmS21aaDh1eERuU0FJMnhLbjY1S01GT3ZJcjRWbnU0alA4UHRxbkstdzItM0RCc25yX0dEZkQ4YkNZbmVOOG5ESkdEYw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "Emissões públicas de CPRs na B3 crescem 90% e somam R$ 11,4 bi",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHowLVd5ZS1iR3FNU0FNTG43a3BuOFd5emU5MXZyRUlXTzhNOWdES3c4TVVYQkRObWFFWDgwR0dGdkFWYjFOdHVES2dwYkNlb1dkQ0RGZWhVQ1lSQU9mT2lXWXVzM0dLUFF3eVJMX1hqZmgtb0VPeTRQRnpKeVZzNlB1S3d6amlrUk5lTUw1TFJtSWd3Ykx1Z3F3?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Globo Rural",
+    "titulo": "Volume de CPRs públicas na B3 cresce 90% e alcança R$ 11,4 bilhões",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTkppMTlabXNzeEpPRDIydWNtUm56N2hkOGVMSUNjTFV1NTdTd3NnaFJoUHk2QXlCc3ljNHd2NUxUemVjZGlhbTBQeTdVdDNuSjh0cVl0R1A5VXZOeWktRmJyVGJzSF92OFk3UXpZekdZcG1FM3VlZ3RBVjRjNC0wODlkU1BrcFJTekh5U2pxdHRRSldMekl0anZrZlVfSGtTWWdzVkJ2TW1vMWZMNnRLU05XX1pULTk1MzV2d0ZuTHY4b3Fab0xMNHBmdlZBRDd4WWVBRlVxN3p3LW9y0gHrAUFVX3lxTE44WGdIWFM1ejd2LW9HMXdzWXdMODBFeHhHVDNiYzdMRlFxUGFqRG92RDBiR0ZJSkxKQ29ZQXZhSFd2TFlFcHdjeTFKOWRDVFJwSFV2VjJvRUJCakhES1poY0VRY2hvZEp6U1NnWlpDaTJoeDlvMmdNeHh1UWgxUGpTSEY4SW5jWURMLVFaMlphU3NYMk84eGxiSS1wT29Nd1QxWVBfakpDVURRcW1MUm85N0h1X05iblBzb093bEtlWWVyWkQwckl0N3RreXVZc2ZuTEV3VWliX1ZEY1VuN3ZJQThGNlpCMW8xR3c?oc=5",
     "tipo": "checagem"
    }
   ],
