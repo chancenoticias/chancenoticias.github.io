@@ -24228,6 +24228,12 @@
     "titulo": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "O 'perverso governo' de Netanyahu enfim acabou",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/thomas-l-friedman/2026/12/o-perverso-governo-de-netanyahu-enfim-acabou.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -29415,6 +29421,127 @@
     "titulo": "Senate Passes Funding Bill to Avert Shutdown Ahead of Deadline",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaS11Mi15M21HU3puQm9QSS1KVVctR21TR2hzVnBrSnhLZEJnR1pOa29jMUwzSTA1Y013c3JTcVcyTVBkOUlzbkY2TTNpX0FuQTVuRGxGS0RSYWVOQzFScXNBUVc2MkRtUGt0SEVWZGwtV1JFZmJrYnF3RGdNcnFOemMxMng5RzMyUGd4cDB0dEw4V3U5ZHF1Wkt3YWtCWF9hWmt2WEUyTGFKaFN3enc?oc=5",
     "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "senado-dos-eua-aprova-orcamento-temporar-f267dc",
+  "slug": "senado-dos-eua-aprova-orcamento-temporario-por-82-a-14-e-evita-paralis-f267dc",
+  "publicado_em": "2026-12-12T10:20:21Z",
+  "atualizado_em": "2026-12-12T10:20:21Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "BBC World e Al Jazeera",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Senado dos EUA aprova orçamento temporário por 82 a 14 e evita paralisação",
+   "linha_fina": "Medida estende o financiamento das agências federais até 19 de março e segue para sanção de Donald Trump.",
+   "corpo": [
+    "O Senado dos Estados Unidos aprovou por 82 votos a 14 uma medida orçamentária emergencial que mantém as agências federais em funcionamento, afastando o risco de paralisação da máquina pública horas antes do prazo limite da meia-noite. O texto já havia sido aprovado pela Câmara dos Deputados e agora segue para sanção do presidente Donald Trump.",
+    "A proposta prorroga os recursos nos patamares vigentes para a maioria dos órgãos federais até 19 de março de 2027. O pacote incorpora verbas adicionais para a construção naval da Marinha e programas militares voltados à inteligência artificial e defesa cibernética, além de transferir ao presidente o controle sobre o Escritório de Direitos Autorais dos EUA. Programas para veteranos, obras militares e o Poder Legislativo tiveram financiamento assegurado até o fim do ano fiscal, em 30 de setembro.",
+    "A votação final foi atrasada por uma tentativa do senador republicano Rick Scott de atrelar ao texto a adoção permanente do horário de verão, demanda que não prosperou. Antes de recorrer ao projeto da Câmara, o líder da maioria no Senado, John Thune, havia tentado aprovar um pacote mais amplo com diretrizes agrícolas, reforço à Administração Federal de Aviação e prorrogação do programa de vigilância Fisa, plano rejeitado em votação de procedimento na quinta-feira."
+   ],
+   "por_que_importa": "A extensão afasta o impacto econômico e operacional imediato da suspensão de serviços públicos federais, mas adia o impasse orçamentário para o primeiro trimestre de 2027, quando o governo republicano terá de negociar despesas com um Congresso de maioria democrata.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Assinatura e promulgação formal do texto orçamentário pelo presidente Donald Trump.",
+    "Data da votação em plenário no Senado do projeto de lei agrícola bipartidário aprovado pela Câmara."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "03/01/2027: Posse dos parlamentares eleitos para o Congresso dos EUA, marcando o início da maioria do Partido Democrata na Câmara dos Deputados e no Senado."
+    },
+    {
+     "quando": null,
+     "texto": "19/03/2027: Data de expiração dos recursos temporários aprovados para a operação da maior parte das agências do governo federal americano."
+    }
+   ],
+   "entenda": [
+    "Paralisação do governo (shutdown): interrupção legal das atividades de agências federais e órgãos não essenciais dos EUA que ocorre automaticamente quando o Congresso não aprova as leis de dotação orçamentária antes do vencimento do prazo fiscal."
+   ],
+   "contexto": [
+    "O governo dos Estados Unidos já enfrentou três paralisações desde o início de 2025, impulsionadas por divergências partidárias sobre imigração, cortes orçamentários unilaterais do Executivo e custos com saúde.",
+    "Os republicanos buscam aprovar pautas prioritárias antes de entrarem em recesso no fim do ano, incluindo a confirmação de cerca de 12 juízes e a votação de um projeto de lei agrícola plurianual antes da posse da nova maioria legislativa."
+   ]
+  },
+  "en": {
+   "titulo": "US Senate passes stopgap funding bill 82-14 to avert government shutdown",
+   "linha_fina": "The legislation extends federal agency funding through March 19 and heads to Donald Trump for signature.",
+   "corpo": [
+    "The United States Senate voted 82-14 to pass emergency stopgap spending legislation, keeping federal agencies open and averting a government shutdown hours ahead of a midnight deadline. The bill had already cleared the House of Representatives and now heads to President Donald Trump for his signature.",
+    "The measure extends funding at current levels for most federal agencies through March 19, 2027. It includes additional funding for Navy shipbuilding as well as military cyber and artificial intelligence programs, while granting the president authority over the US Copyright Office. Veterans' affairs programs, military construction projects, and the legislative branch are funded through the end of the fiscal year on September 30.",
+    "The final vote was delayed for hours by Republican Senator Rick Scott, who unsuccessfully tried to attach an amendment making daylight saving time permanent. Senate Majority Leader John Thune had initially sought to pass a broader package covering agricultural policy, additional Federal Aviation Administration funding, and an extension of the FISA surveillance program, but pivoted to the narrower House bill after that proposal failed a procedural vote on Thursday."
+   ],
+   "por_que_importa": "The stopgap averts the immediate economic disruption of a federal shutdown but defers key fiscal decisions until early 2027, when the administration must negotiate long-term appropriations with a Democratic-controlled Congress.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Formal signing of the stopgap funding bill into law by President Donald Trump.",
+    "Scheduling and floor vote in the Senate on the five-year bipartisan farm bill approved by the House."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "01/03/2027: Swearing-in of the new US Congress, inaugurating Democratic majorities in both the House of Representatives and the Senate."
+    },
+    {
+     "quando": null,
+     "texto": "03/19/2027: Expiration date of the temporary funding measure for most US federal agencies."
+    }
+   ],
+   "entenda": [
+    "Government shutdown: the automatic suspension of non-essential federal agency operations in the United States that occurs when Congress fails to enact spending legislation prior to funding deadlines."
+   ],
+   "contexto": [
+    "The federal government has experienced three shutdowns since early 2025 amid partisan disputes over immigration policy, unilateral executive spending cuts, and healthcare expenditures.",
+    "Republicans are pressing to confirm roughly a dozen judicial nominees and take up a five-year farm bill before the end-of-year recess and the transfer of congressional majorities on January 3."
+   ]
+  },
+  "chapeu": {
+   "pt": "Orçamento dos EUA",
+   "en": "US Budget"
+  },
+  "empresa": null,
+  "tags": [
+   "senado-americano",
+   "shutdown",
+   "congresso-dos-eua",
+   "donald-trump",
+   "orcamento",
+   "estados-unidos"
+  ],
+  "entidades": [
+   "Senado dos EUA",
+   "Câmara dos Deputados dos EUA",
+   "Donald Trump",
+   "John Thune",
+   "Rick Scott",
+   "Chuck Schumer",
+   "Escritório de Direitos Autorais dos EUA",
+   "FAA"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "BBC World",
+    "titulo": "Senate passes funding bill to avert US government shutdown",
+    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "US Senate passes bill to avert government shutdown, sending it to Trump",
+    "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
