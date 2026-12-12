@@ -29982,5 +29982,390 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "ciro-nogueira-antecipa-saida-do-senado-p-296e7e",
+  "slug": "ciro-nogueira-antecipa-saida-do-senado-para-assumir-secretaria-em-tere-296e7e",
+  "publicado_em": "2026-12-12T13:18:20Z",
+  "atualizado_em": "2026-12-12T13:18:20Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ciro Nogueira antecipa saída do Senado para assumir secretaria em Teresina",
+   "linha_fina": "Movimentação ocorre antes do término do mandato legislativo, previsto para o final de janeiro.",
+   "corpo": [
+    "O senador Ciro Nogueira antecipou sua saída do Senado Federal para assumir um cargo de secretário na Prefeitura de Teresina. A mudança ocorre antes da conclusão de seu atual mandato, cujo término estava inicialmente agendado para o dia 31 de janeiro.",
+    "A nomeação para a administração municipal acontece após a recente disputa eleitoral, marcando uma alteração na trajetória política do parlamentar para o âmbito local."
+   ],
+   "por_que_importa": "A saída antecipada do Senado altera a composição da Casa legislativa e reposiciona lideranças políticas regionais e nacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Mudanças de mandatos para cargos executivos municipais costumam ocorrer no período final de legislaturas, realinhando alianças locais."
+   ]
+  },
+  "en": {
+   "titulo": "Ciro Nogueira leaves Senate early to take office in Teresina",
+   "linha_fina": "The move takes place prior to the official end of the congressional term scheduled for late January.",
+   "corpo": [
+    "Senator Ciro Nogueira has brought forward his departure from the Federal Senate to assume a municipal secretary position in the city of Teresina. The transition occurs ahead of the conclusion of his current term, which was originally set to end on January 31.",
+    "The appointment to the local government follows the recent electoral cycle, signaling a shift in the politician's focus toward municipal administration."
+   ],
+   "por_que_importa": "The early departure alters the composition of the Senate and repositions regional and national political alliances.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Shifts from legislative seats to local executive positions often occur toward the end of political terms, realigning local alliances."
+   ]
+  },
+  "chapeu": {
+   "pt": "Política",
+   "en": "Politics"
+  },
+  "empresa": null,
+  "tags": [
+   "politica",
+   "senado",
+   "teresina",
+   "ciro-nogueira",
+   "eleicoes"
+  ],
+  "entidades": [
+   "Ciro Nogueira",
+   "Senado Federal",
+   "Prefeitura de Teresina"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Ciro Nogueira antecipa saída do Senado para assumir Secretaria em Teresina",
+    "url": "https://www.infomoney.com.br/politica/ciro-nogueira-antecipa-saida-do-senado-para-assumir-secretaria-em-teresina/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Ciro Nogueira antecipa saída do Senado para assumir secretaria na Prefeitura de Teresina",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFFRHAtcTRtR21aTlFWU2VXdjFrX3pkcEowZVZWNlZDLXNoMkpLb2w0dW5XTVE3UWkxTkNwOC1IV0l4R2JSUUNSQzMwMDlXcTc5TUVMeVVUQ00wODlIb2JSODJzdDEtNmpZZlBJX0hRYmotb3lVYnJkdjhsejBTWGlwdkx5UEhPdkM0cGhpLWdlRDhwaThvbHZsbjdFRlpIaXA4QWNZNUstTVpz0gGyAUFVX3lxTE9WMi1PTW4zU0U5REI3UEU3Rmt1bXVqUnk0VzJxTEEtcFJHYU5lSDRWS2ZzMFZvb25Xemp6dk44ZTFtVzhtd2lSWW10SkQ4aDd2ZlpyUVltRnBmaFdBMThoMlM2T2NfZUNCZlgtYTZiVWtaYmY0M0liLXR3SmtaM1hTMjJXSC0zMjBPVms2bW1qVFo5Ti15cU9RZ3hDMzBWZjByYXF0Y0gzcEgydEkxZF9Fcnc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "Após derrota eleitoral, Ciro Nogueira é nomeado em secretaria da prefeitura de Teresina e antecipa saída do Senado",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMXBhTzVWUFhRUE9PZHFWRkEwa2RGcS1CMVYtZUtsUG5KYW9rbV9ZdExadV83NzlfLUtnNVNBMV9mZEpnMXJXdk5jamFWWkdmemFhb3pxbEptVFEwN2ZuNlVZakRfbWJsNURiMkdZQ2o0bkhQOG9GbnhWVnhGT0FsVHhsOTRTQ1VvMkp5d0c5N2o5WDJoQmdDcTVwampkTUVPVXdVTGJZSDAtU3JNOVhreGFFcjBlQUNLTmZyZHc2ekpwS0h4b1NEV19vbmNkR3NNNVl2Q1VrR1JqQTZMUnRROUpSOXhNYUpSeWlDMm11cmt4T3A5MHEtMGxwM1dSTFZVSFHSAZACQVVfeXFMTTRzU2hXdHZSSEtQTmVKY2tDVHlnZk44ODd4bVpCNENRR2wwam0xeVJYbTFLYnZlWVZQd2M4UHhSQm81amZBUzZWd0ZQWnRybGVRUTdGMDBmT1dQaUVfQ2dPQTRiNU5GcDRlR25ZZG5nZllUbXVrbGZ0SW5ndkF2T3VyUk1ZWG5KMDlwRUt0Qzd1aUt1QVpaeHowcE1POUVTNjhjNXFDME1pTlktSG5OdzFveWQ1RWtDelRVX0lxZDJqVW9ZZ0R3R3RUYmxUc0xZMHZUSWtSanRqNjVaNFhGLUZvTFVsODhQZ3lvZjNPYlJnTExTRWNCcXZKaHZva2phREd2UEEtQlgzNFhzd0xiN00?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "mprj-investiga-auditores-fiscais-por-sup-d15023",
+  "slug": "mprj-investiga-auditores-fiscais-por-suposto-favorecimento-ao-grupo-re-d15023",
+  "publicado_em": "2026-12-12T13:18:39Z",
+  "atualizado_em": "2026-12-12T13:18:39Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Ministério Público do Rio de Janeiro (MPRJ)",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "MPRJ investiga auditores fiscais por suposto favorecimento ao Grupo Refit",
+   "linha_fina": "Operação apura facilitação para que empresas ligadas ao grupo evitassem o recolhimento de ICMS no Rio de Janeiro.",
+   "corpo": [
+    "O Ministério Público do Rio de Janeiro deflagrou uma operação para investigar auditores fiscais da Secretaria estadual de Fazenda suspeitos de irregularidades e facilitação tributária. A investigação aponta indícios de que o esquema tenha beneficiado empresas ligadas ao Grupo Refit e ao empresário Ricardo Magro.",
+    "Segundo o Ministério Público, a apuração concentra-se em indícios de que a atuação de agentes fiscais resultou na retirada de óleo diesel e gás liquefeito importados do porto sem o devido recolhimento do ICMS ao estado."
+   ],
+   "por_que_importa": "Fraudes fiscais e investigações sobre sonegação afetam a arrecadação estadual e a livre concorrência no setor de combustíveis, influenciando margens e operações de empresas concorrentes no mercado.",
+   "o_que_nao_se_confirmou": [
+    "A extensão exata dos valores sonegados e a comprovação judicial da participação de cada investigado."
+   ],
+   "sabemos": [
+    "O Ministério Público do Rio de Janeiro deflagrou operação contra auditores fiscais suspeitos de irregularidades.",
+    "A investigação aponta indícios de facilitação para que empresas ligadas ao Grupo Refit evitassem o recolhimento de impostos."
+   ],
+   "em_aberto": [
+    "Valores totais envolvidos na suposta sonegação fiscal.",
+    "Desdobramentos judiciais e eventuais denúncias formais contra os investigados."
+   ],
+   "anote": [],
+   "entenda": [
+    "ICMS: Imposto sobre Circulação de Mercadorias e Serviços, tributo estadual cobrado sobre a movimentação de produtos como combustíveis.",
+    "Desembaraço aduaneiro: Procedimento fiscal que autoriza a entrada ou saída de mercadorias importadas após a comprovação do cumprimento das obrigações legais."
+   ],
+   "contexto": [
+    "Operações voltadas a coibir irregularidades no desembaraço aduaneiro buscam assegurar o cumprimento de obrigações tributárias e o repasse de ICMS aos cofres estaduais."
+   ]
+  },
+  "en": {
+   "titulo": "RJ Prosecutors Investigate Tax Auditors Over Alleged Refit Group Favoritism",
+   "linha_fina": "Operation probes facilitation allowing companies linked to the group to avoid ICMS payments in Rio de Janeiro.",
+   "corpo": [
+    "The Rio de Janeiro Public Prosecutor's Office launched an operation to investigate state tax auditors suspected of irregularities and tax facilitation. The investigation points to indications that the scheme benefited companies linked to the Refit Group and businessman Ricardo Magro.",
+    "According to prosecutors, the inquiry focuses on evidence that the actions of fiscal agents allowed imported diesel and liquefied petroleum gas to be removed from ports without paying due ICMS state taxes."
+   ],
+   "por_que_importa": "Tax evasion investigations impact state revenues and competitive dynamics within the fuel sector, potentially altering operating conditions for market participants.",
+   "o_que_nao_se_confirmou": [
+    "The exact extent of evaded amounts and the judicial proof of each suspect's involvement."
+   ],
+   "sabemos": [
+    "The Rio de Janeiro Public Prosecutor's Office targeted tax auditors suspected of irregularities.",
+    "The investigation points to evidence of facilitation helping Grupo Refit-linked companies avoid tax payments."
+   ],
+   "em_aberto": [
+    "Total financial values involved in the alleged tax evasion.",
+    "Judicial outcomes and potential formal charges against the suspects."
+   ],
+   "anote": [],
+   "entenda": [
+    "ICMS: A state-level value-added tax levied on the circulation of goods and services, including fuels.",
+    "Customs clearance: The official procedure authorizing the entry or exit of imported goods after verifying compliance with legal obligations."
+   ],
+   "contexto": [
+    "Operations targeting customs and tax compliance aim to enforce fiscal obligations and ensure proper revenue collection for state governments."
+   ]
+  },
+  "chapeu": {
+   "pt": "Investigação",
+   "en": "Investigation"
+  },
+  "empresa": null,
+  "tags": [
+   "tributos",
+   "icms",
+   "rio-de-janeiro",
+   "ministerio-publico",
+   "combustiveis"
+  ],
+  "entidades": [
+   "Ministério Público do Rio de Janeiro",
+   "Grupo Refit",
+   "Ricardo Magro",
+   "Secretaria de Fazenda do Rio de Janeiro"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Fiscal do Rio que levava 600 dias para agir precisou de 48h para favorecer Refit",
+    "url": "https://www.infomoney.com.br/brasil/fiscal-do-rio-que-levava-600-dias-para-agir-precisou-de-48h-para-favorecer-refit/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "ICL Notícias",
+    "titulo": "Operação mira auditores fiscais do RJ suspeitos de favorecer Refit e empresas de Ricardo Magro",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9heG5XQXc0emxDbURENmVQS0dRTUR2WTFKM21pelJJcjlTOWFiUGZscDdCdlJzZll3Vmd5c0k0ZlI1N0ZsNEQtNGdEZmlNVGZlaERTT3dHTUZTZVZ3U1I4ajRIUzRTaHFINC1XYUlsZWg4V00?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "pgr-pede-ao-stf-adiamento-da-entrada-em--d2e523",
+  "slug": "pgr-pede-ao-stf-adiamento-da-entrada-em-vigor-da-escala-5x2-d2e523",
+  "publicado_em": "2026-12-12T13:18:55Z",
+  "atualizado_em": "2026-12-12T13:18:55Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "PGR pede ao STF adiamento da entrada em vigor da escala 5x2",
+   "linha_fina": "Procuradoria-Geral da República aponta prazo de dois meses como insuficiente para adaptação das empresas.",
+   "corpo": [
+    "O procurador-geral da República, Paulo Gonet, enviou um parecer ao Supremo Tribunal Federal (STF) defendendo o adiamento do início da vigência da escala 5x2.",
+    "Aprovada pelo Congresso, a medida tinha previsão de entrar em vigor a partir da próxima quarta-feira."
+   ],
+   "por_que_importa": "O adiamento altera o cronograma de adequação das empresas a novas normas trabalhistas, impactando diretamente o planejamento operacional e de pessoal do setor privado caso seja acatado pela Justiça.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Definição do Supremo Tribunal Federal sobre o pedido de adiamento da medida."
+   ],
+   "anote": [],
+   "entenda": [
+    "A escala 5x2 refere-se à jornada de trabalho semanal com cinco dias de atividade e dois dias de descanso."
+   ],
+   "contexto": [
+    "A decisão final sobre a suspensão cabe ao Supremo Tribunal Federal após a manifestação da Procuradoria-Geral da República."
+   ]
+  },
+  "en": {
+   "titulo": "PGR asks STF to postpone 5x2 work schedule implementation",
+   "linha_fina": "Prosecutor General considers the two-month timeframe insufficient for companies to adapt.",
+   "corpo": [
+    "Prosecutor General Paulo Gonet submitted an opinion to the Supreme Federal Court (STF) defending the postponement of the 5x2 work schedule.",
+    "Approved by Congress, the measure was scheduled to take effect starting next Wednesday."
+   ],
+   "por_que_importa": "The postponement alters the implementation schedule for new labor rules, directly impacting operational and personnel planning for the private sector if approved by the court.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Final ruling by the Supreme Federal Court on the postponement request."
+   ],
+   "anote": [],
+   "entenda": [
+    "The 5x2 schedule refers to the weekly work routine consisting of five working days and two rest days."
+   ],
+   "contexto": [
+    "The final decision regarding the suspension rests with the Supreme Federal Court following the Prosecutor General's assessment."
+   ]
+  },
+  "chapeu": {
+   "pt": "Trabalho",
+   "en": "Labor"
+  },
+  "empresa": null,
+  "tags": [
+   "trabalho",
+   "stf",
+   "pgr",
+   "escala5x2",
+   "legislacao"
+  ],
+  "entidades": [
+   "Paulo Gonet",
+   "Procuradoria-Geral da República",
+   "Supremo Tribunal Federal",
+   "Congresso"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Escala 5×2 pode ficar para depois: Gonet vê prazo curto demais para empresas",
+    "url": "https://www.moneytimes.com.br/pgr-defende-adiamento-do-inicio-da-escala-5x2-jcav/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "Gonet vê prazo insuficiente e pede que STF adie início da escala 5x2",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbkdOc0ZscmFscFQ2aWMzUXdrYkNrNEJUenpaQXkyYnNQV2REMFB5ekZQaEtTVU5fSmpLdm1IVWFaSFBnMnM2YU40Z0REQW0zblFxMDlOa3FycE1wMmpUSVVSalFHZ3VPWHRIY3FTSFFWZEtmYUx6T043MXZlUFhaR1VVakxmOEFYZ3l3eUZNM1U4NFc3N3FfTjh6Z1N2UjJsZmFMdmdwV0ROZkU?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "russia-e-ucrania-acordam-tregua-de-fim-d-231c4e",
+  "slug": "russia-e-ucrania-acordam-tregua-de-fim-de-ano-e-troca-de-prisioneiros-231c4e",
+  "publicado_em": "2026-12-12T13:19:24Z",
+  "atualizado_em": "2026-12-12T13:19:24Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "commodities",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Declarações oficiais e veículos internacionais de notícias",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Rússia e Ucrânia acordam trégua de fim de ano e troca de prisioneiros",
+   "linha_fina": "Anúncio ocorre após conversas mediadas por Donald Trump com Vladimir Putin e Volodymyr Zelenskyy.",
+   "corpo": [
+    "Moscou e Kiev concordaram com duas tréguas curtas de feriado e com uma troca envolvendo 3.404 prisioneiros. O acordo foi alcançado após ligações telefônicas conduzidas pelo presidente eleito dos Estados Unidos, Donald Trump, com os líderes russo, Vladimir Putin, e ucraniano, Volodymyr Zelenskyy.",
+    "A movimentação diplomática foi confirmada por veículos internacionais de imprensa e marca um desdobramento nas negociações para a pausa temporária nos confrontos durante o período festivo."
+   ],
+   "por_que_importa": "Negociações de cessar-fogo em conflitos geopolíticos de grande escala afetam diretamente o sentimento de risco nos mercados globais, com reflexos potenciais sobre preços de commodities agrícolas e energéticas, além da cotação de moedas e ativos de proteção.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "Donald Trump afirmou que Putin concordou com um cessar-fogo de feriado e troca de prisioneiros com a Ucrânia.",
+    "Veículos de imprensa globais confirmam a declaração de Trump e a movimentação diplomática entre os envolvidos."
+   ],
+   "em_aberto": [
+    "A durabilidade do cessar-fogo no campo de batalha ainda depende de desdobramentos práticos."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A efetividade de acordos de trégua em zonas de conflito depende de desdobramentos práticos no campo de batalha."
+   ]
+  },
+  "en": {
+   "titulo": "Russia and Ukraine agree to holiday ceasefire and prisoner swap",
+   "linha_fina": "Announcement follows phone calls between Donald Trump, Vladimir Putin, and Volodymyr Zelenskyy.",
+   "corpo": [
+    "Moscow and Kyiv agreed to two short holiday truces and a prisoner swap involving 3,404 individuals. The arrangement followed phone calls conducted by US President-elect Donald Trump with Russian leader Vladimir Putin and Ukrainian leader Volodymyr Zelenskyy.",
+    "The diplomatic movement was confirmed by global media outlets, marking a development in negotiations for a temporary pause in hostilities during the holiday season."
+   ],
+   "por_que_importa": "Ceasefire negotiations in major geopolitical conflicts directly affect global market risk sentiment, with potential repercussions for energy and agricultural commodity prices, currencies, and safe-haven assets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [
+    "Donald Trump stated that Putin agreed to a holiday ceasefire and prisoner swap with Ukraine.",
+    "Global news outlets confirmed Trump's statement and the diplomatic engagement among the parties."
+   ],
+   "em_aberto": [
+    "The durability of the ceasefire on the battlefield still depends on practical developments."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The effectiveness of ceasefire agreements in conflict zones depends on practical developments on the battlefield."
+   ]
+  },
+  "chapeu": {
+   "pt": "Guerra na Ucrânia",
+   "en": "Ukraine War"
+  },
+  "empresa": null,
+  "tags": [
+   "ucrania",
+   "russia",
+   "trump",
+   "geopolitica",
+   "commodities"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Vladimir Putin",
+   "Volodymyr Zelenskyy",
+   "Moscou",
+   "Kiev",
+   "Rússia",
+   "Ucrânia",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+    "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CBS News",
+    "titulo": "Trump says Putin agreed to holiday ceasefire and prisoner swap with Ukraine",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclRUdDNHYmJ5YjlVUDhOVTNCdHJmR3ZFQVFBYlphX1FSeW14Wk5CSjAzRm1IdjdYbHdkT2diTUxtbHBmcjA5YktCUlZEQV9IcGFPLU1Tem5qRjM4cGFsRFQyNUdIb0xlMFUtUE9ZdFFTcWptaW1HNVVZU2c5VkF3dEV3dDRJMDA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
