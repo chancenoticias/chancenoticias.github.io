@@ -30188,7 +30188,7 @@
   "id": "pgr-pede-ao-stf-adiamento-da-entrada-em--d2e523",
   "slug": "pgr-pede-ao-stf-adiamento-da-entrada-em-vigor-da-escala-5x2-d2e523",
   "publicado_em": "2026-12-12T13:18:55Z",
-  "atualizado_em": "2026-12-12T13:18:55Z",
+  "atualizado_em": "2026-12-12T15:17:15Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -30274,7 +30274,11 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": {
+   "pt": "O pedido da Procuradoria-Geral da República ao Supremo Tribunal Federal para adiar a vigência de alterações na jornada de trabalho recoloca no centro do debate os prazos de adaptação para o setor produtivo. Especialistas apontam que mudanças regulatórias dessa magnitude exigem investimentos e planejamento por parte das empresas para evitar impactos operacionais no curto prazo. Enquanto parte dos debates foca na escala de dias trabalhados, analistas e representantes setoriais argumentam que o foco central deveria residir na melhoria da renda e do poder de compra, apontados como os verdadeiros desafios estruturais da economia e do mercado de trabalho brasileiro.",
+   "en": "The Prosecutor General's Office request to the Supreme Federal Court to postpone the entry into force of changes to the work schedule brings the adaptation deadlines for the productive sector back to the center of the debate. Experts point out that regulatory changes of this magnitude require investments and planning by companies to avoid operational impacts in the short term. While part of the debate focuses on the work schedule, analysts and sector representatives argue that the central focus should be on improving income and purchasing power, identified as the true structural challenges of the Brazilian economy and labor market.",
+   "em": "2026-12-12T15:17:15Z"
+  }
  },
  {
   "id": "russia-e-ucrania-acordam-tregua-de-fim-d-231c4e",
@@ -30677,6 +30681,311 @@
     "titulo": "Toyota lança Hilux renovada no Brasil e prepara versão elétrica inédita",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWW9ja3B6cVVWUklVSWxfZjY5bnYwNjVmV1c2MkJWSWliSFR5Q1ZMb2J6aFhFOEluOGZob0VxU0JfYzhZdDN0b1gzWXlVdk95TWZDS2ZaN1V0eWhZa2tRX3NUbGFvdzRGeW04c1JCZF9GYnowX0pXZDdjd3A3NnNlS0lSTUVzd3JyeHVoU0RrbmVqR3J4a2RzdmQyRk9GVkRNWEQwbWlqVGlNQUg2ZFFsRlV2dTMzWlBiTXVVUEM1Mlc?oc=5",
     "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-anuncia-envio-de-projeto-ao-congres-39cc5b",
+  "slug": "lula-anuncia-envio-de-projeto-ao-congresso-para-limitar-supersalarios-39cc5b",
+  "publicado_em": "2026-12-12T15:18:59Z",
+  "atualizado_em": "2026-12-12T15:18:59Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula anuncia envio de projeto ao Congresso para limitar supersalários",
+   "linha_fina": "Presidente afirmou em transmissão ao vivo que a proposta será encaminhada na próxima segunda-feira.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva afirmou neste sábado (12) que o governo enviará ao Congresso Nacional, na próxima segunda-feira (14), um projeto de lei com o objetivo de eliminar mecanismos que permitem pagamentos acima do teto constitucional a servidores públicos, conhecidos como supersalários e penduricalhos.",
+    "A declaração foi feita durante uma transmissão ao vivo no Palácio da Alvorada, ao lado do deputado federal André Janones (Rede-MG). Na ocasião, o chefe do Executivo também defendeu a realização de reformas política e no poder Judiciário, sem detalhar o teor destas propostas.",
+    "O tema da contenção de gastos e dos vencimentos no serviço público tem sido alvo de debates recentes entre o Planalto e o Legislativo, com discussões paralelas sobre o alcance de medidas de ajuste fiscal nas diferentes esferas de poder."
+   ],
+   "por_que_importa": "A regulamentação de vencimentos no serviço público afeta diretamente as contas públicas e o equilíbrio fiscal, podendo influenciar o ritmo de tramitação de pautas econômicas no Congresso.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O teor completo do projeto de lei e o texto exato das regras propostas para conter os pagamentos acima do teto.",
+    "A receptividade da proposta entre os parlamentares na Câmara e no Senado."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "14/12: Envio previsto do projeto de lei sobre supersalários ao Congresso Nacional (Brasília)."
+    }
+   ],
+   "entenda": [
+    "Teto constitucional é o limite máximo que um agente público pode receber como remuneração mensal, baseado nos vencimentos de ministros do Supremo Tribunal Federal."
+   ],
+   "contexto": [
+    "O debate sobre os supersalários ocorre em meio a discussões no Congresso sobre a inclusão de medidas voltadas ao Judiciário em pacotes de ajuste fiscal."
+   ]
+  },
+  "en": {
+   "titulo": "Lula announces bill to Congress to curb public sector high salaries",
+   "linha_fina": "President stated during a live broadcast that the proposal will be forwarded next Monday.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva stated this Saturday (12) that the government will send a bill to the National Congress next Monday (14) aiming to eliminate mechanisms that allow public servants to receive payments above the constitutional ceiling, known as high salaries and bonuses.",
+    "The statement was made during a live broadcast at the Alvorada Palace alongside federal deputy André Janones. On the occasion, the chief executive also defended political and judiciary reforms, without detailing the content of these proposals.",
+    "The issue of spending containment and public sector compensation has been the subject of recent debates between the executive branch and Congress, running parallel to discussions on expanding fiscal adjustment measures across different branches of government."
+   ],
+   "por_que_importa": "The regulation of public sector compensation directly impacts public accounts and fiscal balance, potentially influencing the legislative pace of economic agendas in Congress.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The full content of the bill and the exact wording of the proposed rules to curb payments above the ceiling.",
+    "The receptivity of the proposal among lawmakers in the Chamber of Deputies and the Senate."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "12/14: Expected submission of the bill regarding high salaries to the National Congress (Brasilia)."
+    }
+   ],
+   "entenda": [
+    "Constitutional ceiling is the maximum limit a public official can receive as monthly compensation, based on the earnings of Supreme Court justices."
+   ],
+   "contexto": [
+    "The debate on high salaries comes amid discussions in Congress regarding the inclusion of measures targeting the judiciary in fiscal adjustment packages."
+   ]
+  },
+  "chapeu": {
+   "pt": "Serviço Público",
+   "en": "Public Sector"
+  },
+  "empresa": null,
+  "tags": [
+   "supersalarios",
+   "congresso",
+   "governo",
+   "stf",
+   "orcamento"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "André Janones",
+   "Congresso Nacional",
+   "Palácio da Alvorada"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "Lula diz que enviará projeto sobre supersalários ao Congresso na segunda-feira",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa1JLdGZhYlFOZHJNM3R1d2F1VnZnYmpETmRzX0pSR3E5M3Q2aWR6R3lON3NTWUNvWnllb1FWZVl1NmQ0aHhubURJc1hGYVRlQ3VBVlNyUmJVOVVabGdQQnJoM2RIS2JtV2NyR3c5WHlidEwwOVZRbTg0RFRrandTbloyS3FQRXpZM0p3V2ZuUkZHdjNKQWJOUGdVVjQwdXJ3SjlPX0hpcDdrajdXOHlMVnJlM1gzN2ZXNkd5M3M2WXVvR2vSAdIBQVVfeXFMT2Ryb0d0ajgtR19MM08xTkFOaUU3cEEzM1NtTE9uZFlQSHljb09PRDBPRllQVTZvbE80QXlxTUplTTEzTUEyXzkwaFJkcjl1bnAtaXBUMENoQ0lFU2NvN2JDY0hGanJTV2lmZ28wRFZxMUpTVWJ6UnZpd0lrSUFKOGtEcmhLZU9fWVdjcEg5bmhEWDZfVHJpeFNSdEdNR3A5S1phQTcyOUtmYkJ2SmlsaDhJRGNEUWFLNWhWdlpyVjlvR0MtekxLanBhU1FyTmRGSVJ3?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "R7",
+    "titulo": "Lula volta a defender reforma do Judiciário e promete projeto para fim dos supersalários na segunda",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV3FnMnNoWHI1cjBTWjM5VEZMQlZoYWpjeHQ0YXdpbzF2SUdpVHlCWjE3NWJvellSZ1NhcmY3NnZabzQtelN1TmJSN3RUejh5ckVoYTYwdjRSbnVkYVFIaHFseFhKTmxYZWc4Sk9lSGYweVV0U1dIclRfdXBCOC0yY292dVI3VFMzQllwbmtaTVpSanBDaEVqTEl1dHJLak5VLU1tS1VVNXQxLXpZc09kNTdRUDNQZTY5TFZHSmUzSmJmWkx2WmlrTEZZa0ExTkd2NVhndmdFMmJ5V2s?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-planeja-sobretaxa-de-25-a-import-8410c9",
+  "slug": "governo-planeja-sobretaxa-de-25-a-importadores-de-veiculos-e-gera-aler-8410c9",
+  "publicado_em": "2026-12-12T15:19:17Z",
+  "atualizado_em": "2026-12-12T15:19:17Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e gera alerta no setor",
+   "linha_fina": "Medida em estudo pela administração federal eleva o custo para a importação de automóveis e preocupa as montadoras instaladas no país.",
+   "corpo": [
+    "O governo federal estuda a aplicação de uma sobretaxa de 25% direcionada aos importadores de veículos, conforme apontam informações econômicas recentes.",
+    "A proposta em elaboração no âmbito governamental gerou forte preocupação entre as montadoras que operam no setor automotivo brasileiro, diante do impacto na competitividade dos produtos importados."
+   ],
+   "por_que_importa": "Alterações nas regras de tributação e sobretaxas para importação afetam diretamente os preços finais dos veículos, a concorrência no mercado interno e as estratégias comerciais das montadoras instaladas no país.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre o cronograma de implementação da medida.",
+    "Reações oficiais detalhadas das entidades representativas das montadoras."
+   ],
+   "sabemos": [
+    "Há planejamento governamental de sobretaxa de 25% direcionada a importadores de veículos.",
+    "A proposta causa preocupação nas montadoras do setor automotivo."
+   ],
+   "em_aberto": [
+    "Cronograma oficial de publicação e vigência da sobretaxa.",
+    "Posicionamento formal das entidades do setor automotivo."
+   ],
+   "anote": [],
+   "entenda": [
+    "Sobretaxa é um tributo adicional cobrado sobre um produto, geralmente aplicado para equilibrar a competitividade com a indústria nacional."
+   ],
+   "contexto": [
+    "Medidas tarifárias e sobretaxas no setor automotivo costumam ser utilizadas como instrumentos de política industrial para proteger a produção local e incentivar investimentos de montadoras no mercado interno."
+   ]
+  },
+  "en": {
+   "titulo": "Government plans 25% surcharge on vehicle importers, raising industry concerns",
+   "linha_fina": "Proposed federal measure increases vehicle import costs and creates apprehension among automakers operating in the country.",
+   "corpo": [
+    "The federal government is planning a 25% surcharge targeted at vehicle importers, according to recent economic reports.",
+    "The proposal under discussion within the administration has raised strong concerns among automakers operating in the Brazilian automotive sector regarding import competitiveness."
+   ],
+   "por_que_importa": "Changes in taxation rules and surcharges for imports directly impact final vehicle prices, domestic market competition, and automakers' commercial strategies.",
+   "o_que_nao_se_confirmou": [
+    "Specific details on the implementation schedule for the measure.",
+    "Detailed official reactions from automaker representative organizations."
+   ],
+   "sabemos": [
+    "There is a government plan for a 25% surcharge directed at vehicle importers.",
+    "The proposal causes concern among automakers in the automotive sector."
+   ],
+   "em_aberto": [
+    "Official schedule for the publication and enforcement of the surcharge.",
+    "Formal stance of automotive sector entities."
+   ],
+   "anote": [],
+   "entenda": [
+    "A surcharge is an additional tax levied on a product, typically used to balance competitiveness with domestic industry."
+   ],
+   "contexto": [
+    "Tariff measures and surcharges in the automotive sector are often used as industrial policy tools to protect local manufacturing and encourage domestic investments."
+   ]
+  },
+  "chapeu": {
+   "pt": "Automotivo",
+   "en": "Automotive"
+  },
+  "empresa": null,
+  "tags": [
+   "veiculos",
+   "importacao",
+   "automoveis",
+   "governo",
+   "industria"
+  ],
+  "entidades": [
+   "Governo Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos e preocupa montadoras",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNalQ5U19EenJBUGozSzlhWDc1M3ZxTXdoN2wxRUo2TW50aWFYYXNaV1ByYXlYOGZ4T2x1QzE2UWhsWVk1dEVodlpUQ0ZKN2dmd2pqdXNnMGFRd0h6aFM1RjYyVGoyZDZUV0k3STN4X211RkEtS0ZpeVJhNjJ2UldSZEtEa04wNG9GeHhOVHh1SHh6RVhua2VHdTRBQTRsbUVvUDhsMmhoVWRqOEdER3BtYlFUZkJCRm1vam53eHdwVTlrNXdqOFB6WjBOU0RkVnBybWJ6WjUtQ3ZjR0x4NTF1Y0k3Xzk0MXFia0dmOVFjOTFyNnlLdUZreW5XRdIB-wFBVV95cUxNalQ5U19EenJBUGozSzlhWDc1M3ZxTXdoN2wxRUo2TW50aWFYYXNaV1ByYXlYOGZ4T2x1QzE2UWhsWVk1dEVodlpUQ0ZKN2dmd2pqdXNnMGFRd0h6aFM1RjYyVGoyZDZUV0k3STN4X211RkEtS0ZpeVJhNjJ2UldSZEtEa04wNG9GeHhOVHh1SHh6RVhua2VHdTRBQTRsbUVvUDhsMmhoVWRqOEdER3BtYlFUZkJCRm1vam53eHdwVTlrNXdqOFB6WjBOU0RkVnBybWJ6WjUtQ3ZjR0x4NTF1Y0k3Xzk0MXFia0dmOVFjOTFyNnlLdUZreW5XRQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "MidiaNews",
+    "titulo": "Governo planeja sobretaxa de 25% a importadores de veículos",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWdYcXpVcWpFSkd2eGVJRkJ6VGVRWXhkU1FOejZWX0ZCZ0FiNkNQR2M0RnBPY1kwbjJEUFE3TGM5Mi1nMnhoY3B4dG5DcGlPRkZkR0pPV05LblJaa1c4ZFhLQlUyTEFPZGJlSFRDUFVadDdRSEVEVmRRYjNic1Y3XzV2XzROcHpnTmo3V295TjJsSjA1VlhlTm5HNkFtWWc4aHd0LWVn?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "ContraFatos",
+    "titulo": "Sobretaxa de 25%: plano do governo para importadores de veículos preocupa montadoras",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0dSRmNvWDVpV1NVcmJmNFpKdXZES0p4NFhiMmUyaFB4QXh1RVR4M0FSdmU1MmZnREFTQnExLU5zUVp1My13NjUtNldJd1R3Wm1VZFFaOWMyYTZXUmViakhkZDNvekxUVW5iOXlISVRwRWpuazdrWGljMnhyM3ZfVEFzZ2pZczlfRUpCU3IxdUpwWG1ESElueUM5NzJQVlZ6WGZTYWZtQndMX2hBVWpFMHN3Rm4?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "g20-trump-recebera-xi-jinping-para-janta-dabf0e",
+  "slug": "g20-trump-recebera-xi-jinping-para-jantar-ao-termino-da-cupula-dabf0e",
+  "publicado_em": "2026-12-12T15:19:28Z",
+  "atualizado_em": "2026-12-12T15:19:28Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "G20: Trump receberá Xi Jinping para jantar ao término da cúpula",
+   "linha_fina": "Encontro entre os presidentes dos Estados Unidos e da China ocorrerá no final do evento sediado em resort na Flórida.",
+   "corpo": [
+    "O presidente dos Estados Unidos, Donald Trump, planeja receber o presidente da China, Xi Jinping, para um jantar no encerramento da cúpula do G20.",
+    "O encontro de cúpula está programado para ocorrer no resort de golfe Trump National Doral, localizado em Miami."
+   ],
+   "por_que_importa": "Reuniões de cúpula entre lideranças das duas maiores economias globais servem de termômetro para as relações bilaterais e acordos comerciais, influenciando os mercados internacionais e o apetite por risco.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos da pauta e acordos concretos que possam surgir do encontro entre Trump e Xi Jinping."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes sobre a agenda oficial e possíveis acordos bilaterais decorrentes do jantar."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A cúpula do G20 reúne líderes das principais economias do mundo para debater temas globais de cooperação econômica e financeira."
+   ]
+  },
+  "en": {
+   "titulo": "G20: Trump to host Xi Jinping for dinner at end of summit",
+   "linha_fina": "Meeting between the US and Chinese presidents will take place at the conclusion of the event hosted at a resort in Florida.",
+   "corpo": [
+    "US President Donald Trump plans to host Chinese President Xi Jinping for a dinner at the conclusion of the G20 summit.",
+    "The summit meeting is scheduled to take place at the Trump National Doral golf resort in Miami."
+   ],
+   "por_que_importa": "Summit meetings between the leaders of the world's two largest economies serve as a barometer for bilateral relations and trade agreements, influencing international markets and risk appetite.",
+   "o_que_nao_se_confirmou": [
+    "Specific details of the agenda and concrete agreements that may arise from the meeting between Trump and Xi Jinping."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Details regarding the official agenda and potential bilateral agreements resulting from the dinner."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The G20 summit brings together leaders from the world's major economies to discuss global issues on economic and financial cooperation."
+   ]
+  },
+  "chapeu": {
+   "pt": "G20",
+   "en": "G20"
+  },
+  "empresa": null,
+  "tags": [
+   "g20",
+   "eua",
+   "china",
+   "comercio"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Xi Jinping",
+   "G20"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Trump to host Xi for dinner at end of G20 summit",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
