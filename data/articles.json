@@ -29318,5 +29318,105 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "senado-dos-eua-aprova-financiamento-de-c-3f042a",
+  "slug": "senado-dos-eua-aprova-financiamento-de-curto-prazo-para-evitar-paralis-3f042a",
+  "publicado_em": "2026-12-12T09:18:05Z",
+  "atualizado_em": "2026-12-12T09:18:05Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "The Guardian / Wall Street Journal / Associated Press",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Senado dos EUA aprova financiamento de curto prazo para evitar paralisação",
+   "linha_fina": "Medida que estende o orçamento federal até 19 de março foi aprovada por 85 votos a 14 e seguiu para sanção.",
+   "corpo": [
+    "O Senado dos Estados Unidos aprovou nesta sexta-feira um projeto de financiamento de curto prazo para evitar a paralisação do governo federal. A medida passou em votação procedimental por 85 votos a 14 e foi encaminhada para a sanção do presidente Donald Trump.",
+    "O texto prorroga o orçamento para a maioria das agências governamentais até 19 de março, garantindo tempo adicional para negociações sobre um acordo de longo prazo. A votação ocorreu após o líder da maioria no Senado, John Thune, abandonar uma proposta mais ampla que previa outras prioridades legislativas.",
+    "A Câmara dos Representantes já havia aprovado a medida por 344 votos a 74 no início da semana. Com a ratificação do Senado e a expectativa de assinatura presidencial, o risco de interrupção nas atividades governamentais foi afastado."
+   ],
+   "por_que_importa": "Manter o funcionamento da máquina pública evita choques administrativos de curto prazo na economia americana, que poderiam afetar a confiança de investidores e a liberação de dados oficiais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Negociações para um orçamento de longo prazo que substitua a medida temporária a partir de março."
+   ],
+   "anote": [],
+   "entenda": [
+    "Shutdown é a paralisação temporária de órgãos do governo federal por falta de aprovação de orçamento."
+   ],
+   "contexto": [
+    "A paralisação do governo americano ocorre quando o Congresso não aprova o orçamento ou uma extensão temporária antes do prazo limite, forçando a suspensão de serviços federais não essenciais."
+   ]
+  },
+  "en": {
+   "titulo": "US Senate passes short-term funding bill to avoid government shutdown",
+   "linha_fina": "Measure extending federal funding until March 19 passed by an 85-14 vote and headed to the president's desk.",
+   "corpo": [
+    "The United States Senate passed a short-term funding bill on Friday to avert a federal government shutdown. The measure advanced through a procedural vote of 85-14 and was sent to President Donald Trump for signing.",
+    "The bill extends government operations until March 19, providing additional time for lawmakers to negotiate a long-term spending agreement. The vote followed Senate Majority Leader John Thune's decision to drop a broader legislative package that included other policy priorities.",
+    "The House of Representatives had previously approved the measure earlier in the week in a 344-74 vote. With Senate approval and expected presidential signing, the risk of a funding lapse has been averted."
+   ],
+   "por_que_importa": "Preventing a government shutdown avoids short-term administrative disruptions in the U.S. economy, shielding investor confidence and the release of official data from halts.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Long-term budget negotiations to replace the temporary measure after March."
+   ],
+   "anote": [],
+   "entenda": [
+    "A government shutdown is the temporary suspension of non-essential federal agency operations due to a lack of approved funding."
+   ],
+   "contexto": [
+    "A government shutdown occurs when Congress fails to pass appropriations bills or a temporary stopgap measure before the funding deadline, forcing non-essential federal operations to halt."
+   ]
+  },
+  "chapeu": {
+   "pt": "EUA",
+   "en": "U.S."
+  },
+  "empresa": null,
+  "tags": [
+   "eua",
+   "congresso",
+   "orcamento",
+   "governo",
+   "economia"
+  ],
+  "entidades": [
+   "Senado dos Estados Unidos",
+   "Câmara dos Representantes",
+   "Donald Trump",
+   "John Thune"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "US Senate passes short-term measure to avoid government shutdown",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "US Senate passes short-term measure to avoid government shutdown",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT3RMNG9FSHVXdjI5NTNPMndNeDQzcXN0ajhsUlFxWGpSUHRXSWxuVWd5UU9Ta04xUXJYcjYzOEdxVkRPY2pDYnVlM250dWhwM1BfNU1OYVhpM3dpY2dIeXpFbTg1VV9QazA0MmxuUnRQUGJleTJHc1FpLU5lUm9jek9McW5UYzlmS1lXNmdGSXZwRnF1dGJZRWI2WQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "WSJ",
+    "titulo": "Senate Passes Funding Bill to Avert Shutdown Ahead of Deadline",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaS11Mi15M21HU3puQm9QSS1KVVctR21TR2hzVnBrSnhLZEJnR1pOa29jMUwzSTA1Y013c3JTcVcyTVBkOUlzbkY2TTNpX0FuQTVuRGxGS0RSYWVOQzFScXNBUVc2MkRtUGt0SEVWZGwtV1JFZmJrYnF3RGdNcnFOemMxMng5RzMyUGd4cDB0dEw4V3U5ZHF1Wkt3YWtCWF9hWmt2WEUyTGFKaFN3enc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
