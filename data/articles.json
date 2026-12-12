@@ -32335,5 +32335,194 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "primeiro-ministro-da-belgica-renuncia-ap-7e991d",
+  "slug": "primeiro-ministro-da-belgica-renuncia-apos-impasse-em-negociacoes-sobr-7e991d",
+  "publicado_em": "2026-12-12T21:18:08Z",
+  "atualizado_em": "2026-12-12T21:18:08Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Primeiro-ministro da Bélgica renuncia após impasse em negociações sobre orçamento",
+   "linha_fina": "Rei Philippe aceitou o pedido de demissão e solicitou que o governo permaneça em gestão corrente.",
+   "corpo": [
+    "O primeiro-ministro da Bélgica, Bart De Wever, renunciou ao cargo no sábado após meses de impasses e sucessivas falhas nas negociações sobre o orçamento do país. O Palácio Real informou que o rei Philippe aceitou a demissão e pediu que o gabinete continue administrando os assuntos diários, mantendo De Wever interinamente à frente da gestão.",
+    "A crise se aprofundou em meio aos esforços para viabilizar um orçamento de austeridade com o objetivo de obter 10 bilhões de euros em economia de gastos. A coalizão liderada por De Wever, formada por cinco partidos, travou após o partido socialista Vooruit recusar cortes em pensões e na saúde, além de defender a elevação de impostos para a população de maior renda.",
+    "No mês passado, o premiê já havia tentado deixar o cargo, mas o monarca recusou a renúncia para conceder mais tempo às tratativas. A instabilidade política ocorre semanas após greves contra medidas de austeridade que provocaram o cancelamento de centenas de voos e forte impacto no transporte público belga."
+   ],
+   "por_que_importa": "Crises políticas prolongadas na Europa podem gerar incertezas sobre a estabilidade fiscal de países da zona do euro e afetar a confiança de investidores na região.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Definição sobre os próximos passos políticos e novas negociações para a formação de um novo governo na Bélgica."
+   ],
+   "anote": [],
+   "entenda": [
+    "Governo interino em gestão corrente significa que o gabinete em fim de mandato permanece administrando apenas as demandas administrativas básicas do país até que uma nova coalizão seja formada."
+   ],
+   "contexto": [
+    "A Bélgica possui histórico de longas negociações para a formação de governos, tendo registrado o recorde de 541 dias sem uma administração eleita entre 2010 e 2011."
+   ]
+  },
+  "en": {
+   "titulo": "Belgian Prime Minister Resigns After Budget Negotiations Collapse",
+   "linha_fina": "King Philippe accepted the resignation and asked the cabinet to handle day-to-day affairs in a caretaker capacity.",
+   "corpo": [
+    "Belgian Prime Minister Bart De Wever resigned on Saturday following months of deadlock and repeated failures to reach an agreement on the country's budget. The royal palace stated that King Philippe accepted the resignation and asked the government to continue handling daily affairs, keeping De Wever in charge as a caretaker.",
+    "The political crisis deepened amid efforts to negotiate an austerity budget aimed at securing €10bn in savings. De Wever's five-party coalition stalled after the socialist Vooruit party refused to endorse cuts to pensions and the healthcare sector, advocating instead for higher taxes on the wealthy.",
+    "The prime minister had previously attempted to step down last month, but the monarch declined the resignation to allow more space for negotiations. The instability follows widespread strikes against planned austerity measures that led to the cancellation of hundreds of flights and severe disruptions to public transport."
+   ],
+   "por_que_importa": "Prolonged political crises in Europe can generate uncertainty regarding the fiscal stability of eurozone nations and impact investor confidence in the region.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Next political steps and potential negotiations to form a new government in Belgium."
+   ],
+   "anote": [],
+   "entenda": [
+    "A caretaker government handles only routine administrative tasks and basic state affairs while a new political coalition or permanent administration is negotiated."
+   ],
+   "contexto": [
+    "Belgium has a history of protracted political negotiations, holding the peacetime record of 541 days without an elected government between 2010 and 2011."
+   ]
+  },
+  "chapeu": {
+   "pt": "Europa",
+   "en": "Europe"
+  },
+  "empresa": null,
+  "tags": [
+   "belgica",
+   "politica",
+   "orcamento",
+   "economia",
+   "governo"
+  ],
+  "entidades": [
+   "Bart De Wever",
+   "Rei Philippe",
+   "Vooruit"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "BBC World",
+    "titulo": "Belgium's prime minister resigns after failed budget negotiations",
+    "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "Belgium's prime minister resigns after failed budget negotiations",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xdVd6T1FqOHNlc3RISXh4NXNxS2ZWYW1kajJlVVAxTmJoWG93ZEtSWHNDb0piRkM5a19OcHpDQXY3RHRLcy14MDR6RkxXQ0lWREdrY19sS2l3ams?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Belgium in crisis as government collapses amid months-long budget spat",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "italia-lidera-bloqueio-e-barra-reforma-d-6a2e33",
+  "slug": "italia-lidera-bloqueio-e-barra-reforma-do-mercado-de-carbono-da-uniao-6a2e33",
+  "publicado_em": "2026-12-12T21:18:31Z",
+  "atualizado_em": "2026-12-12T21:18:31Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Il Sole 24 ORE / Euronews",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Itália lidera bloqueio e barra reforma do mercado de carbono da União Europeia",
+   "linha_fina": "Países do bloco europeu falharam em alcançar um acordo para alterar a principal política de redução de emissões.",
+   "corpo": [
+    "A Itália liderou um grupo de países da União Europeia que impediu a tentativa de reforma da principal política do bloco voltada para a redução de emissões de gases de efeito estufa. O impasse ocorreu na madrugada de sábado.",
+    "Com a resistência encabeçada pelo governo italiano, os Estados-membros falharam em costurar um consenso para alterar as diretrizes atuais do mercado de carbono europeu."
+   ],
+   "por_que_importa": "Decisões sobre o mercado de carbono europeu afetam os custos de conformidade regulatória para indústrias e geram repercussões globais sobre os preços de créditos de carbono e a transição energética.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A definição de novas datas ou propostas alternativas para retomar a discussão sobre a reforma regulatória."
+   ],
+   "anote": [],
+   "entenda": [
+    "O mercado de carbono funciona com um sistema de limites e comércio de permissões de emissão, no qual empresas compram ou vendem cotas conforme o volume de gases poluentes que liberam."
+   ],
+   "contexto": [
+    "O mercado de carbono da União Europeia é o principal instrumento regulatório do bloco para limitar emissões industriais por meio de cotas negociáveis."
+   ]
+  },
+  "en": {
+   "titulo": "Italy leads block and halts European Union carbon market reform",
+   "linha_fina": "European Union countries failed to reach an agreement to alter the bloc's main emissions reduction policy.",
+   "corpo": [
+    "Italy led a group of European Union countries that blocked an attempt to reform the bloc's primary policy for reducing greenhouse gas emissions. The deadlock occurred early Saturday morning.",
+    "With the resistance spearheaded by the Italian government, member states failed to forge a consensus to alter the current guidelines of the European carbon market."
+   ],
+   "por_que_importa": "Decisions regarding the European carbon market impact regulatory compliance costs for industries and generate global repercussions on carbon credit prices and the energy transition.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The scheduling of new dates or alternative proposals to resume discussions on regulatory reform."
+   ],
+   "anote": [],
+   "entenda": [
+    "The European carbon market operates through a cap-and-trade system where companies buy or sell emission allowances based on the volume of pollutants they release."
+   ],
+   "contexto": [
+    "The European Union's carbon market is the bloc's main regulatory instrument for limiting industrial emissions through tradable quotas."
+   ]
+  },
+  "chapeu": {
+   "pt": "Clima",
+   "en": "Climate"
+  },
+  "empresa": null,
+  "tags": [
+   "uniao-europeia",
+   "italia",
+   "carbono",
+   "emissoes",
+   "clima"
+  ],
+  "entidades": [
+   "União Europeia",
+   "Itália"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Itália lidera bloqueio a reforma do mercado de carbono da União Europeia",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/italia-lidera-bloqueio-a-reforma-do-mercado-de-carbono-da-uniao-europeia.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Itália frustra tentativa da UE de reformular o mercado de carbono",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUi02UjI2bktESFJxSzF2QmFDQmdaM2R5RUZHTThxdVk3bEE4M185N1g4TWFvaXBzZ0hLcldqelBlME9LZFRpNEhkMjh3OWU3MUNlSnFodjJyd19fTmg2b0I5c0pfaFRvOFNlak9zbi1PTGlSM3VIeGRsWnl6R21lM2ZKU3VXNVBDUk9qTV9YOTJ4SDNXZkJmeWJfN0xDX1RyM0tB0gGoAUFVX3lxTE5iektTN0pTT3dwRVU2NDdweHFGOTRxZW1BUGswcU02aVFyS0xyNEZOdnVyaHZyX09HaG1BV1hGejFmaVVwNzFYalJTckhVX1VkTVRUdVRZQTJPSEczNG4zajBxZVpxTmlDMXg5UUpMbzNXQk5YbGUxWlhadDV6b3d6MVdMSWxEb19UY3FrYUdwelFfRzR5cTh1czNTZTY2NXFlY2FkekFyUw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
