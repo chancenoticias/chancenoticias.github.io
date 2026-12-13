@@ -34780,5 +34780,199 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "fed-kashkari-diz-que-inflacao-exige-cont-d54aa3",
+  "slug": "fed-kashkari-diz-que-inflacao-exige-continuidade-do-trabalho-d54aa3",
+  "publicado_em": "2026-12-13T18:17:56Z",
+  "atualizado_em": "2026-12-13T18:17:56Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Fed: Kashkari diz que inflação exige continuidade do trabalho",
+   "linha_fina": "Dirigente do Federal Reserve afirmou que as autoridades monetárias ainda precisam atuar para reconduzir a alta de preços à meta.",
+   "corpo": [
+    "O dirigente do Federal Reserve (Fed) Neel Kashkari afirmou que ainda há trabalho a ser feito pelas autoridades monetárias para reconduzir a inflação de volta à meta estabelecida.",
+    "A declaração foi veiculada por veículos da imprensa econômica internacional, ressaltando a necessidade de continuidade na condução da política de juros nos Estados Unidos."
+   ],
+   "por_que_importa": "A condução dos juros pelo Federal Reserve impacta diretamente as condições globais de liquidez e o custo de financiamento em dólares. Sinais sobre a trajetória da inflação americana orientam as expectativas de investidores e analistas sobre os próximos passos da política monetária nos Estados Unidos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Meta de inflação: nível de alta de preços que o banco central busca alcançar e manter por meio de sua política de juros."
+   ],
+   "contexto": [
+    "Declarações de dirigentes do Federal Reserve integram o monitoramento contínuo do mercado sobre os rumos da taxa básica de juros nos Estados Unidos e seus reflexos na economia global."
+   ]
+  },
+  "en": {
+   "titulo": "Fed's Kashkari Says Inflation Work Continues",
+   "linha_fina": "Federal Reserve official stated that monetary authorities still need to act to bring price increases back to target.",
+   "corpo": [
+    "Federal Reserve official Neel Kashkari stated that there is still work to be done by monetary authorities to bring inflation back to its target.",
+    "The statement was reported by international financial news outlets, highlighting the need for continued monetary policy management in the United States."
+   ],
+   "por_que_importa": "Federal Reserve interest rate decisions directly impact global liquidity conditions and dollar-denominated borrowing costs. Signals regarding the path of U.S. inflation guide investor and analyst expectations on the future course of American monetary policy.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Inflation target: the level of price increases that a central bank aims to achieve and maintain through its interest rate policy."
+   ],
+   "contexto": [
+    "Statements by Federal Reserve officials are part of the market's ongoing monitoring of U.S. interest rate trends and their spillover effects on the global economy."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros nos EUA",
+   "en": "U.S. Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "fed",
+   "juros",
+   "inflacao",
+   "eua",
+   "banco-central"
+  ],
+  "entidades": [
+   "Neel Kashkari",
+   "Federal Reserve"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Kashkari, do Fed, diz que ainda há trabalho a fazer para levar inflação de volta à meta",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY00zcXNpQ0M2d3lUOUlvNmFtOGtmUHVpZkRSVnFiUGhMNjM4QzV5bFNtX0tTd2hvbmtKcVRoNExmTU1uMzNteXZzMzZaQzRpQXJ1Z0s4VFdMeVI5NXJCd1ZXYUprWTRPd2tpWGc0VDl0a3VQTUF5QVpFd3dzNGNpaThFbzhKejlwN0tOMjh5UW9FeFgwMnlUQi01SVZiQW1iSnJFaWIzbHFFclBtcG5wRVhySmNNYW1WU3c0YmlhMVVnbjNfc1ZoWUowdWNSZWx0dHlybTJ4MTBpb0XSAeoBQVVfeXFMUFNNVWxsU2p1VHFFNGd1UlRQS1NxYkFoMGJfdU0tU2RSYkhhUWhnN2NEU2NnRTVLSS1PVUlER092M3k3UWVaWDhMMGpjdXV0NlNUaEY3SmloZk9tbGM1S2Q2ek5wSE91SFpJazhXemhLUEh2ekZDOFJuOFg3SVoxTzdocVlJR19RU1BYS1cxbkwyV2RXWkl0aE5UZjZGbFMyZ3RHd0dIektwb1BrbVFnVzZ2SWwwRzY4bGw3cnVIdG16Q2VvaXpPMFdIeXlDUkVOVTVDZndDSGlHaWNHczBHTXozZFpuRnpjTm93?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjBLaFcyZ1FFeEVrY3dTTDY1cVJXWjBLdkNpVnJld0huOThUcHZBQWhLMFFxQjlBM1VhZjNIWm1SbTdDVUtKVE0xRjZHYUJ0YXhrT1VTZ055d2oxcVliN3VtS0J1MVduM1g2TkdtV1VKWThFNjFUM296SGE3a3JhNDUxT3lsczJUcTFEWVp3dVJRbW53THRSS2hIczNlRDBoeXpQREV2dF9OYmx4RlJTdEY4SVY?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "italac-compra-ativos-da-rezende-e-entra--5777f1",
+  "slug": "italac-compra-ativos-da-rezende-e-entra-no-nordeste-5777f1",
+  "publicado_em": "2026-12-13T18:18:44Z",
+  "atualizado_em": "2026-12-13T18:18:44Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney e AgFeed",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Italac compra ativos da Rezende e entra no Nordeste",
+   "linha_fina": "Operação inclui unidade fabril em Sergipe e marca avanço da empresa no mercado regional de lácteos.",
+   "corpo": [
+    "A Italac assinou contrato para adquirir ativos da Laticínios Rezende, em um movimento estratégico voltado para expandir sua atuação geográfica no setor de laticínios.",
+    "O acordo prevê a incorporação de uma unidade fabril localizada no estado de Sergipe. Com a transação, a companhia ingressa formalmente no mercado da Região Nordeste."
+   ],
+   "por_que_importa": "A expansão para novas regiões geográficas altera a dinâmica competitiva do setor de laticínios, permitindo ganho de escala e otimização logística na distribuição de produtos.",
+   "o_que_nao_se_confirmou": [
+    "O valor financeiro exato da transação.",
+    "Os prazos detalhados para a conclusão da compra e eventuais aprovações regulatórias."
+   ],
+   "sabemos": [
+    "A Italac assinou contrato para a compra de ativos da Laticínios Rezende.",
+    "A operação inclui uma unidade fabril localizada no estado de Sergipe.",
+    "O movimento estratégico marca a entrada da empresa no mercado de lácteos do Nordeste."
+   ],
+   "em_aberto": [
+    "Valores financeiros da operação.",
+    "Cronograma de aprovação regulatória e conclusão do negócio."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A transação representa a segunda aquisição realizada pela companhia em um intervalo de quatro meses, fortalecendo sua estratégia de crescimento e consolidação no mercado nacional de lácteos."
+   ]
+  },
+  "en": {
+   "titulo": "Italac acquires Rezende assets to enter Northeast region",
+   "linha_fina": "Transaction includes a manufacturing plant in Sergipe and marks the company's expansion into the regional dairy market.",
+   "corpo": [
+    "Italac has signed an agreement to acquire assets from Laticínios Rezende as part of a strategic move to expand its geographic footprint in the dairy sector.",
+    "The deal includes a manufacturing facility located in the state of Sergipe. Through this transaction, the company enters the dairy market in Brazil's Northeast region."
+   ],
+   "por_que_importa": "Geographic expansion reshapes competitive dynamics in the dairy sector, enabling scale advantages and improved logistics for nationwide distribution.",
+   "o_que_nao_se_confirmou": [
+    "The exact financial value of the transaction.",
+    "Detailed timelines for the completion of the acquisition and regulatory approvals."
+   ],
+   "sabemos": [
+    "Italac signed a contract to purchase assets from Laticínios Rezende.",
+    "The operation includes a manufacturing plant located in the state of Sergipe.",
+    "The strategic move marks the company's entry into the Northeast dairy market."
+   ],
+   "em_aberto": [
+    "Financial values of the transaction.",
+    "Timeline for regulatory approval and closing of the deal."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The transaction represents the company's second acquisition within a four-month period, reinforcing its strategy of growth and consolidation in the domestic dairy market."
+   ]
+  },
+  "chapeu": {
+   "pt": "Agronegócio",
+   "en": "Agribusiness"
+  },
+  "empresa": null,
+  "tags": [
+   "italac",
+   "rezende",
+   "fusoes-e-aquisicoes",
+   "nordeste",
+   "laticinios"
+  ],
+  "entidades": [
+   "Italac",
+   "Laticínios Rezende"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Italac assina contrato para adquirir ativos da Rezende e entrar no Nordeste",
+    "url": "https://www.infomoney.com.br/business/italac-assina-contrato-para-adquirir-ativos-da-rezende-e-entrar-no-nordeste/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Italac assina contrato para adquirir ativos da Rezende em Sergipe",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVVtU1lISUd2VEF0VDFMX3NGVTBBYUlwaWoyaDR0bThYNmh3WDFldkVMYTVtTlpUR0tnNC1fbHRNbjY1MHhwVlpqM2FKNjhKTnhrREthYkZiOF9FazVKd1ZKcFF2YnM0WnVRUlNOaEhJNVdKVXRNNzh4cEkxQXNPTUY3YjBKaktBSDJpbzBzQ0tmYmRUcUxiRVQzR0FTVkRWdkVmdlBWcFY?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "AgFeed",
+    "titulo": "Italac compra fábrica de Sergipe e entra no Nordeste na segunda aquisição em quatro meses",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjFlcnZLQ3FwaWZMSk5WVzRJQzcwMWJoeXc1N1V0dktkUzNOcS1OZjZVa25rZXpFem1MM3phREFLSUFFX08tQkVwTDhHS1hST1NyTmdjNWM4dXBlXzE4VVVXT2FPV0tGYndmTWswTGJUcFJDQ0thVWZMNUF0aUFYWlo2OGE0a3dkV0dXd1ZzZmw3Z3J5MVdMMUxLRWVybnZrakdrZVk0Tkp3RzAteDB2R21wazU2S0Z1UEViS0V3?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
