@@ -25772,6 +25772,18 @@
     "titulo": "Câmara aprova em 2° turno texto-base da PEC do ajuste fiscal",
     "url": "https://www.cnnbrasil.com.br/politica/camara-aprova-em-2-turno-pec-do-ajuste-fiscal/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Uma segunda chance para o financiamento privado",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/uma-segunda-chance-para-o-financiamento-privado.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -34104,6 +34116,228 @@
     "nome": "Reuters",
     "titulo": "Texas power demand could triple over next six years on data center boom, grid operator says",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "copom-divulga-ata-e-define-agenda-de-jur-68e3ba",
+  "slug": "copom-divulga-ata-e-define-agenda-de-juros-no-brasil-e-no-exterior-68e3ba",
+  "publicado_em": "2026-12-13T15:18:26Z",
+  "atualizado_em": "2026-12-13T15:18:26Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Money Times e Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Copom divulga ata e define agenda de juros no Brasil e no exterior",
+   "linha_fina": "Mercados acompanham os detalhes sobre a manutenção da Selic e decisões monetárias globais na semana de 14 a 18 de dezembro.",
+   "corpo": [
+    "A agenda econômica da semana entre 14 e 18 de dezembro de 2026 é marcada por decisões de política monetária no Brasil e nas principais economias globais. No cenário doméstico, o destaque é a divulgação da ata do Comitê de Política Monetária (Copom) na terça-feira (15).",
+    "O documento detalha a decisão recente do Banco Central de manter a taxa básica de juros, a Selic, em 13,75% ao ano. Na quinta-feira (17), a autarquia publica o Relatório de Política Monetária, trazendo projeções atualizadas para a economia brasileira.",
+    "No exterior, o Banco Central Europeu (BCE), o Banco da Inglaterra (BoE) e o Banco do Japão (BoJ) realizam suas últimas reuniões de juros do ano. Os Estados Unidos divulgam dados de inflação ao produtor (PPI), vendas no varejo e produção industrial."
+   ],
+   "por_que_importa": "A divulgação da ata do Copom e dos relatórios macroeconômicos ajuda a calibrar as expectativas do mercado financeiro para a trajetória dos juros e da inflação no próximo ano.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [
+    {
+     "quando": "2026-12-15T08:00:00-03:00",
+     "texto": "Divulgação da Ata do Copom pelo Banco Central (Brasília)."
+    },
+    {
+     "quando": "2026-12-17T08:00:00-03:00",
+     "texto": "Divulgação do Relatório de Política Monetária pelo Banco Central (Brasília)."
+    }
+   ],
+   "entenda": [
+    "Ata do Copom: Documento publicado pelo Banco Central após as reuniões do comitê que explica em detalhes os motivos e as análises econômicas por trás da decisão sobre a taxa Selic."
+   ],
+   "contexto": [
+    "A manutenção da taxa Selic em 13,75% ao ano ocorre em um ambiente de desaceleração da atividade econômica e inflação acima do teto da meta."
+   ]
+  },
+  "en": {
+   "titulo": "Copom releases minutes amid global central bank rate decisions",
+   "linha_fina": "Markets focus on the details behind Brazil's benchmark interest rate hold and upcoming monetary policy updates worldwide.",
+   "corpo": [
+    "The economic agenda for the week of December 14 to 18, 2026, is heavily focused on monetary policy. In Brazil, the highlight is the release of the Central Bank's Monetary Policy Committee (Copom) minutes on Tuesday (15).",
+    "The document provides details on the decision to keep the Selic rate at 13.75% per year. On Thursday (17), the Central Bank will release its Monetary Policy Report with updated economic projections.",
+    "Abroad, the European Central Bank, the Bank of England, and the Bank of Japan hold their final rate decisions of the year, while the United States reports producer prices, retail sales, and industrial production."
+   ],
+   "por_que_importa": "These policy documents and global rate decisions guide financial market expectations regarding future interest rate paths and inflation trends.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [
+    {
+     "quando": "2026-12-15T08:00:00-03:00",
+     "texto": "Release of the Copom minutes by the Central Bank (Brasília time)."
+    },
+    {
+     "quando": "2026-12-17T08:00:00-03:00",
+     "texto": "Release of the Monetary Policy Report by the Central Bank (Brasília time)."
+    }
+   ],
+   "entenda": [
+    "Copom minutes: A detailed publication released after the committee's meetings explaining the economic rationale behind interest rate decisions."
+   ],
+   "contexto": [
+    "The decision to hold the Selic rate at 13.75% reflects monetary authorities' caution amid cooling economic activity and persistent inflation pressures."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "copom",
+   "selic",
+   "banco-central",
+   "juros",
+   "economia"
+  ],
+  "entidades": [
+   "Copom",
+   "Banco Central",
+   "Banco Central Europeu",
+   "Banco da Inglaterra",
+   "Banco do Japão"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
+    "url": "https://www.moneytimes.com.br/ata-do-copom-e-nova-rodada-de-decisoes-de-juros-pelo-mundo-movimentam-a-semana-confira-a-agenda-jcav/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Ata do Copom e nova rodada de decisões de juros pelo mundo movimentam a semana; confira a agenda",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUmJUc29lTFpsZXZrUTl6bmNwZ3doRVRLWDlhME03cmFwbXhJRUp1MW5MdmNxaEhQNkUxWGF2SkFzbFAtOHMyMHAwVWNOMFFBOXZHZDNIZEJaN2J3N3pON1hLcG11M05XTUc2cXpMTElpVEZ3R21EYUFSUHlYRHNKNFEzYjZfMUc0ZlZKSTIxQUprQ1JGWXRPUDROOVJ3eVVWeFJ3bHo3eVBuazRBMnN6eF9Eak43MWo2MUQ1S0QxU1pIcmJUY3c3Skhjaw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Agenda de mercados: ata do Copom e reuniões de BCE, BoJ e BoE são destaque",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTXVYNWtrQUZuX2xzdzd1TVV1dnh0enhXWkd6cklOYldsNm9STkRmbndoWXhCNW4yYkFhMF9nNjlFZWlJUkdUY290MEpPa3lLb0x0b0c0RllpOGJJRFJEQllzZDhRM1d3d1JlSGtqWXhEcFRCRDVkbHhlNVBhWDJ0ZFR2VUxIX1FVN3lWRF9EOGVJQ1NnLXVrYmduc2lsRzVqS25KZExYWElDdTZSMVZiRHJPc0xuX2s3NVE1NDNHbGJDeTJWQU1iWXdB0gHYAUFVX3lxTE8zR3p6V1JuX2hWZTdKekFnYkNkTWs3dmFMY3FzSmx0Nl81NUoyaWZVSzJFOEFsUXhGSzBVUG9TX1hEdjNrNmRiVEFTN0dKeGFOOUp6Y21ueVIwdWpueWh2allRam42T3VZQ0lfZk1NZWxCWUpIRWlvTHJFUnh4bnNhYlpkaVo2OWEzdjNGZUxOOWlTMXRUTHRMeUlmWHgxaHE0ZklPSGpCTDZaUXlWUWZuZ3NENXRXc1J6MTZaNkNOSml1NkJUMDloeWE4OWZ1M3JlcFRXYlZyNg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ucrania-zelenskyy-alerta-aliados-contra--3d46ed",
+  "slug": "ucrania-zelenskyy-alerta-aliados-contra-retorno-da-russia-e-aponta-pre-3d46ed",
+  "publicado_em": "2026-12-13T15:19:22Z",
+  "atualizado_em": "2026-12-13T15:19:22Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "AP News",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ucrânia: Zelenskyy alerta aliados contra retorno da Rússia e aponta pressão dos EUA",
+   "linha_fina": "Presidente ucraniano pede cautela a parceiros internacionais e relata insistência de Donald Trump por um acordo político.",
+   "corpo": [
+    "O presidente da Ucrânia, Volodymyr Zelenskyy, emitiu um alerta formal aos parceiros internacionais contra qualquer tentativa de reintegrar a Rússia ao cenário diplomático convencional. O posicionamento ocorre em um momento de crescentes articulações políticas.",
+    "Paralelamente, o líder ucraniano enfrenta pressões diretas de Donald Trump para firmar um acordo político sobre o conflito. Os detalhes específicos e os termos defendidos por Trump para a negociação não foram detalhados publicamente."
+   ],
+   "por_que_importa": "Mudanças na postura geopolítica internacional e em acordos sobre o conflito na Ucrânia afetam diretamente o comércio global de commodities, como petróleo e grãos, e a inflação mundial, além de influenciar a volatilidade dos mercados cambiais.",
+   "o_que_nao_se_confirmou": [
+    "Termos específicos do acordo proposto por Trump.",
+    "Reação detalhada de parceiros internacionais específicos ao alerta."
+   ],
+   "sabemos": [
+    "Zelenskyy emitiu alerta a parceiros sobre a Rússia.",
+    "Donald Trump pressiona pela realização de um acordo."
+   ],
+   "em_aberto": [
+    "Especulações sobre eventuais termos de um acordo negociado pelos Estados Unidos.",
+    "Posicionamento formal e conjunto dos aliados europeus frente aos alertas."
+   ],
+   "anote": [],
+   "entenda": [
+    "Acordos geopolíticos e sanções a países produtores de commodities impactam diretamente as cadeias de suprimentos e os preços internacionais."
+   ],
+   "contexto": [
+    "A dinâmica diplomática em torno do conflito ucraniano envolve alianças estratégicas e sanções econômicas que moldam os preços de insumos energéticos e agrícolas na economia global."
+   ]
+  },
+  "en": {
+   "titulo": "Ukraine: Zelenskyy warns partners against Russia's return amid US pressure for a deal",
+   "linha_fina": "Ukrainian president urges international partners to exercise caution and reports pressure from Donald Trump to reach an agreement.",
+   "corpo": [
+    "Ukrainian President Volodymyr Zelenskyy issued a formal warning to international partners against any attempt to reintegrate Russia into conventional diplomatic standing amid shifting political maneuvers.",
+    "At the same time, the Ukrainian leader faces direct pressure from Donald Trump to secure a political agreement regarding the conflict. Specific terms and conditions proposed by Trump for the negotiation have not been publicly detailed."
+   ],
+   "por_que_importa": "Shifts in international geopolitical stances and conflict resolution agreements directly impact global commodity trade, including oil and grain, as well as worldwide inflation and currency market volatility.",
+   "o_que_nao_se_confirmou": [
+    "Specific terms of the agreement proposed by Trump.",
+    "Detailed reactions from specific international partners to the warning."
+   ],
+   "sabemos": [
+    "Zelenskyy issued a warning to partners regarding Russia.",
+    "Donald Trump is pressing for an agreement to be reached."
+   ],
+   "em_aberto": [
+    "Speculation regarding potential terms of an agreement negotiated by the United States.",
+    "Formal and joint positions of European allies regarding the warnings."
+   ],
+   "anote": [],
+   "entenda": [
+    "Geopolitical agreements and sanctions on major commodity-producing nations directly influence supply chains and international prices."
+   ],
+   "contexto": [
+    "Diplomatic dynamics surrounding the Ukrainian conflict involve strategic alliances and economic sanctions that shape energy and agricultural supply costs globally."
+   ]
+  },
+  "chapeu": {
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
+  },
+  "empresa": null,
+  "tags": [
+   "ucrania",
+   "russia",
+   "eua",
+   "geopolitica",
+   "comercio"
+  ],
+  "entidades": [
+   "Volodymyr Zelenskyy",
+   "Donald Trump",
+   "Ucrânia",
+   "Rússia",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "AP News",
+    "titulo": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to 'make a deal'",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSjRpYk9HX3lBaVJPWnpYTzg5aEc4ZV9WVnVqcUw3a0JfWFYzclVPQ1Y1MXd1djVrOW5RSExKa0QzWlJocEFrYXF3VE5qUHl1RENMLU1EdEh5MzI2NV9HbUhyQkVNRHlRVWo4d3JYdjh4ZVZlRFhTMkFIWnlkdkxnLTRLVWhxMzBpSllCMzNONldmRG5FRzIzcDkybkphSlF5R3c?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Seattle Times",
+    "titulo": "Zelenskyy warns partners against welcoming Russia back as Trump presses him to ‘make a deal’",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa2NHeXp5VEgtbW82cDA1YmF3eE5nTWkxdlpxbFlCN2lqTlkzN2o2RHhwMG5zamVodG9SbmFYcnlLeGhHVFlFV2x4NVhSVllXbU5POGtRSnVvcVE5elhJLU94VzBhd3ZDRGx3VGp2UXhSallINlgyWEJySDFWeXFhajREaTZ1S0V6enZEUHItb2paVlpkTzdMUTV0b0RYVDNGcFNXTHVqN2I3ZWZNS0lWV0x5UWV3VVhpMFVCcmdMbk1oSDVQczFUVlBNbGlFQQ?oc=5",
     "tipo": "checagem"
    }
   ],
