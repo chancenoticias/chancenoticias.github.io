@@ -14,4 +14,4 @@ jobs:
       - run: python tools/relatorio_cf.py "${{ inputs.dias }}"
         env:
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID }}
+          CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID || 'f62d6ae08b3772cfbc8d5406e0469c1d' }}
