@@ -30,7 +30,7 @@ TXT = {
                not_confirmed="O que não se confirmou:", editor_comment="Comentário do editor",
                editor_note="Opinião do editor, separada da notícia acima.", sources="Fontes",
                used_in_check="usada na checagem", aggregator_note="Resumo próprio do Chance a partir das fontes acima. Leia as matérias originais para a cobertura completa.",
-               related="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início",
+               related="Leia também", read_also="Leia também", v_data="Dados de mercado", quotes_note="Cotações com atraso · fonte: Yahoo Finanças (não oficial)", close_table="Fechamento do dia", top_gainers="Maiores altas", top_losers="Maiores baixas", among_traded="entre as ações mais negociadas do Ibovespa", latest="Últimas", most_relevant="Mais relevantes", see_all="ver tudo", home="Início",
                b_official="Fonte oficial", b_outlets="veículos", b_agency="Agência", b_single="Fonte única", b_partial="Em parte",
                tip_official="Confirmado em fonte oficial ou primária (órgão público, banco central, documento original).",
                tip_outlets="Confirmado por {n} veículos independentes (veículos do mesmo grupo contam como um).",
@@ -54,7 +54,7 @@ TXT = {
                not_confirmed="What could not be confirmed:", editor_comment="Editor's comment",
                editor_note="Editor's opinion, separate from the news above.", sources="Sources",
                used_in_check="used in verification", aggregator_note="Chance's own summary based on the sources above. Read the original reports for full coverage.",
-               related="Related stories", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home",
+               related="Related stories", read_also="Also read", v_data="Market data", quotes_note="Delayed quotes · source: Yahoo Finance (unofficial)", close_table="Closing figures", top_gainers="Top gainers", top_losers="Top losers", among_traded="among the most traded Ibovespa stocks", latest="Latest", most_relevant="Most relevant", see_all="see all", home="Home",
                b_official="Official source", b_outlets="outlets", b_agency="Wire service", b_single="Single source", b_partial="Partly",
                tip_official="Confirmed by an official or primary source (public body, central bank, original document).",
                tip_outlets="Confirmed by {n} independent outlets (outlets from the same group count as one).",
@@ -370,8 +370,21 @@ def build(artigos, max_home=80):
             render("impacto.html", f"en/impact/{a['slug']}.html", "en", "../../", a=a)
         antes = desdobramentos(a, artigos)
         rel = [por_id[i] for i in afins(a, artigos) if por_id[i] not in antes]
-        render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel, antes=antes)
-        render("article.html", a["url"]["en"], "en", "../../", a=a, afins=rel, antes=antes)
+        if len(rel) < 4:  # completa com as mais recentes e relevantes do mesmo tema (ninguém fica sem próxima leitura)
+            for o in artigos:
+                if len(rel) >= 4:
+                    break
+                if o is not a and o not in rel and o not in antes and o["tema"] == a["tema"] and (o.get("relevancia") or 0) >= 7 and o.get("formato") != "fechamento":
+                    rel.append(o)
+        # chamada no meio do texto: só com ligação real (mesmo desdobramento, ou entidade/etiqueta específica em comum)
+        GEN = {"economia", "mercados", "brasil", "eua", "politica", "geopolitica", "china", "juros"}
+        def liga(o):
+            ent = set(a.get("entidades") or []) & set(o.get("entidades") or []) - {"Brasil", "Estados Unidos", "EUA", "China"}
+            tag = (set(a.get("tags") or []) & set(o.get("tags") or [])) - GEN
+            return bool(ent) or len(tag) >= 2
+        meio = antes[0] if antes else next((o for o in rel if liga(o)), None)
+        render("article.html", a["url"]["pt"], "pt", "../", a=a, afins=rel, antes=antes, meio=meio)
+        render("article.html", a["url"]["en"], "en", "../../", a=a, afins=rel, antes=antes, meio=meio)
 
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")

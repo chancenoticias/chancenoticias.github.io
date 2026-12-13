@@ -251,3 +251,5 @@ table.basis td.num{text-align:right;font-weight:600}
 .op-faixa .op-tit{display:block;font-weight:600}
 .op-evolucao{border-left:4px solid #e67e22}
 .box.op-evolucao h3{text-transform:none;letter-spacing:0;font-size:15px}
+.inline-rel{border-left:3px solid var(--orange,#e67e22);padding:4px 10px;font-size:15px;font-weight:600;background:rgba(230,126,34,.07);border-radius:4px}
+.inline-rel a{text-decoration:none}

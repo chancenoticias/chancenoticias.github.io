@@ -49,7 +49,9 @@
   {% endif %}
 
   <div class="body">
-    {% for p in L.corpo or [] %}<p>{{ p }}</p>{% endfor %}
+    {% for p in L.corpo or [] %}<p>{{ p }}</p>
+      {% if loop.index == 2 and meio and (L.corpo|length) >= 3 %}<p class="inline-rel">{{ t.read_also }}: <a href="{{ root }}{{ meio.url[lang] }}">{{ meio[lang].titulo }}</a></p>{% endif %}
+    {% endfor %}
   </div>
 
   {% if a.mercado %}
@@ -148,19 +150,6 @@
   </aside>
   {% endif %}
 
-  <section class="sources">
-    <h3>{{ t.sources }}</h3>
-    <ol>
-    {% for f in a.fontes %}
-      <li><a href="{{ f.url }}" target="_blank" rel="noopener nofollow">{{ f.nome or f.url }}</a>{% if f.titulo and f.titulo != f.nome %} — {{ f.titulo }}{% endif %}
-        {% if f.tipo == 'checagem' %}<span class="tag-src">{{ t.used_in_check }}</span>{% endif %}</li>
-    {% endfor %}
-    </ol>
-    <p class="small">{{ t.aggregator_note }}</p>
-  </section>
-
-  {% if adsense %}<div class="ad-slot"></div>{% endif %}
-
   {% if afins %}
   <section class="related">
     <h3>{{ t.related }}</h3>
@@ -174,5 +163,19 @@
     </div>
   </section>
   {% endif %}
+
+  <section class="sources">
+    <h3>{{ t.sources }}</h3>
+    <ol>
+    {% for f in a.fontes %}
+      <li><a href="{{ f.url }}" target="_blank" rel="noopener nofollow">{{ f.nome or f.url }}</a>{% if f.titulo and f.titulo != f.nome %} — {{ f.titulo }}{% endif %}
+        {% if f.tipo == 'checagem' %}<span class="tag-src">{{ t.used_in_check }}</span>{% endif %}</li>
+    {% endfor %}
+    </ol>
+    <p class="small">{{ t.aggregator_note }}</p>
+  </section>
+
+  {% if adsense %}<div class="ad-slot"></div>{% endif %}
+
 </article>
 {% endblock %}
