@@ -14,6 +14,7 @@
   <h1>{{ L.titulo }}</h1>
   {% if L.linha_fina %}<p class="dek big">{{ L.linha_fina }}</p>{% endif %}
   <p class="small">{{ t.op_byline }} · <time data-rel="{{ c.publicado_em }}">{{ c.publicado_em }}</time></p>
+  {% if L.evolucao %}<aside class="box op-evolucao"><h3>🔄 {{ t.op_evol }}</h3><p>{{ L.evolucao }}</p></aside>{% endif %}
   <div class="op-corpo">
   {% for p in L.corpo %}{% if p.startswith('## ') %}<h2>{{ p[3:] }}</h2>{% else %}<p>{{ p }}</p>{% endif %}{% endfor %}
   </div>
