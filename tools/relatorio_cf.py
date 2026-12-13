@@ -29,7 +29,7 @@ f = {"datetime_geq": ini.strftime("%Y-%m-%dT%H:%M:%SZ"), "datetime_leq": fim.str
 def gql(dims, dataset="rumPageloadEventsAdaptiveGroups", campos="count sum { visits }", limite=500, ordem=None):
     ordem = ordem or ["count_DESC"]
     q = """query($a:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject){viewer{accounts(filter:{accountTag:$a}){
-      %s(limit:%d, filter:$f, orderBy:%s){ %s dimensions{ %s } } }}}""" % (dataset, limite, json.dumps(ordem).replace('"', ''), campos, " ".join(dims))
+      %s(limit:%d, filter:$f, orderBy:%s){ %s %s } }}}""" % (dataset, limite, json.dumps(ordem).replace('"', ''), campos, ("dimensions{ " + " ".join(dims) + " }") if dims else "")
     if dataset != "rumPageloadEventsAdaptiveGroups":
         q = q.replace("AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject", "AccountRumPerformanceEventsAdaptiveGroupsFilter_InputObject")
     r = requests.post(f"{API}/graphql", headers=H, json={"query": q, "variables": {"a": conta, "f": f}}, timeout=60).json()
@@ -44,7 +44,7 @@ def tabela(titulo, dims, limite=30):
     if erro:
         print("  (indisponível:", erro, ")"); return
     for l in linhas:
-        d = l["dimensions"]
+        d = l.get("dimensions") or {}
         print(f"  {l['sum']['visits']:>5} visitas {l['count']:>5} págs  | " + " | ".join(str(d.get(k) or '-') for k in dims))
 
 
