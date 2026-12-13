@@ -31984,7 +31984,7 @@
   "id": "casa-branca-anuncia-acordo-comercial-ent-940863",
   "slug": "casa-branca-anuncia-acordo-comercial-entre-eua-e-vietna-no-g20-940863",
   "publicado_em": "2026-12-12T20:18:02Z",
-  "atualizado_em": "2026-12-12T20:18:02Z",
+  "atualizado_em": "2026-12-13T01:18:03Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 8,
@@ -31996,11 +31996,11 @@
   "origem": "White House / Reuters / AP News",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Casa Branca anuncia acordo comercial entre EUA e Vietnã no G20",
-   "linha_fina": "Governo norte-americano confirmou a assinatura do pacto durante a cúpula internacional.",
+   "titulo": "Trump prevê assinatura de acordo comercial com o Vietnã durante o G20",
+   "linha_fina": "Expectativa foi confirmada para o evento na Flórida, onde o líder norte-americano também deve se reunir com Xi Jinping.",
    "corpo": [
-    "A Casa Branca informou que o presidente Donald Trump assinará um acordo comercial com o Vietnã durante a realização da cúpula do G20. A agenda oficial para o evento também prevê encontros bilaterais e reuniões diplomáticas.",
-    "Além da assinatura do pacto comercial com o governo vietnamita, a programação de Trump no fórum internacional inclui um jantar com o presidente chinês, Xi Jinping, e reuniões com outros líderes globais."
+    "O presidente Donald Trump deve assinar um acordo comercial com o Vietnã durante a cúpula do G20, realizada na Flórida. A agenda para o fórum internacional também prevê um encontro com o presidente da China, Xi Jinping, além de reuniões com outros líderes globais.",
+    "A programação oficial no evento abrange discussões diplomáticas e a formalização do pacto econômico com o governo vietnamita."
    ],
    "por_que_importa": "Acordos comerciais envolvendo potências globais e economias asiáticas têm potencial para influenciar as cadeias globais de suprimentos, as rotas de comércio internacional e o fluxo de investimentos estrangeiros. O alinhamento entre os países impacta a dinâmica econômica e as negociações bilaterais de grande escala.",
    "o_que_nao_se_confirmou": [],
@@ -32008,7 +32008,12 @@
    "em_aberto": [
     "O teor completo e os detalhes específicos do acordo comercial com o Vietnã ainda não foram divulgados pelas autoridades."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "Previsão de assinatura do acordo comercial e reuniões bilaterais durante o G20 na Flórida."
+    }
+   ],
    "entenda": [
     "Acordos comerciais bilaterais são tratados firmados entre dois países para reduzir tarifas, remover barreiras alfandegárias e facilitar o intercâmbio de mercadorias e serviços."
    ],
@@ -32017,24 +32022,29 @@
    ]
   },
   "en": {
-   "titulo": "White House announces US-Vietnam trade deal at G20",
-   "linha_fina": "US government confirmed the signing of the pact during the international summit.",
+   "titulo": "Trump expected to sign trade deal with Vietnam during G20 summit",
+   "linha_fina": "Expectation was confirmed for the event in Florida, where the U.S. leader is also set to meet with Xi Jinping.",
    "corpo": [
-    "The White House announced that President Donald Trump will sign a trade deal with Vietnam during the G20 summit. The official agenda for the event also includes bilateral meetings and diplomatic talks.",
-    "In addition to signing the trade pact with the Vietnamese government, Trump's schedule at the international forum includes a dinner with Chinese President Xi Jinping and meetings with other global leaders."
+    "President Donald Trump is expected to sign a trade agreement with Vietnam during the G20 summit in Florida. The schedule for the international forum also includes a meeting with Chinese President Xi Jinping, alongside talks with other global leaders.",
+    "The official program at the event covers diplomatic discussions and the formalization of the economic pact with the Vietnamese government."
    ],
-   "por_que_importa": "Trade agreements involving global powers and Asian economies can influence global supply chains, international trade routes, and foreign investment flows. Alignment between nations impacts economic dynamics and large-scale bilateral negotiations.",
+   "por_que_importa": "Trade agreements involving global powers and Asian economies have the potential to influence global supply chains, international trade routes, and foreign investment flows. Alignment between nations impacts economic dynamics and large-scale bilateral negotiations.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The complete text and specific details of the trade deal with Vietnam have not yet been disclosed by authorities."
+    "The full text and specific details of the trade agreement with Vietnam have not yet been disclosed by authorities."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "Expected signing of the trade agreement and bilateral meetings during the G20 in Florida."
+    }
+   ],
    "entenda": [
     "Bilateral trade agreements are treaties signed between two countries to reduce tariffs, remove customs barriers, and facilitate the exchange of goods and services."
    ],
    "contexto": [
-    "The G20 summit brings together leaders from the world's major economies to discuss issues of international economic cooperation, trade, and global financial stability."
+    "The G20 summit brings together leaders of the world's major economies to discuss international economic cooperation, trade, and global financial stability."
    ]
   },
   "chapeu": {
@@ -32275,7 +32285,7 @@
   "id": "governo-federal-bloqueia-mais-de-126-mil-bd0feb",
   "slug": "governo-federal-bloqueia-mais-de-126-mil-sites-de-apostas-ilegais-bd0feb",
   "publicado_em": "2026-12-12T20:18:51Z",
-  "atualizado_em": "2026-12-12T20:18:51Z",
+  "atualizado_em": "2026-12-13T01:18:33Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -32287,45 +32297,55 @@
   "origem": "Governo Federal / Secretaria de Comunicação Social",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Governo federal bloqueia mais de 126 mil sites de apostas ilegais",
-   "linha_fina": "Medida foi adotada ao longo do ano de 2026 para combater a atuação de plataformas irregulares no país.",
+   "titulo": "Ministério da Justiça diz ter bloqueado mais de 126 mil sites de bets irregulares em 2026",
+   "linha_fina": "Pasta informou que a ação incluiu também a remoção de 383 aplicativos e notificações a instituições financeiras sobre operações suspeitas.",
    "corpo": [
-    "O governo federal informou o bloqueio de mais de 126 mil endereços eletrônicos de apostas considerados ilegais no decorrer de 2026. A ação faz parte das iniciativas voltadas à fiscalização do setor de apostas online e à remoção de plataformas que operam sem autorização legal no território nacional.",
-    "Os dados consolidados sobre as restrições de acesso foram divulgados por canais oficiais e veículos de imprensa, refletindo o esforço regulatório sobre o mercado de apostas e jogos virtuais."
+    "O Ministério da Justiça e Segurança Pública informou o bloqueio de mais de 126 mil endereços eletrônicos de apostas considerados ilegais ao longo de 2026, além da remoção de 383 aplicativos de plataformas irregulares. Os dados consolidados foram divulgados pela pasta na sexta-feira (11).",
+    "Segundo o ministério, a maior parte das restrições ocorreu após a proibição das apostas no território nacional. Entre 25 de setembro e 7 de dezembro, foram excluídos mais de 87 mil sites e 183 aplicativos. A pasta também relatou o envio de cerca de 1.600 notificações a instituições financeiras sobre operações suspeitas e o encerramento de centenas de contas bancárias associadas a irregularidades."
    ],
-   "por_que_importa": "A fiscalização e o cerco a plataformas irregulares buscam disciplinar o setor de apostas online, o que pode impactar a conformidade das empresas que operam de forma legalizada e alterar o fluxo de recursos no mercado digital.",
+   "por_que_importa": "A fiscalização intensificada busca combater a atuação de plataformas sem autorização legal, refletindo nos fluxos do mercado digital e nas medidas de conformidade exigidas do setor.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Efeitos futuros na arrecadação decorrentes da regulação e o impacto total na operação das empresas envolvidas."
+    "Efeitos futuros na arrecadação decorrentes da regulação e o impacto operacional definitivo para as empresas envolvidas."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-11T00:00:00-03:00",
+     "texto": "Divulgação dos dados consolidados pelo Ministério da Justiça e Segurança Pública sobre o bloqueio de sites e aplicativos de apostas."
+    }
+   ],
    "entenda": [
-    "Plataformas de apostas ilegais são aquelas que operam no país sem a autorização prévia dos órgãos reguladores competentes, descumprindo as exigências legais para o setor."
+    "Plataformas de apostas ilegais operam sem a autorização prévia dos órgãos reguladores competentes, descumprindo as normas estabelecidas para o setor no país."
    ],
    "contexto": [
-    "O mercado de apostas online tem passado por intensa regulação e fiscalização por parte das autoridades federais nos últimos anos, com foco na conformidade das plataformas e na proteção ao consumidor."
+    "O mercado de apostas online passou por intensa fiscalização e por medidas de proibição ao longo de 2026, com foco no cerco a operações irregulares."
    ]
   },
   "en": {
-   "titulo": "Federal government blocks over 126,000 illegal betting websites",
-   "linha_fina": "Action was implemented throughout 2026 to crack down on unauthorized platforms operating in the country.",
+   "titulo": "Ministry of Justice reports blocking over 126,000 irregular betting sites in 2026",
+   "linha_fina": "The agency stated the operation also included removing 383 apps and notifying financial institutions about suspicious activities.",
    "corpo": [
-    "The federal government reported the blocking of more than 126,000 illegal betting web addresses during the course of 2026. The measure is part of regulatory efforts aimed at overseeing the online betting market and removing platforms operating without official authorization.",
-    "Consolidated data regarding the access restrictions were released by official channels and news outlets, highlighting regulatory enforcement within the digital gaming sector."
+    "The Ministry of Justice and Security reported the blocking of more than 126,000 irregular betting web addresses throughout 2026, alongside the removal of 383 applications. Consolidated data were released by the ministry on Friday (11).",
+    "According to the ministry, the majority of restrictions occurred following the ban on betting within the national territory. Between September 25 and December 7, over 87,000 sites and 183 apps were excluded. The agency also reported issuing about 1,600 notifications to financial institutions regarding suspicious operations and closing hundreds of bank accounts linked to irregularities."
    ],
-   "por_que_importa": "Stricter oversight of irregular platforms aims to enforce compliance within the online betting industry, potentially reshaping how companies operate in the market and affecting capital flows in the digital segment.",
+   "por_que_importa": "Intensified oversight aims to curb unauthorized platforms, impacting compliance requirements and digital market dynamics.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Future effects on tax revenues resulting from regulation and the full operational impact on the companies involved."
+    "Future tax revenue effects stemming from the regulation and the ultimate operational impact on the involved companies."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-11T00:00:00-03:00",
+     "texto": "Release of consolidated data by the Ministry of Justice regarding the blocking of betting websites and apps."
+    }
+   ],
    "entenda": [
-    "Illegal betting platforms are entities operating within the country without prior authorization from the competent regulatory agencies, failing to meet legal compliance standards."
+    "Illegal betting platforms operate without prior authorization from competent regulatory bodies, failing to comply with national sector rules."
    ],
    "contexto": [
-    "The online betting market has faced heightened regulation and scrutiny from federal authorities, focusing on platform compliance and consumer protection."
+    "The online betting market underwent intense oversight and prohibition measures throughout 2026, focusing on clamping down on irregular operations."
    ]
   },
   "chapeu": {
@@ -32984,6 +33004,212 @@
     "nome": "The Times of Israel",
     "titulo": "Houthis claim strikes on key Saudi oil sites after deadly bombing of Yemen prison",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSnk4ZHRwbldwRWhmbGNUWThXV01pOWczaDBGY0lybEpxWnFoNkxLV1BxSmFBT1cwcjVTTFp3b3p5RWhpZHNPWW9fRnBacnVLWFlIanVkRVR4clFsNTVjYlBfVTR1enJsRXhoZ3VDVUFBNVRFT3R5bW5xMDlsdC1xU3pkcnhTMEZOUk9LX1prTWl2U3dHcUUxaXlzU1VYZmZ3aGJsUGMzQWRZS0oteGh3NVpXTnlyVUHSAbcBQVVfeXFMUEp5OGR0cG5XcEVoZmxjVFk4V1dNaTlnM2gwRmNJcmxKcVpxaDZMS1dQcUphQU9XMHI1U0xad296eUVoaWRzT1lvX0ZwWnJ1S1hZSGp1ZEVUeHJRbDU1Y2JQX1U0dXpybEV4aGd1Q1VBQTVURU90eW1ucTA5bHQtcVN6ZHJ4UzBGTlJPS19aa01pdlN3R3FFMWl5c1NVWGZmd2hibFBjM0FkWUtKLXhodzVaV055clVB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-sediam-cupula-do-g20-em-miami-com-fo-59d0e1",
+  "slug": "eua-sediam-cupula-do-g20-em-miami-com-foco-em-comercio-e-energia-59d0e1",
+  "publicado_em": "2026-12-13T01:18:22Z",
+  "atualizado_em": "2026-12-13T01:18:22Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "The Guardian, Reuters, AP News",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA sediam cúpula do G20 em Miami com foco em comércio e energia",
+   "linha_fina": "Encontro reúne líderes e representantes de dezenas de países para debater acordos, cadeias de suprimento e tecnologia.",
+   "corpo": [
+    "O governo dos Estados Unidos sedia a cúpula do G20 em Miami, na Flórida, reunindo líderes e representantes de cerca de 35 países para debates sobre o comércio internacional, inteligência artificial e a segurança nas cadeias de suprimento de energia. As negociações preparatórias começaram nesta sexta-feira no resort Trump National Doral.",
+    "A pauta econômica do evento destaca a relação bilateral entre Washington e Pequim. O presidente Donald Trump e o presidente da China, Xi Jinping, devem realizar sua quarta reunião presencial do ano à margem da cúpula, em meio a discussões sobre o prolongamento de uma trégua comercial e ameaças de tarifas sobre produtos chineses.",
+    "O encontro também conta com a presença de ministros e altos funcionários representando nações como a Rússia, enquanto o presidente da Ucrânia, Volodymyr Zelensky, afirmou não ter recebido convite para o fórum. A Casa Branca informou ainda que um acordo comercial com o Vietnã será assinado durante a programação."
+   ],
+   "por_que_importa": "Debates sobre tarifas comerciais e cadeias globais de suprimento entre as maiores economias do mundo influenciam o comércio internacional e a estabilidade de preços de commodities como o petróleo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes finais sobre os termos dos entendimentos comerciais entre Estados Unidos e China que serão discutidos no evento."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "14/12, início oficial da cúpula de líderes do G20 em Miami (Flórida, EUA)."
+    }
+   ],
+   "entenda": [
+    "O G20 é o principal fórum internacional para cooperação econômica, reunindo as maiores economias desenvolvidas e emergentes do planeta."
+   ],
+   "contexto": [
+    "A escolha de Miami como sede reflete o papel da região como polo diplomático e de investimentos no continente sob a atual administração americana."
+   ]
+  },
+  "en": {
+   "titulo": "US Hosts G20 Summit in Miami Highlighting Trade and Energy",
+   "linha_fina": "Leaders and officials from dozens of countries gather in Florida to discuss global economic growth, tariffs, and technology.",
+   "corpo": [
+    "The United States government is hosting the G20 summit in Miami, Florida, bringing together leaders and representatives from approximately 35 countries to discuss international trade, artificial intelligence, and energy supply chain security. Preparatory talks began on Friday at the Trump National Doral resort.",
+    "The economic agenda highlights bilateral relations between Washington and Beijing. President Donald Trump and Chinese President Xi Jinping are expected to hold their fourth face-to-face meeting of the year on the sidelines of the summit, amid discussions over extending a trade truce and previous tariff threats on Chinese goods.",
+    "The gathering also includes high-ranking officials representing nations such as Russia, while Ukrainian President Volodymyr Zelensky stated he was not invited to the forum. The White House reported that a trade agreement with Vietnam is scheduled to be signed during the event."
+   ],
+   "por_que_importa": "Discussions on trade tariffs and global supply chains among major economies directly impact international commerce and commodity price stability.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Final details regarding the scope of trade understandings between the United States and China to be discussed during the event."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "December 14, official start of the G20 leaders' summit in Miami (Florida, USA)."
+    }
+   ],
+   "entenda": [
+    "The G20 is the primary international forum for economic cooperation, bringing together the world's major developed and emerging economies."
+   ],
+   "contexto": [
+    "Miami's selection as the host reflects the region's rising status as a diplomatic and investment hub under the current U.S. administration."
+   ]
+  },
+  "chapeu": {
+   "pt": "G20",
+   "en": "G20"
+  },
+  "empresa": null,
+  "tags": [
+   "g20",
+   "eua",
+   "china",
+   "comercio",
+   "energia"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Xi Jinping",
+   "Vladimir Putin",
+   "Sergey Lavrov",
+   "Volodymyr Zelensky",
+   "Vietnã"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+    "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFVRbWN1MTU5alk2c0twX09hZUdGRVAtYlFhQVRYajJ2LThPSEVBNW41VVd3akdyamlpYUVxdWNjVUdIeG82QWVTSjRiX255bDdiYjFsd201TzdrX1A5Q08wNUlkMER6SU5BeG5wWjNnOEJZSUtCV21aNUhpV0VVU0tOVGlwaGpCZml4bS1VVFhiSmNMUUpwYVd0aDVINXJrdzJuM2xvRjN4LTlvYkItanpmcGN5aEowWnFN?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "usda-mantem-safra-brasileira-de-soja-em--ef5b6d",
+  "slug": "usda-mantem-safra-brasileira-de-soja-em-186-milhoes-de-toneladas-ef5b6d",
+  "publicado_em": "2026-12-13T01:18:51Z",
+  "atualizado_em": "2026-12-13T01:18:51Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "canal_impacto": "commodities",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "USDA (Relatório WASDE)",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "USDA mantém safra brasileira de soja em 186 milhões de toneladas",
+   "linha_fina": "Relatório de dezembro do departamento americano preserva a projeção para o ciclo produtivo.",
+   "corpo": [
+    "O Departamento de Agricultura dos Estados Unidos (USDA) manteve a estimativa para a safra de soja do Brasil em 186 milhões de toneladas na safra 2026/27, conforme dados divulgados em seu relatório mensal de dezembro.",
+    "A publicação do órgão norte-americano também indicou o registro de novas vendas do grão produzido nos Estados Unidos para o mercado chinês durante o período avaliado pelas agências."
+   ],
+   "por_que_importa": "A projeção da safra brasileira e o volume de exportações dos concorrentes globais influenciam a formação de preços internacionais das commodities agrícolas e o fluxo cambial de países exportadores.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O que é o USDA: Departamento de Agricultura dos Estados Unidos, responsável por formular políticas agropecuárias e divulgar estatísticas globais de safra."
+   ],
+   "contexto": [
+    "O relatório WASDE (World Agricultural Supply and Demand Estimates), publicado mensalmente pelo USDA, serve como principal referência global para o monitoramento de oferta, demanda e estoques de grãos."
+   ]
+  },
+  "en": {
+   "titulo": "USDA keeps Brazil's soybean crop at 186 million tons",
+   "linha_fina": "December report from the US department maintains the projection for the production cycle.",
+   "corpo": [
+    "The United States Department of Agriculture (USDA) kept its estimate for Brazil's soybean crop at 186 million tons for the 2026/27 season, according to data released in its monthly December report.",
+    "The publication by the US agency also indicated the registration of new sales of grain produced in the United States to the Chinese market during the period evaluated by agencies."
+   ],
+   "por_que_importa": "The projection of the Brazilian crop and the export volume of global competitors influence international agricultural commodity prices and the exchange flow of exporting countries.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "What the USDA is: The United States Department of Agriculture, responsible for formulating agricultural policies and releasing global crop statistics."
+   ],
+   "contexto": [
+    "The WASDE (World Agricultural Supply and Demand Estimates) report, published monthly by the USDA, serves as the main global reference for monitoring grain supply, demand, and stocks."
+   ]
+  },
+  "chapeu": {
+   "pt": "Agronegócio",
+   "en": "Agribusiness"
+  },
+  "empresa": null,
+  "tags": [
+   "soja",
+   "usda",
+   "china",
+   "agro",
+   "exportacao"
+  ],
+  "entidades": [
+   "USDA",
+   "China",
+   "Brasil",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "USDA mantém safra de soja e vendas avançam",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BVmcyWDc0LUx6dEZnY2MzX1FPdi14d1ZIdFBycUw4SFdXSC1veFFDeUhyb0lzdENuM0ZOWlJTUjlicVVuNzd3WHpKWXJaaEp0OTNtQ1R5anI2NTV0ZW5FcTVSN3Z6akYtcVNKczB4cGJ0ZTBzLVJn?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agrolink",
+    "titulo": "USDA mantém safra de soja do Brasil em 186 milhões de t",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaU9LWFN6aUJIWER6bWpnTmw5aURSYUNWQ2p2VWhfYlMzOUg4VDdDdjAyMWhWV29WMGs5Zy1EeVFxMlFoeU45LVRzbS1xbkE4RTVsM2JkZkhCUU1EVktpbW5mM09HVUhyVE1xSkV2aGYzYWJ3R0hBbTNrUGVwU1BZOEtuOU1MNWg4Sk9PeFZRajRhMEwxVTNrRTdtUkdoX3pIaERnN3ZoOA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "USDA mantém estimativas de safras de soja e milho do Brasil em 2026/27",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5maXBGRkZIdXNQSFdWLWFsSVVuZllybzVpekd3Uy1KVXpabWdtaDk4dnJVUHpzenhhREJiMlpsYXdkRzZCZVFGWE51UzdhVXp4bFhDTkY2b05LcklkNGNLWkdhaS1BLVNJUkNwTHVB?oc=5",
     "tipo": "checagem"
    }
   ],
