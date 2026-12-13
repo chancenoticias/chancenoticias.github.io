@@ -5,6 +5,12 @@
 <div class="search-row"><input id="q" type="search" placeholder="{{ t.search }}" aria-label="{{ t.search }}" data-busca="{{ root }}{{ 'busca.html' if lang == 'pt' else 'en/search.html' }}"></div>
 
 <div id="portal">
+  {% if escopo == 'global' %}
+  <a class="op-faixa" href="{{ root }}{{ coluna.url[lang] if coluna else ('opiniao/index.html' if lang == 'pt' else 'en/opinion/index.html') }}">
+    <span class="op-nome">♟️ {{ t.op_title }}</span> <span class="op-sub">· {{ t.op_sub }} · {{ t.op_when }}</span>
+    {% if coluna %}<span class="op-tit">{{ coluna[lang].titulo }} ›</span>{% endif %}
+  </a>
+  {% endif %}
   {% if destaques %}
   <section class="hero-row">
     {% set a = destaques[0] %}
@@ -31,14 +37,6 @@
   </section>
   {% endif %}
 
-  {% if coluna and escopo == 'global' %}
-  <section class="box op-home">
-    <p class="kicker op-kicker">✍️ {{ t.op_title }} · {{ coluna.data[8:10] }}/{{ coluna.data[5:7] }}</p>
-    <h2><a href="{{ root }}{{ coluna.url[lang] }}">{{ coluna[lang].titulo }}</a></h2>
-    <p class="dek">{{ coluna[lang].linha_fina }}</p>
-    <p class="small"><a href="{{ root }}{{ coluna.url[lang] }}">{{ t.op_read }} ›</a> · <a href="{{ root }}{{ 'opiniao/index.html' if lang == 'pt' else 'en/opinion/index.html' }}">{{ t.op_more }}</a></p>
-  </section>
-  {% endif %}
 
   <section class="two-col">
     <div class="latest">

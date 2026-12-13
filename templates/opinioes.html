@@ -3,7 +3,7 @@
 {% block other_lang %}{{ root }}{{ 'en/opinion/index.html' if lang == 'pt' else 'opiniao/index.html' }}{% endblock %}
 {% block main %}
 <article class="story">
-  <h1>✍️ {{ t.op_title }}</h1>
+  <h1>♟️ {{ t.op_title }} <span class="op-sub">· {{ t.op_sub }}</span></h1>
   <p class="dek">{{ t.op_about }}</p>
   <ul class="latest-list">{% for c in colunas %}<li><time class="hm">{{ c.data[8:10] }}/{{ c.data[5:7] }}</time><div><a href="{{ root }}{{ c.url[lang] }}">{{ c[lang].titulo }}</a><p class="small">{{ c[lang].linha_fina }}</p></div></li>{% else %}<li>{{ t.op_none }}</li>{% endfor %}</ul>
 </article>

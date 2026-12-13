@@ -10,7 +10,7 @@
 {% block main %}
 <article class="story opiniao">
   {% if rascunho %}<p class="box aviso"><strong>{{ t.op_draft }}</strong></p>{% endif %}
-  <p class="kicker op-kicker">✍️ {{ t.op_title }}</p>
+  <p class="kicker op-kicker">♟️ {{ t.op_title }} <span class="op-sub">· {{ t.op_sub }}</span></p>
   <h1>{{ L.titulo }}</h1>
   {% if L.linha_fina %}<p class="dek big">{{ L.linha_fina }}</p>{% endif %}
   <p class="small">{{ t.op_byline }} · <time data-rel="{{ c.publicado_em }}">{{ c.publicado_em }}</time></p>
