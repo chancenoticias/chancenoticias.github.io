@@ -31,6 +31,15 @@
   </section>
   {% endif %}
 
+  {% if coluna and escopo == 'global' %}
+  <section class="box op-home">
+    <p class="kicker op-kicker">✍️ {{ t.op_title }} · {{ coluna.data[8:10] }}/{{ coluna.data[5:7] }}</p>
+    <h2><a href="{{ root }}{{ coluna.url[lang] }}">{{ coluna[lang].titulo }}</a></h2>
+    <p class="dek">{{ coluna[lang].linha_fina }}</p>
+    <p class="small"><a href="{{ root }}{{ coluna.url[lang] }}">{{ t.op_read }} ›</a> · <a href="{{ root }}{{ 'opiniao/index.html' if lang == 'pt' else 'en/opinion/index.html' }}">{{ t.op_more }}</a></p>
+  </section>
+  {% endif %}
+
   <section class="two-col">
     <div class="latest">
       <h2 class="block-title">{{ t.latest }}</h2>

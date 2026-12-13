@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% set L = c[lang] %}
+{% block title %}{{ L.titulo }} — {{ t.op_title }} — {{ t.site }}{% endblock %}
+{% block desc %}{{ L.linha_fina }}{% endblock %}
+{% block head %}{% if rascunho %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<meta property="og:title" content="{{ t.op_title }}: {{ L.titulo }}"><meta property="og:description" content="{{ L.linha_fina }}">
+<meta property="og:type" content="article"><meta property="og:url" content="{{ site_url }}{{ c.url[lang] }}">
+<meta property="og:image" content="{{ site_url }}{{ og_site }}"><meta property="og:image:width" content="256"><meta property="og:image:height" content="256">{% endblock %}
+{% block other_lang %}{{ root }}{{ ('en/opinion/' if lang == 'pt' else 'opiniao/') ~ c.slug ~ '.html' }}{% endblock %}
+{% block main %}
+<article class="story opiniao">
+  {% if rascunho %}<p class="box aviso"><strong>{{ t.op_draft }}</strong></p>{% endif %}
+  <p class="kicker op-kicker">✍️ {{ t.op_title }}</p>
+  <h1>{{ L.titulo }}</h1>
+  {% if L.linha_fina %}<p class="dek big">{{ L.linha_fina }}</p>{% endif %}
+  <p class="small">{{ t.op_byline }} · <time data-rel="{{ c.publicado_em }}">{{ c.publicado_em }}</time></p>
+  <div class="op-corpo">
+  {% for p in L.corpo %}{% if p.startswith('## ') %}<h2>{{ p[3:] }}</h2>{% else %}<p>{{ p }}</p>{% endif %}{% endfor %}
+  </div>
+  {% if L.cenarios %}
+  <section class="op-cenarios">
+    <h2>🧭 {{ t.op_scenarios }}</h2>
+    {% for s in L.cenarios %}
+    <div class="box op-cenario">
+      <h3>{{ s.titulo }}</h3>
+      {% if s.condicao %}<p><strong>{{ t.op_if }}</strong> {{ s.condicao }}</p>{% endif %}
+      {% if s.desdobramento %}<p><strong>{{ t.op_then }}</strong> {{ s.desdobramento }}</p>{% endif %}
+      {% if s.brasil %}<p><strong>{{ t.op_brazil }}</strong> {{ s.brasil }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+  {% if L.caminhos %}
+  <aside class="box anote"><h3>🇧🇷 {{ t.op_paths }}</h3><ul>{% for x in L.caminhos %}<li>{{ x }}</li>{% endfor %}</ul></aside>
+  {% endif %}
+  {% if c.base %}
+  <h3>{{ t.op_based }}</h3>
+  <ul class="fontes">{% for b in c.base %}<li>{% if b.url %}<a href="{{ b.url if b.url.startswith('http') else root ~ b.url }}">{{ b.titulo }}</a>{% else %}{{ b.titulo }}{% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+  <aside class="box aviso"><p>{{ t.op_disclaimer }}</p></aside>
+  {% if outras %}<h3>{{ t.op_more }}</h3><ul class="fontes">{% for o in outras %}<li><a href="{{ root }}{{ o.url[lang] }}">{{ o[lang].titulo }}</a> <span class="small">· {{ o.data }}</span></li>{% endfor %}</ul>{% endif %}
+</article>
+{% endblock %}

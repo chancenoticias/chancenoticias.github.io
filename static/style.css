@@ -236,3 +236,12 @@ table.basis td.num{text-align:right;font-weight:600}
 .setor .empresas .ticker-tag{margin:0 4px 0 0;display:inline-block}
 .setor p{margin:6px 0}
 .box.aviso{font-size:13px;color:var(--muted)}
+
+/* Opinião do Chance */
+.op-kicker{color:#e67e22}
+.op-home{border-left:4px solid #e67e22}
+.op-home h2{margin:2px 0 4px;font-size:21px}
+.opiniao .op-corpo p{font-size:18px;line-height:1.65}
+.opiniao .op-corpo h2{font-size:20px;margin:26px 0 8px}
+.op-cenario{border-left:4px solid #7f8c8d}
+.box.op-cenario h3{margin:0 0 6px;font-size:16px;text-transform:none;letter-spacing:0}

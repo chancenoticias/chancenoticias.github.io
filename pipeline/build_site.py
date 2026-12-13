@@ -39,7 +39,7 @@ TXT = {
                tip_partial="O núcleo se confirmou, mas há detalhes sem confirmação.",
                tip_data="Números de mercado de fonte de dados, não de checagem jornalística.",
                basis="Base da checagem", official_src="Fonte oficial", independent="Veículos independentes",
-               known="O que sabemos", impact="Impacto no mercado (B3)", back_story="voltar à matéria", tend_favoravel="tende a ser favorável", tend_desfavoravel="tende a pressionar", tend_neutro="efeito neutro ou incerto", companies_in="Principais empresas do setor", per_source="Avaliação atribuída a:", own_reading="Leitura do mecanismo econômico feita pelo Chance a partir da notícia.", watch="O que acompanhar", sources_label="Fontes", impact_disclaimer="Conteúdo informativo, com avaliações por setor e em linguagem condicional. Os tickers apenas identificam as principais empresas de cada setor. Não é recomendação de compra, venda ou manutenção de ativos (Resolução CVM 20).", see_impact="Impacto no mercado (B3)", note_it="Para anotar", explain="Entenda", context="Em detalhe", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
+               op_title="Opinião do Chance", op_byline="Análise e opinião do Chance", op_scenarios="Cenários possíveis", op_if="Se:", op_then="Então:", op_brazil="Para o Brasil:", op_paths="O que o Brasil poderia fazer, na nossa visão", op_based="Fatos em que esta opinião se apoia", op_more="Outras colunas", op_draft="RASCUNHO — ainda não publicado. Esta página não aparece no site.", op_disclaimer="Texto de opinião do Chance, separado do noticiário. Os cenários são condicionais — mostram para onde os fatos podem levar se as condições se mantiverem, não previsões. Não é recomendação de investimento (Resolução CVM 20) nem apoio a partido ou político.", op_about="Todo dia às 18h: o quadro geopolítico e da economia global, os cenários possíveis e como o Brasil se encaixa — na visão do Chance.", op_none="A primeira coluna sai em breve.", op_read="Ler a coluna", known="O que sabemos", impact="Impacto no mercado (B3)", back_story="voltar à matéria", tend_favoravel="tende a ser favorável", tend_desfavoravel="tende a pressionar", tend_neutro="efeito neutro ou incerto", companies_in="Principais empresas do setor", per_source="Avaliação atribuída a:", own_reading="Leitura do mecanismo econômico feita pelo Chance a partir da notícia.", watch="O que acompanhar", sources_label="Fontes", impact_disclaimer="Conteúdo informativo, com avaliações por setor e em linguagem condicional. Os tickers apenas identificam as principais empresas de cada setor. Não é recomendação de compra, venda ou manutenção de ativos (Resolução CVM 20).", see_impact="Impacto no mercado (B3)", note_it="Para anotar", explain="Entenda", context="Em detalhe", open_q="O que ainda falta confirmar", earlier="Antes, sobre o mesmo assunto",
                corrections="Correções", contact="Contato", m_links="Links consultados", m_outlets="Veículos", m_origins="Origens independentes",
                m_primary="Fonte primária", m_found="localizada", m_not_found="não localizada", m_reproduced="Reproduzem agência", how_we_check="Entenda os critérios", see_company="ver tudo sobre"),
     "en": dict(site="Chance", tagline="Market news, checked: sources, context and economy",
@@ -63,7 +63,7 @@ TXT = {
                tip_partial="The core is confirmed, but some details are not.",
                tip_data="Market figures from a data provider, not a journalistic check.",
                basis="Verification basis", official_src="Official source", independent="Independent outlets",
-               known="What we know", impact="Market impact (B3)", back_story="back to the story", tend_favoravel="tends to be favorable", tend_desfavoravel="tends to weigh", tend_neutro="neutral or uncertain", companies_in="Main listed companies in the sector", per_source="Assessment attributed to:", own_reading="Chance's reading of the economic mechanism, based on the story.", watch="What to watch", sources_label="Sources", impact_disclaimer="Informational content, with sector-level assessments in conditional language. Tickers only identify the main companies in each sector. Not a recommendation to buy, sell or hold any asset (CVM Resolution 20).", see_impact="Market impact (B3)", note_it="Key details", explain="Explainer", context="In detail", open_q="Still to be confirmed", earlier="Earlier on this story",
+               op_title="Chance's View", op_byline="Analysis and opinion by Chance", op_scenarios="Possible scenarios", op_if="If:", op_then="Then:", op_brazil="For Brazil:", op_paths="What Brazil could do, in our view", op_based="Facts this opinion rests on", op_more="More columns", op_draft="DRAFT — not published yet. This page is not linked on the site.", op_disclaimer="Opinion piece by Chance, separate from the news coverage. Scenarios are conditional — they show where the facts may lead if conditions hold, not forecasts. Not investment advice (CVM Resolution 20) nor support for any party or politician.", op_about="Every day at 6 p.m. (Brasília): the geopolitical and global-economy picture, possible scenarios and where Brazil fits — in Chance's view.", op_none="The first column is coming soon.", op_read="Read the column", known="What we know", impact="Market impact (B3)", back_story="back to the story", tend_favoravel="tends to be favorable", tend_desfavoravel="tends to weigh", tend_neutro="neutral or uncertain", companies_in="Main listed companies in the sector", per_source="Assessment attributed to:", own_reading="Chance's reading of the economic mechanism, based on the story.", watch="What to watch", sources_label="Sources", impact_disclaimer="Informational content, with sector-level assessments in conditional language. Tickers only identify the main companies in each sector. Not a recommendation to buy, sell or hold any asset (CVM Resolution 20).", see_impact="Market impact (B3)", note_it="Key details", explain="Explainer", context="In detail", open_q="Still to be confirmed", earlier="Earlier on this story",
                corrections="Corrections", contact="Contact", m_links="Links checked", m_outlets="Outlets", m_origins="Independent origins",
                m_primary="Primary source", m_found="found", m_not_found="not found", m_reproduced="Reproducing a wire", how_we_check="How we verify", see_company="all about"),
 }
@@ -315,6 +315,24 @@ def build(artigos, max_home=80):
                                     f'<meta http-equiv="refresh" content="0; url={alvo}"><link rel="canonical" href="{alvo}">'
                                     f'<a href="{alvo}">Esta matéria foi incorporada a outra. Abrir.</a>', encoding="utf-8")
 
+    # Opinião do Chance (coluna diária das 18h): data/colunas.json; rascunhos só em rascunho/ (noindex, sem link)
+    colunas = sorted(load_json("colunas.json", []) or [], key=lambda c: c.get("publicado_em", ""), reverse=True)
+    for c in colunas:
+        c["url"] = {"pt": f"opiniao/{c['slug']}.html", "en": f"en/opinion/{c['slug']}.html"}
+        c.setdefault("data", c.get("publicado_em", "")[:10])
+    publicadas = [c for c in colunas if c.get("status") == "publicada"]
+    for c in colunas:
+        if c.get("status") == "publicada":
+            outras = [o for o in publicadas if o is not c][:5]
+            render("opiniao.html", c["url"]["pt"], "pt", "../", c=c, outras=outras, rascunho=False)
+            render("opiniao.html", c["url"]["en"], "en", "../../", c=c, outras=outras, rascunho=False)
+        else:
+            render("opiniao.html", f"rascunho/{c['slug']}.html", "pt", "../", c=c, outras=[], rascunho=True)
+            render("opiniao.html", f"rascunho/en-{c['slug']}.html", "en", "../", c=c, outras=[], rascunho=True)
+    render("opinioes.html", "opiniao/index.html", "pt", "../", colunas=publicadas)
+    render("opinioes.html", "en/opinion/index.html", "en", "../../", colunas=publicadas)
+    comum["coluna"] = publicadas[0] if publicadas else None
+
     portal = montar_portal(artigos[:max_home])
     render("index.html", "index.html", "pt", "", escopo="global", **portal)
     render("index.html", "en/index.html", "en", "../", escopo="global", **portal)
@@ -358,7 +376,7 @@ def build(artigos, max_home=80):
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
     lastmod = {site_url + a["url"][l]: (a.get("atualizado_em") or a["publicado_em"]) for a in artigos for l in ("pt", "en")}
-    urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html", site_url + "busca.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")]
+    urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html", site_url + "busca.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")] + [site_url + c["url"][l] for c in publicadas for l in ("pt", "en")]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{escape(u)}</loc>{('<lastmod>' + lastmod[u] + '</lastmod>') if u in lastmod else ''}</url>" for u in urls) + "</urlset>", encoding="utf-8")
     # sitemap de notícias (Google News): só as matérias das últimas 48 horas
