@@ -201,7 +201,16 @@ CONTATO = "supwhta@gmail.com"
 _STOP = set("a o e de da do das dos em no na nos nas para por com que se um uma ao à as os é foi será the of and to in on for".split())
 
 
+def _texto(x):
+    """Item de quadro às vezes vem como objeto ({"termo":..,"definicao":..}); vira texto corrido."""
+    if isinstance(x, dict):
+        v = [str(v) for v in x.values() if v]
+        return ": ".join(v[:2]) + (" " + " ".join(v[2:]) if len(v) > 2 else "")
+    return x if isinstance(x, str) else str(x or "")
+
+
 def _tokens(t):
+    t = _texto(t)
     return {w for w in re.findall(r"[a-z0-9]+", strip_accents((t or "").lower())) if len(w) > 2 and w not in _STOP}
 
 
@@ -241,7 +250,7 @@ def limpar_redundancia(a):
             L["anote"] = itens
         for k in ("anote", "em_aberto", "entenda", "sabemos", "contexto"):
             if L.get(k):
-                L[k] = [x for x in L[k] if novo(x)]
+                L[k] = [_texto(x) for x in L[k] if novo(x)]
         if L.get("por_que_importa") and not novo(L["por_que_importa"], 0.75):
             L["por_que_importa"] = None
 
