@@ -32889,6 +32889,12 @@
     "titulo": "Carney says Canada has concluded free trade negotiations with India as PM Modi visits",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQblJHZjRXMnhXV3g5QmpsdEtWYU84NWJqX19ZYXgwZXlHR1VLRm5wZXlSRktpTmVCcllCakx6eG9YaEI0OTh2WFpELWVMQnV1VjZucjNwSm1CM0c4RWlONklPMWxDbHJTZm5qM25weTI3UWZmdDdTR1NoNXVGUGVsdjlWQ21Ld2VYYVJtYjlCeUpmbm9hOU9fVWl4cnc1UE9XUzNR?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Canadá e Índia acertam acordo comercial com redução de tarifas agrícolas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/canada-e-india-acertam-acordo-comercial-com-reducao-de-tarifas-agricolas.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -34603,7 +34609,7 @@
   "id": "fed-kashkari-afirma-nao-ver-sinais-de-bo-ecd172",
   "slug": "fed-kashkari-afirma-nao-ver-sinais-de-bolha-no-setor-de-inteligencia-a-ecd172",
   "publicado_em": "2026-12-13T17:18:15Z",
-  "atualizado_em": "2026-12-13T17:18:15Z",
+  "atualizado_em": "2026-12-13T20:27:28Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -34615,41 +34621,53 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Fed: Kashkari afirma não ver sinais de bolha no setor de inteligência artificial",
-   "linha_fina": "Presidente do Fed de Minneapolis pontua que ganhos reais de produtividade diferenciam o atual momento da especulação da bolha ponto com dos anos 1990.",
+   "titulo": "Fed: Kashkari não vê sinais de bolha na inteligência artificial, mas aponta risco de erros",
+   "linha_fina": "Presidente do Fed de Minneapolis destaca em entrevista que ganhos reais de produtividade diferenciam o setor da bolha ponto-com, embora admita a possibilidade de investimentos equivocados no curto prazo.",
    "corpo": [
-    "O presidente do Federal Reserve Bank de Minneapolis, Neel Kashkari, declarou não enxergar indícios de que o setor de inteligência artificial constitua uma bolha completa.",
-    "Segundo o dirigente, o segmento é sustentado por ganhos reais de produtividade, fator que o distancia do cenário de especulação financeira visto na década de 1990 com as empresas ponto com."
+    "O presidente do Federal Reserve Bank de Minneapolis, Neel Kashkari, afirmou neste domingo (13) não enxergar indícios de que o setor de inteligência artificial constitua uma bolha completa.",
+    "Durante entrevista ao programa \"Face the Nation\", da rede CBS, o dirigente pontuou que o segmento é sustentado por aplicações práticas e ganhos reais de produtividade, afastando-se do cenário especulativo visto na década de 1990 com as empresas ponto-com.",
+    "Apesar do otimismo quanto ao impacto de longo prazo na economia norte-americana, Kashkari ponderou que o processo pode incluir contratempos e aportes incorretos no curto prazo."
    ],
    "por_que_importa": "A avaliação de dirigentes do banco central norte-americano sobre setores de alta tecnologia ajuda a dimensionar a percepção de riscos sistêmicos e estabilidade financeira nos Estados Unidos, influenciando o apetite global por risco.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-13T15:21:00-03:00",
+     "texto": "Neel Kashkari participou do programa \"Face the Nation\", da CBS, para comentar sobre o mercado de tecnologia."
+    }
+   ],
    "entenda": [
     "O Federal Reserve (Fed) é o banco central dos Estados Unidos, responsável por conduzir a política monetária e zelar pela estabilidade do sistema financeiro do país."
    ],
    "contexto": [
-    "A comparação com a bolha ponto com dos anos 1990 é recorrente entre analistas ao avaliarem a sustentaçã de valuations elevados em empresas de tecnologia e semicondutores associados à inteligência artificial."
+    "A comparação com a bolha ponto-com dos anos 1990 é recorrente entre analistas ao avaliarem a sustentação de valuations elevados em empresas de tecnologia e semicondutores associados à inteligência artificial."
    ]
   },
   "en": {
-   "titulo": "Fed's Kashkari sees no signs of complete bubble in AI industry",
-   "linha_fina": "Minneapolis Fed President points to real productivity gains that separate the current market from 1990s dotcom speculation.",
+   "titulo": "Fed's Kashkari Sees No AI Bubble Signals, Citing Productivity Gains",
+   "linha_fina": "Minneapolis Fed President points out real productivity gains differentiate the current sector from the dot-com era, while acknowledging potential near-term misallocations.",
    "corpo": [
-    "Federal Reserve Bank of Minneapolis President Neel Kashkari stated that he is not currently seeing signs that the artificial intelligence industry is a complete bubble.",
-    "According to the official, the sector is backed by real productivity gains, separating it from the dotcom speculation seen in the 1990s."
+    "Federal Reserve Bank of Minneapolis President Neel Kashkari stated on Sunday (13) that he currently sees no signs that the artificial intelligence sector represents a complete bubble.",
+    "During an interview on CBS's \"Face the Nation,\" the official noted that the industry is supported by practical uses and tangible productivity gains, distancing it from the speculative environment of the 1990s dot-com era.",
+    "Despite expressing long-term optimism regarding AI's boost to the U.S. economy, Kashkari cautioned that the short-term path may involve setbacks and misguided investments."
    ],
-   "por_que_importa": "Assessments from central bank officials regarding high-tech sectors help gauge perceptions of systemic risk and financial stability in the United States, influencing global risk appetite.",
+   "por_que_importa": "Assessments from U.S. central bank officials regarding high-tech sectors help gauge perceptions of systemic risk and financial stability, influencing global risk appetite.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-13T15:21:00-03:00",
+     "texto": "Neel Kashkari appeared on CBS's 'Face the Nation' to discuss the technology market."
+    }
+   ],
    "entenda": [
-    "The Federal Reserve is the central bank of the United States, responsible for conducting monetary policy and safeguarding the stability of the country's financial system."
+    "The Federal Reserve (Fed) is the central bank of the United States, responsible for conducting monetary policy and overseeing financial system stability."
    ],
    "contexto": [
-    "Comparisons to the 1990s dotcom bubble are frequent among analysts assessing high valuations in technology companies tied to artificial intelligence."
+    "Comparisons to the 1990s dot-com bubble are frequently used by analysts evaluating high valuations in AI-related technology and semiconductor companies."
    ]
   },
   "chapeu": {
@@ -35292,10 +35310,10 @@
   "comentario": null
  },
  {
-  "id": "presidente-da-china-chega-a-miami-para-c-b9382a",
-  "slug": "presidente-da-china-chega-a-miami-para-cupula-do-g20-b9382a",
-  "publicado_em": "2026-12-13T20:17:33Z",
-  "atualizado_em": "2026-12-13T20:17:33Z",
+  "id": "xi-jinping-chega-a-miami-para-cupula-do--b9382a",
+  "slug": "xi-jinping-chega-a-miami-para-cupula-do-g20-e-encontro-com-donald-trum-b9382a",
+  "publicado_em": "2026-12-13T20:24:22Z",
+  "atualizado_em": "2026-12-13T20:24:22Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 7,
@@ -35304,66 +35322,73 @@
   "formato": "padrao",
   "veredito": "confirmado",
   "origem_unica": false,
-  "origem": "Agências de notícias e cobertura internacional",
+  "origem": "Agências de notícias internacionais e veículos de imprensa globais e locais",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Presidente da China chega a Miami para cúpula do G20",
-   "linha_fina": "Xi Jinping desembarca nos Estados Unidos para o encontro de líderes internacionais.",
+   "titulo": "Xi Jinping chega a Miami para cúpula do G20 e encontro com Donald Trump",
+   "linha_fina": "Presidente da China realiza sua segunda viagem aos Estados Unidos no ano a convite do líder americano.",
    "corpo": [
-    "O presidente da China, Xi Jinping, desembarcou em Miami para participar da cúpula do G20.",
-    "A viagem marca o segundo deslocamento do líder chinês aos Estados Unidos no ano, realizado a convite do presidente norte-americano Donald Trump.",
-    "A programação da cúpula reúne líderes internacionais para debates econômicos e diplomáticos."
+    "O presidente da China, Xi Jinping, desembarcou em Miami para participar da cúpula do G20. Esta é a segunda viagem do mandatário chinês aos Estados Unidos no ano.",
+    "A visita ocorre a convite do presidente americano, Donald Trump. A agenda oficial inclui encontros bilaterais e um jantar entre os chefes de Estado."
    ],
-   "por_que_importa": "Reuniões entre chefes de Estado de grandes economias influenciam o tom de acordos comerciais e diretrizes multilaterais, com potenciais reflexos nos mercados globais.",
+   "por_que_importa": "Reuniões entre as maiores economias globais influenciam o comércio internacional, acordos tarifários e o apetite por risco nos mercados financeiros.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Detalhes de eventuais acordos bilaterais firmados durante o evento."
+    "Desdobramentos ou acordos decorrentes das conversas bilaterais e do encontro com Donald Trump."
    ],
-   "anote": [],
-   "entenda": [
-    "O G20 é o fórum de cooperação econômica internacional que integra as principais economias desenvolvidas e emergentes do planeta."
+   "anote": [
+    {
+     "quando": null,
+     "texto": "Jantar entre Xi Jinping e Donald Trump programado para terça-feira em Miami."
+    }
    ],
+   "entenda": [],
    "contexto": [
-    "O G20 reúne as maiores economias do mundo para discutir temas globais de cooperação financeira e desenvolvimento."
+    "A cúpula do G20 reúne líderes das principais economias desenvolvidas e em desenvolvimento para debater temas globais de cooperação econômica e financeira."
    ]
   },
   "en": {
-   "titulo": "Chinese President Xi Jinping arrives in Miami for G20 summit",
-   "linha_fina": "Xi Jinping lands in the United States for the international leaders' meeting.",
+   "titulo": "Xi Jinping arrives in Miami for G20 summit and meeting with Donald Trump",
+   "linha_fina": "Chinese president makes his second trip to the United States this year at the invitation of the American leader.",
    "corpo": [
-    "Chinese President Xi Jinping has arrived in Miami to attend the G20 summit.",
-    "The trip marks the Chinese leader's second visit to the United States this year, following an invitation from US President Donald Trump.",
-    "The summit brings together international leaders for economic and diplomatic discussions."
+    "Chinese President Xi Jinping has landed in Miami to attend the G20 summit. This marks the Chinese leader's second trip to the United States this year.",
+    "The visit takes place at the invitation of U.S. President Donald Trump. The official agenda features bilateral meetings and a dinner between the heads of state."
    ],
-   "por_que_importa": "Meetings between heads of state of major economies influence trade agreements and multilateral guidelines, with potential impacts on global markets.",
+   "por_que_importa": "Meetings between the world's largest economies influence international trade, tariff agreements, and risk sentiment across financial markets.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Details of any bilateral agreements reached during the event."
+    "Outcomes or agreements resulting from the bilateral talks and the meeting with Donald Trump."
    ],
-   "anote": [],
-   "entenda": [
-    "The G20 is the international economic cooperation forum that brings together the world's major developed and emerging economies."
+   "anote": [
+    {
+     "quando": null,
+     "texto": "Dinner between Xi Jinping and Donald Trump scheduled for Tuesday in Miami."
+    }
    ],
+   "entenda": [],
    "contexto": [
-    "The G20 brings together the world's largest economies to discuss global issues of financial cooperation and development."
+    "The G20 summit brings together leaders from major developed and developing economies to discuss global issues on economic and financial cooperation."
    ]
   },
   "chapeu": {
-   "pt": "G20",
-   "en": "G20"
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
   },
   "empresa": null,
   "tags": [
-   "g20",
    "china",
-   "estados-unidos",
+   "eua",
+   "g20",
    "economia"
   ],
   "entidades": [
    "Xi Jinping",
-   "Donald Trump"
+   "Donald Trump",
+   "China",
+   "Estados Unidos",
+   "Miami"
   ],
   "foto": null,
   "fontes": [
@@ -35380,122 +35405,20 @@
     "tipo": "checagem"
    },
    {
-    "nome": "CGTN",
+    "nome": "Anadolu Ajansı",
     "titulo": "Chinese President Xi Jinping arrives in Miami for G20 summit",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTVkdjZiNktBbGFwRlRuQWhfX1djQVh4LU1TV1JFbDRVUl9wd0dSM3JDaWtBdUY1clRIazhYZng4R2gwUVN4VnktcWJOck5BcmktcXVqdmhfM0ZaTEpWczNaV252YnlNQzRrYVhzU1ZZMGdWRGNnaVhqbThtZ1BVQlYzaWsxY1NYZ25FX2R3YnFWNF9TbGg1ZG5oVEZxd2dUam9vRGpYd1o?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHVHX2VmNGptVWRuSWEtdmtJRTRWRlVES1I1b2RETlgyZzJCWFpWdTdNSGpDbzhYelF6TmtxQTFaVW9Kczd0M3VlMFM4bGw5bXVuU1JPSWcxVmFxRkgtZ0pUUmZVanlxbi1vN3NNTUNlWEVtUlVFM3lsd014V2Y3azlfWnF5dFJJeUR1OVlTNm1HSkVjWGZ6TmRnNzJBcWVxdUVpZw?oc=5",
     "tipo": "checagem"
    }
   ],
   "comentario": null
  },
  {
-  "id": "xp-projeta-ibovespa-a-205-mil-pontos-em--851823",
-  "slug": "xp-projeta-ibovespa-a-205-mil-pontos-em-2027-mas-mantem-cautela-com-a-851823",
-  "publicado_em": "2026-12-13T20:17:50Z",
-  "atualizado_em": "2026-12-13T20:17:50Z",
+  "id": "nutrien-confirma-o-encerramento-de-opera-696385",
+  "slug": "nutrien-confirma-o-encerramento-de-operacoes-de-varejo-no-brasil-696385",
+  "publicado_em": "2026-12-13T20:27:11Z",
+  "atualizado_em": "2026-12-13T20:27:11Z",
   "tema": "mercados",
-  "regiao": "brasil",
-  "relevancia": 7,
-  "canal_impacto": "acoes_empresa",
-  "tipo": "afirmacao_polemica",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "origem_unica": false,
-  "origem": "XP",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027, mas mantém cautela com a Bolsa",
-   "linha_fina": "Instituição financeira aponta cenário para o índice acionário e destaca preferência por ativos de qualidade e proteção.",
-   "corpo": [
-    "A XP projeta que o Ibovespa alcance a marca de 205 mil pontos em 2027. Apesar da estimativa para o índice acionário brasileiro, a instituição financeira mantém uma postura de cautela com relação à Bolsa no período.",
-    "Para o horizonte de 2028, a projeção econômica aponta para juros reais de 7%. Diante do cenário projetado, a recomendação é direcionar o foco para dividendos, qualidade e proteção nos investimentos."
-   ],
-   "por_que_importa": "Projeções de longo prazo para índices de ações e taxas de juros reais ajudam investidores a calibrar o apetite a risco e a alocação de capital entre renda fixa e variável. Cenários macroeconômicos projetados orientam estratégias de proteção patrimonial e busca por rendimentos recorrentes.",
-   "o_que_nao_se_confirmou": [
-    "O desempenho real do Ibovespa e o cumprimento das projeções macroeconômicas futuras."
-   ],
-   "sabemos": [
-    "A XP aponta projeção de 205 mil pontos para o Ibovespa em 2027.",
-    "A instituição mantém cautela com a Bolsa para o período.",
-    "Há menção a juros reais de 7% em 2028 e seleção de ações favoritas para 2027."
-   ],
-   "em_aberto": [
-    "Confirmação das premissas macroeconômicas e o comportamento efetivo dos mercados até o ano de 2027."
-   ],
-   "anote": [],
-   "entenda": [
-    "Juros reais: taxa de juros nominal descontada a inflação esperada para o período, indicador relevante para medir o retorno real dos investimentos."
-   ],
-   "contexto": [
-    "A projeção de juros reais elevados impacta diretamente o custo de capital das empresas e a atratividade da renda fixa, influenciando o comportamento dos investidores no mercado acionário."
-   ]
-  },
-  "en": {
-   "titulo": "XP projects Ibovespa at 205 thousand points in 2027, but maintains caution on equities",
-   "linha_fina": "Financial institution outlines scenario for the stock index and highlights preference for quality assets and hedging.",
-   "corpo": [
-    "XP projects that the Ibovespa will reach 205 thousand points in 2027. Despite the estimate for the Brazilian stock index, the financial institution maintains a cautious stance regarding the stock market during the period.",
-    "For the 2028 horizon, the economic projection points to real interest rates of 7%. Given the projected scenario, the recommendation is to focus investments on dividends, quality, and protection."
-   ],
-   "por_que_importa": "Long-term projections for stock indices and real interest rates help investors calibrate risk appetite and capital allocation between fixed income and equities. Projected macroeconomic scenarios guide asset protection strategies and the search for recurring yields.",
-   "o_que_nao_se_confirmou": [
-    "The actual performance of the Ibovespa and the fulfillment of future macroeconomic projections."
-   ],
-   "sabemos": [
-    "XP points to a projection of 205 thousand points for the Ibovespa in 2027.",
-    "The institution maintains caution regarding the stock market for the period.",
-    "There is mention of 7% real interest rates in 2028 and a selection of favorite stocks for 2027."
-   ],
-   "em_aberto": [
-    "Confirmation of macroeconomic premises and the actual behavior of markets leading up to 2027."
-   ],
-   "anote": [],
-   "entenda": [
-    "Real interest rates: nominal interest rates discounted by expected inflation for the period, a relevant indicator for measuring the real return on investments."
-   ],
-   "contexto": [
-    "High projected real interest rates directly impact corporate capital costs and the attractiveness of fixed income, influencing investor behavior in the stock market."
-   ]
-  },
-  "chapeu": {
-   "pt": "Bolsa",
-   "en": "Markets"
-  },
-  "empresa": null,
-  "tags": [
-   "ibovespa",
-   "xp",
-   "bolsa",
-   "juros",
-   "mercado"
-  ],
-  "entidades": [
-   "XP",
-   "Ibovespa"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Estadão",
-    "titulo": "XP projeta Ibovespa aos 205 mil pontos em 2027, mas mantém cautela com a Bolsa",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3RWczdNRkxWTXR3YS11VmNhaHZxcmIxMGRhQXM1andkMUJ0X1ZNM2V2Y2NJa3haU0d2RXNOU3lwek5jVTZNZ1RuN0xPVkRZOWlfdU4xeUd5WmxzTWhtV2dhaGU5ZkItc0pOb05iSHhrX3Myc3Bnc0FEOFFWcHdsa1RyRTlvdTAyYXU5Z2RvVFJISElEODZiZ1Y0NFF0NGZJY1FKVkliT2dHWXh0Z0IxZ3Z6YS1TSTBqM2ZHYktEM2dfY0VndWtlTzlqbFkycDFMbk9vRTZR?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Vero Notícias",
-    "titulo": "XP projeta Ibovespa a 205 mil pontos em 2027 e juros reais de 7% em 2028",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUWF2d1VyNTF3WXl5MC1MQlF4amswRjVzUG1ocnljTnJROVVzTGVZVzduNkRkcFdCWGtxX2pweWV0LUI0UkJ6WGNpZHZDYjRmVGJxSWpzXzdxWTAyRUNUSExZRlpBa1k2VDYzenV4bzZBdlMySXRJS1daMHYtekVnSW1JcXNlYno4SlA0azl0UnhzMUNmY1lsUS1paVdad09BYlFYc0pBdThDZw?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "nutrien-confirma-o-encerramento-de-suas--696385",
-  "slug": "nutrien-confirma-o-encerramento-de-suas-operacoes-de-varejo-no-brasil-696385",
-  "publicado_em": "2026-12-13T20:18:07Z",
-  "atualizado_em": "2026-12-13T20:18:07Z",
-  "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
   "canal_impacto": "acoes_empresa",
@@ -35503,64 +35426,58 @@
   "formato": "padrao",
   "veredito": "confirmado",
   "origem_unica": false,
-  "origem": "InfoMoney e Canal Rural",
+  "origem": "InfoMoney",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Nutrien confirma o encerramento de suas operações de varejo no Brasil",
-   "linha_fina": "Companhia afirma que decisão integra um processo de revisão estratégica de suas atividades.",
+   "titulo": "Nutrien confirma o encerramento de operações de varejo no Brasil",
+   "linha_fina": "A decisão faz parte de um processo de revisão estratégica da companhia.",
    "corpo": [
-    "A Nutrien confirmou o encerramento de suas operações voltadas ao setor de varejo no Brasil. A medida foi anunciada após uma avaliação estratégica conduzida pela empresa.",
-    "Apesar do fechamento das unidades de varejo, a companhia informou que manterá a operação da Agrichem no país, preservando essa frente de atuação."
+    "A Nutrien confirmou o encerramento de suas operações de varejo agrícola no Brasil. A medida foi anunciada após uma reavaliação interna dos negócios da empresa no país.",
+    "A companhia não detalhou o cronograma exato para o fechamento de cada unidade ou os impactos financeiros decorrentes da reestruturação das atividades locais."
    ],
-   "por_que_importa": "A reestruturação em multinacionais do setor de insumos agrícolas altera a dinâmica de distribuição e concorrência no mercado nacional, afetando canais de suprimento para produtores rurais.",
+   "por_que_importa": "A saída de um grande player de distribuição de insumos altera a dinâmica de concorrência e o acesso a produtos e crédito para produtores rurais em várias regiões do país.",
    "o_que_nao_se_confirmou": [
-    "Detalhes operacionais específicos sobre prazos de encerramento e impactos financeiros exatos."
+    "Os impactos financeiros exatos e o cronograma detalhado de encerramento para cada unidade."
    ],
    "sabemos": [
-    "A empresa Nutrien confirmou o encerramento de suas operações de varejo no Brasil.",
-    "A decisão decorre de uma revisão estratégica da companhia.",
-    "A atuação da Agrichem no país será mantida."
+    "A Nutrien confirmou a decisão de encerrar as operações de varejo no país."
    ],
    "em_aberto": [
-    "Cronograma detalhado para a desmobilização das unidades de varejo.",
-    "Destino dos ativos e colaboradores afetados pela mudança."
+    "Cronograma detalhado de encerramento das unidades.",
+    "Impactos financeiros da reestruturação."
    ],
    "anote": [],
    "entenda": [
-    "Varejo agrícola refere-se à rede de lojas e canais diretos que fornecem insumos como sementes, defensivos e fertilizantes aos produtores rurais.",
-    "Revisão estratégica é o processo interno em que corporações reavaliam unidades de negócio para focar em áreas mais rentáveis ou de maior sinergia."
+    "Varejo agrícola é o segmento que vende diretamente ao produtor rural insumos como fertilizantes, defensivos agrícolas e sementes."
    ],
    "contexto": [
-    "A decisão reflete movimentos de revisão de portfólio comuns em empresas globais de insumos agrícolas diante de ajustes nas margens e no cenário macroeconômico do setor."
+    "A Nutrien atua no fornecimento de insumos, sementes e serviços agronômicos, com presença relevante na distribuição para o agronegócio."
    ]
   },
   "en": {
    "titulo": "Nutrien confirms closure of retail operations in Brazil",
-   "linha_fina": "Company states that decision is part of a strategic review of its activities.",
+   "linha_fina": "The decision is part of a strategic review process by the company.",
    "corpo": [
-    "Nutrien has confirmed the closure of its retail operations in Brazil. The move was announced following a strategic evaluation conducted by the company.",
-    "Despite shutting down the retail units, the firm reported that it will maintain Agrichem's operations in the country, preserving that business line."
+    "Nutrien has confirmed the closure of its agricultural retail operations in Brazil. The measure was announced following an internal reassessment of the company's business in the country.",
+    "The company did not detail the exact timeline for the closure of each unit or the financial impacts resulting from the restructuring of local activities."
    ],
-   "por_que_importa": "Restructuring by multinational agricultural input companies alters the dynamics of distribution and competition in the domestic market, impacting supply channels for farmers.",
+   "por_que_importa": "The exit of a major input distribution player alters competitive dynamics and access to products and credit for farmers across various regions of the country.",
    "o_que_nao_se_confirmou": [
-    "Specific operational details regarding closure deadlines and exact financial impacts."
+    "The exact financial impacts and detailed closure schedule for each unit."
    ],
    "sabemos": [
-    "Nutrien confirmed the closure of its retail operations in Brazil.",
-    "The decision stems from a strategic review by the company.",
-    "Agrichem's operations in the country will be maintained."
+    "Nutrien confirmed the decision to end retail operations in the country."
    ],
    "em_aberto": [
-    "Detailed schedule for the demobilization of retail units.",
-    "Destination of assets and employees affected by the change."
+    "Detailed schedule for unit closures.",
+    "Financial impacts of the restructuring."
    ],
    "anote": [],
    "entenda": [
-    "Agricultural retail refers to the network of stores and direct channels that supply inputs such as seeds, pesticides, and fertilizers to farmers.",
-    "Strategic review is the internal process by which corporations reassess business units to focus on more profitable or synergistic areas."
+    "Agricultural retail is the segment that sells inputs such as fertilizers, pesticides, and seeds directly to farmers."
    ],
    "contexto": [
-    "The decision reflects portfolio review movements common among global agricultural input companies amid adjustments in profit margins and the sector's macroeconomic scenario."
+    "Nutrien operates in the supply of inputs, seeds, and agronomic services, holding a significant presence in agribusiness distribution."
    ]
   },
   "chapeu": {
@@ -35570,14 +35487,13 @@
   "empresa": null,
   "tags": [
    "nutrien",
-   "agrichem",
    "varejo",
-   "agro",
-   "brasil"
+   "brasil",
+   "agronegocio",
+   "insumos"
   ],
   "entidades": [
-   "Nutrien",
-   "Agrichem"
+   "Nutrien"
   ],
   "foto": null,
   "fontes": [
@@ -35588,10 +35504,10 @@
     "tipo": "noticia"
    },
    {
-    "nome": "SpaceMoney",
-    "titulo": "Nutrien encerra varejo no Brasil e mantém Agrichem",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTAwaWhaRmZQRE1yVXpMM1NaQU4xRE5GcnNpVnhLNXBPb1RDaU9mcC1RTk5oVTV3eGIxRzVRSURtcVE5UkU2WEpad3BDWkc4YnZSSmk2V1c3UVp0dC1nWkk5UHhaSGpWallSYUVGRXpLN3pwaFNQZmVSNzhYRUtyZlUzVTFtVnpS?oc=5",
-    "tipo": "noticia"
+    "nome": "InfoMoney",
+    "titulo": "Nutrien confirma encerramento de operações de varejo no Brasil",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczVBYi1tdi1xcmE4dVR1VWZkM2hrZG5aU09FbTFFX2pTQlRFQzBOa2J2WVp1TVFnX0hPbGJJbEVsSWhxSHlVZjFhQVFreTBkR2paWFN1NjJIcTRzQnFhMWs4QjdBTzFZU0xJZmUyS3NBenN6bS1kV21veWRjb2RMWURveWJSWkp4aEtJemRzSkVQQUtjNHozbHJhbjJmdmlxZnRB0gGoAUFVX3lxTE9ucURJaUY3T2ZrVVVrSl9wQ3IxQ1ZPcE9QZEN5Tjk5U1psOGx2UGFzSFR5aG1PYzFINlVHWHhFN1lyVWpJaWlkb0pBSVg3Ti1oTVVYam50LW9vX0ZObzJzYXF5X05pM3B1LWJvMXB3aUplT014SERYOVVJSG8yZ3ljQXJfVlBtTGU1UlJMazAtVXRKbEZPMXhXV3M5QTVmcVBuUGU3RkkzeQ?oc=5",
+    "tipo": "checagem"
    },
    {
     "nome": "Canal Rural",
