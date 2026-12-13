@@ -35996,5 +35996,233 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "copersucar-adota-biometano-no-transporte-b80ea6",
+  "slug": "copersucar-adota-biometano-no-transporte-de-etanol-para-o-porto-de-san-b80ea6",
+  "publicado_em": "2026-12-13T23:18:06Z",
+  "atualizado_em": "2026-12-13T23:18:06Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Copersucar adota biometano no transporte de etanol para o Porto de Santos",
+   "linha_fina": "Iniciativa tem como objetivo reduzir a intensidade de carbono na etapa de escoamento marítimo.",
+   "corpo": [
+    "A Copersucar passou a utilizar caminhões movidos a biometano para o transporte de etanol com destino ao Porto de Santos.",
+    "A mudança na matriz energética da frota busca mitigar as emissões poluentes durante a etapa de escoamento dos produtos da companhia."
+   ],
+   "por_que_importa": "A adoção de combustíveis de menor pegada de carbono na logística portuária reflete a busca corporativa por cadeias de suprimentos mais sustentáveis, alinhadas a padrões ambientais globais exigidos no comércio exterior.",
+   "o_que_nao_se_confirmou": [
+    "A redução exata de dez vezes na intensidade de carbono da etapa de transporte informada no comunicado inicial não pôde ser verificada de forma independente nas demais fontes."
+   ],
+   "sabemos": [
+    "A Copersucar passou a utilizar caminhões movidos a biometano para o transporte de etanol marítimo.",
+    "A operação tem como destino o Porto de Santos."
+   ],
+   "em_aberto": [
+    "A extensão total da frota convertida para o biometano e o cronograma de expansão da medida não foram detalhados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Intensidade de carbono mede a quantidade de emissões de gases de efeito estufa gerada por unidade de energia produzida ou transportada."
+   ],
+   "contexto": [
+    "O biometano é um gás renovável purificado a partir do biogás gerado por resíduos orgânicos, servindo como substituto de menor impacto para o diesel em frotas pesadas."
+   ]
+  },
+  "en": {
+   "titulo": "Copersucar adopts biomethane for ethanol transport to Port of Santos",
+   "linha_fina": "The initiative aims to reduce carbon intensity during the maritime supply chain phase.",
+   "corpo": [
+    "Copersucar has started using biomethane-powered trucks to transport ethanol destined for the Port of Santos.",
+    "The shift in the fleet's energy matrix seeks to mitigate pollutant emissions during the distribution and logistics phase of the company's products."
+   ],
+   "por_que_importa": "The adoption of lower-carbon fuels in port logistics reflects corporate efforts to build more sustainable supply chains in line with global environmental standards required in foreign trade.",
+   "o_que_nao_se_confirmou": [
+    "The exact tenfold reduction in carbon intensity for the transport stage reported in the initial press release could not be independently verified across other sources."
+   ],
+   "sabemos": [
+    "Copersucar has started using biomethane-powered trucks for maritime ethanol transport.",
+    "The operation is routed to the Port of Santos."
+   ],
+   "em_aberto": [
+    "The total size of the converted fleet and the timeline for expanding the measure were not detailed."
+   ],
+   "anote": [],
+   "entenda": [
+    "Carbon intensity measures the amount of greenhouse gas emissions generated per unit of energy produced or transported."
+   ],
+   "contexto": [
+    "Biomethane is a renewable gas purified from biogas produced by organic waste, serving as a lower-impact substitute for diesel in heavy fleets."
+   ]
+  },
+  "chapeu": {
+   "pt": "Logística",
+   "en": "Logistics"
+  },
+  "empresa": null,
+  "tags": [
+   "copersucar",
+   "etanol",
+   "biometano",
+   "sustentabilidade",
+   "porto-de-santos"
+  ],
+  "entidades": [
+   "Copersucar",
+   "Porto de Santos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
+    "url": "https://www.infomoney.com.br/business/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Copersucar adota biometano no transporte de etanol ao Porto de Santos",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS3NqSjBPVGxKN0RQV21xZEt3SC1xaXJlMWFrUUdnOVc3R0x5djhLZXhWZ0dCTzhtODVMZzRwVW9WbUtiLVc3UjBkRTM4WVdsRUxFODR6WTFLQy1yd214NzRCLTFIYzh5M1pTcEFMQlF0TW80RUs1MmVQODlURzd0WHBQaTg4a2hibUJYcVByR1Y1UVNreG1YbnVreE9yeEU4eGtIQTFVWFMwN3p5S0E?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Times Brasil | CNBC",
+    "titulo": "Copersucar passa a levar etanol ao Porto de Santos em caminhões movidos a biometano",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNWJJaGo1LWQ1M1ppX2RBQXZ2bFZDTEpUR1V2ZzV3RjBwT282TlhBWmFmWXFMRDZvR3hKb0gxdmt2aXJ3bnlkNElWY1RpcDBPblBGQVZfdUtIek9IdnB2RGRFQV9VaEdURlpXaWdick8tWVN4TXB5a0tOLUcyX0tQNEtaVDdQX19vWE5LeVljbHotcVl2N0RrZ0RWSnYweTZFRDlyMmYyd0xsVWlLOERHdnZCeVQ1T01CVWxyREJpZFdxdEJMM0NIam9HSE5FT0VpOExSdjdB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "g20-lula-confirma-reunioes-bilaterais-e--a5fc7f",
+  "slug": "g20-lula-confirma-reunioes-bilaterais-e-multilaterais-na-cupula-a5fc7f",
+  "publicado_em": "2026-12-13T23:18:18Z",
+  "atualizado_em": "2026-12-13T23:18:18Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 6,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Al Jazeera",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "G20: Lula confirma reuniões bilaterais e multilaterais na cúpula",
+   "linha_fina": "Presidente brasileiro tem encontros confirmados com a China e uma reunião trilateral com Canadá e México.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva confirmou a realização de reuniões bilaterais e multilaterais durante a cúpula do G20, marcada para os dias 14 e 15 de dezembro.",
+    "Entre os compromissos confirmados está o encontro bilateral com o líder da China, Xi Jinping, além de uma reunião trilateral que reunirá Brasil, Canadá e México."
+   ],
+   "por_que_importa": "A articulação diplomática e o alinhamento de agendas comerciais entre economias globais e regionais influenciam o fluxo de investimentos e as negociações bilaterais de interesse do Brasil.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes sobre a pauta econômica exata discutida nas reuniões bilaterais e multilaterais.",
+    "Confirmação de uma reunião bilateral direta entre Lula e Donald Trump."
+   ],
+   "sabemos": [
+    "O presidente brasileiro confirmou encontro com o líder da China, Xi Jinping.",
+    "O presidente brasileiro confirmou a realização de reunião trilateral com Canadá e México.",
+    "A cúpula do G20 ocorre nos dias 14 e 15 de dezembro."
+   ],
+   "em_aberto": [
+    "Definição oficial da pauta detalhada e dos acordos específicos resultantes das reuniões bilaterais e trilaterais."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "14/12 a 15/12: Realização da cúpula do G20."
+    }
+   ],
+   "entenda": [],
+   "contexto": [
+    "A cúpula do G20 reúne as principais economias globais para debater temas macroeconômicos, comerciais e geopolíticos de impacto internacional."
+   ]
+  },
+  "en": {
+   "titulo": "G20: Lula confirms bilateral and multilateral meetings at the summit",
+   "linha_fina": "Brazilian president has confirmed meetings with China and a trilateral gathering with Canada and Mexico.",
+   "corpo": [
+    "Brazilian President Luiz Inácio Lula da Silva has confirmed bilateral and multilateral meetings during the G20 summit, scheduled for December 14 and 15.",
+    "Among the confirmed engagements is a bilateral meeting with Chinese leader Xi Jinping, as well as a trilateral gathering involving Brazil, Canada, and Mexico."
+   ],
+   "por_que_importa": "Diplomatic engagement and trade alignment among global and regional economies influence investment flows and bilateral trade negotiations relevant to Brazil.",
+   "o_que_nao_se_confirmou": [
+    "Details on the exact economic agenda discussed in the bilateral and multilateral meetings.",
+    "Confirmation of a direct one-on-one bilateral meeting between Lula and Donald Trump."
+   ],
+   "sabemos": [
+    "The Brazilian president confirmed a meeting with Chinese leader Xi Jinping.",
+    "The Brazilian president confirmed a trilateral meeting with Canada and Mexico.",
+    "The G20 summit takes place on December 14 and 15."
+   ],
+   "em_aberto": [
+    "Official definition of the detailed agenda and specific agreements resulting from the bilateral and trilateral meetings."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "December 14 to 15: G20 summit takes place."
+    }
+   ],
+   "entenda": [],
+   "contexto": [
+    "The G20 summit brings together the world's major economies to discuss macroeconomic, trade, and geopolitical issues of international impact."
+   ]
+  },
+  "chapeu": {
+   "pt": "G20",
+   "en": "G20"
+  },
+  "empresa": null,
+  "tags": [
+   "g20",
+   "lula",
+   "china",
+   "canada",
+   "mexico",
+   "diplomacia"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Xi Jinping",
+   "Donald Trump",
+   "China",
+   "Canadá",
+   "México",
+   "Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+    "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2VpeHRFcWp0VFFTZ19vZnNkRnRTWktLWWY5VEkxbTNDLUZtbHJsYmlocWVIRzJaaUJOd0xtc2RnSjZrd3AyV19RRkhXWUY1T0lHOFdycVlGZC1GcmhMc2tmTGFXdWFGRjhDdlZIZHhraVg0Y1JaZUNCOWFRVlJnVGkzY2NiQjItSFpVc3lxWTFXZ2l2OEFnTF95b29UWkZK0gGmAUFVX3lxTE9RZDVrVklNbTZ5SzBnTmNrXzJsNUJjcTZWenZtS3dvemNWbUZhZ1I1Z3RGcnFRWEc5ZlVyQkxwLS1fWm5Hc0oyT0d3bm9aU25YNm9lRWI3SEI4RGdMb1J6OXVjLXZMQWFlVncySl9FNGlmSGVaSUNZa0NfTDZMTlVXaGVoaEU1dDNxMEJsbFNlaUt5MjZ6R0dmenNwalRJTmhqbHJKWUE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Breakingthenews.net",
+    "titulo": "Lula confirms he will meet China's Xi at G20 summit",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1ZlVDhQMkthTlRPNlh5SExEdXEyYW9FcWxhUnI2YVN2dWJXMEpYa2FXcGQxbVhlXzloOW9vNXlGMG9XSXBMNEZ5SkpDYVZLVjBtS21qM2d1WlVvMzFQSE9fNDlUNnNFMXhXM09KUk1LYlNTRjRZSl9TcFlCUjl3aEdDU2JybW5ZWVJyQUNqZzR2QWhWVVZPb1g4a1U?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
