@@ -1,0 +1,16 @@
+name: Relatório de audiência
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Quantos dias analisar"
+        default: "7"
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - run: python tools/relatorio_cf.py "${{ inputs.dias }}"
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
