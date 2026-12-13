@@ -8,11 +8,18 @@ H = {"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"}
 DIAS = int(sys.argv[1]) if len(sys.argv) > 1 else 7
 API = "https://api.cloudflare.com/client/v4"
 
-contas = requests.get(f"{API}/accounts", headers=H, timeout=30).json()
-if not contas.get("success"):
-    print("Falha ao listar contas:", contas.get("errors")); sys.exit(1)
-conta = contas["result"][0]["id"]
-print(f"Conta: {contas['result'][0]['name']}")
+conta = os.environ.get("CF_ACCOUNT_ID", "").strip()
+if not conta:  # descobre a conta: lista de contas ou, se o token não puder, pela zona do site
+    for url in (f"{API}/accounts", f"{API}/zones"):
+        r = requests.get(url, headers=H, timeout=30).json()
+        res = r.get("result") or []
+        if res:
+            conta = res[0]["id"] if url.endswith("accounts") else res[0]["account"]["id"]
+            break
+        print(f"{url.rsplit('/',1)[1]}: sem acesso ({(r.get('errors') or [{}])[0].get('message', 'lista vazia')})")
+if not conta:
+    print("Não deu para descobrir a conta: definir a variável CF_ACCOUNT_ID."); sys.exit(1)
+print("Conta encontrada.")
 
 fim = datetime.now(timezone.utc)
 ini = fim - timedelta(days=DIAS)
