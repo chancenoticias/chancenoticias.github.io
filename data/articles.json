@@ -33480,5 +33480,94 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "inteligencia-artificial-eleva-demanda-po-b1bae6",
+  "slug": "inteligencia-artificial-eleva-demanda-por-vagas-mas-falta-qualificacao-b1bae6",
+  "publicado_em": "2026-12-13T11:18:56Z",
+  "atualizado_em": "2026-12-13T11:18:56Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico e Times Brasil | CNBC",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Inteligência artificial eleva demanda por vagas, mas falta qualificação",
+   "linha_fina": "Avanço da tecnologia impulsiona contratações corporativas no Brasil, enquanto a escassez de profissionais capacitados desafia as companhias.",
+   "corpo": [
+    "O avanço da inteligência artificial tem impulsionado a abertura de novas vagas de trabalho em empresas no Brasil. A tecnologia passa a integrar a estratégia corporativa e amplia a busca por profissionais especializados no setor.",
+    "No entanto, a escassez de talentos qualificados na área representa um obstáculo para o mercado. A dificuldade em preencher os postos com mão de obra capacitada desafia as companhias na expansão de suas operações."
+   ],
+   "por_que_importa": "A carência de profissionais qualificados em tecnologia pode limitar a produtividade das empresas e restringir o crescimento do setor corporativo no país.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O impacto exato da falta de talentos sobre o faturamento global das empresas no país ainda não foi mensurado em números consolidados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Qualificação profissional refere-se ao desenvolvimento de habilidades específicas exigidas por novas tecnologias, como a inteligência artificial, para atender às demandas do mercado corporativo."
+   ],
+   "contexto": [
+    "A transição digital exige novas competências técnicas de trabalhadores em diversos setores da economia, elevando a pressão sobre os programas de capacitação profissional."
+   ]
+  },
+  "en": {
+   "titulo": "Artificial intelligence boosts hiring demand amid skills shortage",
+   "linha_fina": "Technological advancement drives corporate job openings in Brazil while a lack of qualified professionals challenges companies.",
+   "corpo": [
+    "The advancement of artificial intelligence has driven the opening of new job positions in companies across Brazil. The technology is increasingly integrated into corporate strategies, expanding the search for specialized professionals in the sector.",
+    "However, the shortage of qualified talent in the field poses an obstacle for the market. The difficulty in filling positions with trained labor challenges companies as they seek to expand their operations."
+   ],
+   "por_que_importa": "The lack of qualified technology professionals may limit corporate productivity and restrict the growth of the business sector in the country.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact impact of the talent gap on the overall revenue of companies in the country has not yet been measured with consolidated figures."
+   ],
+   "anote": [],
+   "entenda": [
+    "Skills shortage refers to the gap between the specialized abilities required by new technologies, such as artificial intelligence, and the available workforce in the labor market."
+   ],
+   "contexto": [
+    "Digital transition demands new technical skills from workers across various economic sectors, increasing pressure on professional training programs."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercado de Trabalho",
+   "en": "Labor Market"
+  },
+  "empresa": null,
+  "tags": [
+   "inteligencia-artificial",
+   "emprego",
+   "mercado-de-trabalho",
+   "tecnologia",
+   "empresas"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "IA impulsiona contratações, mas falta de qualificação desafia empresas no Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc2VqTmhRV3pTLUFjdzV1eVpaR3Nfd21HWVp3cC1xeGdDRURtcmlXQmg4cHF6NEtVQkk5UFRvdXk5NG5xbEZxU1dyS0taRTN1WEZzNzBUTWlXNkVwUkR0Nld3OWNpb0Fkd29fZXZ2ZnhCVHVPN0hLd2lFNEc0QVR4Mkk4SEg3RmI0QjhDd1dFbzV5UXVqeHlzMjhScjR2T0Q5QlVFbW5OMTZTa04zbmdQVUQxS1lWdEMzZGNZOFVoeDNEYjRDUXJxRVVYRmoxMTJCU0lj0gHiAUFVX3lxTE5UcTlVcmhhQTNqWHRkS1dLNDlqY08tOUZBbm1LQWZUeG11d2UzbWFuUFZnNlVESzBzcFQxcENZWGxaRXZLaU5IVVJmbkpmeXNmVFExWDZXMXFnV3VVNHFESS1OVGlra1pnRmdxODRlMTZVT0dzbEF6MzFNQnRPcWp4T2JmWkJXWnhMcmFpbC1JdTVWd0M0QWNlRWtvV1JoOFNxbUpSYUNqVlhnMThINWhjUXR6eERuUVNmS0ZkclA1RDNxQm9kdGl3MzVQMzRoWEFCQ3FtWG56Z0xGcF96Z1BCd1E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Times Brasil | CNBC",
+    "titulo": "Falta de talentos em IA ameaça receitas e mercado das empresas - Times Brasil | CNBC",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYno2NTZzaXo3cnY3ZXdpM21wSVUzTjIxZXo1bUhvVVNOQjB1TlFCejVoU0p1NHFncm9abXM0dWk0dGdWcXpuMjkxdzFmUzJDcDU2RFVyZjg1SGJwVHNCR2F0aUU1QlEySE9TY0lQbUxZX2xDenVTS3pseXZvT3c0bzVGc1FySDJtSERUYWUwNnN4ME1OR1c1Mmg5bWZwNTd4Um5mMFlqMmFVZ1lTOFdDaGdfd3N4TTRLQklGdTVaUmJFVGRLYVlfTXlEVTA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
