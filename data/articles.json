@@ -24324,6 +24324,12 @@
     "titulo": "Palestinians in Gaza and the West Bank express mixed views on new Israeli government",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTi1YblpCdDBDREZJZFZIWGg4WGRyMVdHVEJnVWtPOUJUbThHclpjakt1WkwwbDVJeVQzZmtPcGR1czctYm5OZXh1TUUxWTBzYXkwS3BZeE5RakNEMTIxNFIwODFfNzVwSzM4RHpKeW9WT1NxYzgweW8zam1QS1pMVERZdExWYjRxQ3VnVGVGc3R3Q1NScEtfYWtKTXE3ZGpmV3N3S0FndXlzdUpMcS03OXlGMDdFMldGMDBKRUEwYzBvSGF6YTlYSUZ4Um9iNUN6b2w2M0kwcXlDQQ?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Israel’s new government seals the exclusion of Palestinian citizens",
+    "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -33222,6 +33228,254 @@
     "nome": "CNN Brasil",
     "titulo": "USDA mantém estimativas de safras de soja e milho do Brasil em 2026/27",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5maXBGRkZIdXNQSFdWLWFsSVVuZllybzVpekd3Uy1KVXpabWdtaDk4dnJVUHpzenhhREJiMlpsYXdkRzZCZVFGWE51UzdhVXp4bFhDTkY2b05LcklkNGNLWkdhaS1BLVNJUkNwTHVB?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "oab-aciona-stf-contra-regras-de-precator-38759e",
+  "slug": "oab-aciona-stf-contra-regras-de-precatorios-e-previdencia-no-ajuste-fi-38759e",
+  "publicado_em": "2026-12-13T09:23:08Z",
+  "atualizado_em": "2026-12-13T09:23:08Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "OAB aciona STF contra regras de precatórios e Previdência no ajuste fiscal",
+   "linha_fina": "Entidade pede liminar antes do recesso contra trechos da emenda constitucional promulgada pelo Congresso.",
+   "corpo": [
+    "O Conselho Federal da Ordem dos Advogados do Brasil (OAB) ingressou com uma ação no Supremo Tribunal Federal (STF) para questionar dispositivos da emenda constitucional do ajuste fiscal, promulgada pelo Congresso Nacional. A entidade solicita a suspensão cautelar imediata de regras que alteram o pagamento de precatórios e a concessão de benefícios previdenciários e assistenciais.",
+    "No caso dos precatórios de alto valor da União, a emenda determinou a passagem obrigatória por uma câmara de conciliação antes da inclusão na lei orçamentária, com propostas de acordo publicadas até 1º de março de cada ano. Segundo a OAB, o procedimento impõe risco de demora administrativa ao credor e estimula a renúncia a parte dos valores reconhecidos pela Justiça.",
+    "A ação também contesta exigências impostas a processos do Instituto Nacional do Seguro Social (INSS), como o fim do pagamento retroativo antes do requerimento administrativo e a obrigatoriedade de que perícias judiciais sigam os parâmetros técnicos adotados pela autarquia. A entidade sustenta que as restrições criam barreiras ao acesso à Justiça e atrasam o cumprimento de sentenças."
+   ],
+   "por_que_importa": "A judicialização pode alterar o cronograma de desembolsos da União com precatórios e limitar a contenção de gastos com a Previdência prevista na emenda, impactando a meta fiscal do governo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Definição pelo Poder Executivo do valor exato de corte que enquadra uma dívida judicial como precatório de alto valor.",
+    "Decisão do relator no STF sobre o pedido de liminar para suspender as medidas antes do recesso do Judiciário."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "1º de março: data limite anual estabelecida pela emenda para a publicação das propostas de acordo em câmaras de conciliação para precatórios de alto valor."
+    }
+   ],
+   "entenda": [
+    "Precatórios são ordens de pagamento emitidas pelo Poder Judiciário para cobrar de órgãos públicos valores devidos após condenações judiciais definitivas, sem possibilidade de novos recursos."
+   ],
+   "contexto": [
+    "Dados apresentados pela OAB apontam que o INSS acumula mais de 4,6 milhões de ações judiciais e que, nos primeiros oito meses de 2026, a taxa de indeferimento de benefícios sujeitos a perícia chegou a 54,1%, superando as concessões pela primeira vez na série histórica."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Bar Association challenges court debt and pension rules at Supreme Court",
+   "linha_fina": "Lawsuit seeks an injunction before the court recess against provisions of the newly promulgated fiscal amendment.",
+   "corpo": [
+    "The Federal Council of the Brazilian Bar Association (OAB) has filed a lawsuit before the Supreme Federal Court (STF) challenging provisions of the fiscal adjustment constitutional amendment promulgated by Congress. The entity requested an immediate injunction to suspend newly established rules governing court-ordered debt payments (precatórios) and the granting of social security benefits.",
+    "For high-value federal court-ordered debts, the amendment mandates review by a conciliation chamber prior to budget inclusion, with settlement offers published by March 1 each year. The OAB argues that this process shifts administrative delay risks to creditors and pressures beneficiaries to accept reduced amounts on definitively awarded claims.",
+    "The lawsuit also targets constraints on lawsuits involving the National Social Security Institute (INSS), such as restricting payments strictly from the administrative filing date and requiring judicial medical evaluations to follow INSS criteria. The bar association contends these measures hinder access to the courts and delay the enforcement of judicial rulings."
+   ],
+   "por_que_importa": "A court injunction could disrupt the federal government's planned court-debt payment schedules and curb expected savings in mandatory pension spending, affecting fiscal targets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Executive branch regulation specifying the monetary threshold defining high-value court debts.",
+    "Ruling by the Supreme Court justice rapporteur on the injunction request before the judicial recess."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "March 1: annual deadline established by the amendment for publishing settlement proposals in conciliation chambers for high-value court-ordered debts."
+    }
+   ],
+   "entenda": [
+    "Precatórios are federally recognized payment requisitions issued by courts against the government following final, non-appealable judicial rulings."
+   ],
+   "contexto": [
+    "According to figures cited by the OAB, the INSS is involved in over 4.6 million ongoing lawsuits, and its rejection rate for claims requiring medical evaluations reached 54.1% during the first eight months of 2026."
+   ]
+  },
+  "chapeu": {
+   "pt": "Ajuste fiscal",
+   "en": "Fiscal adjustment"
+  },
+  "empresa": null,
+  "tags": [
+   "precatorios",
+   "ajuste-fiscal",
+   "stf",
+   "oab",
+   "inss",
+   "previdencia"
+  ],
+  "entidades": [
+   "OAB",
+   "STF",
+   "INSS",
+   "Congresso Nacional",
+   "Beto Simonetti",
+   "Jaques Wagner"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "OAB",
+    "titulo": "OAB vai ao STF contra o calote previdenciário e dos precatórios na emenda do ajuste fiscal",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjNYamllQ3d2em1RbXRTR2lTYVE0UjlmRy1hbUFCZ1NXWU50SDRsRTdtWUFCQjQ4NkRCYlBzZDBWcFJ1TmhiTE9pQjFUM1dnWnRHLURiTXRHb2xxa1M5cEhWM256bWZlSDJRelM3MXRPR2NmVXVyUVhzR2RRY3RNYUtKZU44clM5ZkJJMmdlUGJycFZYUEZCbXhLbWZvZ3A4TFlqdnVlVGZ0OW9QWFVMbWdIMy1GQzlBQmFUemVUajhNcDhVVWc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbUMwSFUwQXIwZE90YXpHZWxtbDZ5YUpnZGFBLXAzaVFzdm5RU0wtZHpJb21zM1dldm0xeVQ0NDJ2Szc2d052eVNKYzlFWml4SVdRRVl3Vlp4Ukg3THFPeXE4Zl9SNTEySE1fUGZHeVlHN0ZlVU83aUVzSnhRUTlqYnRZcDgtRlp4UGVpRW9CejA2WEFMQXp3LWhyV0J3WU5OeDVFdzBfWXpTQ19oSmx3V3VZVGpfYVBzaW5LUzE3N2tTcGJqNVp3OTdpSUlWT3QzUWlMcDhjcGhUOW_SAeoBQVVfeXFMT1NSeWR5UlMyM3NhMkxsRTZBTm16Q1lQeHdmakZCRE0zb01fUlFfOEtENnJIUzI1R0RqNjVvWE9mdU04NmUwekg1XzhERDd2QmVnZVFFaWtpUFpEOHhSQ25XaXMzY2t2QmNZMFNKM1djV1VNdjFtNENlNGEtczl5NnZWaWlLeUdwT1FpeGx6NDVVNG5MNE9NMkFUSDhqY1R6anVkMk1VY0Z2SkZoNTNJWUp5ZXp6QkEtb3BSVlUwcHpxbTlWUEZzVm0tZFRCb3VwUHFtQ05MNnVMc1g4emxvMExGcUJQam1qbWZR?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Painel: OAB questiona PEC do ajuste no STF e fala em calote de precatórios e de direitos previdenciários",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPamg4cHBPcWIzU3BmTGtjT1pjUGJ6cmh2cmdoYkFjV21NamkzeEdKN0tVa3dXcGhJeXVNMDdoV01KQlVvTU14WUV1THBlOXNuSExvdk1SLXBJdzdKX1ZFTkJxby0zOE55dlZBUVUwbUlVRmUzVHd4N1EwTG5hZ0RJazlqT1U0a2hYaHVzT0ppVjg0WFhCV0lDaXZnWUdYdUpzLTRRaHU1UFFzTGtobjk0WE5jbFFZRk5yR013SnZHaDdLR0RLUW9xUzRyMmItWUxfMlk3Zzdmb19YM3VuUGlucmZpLWxFMEQ2ZGxJ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "donald-trump-sedia-cupula-do-g20-na-flor-0dc42a",
+  "slug": "donald-trump-sedia-cupula-do-g20-na-florida-com-participacao-de-putin-0dc42a",
+  "publicado_em": "2026-12-13T09:24:03Z",
+  "atualizado_em": "2026-12-13T09:24:03Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Donald Trump sedia cúpula do G20 na Flórida com participação de Putin por vídeo",
+   "linha_fina": "Presidente americano reúne líderes globais em seu resort em Doral, enquanto Ucrânia critica exclusão do encontro.",
+   "corpo": [
+    "O presidente dos Estados Unidos, Donald Trump, sedia nesta segunda (14) e terça-feira (15) a cúpula do G20 em seu resort de golfe em Doral, na região de Miami, na Flórida. O evento é marcado pela tentativa de remodelar o fórum de cooperação multilateral à imagem da política externa americana, com restrições na agenda, ausência da África do Sul e exclusão de dirigentes de organismos internacionais.",
+    "Trump confirmou que o presidente da Rússia, Vladimir Putin, participará das discussões por meio de videoconferência após recusar o convite para comparecer presencialmente. O ministro das Relações Exteriores russo, Sergey Lavrov, representará o país de forma presencial no evento.",
+    "A ausência de um convite oficial gerou críticas do presidente da Ucrânia, Volodymyr Zelensky, que afirmou em entrevista que a exclusão deixa seu país fora da agenda central do mundo. Em conversa recente com Trump, Zelensky aceitou trupes de fim de ano propostas pelos EUA e discutiu preparativos para uma troca de prisioneiros."
+   ],
+   "por_que_importa": "Modificações na condução de fóruns multilaterais e debates sobre comércio internacional e energia afetam diretamente as expectativas de acordos globais e o fluxo de investimentos estrangeiros em mercados emergentes.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Confirmação oficial por parte de Moscou sobre a modalidade exata da participação de Vladimir Putin.",
+    "Resultados concretos de acordos comerciais e das reuniões bilaterais previstas durante a cúpula."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-15T00:00:00-03:00",
+     "texto": "Jantar bilateral entre Donald Trump e o presidente da China, Xi Jinping, na terça-feira (15) em Doral (Flórida)."
+    }
+   ],
+   "entenda": [
+    "O G20 é o principal fórum de cooperação econômica internacional, reunindo as maiores economias desenvolvidas e em desenvolvimento do mundo."
+   ],
+   "contexto": [
+    "O Brasil, que presidiu o G20 em 2024, participa da cúpula com o objetivo de fazer contrapontos às diretrizes impostas pelos Estados Unidos."
+   ]
+  },
+  "en": {
+   "titulo": "Donald Trump hosts G20 summit in Florida with Putin joining via video",
+   "linha_fina": "US president gathers global leaders at his Florida resort as Ukraine criticizes its exclusion from the meeting.",
+   "corpo": [
+    "United States President Donald Trump is hosting the G20 summit on Monday and Tuesday at his golf resort in Doral, southern Florida. The event highlights an effort to reshape the multilateral cooperation forum around US foreign policy, featuring a restricted agenda, the absence of South Africa, and the omission of international organization leaders.",
+    "Trump confirmed that Russian President Vladimir Putin will participate in the summit via video conference after declining an in-person invitation. Russian Foreign Minister Sergey Lavrov will attend the meetings in person.",
+    "Ukrainian President Volodymyr Zelensky criticized his country's exclusion from the summit, stating it keeps Ukraine outside the core global agenda. In a recent call with Trump, Zelensky accepted proposed holiday truces and discussed preparations for a large-scale prisoner exchange."
+   ],
+   "por_que_importa": "Shifts in multilateral governance and discussions on international trade and energy directly influence global economic sentiment and foreign capital allocation in emerging markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Official confirmation from Moscow regarding the specific format of Vladimir Putin's participation.",
+    "Concrete outcomes of trade agreements and bilateral meetings scheduled during the summit."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-15T00:00:00-03:00",
+     "texto": "Bilateral dinner between Donald Trump and Chinese President Xi Jinping on Tuesday (15) in Doral, Florida."
+    }
+   ],
+   "entenda": [
+    "The G20 is the premier international economic cooperation forum, bringing together the world's major advanced and emerging economies."
+   ],
+   "contexto": [
+    "Brazil, which held the G20 presidency in 2024, attends the summit aiming to present counterpoints to the guidelines set by the United States."
+   ]
+  },
+  "chapeu": {
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
+  },
+  "empresa": null,
+  "tags": [
+   "g20",
+   "eua",
+   "russia",
+   "ucrania",
+   "china",
+   "trump"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Vladimir Putin",
+   "Volodymyr Zelensky",
+   "Sergey Lavrov",
+   "Xi Jinping",
+   "G20"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Trump tenta moldar G20 à sua imagem em cúpula marcada pelo personalismo",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-tenta-moldar-g20-a-sua-imagem-em-cupula-marcada-pelo-personalismo.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Trump tenta moldar G20 à sua imagem em cúpula marcada pelo personalismo",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjVoclBqaGotaVZZVlR4SWdKeXF0aWJZSl9JMTJMckpUUm9jejlxbncxUzhZamRqODRjREU2eDFqczRISnREZmtOZ0hTbUVhcGJvQWpEMDhIaHNFMG1Nb3hvLVctOTBPRkZLYUV1WnFXUEszYl9odlhhX2Nzd2NwT2dxdnNfby1zYWsyWVpjMGxPUUdDamQ0UXF5RmpEZnl5TjJXc3JyeHdzcDJXY29NQUNnNTFDQzNZdzNpUDhB?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Trump says Putin to join G20 via video; Zelenskyy slams Ukraine’s exclusion",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEpyelpaeURvdm1JeUNtT01zZi1lbFRwZFdNblVTQmx3bTJ1MGxzejhfQlpSZXl4YmdiOENBSkpwVFdiVnRUMjA0WF8wcUNWRlcwT3ZzUUFjSUJaUmFKNWdZU0U2T0RheDhJZXdmeHVXQmNBUHNKVWJxZjdOdWpkQ3VnY1hEWnBHa093WkxxWDV3WTRuU1ZMTHc0Rm9NazhKQXphRVhnNVlJWklYcVRYejNuWdIBuAFBVV95cUxQRFZqWWV2VDAyRFFWNFlqYUN5aE9pajJNbjdKVm1fX1pYU0F5c3B2cVJvaVlIWXJwR1h5MGhOVjdZMlgyX1hnSkt0SmpKbE5JNGc2OXhtNVR0OXVRSTUxSEdkbG83eHhfUEw1LUZMTG5na3QwZkRmRlh4UG9YQ1dKek4zV0dPU2V3ODk3YWJSVkIxd1ZKSGIwUkhXRFJSUm1aN0VvWkJiekRYRmpaU0xzWHNKcFBGOWVl?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFVRbWN1MTU5alk2c0twX09hZUdGRVAtYlFhQVRYajJ2LThPSEVBNW41VVd3akdyamlpYUVxdWNjVUdIeG82QWVTSjRiX255bDdiYjFsd201TzdrX1A5Q08wNUlkMER6SU5BeG5wWjNnOEJZSUtCV21aNUhpV0VVU0tOVGlwaGpCZml4bS1VVFhiSmNMUUpwYVd0aDVINXJrdzJuM2xvRjN4LTlvYkItanpmcGN5aEowWnFN?oc=5",
     "tipo": "checagem"
    }
   ],
