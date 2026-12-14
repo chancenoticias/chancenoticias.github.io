@@ -18,6 +18,8 @@
 <meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-title" content="Chance">
 <meta name="twitter:card" content="summary">
+<link rel="canonical" href="{{ seo.canonical }}">
+{% if seo.hreflang %}<link rel="alternate" hreflang="pt-BR" href="{{ seo.hreflang['pt-BR'] }}"><link rel="alternate" hreflang="en" href="{{ seo.hreflang.en }}"><link rel="alternate" hreflang="x-default" href="{{ seo.hreflang['pt-BR'] }}">{% endif %}
 {% block head %}
 <meta property="og:title" content="{{ t.site }}">
 <meta property="og:description" content="{{ t.tagline }}">
@@ -41,14 +43,14 @@
 <body>
 <header class="top">
   <div class="wrap top-in">
-    <a class="logo" href="{{ root }}{{ '' if lang == 'pt' else 'en/' }}index.html"><span class="logo-word">CHANCE<span class="logo-dot">.</span></span><span class="logo-sig"><b>CH</b>ecagem <b>A</b>purada de <b>N</b>otícias, <b>C</b>ontexto e <b>E</b>conomia</span></a>
+    <a class="logo" href="{{ root or './' }}{{ '' if lang == 'pt' else 'en/' }}"><span class="logo-word">CHANCE<span class="logo-dot">.</span></span><span class="logo-sig"><b>CH</b>ecagem <b>A</b>purada de <b>N</b>otícias, <b>C</b>ontexto e <b>E</b>conomia</span></a>
     <nav class="top-nav">
       <a class="search-ico" href="{{ root }}{{ 'busca.html' if lang == 'pt' else 'en/search.html' }}" aria-label="{{ t.search_title }}" title="{{ t.search_title }}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
       <a href="{{ root }}{{ 'sobre.html' if lang == 'pt' else 'en/about.html' }}">{{ t.method }}</a>
-      <a class="lang" href="{% block other_lang %}{{ root }}{% if escopo == 'brasil' %}{{ 'en/brazil.html' if lang == 'pt' else 'brasil.html' }}{% else %}{{ 'en/index.html' if lang == 'pt' else 'index.html' }}{% endif %}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
+      <a class="lang" href="{% block other_lang %}{{ root }}{% if escopo == 'brasil' %}{{ 'en/brazil.html' if lang == 'pt' else 'brasil.html' }}{% else %}{{ 'en/' if lang == 'pt' else ('' if root else './') }}{% endif %}{% endblock %}">{{ 'EN' if lang == 'pt' else 'PT' }}</a>
     </nav>
   </div>
-  {% set home_g = root ~ ('' if lang == 'pt' else 'en/') ~ 'index.html' %}
+  {% set home_g = (root or './') ~ ('' if lang == 'pt' else 'en/') %}
   {% set home_b = root ~ ('brasil.html' if lang == 'pt' else 'en/brazil.html') %}
   {% set home = home_b if escopo == 'brasil' else home_g %}
   <nav class="sections" data-home-g="{{ home_g }}" data-home-b="{{ home_b }}" data-escopo="{{ escopo or '' }}"><div class="wrap sections-in">

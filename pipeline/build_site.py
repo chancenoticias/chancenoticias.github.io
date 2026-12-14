@@ -302,8 +302,23 @@ def build(artigos, max_home=80):
         i.pop("_raw", None)
     comum = dict(contato=CONTATO, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense, cf_beacon=_token_cf(os.environ.get("CF_BEACON", "")))
 
+    PARES = [("materia/", "en/story/"), ("opiniao/", "en/opinion/"), ("impacto/", "en/impact/"), ("brasil.html", "en/brazil.html"), ("index.html", "en/index.html")]
+
+    def _limpa(d):  # endereço canônico: sem "index.html" no fim (evita / e /index.html como cópias)
+        return site_url + (d[:-len("index.html")] if d.endswith("index.html") else d)
+
+    def _par(dest):
+        for pt, en in PARES:
+            if dest.startswith(en) or dest == en:
+                return dest.replace(en, pt, 1), dest
+            if dest.startswith(pt) or dest == pt:
+                return dest, dest.replace(pt, en, 1)
+        return None
+
     def render(tpl, dest, lang, root, **kw):
-        html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, **comum, **kw)
+        p = _par(dest)
+        seo = {"canonical": _limpa(dest), "hreflang": {"pt-BR": _limpa(p[0]), "en": _limpa(p[1])} if p and not dest.startswith("rascunho/") else None}
+        html = env.get_template(tpl).render(t=TXT[lang], lang=lang, root=root, seo=seo, **comum, **kw)
         (OUT / dest).parent.mkdir(parents=True, exist_ok=True)
         (OUT / dest).write_text(html, encoding="utf-8")
 
@@ -389,7 +404,7 @@ def build(artigos, max_home=80):
     (OUT / "feed.xml").write_text(_rss(artigos, "pt", site_url), encoding="utf-8")
     (OUT / "en" / "feed.xml").write_text(_rss(artigos, "en", site_url), encoding="utf-8")
     lastmod = {site_url + a["url"][l]: (a.get("atualizado_em") or a["publicado_em"]) for a in artigos for l in ("pt", "en")}
-    urls = [site_url, site_url + "en/index.html", site_url + "brasil.html", site_url + "en/brazil.html", site_url + "busca.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")] + [site_url + c["url"][l] for c in publicadas for l in ("pt", "en")]
+    urls = [site_url, site_url + "en/", site_url + "brasil.html", site_url + "en/brazil.html"] + [site_url + a["url"][l] for a in artigos for l in ("pt", "en")] + [site_url + c["url"][l] for c in publicadas for l in ("pt", "en")]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{escape(u)}</loc>{('<lastmod>' + lastmod[u] + '</lastmod>') if u in lastmod else ''}</url>" for u in urls) + "</urlset>", encoding="utf-8")
     # sitemap de notícias (Google News): só as matérias das últimas 48 horas
