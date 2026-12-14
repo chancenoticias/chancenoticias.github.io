@@ -38246,5 +38246,203 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "governo-preve-enviar-projeto-sobre-super-56bc23",
+  "slug": "governo-preve-enviar-projeto-sobre-supersalarios-ao-congresso-nesta-se-56bc23",
+  "publicado_em": "2026-12-14T13:26:32Z",
+  "atualizado_em": "2026-12-14T13:26:32Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agências de notícias e veículos de comunicação",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo prevê enviar projeto sobre supersalários ao Congresso nesta segunda",
+   "linha_fina": "Minist ministro da Fazenda e o presidente Lula indicaram que a proposta para combater vencimentos acima do teto constitucional será encaminhada aos parlamentares.",
+   "corpo": [
+    "O governo federal planeja enviar ao Congresso Nacional nesta segunda-feira (14) um projeto de lei voltado à regulamentação dos chamados supersalários no funcionalismo público. O anúncio foi feito pelo presidente Luiz Inácio Lula da Silva durante transmissão em redes sociais e confirmado pelo ministro da Fazenda, Dario Durigan, em rápida conversa com jornalistas.",
+    "A proposta busca impor limites a pagamentos que ultrapassam o teto constitucional, atualmente fixado em R$ 46.366,19 mensais. Esses valores elevados são frequentemente alcançados por meio da incorporação de verbas indenizatórias e outros penduricalhos legais que ficam fora do limite remuneratório principal.",
+    "O tema já havia sido debatido no âmbito da elaboração de medidas de ajuste fiscal. A equipe econômica estima que a regulamentação dessas remunerações pode gerar uma economia de cerca de R$ 3 bilhões anuais aos cofres públicos, recursos que o governo projeta redirecionar para investimentos.",
+    "A iniciativa ocorre às vésperas do início do recesso parlamentar, previsto para o dia 23 de dezembro. A articulação em torno do texto busca dar andamento ao debate sobre a moralização dos gastos com pessoal, embora interlocutores governamentais apontem desafios na obtenção de alinhamento prévio com os demais Poderes."
+   ],
+   "por_que_importa": "A regulamentação de supersalários impacta diretamente as contas públicas ao conter despesas obrigatórias com o funcionalismo, abrindo margem no orçamento para investimentos sem romper o marco fiscal.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A efetiva protocolo e os detalhes completos do texto legislativo a ser enviado pelo Executivo."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "14/12, envio previsto do projeto de lei sobre supersalários ao Congresso Nacional (Brasília)"
+    }
+   ],
+   "entenda": [
+    "Verbas indenizatórias são pagamentos de caráter compensatório concedidos a servidores públicos que, por sua natureza jurídica, frequentemente escapam do teto remuneratório geral estabelecido pela Constituição."
+   ],
+   "contexto": [
+    "O teto constitucional atual está vinculado ao subsídio dos ministros do Supremo Tribunal Federal (STF), estabelecido em R$ 46.366,19 mensais."
+   ]
+  },
+  "en": {
+   "titulo": "Government plans to send bill on high public salaries to Congress on Monday",
+   "linha_fina": "Finance Minister Dario Durigan and President Lula stated that the proposal to curb payments exceeding the constitutional ceiling will be forwarded to lawmakers.",
+   "corpo": [
+    "The federal government plans to submit a bill to the National Congress on Monday (14) aimed at regulating high public sector salaries, known locally as supersalários. The announcement was made by President Luiz Inácio Lula da Silva during a social media broadcast and corroborated by Finance Minister Dario Durigan.",
+    "The proposal seeks to restrict compensation packages that exceed the constitutional ceiling, currently set at R$ 46,366.19 per month. These elevated amounts are frequently attained through the addition of compensatory allowances and other legal loopholes that bypass standard remuneration limits.",
+    "The subject was previously discussed during the formulation of fiscal adjustment measures. The economic team estimates that regulating these additional payments could yield savings of approximately R$ 3 billion annually, funds that the government intends to redirect toward public investments.",
+    "The initiative comes just ahead of the start of the congressional recess, scheduled for December 23. While the executive branch aims to advance the debate on public spending morality, government interlocutors have pointed to challenges in securing preliminary alignment with other branches of government."
+   ],
+   "por_que_importa": "Regulating high public sector salaries directly impacts government accounts by curbing mandatory spending on personnel, creating fiscal space for investments within budget rules.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The actual filing and complete details of the legislative text to be delivered by the Executive branch."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-14T00:00:00-03:00",
+     "texto": "14/12, expected submission of the bill on high public salaries to the National Congress (Brasília)"
+    }
+   ],
+   "entenda": [
+    "Compensatory allowances are payments granted to public servants that, due to their legal nature, often bypass the general constitutional remuneration cap."
+   ],
+   "contexto": [
+    "The current constitutional salary cap is linked to the compensation of Supreme Court (STF) justices, established at R$ 46,366.19 per month."
+   ]
+  },
+  "chapeu": {
+   "pt": "Contas Públicas",
+   "en": "Public Accounts"
+  },
+  "empresa": null,
+  "tags": [
+   "governo",
+   "congressol",
+   "orcamento",
+   "supersalarios",
+   "economia"
+  ],
+  "entidades": [
+   "Dario Durigan",
+   "Luiz Inácio Lula da Silva",
+   "Congresso Nacional",
+   "Supremo Tribunal Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Exame",
+    "titulo": "Lula diz que enviará projeto contra supersalários ao Congresso na segunda-feira",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnIzbFg5VmhVWHpFSnU5UGdIUjRydFpfWmVQdVZMaGFILUNhb2NNcWtVTUp1Z2xtSXUyZkRhTFowQzF1d1N0UjhhQ0hJNko5dEo3Rmk5a25oU2VqQmdlcnE5R0hncENUdEppdXlQaGxoRFBEZS1rRFphMkZnbjBTYUYwSHF4WFFEWEV0YWJrSTVQVlZCRWhXN1B0R1JnQXhOVUFOYjNyUHk?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "cade-aprova-uniao-de-negocios-de-couros--cbaff1",
+  "slug": "cade-aprova-uniao-de-negocios-de-couros-entre-jbs-e-viva-sem-restricoe-cbaff1",
+  "publicado_em": "2026-12-14T13:26:47Z",
+  "atualizado_em": "2026-12-14T13:26:47Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Money Times e UOL Notícias",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Cade aprova união de negócios de couros entre JBS e Viva sem restrições",
+   "linha_fina": "Superintendência-Geral do órgão antitruste deu aval para a combinação das operações de couros e produtos químicos.",
+   "corpo": [
+    "A Superintendência-Geral do Conselho Administrativo de Defesa Econômica (Cade) aprovou, sem a imposição de restrições, a combinação dos negócios de couros e de produtos químicos para couros entre a JBS e a empresa Viva.",
+    "A decisão oficializada pelo órgão antitruste foi publicada no Diário Oficial da União. Com o aval regulatório, as operações das duas companhias no segmento passam a seguir o processo de integração previsto na operação."
+   ],
+   "por_que_importa": "Movimentos de concentração societária e reestruturação operacional no setor corporativo alteram a dinâmica competitiva de mercados específicos e influenciam a eficiência logística e produtiva das empresas envolvidas.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O Cade é o órgão responsável por zelar pela livre concorrência no mercado brasileiro, avaliando fusões e aquisições entre empresas para evitar práticas que possam resultar em monopólios ou concentração excessiva de poder econômico."
+   ],
+   "contexto": [
+    "A aprovação sem restrições indica que a Superintendência-Geral do Cade não identificou riscos concorrenciais relevantes que pudessem prejudicar o mercado de couros e produtos químicos correlatos durante a análise inicial da operação."
+   ]
+  },
+  "en": {
+   "titulo": "Cade approves leather business combination between JBS and Viva without restrictions",
+   "linha_fina": "Antitrust authority's general superintendence clears the merger of leather and chemical operations.",
+   "corpo": [
+    "The General Superintendence of Brazil's Administrative Council for Economic Defense (Cade) approved, without restrictions, the combination of leather and leather chemical products businesses between JBS and Viva.",
+    "The official decision by the antitrust regulator was published in the Federal Official Gazette. Following the clearance, the companies' operations in the sector will proceed with the integration process outlined in the transaction."
+   ],
+   "por_que_importa": "Corporate restructuring and consolidation movements alter competitive dynamics within specific markets and can influence the operational and logistical efficiency of the companies involved.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Cade is the agency responsible for safeguarding free competition in the Brazilian market, reviewing mergers and acquisitions to prevent practices that could lead to monopolies or excessive market concentration."
+   ],
+   "contexto": [
+    "Clearance without restrictions indicates that the antitrust authority's general superintendence did not identify significant competitive risks that could harm the leather and chemical products market during its preliminary review."
+   ]
+  },
+  "chapeu": {
+   "pt": "Aquisição",
+   "en": "Acquisition"
+  },
+  "empresa": null,
+  "tags": [
+   "jbs",
+   "cade",
+   "fusao",
+   "mercado"
+  ],
+  "entidades": [
+   "JBS",
+   "Viva",
+   "Conselho Administrativo de Defesa Econômica"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Cade aprova combinação dos negócios de couros entre JBS (JBSS32) e Viva",
+    "url": "https://www.moneytimes.com.br/cade-aprova-combinacao-dos-negocios-de-couros-entre-jbs-jbss32-e-viva-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Cade aprova combinação dos negócios de couros entre JBS e Viva",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTl5QXJpSDM3QWt4UlpCa19MVWhrNWFWUk0wRnUxbjlXZTJBX1lLWGlQM2JrTGZTRlFRd2VNS0EzdXBBVnpVeG1CYXBqTEVhN1Ric0hiRUlIdHNmNWZsUFFnYXVZOVJWMmFOVkI3UVZkVWF0MTVpbDhZSUw5ZXFkNVdnNTBvdDVyWERfZGZEVE1leXBabnhocndBS3dJOUZYMXR5NUN5VmNtdGE3dGozV3k5RDhTZGRWeURpOXdUekc3SHBtUmVTVzNSTkJTQVNRYUFF?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "CompreRural",
+    "titulo": "Cade aprova combinação dos negócios de couros entre JBS e Viva",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjJUZFNFRlYyWjdlN3lZUkdqeE5qR2E2Tmh6UVQ2dkcwTDczUlJUQVRucFNRWDgxT2NNWWlkblFiYkhoYUNQcHBsX3BJaTJWX0pOc3ZiRTVZWE9LYnhnMmlUVjFnM29PUHhEY2JqNHN6MHpFbFItbU1oNlhFbmFvOERVY045akR6SUphVUt0WW5qTTlqWGc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
