@@ -371,13 +371,26 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
     }
 
 
-def atualizar(ai, art, itens_novos):
+COMPLETO = """PADRÃO DO CHANCE — RESUMO COMPLETO: corte só o irrelevante, mas entregue TODO o contexto para entender o fato.
+Teste: quem ler depois as fontes originais deve encontrar apenas detalhes a mais, nunca uma informação que mude ou
+melhore o entendimento. Inclua o que o material trouxer: números e variações, a causa, o que vem a seguir (agenda e o
+que se espera de cada decisão), avaliações de analistas/autoridades ATRIBUÍDAS por nome, cargo e instituição e
+parafraseadas (citação literal só curta, menos de 15 palavras, entre aspas), e visões divergentes.
+Relevância 8 a 10: 250 a 450 palavras (4 a 7 parágrafos); relevância 7: 150 a 300."""
+
+
+def atualizar(ai, art, itens_novos, reescrever=False):
     """Reescreve uma matéria já publicada quando chegam fontes com fatos NOVOS (desdobramento, números, reação do mercado).
     Devolve True se mudou. Mantém id, url e data de publicação; marca atualizado_em."""
     atual = {k: art["pt"].get(k) for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda", "contexto")}
     novos = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:3000]} for i in itens_novos[:8]]
-    prompt = f"""Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
-(números, desdobramentos, reação do mercado com horário, declarações, próximos eventos). Não repita o que já está nela,
+    modo = (f"""REESCREVA a matéria abaixo para que cumpra o padrão a seguir, usando o material (texto completo das fontes).
+"mudou" deve ser true se a nova versão for mais completa que a atual.
+{COMPLETO}
+Relevância desta matéria: {art.get('relevancia')}.""" if reescrever else """Atualize a matéria abaixo SOMENTE se o material novo trouxer fatos relevantes que ela não tem
+(números, desdobramentos, reação do mercado com horário, declarações, próximos eventos).""")
+    prompt = f"""{modo}
+Não repita o que já está nela,
 não remova fatos corretos, não invente nada. Use só material sobre o MESMO fato da matéria; ignore e REMOVA trechos de outro assunto. O corpo tem de entregar o que o título e a linha fina anunciam; se mudar o título, mude para o que o corpo sustenta. Quadros: complemento que detalha, soma ou ensina — nunca eco do corpo. Mesmas regras: declaração atribuída, isenção, sem recomendação de investimento.
 Hoje (Brasília): {_hoje_brasilia()}. Fusos: {_fusos()}
 

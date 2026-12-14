@@ -349,7 +349,7 @@ def ciclo():
             consulta = (os.environ.get("REESCREVER_BUSCA") or "").strip() or None
             mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in aprofundar(tavily, grupo, consulta)]
             try:
-                log("reescrita:", alvo["pt"]["titulo"], "->", atualizar(ai, alvo, mais) if mais else "sem material")
+                log("reescrita:", alvo["pt"]["titulo"], "->", atualizar(ai, alvo, mais, reescrever=True) if mais else "sem material")
             except Exception as e:
                 log("reescrita falhou:", repr(e)[:120])
 
