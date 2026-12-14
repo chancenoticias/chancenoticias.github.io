@@ -237,6 +237,9 @@ da Brown Brothers Harriman, a tendência de alta do dólar segue intacta porque.
 próprias — citação literal só curta (menos de 15 palavras), entre aspas; e visões divergentes, se houver.
 Extensão proporcional ao material: relevância 8 a 10 → 250 a 450 palavras (4 a 7 parágrafos); relevância 7 → 150 a
 300 palavras. Se o material for curto, escreva o que ele sustenta, sem encher linguiça nem inventar.
+DATAS: textos completos podem trazer fatos de outros dias (fechamentos anteriores, decisões passadas). Use números de
+mercado só se o texto deixar claro que são do dia do fato; fato passado entra como contexto com a data dele. Mantenha
+as referências de tempo do material ("esta semana" não vira "próxima semana"). Na dúvida sobre a data, não use.
 
 PADRÃO DE REFERÊNCIA: o Chance só publica matéria completa. Use só material sobre ESTE fato; ignore trechos de
 outros assuntos que vieram junto no texto completo das fontes.
@@ -376,7 +379,10 @@ Teste: quem ler depois as fontes originais deve encontrar apenas detalhes a mais
 melhore o entendimento. Inclua o que o material trouxer: números e variações, a causa, o que vem a seguir (agenda e o
 que se espera de cada decisão), avaliações de analistas/autoridades ATRIBUÍDAS por nome, cargo e instituição e
 parafraseadas (citação literal só curta, menos de 15 palavras, entre aspas), e visões divergentes.
-Relevância 8 a 10: 250 a 450 palavras (4 a 7 parágrafos); relevância 7: 150 a 300."""
+Relevância 8 a 10: 250 a 450 palavras (4 a 7 parágrafos); relevância 7: 150 a 300.
+DATAS: textos completos podem trazer fatos de outros dias (fechamentos anteriores, decisões passadas). Use números de
+mercado só se o texto deixar claro que são do dia do fato; fato passado entra como contexto com a data dele. Mantenha
+as referências de tempo do material ("esta semana" não vira "próxima semana"). Na dúvida sobre a data, não use."""
 
 
 def atualizar(ai, art, itens_novos, reescrever=False):
