@@ -35727,6 +35727,12 @@
     "titulo": "Chinese President Xi Jinping arrives in Miami for G20 summit",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHVHX2VmNGptVWRuSWEtdmtJRTRWRlVES1I1b2RETlgyZzJCWFpWdTdNSGpDbzhYelF6TmtxQTFaVW9Kczd0M3VlMFM4bGw5bXVuU1JPSWcxVmFxRkgtZ0pUUmZVanlxbi1vN3NNTUNlWEVtUlVFM3lsd014V2Y3azlfWnF5dFJJeUR1OVlTNm1HSkVjWGZ6TmRnNzJBcWVxdUVpZw?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Xi calls for open, inclusive environment for global growth at G20",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pOGd2MURHZEJXMktnWlBuSF9YTERZbVhHVk9CeDZISFJlNDJvWWtmOEpIaVhLdTJCVElKOWZNaE9tZU12WF9ITERfRXZCY0NURFFicXJMSDgxM0h6eE5mZGd6ajRYZDA?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -41460,6 +41466,113 @@
     "nome": "ISTOÉ DINHEIRO",
     "titulo": "Sabesp (SBSP3) aprova recompra de até 17,8 milhões de ações próprias",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PcFpnYjlzdEdlUFdnRXFaclRQV2Rhd3R0UGtOMmpOT0FMSjRncEZTeHZSYXhBeHR4bEMwTlk1cW9acGJBanhTOGlDazBZdDQtbFFubzlVSXBVVzFnMjZyMFhieTFkdUF2aXdKbkVGOUQyM2h1X0hPNQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "circle-pede-licenca-ao-banco-central-e-p-54f18f",
+  "slug": "circle-pede-licenca-ao-banco-central-e-prepara-escritorio-no-brasil-54f18f",
+  "publicado_em": "2026-12-14T20:53:36Z",
+  "atualizado_em": "2026-12-14T20:53:36Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Bloomberg Línea Brasil / G1",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Circle pede licença ao Banco Central e prepara escritório no Brasil",
+   "linha_fina": "A fintech norte-americana protocolou pedido de autorização para atuar com ativos virtuais e planeja abrir um centro regional.",
+   "corpo": [
+    "A Circle Internet Group, fintech norte-americana responsável pela emissão de uma das maiores stablecoins do mundo, protocolou um pedido junto ao Banco Central do Brasil para obter licença como prestadora de serviços de ativos virtuais no país.",
+    "O anúncio foi feito pelo presidente-executivo da companhia, Jeremy Allaire. Além da solicitação regulatória, a empresa planeja inaugurar um escritório em território brasileiro no início de 2027.",
+    "A nova unidade funcionará como o centro regional da companhia na América Latina e deve contar com uma equipe inicial de cerca de 10 funcionários."
+   ],
+   "por_que_importa": "A expansão de grandes emissores globais de stablecoins para o Brasil sinaliza o crescimento do interesse institucional no mercado de criptoativos da região, o que pode intensificar a concorrência e exigir maior acompanhamento regulatório por parte das autoridades monetárias sobre transações com moedas digitais atreladas a moedas fiduciárias.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A aprovação formal do pedido de licença pelo Banco Central do Brasil.",
+    "A data exata de inauguração do escritório regional em 2027."
+   ],
+   "anote": [],
+   "entenda": [
+    "Stablecoins são criptoativos cuja cotação é atrelada a um ativo de referência, geralmente uma moeda fiduciária como o dólar, para mitigar a volatilidade típica desse mercado."
+   ],
+   "contexto": [
+    "A Circle é reconhecida globalmente pela gestão da USDC, uma stablecoin atrelada ao dólar que figura entre as principais do mercado em volume de negociação."
+   ]
+  },
+  "en": {
+   "titulo": "Circle applies for license from Brazilian Central Bank and prepares local office",
+   "linha_fina": "The North American fintech submitted an authorization request to operate with virtual assets and plans to open a regional hub.",
+   "corpo": [
+    "Circle Internet Group, the North American fintech behind one of the world's largest stablecoins, has submitted a request to the Central Bank of Brazil for a license to operate as a virtual asset service provider in the country.",
+    "The announcement was made by the company's chief executive officer, Jeremy Allaire. In addition to the regulatory filing, the firm plans to open an office in Brazil in early 2027.",
+    "The new unit will serve as the company's regional hub in Latin America and is expected to start operations with a team of around 10 employees."
+   ],
+   "por_que_importa": "The expansion of major global stablecoin issuers into Brazil signals growing institutional interest in the region's crypto market, which may increase competition and prompt closer regulatory scrutiny by monetary authorities over digital currency transactions pegged to fiat currencies.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Formal approval of the license application by the Central Bank of Brazil.",
+    "The exact inauguration date of the regional office in 2027."
+   ],
+   "anote": [],
+   "entenda": [
+    "Stablecoins are crypto assets designed to maintain a stable value by pegging their market price to a reference asset, typically a fiat currency like the US dollar."
+   ],
+   "contexto": [
+    "Circle is globally recognized for managing USDC, a dollar-pegged stablecoin that ranks among the largest in the market by trading volume."
+   ]
+  },
+  "chapeu": {
+   "pt": "Criptomoedas",
+   "en": "Cryptocurrencies"
+  },
+  "empresa": null,
+  "tags": [
+   "criptoativos",
+   "stablecoins",
+   "banco-central",
+   "fintech",
+   "circle"
+  ],
+  "entidades": [
+   "Circle Internet Group",
+   "Banco Central do Brasil",
+   "Jeremy Allaire"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Dona de uma das maiores stablecoins do mundo, Circle pede licença ao BC e prepara escritório no Brasil",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Circle busca licença no Brasil e prepara escritório local para 2027",
+    "url": "https://www.moneytimes.com.br/circle-busca-licenca-no-brasil-e-prepara-escritorio-local-para-2027-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg Línea Brasil",
+    "titulo": "Circle entra com pedido de autorização no BC e anuncia escritório em São Paulo",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGxGX2djNllwOVRtc1NEbm9hQkxOaTQybklsLTNIVlJNY0hWaVNEVDNoVGVxSlBEbnJxVW9hdjFBSEJFRHM3V1FMWVd5dXpfY1R4NFpINkM3NF85clZyU3cxX0dLaGdMUkRtLVlPQlZpN01mYXdMOHBNS29hVUlTUFV5ZmcyYk9CbXkxdjhtQkZLNnNvSEdyRE92c1dzUTAzNjdfZ2RXSG5TdW0xeW9CS3ZXZXptYXgyclHSAc4BQVVfeXFMT0JoWkJSRWN3RVhCNy1tSDU2UVZyd1diZlBpLTZjQ044SG11MkpSZFhmSWFaRnpJczFlM2NwUUdsMnVUNWNyTkZjWW00SUtxOEp0NG9OeEZRQXktTWhkSEtBdTlTU0YxYVktZ0FFWmp1d1pxTlpsTzllMWhYcDV5UW9nTUJ4SFo5V2c5THllUjVZTzZDYmlCSTN5SmRuYU9zMWlfUEVjYmV3WHJoUkRjTzk5SWlxcmNCQUVjZDYzbEdTYUZtNXVGbktkMWZtUUE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Dona de uma das maiores stablecoins do mundo, Circle pede licença ao BC e prepara escritório no Brasil",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSXlfSzVQVTRQTkhLWVpqbl9IMTZNRzhlU1pNUi13WVlDZlBFN2pGWHp4b0lQWDNzdGMxcXZDNi03RVBIaFhLNl9yM0RMd2dVV0lRWUJhNG1KOFJpcEw2MWF5MTBYV1JSRGNTRXgwWEVOZkFiVndXN0pOd1V3MVJMUHdDb1Ixa3pwb3pXZWFkVUdkejF5MjRRcnViQjZmZF9xdklveDF1Nlh4RXBvM0dHdExtcWtveDh3OVU1ZjFfbG5hLTNCTk5BS2FYOF9UTzczZ2Y1RWV1RGJWYjRWVlp4MU9BdUVkU0kyb1VoU9IB-wFBVV95cUxOZEE0VmhScl92b3dqVUd1VG9kejVlTlgydXBBaE56MjVBSjdPRWFFTHh2N1lMbU9JMHNRTmVLYmJUdXVycTk4Q25GcmdFdjVCMkJPNjFwb3pRVzlqelpjd0FaaHpCV0ZndlpEZy1WampaLTZFSV9UR0dLeWVVQmNNaTJWdzNzbnNrTUZLendFSHN6a3BjZnRUS0F4X2I5LXA5amN5M1dFTC1ic29jSVJyQ1RJZS1LcjhvMWZGajNSX3MyUnp0QVBWSnhZSWlDUW4zM2NPak1zRk5HMzNEb0lRWVo2UmhNMWNJMVJyclc2NVFjVGNSN3pTX09LVQ?oc=5",
     "tipo": "checagem"
    }
   ],
