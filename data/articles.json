@@ -39472,7 +39472,7 @@
   "id": "ibovespa-recua-com-cautela-fiscal-pressa-1612d3",
   "slug": "ibovespa-recua-com-cautela-fiscal-pressao-da-vale-e-menor-liquidez-1612d3",
   "publicado_em": "2026-12-14T17:19:01Z",
-  "atualizado_em": "2026-12-14T17:19:01Z",
+  "atualizado_em": "2026-12-14T19:49:33Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -39484,20 +39484,25 @@
   "origem": "InfoMoney e Valor Econômico",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ibovespa recua com cautela fiscal, pressão da Vale e menor liquidez",
-   "linha_fina": "Mercado acionário opera em baixa pressionado por incertezas econômicas e volume reduzido de negócios no fim de ano.",
+   "titulo": "Ibovespa recua com queda da Vale e cautela fiscal",
+   "linha_fina": "Índice acionário opera em baixa no pregão desta segunda-feira, puxado pelo desempenho negativo dos papéis da mineradora e pela incerteza em torno do cenário econômico.",
    "corpo": [
-    "O Ibovespa apresenta queda e opera abaixo de patamares anteriores, influenciado por divergências em torno do impacto do pacote fiscal e pela cautela generalizada dos investidores.",
-    "Veículos de imprensa registram que o volume de negociação reduzido neste período de fim de ano intensifica a volatilidade no mercado acionário brasileiro.",
-    "Além do cenário fiscal, o desempenho negativo de papéis de grande peso na composição do índice, como o da Vale, contribui para o movimento de retração dos negócios."
+    "O Ibovespa apresenta queda e opera em patamar negativo, influenciado por divergências em torno do pacote fiscal e pela cautela generalizada dos investidores.",
+    "As ações da Vale (VALE3) registram forte baixa, operando com recuo de 3,81% a R$ 55,78 por volta das 15h35, figurando entre as maiores perdas e na segunda posição de mais negociados da B3.",
+    "Veículos de imprensa registram que o volume de negociação reduzido neste período de fim de ano intensifica a volatilidade no mercado acionário brasileiro."
    ],
-   "por_que_importa": "A oscilação do Ibovespa reflete a percepção de risco dos investidores em relação às contas públicas e ao cenário macroeconômico global, o que afeta diretamente as condições de financiamento e o custo de capital para as empresas.",
+   "por_que_importa": "A oscilação do Ibovespa reflete a percepção de risco dos investidores em relação às contas públicas e o impacto do desempenho de empresas de grande peso no índice, o que afeta diretamente as condições de financiamento e o custo de capital.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
     "A extensão exata e a duração das oscilações de mercado decorrentes do cenário macroeconômico atual continuam sem definição precisa."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-14T15:35:00-03:00",
+     "texto": "As ações da Vale (VALE3) operavam em queda de 3,81%, cotadas a R$ 55,78, na segunda posição de mais negociados da B3."
+    }
+   ],
    "entenda": [
     "Liquidez de mercado refere-se à facilidade com que ativos podem ser comprados ou vendidos sem gerar grandes variações em seus preços; volumes reduzidos costumam acentuar oscilações."
    ],
@@ -39506,25 +39511,30 @@
    ]
   },
   "en": {
-   "titulo": "Ibovespa drops amid fiscal caution, Vale pressure and lower liquidity",
-   "linha_fina": "Stock market trades lower pressured by economic uncertainties and reduced trading volume at year-end.",
+   "titulo": "Ibovespa Falls Amid Vale Decline and Fiscal Caution",
+   "linha_fina": "Stock index trades lower on Monday, driven by the negative performance of mining shares and ongoing economic uncertainty.",
    "corpo": [
-    "The Ibovespa index shows a decline and trades below previous levels, influenced by disagreements regarding the impact of the fiscal package and widespread investor caution.",
-    "Media outlets report that the reduced trading volume during this year-end period intensifies volatility in the Brazilian stock market.",
-    "In addition to the fiscal scenario, the negative performance of heavy-weight stocks in the index, such as Vale, contributes to the downward movement."
+    "The Ibovespa index trades in negative territory, influenced by discussions surrounding the fiscal package and generalized investor caution.",
+    "Vale shares (VALE3) drop sharply, trading down 3.81% at R$ 55.78 around 3:35 PM, ranking among the steepest losses and holding the second position in trading volume on the B3.",
+    "Market reports indicate that reduced trading volume during this year-end period intensifies volatility in the Brazilian stock market."
    ],
-   "por_que_importa": "The fluctuation of the Ibovespa reflects investors' risk perception regarding public accounts and the global macroeconomic scenario, directly affecting financing conditions and the cost of capital for companies.",
+   "por_que_importa": "The fluctuation of the Ibovespa reflects investors' risk perception regarding public finances and the impact of heavy-weight corporate performance on the index, directly affecting financing conditions and the cost of capital.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The exact extent and duration of market fluctuations stemming from the current macroeconomic scenario remain without a precise definition."
+    "The exact extent and duration of market fluctuations stemming from the current macroeconomic scenario remain undefined."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-14T15:35:00-03:00",
+     "texto": "Vale shares (VALE3) traded down 3.81% at R$ 55.78, ranking as the second most traded asset on the B3."
+    }
+   ],
    "entenda": [
-    "Market liquidity refers to the ease with which assets can be bought or sold without causing large price variations; reduced volumes tend to accentuate fluctuations."
+    "Market liquidity refers to the ease with which assets can be bought or sold without causing major price shifts; reduced volumes tend to accentuate price swings."
    ],
    "contexto": [
-    "Year-end periods frequently feature lower liquidity in financial markets, a factor that amplifies index fluctuations due to a smaller volume of transactions."
+    "Year-end periods frequently feature lower liquidity in financial markets, a factor that amplifies stock index fluctuations amid reduced transaction volumes."
    ]
   },
   "chapeu": {
@@ -41246,6 +41256,210 @@
     "nome": "G1",
     "titulo": "Cacique Raoni, uma das maiores lideranças indígenas do mundo, morre em Mato Grosso",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWW5vbGl5bklwOG9RaDAycmVUZ2NJT2NqeWFYRXRrajFhaVJqenl0N0FzbTd3SWwyRlZkVE5TNjF1c1E2UHpVWVpNZjJOMGhpZDFoU0RWMkRKSEJid0RHSjZnS25XeXN0RXpodWt4THNKRVhoM0hCYXBHT0NNNXlvNUFUQ2w3SURENTVJR1FxWFFjYi1hZUtEcWxjTkx0cVZJbGtFdXlTT3BNWWJQelNkeWRrU1J0R3RrTWhvTWwtbXA4MmxTYmx6UnJ0VW1DS1UycGVBaHZTa9IB5gFBVV95cUxPN05wMmE5N2Z0UVhIN3cyaFlZaXkxSXl6U2ZTS0lPQ0RfVmIzTG5QdURNNGsyS2xEc3VWeDlJa3ozZ3RNem81a0xqYnIzODVNdnBPWEF1dDlhQTRKTEJ0c1JPaktxRnZKTHViNmhfMlVoUkdyTS1lOHlydnQxLVc2XzdDS1RXenVHc2IyVkpsSW02UnJiTEYzQVB6VkwtQU5Ga1hHM0EwNVVkd1NVVTRYTzVTZy1lejVVXzdpdTZqR1BiQWxocnZzU3dfbWl6dGpCY0FKbjlBcVZsLS1yTFoyRm5FazBPZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "putin-sinaliza-disposicao-para-negociar--48387a",
+  "slug": "putin-sinaliza-disposicao-para-negociar-paz-na-ucrania-no-g20-48387a",
+  "publicado_em": "2026-12-14T19:49:24Z",
+  "atualizado_em": "2026-12-14T19:49:24Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Valor Econômico / Folha",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Putin sinaliza disposição para negociar paz na Ucrânia no G20",
+   "linha_fina": "Durante cúpula do G20, presidente russo criticou sanções europeias e afirmou estar aberto a diálogo com EUA, Europa e Ucrânia.",
+   "corpo": [
+    "O presidente da Rússia, Vladimir Putin, declarou disposição para trabalhar junto à Ucrânia, aos Estados Unidos e à Europa em busca de uma solução pacífica. A manifestação ocorreu durante sua participação na cúpula do G20.",
+    "O líder russo aproveitou o fórum multilateral para criticar severamente a Europa, a Ucrânia e as sanções econômicas aplicadas contra Moscou desde o início do conflito em 2022."
+   ],
+   "por_que_importa": "Sinais de abertura para negociações diplomáticas em conflitos geopolíticos globais influenciam diretamente a cotação de commodities, como petróleo e gás, e afetam a volatilidade dos mercados financeiros internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes práticos ou termos efetivos de um futuro acordo de paz ainda não foram divulgados."
+   ],
+   "anote": [],
+   "entenda": [
+    "O G20 reúne as maiores economias do mundo para debater questões financeiras e econômicas globais, servindo frequentemente como palco para sinalizações geopolíticas de líderes mundiais."
+   ],
+   "contexto": [
+    "A participação na cúpula marca o retorno de Vladimir Putin ao principal fórum multilateral global após sete anos de ausência em discursos presenciais do evento."
+   ]
+  },
+  "en": {
+   "titulo": "Putin signals readiness to negotiate Ukraine peace at G20",
+   "linha_fina": "During the G20 summit, Russian president criticized European sanctions and stated he is open to dialogue with the US, Europe, and Ukraine.",
+   "corpo": [
+    "Russian President Vladimir Putin stated his willingness to work alongside Ukraine, the United States, and Europe toward a peaceful settlement. The statement was made during his participation in the G20 summit.",
+    "The Russian leader used the multilateral forum to strongly criticize Europe, Ukraine, and the economic sanctions imposed against Moscow since the conflict began in 2022."
+   ],
+   "por_que_importa": "Signs of diplomatic openness in major geopolitical conflicts directly influence commodity prices, such as oil and gas, and affect volatility in international financial markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Practical details or effective terms of a future peace agreement have not yet been disclosed."
+   ],
+   "anote": [],
+   "entenda": [
+    "The G20 brings together the world's largest economies to discuss global financial and economic issues, frequently serving as a stage for geopolitical signals by world leaders."
+   ],
+   "contexto": [
+    "Participation in the summit marks Vladimir Putin's return to the primary global multilateral forum after a seven-year absence from in-person speeches at the event."
+   ]
+  },
+  "chapeu": {
+   "pt": "Guerra na Ucrânia",
+   "en": "Ukraine War"
+  },
+  "empresa": null,
+  "tags": [
+   "russia",
+   "ucrania",
+   "eua",
+   "europa",
+   "g20",
+   "geopolitica"
+  ],
+  "entidades": [
+   "Vladimir Putin",
+   "Rússia",
+   "Ucrânia",
+   "Estados Unidos",
+   "Europa",
+   "G20"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "No G20, Putin critica sanções europeias e diz estar disposto a negociar paz na Ucrânia",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeXNvX0tpcEcyOU1PZ0NDa0NKNElUbUhycEJDOUVRSkctQTFJc1hLVkRTS3E2d0xkemJ6OVB1ZndsZWZ0Z21KQ3RsV2tFeEdtVWtoLXJscm82UjVGQ3ZYcy1wMWtKVHdETDBmWHhKb2pQelZEOVQxb1BHQU5QT0R6TzNRTEdPQzk4T084ZDEtSml4emdOVkMxSFBpVEJOMnlXemxvZkxtdkd2b3NxT0w3MWo0NEZHRE80RVJwbjJYQmNDREp2OWtzeU9KWno2VGZRelhEdXVwVdIB5gFBVV95cUxPamkwelpld1ZtRnRRem1nYTJRd3FCb21DS2p6bEtiU2dUTzlLSnRleGRFSzhCcjVHanhHLWlOUWR3VHVqWjI5bnBWVlR1UzVvd1RnSlQtT1dFZHJwQkk3MWlQbC1VcTV0ejFwTS0zZnJ6bXVXWk9YRmVUNzRIc3B5cC0zejNLdGpMM0ExR1ZIVXVTNE5IQnlwclBKSFBDMzJRUmxPenhtcDRMNkg4RmhmQ2MySDZIZnNVa3BPeHJOOTJrYUowT3B4ODV0OTNIcmdxb1kxbXZjVDBMbGsyTVg4NnRiZ1VCQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc080ZlZYX0doMkVCTGtBZU5pV1h2bWpEZHpOOWR2dzhseEY2OTZTSTNRRmpNWGpSQjRzazVsQ1dPZXRzY2hveURhNDlCXzBVTm03TUVzY0lteW04bTRvdGNIdm5JZGx3S0NKMFlWVHpIaHVKWjBwVGhIT0Vma0hMVHd3TlY1WkNQMU5ORGFRMzVYM2dlOFdselNOcHJDUjAwUHhyYmVVclBsWG93MnJETFI4RlVjNFBDYlNVQg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Putin says Russia is ready to work with Ukraine, US and Europe on peace",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UMkF5TWxiMk40Y0xCSjZrbGNLZWE0TU42eTRCUUo0bHdGRW1mcjZuZVJMLU9YSmxDRWpYdWM0dEoxZEpJMVpsekhYTWxRSzQ2REJOcHdtYmh0dmxfWC0xalRMTnc4OTA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Putin defende guerra e ataca Europa, Ucrânia e sanções na volta ao G20",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-defende-guerra-e-ataca-europa-ucrania-e-sancoes-na-volta-ao-g20.shtml",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "sabesp-aprova-programa-de-recompra-de-at-49fd4c",
+  "slug": "sabesp-aprova-programa-de-recompra-de-ate-17-8-milhoes-de-acoes-49fd4c",
+  "publicado_em": "2026-12-14T19:49:44Z",
+  "atualizado_em": "2026-12-14T19:49:44Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Sabesp aprova programa de recompra de até 17,8 milhões de ações",
+   "linha_fina": "Iniciativa da companhia de saneamento prevê prazo de execução de 18 meses.",
+   "corpo": [
+    "A Sabesp (SBSP3) aprovou a instauração de um novo programa voltado para a recompra de ações de sua própria emissão.",
+    "De acordo com o material divulgado, o limite máximo estabelecido para a operação é de até 17,8 milhões de papéis.",
+    "O cronograma aprovado estipula o prazo de 18 meses para a conclusão integral da iniciativa no mercado."
+   ],
+   "por_que_importa": "Programas de recompra de ações alteram a composição do capital negociado no mercado e podem influenciar a liquidez dos papéis e a distribuição de valor aos acionistas ao longo do tempo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes operacionais específicos da execução do cronograma e o ritmo das aquisições ao longo dos 18 meses."
+   ],
+   "anote": [],
+   "entenda": [
+    "Recompra de ações é o processo pelo qual uma empresa compra seus próprios papéis no mercado, reduzindo a quantidade em circulação."
+   ],
+   "contexto": [
+    "O programa tem duração de 18 meses para a execução das compras de ações no mercado."
+   ]
+  },
+  "en": {
+   "titulo": "Sabesp approves share buyback program of up to 17.8 million shares",
+   "linha_fina": "Sanitation company's initiative sets an execution window of 18 months.",
+   "corpo": [
+    "Sabesp (SBSP3) approved the implementation of a new share buyback program involving its own issued stock.",
+    "According to the released material, the established maximum limit for the operation reaches up to 17.8 million shares.",
+    "The approved schedule sets an 18-month timeframe for the complete execution of the initiative in the market."
+   ],
+   "por_que_importa": "Share buyback programs alter the composition of traded capital in the market and can influence paper liquidity and value distribution to shareholders over time.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Specific operational details of the schedule execution and the pace of acquisitions throughout the 18 months."
+   ],
+   "anote": [],
+   "entenda": [
+    "A share buyback is a process where a company purchases its own stock in the market, reducing the amount in circulation."
+   ],
+   "contexto": [
+    "The program has an 18-month duration for executing the share purchases in the market."
+   ]
+  },
+  "chapeu": {
+   "pt": "SBSP3 · Recompra de Ações",
+   "en": "SBSP3 · Share Buyback"
+  },
+  "empresa": "SBSP3",
+  "tags": [
+   "sabesp",
+   "sbsp3",
+   "acoes",
+   "recompra",
+   "mercado"
+  ],
+  "entidades": [
+   "Sabesp"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Sabesp (SBSP3) aprova programa de recompra de até 17,8 milhões de ações",
+    "url": "https://www.infomoney.com.br/mercados/sabesp-sbsp3-aprova-programa-de-recompra-de-ate-178-milhoes-de-acoes/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Sabesp (SBSP3) aprova programa de recompra de até 17,8 milhões de ações",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVEhDOTRYN1JmNWo1S2F6STBFTHNuTzhBWm5YaXRlSXpiZld4bFdfTzBCNkkwazNNdEZSN29HQ3BnRGk2NDd0S2NoN19qdEdqMXBUNHdmMlljaDdDUGhGb0MzWG5tRkdDZW1vV1AzbTVyZXpIbHNDUVVqd3h5anhKQ190TUJSQXZDT1h6cXA5M3Zmd01vakYxekI1M2RqUXprT2IxSDh2OWJVYlHSAbABQVVfeXFMTlQyMEdGMDZ3bWt2MVN4N0QwVElkRzBSSktSeEhLNFpsNVlwd0lMcFNaWFp2Nm5fZkY3QmJvYTNuZ1VVbzl2ckczQk5IUF9kT0w0LXBvTG5oTkxrT3A5WTQydVowYlJJakNnTnJuWmhNN1ZWSFNHOXJlbjU1M3E0bENZZjlMcjNMRGd4RVJHZ3BXd0lqcWZWMXFwbnduV0NMOWxDSER5LWppVi1PaTFIdDg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "ISTOÉ DINHEIRO",
+    "titulo": "Sabesp (SBSP3) aprova recompra de até 17,8 milhões de ações próprias",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PcFpnYjlzdEdlUFdnRXFaclRQV2Rhd3R0UGtOMmpOT0FMSjRncEZTeHZSYXhBeHR4bEMwTlk1cW9acGJBanhTOGlDazBZdDQtbFFubzlVSXBVVzFnMjZyMFhieTFkdUF2aXdKbkVGOUQyM2h1X0hPNQ?oc=5",
     "tipo": "checagem"
    }
   ],
