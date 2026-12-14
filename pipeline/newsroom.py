@@ -206,7 +206,9 @@ def aprofundar(tavily, cluster, consulta=None, forte=False):
         for r in tavily.buscar(q, topico="news", max_resultados=4, texto_completo=True, dias=2) or []:
             if r["texto"] or r["trecho"]:
                 out.append({"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]})
-    return out[:6 if forte else 4]
+    out = out[:6 if forte else 4]
+    log(f"  aprofundar: {len(out)} textos completos ({sum(len(e['texto']) for e in out)} caracteres)")
+    return out
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
@@ -225,6 +227,16 @@ Formato: {"CHECAGEM — explique o que circula, o que se confirmou, o que não s
 Seja COMPLETO com o que o material traz: inclua todos os números relevantes (taxas, variações, projeções, valores), a reação dos mercados
 se citada (índices, moedas, ações, com horário), declarações de autoridades e os próximos eventos (coletiva, votação, divulgação, com horário).
 O leitor não deve precisar procurar outra fonte para entender o essencial. Nada além do que está no material.
+
+RESUMO COMPLETO, NÃO RESUMO RASO: corte só o que é irrelevante, mas entregue TODO o contexto necessário para entender o
+fato. Teste obrigatório: quem ler depois as matérias originais deve encontrar apenas detalhes a mais — NUNCA uma
+informação que mude ou melhore o entendimento. Inclua, quando o material trouxer: números e variações; a causa;
+o que vem a seguir (agenda, decisões esperadas e o que o mercado espera de cada uma); avaliações de analistas,
+economistas e autoridades, ATRIBUÍDAS pelo nome, cargo e instituição (ex.: "Para Elias Haddad, chefe de estratégia
+da Brown Brothers Harriman, a tendência de alta do dólar segue intacta porque..."), parafraseadas com palavras
+próprias — citação literal só curta (menos de 15 palavras), entre aspas; e visões divergentes, se houver.
+Extensão proporcional ao material: relevância 8 a 10 → 250 a 450 palavras (4 a 7 parágrafos); relevância 7 → 150 a
+300 palavras. Se o material for curto, escreva o que ele sustenta, sem encher linguiça nem inventar.
 
 PADRÃO DE REFERÊNCIA: o Chance só publica matéria completa. Use só material sobre ESTE fato; ignore trechos de
 outros assuntos que vieram junto no texto completo das fontes.
@@ -278,7 +290,7 @@ Devolva JSON:
 {{"completo": true, "falta": "",
 "titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo; frase gramatical com sujeito claro — se começar por um rótulo (ex.: Petróleo russo), separe com dois-pontos: 'Petróleo russo: Vostok Oil muda rota...'; nunca empilhe substantivos",
   "linha_fina_pt": "1 frase",
-  "corpo_pt": ["2 a 4 parágrafos curtos, palavras próprias"],
+  "corpo_pt": ["parágrafos curtos (até ~70 palavras cada), palavras próprias, na extensão pedida acima"],
   "por_que_importa_pt": "1 a 2 frases que o corpo NÃO diz: o que muda na prática e por qual mecanismo (juros, inflação, câmbio, contas públicas, crédito, setor); efeitos em termos gerais, sem prever preço de ativo nem citar ação específica",
   "o_que_nao_se_confirmou_pt": ["só no formato checagem; senão lista vazia"],
   "contexto_pt": ["1 a 3 itens que APROFUNDAM, somando NO MÁXIMO 6 linhas no total (cerca de 90 palavras) — um item pode ocupar as 6 linhas se precisar. Prioridade: (1) dados do material ou da checagem — comparação histórica, o que mudou desde a última decisão/dado, trajetória, tamanho do efeito; (2) se o material não trouxer isso, uma contextualização breve: a causa por trás do fato e os cenários possíveis para o Brasil, em linguagem condicional ('tende a', 'pode', 'se... então'), ex.: 'Juros mais altos nos EUA tendem a atrair capital para lá; se o movimento se mantiver, pode pressionar o dólar e a bolsa brasileira.' Sem números novos inventados, sem previsão categórica, sem citar ação específica. É quadrinho, não outra matéria"],

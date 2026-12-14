@@ -78,7 +78,7 @@ class Tavily:
             log(f"Tavily extract HTTP {r.status_code}: {r.text[:200]}")
             return []
         return [{"url": x.get("url", ""), "fonte": x.get("url", "").split("/")[2] if x.get("url", "").count("/") >= 2 else "",
-                 "texto": clean_html(x.get("raw_content") or "")[:4000]} for x in r.json().get("results", []) if x.get("raw_content")]
+                 "texto": clean_html(x.get("raw_content") or "")[:7000]} for x in r.json().get("results", []) if x.get("raw_content")]
 
     def buscar(self, consulta: str, topico: str = "general", dominios=None, max_resultados: int = 6, texto_completo=False, dias=None):
         if not self.disponivel():
@@ -105,5 +105,5 @@ class Tavily:
         return [{"fonte": res.get("url", "").split("/")[2] if res.get("url", "").count("/") >= 2 else "",
                  "titulo": res.get("title", ""), "url": res.get("url", ""),
                  "trecho": clean_html(res.get("content", ""))[:700], "data": res.get("published_date", ""),
-                 "texto": clean_html(res.get("raw_content") or "")[:3500] if texto_completo else ""}
+                 "texto": clean_html(res.get("raw_content") or "")[:7000] if texto_completo else ""}
                 for res in r.json().get("results", [])]
