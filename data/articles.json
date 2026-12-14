@@ -33417,6 +33417,12 @@
     "titulo": "LIVE: Trump hosts world leaders near Miami for G20 summit",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Lula no G20: \"Apostar na desregulamentação é receita para catástrofe\"",
+    "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -37515,7 +37521,7 @@
   "id": "dow-jones-futuro-abre-em-alta-com-foco-e-506341",
   "slug": "dow-jones-futuro-abre-em-alta-com-foco-em-balancos-de-tecnologia-e-ppi-506341",
   "publicado_em": "2026-12-14T10:22:06Z",
-  "atualizado_em": "2026-12-14T10:22:06Z",
+  "atualizado_em": "2026-12-14T23:18:17Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 7,
@@ -37527,13 +37533,13 @@
   "origem": "InfoMoney e agências internacionais",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Dow Jones futuro abre em alta com foco em balanços de tecnologia e PPI nos EUA",
-   "linha_fina": "Investidores monitoram os resultados trimestrais de Oracle e Micron e a divulgação do índice de preços ao produtor americano.",
+   "titulo": "Oracle projeta receita trimestral acima das estimativas com alta demanda por nuvem de IA",
+   "linha_fina": "A companhia divulgou projeções otimistas para o terceiro trimestre impulsionadas pelo segmento de computação em nuvem voltado para inteligência artificial.",
    "corpo": [
-    "Os contratos futuros dos índices de ações nos Estados Unidos operavam em alta nesta segunda-feira (14), impulsionados pela expectativa em torno da agenda corporativa do setor de tecnologia e de indicadores de inflação. A semana é marcada pela divulgação dos balanços de grandes empresas, com foco nos resultados da Oracle e da Micron Technology.",
+    "A Oracle projetou uma receita para o terceiro trimestre acima das estimativas de mercado, amparada pela forte demanda por serviços de computação em nuvem voltados para inteligência artificial. O anúncio veio acompanhado da expectativa em torno da agenda corporativa do setor de tecnologia e de indicadores de inflação nos Estados Unidos.",
     "No campo econômico, a agenda traz a publicação do índice de preços ao produtor (PPI) de novembro, prevista para esta terça-feira. Os dados de inflação e os balanços corporativos ganham relevância após o encerramento negativo da semana passada nas bolsas americanas, quando o índice Dow Jones recuou 3,5%, o S&P 500 caiu 3,2% e o Nasdaq Composite registrou baixa de 2,5%."
    ],
-   "por_que_importa": "A divulgação de balanços de grandes empresas de tecnologia e de indicadores de inflação nos Estados Unidos orienta as expectativas globais sobre a sustentabilidade dos investimentos em inteligência artificial e os rumos da política monetária americana, influenciando o apetite ao risco nos mercados internacionais.",
+   "por_que_importa": "A projeção de receita acima das estimativas pela Oracle reforça o apetite corporativo por infraestrutura de inteligência artificial, enquanto indicadores de inflação nos Estados Unidos orientam as expectativas globais sobre os rumos da política monetária americana.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
@@ -37555,18 +37561,18 @@
     "O índice de preços ao produtor (PPI) mede a variação dos preços cobrados pelos produtores por seus bens e serviços, servindo como um indicador antecedente da inflação ao consumidor."
    ],
    "contexto": [
-    "A Oracle divulga seus resultados trimestrais nesta segunda-feira, após o fechamento do mercado, enquanto a Micron Technology reporta seus números na quinta-feira.",
+    "A Oracle reportou projeções financeiras em meio a balanços monitorados de perto por investidores no setor de tecnologia.",
     "O índice de preços ao produtor (PPI) de novembro nos EUA será conhecido na terça-feira."
    ]
   },
   "en": {
-   "titulo": "Dow Jones Futures Open Higher Ahead of Tech Earnings and US PPI",
-   "linha_fina": "Investors monitor upcoming quarterly reports from Oracle and Micron alongside the release of the US producer price index.",
+   "titulo": "Oracle forecasts third-quarter revenue above estimates on AI cloud demand",
+   "linha_fina": "The company issued optimistic third-quarter revenue guidance driven by strong demand for artificial intelligence cloud services.",
    "corpo": [
-    "US stock index futures traded higher on Monday as investors awaited key tech earnings and inflation data. The corporate agenda features results from major technology companies, led by Oracle and Micron Technology.",
-    "On the economic front, the November producer price index (PPI) is scheduled for release on Tuesday. The upcoming data and earnings arrive after a negative week for major US indexes, with the Dow Jones dropping 3.5%, the S&P 500 falling 3.2%, and the Nasdaq Composite losing 2.5%."
+    "Oracle projected third-quarter revenue above market estimates, supported by strong demand for artificial intelligence cloud computing services. The announcement accompanied focus on the technology sector corporate agenda and US inflation indicators.",
+    "In the economic field, the agenda features the publication of the November producer price index (PPI) scheduled for Tuesday. Inflation data and corporate earnings gain relevance following last week's negative close on US stock exchanges, when the Dow Jones index fell 3.5%, the S&P 500 dropped 3.2%, and the Nasdaq Composite recorded a 2.5% decline."
    ],
-   "por_que_importa": "The release of major tech earnings and US inflation indicators shapes global expectations regarding artificial intelligence investments and the trajectory of American monetary policy, steering risk sentiment across international markets.",
+   "por_que_importa": "Oracle's revenue projection above estimates reinforces corporate appetite for artificial intelligence infrastructure, while US inflation indicators guide global expectations regarding the path of American monetary policy.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
@@ -37577,7 +37583,7 @@
     },
     {
      "quando": "2026-12-15T10:30:00-03:00",
-     "texto": "US November producer price index (PPI) release."
+     "texto": "Release of the November producer price index (PPI) in the United States."
     },
     {
      "quando": "2026-12-17T18:00:00-03:00",
@@ -37585,11 +37591,11 @@
     }
    ],
    "entenda": [
-    "The producer price index (PPI) measures the average change over time in the selling prices received by domestic producers for their output, serving as a leading indicator for consumer inflation."
+    "The producer price index (PPI) measures the change in prices charged by producers for their goods and services, serving as a leading indicator of consumer inflation."
    ],
    "contexto": [
-    "Oracle is set to report its quarterly earnings on Monday after the market close, while Micron Technology will release its results on Thursday.",
-    "The US November producer price index is scheduled to be published on Tuesday."
+    "Oracle reported financial guidance amid earnings closely monitored by investors in the technology sector.",
+    "The US November producer price index (PPI) will be released on Tuesday."
    ]
   },
   "chapeu": {
@@ -38213,7 +38219,7 @@
   "id": "ibovespa-futuro-recua-com-foco-no-g20-e--f4e088",
   "slug": "ibovespa-futuro-recua-com-foco-no-g20-e-agenda-de-tecnologia-f4e088",
   "publicado_em": "2026-12-14T12:19:18Z",
-  "atualizado_em": "2026-12-14T21:17:55Z",
+  "atualizado_em": "2026-12-14T23:18:06Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -38225,16 +38231,16 @@
   "origem": "InfoMoney e SpaceMoney",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ibovespa fecha em queda e renova mínimas desde janeiro com pressão de Vale",
-   "linha_fina": "O principal índice da bolsa brasileira encerrou a sessão desta segunda-feira (14) em baixa, pressionado pelo desempenho negativo de papéis da Vale e por um volume de negócios reduzido.",
+   "titulo": "Ibovespa cai quase 1% e perde os 164 mil pontos com pressão de Vale e Nova York",
+   "linha_fina": "O principal índice da bolsa brasileira encerrou a sessão desta segunda-feira (14) em baixa de 0,87%, renovando mínimas desde janeiro com o recuo de papéis da Vale e o câmbio cotado a R$ 5,77.",
    "corpo": [
-    "O Ibovespa encerrou em queda nesta segunda-feira (14), renovando mínimas desde janeiro, pressionado principalmente pelo desempenho negativo de papéis da Vale e por um volume de negócios reduzido. O movimento refletiu a cautela dos investidores diante da reunião de líderes do G20 nos Estados Unidos e a expectativa em torno do setor de tecnologia, após oscilações recentes ligadas à inteligência artificial.",
+    "O Ibovespa encerrou em baixa de 0,87% nesta segunda-feira (14), perdendo o patamar dos 164 mil pontos e renovando mínimas desde janeiro. O movimento foi pressionado principalmente pelo desempenho negativo de papéis da Vale e por um volume de negócios reduzido, refletindo a cautela dos investidores diante da reunião de líderes do G20 nos Estados Unidos e a expectativa em torno do setor de tecnologia, após oscilações recentes ligadas à inteligência artificial.",
     "O presidente dos Estados Unidos, Donald Trump, recebe líderes globais em um clube de golfe no sul da Flórida para dois dias de negociações voltadas a comércio e cooperação bilateral. A cúpula também marca o encerramento da liderança americana no grupo e prevê encontros entre chefes de Estado.",
     "No cenário corporativo e tecnológico, o sentimento do mercado será testado por divulgações de resultados de empresas como Oracle e Micron Technology. Além disso, o secretário de Comércio dos EUA, Howard Lutnick, prestará depoimento ao Congresso na quinta-feira sobre controles de exportação de semicondutores.",
     "A agenda internacional da semana inclui ainda decisões de política monetária do Banco Central Europeu, do Banco do Japão e do Banco da Inglaterra. A expectativa de analistas é de que as instituições elevem as taxas de juros em 0,25 ponto percentual.",
-    "No câmbio e nas commodities, o dólar à vista operava em alta, cotado a R$ 5,77 na venda, em sintonia com o cenário externo, enquanto o minério de ferro na China fechou em baixa pela terceira sessão consecutiva. Os preços do petróleo subiam após registrarem mínimas de quatro meses na última sexta-feira."
+    "No câmbio e nas commodities, o dólar à vista encerrou em alta, cotado a R$ 5,77 na venda, em sintonia com o cenário externo, enquanto o minério de ferro na China fechou em baixa pela terceira sessão consecutiva. Os preços do petróleo subiam após registrarem mínimas de quatro meses na última sexta-feira."
    ],
-   "por_que_importa": "A renovação das mínimas do Ibovespa, pressionada por ações de grande peso e volume reduzido, combinada à convergência de decisões de juros globais e discussões comerciais no G20, afeta diretamente o apetite ao risco e a formação de preços no mercado brasileiro.",
+   "por_que_importa": "A queda de quase 1% do Ibovespa abaixo dos 164 mil pontos, pressionada por ações de grande peso e volume reduzido, combinada à convergência de decisões de juros globais e discussões comerciais no G20, afeta diretamente o apetite ao risco e a formação de preços no mercado brasileiro.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -38259,20 +38265,20 @@
    ]
   },
   "en": {
-   "titulo": "Ibovespa closes lower and hits new lows since January pressured by Vale",
-   "linha_fina": "Brazil's benchmark stock index ended the session on Monday (14) in negative territory, pressured by Vale shares and a reduced trading volume.",
+   "titulo": "Ibovespa falls nearly 1% and loses 164,000 points pressured by Vale and New York",
+   "linha_fina": "Brazil's benchmark stock index closed down 0.87% on Monday (14), hitting its lowest level since January amid losses in Vale shares and the exchange rate at R$ 5.77.",
    "corpo": [
-    "The Ibovespa closed lower on Monday (14), hitting new lows since January, pressured mainly by the negative performance of Vale shares and a reduced trading volume. The movement reflected investor caution ahead of the G20 leaders' meeting in the United States and expectations surrounding the technology sector following recent fluctuations linked to artificial intelligence.",
-    "US President Donald Trump is hosting global leaders at a golf club in southern Florida for two days of negotiations focused on trade and bilateral cooperation. The summit also marks the end of the American leadership in the group and includes scheduled meetings between heads of state.",
-    "In the corporate and technology sector, market sentiment will be tested by earnings releases from companies such as Oracle and Micron Technology. Additionally, US Commerce Secretary Howard Lutnick is scheduled to testify before Congress on Thursday regarding semiconductor export controls.",
+    "The Ibovespa closed down 0.87% this Monday (14), falling below the 164,000-point mark and hitting new lows since January. The movement was mainly pressured by the negative performance of Vale shares and a reduced trading volume, reflecting investor caution ahead of the G20 leaders' meeting in the United States and expectations surrounding the technology sector following recent artificial intelligence volatility.",
+    "US President Donald Trump is hosting global leaders at a golf club in southern Florida for two days of negotiations focused on trade and bilateral cooperation. The summit also marks the end of the US leadership in the group and includes scheduled meetings between heads of state.",
+    "In the corporate and technology landscape, market sentiment will be tested by earnings releases from companies such as Oracle and Micron Technology. Additionally, US Commerce Secretary Howard Lutnick is scheduled to testify before Congress on Thursday regarding semiconductor export controls.",
     "The international agenda for the week also includes monetary policy decisions from the European Central Bank, the Bank of Japan, and the Bank of England. Analysts expect the institutions to raise interest rates by 0.25 percentage point.",
-    "In foreign exchange and commodities, the spot dollar traded higher, quoted at R$ 5.77 for selling, in tune with the external scenario, while iron ore in China closed lower for the third consecutive session. Oil prices rose after hitting four-month lows last Friday."
+    "In foreign exchange and commodities, the spot dollar closed higher at R$ 5.77 on the selling side, in tune with the external scenario, while iron ore in China closed down for the third consecutive session. Oil prices rose after hitting four-month lows last Friday."
    ],
-   "por_que_importa": "The renewal of Ibovespa's lows, pressured by heavy-weight stocks and reduced volume, combined with converging global interest rate decisions and G20 trade discussions, directly affects risk appetite and price formation in the Brazilian market.",
+   "por_que_importa": "The nearly 1% drop in the Ibovespa below 164,000 points, pressured by heavy-weight stocks and low volume, combined with converging global interest rate decisions and G20 trade discussions, directly impacts risk appetite and price formation in the Brazilian market.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Practical outcomes of trade negotiations among G20 member countries.",
+    "Practical developments in trade negotiations among G20 member countries.",
     "Confirmation of interest rate decisions by the European, British, and Japanese central banks throughout the week."
    ],
    "anote": [
@@ -38286,7 +38292,7 @@
     }
    ],
    "entenda": [
-    "Ibovespa: Brazil's main stock index, reflecting the average performance of the most traded stocks on the stock exchange."
+    "Ibovespa: Brazil's main stock index, which reflects the average performance of the most heavily traded stocks on the stock exchange."
    ],
    "contexto": [
     "The G20 summit in Florida brings together advanced and emerging economies representing about 85% of global GDP and over 75% of international trade, focusing on supply chains and energy security."
@@ -40699,7 +40705,7 @@
   "id": "comissao-do-orcamento-aprova-relatorio-q-31fd89",
   "slug": "comissao-do-orcamento-aprova-relatorio-que-eleva-arrecadacao-para-2027-31fd89",
   "publicado_em": "2026-12-14T18:38:48Z",
-  "atualizado_em": "2026-12-14T22:19:15Z",
+  "atualizado_em": "2026-12-14T23:19:21Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -40711,14 +40717,14 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Comissão do Orçamento aprova relatório que eleva arrecadação para 2027",
-   "linha_fina": "Texto aprovado pelo colegiado adiciona R$ 15,1 bilhões à previsão de receitas para o exercício de 2027, totalizando R$ 52,2 bilhões em acréscimos.",
+   "titulo": "Comissão do Orçamento eleva arrecadação para 2027 em R$ 15,1 bi após pacote fiscal",
+   "linha_fina": "Valor aprovado pelo colegiado fica abaixo da expectativa do governo, que projetava R$ 22 bilhões adicionais com o projeto de lei.",
    "corpo": [
     "A Comissão Mista de Orçamento aprovou nesta segunda-feira (14) uma atualização na projeção de receitas do governo para o exercício de 2027, incorporando um acréscimo de R$ 15,1 bilhões na estimativa oficial de arrecadação federal.",
     "O montante aprovado reflete os impactos das mudanças tributárias incluídas no pacote de ajuste fiscal aprovado pelo Congresso Nacional na semana anterior. Com a revisão, o acréscimo acumulado na previsão de receitas em relação à proposta original do Executivo alcança R$ 52,2 bilhões.",
-    "A medida integra o processo de planejamento das contas públicas e de elaboração do orçamento para o período, ajustando as expectativas de entrada de recursos aos parâmetros fiscais vigentes."
+    "Apesar da elevação aprovada pelo colegiado, o valor ficou abaixo da expectativa do governo, que projetava alcançar R$ 22 bilhões em arrecadação adicional por meio do projeto de lei relacionado."
    ],
-   "por_que_importa": "A revisão nas projeções de arrecadação altera a base de cálculo para o cumprimento das metas fiscais e o limite de despesas do governo, influenciando a percepção de sustentabilidade das contas públicas.",
+   "por_que_importa": "A diferença entre a projeção do governo e o valor aprovado pela comissão altera a base de cálculo para o cumprimento das metas fiscais e o limite de despesas.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -40738,18 +40744,18 @@
    ]
   },
   "en": {
-   "titulo": "Budget Commission approves report raising revenue forecasts for 2027",
-   "linha_fina": "Approved text adds R$ 15.1 billion to projected revenues for the 2027 fiscal year, reaching a cumulative increase of R$ 52.2 billion.",
+   "titulo": "Budget Committee raises 2027 revenue projection by BRL 15.1 billion following fiscal package",
+   "linha_fina": "The amount approved by the committee falls short of the government's expectation of BRL 22 billion in additional revenues.",
    "corpo": [
-    "The Joint Budget Committee approved on Monday (14) an update to the government's revenue projection for the 2027 fiscal year, incorporating an additional R$ 15.1 billion into the official federal tax collection estimate.",
-    "The approved amount reflects the impacts of tax changes included in the fiscal adjustment package passed by the National Congress the previous week. With this revision, the cumulative increase in revenue forecasts relative to the original executive proposal reaches R$ 52.2 billion.",
-    "The measure is part of the public accounts planning and budget elaboration process for the period, adjusting resource inflow expectations to current fiscal parameters."
+    "The Joint Budget Committee approved on Monday (14) an update to the government's revenue projection for fiscal year 2027, incorporating a BRL 15.1 billion increase in official federal tax collection estimates.",
+    "The approved amount reflects the impacts of tax changes included in the fiscal adjustment package approved by the National Congress the previous week. With the revision, the accumulated increase in revenue forecasts relative to the Executive branch's original proposal reaches BRL 52.2 billion.",
+    "Despite the increase approved by the committee, the figure came in below the government's expectation, which had projected BRL 22 billion in additional revenues through the related bill."
    ],
-   "por_que_importa": "The revision in revenue projections alters the baseline for meeting fiscal targets and government spending limits, influencing the perceived sustainability of public accounts.",
+   "por_que_importa": "The gap between the government's projection and the amount approved by the committee alters the calculation basis for fiscal targets and spending limits.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The effective tax collection impact and whether the projected amount will be fully collected during the 2027 fiscal year."
+    "The actual revenue impact and whether the projected amount will be fully collected during the 2027 fiscal year."
    ],
    "anote": [
     {
@@ -40758,7 +40764,7 @@
     }
    ],
    "entenda": [
-    "The Joint Budget Committee is the legislative body responsible for analyzing and voting on budget bills submitted by the Executive branch, defining the allocation of public resources."
+    "The Joint Budget Committee is the legislative body responsible for analyzing and voting on budget bills submitted by the Executive branch, determining the allocation of public resources."
    ],
    "contexto": [
     "Adjustments to revenue forecasts are typically incorporated during the budget process to reflect new economic growth estimates and legislative changes."
@@ -42319,6 +42325,203 @@
     "nome": "Metrópoles",
     "titulo": "Milei classifica PCC e Comando Vermelho como organizações terroristas",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlpvMHctVE1LS2lRNkF3UlZfLWlUU2xPNTY5cTlTWUJIUjJKWk9kRlY1eVQ3anZNZkxQVVlLN29NVXJ5TjRsck9hbjV6ZFNmRVBuRDcxeHdOLVhxRjlMRUlfNFdlZzdfUUwyYWt5TXJYNWNWT3RzWjhuUkJmMGpQYmZFVTZrWFpyTWE4QmxadTBrZFRlVGlpWWdlaXd4WTNUQnMwVDdPQ3p0ZjNvOS0xNm5sQV9BZkhRQ184?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "oracle-supera-projecao-de-receita-e-regi-1ae42c",
+  "slug": "oracle-supera-projecao-de-receita-e-registra-alta-apos-balanco-1ae42c",
+  "publicado_em": "2026-12-14T23:18:34Z",
+  "atualizado_em": "2026-12-14T23:18:34Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Oracle - Investor Relations e agências internacionais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Oracle supera projeção de receita e registra alta após balanço",
+   "linha_fina": "A receita total da empresa avançou 38% e alcançou US$ 22,1 bilhões, impulsionada pela forte demanda por serviços em nuvem.",
+   "corpo": [
+    "A Oracle divulgou seu balanço financeiro e registrou um desempenho acima das projeções do mercado para a receita, amparada pela expansão dos serviços de computação em nuvem.",
+    "A receita total da companhia apresentou um crescimento de 38%, atingindo o patamar de US$ 22,1 bilhões no período.",
+    "A divisão de infraestrutura em nuvem teve destaque com forte avanço, refletindo o apetite corporativo por novas tecnologias e inteligência artificial.",
+    "Com a repercussão dos números, as ações da companhia registraram alta nas negociações do pós-mercado."
+   ],
+   "por_que_importa": "O desempenho das grandes empresas de tecnologia serve como termômetro global para os investimentos corporativos em inovação e infraestrutura digital, afetando o apetite ao risco nos mercados internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes operacionais adicionais contidos em documentos regulatórios completos que ainda passam por validação integral."
+   ],
+   "anote": [],
+   "entenda": [
+    "Computação em nuvem refere-se à disponibilização de serviços de computação — como servidores, armazenamento e bancos de dados — pela internet, permitindo que empresas reduzam custos com infraestrutura física própria."
+   ],
+   "contexto": [
+    "A divisão de infraestrutura em nuvem tem sido o principal motor de crescimento da Oracle, impulsionada pela corrida global por capacidade de processamento para inteligência artificial."
+   ]
+  },
+  "en": {
+   "titulo": "Oracle beats revenue estimates on cloud demand and shares rise",
+   "linha_fina": "Total revenue grew 38% to reach $22.1 billion, driven by strong demand for cloud infrastructure services.",
+   "corpo": [
+    "Oracle released its earnings report, surpassing market revenue expectations supported by the expansion of cloud computing services.",
+    "The company's total revenue increased by 38%, reaching $22.1 billion during the period.",
+    "The cloud infrastructure division posted strong growth, reflecting corporate demand for advanced technology and artificial intelligence capabilities.",
+    "Following the release of the figures, Oracle shares traded higher in the after-hours market."
+   ],
+   "por_que_importa": "Major technology earnings serve as a global benchmark for corporate spending on digital infrastructure and innovation, influencing risk appetite across international markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Additional operational details from comprehensive regulatory filings pending final verification."
+   ],
+   "anote": [],
+   "entenda": [
+    "Cloud computing refers to the delivery of computing services over the internet, allowing companies to scale operations without maintaining physical data centers."
+   ],
+   "contexto": [
+    "Cloud infrastructure has served as Oracle's primary growth engine, fueled by the global race for data processing power dedicated to artificial intelligence."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "oracle",
+   "tecnologia",
+   "nuvem",
+   "mercados",
+   "balanco"
+  ],
+  "entidades": [
+   "Oracle"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Oracle divulga balanço e supera projeção de receita com demanda por serviços em nuvem",
+    "url": "https://www.infomoney.com.br/mercados/oracle-divulga-balanco-e-supera-projecao-de-receita-com-demanda-por-servicos-em-nuvem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Oracle divulga balanço e supera projeção de receita com demanda por serviços em nuvem",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZfRWY1WVVMc0QzM0RTc1M3LTZtSFFiQ0VaZGY5WHJxMzh5TDQyenJMUkp0LWhzQjRSLW9OVXZxbjduRVNBaFhZaGgxNzEyNmFmZ1pHaGlKSGRLRXlBc3IxSTQ3eF9ISDVraVBwSlNTTGNxWDdVRDRQZ1NzQVh2T2dfazZtdG5tcEJNMjVndEo1c0c5MU5nZThxMC03RHFpdnUwdUlkNjFOU1VobEtGWFo3cUIyV2RVVzVhOW9sbFVBQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Oracle divulga balanço e supera projeção de receita com demanda por serviços em nuvem",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdEZfRWY1WVVMc0QzM0RTc1M3LTZtSFFiQ0VaZGY5WHJxMzh5TDQyenJMUkp0LWhzQjRSLW9OVXZxbjduRVNBaFhZaGgxNzEyNmFmZ1pHaGlKSGRLRXlBc3IxSTQ3eF9ISDVraVBwSlNTTGNxWDdVRDRQZ1NzQVh2T2dfazZtdG5tcEJNMjVndEo1c0c5MU5nZThxMC03RHFpdnUwdUlkNjFOU1VobEtGWFo3cUIyV2RVVzVhOW9sbFVBQdIBxwFBVV95cUxQSTZRQi1JVHhSQ3VjTUxjS3BTMFA5UTZZX1VNbjU2dlJxZGJIV3RfVGVnSkgwdGMxU2thck9Qalp1Y1g5R3ZwcXdWQS1VVE9ZTzR1T1NyN0RzUGRERDdvR250VFlHU3YwaUFwVkFXNnp6UTBqZTRDZEVfZjNoVm0xTV9Sdm10RWFWenZDbXBZREpUWEdSY25xd2lqZTFWSENVMTZXMjM1RlNXSTZ5cGN6V0FVUlF4Y2d1OWJvRXBrNElZRkNNRmpB?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Exame",
+    "titulo": "Oracle supera previsões com nuvem de IA, mas queima US$ 24 bilhões em um trimestre",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWh0MXpjY3J4VGlQWkFTMlpWTWh2OTdkdXhWMzhZZTVYNUNXSEoxdEljejlETVhPUDk0N1Bpd0tyN0VGM3A5N1k0MnpOLVNneWJDdnhFUGZQV01TaVhlNU5JbmhJeVlWeDRNSDRYaTFsc1VfbXhjU0dLSjVXSVpFeF9vWnhnWjJwdlVBWS16TnhjdFlXVXE2RkthOERzSlJzMDI2OGx1MjlqTGpKcFhLZ3RkLVljdw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "balanca-comercial-superavit-atinge-us-1--aa269e",
+  "slug": "balanca-comercial-superavit-atinge-us-1-459-bi-na-2a-semana-de-dezembr-aa269e",
+  "publicado_em": "2026-12-14T23:18:53Z",
+  "atualizado_em": "2026-12-14T23:18:53Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Balança comercial: Superávit atinge US$ 1,459 bi na 2ª semana de dezembro",
+   "linha_fina": "O resultado semanal eleva o saldo acumulado do mês a US$ 2,612 bilhões, conforme dados oficiais.",
+   "corpo": [
+    "A balança comercial brasileira registrou um superávit de US$ 1,459 bilhão durante a segunda semana de dezembro.",
+    "Com o desempenho do período, o saldo positivo acumulado ao longo do mês de dezembro alcançou o patamar de US$ 2,612 bilhões."
+   ],
+   "por_que_importa": "O desempenho da balança comercial influencia diretamente a oferta de divisas no país, o que repercute nas cotações cambiais e na dinâmica das reservas internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "O saldo acumulado reflete a diferença entre exportações e importações registradas nas primeiras semanas do mês de dezembro."
+   ]
+  },
+  "en": {
+   "titulo": "Trade balance: Surplus reaches $1.459 billion in second week of December",
+   "linha_fina": "The weekly result raises the accumulated surplus for the month to $2.612 billion, according to official data.",
+   "corpo": [
+    "Brazil's trade balance recorded a surplus of $1.459 billion during the second week of December.",
+    "With this period's performance, the positive balance accumulated throughout the month of December reached $2.612 billion."
+   ],
+   "por_que_importa": "Trade balance performance directly influences the supply of foreign exchange in the country, affecting exchange rates and the dynamics of international reserves.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The accumulated balance reflects the difference between exports and imports recorded in the first weeks of December."
+   ]
+  },
+  "chapeu": {
+   "pt": "Balança Comercial",
+   "en": "Trade Balance"
+  },
+  "empresa": null,
+  "tags": [
+   "balanca-comercial",
+   "exportacao",
+   "importacao",
+   "economia"
+  ],
+  "entidades": [
+   "Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Balança comercial tem superávit de US$ 1,459 bilhão na 2ª semana de dezembro",
+    "url": "https://www.infomoney.com.br/economia/balanca-comercial-tem-superavit-de-us-1459-bilhao-na-2a-semana-de-dezembro/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Balança comercial tem superávit de US$ 1,459 bilhão na 2ª semana de dezembro",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMEJTNzVSZXFZb0ZRcEp2dklaMnV4UU1Gd19aYlNSdnpTdEt5S29jWUxBbGVkcmxicEtwRW1xX2J4ZzNfdEdVdU5pdXk5T3FzN0ZGRmo3UEJzOG5rU0RmMzR1Y1huU1hjRVlzN05pQzNRU1A4aUVSdVE4U3hJR09Sbi01eGRYMzhQZnd6T3RzdHNnaGVHNjBkX2pGMG1GUGlneWdyMmJReVpFYWs3NC1xYlpESdIBuAFBVV95cUxORE40NmlGQmpaVm9ocUdCakVNZGNZNHZXYTZabDR4UU94clV2VG8wTU4yZEtKTFRreVhDeFVxRXp0YnpMMDZyejF4SjVRa1FRdS01S0FLUGpabmhCNE84MEd4VmM3em9KSVhlMFFsSUpneTRGbU85NEJ0RF9kNU1MWDRLYUgzSXBoTEU0a01WWFZQWHAzM2prTDNUNnNOcFoxM25jdGlNelNac25tMTI5YmxjSjd4Wk96?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Balança comercial tem superávit de US$ 1,459 bilhão na segunda semana de dezembro",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVzN3MHEwRzA3dEFUQTZUSkY1bDV4LVBlTk51dkxnZnVZNXFaQy1LVmc5ZVZuWkJFdU9uWVVMSUtmckVWSjJqUlFnV1VONDRnR3ljaHdaUGFScXl1WnJEY1RXQUU5bHJDLVM1c2YxLU1iY2E4UnZfM1dhb1ctTmhFN3p3emFlUmxXLTdGZ3FFQUp3Q1dfRnFSMXpJd0FPOFVUMDVmWHRlRkVlc0pIaDgtSGJobjEwODBqQUZJ?oc=5",
     "tipo": "checagem"
    }
   ],
