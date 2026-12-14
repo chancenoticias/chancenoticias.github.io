@@ -36518,5 +36518,182 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "petroleo-sobe-e-recupera-minimas-com-tem-dfdad7",
+  "slug": "petroleo-sobe-e-recupera-minimas-com-temores-de-ataques-houthis-dfdad7",
+  "publicado_em": "2026-12-14T06:18:43Z",
+  "atualizado_em": "2026-12-14T06:18:43Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petróleo sobe e recupera mínimas com temores de ataques houthis",
+   "linha_fina": "Cotações reagiram após o receio de novas ofensivas no Oriente Médio trazerem preocupações sobre o fornecimento global.",
+   "corpo": [
+    "Os preços do petróleo registraram alta e se recuperaram após atingirem mínimas de quatro meses nos mercados internacionais. A movimentação ocorreu após novos temores de instabilidade na oferta da commodity.",
+    "A alta foi associada por analistas e operadores aos receios de ataques houthis na região de Riad, que recolocaram no radar o risco de interrupções no fluxo de produção e transporte."
+   ],
+   "por_que_importa": "Oscilações nos preços do petróleo impactam diretamente os custos de combustíveis e derivados, influenciando a inflação global e o planejamento de empresas e governos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Desdobramentos na segurança de rotas de navegação e o impacto sustentado nas cotações a médio prazo continuam sob monitoramento do mercado."
+   ],
+   "anote": [],
+   "entenda": [
+    "O grupo houthi atua no Iêmen e tem realizado ações contra rotas de navegação na região do Mar Vermelho, ponto estratégico para o escoamento de petróleo."
+   ],
+   "contexto": [
+    "A cotação do petróleo Brent apresentou recuperação e aproximou-se da faixa de US$ 85 por barril após o recuo recente."
+   ]
+  },
+  "en": {
+   "titulo": "Oil rebounds from four-month lows on Houthi attack fears",
+   "linha_fina": "Prices recovered as renewed concerns over supply disruptions in the Middle East drove buyers back to the market.",
+   "corpo": [
+    "Oil prices rebounded after hitting four-month lows in international markets, driven by renewed concerns over supply stability.",
+    "The uptick was linked by analysts and operators to fears of Houthi attacks in the Riyadh region, which revived worries about potential disruptions to production and transport."
+   ],
+   "por_que_importa": "Fluctuations in oil prices directly affect fuel and derivative costs, influencing global inflation and corporate and government planning.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Future developments regarding shipping route security and sustained impacts on medium-term prices remain under market monitoring."
+   ],
+   "anote": [],
+   "entenda": [
+    "The Houthi movement operates in Yemen and has targeted shipping routes in the Red Sea region, a strategic chokepoint for oil transport."
+   ],
+   "contexto": [
+    "Brent crude prices recovered and approached the $85 per barrel range following recent declines."
+   ]
+  },
+  "chapeu": {
+   "pt": "Petróleo",
+   "en": "Oil"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "brent",
+   "mercados",
+   "oriente-medio"
+  ],
+  "entidades": [
+   "Houtis",
+   "Riad"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "HDFC Sky",
+    "titulo": "Crude Oil Prices Today: Brent Rises 0.8% to $85.5",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd2Z2bjI5aHNSbFBpN0lNcnFWQndVbHJaN1NpYVVjSTQ2OEw1ckVXS3ROdDdyOHBOaG93SVpiQTF5b0gzUW1mUzZHb183VGE0ODNiWWJpS19sZmlya1lNdmhUekNhZ09Wek1KUVFVRXZGY2p0dmlzbGRYak1jdXdHWFh1QVloZzB2M1BTX0xKd3gyQ0oxa3pWN0RnbUx0dnplNU1LQ25ZcV9QWF9JMExQeXM1bVJIMkxFUFNVSG93azFldzhIWEdHUXIwOGV5NU5Qdk9FOC00UGZDNG5KZjNYWkNZZzY3bnhBaWJXUEpYWQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "dolar-avanca-no-exterior-com-cautela-de--97d505",
+  "slug": "dolar-avanca-no-exterior-com-cautela-de-investidores-para-decisoes-mon-97d505",
+  "publicado_em": "2026-12-14T06:19:11Z",
+  "atualizado_em": "2026-12-14T06:19:11Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "cambio",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dólar avança no exterior com cautela de investidores para decisões monetárias",
+   "linha_fina": "Cotação sobe nos mercados internacionais enquanto o mercado aguarda uma série de anúncios de bancos centrais.",
+   "corpo": [
+    "O dólar registrou alta nos mercados internacionais, impulsionado pela expectativa dos investidores em relação a uma série de decisões de política monetária que serão divulgadas por importantes bancos centrais globais.",
+    "A movimentação reflete a cautela dos operadores diante do impacto potencial que as novas diretrizes sobre taxas de juros e rumos econômicos podem gerar sobre o câmbio e os fluxos globais de capital."
+   ],
+   "por_que_importa": "Decisões de bancos centrais alteram a atratividade de moedas e ativos globais. Alterações nos juros e nas expectativas econômicas podem redirecionar o fluxo de capitais e influenciar diretamente o câmbio e as condições financeiras internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O teor específico e o impacto exato das próximas resoluções das autoridades monetárias ainda não foram detalhados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Decisões de política monetária afetam diretamente o valor das moedas, pois investidores buscam mercados que ofereçam melhores retornos ou maior segurança para seus capitais."
+   ],
+   "contexto": [
+    "O mercado monitora as agendas das autoridades monetárias para calibrar posições em moedas e ativos de risco diante de cenários de inflação e crescimento global."
+   ]
+  },
+  "en": {
+   "titulo": "Dollar advances globally as traders await key central bank decisions",
+   "linha_fina": "Currency climbs in international markets while investors brace for a series of monetary policy announcements.",
+   "corpo": [
+    "The US dollar posted gains in international markets, driven by investor anticipation ahead of a series of monetary policy decisions from major global central banks.",
+    "The movement reflects traders' caution regarding the potential impact that new guidelines on interest rates and economic outlooks may have on foreign exchange and global capital flows."
+   ],
+   "por_que_importa": "Central bank decisions alter the attractiveness of currencies and global assets. Changes in interest rates and economic outlooks can redirect capital flows and directly influence foreign exchange rates and international financial conditions.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The specific content and exact impact of the upcoming monetary authorities' resolutions have not yet been detailed."
+   ],
+   "anote": [],
+   "entenda": [
+    "Monetary policy decisions directly affect currency values as investors seek markets offering better returns or higher security for their capital."
+   ],
+   "contexto": [
+    "Markets monitor central bank agendas to adjust positions in currencies and risk assets amid varying global inflation and growth scenarios."
+   ]
+  },
+  "chapeu": {
+   "pt": "Câmbio",
+   "en": "Foreign Exchange"
+  },
+  "empresa": null,
+  "tags": [
+   "dolar",
+   "cambio",
+   "juros",
+   "bancos-centrais"
+  ],
+  "entidades": [
+   "Reuters"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Dollar advances as traders await slew of key central bank decisions",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "TradingView",
+    "titulo": "Dollar firms as traders await slew of key central bank decisions",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMWtQeVJmWVBBR1cwQW54Qm80YVNiRS1laEY4cVR3YTlta2RjdVlNeFFXUXJMcUtRWTVkRDZlVlEtZ2JteHgwSUkzcHo5eEZIbDNDdkRYb0tpWDRYSjFwejk2RVhtVDFtckhrcXR0M3hZNGdpZTJNLTFfbEx5NV9lc3VzazhmUGdwS3k3aGx1SnROS3FtWTctWHRocU5iM01jNVBqNWxPdkFabC1MWkhGbF9SdmZ1b25LZXdYTFVkUUdzeXJxaVVrYjJWMUdhYzg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
