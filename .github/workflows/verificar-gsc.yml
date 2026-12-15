@@ -1,0 +1,16 @@
+name: Verificar site para a conta de serviço
+on:
+  workflow_dispatch:
+    inputs:
+      etapa:
+        description: "token ou confirmar"
+        default: "token"
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - run: python tools/verificar_gsc.py "${{ inputs.etapa }}"
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
