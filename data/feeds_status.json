@@ -2,146 +2,146 @@
  "Agência Brasil": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-15T21:01:05Z"
+  "em": "2026-12-15T21:16:06Z"
  },
  "g1 Economia": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:07Z"
+  "em": "2026-12-15T21:16:07Z"
  },
  "g1 Política": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:08Z"
+  "em": "2026-12-15T21:16:08Z"
  },
  "g1 Mundo": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:10Z"
+  "em": "2026-12-15T21:16:09Z"
  },
  "Folha Mercado": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:11Z"
+  "em": "2026-12-15T21:16:10Z"
  },
  "Folha Poder": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:12Z"
+  "em": "2026-12-15T21:16:11Z"
  },
  "Folha Mundo": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:13Z"
+  "em": "2026-12-15T21:16:11Z"
  },
  "BBC News Brasil": {
   "ok": true,
   "itens": 31,
-  "em": "2026-12-15T21:01:13Z"
+  "em": "2026-12-15T21:16:12Z"
  },
  "InfoMoney": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-15T21:01:13Z"
+  "em": "2026-12-15T21:16:12Z"
  },
  "Valor (via Google News)": {
-  "ok": true,
-  "itens": 54,
-  "em": "2026-12-15T21:01:14Z"
+  "ok": false,
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:2h+site:valor.globo.com&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+  "em": "2026-12-15T21:16:12Z"
  },
  "Governo federal/BC/IBGE (via Google News)": {
   "ok": true,
-  "itens": 9,
-  "em": "2026-12-15T21:01:14Z"
+  "itens": 5,
+  "em": "2026-12-15T21:16:12Z"
  },
  "InfoMoney Mercados (via Google News)": {
-  "ok": true,
-  "itens": 1,
-  "em": "2026-12-15T21:01:14Z"
+  "ok": false,
+  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:2h+site:infomoney.com.br/mercados&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+  "em": "2026-12-15T21:16:13Z"
  },
  "Money Times": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-15T21:01:14Z"
+  "em": "2026-12-15T21:16:13Z"
  },
  "Pregão B3 (via Google News)": {
   "ok": true,
   "itens": 100,
-  "em": "2026-12-15T21:01:15Z"
+  "em": "2026-12-15T21:16:13Z"
  },
  "Reuters (via Google News)": {
-  "ok": false,
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:2h+site:reuters.com+(markets+OR+economy+OR+politics)&hl=en-US&gl=US&ceid=US:en",
-  "em": "2026-12-15T21:01:15Z"
+  "ok": true,
+  "itens": 31,
+  "em": "2026-12-15T21:16:14Z"
  },
  "AP (via Google News)": {
-  "ok": false,
-  "erro": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=when:2h+site:apnews.com+(economy+OR+politics+OR+world)&hl=en-US&gl=US&ceid=US:en",
-  "em": "2026-12-15T21:01:16Z"
+  "ok": true,
+  "itens": 38,
+  "em": "2026-12-15T21:16:14Z"
  },
  "Reuters Markets (via Google News)": {
   "ok": true,
-  "itens": 100,
-  "em": "2026-12-15T21:01:16Z"
+  "itens": 93,
+  "em": "2026-12-15T21:16:14Z"
  },
  "CNBC Markets": {
   "ok": true,
   "itens": 30,
-  "em": "2026-12-15T21:01:16Z"
+  "em": "2026-12-15T21:16:14Z"
  },
  "MarketWatch Market Pulse": {
   "ok": true,
   "itens": 30,
-  "em": "2026-12-15T21:01:16Z"
+  "em": "2026-12-15T21:16:14Z"
  },
  "Federal Reserve": {
   "ok": true,
   "itens": 20,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:14Z"
  },
  "Banco Central Europeu": {
   "ok": true,
   "itens": 15,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "BBC Business": {
   "ok": true,
   "itens": 53,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "BBC World": {
   "ok": true,
   "itens": 25,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "The Guardian Business": {
   "ok": true,
   "itens": 17,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "The Guardian World": {
   "ok": true,
   "itens": 45,
-  "em": "2026-12-15T21:01:17Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "CNBC Economy": {
   "ok": true,
   "itens": 30,
-  "em": "2026-12-15T21:01:18Z"
+  "em": "2026-12-15T21:16:15Z"
  },
  "MarketWatch": {
   "ok": true,
   "itens": 10,
-  "em": "2026-12-15T21:01:18Z"
+  "em": "2026-12-15T21:16:16Z"
  },
  "Al Jazeera": {
   "ok": true,
   "itens": 25,
-  "em": "2026-12-15T21:01:18Z"
+  "em": "2026-12-15T21:16:16Z"
  },
  "DW Business": {
   "ok": true,
   "itens": 20,
-  "em": "2026-12-15T21:01:18Z"
+  "em": "2026-12-15T21:16:18Z"
  }
 }
