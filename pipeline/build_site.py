@@ -275,6 +275,15 @@ def build(artigos, max_home=80):
     por_id = {a["id"]: a for a in artigos}
     for a in artigos:
         a["tema"] = tema_valido(a.get("tema"))
+        # campos que o modelo reserva às vezes deixa vazios: uma matéria defeituosa não pode derrubar o site inteiro
+        a["pt"] = a.get("pt") or {}
+        a["en"] = a.get("en") or {}
+        for l, o in (("pt", "en"), ("en", "pt")):
+            L, O = a[l], a[o]
+            L["titulo"] = L.get("titulo") or O.get("titulo") or ""
+            L["linha_fina"] = L.get("linha_fina") or O.get("linha_fina") or ""
+            if not L.get("corpo"):
+                L["corpo"] = O.get("corpo") or []
         a["url"] = {"pt": f"materia/{a['slug']}.html", "en": f"en/story/{a['slug']}.html"}
         if a.get("foto"):
             a["capa"] = a["faixa"] = f"static/fotos/{a['foto']['arquivo']}"
