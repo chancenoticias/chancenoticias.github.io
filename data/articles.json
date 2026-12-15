@@ -44241,5 +44241,462 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "banco-central-divulga-ata-da-283a-reunia-f3a4ed",
+  "slug": "banco-central-divulga-ata-da-283a-reuniao-do-copom-com-foco-na-inflaca-f3a4ed",
+  "publicado_em": "2026-12-15T11:58:49Z",
+  "atualizado_em": "2026-12-15T11:58:49Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 9,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Banco Central do Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central divulga ata da 283ª reunião do Copom com foco na inflação",
+   "linha_fina": "Documento detalha a avaliação da autoridade monetária sobre a aceleração de preços e a atividade econômica.",
+   "corpo": [
+    "O Banco Central divulgou nesta terça-feira a ata da 283ª reunião do Comitê de Política Monetária (Copom), ocorrida em dezembro. O documento detalha os fundamentos por trás da decisão colegiada que manteve a taxa básica de juros, a Selic, em 13,75% ao ano por unanimidade e em linha com as projeções do mercado financeiro.",
+    "Segundo o texto divulgado pela autoridade monetária, a inflação apresentou aceleração e permanece patinando acima do teto da meta estabelecida. O colegiado aponta que o cenário exige monitoramento constante da dinâmica de preços e da atividade econômica nacional para balizar os próximos passos da política monetária.",
+    "A agenda da semana prevê que o presidente e os diretores do Banco Central voltem a comentar publicamente os rumos da política monetária na quinta-feira. O mercado aguarda novas diretrizes sobre a trajetória dos juros para o próximo ano."
+   ],
+   "por_que_importa": "A ata do Copom serve como principal bússola para o mercado financeiro calibrar expectativas sobre o custo do crédito e a trajetória da inflação, influenciando o planejamento de investimentos e o consumo no país.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Impacto exato da alta recente da inflação sobre os próximos ajustes da taxa Selic."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "17/12: Presidente e diretores do Banco Central comentam a política monetária (Brasília, DF)."
+    }
+   ],
+   "entenda": [
+    "Ata do Copom: Documento oficial publicado dias após a reunião do Comitê que detalha os votos, as projeções econômicas e os motivos que levaram o Banco Central a definir a taxa básica de juros."
+   ],
+   "contexto": [
+    "A manutenção da Selic em 13,75% ao ano na última reunião marcou o segundo encontro consecutivo sem alterações na taxa básica, conforme esperado pelas 75 instituições consultadas pelo Projeções Broadcast."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Central Bank releases minutes from 283rd Copom meeting",
+   "linha_fina": "Document details the monetary authority's assessment of accelerating prices and economic activity.",
+   "corpo": [
+    "The Central Bank of Brazil released on Tuesday the minutes of the 283rd meeting of the Monetary Policy Committee (Copom). The document details the reasoning behind the unanimous decision to keep the benchmark interest rate, the Selic, at 13.75% per year.",
+    "According to the monetary authority, inflation accelerated and remains above the target ceiling. The committee noted that the current scenario requires constant monitoring of price dynamics and domestic economic activity to guide future monetary policy steps.",
+    "Later in the week, the bank's president and directors are scheduled to comment publicly on monetary policy directions, as markets look for signals regarding interest rate paths for the upcoming year."
+   ],
+   "por_que_importa": "The Copom minutes serve as the primary compass for financial markets to calibrate expectations regarding borrowing costs and inflation trends, influencing investments and domestic consumption.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact impact of recent inflation acceleration on upcoming Selic rate adjustments."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "December 17: Central Bank president and directors comment on monetary policy (Brasilia, DF)."
+    }
+   ],
+   "entenda": [
+    "Copom minutes: Official document published days after the Committee meeting detailing votes, economic projections, and the rationale behind the benchmark interest rate decision."
+   ],
+   "contexto": [
+    "The maintenance of the Selic rate at 13.75% per year marked the second consecutive meeting without changes, in line with expectations from all surveyed market projections."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "copom",
+   "banco-central",
+   "juros",
+   "inflacao",
+   "selic",
+   "economia"
+  ],
+  "entidades": [
+   "Banco Central do Brasil",
+   "Copom"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Banco Central do Brasil",
+    "titulo": "BC divulga Ata da 283ª reunião do Copom",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4N3p6Y2d5Y3RxNVkya1BWbGJ3ZXBRZWtPQ01YaElsVmpPV0FYUU9XWkxDY0w2SktsSndWcEcwY3ByXy1NX3U2X1BHOXFFX2pZMjA3bExtTmNjSUIt?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Poder360",
+    "titulo": "Ata do Copom diz que inflação acelerou e segue acima do teto da meta",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWEFIVEVUNURZVkR2bmVPMjlvdURRdk81YXlfRGJ6bERQR1l0QlZhTl9DZFd4YWd1dHhJbFZzVWVzVEk5V2hSb3VMR21YV0lpNXExcWkzdzNsbzJzVF84VFdGa1dWTVo5WktaRExSVlJPeHkxbmlyRnJiV3h6ZGV6TUJfYzdQUzRna19TZ0NEY2tGT3F6cWVJa0lESzNHYWVpVzN1SzdaaUZ4SXdqOWhNb3Z3?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "policia-federal-cumpre-mandados-contra-e-41c295",
+  "slug": "policia-federal-cumpre-mandados-contra-ex-governador-do-df-em-nova-fas-41c295",
+  "publicado_em": "2026-12-15T11:59:09Z",
+  "atualizado_em": "2026-12-15T11:59:09Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Polícia Federal cumpre mandados contra ex-governador do DF em nova fase sobre Banco Master",
+   "linha_fina": "Alvo da 12ª etapa da Operação Compliance Zero, Ibaneis Rocha é investigado por suspeitas de fraudes financeiras na gestão do BRB.",
+   "corpo": [
+    "A Polícia Federal deflagrou nesta terça-feira (15) a 12ª fase da Operação Compliance Zero, cumprindo 11 mandados de busca e apreensão expedidos pelo Supremo Tribunal Federal. O principal alvo da nova etapa das investigações é o ex-governador do Distrito Federal Ibaneis Rocha (MDB).",
+    "A ação investiga crimes de corrupção, lavagem de dinheiro, organização criminosa e infrações contra o Sistema Financeiro Nacional. As ordens judiciais foram cumpridas nos estados do Piauí, São Paulo, Minas Gerais, Maranhão e no Distrito Federal.",
+    "O caso decorre de apurações sobre fraudes envolvendo o extinto Banco Master e sua relação com o Banco de Brasília (BRB), controlado pelo governo distrital. Segundo as investigações, o BRB repassou cerca de R$ 17 bilhões ao Master por meio de carteiras de crédito, com R$ 12,2 bilhões sob suspeita de irregularidades durante a gestão de Ibaneis Rocha.",
+    "A defesa do ex-governador afirmou em nota que ele nunca foi intimado para prestar depoimento ao longo de mais de um ano de inquérito e que está à disposição para esclarecimentos. Os advogados sustentam que Ibaneis não tem responsabilidade sobre as decisões referentes ao BRB no âmbito do caso Master."
+   ],
+   "por_que_importa": "A investigação expõe riscos na governança de instituições financeiras públicas controladas por estados e seus elos com o setor privado, com impactos potenciais sobre a estabilidade do sistema de crédito e a fiscalização de operações reguladas.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre eventuais apreensões de bens ou valores nos endereços ligados ao ex-governador.",
+    "O teor integral da decisão judicial que fundamentou os mandados cumpridos nesta etapa."
+   ],
+   "sabemos": [
+    "A Polícia Federal realiza a 12ª fase da Operação Compliance Zero.",
+    "O ex-governador do Distrito Federal, Ibaneis Rocha, é alvo de mandados de busca e apreensão nesta fase da operação.",
+    "A investigação está relacionada a apurações sobre o Banco Master."
+   ],
+   "em_aberto": [
+    "A conclusão das análises sobre os materiais apreendidos pela Polícia Federal.",
+    "A manifestação da Procuradoria-Geral da República sobre relatórios e eventuais desdobramentos do inquérito."
+   ],
+   "anote": [],
+   "entenda": [
+    "Liquidação extrajudicial é o procedimento em que o Banco Central intervém em uma instituição financeira insolvente para encerrar suas atividades e proteger credores e o sistema."
+   ],
+   "contexto": [
+    "O Banco Central decretou a liquidação extrajudicial do Banco Master em novembro de 2025 após uma crise de liquidez, e a Polícia Federal indiciou o ex-dono da instituição, Daniel Vorcaro, e outras 13 pessoas em outubro de 2026."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Federal Police target former DF governor in new phase of Banco Master probe",
+   "linha_fina": null,
+   "corpo": [
+    "Brazil's Federal Police launched the 12th phase of Operation Compliance Zero on Tuesday (15), executing 11 search and seizure warrants issued by the Supreme Federal Court. The primary target of this new phase is former Distrito Federal governor Ibaneis Rocha (MDB).",
+    "The operation investigates crimes including corruption, money laundering, criminal organization, and offenses against the National Financial System. The warrants were carried out in the states of Piauí, São Paulo, Minas Gerais, Maranhão, and the Distrito Federal.",
+    "The case stems from probes into alleged fraud involving the defunct Banco Master and its ties with Banco de Brasília (BRB), controlled by the DF government. According to investigators, BRB transferred approximately R$ 17 billion to Master through credit portfolios, with R$ 12,2 billion under scrutiny for alleged irregularities during Ibaneis Rocha's administration.",
+    "Defense attorneys for the former governor stated that he was never summoned to testify during over a year of investigation and remains at authorities' disposal to clarify facts. The defense maintains that Ibaneis bears no responsibility for BRB's decisions regarding Banco Master."
+   ],
+   "por_que_importa": "The investigation highlights governance risks in state-controlled public financial institutions and their links with the private sector, potentially affecting credit stability and regulatory oversight.",
+   "o_que_nao_se_confirmou": [
+    "Specific details regarding possible asset or cash seizures at addresses linked to the former governor.",
+    "The full content of the judicial decision authorizing the executed warrants."
+   ],
+   "sabemos": [
+    "The Federal Police is conducting the 12th phase of Operation Compliance Zero.",
+    "Former Distrito Federal governor Ibaneis Rocha is the target of search and seizure warrants in this phase.",
+    "The investigation is linked to inquiries surrounding Banco Master."
+   ],
+   "em_aberto": [
+    "The conclusion of analyses regarding materials seized by the Federal Police.",
+    "The Attorney General's Office's stance on ongoing reports and potential next steps in the inquiry."
+   ],
+   "anote": [],
+   "entenda": [
+    "Extrajudicial liquidation is a procedure where the central bank intervenes in an insolvent financial institution to wind down its operations and protect creditors."
+   ],
+   "contexto": [
+    "The Central Bank decreed the extrajudicial liquidation of Banco Master in November 2025 amid a liquidity crisis, and federal police indicted former owner Daniel Vorcaro and 13 others in October 2026."
+   ]
+  },
+  "chapeu": {
+   "pt": "Polícia Federal",
+   "en": "Federal Police"
+  },
+  "empresa": null,
+  "tags": [
+   "policia-federal",
+   "banco-master",
+   "ibaneis-rocha",
+   "stf",
+   "brb"
+  ],
+  "entidades": [
+   "Polícia Federal",
+   "Supremo Tribunal Federal",
+   "Ibaneis Rocha",
+   "Banco Master",
+   "Banco de Brasília",
+   "Daniel Vorcaro",
+   "Edson Fachin"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "PF mira ex-governador do DF Ibaneis Rocha em nova fase da operação Compliance Zero, do caso Master",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/15/pf-deflagra-12a-fase-da-operacao-compliance-zero.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "PF faz buscas relacionadas a Ibaneis Rocha em nova fase da operação sobre Banco Master",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-faz-buscas-relacionadas-a-ibaneis-rocha-em-nova-fase-da-operacao-sobre-banco-master.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Ibaneis Rocha é alvo da PF em nova fase da operação Compliance Zero",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa09kZ2tfcnNtTkhsRWtrQ0otZkxyRHMwbVFCaVdYYXJrU3pHT2FUdDJvYVpPb0Y0Q0lCdFgzNGVLejRoNjVzMlh1NkRLV0hUWUpkXzVINHktRmI3ay1UNlZQNjdJUmEzeHFncDhpSkFXMVpJc1FYbzhCbGkwZTV5NDFnb044NVJuY2lHTmdIN3gxRk0yUTFvMlBIMjNuQlhrbXJJb01HdVFfTkthOWdUM2Mta0xCOE9jbTdNY0NfOFI3RnZp0gHTAUFVX3lxTE01dUxTUThHemtsZEdsRUxWdFhyU0NPWXhFLWpjZzg2dmxfSW1qWXhRbGowb0NiZGREMk9Ta1k2ZFZsT1Y1UmRJWHR2WjRZSEhJbWRkaXNKanoybzlVaTVqelZIeXA2WmRxbzdlVmNqQ3AwaUNRRVBzWTVveGpwWU93MkFKM2tTMk1pOUV3eVR3bmkzRnFFUmd1R3BLVWx2MHZXcFBQLTg0a1didzZPVTVCV2ROWG1hTklNbTJzUTBXSnFOT3Z6RndtUGtZSDhlVlZpRG8?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Rombo do BRB chega a R$ 30 bilhões, o que inviabiliza federalização",
+    "url": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "Ibaneis Rocha, ex-governador do DF, é alvo de buscas da PF no caso Master",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY29xb09sTnI0VkpSZGVDRFVLR2tuNTFEZkRwMlRfdl9kYjA2UUp2Qm9QYzd5bkxyd3lmM1NvVjBpdzdMRVNyOWpTcm1fWFhrN25iRzQ1VGZsOE9XN0QzQzlKSmF0Q2tVZDJ0RG0zSjFINUUxeFdDRzJGTVN4SDVkUG55M3Y1MW9uajU2b0VCRHcwYWlzMUJ6OHJKcS1remNBYTRRdVZtR00xdm51bHVJ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-pgr-pede-bloqueio-de-mais-de-r-15-bi-93c057",
+  "slug": "stf-pgr-pede-bloqueio-de-mais-de-r-15-bilhoes-em-fundos-do-banco-maste-93c057",
+  "publicado_em": "2026-12-15T11:59:29Z",
+  "atualizado_em": "2026-12-15T11:59:29Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF: PGR pede bloqueio de mais de R$ 15 bilhões em fundos do Banco Master",
+   "linha_fina": "Medida é respaldada por delação de fundador de administradora e atinge estrutura com cotista final nas Bahamas.",
+   "corpo": [
+    "A Procuradoria-Geral da República solicitou o bloqueio de mais de R$ 15 bilhões de fundos de investimento ligados aos investigados no escândalo do Banco Master. O pedido foi encaminhado ao Banco Central e à Comissão de Valores Mobiliários após o rastreamento do caminho do dinheiro obtido por meio da colaboração premiada de João Carlos Mansur, fundador e ex-executivo da Reag, administradora investigada por envolvimento nas fraudes.",
+    "Segundo a decisão assinada pelo presidente do Supremo Tribunal Federal, ministro Edson Fachin, parte dos recursos bilionários está depositada na estrutura Astralo, existente desde 2021 e já sob investigação da Polícia Federal. Um trecho da delação aponta que o cotista final dessa estrutura fica localizado nas Bahamas, considerado um paraíso fiscal.",
+    "O documento também requer o congelamento de aproximadamente R$ 80 milhões referentes a transações ilícitas apontadas pelo delator a pedido do empresário Augusto Lima, que se encontra preso em Brasília. A PGR identificou recursos em outros fundos e em nome de terceiros, incluindo o advogado Daniel Monteiro, descrito como operador financeiro de Daniel Vorcaro.",
+    "A determinação de Fachin abrange bens móveis, imóveis, aplicações financeiras, participações societárias, créditos, ativos digitais e valores em contas vinculados às entidades investigadas. O ministro afirmou que os elementos indiciários reunidos suportam as diligências assecuratórias voltadas à futura recuperação dos produtos de infrações penais."
+   ],
+   "por_que_importa": "A investida sobre bilhões em ativos rastreados amplia o cerco financeiro aos investigados por fraudes e desvios no sistema financeiro. Bloqueios dessa magnitude buscam preservar recursos para eventual ressarcimento de perdas bilionárias em instituições como o Banco de Brasília.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A efetivação operacional e o congelamento total dos saldos nas contas e estruturas financeiras alvo do bloqueio determinado pela Suprema Corte."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-15T06:00:00-03:00",
+     "texto": "Decisão do STF assinada e encaminhada ao Banco Central e à Comissão de Valores Mobiliários (Brasília)."
+    }
+   ],
+   "entenda": [
+    "Diligências assecuratórias são medidas de caráter cautelar adotadas pela Justiça para blindar bens e valores suspeitos, impedindo que sejam ocultados antes de uma eventual condenação ou recuperação de ativos."
+   ],
+   "contexto": [
+    "A delação de João Carlos Mansur foi homologada no mês passado e prevê o mapeamento de cerca de R$ 20 bilhões atribuídos a Daniel Vorcaro, ex-banqueiro preso desde março de 2026."
+   ]
+  },
+  "en": {
+   "titulo": "Supreme Court: Brazilian Prosecutor General seeks to freeze over R$ 15 billion in Banco Master funds",
+   "linha_fina": "Request is backed by plea deal from fund administrator founder and targets structures with ultimate beneficiaries in the Bahamas.",
+   "corpo": [
+    "Brazil's Prosecutor General's Office has requested the freezing of more than R$ 15 billion in investment funds linked to targets of the Banco Master scandal. The request was forwarded to the Central Bank and the Securities and Exchange Commission following money-tracking data provided in the plea bargain of João Carlos Mansur, founder and former executive of Reag, an administrator probed for involvement in the fraud.",
+    "According to the decision signed by Supreme Court President Justice Edson Fachin, part of the multi-billion-dollar sum is deposited in the Astralo structure, active since 2021 and already under investigation by the Federal Police. Testimony excerpts reveal that the ultimate shareholder of Astralo is located in the Bahamas, a tax haven.",
+    "The document also requests the freezing of approximately R$ 80 million tied to illicit transactions detailed by the whistleblower at the request of businessman Augusto Lima, who is detained in Brasília. Investigators identified assets in other funds and under third-party names, including lawyer Daniel Monteiro, described as a financial operator for Daniel Vorcaro.",
+    "Fachin's ruling covers movable and immovable property, financial investments, corporate stakes, credits, digital assets, and account balances tied to the investigated entities. The justice stated that the gathered evidence supports asset-securing measures aimed at the future recovery of proceeds from alleged criminal offenses."
+   ],
+   "por_que_importa": "Targeting billions in tracked assets expands the financial crackdown on individuals investigated for systemic fraud, aiming to preserve resources for potential restitution of heavy losses incurred by public and private institutions.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The operational enforcement and final freezing of balances across the target accounts and financial structures ordered by the Supreme Court."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-15T06:00:00-03:00",
+     "texto": "Supreme Court decision issued and forwarded to the Central Bank and the Securities and Exchange Commission (Brasília)."
+    }
+   ],
+   "entenda": [
+    "Asset-securing measures are precautionary judicial steps aimed at protecting suspicious funds and properties to prevent concealment prior to final legal rulings or asset recovery efforts."
+   ],
+   "contexto": [
+    "The plea deal of João Carlos Mansur was homologated last month, committing to map approximately R$ 20 billion attributed to former banker Daniel Vorcaro, detained since March 2026."
+   ]
+  },
+  "chapeu": {
+   "pt": "Justiça",
+   "en": "Justice"
+  },
+  "empresa": null,
+  "tags": [
+   "banco-master",
+   "stf",
+   "pgr",
+   "fraude",
+   "economia"
+  ],
+  "entidades": [
+   "Procuradoria-Geral da República",
+   "Supremo Tribunal Federal",
+   "Banco Master",
+   "Edson Fachin",
+   "João Carlos Mansur",
+   "Reag",
+   "Banco Central",
+   "Comissão de Valores Mobiliários",
+   "Daniel Vorcaro"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb3lGdEtQSENuaXhtS1dfVk1obXZ2dG5jS2dVZm1xd3VXSzd0V0F3RTNDWEdXeldRY3hjMG1TSnQwVXpxRnhhRThVQ1ZsQzFKRWctUWowVjI2NDRlcVBBMjRQdXNIb3lVUkdCQXJvVjllankxZkZxYllpeXpBcGZzV1dzNlVYdzM2aWFXWW96b2wzM1pIWGc5SVRTa0FaTVYyUGxuaF9BdHowTEZQdmdUOHViVGl3ZzZKRnBkVXZnX3VHOFByNkkyVmVhZETSAdsBQVVfeXFMUEpTTnhDUHdWUWJ2VXF4Z211RF90SEJrd0M2a0s3LVo3VGNvcVFERGkzcm8xVU5sMTFhRGpXWHpDMU5DQ0RMcm1BSW5PQkxEQXRkMFNmSm1fWXlIY2JSOWhzcWpHaFVOZmwySGhfVC1JcmR1alJWOTUyYzRGVmJDUm9DNUhDZGtSbHFKMkpCOUZ4T29PTlZiRTMxWC1UOF9sa01QLV94NG1KbThGSVNvcTBXQ0N4SEZDX2R2MVBIQkFaM1hJSHljUEsxT2g3akkycm1FbUMtMGVIX0Z3?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Agenda do Poder",
+    "titulo": "A pedido da PGR, Fachin autoriza bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVkZTc1d1MHNza01TNGFwdXNFaGthaUlPeFJ6U1VZTTliMEZiLURmY0plV29rZG8tT2ZmekMtYVBfUDNLMzJjNW43enZ2V2U5MVRRV01VcFFUWkkwb0xpbkluOTBhOFl5bldFT1NPYmRpOEhtNVNVUTB4N3NkdXUwQXl3WHBFcE1nZTJlNFhiNjF1d0phN3hSUHRmZW9JSlBoQUl6aE5mRHM5dll3LW5pMzFLUnRlUWJUWXJaSDRZQ2NyZEptdjJR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "bolsas-asiaticas-fecham-em-baixa-pressio-d025f8",
+  "slug": "bolsas-asiaticas-fecham-em-baixa-pressionadas-por-tecnologia-e-juros-n-d025f8",
+  "publicado_em": "2026-12-15T11:59:56Z",
+  "atualizado_em": "2026-12-15T11:59:56Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agências de notícias e grandes veículos internacionais e nacionais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bolsas asiáticas fecham em baixa pressionadas por tecnologia e juros nos EUA",
+   "linha_fina": "Ações de inteligência artificial lideraram perdas na região, enquanto investidores reavaliam a trajetória da política monetária americana.",
+   "corpo": [
+    "As bolsas da Ásia fecharam em baixa nesta terça-feira (15), acompanhando o movimento de correção nos Estados Unidos e a cautela generalizada em torno das taxas de juros. A pressão vendedora recaiu principalmente sobre empresas ligadas à inteligência artificial e ao setor de tecnologia.",
+    "Na Coreia do Sul, o índice Kospi recuou 2,36%, encerrando aos 5.010,04 pontos. Os papéis da SK Hynix caíram 3%, enquanto os da Samsung Electronics perderam 2,2%. Em Taiwan, o Taiex registrou baixa de 2,5%, para 36.102,06 pontos.",
+    "No Japão, o Nikkei 225 teve queda de 0,83%, fechando aos 58.198,21 pontos, com recuos em empresas de semicondutores como Kioxia (-1,3%) e Advantest (-3,2%). Em Hong Kong, o Hang Seng caiu 0,92%, aos 22.126,36 pontos.",
+    "Na China continental, os principais índices operaram com variações mais moderadas. O Xangai Composto recuou 0,14%, para 3.627,56 pontos, e o Shenzhen Composto teve baixa marginal de 0,02%, indo a 2.050,36 pontos. Na Oceania, o índice australiano S&P/ASX 200 caiu 0,31%, aos 8.838,30 pontos."
+   ],
+   "por_que_importa": "O movimento reflete o pessimismo global com o setor de tecnologia e a percepção de que o Federal Reserve poderá manter os juros elevados por mais tempo, o que encarece o custo de capital e impacta os mercados acionários internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "As ações de inteligência artificial têm passado por forte volatilidade devido a dúvidas de investidores sobre o retorno financeiro de projetos bilionários na área e gargalos no financiamento da infraestrutura necessária."
+   ],
+   "contexto": [
+    "A China divulgou dados econômicos de novembro indicando ritmo fraco: a produção industrial cresceu 4,6% e as vendas no varejo avançaram 0,5% na comparação anual, enquanto os investimentos em ativos fixos caíram 8,9% de janeiro a novembro."
+   ]
+  },
+  "en": {
+   "titulo": "Asian stocks close lower pressured by tech and US interest rates",
+   "linha_fina": "AI-related stocks led regional losses as investors reassessed the outlook for US monetary policy.",
+   "corpo": [
+    "Asian markets closed lower on Tuesday, following a negative trend from Wall Street driven by selling pressure on artificial intelligence and technology stocks. Concerns over potential further interest rate hikes by the Federal Reserve also weighed on investor sentiment.",
+    "In South Korea, the Kospi dropped 2.36% to 5,010.04 points, with SK Hynix shares falling 3% and Samsung Electronics down 2.2%. Taiwan's Taiex lost 2.5% to 36,102.06 points.",
+    "In Japan, the Nikkei 225 fell 0.83% to 58,198.21 points, as semiconductor stocks Kioxia and Advantest declined 1.3% and 3.2% respectively. Hong Kong's Hang Seng dropped 0.92% to 22,126.36 points.",
+    "In mainland China, the Shanghai Composite dipped 0.14% to 3,627.56 points, and the Shenzhen Composite edged down 0.02% to 2,050.36 points. In Oceania, Australia's S&P/ASX 200 lost 0.31% to 8,838.30 points."
+   ],
+   "por_que_importa": "The downturn reflects global jitters over the tech sector and growing expectations that the Federal Reserve may sustain higher interest rates, tightening financial conditions worldwide.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Artificial intelligence stocks have faced recent volatility amid investor scrutiny over the financial viability and massive funding requirements for infrastructure projects in the sector."
+   ],
+   "contexto": [
+    "China released official data for November showing continued economic weakness, with industrial output up 4.6% and retail sales rising 0.5% year-on-year, while fixed-asset investments fell 8.9% from January through November."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados Asiáticos",
+   "en": "Asian Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "bolsas",
+   "asia",
+   "fed",
+   "tecnologia",
+   "juros",
+   "china"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "SK Hynix",
+   "Samsung Electronics"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Bolsas da Ásia fecham em baixa, pressionadas por ações de IA e juros nos EUA",
+    "url": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-baixa-pressionadas-por-acoes-de-ia-e-juros-nos-eua-fets/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Bolsas da Ásia fecham em baixa, pressionadas por ações de IA e juros nos EUA",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEdFNUVDaG91UVFfTGRRRVFqVmwzTGFyWFdBQzRrT21WellackpnNmNXM0FWRXlQQTJpbnMyRllfWFFaZDhTMm1YTWlQaFdLU3B4QVBwNnVqOWNKZTVPa3pBTmdXYklLalVGdzdZU2VRWDB6LTZVRDZRS2ZfUDRSWmVsSjFXeTNMaUJRRW5Db3E2OWR0RGtJOXpZVUk5YUQ2SVpXT3doUVhnRG01aFg5UlhGLWthMG01T3ljd0RDaVFCVE1lQjF0Q081bk8yaGPSAdQBQVVfeXFMTWxpS0NLQmpsQThXU3ItaDlhT3BCc1h2enpQZlBVdTJmdlV3MlZzQm5HVXlXRjZPN2h2TGJ4WDdxUVVYYUt2alZkZm9WX3hOajhKMjFWekhWd3NmR1R0R201ZHFEdy1NR3FFS3pfMVNGSHBRb0VfbEgwN2VlSVFJU3MwcDhlYTFYcUM2a0luajdzSTJ2NXVFTUtrNGU4Zlp4STlEdk9DMzhZdGYtQUkxTlZ5Qll4STR2cEc5SmlkRUZjVHR3M1BqWHF3cjBHZkZSM21rMFY?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "WSJ",
+    "titulo": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDM0Nmx1MUliOUIzVlRMR0tXVDROZWpDZVdUeTZJMEthVWRJWVM0VkZCRUFTRmdldS12bnhvdVRMQkVQcnVCZ2dyNjFvaFJXc2xEZVlEMTIwcElxeVVRdVdhaElfcDJxWmZDbHV2WE5idXdUUkJUMVFyaHc2TG1rR1dxZlpXeWhlRXRKdnN3VzNCOE9GdlEwck9IeGhaUHl3S2lQMm8zaw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Yahoo Finance",
+    "titulo": "Asian shares fall as AI, tech shares slide on funding worries",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXpJYVN4dVgtYUtUWkFRbWc4cWxJLVQyZUsyamZ6eVpkNHR5ZjI5YzRZOGRrMjRXU0NQaW9PVXktS0JzMC1pZS1Lc25JNkwza2NrejdFbl9MZmdNUDlXRXMzSGZNNTdBX1RDYm9yd2tMWWt1MEpzRmdHclpMUVYtOUVpOThBeDZzRlJHeTVCRldWbHd1d21IU0NFWUx5dw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
