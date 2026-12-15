@@ -101,6 +101,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           MSG: ${{ needs.atualizar.outputs.canal }}
         run: |
-          echo "$MSG" | base64 -d > payload.json
-          curl -sS -X POST -H "Content-Type: application/json" --data-binary @payload.json \
-            "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" | grep -q '"ok":true' && echo "canal: enviado" || (echo "canal: falhou"; exit 1)
+          echo "$MSG" | base64 -d > msgs.json
+          # lista de mensagens (formato antigo, objeto único, também funciona)
+          jq -c 'if type == "array" then .[] else . end' msgs.json | while read -r p; do
+            echo "$p" > payload.json
+            curl -sS -X POST -H "Content-Type: application/json" --data-binary @payload.json \
+              "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" | grep -q '"ok":true' && echo "canal: enviado" || { echo "canal: falhou"; exit 1; }
+            sleep 2
+          done

@@ -82,6 +82,7 @@
     });
     var sec = state.formato === 'checagem' ? 'checagem' : state.tema;
     document.querySelectorAll('.sections a[data-sec]').forEach(function (a) { a.classList.toggle('on', a.dataset.sec === sec); });
+    document.querySelectorAll('[data-so-tema]').forEach(function (el) { el.hidden = el.dataset.soTema !== state.tema || !!state.q; });
     if (q.value !== state.q) q.value = state.q;
   }
   document.querySelectorAll('.chips').forEach(function (g) {

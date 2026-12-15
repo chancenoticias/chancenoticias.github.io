@@ -96,6 +96,10 @@
     <button class="chip" data-v="brasil">{{ t.brazil }}</button>
     <button class="chip" data-v="mundo">{{ t.world }}</button>
   </div>{% endif %}
+  {% if fechamento %}<a class="op-faixa fech-faixa" data-so-tema="mercados" hidden href="{{ root }}{{ fechamento.url[lang] }}">
+    <span class="op-nome">📊 {{ t.fech_title }}</span> <span class="op-sub">· {{ t.fech_when }}</span>
+    <span class="op-tit">{{ fechamento[lang].titulo }} ›</span>
+  </a>{% endif %}
   <section class="grid" id="grid">
   {% for a in todas %}
     {% set L = a[lang] %}

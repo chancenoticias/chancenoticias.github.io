@@ -248,6 +248,8 @@ table.basis td.num{text-align:right;font-weight:600}
 .box.op-cenario h3{margin:0 0 6px;font-size:16px;text-transform:none;letter-spacing:0}
 .op-faixa{display:block;text-decoration:none;color:inherit;border-left:4px solid #e67e22;padding:7px 12px;margin:14px 0;background:rgba(230,126,34,.08);border-radius:6px;font-size:14px;line-height:1.4}
 .op-faixa .op-nome{font-weight:800;color:#e67e22}
+.fech-faixa{border-left-color:#8fd16a;background:rgba(143,209,106,.12)}
+.fech-faixa .op-nome{color:#2e7d32}
 .op-sub{color:var(--muted);font-weight:400}
 .op-faixa .op-tit{display:block;font-weight:600}
 .op-evolucao{border-left:4px solid #e67e22}
