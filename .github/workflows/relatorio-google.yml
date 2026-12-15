@@ -1,0 +1,19 @@
+name: Relatório do Google (Search Console)
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Quantos dias analisar"
+        default: "28"
+      urls:
+        description: "URLs para inspecionar (separadas por espaço; vazio = as mais vistas)"
+        default: ""
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - run: python tools/relatorio_gsc.py "${{ inputs.dias }}" ${{ inputs.urls }}
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
