@@ -39,26 +39,45 @@ class Gemini:
 
     def ask(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
             temperature: float = 0.2):
-        try:
-            return self._ask_gemini(prompt, system, search, want_json, temperature)
-        except AIUnavailable as e:
-            if not self.groq_key or search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
-                raise
-            log("Gemini indisponível, usando Groq:", str(e)[:120])
-            return self._ask_groq(prompt, system, want_json, temperature), []
+        if not getattr(self, "_gemini_fora", False):
+            try:
+                return self._ask_gemini(prompt, system, search, want_json, temperature)
+            except AIUnavailable as e:
+                if not self.groq_key or search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
+                    raise
+                log("Gemini indisponível, usando Groq no resto do ciclo:", str(e)[:120])
+                self._gemini_fora = True  # não perde ~2 min de novas tentativas a cada chamada
+        elif search:
+            raise AIUnavailable("Gemini fora neste ciclo")
+        return self._ask_groq(prompt, system, want_json, temperature), []
+
+    GROQ_RESERVAS = ["meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.3-70b-versatile"]
 
     def _ask_groq(self, prompt, system, want_json, temperature):
+        """Tenta o modelo principal do Groq e, se o pedido passar do limite por minuto (413/429) ou o modelo
+        não existir, os reservas — o plano gratuito limita tokens por minuto de forma diferente em cada modelo."""
         msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-        body = {"model": self.groq_model, "messages": msgs, "temperature": temperature}
-        if want_json:
-            body["response_format"] = {"type": "json_object"}
-        try:
-            r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
-        except requests.exceptions.RequestException as e:
-            raise AIUnavailable(f"Groq sem resposta: {e.__class__.__name__}")
+        modelos = [self.groq_model] + [m for m in self.GROQ_RESERVAS if m != self.groq_model]
+        ultimo = ""
+        for modelo in modelos:
+            body = {"model": modelo, "messages": msgs, "temperature": temperature}
+            if want_json:
+                body["response_format"] = {"type": "json_object"}
+            try:
+                r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
+            except requests.exceptions.RequestException as e:
+                ultimo = f"Groq sem resposta: {e.__class__.__name__}"
+                continue
+            if r.status_code == 200:
+                break
+            ultimo = f"Groq HTTP {r.status_code} ({modelo}): {r.text[:200]}"
+            if r.status_code in (413, 429, 404, 400):
+                log("Groq:", ultimo[:140], "— tentando próximo modelo")
+                continue
+            raise AIUnavailable(ultimo)
+        else:
+            raise AIUnavailable(ultimo)
         self.uso["chamadas"] += 1
-        if r.status_code != 200:
-            raise AIUnavailable(f"Groq HTTP {r.status_code}: {r.text[:300]}")
         text = r.json()["choices"][0]["message"]["content"]
         return como_objeto(extract_json(text)) if want_json else text
 
