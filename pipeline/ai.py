@@ -51,13 +51,26 @@ class Gemini:
             raise AIUnavailable("Gemini fora neste ciclo")
         return self._ask_groq(prompt, system, want_json, temperature), []
 
-    GROQ_RESERVAS = ["meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.3-70b-versatile"]
+    def _groq_disponiveis(self):
+        """Modelos de texto que a conta do Groq oferece hoje (a lista muda; nomes fixos ficam velhos)."""
+        if getattr(self, "_groq_lista", None) is None:
+            try:
+                r = requests.get("https://api.groq.com/openai/v1/models", timeout=20, headers={"Authorization": f"Bearer {self.groq_key}"})
+                ids = [m["id"] for m in r.json().get("data", []) if m.get("active", True)]
+                ruim = ("whisper", "tts", "guard", "playai", "orpheus", "distil", "compound", "prompt")
+                self._groq_lista = sorted([i for i in ids if not any(x in i.lower() for x in ruim)],
+                                          key=lambda i: (("120b" not in i and "70b" not in i and "maverick" not in i and "scout" not in i and "qwen" not in i and "kimi" not in i), i))
+                log("Groq: modelos disponíveis:", ", ".join(self._groq_lista[:8]))
+            except Exception as e:
+                log("Groq: não listou modelos:", repr(e)[:100])
+                self._groq_lista = []
+        return self._groq_lista
 
     def _ask_groq(self, prompt, system, want_json, temperature):
         """Tenta o modelo principal do Groq e, se o pedido passar do limite por minuto (413/429) ou o modelo
         não existir, os reservas — o plano gratuito limita tokens por minuto de forma diferente em cada modelo."""
         msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-        modelos = [self.groq_model] + [m for m in self.GROQ_RESERVAS if m != self.groq_model]
+        modelos = [self.groq_model] + [m for m in self._groq_disponiveis() if m != self.groq_model][:3]
         ultimo = ""
         for modelo in modelos:
             body = {"model": modelo, "messages": msgs, "temperature": temperature}
@@ -68,6 +81,10 @@ class Gemini:
             except requests.exceptions.RequestException as e:
                 ultimo = f"Groq sem resposta: {e.__class__.__name__}"
                 continue
+            if r.status_code == 429 and "per minute" in r.text and not body.get("_esperou"):
+                log("Groq: limite por minuto; esperando 30s")
+                time.sleep(30)
+                r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
             if r.status_code == 200:
                 break
             ultimo = f"Groq HTTP {r.status_code} ({modelo}): {r.text[:200]}"
