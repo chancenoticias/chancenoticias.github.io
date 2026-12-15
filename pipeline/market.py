@@ -265,6 +265,32 @@ def dolar_fechamento(hoje, manchetes_dolar, ref_brt):
     return {"pct": (a / b - 1) * 100, "valor": a, "origem": "yahoo", "fontes": []}
 
 
+DIAS_PT = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+DIAS_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+MESES_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def abertura_data(hoje: str):
+    """'Nesta segunda (14/12/26),' / 'On Monday (Dec 14, 2026),': a matéria fica no site e precisa dizer de que dia fala."""
+    d = datetime.fromisoformat(hoje).date()
+    return (f"Nesta {DIAS_PT[d.weekday()]} ({d.strftime('%d/%m/%y')}),",
+            f"On {DIAS_EN[d.weekday()]} ({MESES_EN[d.month - 1]} {d.day}, {d.year}),")
+
+
+def com_data(paragrafo: str, abertura: str) -> str:
+    """Garante que o 1º parágrafo comece pela data do pregão."""
+    p = (paragrafo or "").strip()
+    if p.lower().startswith(abertura.lower()):
+        return p
+    if p.lower().startswith(abertura.split(" (")[0].lower()):   # IA usou o dia sem a data: troca pelo formato completo
+        p = p[len(abertura.split(" (")[0]):].lstrip(" ,(0123456789/)")
+    else:
+        primeira = p.split(" ", 1)[0]
+        if primeira in ("O", "A", "Os", "As", "The"):
+            p = primeira.lower() + p[len(primeira):]
+    return f"{abertura} {p}"
+
+
 def hora_do_fechamento(state) -> bool:
     """A partir das 19h (B3 fecha às 17h50, leilão às 18h; Nova York às 18h no horário de verão do Brasil).
     Tenta de novo nos ciclos seguintes até as 22h59 se os números ainda não estiverem consolidados."""
@@ -366,7 +392,8 @@ Manchetes do dia por região (para explicar o que moveu cada mercado; use só o 
 Matérias do Chance de hoje: {do_dia}
 
 Estrutura do corpo, um parágrafo curto para cada item que tiver material:
-1) abertura: o tom do dia nas bolsas do mundo em 1 ou 2 frases;
+1) abertura: o tom do dia nas bolsas do mundo em 1 ou 2 frases. O 1º parágrafo do corpo_pt começa EXATAMENTE com
+   "{abertura_data(hoje)[0]}" e o do corpo_en com "{abertura_data(hoje)[1]}" (a matéria fica no site e precisa dizer de que dia fala);
 2) Estados Unidos; 3) Europa; 4) Ásia (o pregão asiático é o da madrugada de hoje);
 5) Brasil: Ibovespa, dólar, os setores da B3 que mais se destacaram e as ações que mais pesaram.
 Em "amanha", liste só eventos de amanhã que aparecerem nas manchetes de Agenda ou nas outras; se não houver, devolva lista vazia.
@@ -400,6 +427,9 @@ Devolva JSON:
         texto["corpo_pt"] = ["Os números do dia estão na tabela abaixo."]
         texto["corpo_en"] = ["The day's figures are in the table below."]
         texto["amanha_pt"], texto["amanha_en"] = [], []
+    for lg, ab in zip(("pt", "en"), abertura_data(hoje)):
+        corpo_l = texto.get("corpo_" + lg) or [""]
+        texto["corpo_" + lg] = [com_data(corpo_l[0], ab)] + corpo_l[1:]
     for lg, rot in (("pt", "No radar para amanhã: "), ("en", "On the radar for tomorrow: ")):
         am = [x for x in (texto.get("amanha_" + lg) or []) if x]
         if am:
