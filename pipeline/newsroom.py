@@ -212,9 +212,13 @@ def aprofundar(tavily, cluster, consulta=None, forte=False):
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
-    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:800]} for i in cluster["itens"][:8]]
+    groq = getattr(ai, "_gemini_fora", False)
+    itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300 if groq else 800]}
+             for i in cluster["itens"][:5 if groq else 8]]
     if extra:
-        itens += [{"fonte": e["fonte"], "titulo": e["titulo"], "texto_completo": e["texto"]} for e in extra]
+        lim = 1800 if getattr(ai, "_gemini_fora", False) else None  # Groq gratuito: ~8 mil tokens por minuto
+        itens += [{"fonte": e["fonte"], "titulo": e["titulo"], "texto_completo": e["texto"][:lim] if lim else e["texto"]}
+                  for e in (extra[:3] if lim else extra)]
     formato = "padrao"
     if checagem["veredito"] in ("falso", "nao_confirmado", "parcialmente_confirmado") and decisao.get("tipo") != "fato_simples":
         formato = "checagem"

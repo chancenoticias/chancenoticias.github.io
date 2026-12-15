@@ -154,11 +154,25 @@ def ciclo():
                     if a["publicado_em"] >= iso(now_utc() - timedelta(hours=48))][:60]
 
         # 3. triagem
-        dec = triage(ai, grupos[:30], recentes)
+        def triar(gs):
+            """Com o Gemini fora, o Groq gratuito só aceita ~8 mil tokens por minuto: divide em lotes menores."""
+            if not getattr(ai, "_gemini_fora", False):
+                try:
+                    return triage(ai, gs, recentes)
+                except AIUnavailable as e:
+                    if not getattr(ai, "_gemini_fora", False):
+                        raise
+                    log("triagem grande demais para o Groq; dividindo em lotes:", str(e)[:80])
+            out = {}
+            for i in range(0, len(gs), 8):
+                out.update(triage(ai, gs[i:i + 8], recentes[:20]))
+            return out
+
+        dec = triar(grupos[:30])
         if len(grupos) > 30 and ai.remaining() > RESERVA_COMENTARIOS + 10:
             # fila grande: um segundo lote, para notícia importante não ficar esperando atrás de assunto menor
             try:
-                dec.update(triage(ai, grupos[30:60], recentes))
+                dec.update(triar(grupos[30:60]))
             except AIUnavailable:
                 raise
             except Exception as e:
