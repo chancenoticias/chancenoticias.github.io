@@ -10,6 +10,14 @@ cred = service_account.Credentials.from_service_account_info(info, scopes=["http
 s = AuthorizedSession(cred)
 API = "https://www.googleapis.com/siteVerification/v1"
 SITE = {"type": "SITE", "identifier": "https://chancenoticias.com.br/"}
+if sys.argv[1] == "adicionar":  # inclui a propriedade na lista do Search Console da conta de serviço
+    from urllib.parse import quote
+    c2 = service_account.Credentials.from_service_account_info(info, scopes=["https://www.googleapis.com/auth/webmasters"])
+    s2 = AuthorizedSession(c2)
+    r = s2.put("https://searchconsole.googleapis.com/webmasters/v3/sites/" + quote("https://chancenoticias.com.br/", safe=""))
+    print("ADICIONAR:", r.status_code, r.text[:300])
+    print("SITES:", s2.get("https://searchconsole.googleapis.com/webmasters/v3/sites").text[:500])
+    sys.exit(0)
 if sys.argv[1] == "token":
     r = s.post(f"{API}/token", json={"site": SITE, "verificationMethod": "META"}).json()
     print("META:", r.get("token") or r)
