@@ -57,8 +57,8 @@
   <section class="mkt">
     <h3>{{ t.close_table }} · {{ a.mercado.hora }} (Brasília)</h3>
     <table><tbody>
-    {% for r in a.mercado.tabela %}<tr><td>{{ r.nome_pt if lang == 'pt' else r.nome_en }}</td><td class="num">{{ r.valor }}</td>
-      <td class="num {{ 'up' if r.sobe else 'down' }}">{{ r.pct }}</td></tr>{% endfor %}
+    {% for r in a.mercado.tabela %}{% if r.grupo_pt and (loop.first or r.grupo_pt != a.mercado.tabela[loop.index0 - 1].grupo_pt) %}<tr class="grp"><th colspan="3">{{ r.grupo_pt if lang == 'pt' else r.grupo_en }}</th></tr>{% endif %}<tr><td>{{ r.nome_pt if lang == 'pt' else r.nome_en }}</td><td class="num">{{ r.valor }}</td>
+      <td class="num {{ 'up' if r.sobe else 'down' }}">{{ r.pct_en if (lang == 'en' and r.pct_en) else r.pct }}</td></tr>{% endfor %}
     </tbody></table>
     {% if a.mercado.altas %}
     <div class="mkt-cols">

@@ -42084,7 +42084,7 @@
   "id": "fechamento-2026-12-14",
   "slug": "fechamento-dos-mercados-2026-12-14",
   "publicado_em": "2026-12-14T21:24:16Z",
-  "atualizado_em": "2026-12-14T21:24:16Z",
+  "atualizado_em": "2026-12-15T04:11:04Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -42093,22 +42093,22 @@
   "veredito": "dados",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ibovespa fecha em queda e dólar recua levemente",
-   "linha_fina": "O índice principal recua 0,87% enquanto a moeda americana perde 0,06%.",
+   "titulo": "Ibovespa cai 0,98% e dólar sobe para cerca de R$ 5,77",
+   "linha_fina": "O índice principal fechou aos 163.550 pontos; a moeda americana subiu cerca de 0,5%.",
    "corpo": [
-    "O Ibovespa encerrou o pregão em 163.729, queda de -0,87%, pressionado principalmente pela desvalorização da VALE3 e por volume reduzido, conforme destacam as manchetes da UOL Economia, InfoMoney e TradingView. O cenário foi reforçado por preocupações inflacionárias e pela queda da Petrobras, apontada pelo Estadão e Money Times.",
-    "O dólar fechou em R$ 5,7721, variação de -0,06%, refletindo a expectativa de decisões dos bancos centrais (BCE, BoE e BoJ) e a leve melhora nos mercados globais, como indica a análise da InvesTalk. Apesar da leve alta anterior, o real ganhou força frente à moeda americana.",
+    "O Ibovespa encerrou o pregão em 163.550 pontos, queda de 0,98%, pressionado principalmente pela desvalorização da VALE3 e por volume reduzido, conforme destacam as manchetes da UOL Economia, InfoMoney e TradingView. O cenário foi reforçado por preocupações inflacionárias e pela queda da Petrobras, apontada pelo Estadão e Money Times.",
+    "O dólar à vista subiu cerca de 0,5% e fechou perto de R$ 5,77, segundo as matérias de fechamento do dia.",
     "Entre as ações mais negociadas, as maiores altas foram MBRF3 (+3,64%), BEEF3 (+3,19%) e RENT3 (+1,70%). As maiores baixas ficaram com HAPV3 (-8,91%), BRAV3 (-5,08%) e CSNA3 (-4,59%)."
    ],
    "por_que_importa": "A variação afeta investidores e o custo de importação no Brasil.",
    "o_que_nao_se_confirmou": []
   },
   "en": {
-   "titulo": "S&P 500 slides as Ibovespa falls and the dollar eases",
-   "linha_fina": "The Brazilian index dropped 0.87% and the real‑dollar rate slipped 0.06%.",
+   "titulo": "Ibovespa falls 0.98% as the dollar rises to about R$ 5.77",
+   "linha_fina": "Brazil's main index closed at 163,550 points; the US dollar gained about 0.5%.",
    "corpo": [
-    "The Ibovespa closed at 163.729, down -0.87%, mainly due to the drop in VALE3 and reduced trading volume, as reported by UOL Economia, InfoMoney and TradingView. The decline was also linked to inflation worries and Petrobras’ fall, highlighted by Estadão and Money Times.",
-    "The dollar ended at R$ 5.7721, a change of -0.06%, reflecting central‑bank expectations (ECB, BoE, BoJ) and a modest improvement in global markets, noted by InvesTalk. Although it had risen earlier, the real strengthened against the greenback.",
+    "The Ibovespa closed at 163,550 points, down 0.98%, mainly due to the drop in VALE3 and reduced trading volume, as reported by UOL Economia, InfoMoney and TradingView. The decline was also linked to inflation worries and Petrobras’ fall, highlighted by Estadão and Money Times.",
+    "The spot dollar rose about 0.5% to close near R$ 5.77, according to the day's closing reports.",
     "Top gainers among the most traded stocks were MBRF3 (+3.64%), BEEF3 (+3.19%) and RENT3 (+1.70%). The biggest losers were HAPV3 (-8.91%), BRAV3 (-5.08%) and CSNA3 (-4.59%)."
    ],
    "por_que_importa": "These moves influence investors and import costs worldwide.",
@@ -42191,16 +42191,17 @@
     {
      "nome_pt": "Ibovespa",
      "nome_en": "Ibovespa",
-     "valor": "163.729",
-     "pct": "-0,87%",
+     "valor": "163.550",
+     "pct": "-0,98%",
      "sobe": false
     },
     {
-     "nome_pt": "Dólar",
-     "nome_en": "USD/BRL",
-     "valor": "R$ 5,7721",
-     "pct": "-0,06%",
-     "sobe": false
+     "nome_pt": "Dólar à vista",
+     "nome_en": "USD/BRL (spot)",
+     "valor": "≈ R$ 5,77",
+     "pct": "alta",
+     "sobe": true,
+     "pct_en": "up"
     },
     {
      "nome_pt": "S&P 500",
@@ -42228,13 +42229,6 @@
      "nome_en": "Brent crude",
      "valor": "US$ 84,83",
      "pct": "+0,07%",
-     "sobe": true
-    },
-    {
-     "nome_pt": "Bitcoin",
-     "nome_en": "Bitcoin",
-     "valor": "US$ 46.355",
-     "pct": "+0,00%",
      "sobe": true
     }
    ],
@@ -42302,7 +42296,7 @@
      "v": -3.0864243172339823
     }
    ],
-   "hora": "18:05",
+   "hora": "18:18",
    "data": "2026-12-14"
   }
  },

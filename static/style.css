@@ -148,6 +148,7 @@ img{display:block;width:100%;object-fit:cover;background:#eef1f4;border-radius:v
 .mkt table{width:100%;border-collapse:collapse;font-size:15px}
 .mkt td{padding:7px 4px;border-bottom:1px solid var(--line)}
 .mkt td.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.mkt tr.grp th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted,#666);padding:12px 4px 4px;border-bottom:1px solid var(--line)}
 .mkt-cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:12px}
 .mkt-cols h4{margin:0 0 6px;font-size:13px;text-transform:uppercase}
 .mkt-cols ul{list-style:none;margin:0;padding:0;font-size:14px}

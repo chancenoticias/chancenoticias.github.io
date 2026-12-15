@@ -100,80 +100,321 @@ def acoes_do_dia(hoje: str):
     return out
 
 
+# ---------------------------------------------------------------- fechamento global (19h de Brasília)
+# (símbolo Yahoo, nome PT, nome EN, casas, prefixo, grupo PT, grupo EN)
+GLOBAL = [
+    ("^BVSP", "Ibovespa", "Ibovespa", 0, "", "Brasil", "Brazil"),
+    ("^GSPC", "S&P 500", "S&P 500", 0, "", "Estados Unidos", "United States"),
+    ("^IXIC", "Nasdaq", "Nasdaq", 0, "", "Estados Unidos", "United States"),
+    ("^DJI", "Dow Jones", "Dow Jones", 0, "", "Estados Unidos", "United States"),
+    ("^STOXX", "Stoxx 600", "Stoxx 600", 2, "", "Europa", "Europe"),
+    ("^GDAXI", "DAX (Alemanha)", "DAX (Germany)", 0, "", "Europa", "Europe"),
+    ("^FTSE", "FTSE 100 (Reino Unido)", "FTSE 100 (UK)", 0, "", "Europa", "Europe"),
+    ("^FCHI", "CAC 40 (França)", "CAC 40 (France)", 0, "", "Europa", "Europe"),
+    ("^N225", "Nikkei (Japão)", "Nikkei (Japan)", 0, "", "Ásia", "Asia"),
+    ("^HSI", "Hang Seng (Hong Kong)", "Hang Seng (Hong Kong)", 0, "", "Ásia", "Asia"),
+    ("000001.SS", "Xangai (China)", "Shanghai (China)", 0, "", "Ásia", "Asia"),
+]
+OBRIG_FECH = {"^BVSP", "^GSPC"}
+# Índices setoriais da B3: o Yahoo só guarda o dia corrente, então a base é o fechamento anterior informado por ele.
+SETORES_B3 = [
+    ("SMLL.SA", "Small Caps (SMLL)", "Small caps (SMLL)"),
+    ("IFNC.SA", "Financeiro (IFNC)", "Financials (IFNC)"),
+    ("IMAT.SA", "Materiais básicos (IMAT)", "Basic materials (IMAT)"),
+    ("INDX.SA", "Industrial (INDX)", "Industrials (INDX)"),
+    ("ICON.SA", "Consumo (ICON)", "Consumer (ICON)"),
+    ("IMOB.SA", "Imobiliário (IMOB)", "Real estate (IMOB)"),
+    ("UTIL.SA", "Utilidade pública (UTIL)", "Utilities (UTIL)"),
+]
+
+
+def fechamento_setor(simbolo: str, hoje: str):
+    res = _chart(simbolo, "1d", "1d")
+    if not res:
+        return None
+    m = res["meta"]
+    t, p, a = m.get("regularMarketTime") or 0, m.get("regularMarketPrice"), m.get("chartPreviousClose")
+    if not p or not a or datetime.fromtimestamp(t, BRT).date().isoformat() != hoje \
+            or (now_utc().timestamp() - t) / 60 < ASSENTAR_MIN:
+        return None
+    return {"final": True, "preco": float(p), "anterior": float(a), "variacao_pct": (float(p) / float(a) - 1) * 100}
+ASSENTAR_MIN = 30   # sem atualização há 30 min = fechamento consolidado (passou o leilão)
+
+
+def _chart(simbolo, rng, intervalo):
+    for host in HOSTS:
+        try:
+            r = requests.get(f"{host}/v8/finance/chart/{requests.utils.quote(simbolo)}",
+                             params={"range": rng, "interval": intervalo}, headers=UA, timeout=15)
+            if r.status_code == 200:
+                return r.json()["chart"]["result"][0]
+        except Exception as e:
+            log("cotação falhou:", simbolo, str(e)[:100])
+    return None
+
+
+def fechamento_indice(simbolo: str, hoje: str):
+    """Fechamento do pregão cuja data LOCAL da bolsa é `hoje`.
+
+    Evita dois erros: pegar a sessão seguinte da Ásia (que abre às 21h de Brasília) e
+    publicar número preliminar (o Ibovespa só assenta depois do leilão das 18h).
+    O Yahoo às vezes deixa a barra diária sem fechamento; aí usa o último preço intradiário daquele dia."""
+    from zoneinfo import ZoneInfo
+    res = _chart(simbolo, "10d", "1d")
+    if not res:
+        return None
+    meta = res["meta"]
+    try:
+        tz = ZoneInfo(meta.get("exchangeTimezoneName") or "UTC")
+    except Exception:
+        tz = timezone.utc
+    barras = [(datetime.fromtimestamp(t, tz).date().isoformat(), c)
+              for t, c in zip(res.get("timestamp") or [], (res.get("indicators", {}).get("quote") or [{}])[0].get("close") or [])]
+    datas = sorted({d for d, _ in barras})
+    if hoje not in datas or datas.index(hoje) == 0:
+        return None                      # sem pregão hoje (feriado) ou sem dia anterior
+    ontem = datas[datas.index(hoje) - 1]
+    ultima = datas[-1] == hoje
+    t_mkt = meta.get("regularMarketTime") or 0
+    if ultima:
+        idade = (now_utc().timestamp() - t_mkt) / 60
+        if idade < ASSENTAR_MIN or datetime.fromtimestamp(t_mkt, tz).date().isoformat() != hoje:
+            return {"final": False}
+    intraday = {}
+
+    def fech(dia):
+        v = [c for d, c in barras if d == dia and c is not None]
+        if v:
+            return float(v[-1])
+        if not intraday:
+            r2 = _chart(simbolo, "10d", "15m") or {}
+            for t, c in zip(r2.get("timestamp") or [], ((r2.get("indicators") or {}).get("quote") or [{}])[0].get("close") or []):
+                if c is not None:
+                    intraday[datetime.fromtimestamp(t, tz).date().isoformat()] = float(c)
+        return intraday.get(dia)
+    preco = float(meta["regularMarketPrice"]) if ultima and meta.get("regularMarketPrice") else fech(hoje)
+    anterior = fech(ontem)
+    if not preco or not anterior:
+        return None
+    hora = datetime.fromtimestamp(t_mkt, BRT).strftime("%H:%M") if ultima else ""
+    return {"final": True, "preco": preco, "anterior": anterior,
+            "variacao_pct": (preco / anterior - 1) * 100, "hora": hora}
+
+
+def _num_br(txt):
+    return float(txt.replace(".", "").replace(",", "."))
+
+
+_VERBO = r"(sobe|sobem|subiu|avança|avançou|avanço|alta|ganha|cai|caem|caiu|recua|recuou|recuo|queda|baixa|perde|fecha estável|estável)"
+_NEG = ("cai", "caem", "caiu", "recua", "recuou", "recuo", "queda", "baixa", "perde")
+
+
+def numeros_nas_manchetes(noticias, hoje):
+    """Extrai das manchetes do dia os pontos do Ibovespa e a variação/valor do dólar à vista."""
+    pontos, dolar = [], []
+    for n in noticias:
+        if n.get("data") and n["data"][:10] and \
+                datetime.fromisoformat(n["data"].replace("Z", "+00:00")).astimezone(BRT).date().isoformat() != hoje:
+            continue
+        t = n["titulo"]
+        for m in re.finditer(r"(\d{3}\.\d{3})(?:,\d+)?\s*pontos", t):
+            pontos.append((_num_br(m.group(1)), n))
+        m = re.search(r"d[óo]lar\b(.{0,40})", t, re.I)
+        if m:
+            trecho = m.group(1)
+            v = re.search(_VERBO, trecho, re.I)
+            pct = re.search(r"(\d+,\d{1,2})\s*%", trecho)
+            val = re.search(r"R\$\s*(\d,\d{2,4})", trecho)
+            if v and (pct or val):
+                sinal = -1 if v.group(1).lower() in _NEG else 1
+                dolar.append({"pct": sinal * _num_br(pct.group(1)) if pct else None,
+                              "valor": _num_br(val.group(1)) if val else None, "n": n})
+    return pontos, dolar
+
+
+def dolar_fechamento(hoje, manchetes_dolar, ref_brt):
+    """Dólar à vista. O BRL=X do Yahoo é cotação internacional de 24h: a variação diária dele não bate
+    com o fechamento do mercado brasileiro. Prioridade: duas manchetes do dia que concordem; se não houver,
+    compara o Yahoo no mesmo horário (fechamento da B3) de hoje e do pregão anterior."""
+    com_pct = [d for d in manchetes_dolar if d["pct"] is not None]
+    for d in com_pct:
+        iguais = [x for x in com_pct if abs(x["pct"] - d["pct"]) < 0.015]
+        fontes = {x["n"]["fonte"] for x in iguais}
+        if len(fontes) >= 2:
+            valores = [x["valor"] for x in manchetes_dolar if x["valor"] and (x["pct"] is None or abs(x["pct"] - d["pct"]) < 0.015)]
+            valor = max(valores, key=lambda v: len(f"{v}")) if valores else None
+            return {"pct": d["pct"], "valor": valor, "origem": "manchetes", "fontes": [x["n"] for x in iguais]}
+    res = _chart("BRL=X", "5d", "5m")
+    if not res:
+        return None
+    pts = [(datetime.fromtimestamp(t, BRT), c) for t, c in
+           zip(res.get("timestamp") or [], res["indicators"]["quote"][0]["close"] or []) if c]
+    dias = sorted({t.date() for t, _ in pts if t.weekday() < 5})
+    hoje_d = datetime.fromisoformat(hoje).date()
+    if hoje_d not in dias or dias.index(hoje_d) == 0:
+        return None
+    ontem_d = dias[dias.index(hoje_d) - 1]
+
+    def no_horario(dia):
+        lim = datetime.combine(dia, ref_brt, BRT)
+        v = [c for t, c in pts if t.date() == dia and t <= lim]
+        return v[-1] if v else None
+    a, b = no_horario(hoje_d), no_horario(ontem_d)
+    if not a or not b:
+        return None
+    return {"pct": (a / b - 1) * 100, "valor": a, "origem": "yahoo", "fontes": []}
+
+
 def hora_do_fechamento(state) -> bool:
+    """A partir das 19h (B3 fecha às 17h50, leilão às 18h; Nova York às 18h no horário de verão do Brasil).
+    Tenta de novo nos ciclos seguintes até as 22h59 se os números ainda não estiverem consolidados."""
     agora = now_utc().astimezone(BRT)
-    if agora.weekday() >= 5 or not (18 <= agora.hour < 22) or (agora.hour == 18 and agora.minute < 15):
+    if agora.weekday() >= 5 or not (19 <= agora.hour < 23):
         return False
     return state.get("fechamento_dia") != agora.date().isoformat()
 
 
 def montar_fechamento(ai, artigos, state):
-    """Cria a matéria de fechamento, ou None se os dados não estiverem completos."""
+    """Cria o panorama de fechamento das bolsas, ou None se os números não estiverem consolidados e conferidos."""
     from .search import google_news
 
-    hoje = now_utc().astimezone(BRT).date().isoformat()
-    pn = painel()
-    por_sim = {i["simbolo"]: i for i in pn["itens"]}
-    faltando = [s for s in OBRIGATORIOS if s not in por_sim or por_sim[s]["data"] != hoje]
-    if faltando:
-        log("fechamento adiado, dados incompletos ou de outro dia:", faltando)
+    agora_brt = now_utc().astimezone(BRT)
+    hoje = agora_brt.date().isoformat()
+    pn = {"itens": [], "em": iso(now_utc())}
+
+    dados = {}
+    for sim, *_ in GLOBAL:
+        c = fechamento_indice(sim, hoje)
+        if c:
+            dados[sim] = c
+        time.sleep(0.2)
+    pendentes = [s for s in OBRIG_FECH if not (dados.get(s) or {}).get("final")]
+    if pendentes:
+        log("fechamento adiado, números ainda não consolidados:", pendentes)
         return None, pn
+
+    noticias_br = google_news("Ibovespa fecha hoje", "pt", horas=24)[:10] + google_news("dólar fecha hoje", "pt", horas=24)[:8]
+    noticias_us = google_news("stocks close Wall Street today", "en", horas=24)[:6]
+    noticias_eu = google_news("European stocks close", "en", horas=24)[:5]
+    noticias_as = google_news("Asian shares close Nikkei Hang Seng", "en", horas=24)[:5]
+    noticias_ag = google_news("agenda mercado amanhã", "pt", horas=24)[:5] + google_news("week ahead markets economic calendar", "en", horas=72)[:4]
+
+    # conferência do Ibovespa com uma segunda fonte (manchetes do dia)
+    ib = dados["^BVSP"]
+    pontos, man_dolar = numeros_nas_manchetes(noticias_br, hoje)
+    if pontos:
+        bate = [p for p, _ in pontos if abs(p / ib["preco"] - 1) < 0.0003]
+        if not bate:
+            outros = sorted(p for p, _ in pontos)
+            if len(pontos) >= 2 and abs(outros[0] / outros[-1] - 1) < 0.0003:
+                log("fechamento adiado: Ibovespa nos dados", round(ib["preco"]), "≠ manchetes", outros)
+                return None, pn
+            log("aviso: manchetes com pontos divergentes entre si; seguem os dados", outros)
+    else:
+        log("aviso: nenhuma manchete com os pontos do Ibovespa para conferir; seguem os dados consolidados")
+
+    ref = datetime.strptime(ib["hora"] or "18:00", "%H:%M").time()
+    dl = dolar_fechamento(hoje, man_dolar, min(ref, datetime.strptime("18:00", "%H:%M").time()))
     acoes = acoes_do_dia(hoje)
     altas, baixas = acoes[:5], list(reversed(acoes[-5:])) if len(acoes) >= 10 else []
 
-    tabela = [{"nome_pt": i["pt"], "nome_en": i["en"], "valor": i["valor"], "pct": i["pct"], "sobe": i["sobe"]}
-              for i in pn["itens"] if i["data"] == hoje or i["simbolo"] == "BTC-USD"]
-    numeros = {i["nome_pt"]: {"valor": i["valor"], "variacao": i["pct"]} for i in tabela}
-    noticias = google_news("Ibovespa fecha hoje", "pt", horas=24)[:8] + google_news("stocks close Wall Street today", "en", horas=24)[:6]
+    tabela = []
+    for sim, pt, en, casas, pref, gpt, gen in GLOBAL:
+        c = dados.get(sim)
+        if not c or not c.get("final"):
+            continue
+        tabela.append({"simbolo": sim, "nome_pt": pt, "nome_en": en, "grupo_pt": gpt, "grupo_en": gen,
+                       "valor": fmt_num(c["preco"], casas, pref), "pct": fmt_pct(c["variacao_pct"]),
+                       "sobe": c["variacao_pct"] >= 0})
+        if sim == "^BVSP" and dl:
+            if dl["origem"] == "manchetes":     # duas fontes concordam: percentual exato
+                casas = max(2, len(f"{dl['valor']}".split(".")[1])) if dl["valor"] else 2
+                valor, pct = (fmt_num(dl["valor"], casas, "R$ ") if dl["valor"] else "—"), fmt_pct(dl["pct"])
+            else:                                # sem confirmação: só direção e valor aproximado
+                valor = "≈ " + fmt_num(dl["valor"], 2, "R$ ")
+                pct = "estável" if abs(dl["pct"]) < 0.1 else ("alta" if dl["pct"] > 0 else "queda")
+            tabela.append({"simbolo": "USDBRL", "nome_pt": "Dólar à vista", "nome_en": "USD/BRL (spot)",
+                           "grupo_pt": gpt, "grupo_en": gen, "valor": valor, "pct": pct,
+                           "pct_en": {"alta": "up", "queda": "down", "estável": "flat"}.get(pct, pct),
+                           "sobe": dl["pct"] >= 0})
+    for sim, pt, en in SETORES_B3:
+        c = fechamento_setor(sim, hoje)
+        time.sleep(0.15)
+        if c:
+            tabela.append({"simbolo": sim, "nome_pt": pt, "nome_en": en, "grupo_pt": "Setores da B3", "grupo_en": "B3 sectors",
+                           "valor": fmt_num(c["preco"], 2), "pct": fmt_pct(c["variacao_pct"]), "sobe": c["variacao_pct"] >= 0})
+    numeros = {f'{r["grupo_pt"]} | {r["nome_pt"]}': {"valor": r["valor"], "variacao": r["pct"]} for r in tabela}
+    manchetes = {
+        "Brasil": [{"fonte": n["fonte"], "titulo": n["titulo"]} for n in noticias_br],
+        "EUA": [{"fonte": n["fonte"], "titulo": n["titulo"]} for n in noticias_us],
+        "Europa": [{"fonte": n["fonte"], "titulo": n["titulo"]} for n in noticias_eu],
+        "Ásia": [{"fonte": n["fonte"], "titulo": n["titulo"]} for n in noticias_as],
+        "Agenda": [{"fonte": n["fonte"], "titulo": n["titulo"]} for n in noticias_ag],
+    }
     do_dia = [a["pt"]["titulo"] for a in artigos if a["publicado_em"][:10] >= hoje and a["tema"] in ("mercados", "economia")][:15]
 
-    prompt = f"""Escreva o FECHAMENTO DOS MERCADOS de hoje ({hoje}) para o Chance, em português e inglês.
+    prompt = f"""Escreva o PANORAMA DE FECHAMENTO DAS BOLSAS de hoje ({hoje}) para o Chance, em português e inglês.
 
-Números oficiais do dia (use EXATAMENTE estes valores, sem arredondar nem inventar outros):
+Números oficiais (use EXATAMENTE estes valores, sem arredondar nem inventar outros; índice ausente = não cite):
 {numeros}
 
-Maiores altas entre as ações mais negociadas: {[(a['ticker'], a['pct']) for a in altas]}
+Maiores altas entre as ações mais negociadas do Ibovespa: {[(a['ticker'], a['pct']) for a in altas]}
 Maiores baixas: {[(a['ticker'], a['pct']) for a in baixas]}
 
-Manchetes do dia sobre o pregão (para explicar o que moveu o mercado; use só o que estiver aqui):
-{[{'fonte': n['fonte'], 'titulo': n['titulo']} for n in noticias]}
+Manchetes do dia por região (para explicar o que moveu cada mercado; use só o que estiver aqui):
+{manchetes}
 Matérias do Chance de hoje: {do_dia}
 
-Regras: tom neutro; não faça recomendação de investimento; não cite número que não esteja acima;
-se as manchetes não explicarem o movimento, diga apenas que não houve um fator único identificado.
+Estrutura do corpo, um parágrafo curto para cada item que tiver material:
+1) abertura: o tom do dia nas bolsas do mundo em 1 ou 2 frases;
+2) Estados Unidos; 3) Europa; 4) Ásia (o pregão asiático é o da madrugada de hoje);
+5) Brasil: Ibovespa, dólar, os setores da B3 que mais se destacaram e as ações que mais pesaram.
+Em "amanha", liste só eventos de amanhã que aparecerem nas manchetes de Agenda ou nas outras; se não houver, devolva lista vazia.
+
+Se o dólar vier sem percentual (só "alta", "queda" ou "estável"), escreva só a direção e o valor aproximado, sem percentual.
+Regras: tom neutro; sem recomendação de investimento; não cite número que não esteja acima;
+se as manchetes não explicarem o movimento de uma região, diga só o que os números mostram.
 
 Devolva JSON:
-{{"titulo_pt": "até 90 caracteres, com Ibovespa e dólar", "linha_fina_pt": "1 frase",
-  "corpo_pt": ["2 a 3 parágrafos curtos"], "por_que_importa_pt": "1 frase",
-  "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
+{{"titulo_pt": "até 90 caracteres, com o tom global e o Ibovespa", "linha_fina_pt": "1 frase",
+  "corpo_pt": ["4 a 5 parágrafos curtos"], "por_que_importa_pt": "1 frase", "amanha_pt": ["..."],
+  "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...", "amanha_en": ["..."],
   "fontes_usadas": ["títulos das manchetes usadas"]}}"""
     texto, _ = ai.ask(prompt)
 
     # trava: todo percentual citado no texto precisa existir nos dados
-    validos = {x["pct"].lstrip("+-") for x in tabela} | {x["pct"].lstrip("+-") for x in altas + baixas}
-    corpo = " ".join(texto.get("corpo_pt") or []) + " " + (texto.get("titulo_pt") or "") + " " + (texto.get("linha_fina_pt") or "")
+    validos = {x["pct"].lstrip("+-") for x in tabela if "%" in x["pct"]} | {x["pct"].lstrip("+-") for x in altas + baixas}
+    corpo = " ".join((texto.get("corpo_pt") or []) + (texto.get("amanha_pt") or [])) + " " + \
+        (texto.get("titulo_pt") or "") + " " + (texto.get("linha_fina_pt") or "")
     citados = {c.lstrip("+-−") for c in re.findall(r"[+\-−]?\d+,\d{1,2}%", corpo)}
     estranhos = sorted(citados - validos)
     if estranhos:
         log("fechamento: texto citou números fora dos dados, uso texto padrão", estranhos)
-        ib, dl = por_sim["^BVSP"], por_sim["BRL=X"]
-        sobe = ib["sobe"]
-        pct = ib["pct"].lstrip("+-")
-        texto["titulo_pt"] = f"Ibovespa {'sobe' if sobe else 'cai'} {pct} e dólar fecha a {dl['valor']}"
-        texto["titulo_en"] = f"Ibovespa {'rises' if sobe else 'falls'} {pct}; dollar ends at {dl['valor']}"
-        texto["linha_fina_pt"] = "Veja os números do pregão e as ações que mais subiram e caíram."
-        texto["linha_fina_en"] = "Session figures and the biggest movers."
-        texto["corpo_pt"] = ["Os números do pregão estão na tabela abaixo."]
-        texto["corpo_en"] = ["The session figures are in the table below."]
+        r_ib = tabela[0]
+        sobe = r_ib["sobe"]
+        pct = r_ib["pct"].lstrip("+-")
+        texto["titulo_pt"] = f"Bolsas no fechamento: Ibovespa {'sobe' if sobe else 'cai'} {pct}"
+        texto["titulo_en"] = f"Markets at the close: Ibovespa {'rises' if sobe else 'falls'} {pct}"
+        texto["linha_fina_pt"] = "Veja os números das principais bolsas do mundo e as ações que mais subiram e caíram."
+        texto["linha_fina_en"] = "Figures for the world's main stock markets and the biggest movers."
+        texto["corpo_pt"] = ["Os números do dia estão na tabela abaixo."]
+        texto["corpo_en"] = ["The day's figures are in the table below."]
+        texto["amanha_pt"], texto["amanha_en"] = [], []
+    for lg, rot in (("pt", "No radar para amanhã: "), ("en", "On the radar for tomorrow: ")):
+        am = [x for x in (texto.get("amanha_" + lg) or []) if x]
+        if am:
+            texto["corpo_" + lg] = (texto.get("corpo_" + lg) or []) + [rot + "; ".join(am) + "."]
 
     usados = set(texto.get("fontes_usadas") or [])
     fontes = [{"nome": "Yahoo Finanças (cotações, dados não oficiais)", "titulo": "Cotações de fechamento",
                "url": "https://finance.yahoo.com/quote/%5EBVSP/", "tipo": "checagem"}]
     vistos = set()
-    for n in noticias:
-        if n["titulo"] in usados and n["url"] not in vistos:
+    extras = (dl or {}).get("fontes") or []
+    for n in noticias_br + noticias_us + noticias_eu + noticias_as + noticias_ag + extras:
+        if (n["titulo"] in usados or n in extras) and n["url"] not in vistos:
             vistos.add(n["url"])
-            fontes.append({"nome": n["fonte"], "titulo": n["titulo"], "url": n["url"], "tipo": "noticia"})
+            fontes.append({"nome": n["fonte"], "titulo": n["titulo"], "url": n["url"],
+                           "tipo": "checagem" if n in extras else "noticia"})
     agora = iso(now_utc())
     art = {
         "id": f"fechamento-{hoje}", "slug": f"fechamento-dos-mercados-{hoje}",
@@ -182,10 +423,9 @@ Devolva JSON:
         "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa")},
         "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa")},
         "chapeu": {"pt": "Fechamento", "en": "Market close"},
-        "tags": ["ibovespa", "dolar", "bolsas", "wall-street"], "entidades": ["Ibovespa", "B3"],
+        "tags": ["ibovespa", "dolar", "bolsas", "wall-street", "europa", "asia"], "entidades": ["Ibovespa", "B3"],
         "foto": None, "fontes": fontes, "comentario": None,
-        "mercado": {"tabela": tabela, "altas": altas, "baixas": baixas,
-                    "hora": por_sim["^BVSP"]["hora"], "data": hoje},
+        "mercado": {"tabela": tabela, "altas": altas, "baixas": baixas, "hora": ib["hora"], "data": hoje},
     }
     for a in art["pt"], art["en"]:
         a["o_que_nao_se_confirmou"] = []
