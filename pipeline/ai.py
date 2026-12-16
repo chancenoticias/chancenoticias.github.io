@@ -32,6 +32,9 @@ class Gemini:
         self.uso = uso
         self._ultima = 0.0
         self.groq_key = os.environ.get("GROQ_API_KEY", "")
+        self.cf_token = os.environ.get("CF_AI_TOKEN", "")
+        self.cf_conta = os.environ.get("CF_ACCOUNT_ID", "")
+        self.cf_modelo = os.environ.get("CF_AI_MODEL", "@cf/openai/gpt-oss-120b")
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
 
     def remaining(self) -> int:
@@ -39,17 +42,53 @@ class Gemini:
 
     def ask(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
             temperature: float = 0.2):
+        # fila: Gemini → Cloudflare Workers AI → Groq. Quem cai fica de fora até o fim do ciclo
+        # (não perde minutos de novas tentativas a cada chamada).
         if not getattr(self, "_gemini_fora", False):
             try:
                 return self._ask_gemini(prompt, system, search, want_json, temperature)
             except AIUnavailable as e:
-                if not self.groq_key or search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
+                if search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e) or not (self.cf_token or self.groq_key):
                     raise
-                log("Gemini indisponível, usando Groq no resto do ciclo:", str(e)[:120])
-                self._gemini_fora = True  # não perde ~2 min de novas tentativas a cada chamada
+                log("Gemini indisponível no resto do ciclo:", str(e)[:120])
+                self._gemini_fora = True
         elif search:
             raise AIUnavailable("Gemini fora neste ciclo")
+        if self.cf_token and self.cf_conta and not getattr(self, "_cf_fora", False):
+            try:
+                return self._ask_cf(prompt, system, want_json, temperature), []
+            except AIUnavailable as e:
+                log("Cloudflare indisponível no resto do ciclo:", str(e)[:160])
+                self._cf_fora = True
+        if not self.groq_key:
+            raise AIUnavailable("nenhuma IA disponível")
+        self._compacto = True  # Groq gratuito: ~8 mil tokens por minuto, material precisa ser enxuto
         return self._ask_groq(prompt, system, want_json, temperature), []
+
+    def _ask_cf(self, prompt, system, want_json, temperature):
+        """Cloudflare Workers AI (endpoint compatível com OpenAI). Grátis até 10 mil 'neurons' por dia."""
+        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+        url = f"https://api.cloudflare.com/client/v4/accounts/{self.cf_conta}/ai/v1/chat/completions"
+        body = {"model": self.cf_modelo, "messages": msgs, "temperature": temperature, "max_tokens": 8192}
+        if want_json:
+            body["response_format"] = {"type": "json_object"}
+        for tentativa in range(2):
+            try:
+                r = requests.post(url, json=body, timeout=180, headers={"Authorization": f"Bearer {self.cf_token}"})
+            except requests.exceptions.RequestException as e:
+                raise AIUnavailable(f"Cloudflare sem resposta: {e.__class__.__name__}")
+            if r.status_code == 400 and want_json and "response_format" in body and tentativa == 0:
+                body.pop("response_format")  # alguns modelos não aceitam o modo JSON; o prompt já pede JSON
+                continue
+            break
+        if r.status_code != 200:
+            raise AIUnavailable(f"Cloudflare HTTP {r.status_code}: {r.text[:200]}")
+        self.uso["chamadas"] += 1
+        msg = r.json()["choices"][0]["message"]
+        text = msg.get("content") or ""
+        if not text.strip():
+            raise AIUnavailable("Cloudflare: resposta vazia")
+        return como_objeto(extract_json(text)) if want_json else text
 
     def _groq_disponiveis(self):
         """Modelos de texto que a conta do Groq oferece hoje (a lista muda; nomes fixos ficam velhos)."""

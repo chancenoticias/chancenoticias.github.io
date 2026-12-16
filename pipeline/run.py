@@ -118,7 +118,7 @@ def ciclo():
         teste = tavily.buscar("Banco Central do Brasil Copom", max_resultados=1)
         state["tavily_validado"] = bool(teste)
         log("teste da chave do Tavily:", "OK" if teste else "FALHOU")
-    log('chaves presentes:', {k: bool(os.environ.get(k)) for k in ('GEMINI_API_KEY', 'TAVILY_API_KEY', 'GROQ_API_KEY', 'TELEGRAM_BOT_TOKEN')})
+    log('chaves presentes:', {k: bool(os.environ.get(k)) for k in ('GEMINI_API_KEY', 'TAVILY_API_KEY', 'GROQ_API_KEY', 'TELEGRAM_BOT_TOKEN', 'CF_AI_TOKEN')})
     site_url = os.environ.get("SITE_URL", "")
     ed = state.setdefault("editorial", {})
 
@@ -156,11 +156,11 @@ def ciclo():
         # 3. triagem
         def triar(gs):
             """Com o Gemini fora, o Groq gratuito só aceita ~8 mil tokens por minuto: divide em lotes menores."""
-            if not getattr(ai, "_gemini_fora", False):
+            if not getattr(ai, "_compacto", False):
                 try:
                     return triage(ai, gs, recentes)
                 except AIUnavailable as e:
-                    if not getattr(ai, "_gemini_fora", False):
+                    if not getattr(ai, "_compacto", False):
                         raise
                     log("triagem grande demais para o Groq; dividindo em lotes:", str(e)[:80])
             out = {}

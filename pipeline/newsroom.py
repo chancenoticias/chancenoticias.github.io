@@ -212,11 +212,11 @@ def aprofundar(tavily, cluster, consulta=None, forte=False):
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
-    groq = getattr(ai, "_gemini_fora", False)
+    groq = getattr(ai, "_compacto", False)
     itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300 if groq else 800]}
              for i in cluster["itens"][:5 if groq else 8]]
     if extra:
-        lim = 1800 if getattr(ai, "_gemini_fora", False) else None  # Groq gratuito: ~8 mil tokens por minuto
+        lim = 1800 if getattr(ai, "_compacto", False) else None  # Groq gratuito: ~8 mil tokens por minuto
         itens += [{"fonte": e["fonte"], "titulo": e["titulo"], "texto_completo": e["texto"][:lim] if lim else e["texto"]}
                   for e in (extra[:3] if lim else extra)]
     formato = "padrao"
