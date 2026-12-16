@@ -47416,5 +47416,193 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "ibovespa-o-que-explica-a-queda-de-22-desd-e15d26",
+  "slug": "ibovespa-o-que-explica-a-queda-de-22-desde-o-recorde-de-outubro-e15d26",
+  "publicado_em": "2026-12-16T01:07:16Z",
+  "atualizado_em": "2026-12-16T01:07:16Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 2,
+  "pt": {
+   "titulo": "Ibovespa: o que explica a queda de 22% desde o recorde de outubro",
+   "linha_fina": "Virada na eleição concentrou o tombo; em dezembro, pesaram o ajuste fiscal menor, os juros altos e a saída de estrangeiros.",
+   "corpo": [
+    "Nesta terça (15/12/26), o Ibovespa caiu 0,66%, para 162.466 pontos, o menor fechamento desde janeiro. O índice está 22,3% abaixo do recorde de fechamento, de 209.067 pontos, registrado em 9 de outubro.",
+    "O recorde veio depois do primeiro turno, quando Flávio Bolsonaro terminou à frente e, segundo analistas, investidores passaram a apostar em troca de governo. Em 25 de outubro, Lula foi reeleito. No pregão seguinte, com o mercado posicionado para o resultado contrário, a Bolsa recuou 13,88%. Esse único dia responde por cerca de 60% dos pontos perdidos desde o recorde.",
+    "Em novembro houve recuperação de mais de 6%, mas dezembro já acumula perda de cerca de 9%. Uma das razões apontadas por analistas é a frustração com o ajuste fiscal. A emenda promulgada no dia 11 reduz de 2,5% para 1,8% ao ano o teto de alta real dos gastos quando a dívida pública crescer em relação ao PIB.",
+    "O pacote, porém, encolheu na tramitação. O governo baixou de R$ 78,4 bilhões para R$ 70 bilhões a contenção de despesas prevista; técnicos do Congresso calculam entre R$ 45 bilhões e R$ 50 bilhões em 2027. O corte nas emendas, verbas cujo destino é indicado pelos parlamentares, passou de 30% para 10%: a economia com esse item caiu de R$ 17,2 bilhões para R$ 5,7 bilhões.",
+    "Ao mesmo tempo, o Congresso tem na mesa despesas que vão no sentido oposto. Parlamentares articulam derrubar vetos a reajustes de servidores do Senado, do Judiciário, do Tribunal de Contas da União e do Ministério Público da União. Nos casos do Judiciário e do Ministério Público, seriam 8% em 2027 e 8% em 2028, ou 16,64% acumulados. O governo vetou citando a Lei de Responsabilidade Fiscal.",
+    "As emendas podem somar R$ 57,5 bilhões em 2027, ante R$ 49,7 bilhões previstos para 2026, segundo o relatório preliminar do Orçamento. Com o corte de R$ 5,7 bilhões, ficariam perto de R$ 51,8 bilhões: ainda acima de 2026, mas com alta próxima à da inflação. O presidente da Câmara, Hugo Motta, defende as emendas como instrumento de desenvolvimento dos estados.",
+    "Os juros também pesam. O Banco Central manteve a Selic em 13,75% no dia 9, e o Fed, banco central dos EUA, elevou sua taxa para a faixa de 4% a 4,25%. Juro alto torna a renda fixa mais atraente e encarece o crédito das empresas. Em dezembro, até o dia 11, os estrangeiros retiraram R$ 12,78 bilhões da Bolsa.",
+    "As causas são alvo de disputa. Analistas de mercado destacam a incerteza com as contas públicas. Parlamentares governistas criticam o mercado e o Banco Central e pedem juros menores.",
+    "Para 2027, as projeções dependem do cenário. O JPMorgan trabalha com 200 mil pontos, mas vê 150 mil se houver piora fiscal e inflação persistente, e 220 mil com melhora fiscal, queda dos juros longos e retomada do crescimento. São hipóteses do banco, não garantias."
+   ],
+   "por_que_importa": "Quando cresce a dúvida sobre a dívida pública, investidores cobram juros mais altos para emprestar ao governo. Essa taxa serve de base para o crédito de empresas e famílias, e por isso o efeito vai além da Bolsa.",
+   "o_que_nao_se_confirmou": [
+    "O custo total, em reais, dos reajustes de servidores: as reportagens consultadas não trazem o valor."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Se os vetos aos reajustes entram na votação de quinta: segundo o líder do governo no Congresso, não há acordo sobre os vetos com impacto fiscal."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-17T12:00:00-03:00",
+     "texto": "17/12, 12h (Brasília): sessão do Congresso para votar a LDO e o Orçamento de 2027 e analisar 36 vetos presidenciais."
+    }
+   ],
+   "entenda": [
+    "Por que juro alto derruba ações: o valor de uma empresa depende dos lucros que ela terá no futuro, e quanto maior a taxa de juros, menos esses lucros valem hoje.",
+    "Alta real: aumento acima da inflação."
+   ],
+   "contexto": [
+    "A queda de 26 de outubro foi a maior em um dia desde março de 2020 e acionou o circuit breaker, parada automática das negociações em quedas bruscas."
+   ]
+  },
+  "en": {
+   "titulo": "Ibovespa: what explains the 22% drop since October's record",
+   "linha_fina": "The election upset accounted for most of the slide; in December, a smaller fiscal package, high interest rates and foreign outflows weighed.",
+   "corpo": [
+    "On Tuesday (Dec. 15, 2026), Brazil's Ibovespa fell 0.66% to 162,466 points, its lowest close since January. The index is 22.3% below its record close of 209,067 points, set on October 9.",
+    "The record followed the first round of the presidential election, when Flávio Bolsonaro finished ahead and, according to analysts, investors began betting on a change of government. On October 25, Lula was reelected. In the next session, with the market positioned for the opposite result, stocks dropped 13.88%. That single day accounts for about 60% of the points lost since the record.",
+    "November brought a recovery of more than 6%, but December is already down about 9%. Analysts cite frustration with the fiscal package as one reason. The constitutional amendment enacted on December 11 lowers the cap on real spending growth from 2.5% to 1.8% a year when public debt rises relative to GDP.",
+    "The package shrank along the way, however. The government cut its estimate of spending restraint from R$78.4 billion to R$70 billion; congressional staff put it at R$45 billion to R$50 billion in 2027. The reduction in parliamentary earmarks, funds whose destination is chosen by lawmakers, went from 30% to 10%, and the related savings fell from R$17.2 billion to R$5.7 billion.",
+    "At the same time, Congress is considering spending that points the other way. Lawmakers are working to override vetoes of pay raises for staff of the Senate, the judiciary, the Federal Court of Accounts and the Federal Prosecution Service. For the judiciary and prosecutors' staff, the raises would be 8% in 2027 and 8% in 2028, or 16.64% combined. The government justified the vetoes with the Fiscal Responsibility Law.",
+    "Earmarks could total R$57.5 billion in 2027, up from R$49.7 billion planned for 2026, according to the preliminary budget report. After the R$5.7 billion cut, they would be close to R$51.8 billion: still above 2026, but rising at roughly the pace of inflation. House Speaker Hugo Motta defends earmarks as a tool for developing the states.",
+    "Interest rates also weigh. Brazil's central bank held the Selic rate at 13.75% on December 9, and the US Federal Reserve raised its rate to a range of 4% to 4.25%. High rates make fixed income more attractive and corporate credit more expensive. In December, through the 11th, foreign investors pulled R$12.78 billion out of Brazilian stocks.",
+    "The causes are disputed. Market analysts stress uncertainty over public finances. Pro-government lawmakers criticize the market and the central bank and call for lower rates.",
+    "For 2027, projections depend on the scenario. JPMorgan works with 200,000 points, but sees 150,000 in case of fiscal deterioration and persistent inflation, and 220,000 with fiscal improvement, lower long-term rates and a growth recovery. These are the bank's assumptions, not guarantees."
+   ],
+   "por_que_importa": "When doubts about public debt grow, investors demand higher rates to lend to the government. That rate is the base for credit to companies and households, so the effect goes beyond the stock market.",
+   "o_que_nao_se_confirmou": [
+    "The total cost, in reais, of the pay raises: the reports consulted do not give a figure."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Whether the pay-raise vetoes will be voted on Thursday: according to the government's leader in Congress, there is no agreement on vetoes with fiscal impact."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-17T12:00:00-03:00",
+     "texto": "Dec. 17, 12 p.m. (Brasília): joint session of Congress to vote on the 2027 budget guidelines and budget and review 36 presidential vetoes."
+    }
+   ],
+   "entenda": [
+    "Why high rates push stocks down: a company's value depends on its future profits, and the higher the interest rate, the less those profits are worth today.",
+    "Real growth: an increase above inflation."
+   ],
+   "contexto": [
+    "The October 26 drop was the largest in a single day since March 2020 and triggered the circuit breaker, an automatic trading halt during sharp declines."
+   ]
+  },
+  "chapeu": {
+   "pt": "Entenda a Bolsa",
+   "en": "Markets explained"
+  },
+  "empresa": null,
+  "tags": [
+   "ibovespa",
+   "bolsa",
+   "ajuste-fiscal",
+   "juros",
+   "congresso"
+  ],
+  "entidades": [
+   "Ibovespa",
+   "B3",
+   "Congresso Nacional",
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "TV Sim Brasil",
+    "titulo": "Ibovespa cai pelo 4º dia seguido e fecha no menor nível desde janeiro",
+    "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/15/ibovespa-cai-4-dia-seguido-fecha-menor-nivel-desde-janeiro",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Sou Brasília",
+    "titulo": "Dólar fecha a R$ 4,98 e Ibovespa bate recorde de 209 mil pontos na semana pós-1º turno",
+    "url": "https://soubrasilia.com/dolar-r-4-98-ibovespa-recorde-209-mil-pontos-semana-pos-primeiro-turno/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Genial Investimentos",
+    "titulo": "Maiores quedas diárias do Ibovespa: onde entra 26/10/2026",
+    "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/maiores-quedas-diarias-ibovespa-historia/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Bolsa já cai 21% desde o auge eleitoral; por que os 164 mil pontos preocupam?",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-queda-trade-eleitoral-suporte-164-mil-pontos/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Não agradou? Ibovespa fecha com fortes perdas de 2,08% com fala de Trabuco em foco",
+    "url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O Tempo",
+    "titulo": "Congresso promulga PEC do ajuste fiscal com corte menor nas emendas e economia abaixo do previsto",
+    "url": "https://www.otempo.com.br/politica/congresso/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal-com-corte-menor-nas-emendas-e-economia-abaixo-do-previsto",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Congresso pode restabelecer reajustes a servidores do Judiciário e Legislativo",
+    "url": "https://www.infomoney.com.br/mercados/congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Terra",
+    "titulo": "Emendas parlamentares devem crescer R$ 7,8 bilhões e chegar a R$ 57,5 bilhões em 2027",
+    "url": "https://www.terra.com.br/noticias/brasil/politica/emendas-parlamentares-devem-crescer-r-78-bilhoes-e-chegar-a-r-575-bilhoes-em-2027,ab06a1f32cd46b7744fade62e2873b573s3js9rn.html",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Diário do Grande ABC",
+    "titulo": "Motta diz que tem expectativa de que Congresso melhore o texto sobre o ajuste fiscal",
+    "url": "https://www.dgabc.com.br/Noticia/4373137/motta-diz-que-tem-expectativa-de-que-congresso-melhore-o-texto-sobre-o-ajuste-fiscal",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "A Crítica",
+    "titulo": "Governo lista sete prioridades da última semana, e Congresso vota Orçamento de 2027 na quinta",
+    "url": "https://acritica.net/nacional/governo-sete-prioridades-ultima-semana-congresso-orcamento-2027-quinta-17/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Suno",
+    "titulo": "Copom mantém Selic em 13,75% e encerra 2026",
+    "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "TradeMap",
+    "titulo": "Saída de capital estrangeiro ganha força na B3 em dezembro",
+    "url": "https://trademap.com.br/noticias/news-8716347",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Imprensa Pública",
+    "titulo": "Líderes do governo criticam juros altos e mercado antes do Copom",
+    "url": "https://imprensapublica.com.br/lideres-do-governo-criticam-juros-altos-e-mercado-antes-do-copom/",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
