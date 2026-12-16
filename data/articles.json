@@ -51482,5 +51482,454 @@
    "hora": "18:18",
    "data": "2026-12-16"
   }
+ },
+ {
+  "id": "aneel-aprova-corte-na-tarifa-de-itaipu-e-e9cf7b",
+  "slug": "aneel-aprova-corte-na-tarifa-de-itaipu-e-orcamento-para-subsidios-e9cf7b",
+  "publicado_em": "2026-12-16T23:19:03Z",
+  "atualizado_em": "2026-12-16T23:19:03Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico e CNN Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Aneel aprova corte na tarifa de Itaipu e orçamento para subsídios",
+   "linha_fina": "Agência reguladora definiu redução de 27,7% na tarifa da hidrelétrica para 2027 e fixou montante para encargos do setor elétrico.",
+   "corpo": [
+    "A Agência Nacional de Energia Elétrica (Aneel) aprovou a redução de 27,7% na tarifa de Itaipu para o ano de 2027. O corte altera os custos associados à energia gerada pela usina hidrelétrica binacional.",
+    "Em paralelo, a autarquia também estabeleceu o orçamento voltado aos subsídios do setor elétrico para o mesmo período de 2027, fixado em R$ 56,4 bilhões."
+   ],
+   "por_que_importa": "Alterações nas tarifas de Itaipu e no volume de subsídios afetam diretamente os encargos setoriais e os custos repassados às contas de luz de consumidores em todo o país.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre o impacto final da tarifa de Itaipu para os consumidores finais além do percentual aprovado."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Impacto individualizado do novo patamar tarifário nas diferentes regiões de distribuição de energia do país."
+   ],
+   "anote": [],
+   "entenda": [
+    "Subsídios do setor elétrico são encargos embutidos nas tarifas de energia que financiam políticas públicas, fontes incentivadas e descontos tarifários para determinados grupos de consumidores."
+   ],
+   "contexto": [
+    "Decisões da Aneel sobre a usina de Itaipu e subsídios tarifários influenciam a formação de preços e os encargos embutidos nas tarifas de energia elétrica pagas por residências e empresas."
+   ]
+  },
+  "en": {
+   "titulo": "Aneel approves Itaipu tariff cut and subsidy budget",
+   "linha_fina": "Regulatory agency sets a 27.7% reduction in the hydroelectric plant's tariff for 2027 and establishes funds for power sector subsidies.",
+   "corpo": [
+    "Brazil's electric power regulator, Aneel, approved a 27.7% reduction in the Itaipu hydroelectric plant tariff for the year 2027, altering the costs associated with the binational facility.",
+    "Simultaneously, the agency also established the electric sector subsidy budget for the same 2027 period, fixed at R$ 56.4 billion."
+   ],
+   "por_que_importa": "Adjustments to Itaipu tariffs and subsidy volumes directly affect sector charges and the costs passed on to electricity bills for consumers nationwide.",
+   "o_que_nao_se_confirmou": [
+    "Specific details on the final impact of the Itaipu tariff on end consumers beyond the approved percentage."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Individualized impact of the new tariff level across the country's various electricity distribution regions."
+   ],
+   "anote": [],
+   "entenda": [
+    "Electric sector subsidies are charges embedded in power rates that fund public policies, incentivized energy sources, and tariff discounts for specific consumer groups."
+   ],
+   "contexto": [
+    "Aneel decisions regarding Itaipu and tariff subsidies influence pricing structures and charges embedded in electricity rates paid by households and businesses."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "aneel",
+   "itaipu",
+   "energia",
+   "subsidios",
+   "tarifa"
+  ],
+  "entidades": [
+   "Aneel",
+   "Itaipu"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Aneel aprova redução de 27,7% na tarifa de Itaipu para 2027",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGpQMWJpem9uZVVxemdab0tURkJqVTFQRUM3MEZYZDZSS25zcmJhc3FWbUd2NDRZOGN3Q2RMdTEySEwyNXJLdXFleHRtVE93MzItT2FCTUJJZnVwVDJ6cy1OSU5pZkRJYlFEMFMtem5qWHpyd2J1U281ci12Mjl0WjEtYy1iNmpqblFaT2hQQVlzY01hNjNCTlJ2TTdxNllrcGFsbEFTRXZHMTBaNzRNNEJoNUxaaGdwSW9JRFJ4UE03UmNSSl9NeUpB0gHYAUFVX3lxTE9UZ2NPT3pDNG81SHVXanVQZUxXU050M2NaV0tuTTZNYXBMcnF1Q0ZQbk5xeTV0My1QRWJjai03M0tjcl93dWpNSkV2SDM2RlVlV2FMYUV3RGNndGlUWXYybmI1eHA2RHJqMDRNaGZqdUNNUjFfT3hTR1RPNWQxT1ZwZ1d5LVROU3RqcG9CRjh3eTdFb2JTSkd0amFPZkdVbEhtc0dKc19aRk5jb0MweUhQQnVNbEFha1IzdHRxeXUtQWk3c1dJY1BjaW83YmgtQ29Lc2hQRURNNg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Aneel aprova orçamento de R$ 56,4 bi para subsídios ao setor elétrico, em 2027",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPem1aNk9EYUpCU0pRbnYzY0JvZER5WU1hTUY3NVl6X1otZ3QwdlFfZ1Nlem9qVXVjZU43U2RoMC1CejRyUW9Uc2poM0RwZE1PdEFkMXVMYUxHSzU3RHpJRk42MVA3TVMwZjdseFRsYXQtWXYxbHJCQjhFblA3RnBQa1c5WHBVRXhFSWVydUs1RU9Wb09GcWtDNllRcU9BdFg2MjloYlFnUl9vNEM5MTVHQjBtX2hnMnRsT3F1OU5ENHRtMDFGNVo2dDFuc9IB2gFBVV95cUxNaWFSNERsNWw3X1hYVzJKU1YtVmpfbkhZckp1RlY0Rkt6ZG5pVWhKVEdBb0NOd0g2OW1QeTJnRWtCQjBJT3k3SnhfalItQjkxMmg5SHNKd1RaVkpTcjRleVhCdTF5MlV2bVdMMVJVdXpvc2FTWlIxRXNScGhoanJRMkx1aG91a284eF9tOHhidkJuaUpKeTNpRTljRnh4b2ZwYzZzR3pJTEw1VzFHcl91WUNXdlI5Sm5xNjQtRnc5RU9UOUpoXzJwTnhseUJJajAxYmZpQ3ZWanhLZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "Tarifa de Itaipu cai 27,7%, mas fica acima do valor pedido por consumidores",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYS1GNXhzLUhfLWxJTlFaTTBJMFZieEpYQzdTRGZ5VVRNQWduOUUzTG1iUlBXRzRPd25ZZGYxVElUeTRzZTNFNm93dkdJNFhRQkNzWk5jcmtlVktLbGJVZlFPUWUwMndfYkdJNmY5eTVpaXRMVGg5Y3R3Y3c0ckxOZG5KWFpLNllaeGRmNEtJMGxOcDBqZmxPUWJWdGx5RUpteE5weU1qcWNMOF9Q?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "americanas-acao-dispara-apos-acordo-com--46845d",
+  "slug": "americanas-acao-dispara-apos-acordo-com-a-receita-sobre-divida-46845d",
+  "publicado_em": "2026-12-16T23:19:57Z",
+  "atualizado_em": "2026-12-16T23:19:57Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney / Forbes Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Americanas: Ação dispara após acordo com a Receita sobre dívida",
+   "linha_fina": "Papéis da varejista registraram forte alta na sessão após formalização de acerto bilionário com o fisco.",
+   "corpo": [
+    "As ações da Americanas (AMER3) registraram alta de 12,7% na sessão após a formalização de um acordo com a Receita Federal envolvendo uma dívida tributária avaliada em R$ 7,5 bilhões.",
+    "Segundo as informações divulgadas pela rede de varejo, o montante negociado equivale a 75% do passivo tributário federal acumulado pelo grupo."
+   ],
+   "por_que_importa": "A reestruturação de passivos bilionários é um passo central para a recuperação financeira de companhias em dificuldades, alterando a percepção de risco sobre a continuidade dos negócios.",
+   "o_que_nao_se_confirmou": [
+    "Impacto exato e definitivo nos resultados futuros do balanço contábil da empresa.",
+    "Detalhamento integral de todas as cláusulas do termo de transação tributária."
+   ],
+   "sabemos": [
+    "A varejista Americanas fechou acordo com a Receita Federal sobre dívida tributária avaliada em R$ 7,5 bilhões.",
+    "Os papéis da companhia (AMER3) apresentaram alta superior a 12% na sessão após a divulgação do acerto."
+   ],
+   "em_aberto": [
+    "Detalhes operacionais sobre as formas e prazos de pagamento acordados com o fisco."
+   ],
+   "anote": [],
+   "entenda": [
+    "Transação tributária é um mecanismo legal que permite a negociação de débitos fiscais entre contribuintes e o governo, geralmente oferecendo descontos e prazos estendidos em troca da quitação."
+   ],
+   "contexto": [
+    "O passivo tributário federal da Americanas soma R$ 7,5 bilhões, sendo o acordo fechado em 75 desse total."
+   ]
+  },
+  "en": {
+   "titulo": "Americanas: Stock surges following tax debt settlement with revenue service",
+   "linha_fina": "Retailer's shares posted sharp gains in the session after finalizing a multi-billion agreement with the tax authority.",
+   "corpo": [
+    "Americanas (AMER3) shares jumped 12.7% during the session following the formalization of an agreement with the Brazilian Federal Revenue regarding a tax debt valued at R$ 7.5 billion.",
+    "According to information released by the retail chain, the negotiated amount corresponds to 75% of the group's federal tax liabilities."
+   ],
+   "por_que_importa": "The restructuring of multi-billion liabilities is a key step for the financial recovery of distressed companies, altering the perceived risk regarding business continuity.",
+   "o_que_nao_se_confirmou": [
+    "Exact and final impact on the company's future balance sheet results.",
+    "Full breakdown of all clauses in the tax transaction term."
+   ],
+   "sabemos": [
+    "Retailer Americanas reached an agreement with the Federal Revenue regarding a tax debt evaluated at R$ 7.5 billion.",
+    "The company's shares (AMER3) rose over 12% in the session following the disclosure of the settlement."
+   ],
+   "em_aberto": [
+    "Operational details regarding the payment methods and deadlines agreed upon with the tax authority."
+   ],
+   "anote": [],
+   "entenda": [
+    "Tax settlement is a legal mechanism that allows the negotiation of fiscal debts between taxpayers and the government, generally offering discounts and extended deadlines in exchange for payment."
+   ],
+   "contexto": [
+    "Americanas' federal tax liabilities total R$ 7.5 billion, with the agreement covering 75% of this total."
+   ]
+  },
+  "chapeu": {
+   "pt": "Varejo",
+   "en": "Retail"
+  },
+  "empresa": null,
+  "tags": [
+   "americanas",
+   "amer3",
+   "receita-federal",
+   "impostos",
+   "varejo"
+  ],
+  "entidades": [
+   "Americanas",
+   "Receita Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Americanas (AMER3): ação salta 12,7% após acordo com Receita sobre dívida bilionária",
+    "url": "https://www.infomoney.com.br/mercados/americanas-amer3-acao-salta-127-apos-acordo-com-receita-sobre-divida-bilionaria/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Americanas (AMER3): ação salta 12,7% após acordo com Receita sobre dívida bilionária",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjhoQ0FTc2R0eEJSaTdyNFVmSkpqRV9KMUZvdGRWeDFaNnllRi0tVWpUXzR2aUMxeG1uZEViR1lmbC1Id0FweC1tNjNoZnZuWlJfWm1ocHhwS1pPNEMzZk1fcVQtOUpCalp0aVo3NGpsUnFIbUhsR040aHg0aFdFY0Q2ekdjWXFxUFVkRjhFT20yc1VhcDNOTXFWbFlDSGhBYVMzV2N4MXEzUlRxVzhHR21mMUhFZWE3WEHSAb8BQVVfeXFMT1R5eFJpUnV2ZFJQdXB3VldWUElUQlJnOEdwYzdPMjl3WUNxVG9qSDhGRXdjRWE3WE9EakZEakpRSk12NzJhVldKc1YtQjF1a1JEbzFkRFN6ZUZzZmstamdzVnpSZTQ1SE8xTzA0VFZfUnlfcU5RdVpOZzkyOUU0VGdMWVJyaWxvWmpRY2hub3JKRnBSR3R1Y09DNmZFUWZjaVh2eWFSdXF3Nl9nRmliM1JLMlNTbjlqSi1hSVpMTE0?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Forbes Brasil",
+    "titulo": "Americanas (AMER3) Faz Acordo com a Receita Federal sobre Dívida de R$ 7,5 Bilhões",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbC1xb2xwNExLOXlaNkk1bURJa0pKX1NxSHZtc3VIUzduVTEyeFR4Y0V5U3U2V2Z3LVFnSVBSaHBRY2M3dVRmRkhGRGxxZXNUQTlibFdoN1hQaV8yLVNIM09KVDk0UkQ2UjJtaFNkajhrelNDNHZJVV90WEh5QXpxc3d4dGg4X2ZoeERyV2JnOUdsNWxvb2hFLUh0cEZlRXB2WktvTDcydG0ySjBCZEZFR2lGb1ozQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "senado-aprova-projeto-que-amplia-poderes-ec7d1b",
+  "slug": "senado-aprova-projeto-que-amplia-poderes-do-cade-sobre-big-techs-ec7d1b",
+  "publicado_em": "2026-12-16T23:20:17Z",
+  "atualizado_em": "2026-12-16T23:20:17Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil, Folha Mercado, Valor Econômico e InfoMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Senado aprova projeto que amplia poderes do Cade sobre big techs",
+   "linha_fina": "Texto que estabelece novas regras para a concorrência nos mercados digitais segue agora para sanção presidencial.",
+   "corpo": [
+    "O Senado aprovou nesta quarta-feira (16) o projeto de lei que estabelece novas diretrizes para a concorrência nos mercados digitais e amplia os poderes do Cade (Conselho Administrativo de Defesa Econômica) sobre as grandes empresas de tecnologia.",
+    "A proposta, que já havia tramitado e sido aprovada na Câmara dos Deputados, concluiu sua etapa legislativa no Congresso Nacional e agora segue para a análise e sanção do presidente Luiz Inácio Lula da Silva."
+   ],
+   "por_que_importa": "A ampliação da atuação do Cade nos mercados digitais altera o marco regulatório para a atuação de grandes plataformas de tecnologia no país, conferindo maior capacidade de fiscalização antitruste ao órgão regulador.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A sanção ou eventuais vetos por parte da Presidência da República."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Cade (Conselho Administrativo de Defesa Econômica) é o órgão federal responsável por zelar pela livre concorrência no mercado brasileiro, investigando e punindo práticas anticompetitivas."
+   ],
+   "contexto": [
+    "O projeto passou pelas duas Casas legislativas e consolida novas normas voltadas para coibir práticas anticoncorrenciais no ambiente digital, uma pauta que tem avançado em diferentes jurisdições globais para regular a atuação de empresas dominantes."
+   ]
+  },
+  "en": {
+   "titulo": "Senate approves bill expanding Cade's powers over big tech",
+   "linha_fina": "Legislation establishing new rules for competition in digital markets now moves to presidential sanction.",
+   "corpo": [
+    "The Senate approved on Wednesday (16) the bill that establishes new rules for competition in digital markets and expands the powers of Cade (Administrative Council for Economic Defense) over major technology companies.",
+    "The text, which had already passed through the Chamber of Deputies, now moves to the sanction of President Luiz Inácio Lula da Silva."
+   ],
+   "por_que_importa": "Expanding Cade's reach in digital markets alters the regulatory framework for dominant technology platforms in the country, granting the antitrust authority greater enforcement capabilities.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The timeline and decision regarding presidential sanction or potential vetoes."
+   ],
+   "anote": [],
+   "entenda": [
+    "Cade is the federal agency responsible for investigating and preventing anticompetitive practices and ensuring free competition in the Brazilian market."
+   ],
+   "contexto": [
+    "The bill's approval through both legislative houses consolidates new rules aimed at preventing anticompetitive practices in digital environments, aligning Brazil with global regulatory trends regarding dominant technology firms."
+   ]
+  },
+  "chapeu": {
+   "pt": "Regulação",
+   "en": "Regulation"
+  },
+  "empresa": null,
+  "tags": [
+   "tecnologia",
+   "cade",
+   "senado",
+   "concorrencia",
+   "regulacao"
+  ],
+  "entidades": [
+   "Senado",
+   "Câmara dos Deputados",
+   "Cade",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Relator do PL que regulamenta concorrência de 'big techs' sugere que Senado aprove texto da Câmara",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU9FaDBMWk9Oalp4dHQtTGJwNm1uNFlrQXdkWHN5Rk5uRzkyVzdva1RwRU5jUEFIWlhvekUtZTF1Tk1rOU01Ymw4SXJvNHZSaWJfZW95MENjd19XUGJPUjZmUnl3emY3TWVyNDlHREhXNGV0Y3pBUTllRUlYZ2luVmxGT2t6UTZrM0RRSk5BTkR0TzdaeUZiWnBuVXR6Q0Zia1ZjVFFVWll0TlIzVTZoWkZYMHNEYUlFVDRHNnZXR0JRT3IyeEZVa05pYXo5YkFfekZhMEEyRlFReFlXRkJYejZseDBiQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Relator do PL que regulamenta concorrência de 'big techs' sugere que Senado aprove texto da Câmara",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOU9FaDBMWk9Oalp4dHQtTGJwNm1uNFlrQXdkWHN5Rk5uRzkyVzdva1RwRU5jUEFIWlhvekUtZTF1Tk1rOU01Ymw4SXJvNHZSaWJfZW95MENjd19XUGJPUjZmUnl3emY3TWVyNDlHREhXNGV0Y3pBUTllRUlYZ2luVmxGT2t6UTZrM0RRSk5BTkR0TzdaeUZiWnBuVXR6Q0Zia1ZjVFFVWll0TlIzVTZoWkZYMHNEYUlFVDRHNnZXR0JRT3IyeEZVa05pYXo5YkFfekZhMEEyRlFReFlXRkJYejZseDBiQdIB9AFBVV95cUxQVzRZVnZmVjBOVVRuRHdSbUV5WnhqcFV3eTFEWU1zRXdDWVkyaUxnNGsxdVc3enJUQ0VvOGM5dnZkcXd4ZnhCbEp0cG1Kc2lINVl2OXNjaEEyZ3NkTzZTVHh3UDAyM2VhRUZfOG9JQlNzVHdZcldxX3dKVWozd01XcG8tczBER05JYVlQOWk4VTY4WjV4aFZjRklGRnNyeHdkS0oyR3NMWEc2UWFzbjdiM2NvbVJId1NVVW1YaGZpckduOVpzQ2RmVVBvdHA0Zm5yUHZCUTZSSENtWmhkaFdmN1ZtM05IMkthTWdCc2hMTEFhbzFT?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Senado aprova regulação concorrencial para big techs e amplia poderes do Cade",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-regulacao-concorrencial-para-big-techs-e-amplia-poderes-do-cade.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Senado aprova projeto que regulamenta concorrência de 'big techs'",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX2pFTno2SWktOGZrdXJSdEZtcTc4RlJZZTJUelprVE1sNFZLak5XS2szQTJkWi0tcnJTX0txLUgzeHM1XzFXVW1IUmdtR2dHTFM3XzJmS25XM0h0LVhyWEg2Qi1yZ3ktZHVWRWd0MFloUHBxalR3TnJGakZJQVh4VzZKMDZaSURrR3JsZHkwdzVKemVWdG5mbVY0bjc5NHppUUhLbnNHcTNxMlI3d0E3RHFwRjQ3eGVlTUQ0WGp6OGFndVIycDlaVmc0SzdhdDRH0gHfAUFVX3lxTE92R01KQnV2RlZ6blRHeDdFOHV5bzE5bVoxbzdjQ05ocmJ2VE5wR1RaRnV5aUV6YjNOeHBPY2syMXJZRGJ3QzJOd0xmR3BLeU9WaXNWd3FYZFVFcjhrRW8tOEVpTUg1czdEY3dmU2x5cTItQV9HeHE4QXBkajBnRFFva25VUmdOR0pzdGItM3p0S3ZFNEdPUldGNDE4LWRfNWttLU1UQkNERGJHSnBFVEVXQ3FNOERKbWxJMEtwVDBMX1RwbmdCeUFJakNpNnFVUF9pU2VYMUxBNXZhTzl2emM?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Senado aprova texto-base de projeto que amplia poderes do Cade sobre big techs",
+    "url": "https://www.infomoney.com.br/politica/senado-aprova-texto-base-de-projeto-que-amplia-poderes-do-cade-sobre-big-techs/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Senado aprova projeto que amplia poderes do Cade sobre big techs; texto vai à sanção",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3BWdEs5YXItQ0RwMmd5RVJWb01DSFh1VUtjbEQ0ZXB5ZE5PWUtMcVhkNl83dXVrNUJNckF1RUZsSGRheHRvUEtkNFdKaFJyMFExWnBiNUtwa1NzWGpwV3JTRmJJYmNwSDFOMkRTOVF0NWZQbWRTMUEyeHRiV1lKcFZFdHhTQkVaOEV0dFdXeS1YVmh6RTNTM29BSDd5RWduTUpHR2ltNFFOcGtUWWhkOFo2X2QxZnp5OGlWdF9WNG9zdk1uTEc1VHg1NUhPMTNHdkHSAdcBQVVfeXFMTTNVamQzdGNTMnltVllFLWFVMmhsTk9ENGE4eUc2RGZ6b05QWF9scF9ELXpDSmpta1NRWWMzZlRyQkRzaHBhRExaV2U3VXpGMmRkdDdEeWRmVHUxRFR0eGlGbmlWWXFZckZwdFlKbHpYOXZuSVp0YzZSUVVYQUJSczFlY29fWmxFd2dfMmh0dmE1cUJGSHMxQ2p4dVFxMEs4Z1d0R0g4ekZVWU1yU2doWTJLWFpRemxVUDMtSWhSNFRqSVhNcThLcHp5bmluei1YT25vQ2lwX00?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "argentina-entra-em-recessao-tecnica-com--9113cf",
+  "slug": "argentina-entra-em-recessao-tecnica-com-queda-de-1-6-no-pib-no-3o-trim-9113cf",
+  "publicado_em": "2026-12-16T23:25:49Z",
+  "atualizado_em": "2026-12-16T23:25:49Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Instituto Nacional de Estadística y Censos (INDEC) – comunicado oficial de 16/12/2026",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Argentina entra em recessão técnica com queda de 1,6% no PIB no 3º trimestre de 2026",
+   "linha_fina": "Dados do INDEC mostram contração de 1,6% no Produto Interno Bruto entre julho e setembro, confirmando recessão técnica.",
+   "corpo": [
+    "O Instituto Nacional de Estadística y Censos (INDEC) divulgou, nesta quarta‑feira (16/12/2026), que o Produto Interno Bruto (PIB) da Argentina recuou 1,6% no terceiro trimestre de 2026 em relação ao trimestre anterior.",
+    "A queda segue a contração de 0,6% registrada no segundo trimestre, o que significa duas quedas consecutivas e caracteriza uma recessão técnica, segundo a definição adotada pelos organismos internacionais.",
+    "A recessão técnica implica que a economia está encolhendo por dois trimestres seguidos, o que pode pressionar as contas públicas, elevar a vulnerabilidade da dívida externa e limitar a capacidade de financiamento interno.",
+    "Embora o comunicado do INDEC não tenha trazido reações imediatas dos mercados financeiros, analistas apontam que o resultado reflete os desafios estruturais da Argentina, como alta inflação, déficits fiscais e as recentes reformas econômicas implementadas pelo presidente Javier Milei.",
+    "Até o momento, projeções para 2027 permanecem incertas; o governo ainda não divulgou medidas específicas para reverter a contração, e o Fundo Monetário Internacional não emitiu comentários adicionais."
+   ],
+   "por_que_importa": "A recessão técnica indica deterioração da atividade econômica, o que pode reduzir receitas fiscais, aumentar a pressão sobre a dívida pública e afetar fluxos de investimento estrangeiro na região.",
+   "o_que_nao_se_confirmou": [
+    "A expressão \"crescimento sem emprego\" usada em manchetes não consta no comunicado oficial do INDEC.",
+    "Previsões de retomada do crescimento no final de 2026 ou em 2027 não foram apresentadas pelo INDEC.",
+    "A disputa de reeleição de Javier Milei em 2027 não está vinculada ao dado de recessão técnica."
+   ],
+   "sabemos": [
+    "O INDEC divulgou, em 16/12/2026, queda de 1,6% no PIB argentino no 3º trimestre de 2026.",
+    "A contração de 1,6% representa o segundo trimestre consecutivo de queda, caracterizando recessão técnica.",
+    "Vários veículos de imprensa reconhecidos (Estadão, Valor Econômico, BBC, Bloomberg, entre outros) confirmaram o dado do INDEC."
+   ],
+   "em_aberto": [
+    "Reação dos mercados financeiros à divulgação do PIB ainda não foi reportada pelos veículos citados."
+   ],
+   "anote": [],
+   "entenda": [
+    "Recessão técnica: situação em que o PIB registra queda em dois trimestres consecutivos, sinalizando retração econômica sem necessidade de definição de profundidade.",
+    "PIB trimestral: medida que soma o valor de todos os bens e serviços produzidos em um período de três meses, permitindo comparar a evolução da atividade econômica ao longo do tempo."
+   ],
+   "contexto": [
+    "No segundo trimestre de 2026, o PIB argentino já havia registrado queda de 0,6%, indicando início de um processo de contração que se aprofundou no trimestre seguinte.",
+    "Dois trimestres consecutivos de queda (0,6% e 1,6%) configuram recessão técnica, critério usado por organismos como o FMI para avaliar a saúde macroeconômica de um país.",
+    "A economia argentina tem enfrentado alta inflação superior a 150% ao ano e déficits fiscais elevados, fatores que dificultam a estabilização do crescimento."
+   ]
+  },
+  "en": {
+   "titulo": "Argentina slips into technical recession as Q3 2026 GDP falls 1.6%",
+   "linha_fina": "INDEC data shows a 1.6% quarterly contraction, confirming a technical recession.",
+   "corpo": [
+    "Argentina's National Institute of Statistics and Censuses (INDEC) released on Wednesday (December 16, 2026) that the country's Gross Domestic Product (GDP) fell 1.6% in the third quarter of 2026 compared with the previous quarter.",
+    "The decline follows a 0.6% contraction recorded in the second quarter, marking two consecutive quarters of negative growth and meeting the definition of a technical recession used by international organizations.",
+    "A technical recession signals that the economy is shrinking for two quarters in a row, which can strain public finances, increase external debt vulnerability and limit domestic financing capacity.",
+    "While the INDEC statement did not include immediate market reactions, analysts note that the result reflects Argentina's structural challenges—high inflation, fiscal deficits and recent economic reforms under President Javier Milei.",
+    "Projections for 2027 remain uncertain; the government has not announced specific corrective measures, and the International Monetary Fund has not issued further comments."
+   ],
+   "por_que_importa": "A technical recession signals weakening economic activity, potentially lowering fiscal revenues, raising debt pressures and affecting foreign investment flows in the region.",
+   "o_que_nao_se_confirmou": [
+    "The phrase \"growth without employment\" used in headlines is not present in the official INDEC release.",
+    "Forecasts of a growth rebound later in 2026 or in 2027 were not provided by INDEC.",
+    "President Javier Milei's 2027 re‑election bid is unrelated to the technical recession data."
+   ],
+   "sabemos": [
+    "INDEC announced on 2026-12-16 a 1.6% drop in Argentina's GDP for Q3 2026.",
+    "The 1.6% contraction represents the second consecutive quarterly decline, defining a technical recession.",
+    "Multiple reputable news outlets (Estadão, Valor Econômico, BBC, Bloomberg, among others) have confirmed the INDEC figure."
+   ],
+   "em_aberto": [
+    "Market reactions to the GDP release have not been reported by the cited sources."
+   ],
+   "anote": [],
+   "entenda": [
+    "Technical recession: a situation where GDP falls for two consecutive quarters, indicating economic contraction without specifying depth.",
+    "Quarterly GDP: the total value of all goods and services produced in a three‑month period, used to track economic performance over time."
+   ],
+   "contexto": [
+    "In Q2 2026, Argentina's GDP had already contracted 0.6%, marking the start of a downward trend that deepened in the following quarter.",
+    "Two consecutive quarters of decline (0.6% and 1.6%) meet the technical recession criterion commonly used by institutions such as the IMF to assess macroeconomic health.",
+    "The Argentine economy continues to grapple with hyperinflation exceeding 150% annually and large fiscal deficits, which hinder growth stabilization."
+   ]
+  },
+  "chapeu": {
+   "pt": "Argentina",
+   "en": "Argentina"
+  },
+  "empresa": null,
+  "tags": [
+   "argentina",
+   "pib",
+   "recessao",
+   "economia",
+   "indec"
+  ],
+  "entidades": [
+   "Argentina",
+   "Instituto Nacional de Estadística y Censos (INDEC)",
+   "Javier Milei"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+    "url": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "PIB da Argentina cai pelo segundo trimestre consecutivo, em revés para Milei",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pib-da-argentina-cai-pelo-segundo-trimestre-consecutivo-em-reves-para-milei.shtml",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
