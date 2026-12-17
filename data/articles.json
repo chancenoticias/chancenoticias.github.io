@@ -54450,6 +54450,12 @@
     "titulo": "Taxas dos DIs caem em meio a mudanças nas projeções do BC e comentários de Galípolo",
     "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-caem-em-meio-a-mudancas-nas-projecoes-do-bc-e-comentarios-de-galipolo/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Juros futuros caem com dólar mais fraco e melhora do apetite por risco",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb0JIWFZFdFNFNTVNR2dOOV9haEwwWkdXNDZLVXY3Q0ZfWUdfczIwUkIyN1dpcktGOG8tUnEyeGJ5N0tjcUpTdjJlR3A2eWVaNGtmOVN5RFZRTjAwZDl0STRxTzByNzNMcjVzbFBhdGpCWXZITnQyU204WmF2Yk96eHNLZGFaMGc5T1ZFcmNFTW41eFBkX1RxOExMODgwYUxtYUpjOXdYUXk4c2MzT0xB?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -54800,7 +54806,7 @@
   "id": "fazenda-anuncia-plano-para-brb-segregaca-e7259d",
   "slug": "fazenda-anuncia-plano-para-brb-segregacao-de-r-24-bi-de-divida-ao-df-e7259d",
   "publicado_em": "2026-12-17T17:56:59Z",
-  "atualizado_em": "2026-12-17T22:15:54Z",
+  "atualizado_em": "2026-12-17T22:19:36Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -54812,33 +54818,29 @@
   "origem": "Agência Brasil",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "BRB seguirá sob controle público após acordo de reestruturação, diz Celina Leão",
-   "linha_fina": "Governadora do Distrito Federal afirma que o banco não será privatizado e que o entendimento construído com a Fazenda será submetido ao STF.",
+   "titulo": "BRB continuará público após acordo com Fazenda, diz Celina Leão",
+   "linha_fina": "Governadora do Distrito Federal afirma que instituição manterá controle público e que proposta de reorganização será enviada ao STF.",
    "corpo": [
-    "Na sexta‑feira, 17 de dezembro de 2026, o ministro da Fazenda, Dario Durigan, apresentou a solução para a crise do Banco de Brasília (BRB). O plano prevê a segregação de aproximadamente R$ 24 bilhões em obrigações vinculadas a depósitos judiciais e à exposição do banco ao Banco Master.",
-    "Esses passivos serão retirados do balanço do BRB e transferidos para uma estrutura independente, que ficará sob a responsabilidade do Governo do Distrito Federal (GDF). O objetivo é isolar os ativos de risco e proteger as operações centrais da instituição.",
-    "A governadora do Distrito Federal, Celina Leão, afirmou que o BRB continuará sob controle público e não será privatizado. Segundo ela, o acordo construído com o governo federal será submetido à análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF).",
-    "Ao remover a dívida, a adequação de capital do BRB deve melhorar, facilitando futuras operações de crédito e reduzindo a necessidade de apoio estatal. O GDF passará a assumir a obrigação, incorporando o valor ao seu orçamento.",
-    "Durigan afirmou que a solução definitiva seria detalhada nos próximos dias, aguardando a aprovação formal pelos órgãos de controle competentes e pelo STF."
+    "Na quinta-feira, 17 de dezembro de 2026, a governadora do Distrito Federal, Celina Leão, declarou que o Banco de Brasília (BRB) continuará sob controle público e não será privatizado.",
+    "A declaração ocorreu após negociações com o governo federal para estruturar uma solução para a crise financeira do banco, agravada por operações envolvendo o Banco Master e obrigações vinculadas a depósitos judiciais.",
+    "O plano envolve a separação de ativos e passivos, com a transferência de cerca de R$ 24 bilhões em obrigações para uma estrutura sob a responsabilidade do Governo do Distrito Federal (GDF), com o objetivo de isolar riscos e proteger as operações centrais.",
+    "Celina Leão afirmou que o entendimento alcançado será submetido à análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF), além de depender da aprovação formal de órgãos de controle competentes."
    ],
-   "por_que_importa": "A garantia de manutenção do controle público e a transferência de passivos do BRB buscam estabilizar a instituição financeira, enquanto o Distrito Federal assume obrigações que impactarão seu orçamento.",
+   "por_que_importa": "A manutenção do controle público e a transferência de passivos para o governo regional buscam estabilizar a instituição financeira e preservar o orçamento do Distrito Federal.",
    "o_que_nao_se_confirmou": [
     "Formalização e aprovação final da medida pelos órgãos de controle",
     "Detalhes operacionais e cronograma exato do repasse da dívida ao Distrito Federal"
    ],
    "sabemos": [],
    "em_aberto": [
-    "Aprovação formal da medida pelos órgãos de controle e pelo STF",
+    "Aprovação formal da medida pelos órgãos de controle",
+    "Análise da proposta pelo ministro Luiz Fux no STF",
     "Cronograma detalhado da transferência da dívida"
    ],
    "anote": [
     {
-     "quando": "2026-12-17T14:54:00-03:00",
-     "texto": "Anúncio da proposta de solução para o BRB por Dario Durigan (ministro da Fazenda) em coletiva de imprensa."
-    },
-    {
-     "quando": "2026-12-17T16:00:00-03:00",
-     "texto": "Declaração da governadora Celina Leão sobre a manutenção do controle público do BRB e o envio do acordo ao STF."
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "Celina Leão afirma que o BRB continuará público e que o acordo será submetido ao STF."
     }
    ],
    "entenda": [
@@ -54846,47 +54848,43 @@
     "Passivo: obrigação financeira que a instituição deve pagar, como dívidas ou depósitos judiciais."
    ],
    "contexto": [
-    "O BRB enfrentava uma crise de liquidez devido a passivos judiciais e à exposição ao Banco Master, o que motivou a busca por uma solução que isolasse esses riscos.",
-    "A segregação de R$ 24 bilhões representa cerca de 30% do total de ativos do banco, valor que, se mantido no balanço, poderia comprometer sua capacidade de concessão de crédito."
+    "O BRB enfrentava uma crise de liquidez devido a passivos judiciais e à exposição ao Banco Master, o que motivou negociações com o governo federal para isolar esses riscos.",
+    "A segregação de R$ 24 bilhões representa cerca de 30% do total de ativos do banco, valor que poderia comprometer sua capacidade de concessão de crédito se mantido no balanço."
    ]
   },
   "en": {
-   "titulo": "BRB will remain under public control following restructuring agreement, says DF governor",
-   "linha_fina": "District Federal Governor Celina Leão states the bank will not be privatized and that the agreement reached with the Treasury will be submitted to the Supreme Court.",
+   "titulo": "BRB will remain public after agreement with Finance Ministry, says DF governor",
+   "linha_fina": "District Federal governor states that the institution will maintain public control and that the reorganization proposal will be submitted to the Supreme Court.",
    "corpo": [
-    "On Friday, December 17, 2026, Treasury Secretary Dario Durigan presented a solution for the crisis at the Bank of Brasília (BRB). The plan involves segregating approximately R$ 24 billion in liabilities linked to judicial deposits and the bank's exposure to Banco Master.",
-    "These liabilities will be removed from BRB's balance sheet and transferred to an independent structure managed by the Government of the Federal District (GDF), aiming to isolate risk assets and protect core operations.",
-    "District Federal Governor Celina Leão stated that BRB will remain under public control and will not be privatized. According to her, the agreement reached with the federal government will be submitted for review by Supreme Court Justice Luiz Fux.",
-    "By removing the debt, BRB's capital adequacy is expected to improve, facilitating future credit operations and reducing the need for state support. The GDF will assume the obligation, incorporating the amount into its budget.",
-    "Durigan stated that the final solution would be detailed in the coming days, pending formal approval from regulatory authorities and the Supreme Court."
+    "On Thursday, December 17, 2026, District Federal Governor Celina Leão stated that the Bank of Brasília (BRB) will remain under public control and will not be privatized.",
+    "The statement followed negotiations with the federal government to structure a solution for the bank's financial crisis, which was aggravated by operations involving Banco Master and obligations linked to judicial deposits.",
+    "The plan involves separating assets and liabilities, transferring approximately R$ 24 billion in obligations to a structure under the responsibility of the District Federal Government (GDF), aiming to isolate risks and protect core operations.",
+    "Celina Leão stated that the reached understanding will be submitted for analysis to Supreme Federal Court (STF) Justice Luiz Fux, in addition to depending on formal approval from competent control bodies."
    ],
-   "por_que_importa": "The assurance of public control and the transfer of BRB's liabilities aim to stabilize the financial institution, while the Federal District assumes obligations that will impact its public budget.",
+   "por_que_importa": "Maintaining public control and transferring liabilities to the regional government seek to stabilize the financial institution and preserve the District Federal budget.",
    "o_que_nao_se_confirmou": [
     "Formal approval of the measure by oversight bodies",
     "Operational details and exact timeline for the debt transfer to the Federal District"
    ],
    "sabemos": [],
    "em_aberto": [
-    "Formal approval of the measure by regulatory bodies and the Supreme Court",
-    "Detailed timeline for the debt transfer"
+    "Formal approval of the measure by control bodies",
+    "Analysis of the proposal by STF Justice Luiz Fux",
+    "Detailed schedule for the debt transfer"
    ],
    "anote": [
     {
-     "quando": "2026-12-17T14:54:00-03:00",
-     "texto": "Treasury Secretary Dario Durigan announces the proposed BRB solution during a press conference."
-    },
-    {
-     "quando": "2026-12-17T16:00:00-03:00",
-     "texto": "Governor Celina Leão declares that BRB will remain publicly controlled and that the agreement will be submitted to the STF."
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "Celina Leão states that BRB will remain public and that the agreement will be submitted to the STF."
     }
    ],
    "entenda": [
-    "Patrimonial segregation: an operation that transfers assets or liabilities from a company to a separate entity, isolating risks.",
-    "Liability: a financial obligation that an institution must pay, such as debts or judicial deposits."
+    "Patrimonial segregation: operation that transfers assets or liabilities from a company to a separate entity, isolating risks.",
+    "Liability: financial obligation that the institution must pay, such as debts or judicial deposits."
    ],
    "contexto": [
-    "BRB faced liquidity pressure due to judicial liabilities and exposure to Banco Master, prompting efforts to isolate these risks.",
-    "The R$ 24 billion segregation represents roughly 30% of the bank's total assets, an amount that could otherwise compromise its lending capacity."
+    "BRB faced a liquidity crisis due to judicial liabilities and exposure to Banco Master, prompting negotiations with the federal government to isolate these risks.",
+    "The segregation of R$ 24 billion represents about 30% of the bank's total assets, an amount that could compromise its credit-granting capacity if kept on the balance sheet."
    ]
   },
   "chapeu": {
@@ -56363,103 +56361,222 @@
   "comentario": null
  },
  {
-  "id": "stf-gilmar-mendes-propoe-proibir-liminar-d875c1",
-  "slug": "stf-gilmar-mendes-propoe-proibir-liminares-cruzadas-entre-ministros-d875c1",
-  "publicado_em": "2026-12-17T22:16:18Z",
-  "atualizado_em": "2026-12-17T22:16:18Z",
-  "tema": "politica",
+  "id": "juros-futuros-e-dolar-caem-apos-revisoes-23a148",
+  "slug": "juros-futuros-e-dolar-caem-apos-revisoes-do-banco-central-e-declaracoe-23a148",
+  "publicado_em": "2026-12-17T22:20:00Z",
+  "atualizado_em": "2026-12-17T22:20:00Z",
+  "tema": "mercados",
   "regiao": "brasil",
-  "relevancia": 8,
-  "canal_impacto": "institucional",
+  "relevancia": 9,
+  "canal_impacto": "juros",
   "tipo": "fato_simples",
   "formato": "padrao",
   "veredito": "confirmado",
   "origem_unica": false,
-  "origem": "Valor Econômico / CartaCapital",
+  "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "STF: Gilmar Mendes propõe proibir liminares cruzadas entre ministros",
-   "linha_fina": "Medida surge após decisões conflitantes no tribunal e busca estabelecer novas regras de conduta interna.",
+   "titulo": "Juros futuros e dólar caem após revisões do Banco Central e declarações de Galípolo",
+   "linha_fina": "Taxas dos DIs recuaram e a moeda americana fechou cotada a R$ 5,6770 na venda, influenciadas por projeções econômicas e falas oficiais.",
    "corpo": [
-    "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes apresentou uma proposta para proibir que magistrados da corte derrubem liminares concedidas por seus colegas de tribunal. A iniciativa ocorre na esteira de episódios recentes de entendimentos divergentes e decisões individuais conflitantes dentro do próprio colegiado, contexto que ganhou repercussão após desdobramentos jurídicos envolvendo o ex-deputado Deltan Dallagnol.",
-    "Além da proposta de vedação a esses atos singulares, a discussão sobre o tema foi encaminhada para apreciação em uma sessão extraordinária convocada no tribunal. A intenção é debater o alcance das decisões monocráticas e buscar maior uniformidade e segurança jurídica nos procedimentos internos da mais alta corte do país."
+    "As taxas dos DIs e os juros futuros registraram queda nas negociações recentes, acompanhados por um movimento de baixa expressiva no mercado de câmbio. O dólar à vista encerrou a sessão com desvalorização de 1,74%, cotado a R$ 5,6770 na venda.",
+    "O recuo nos rendimentos futuros e na moeda norte-americana ocorreu em meio a revisões nas projeções de crescimento da economia divulgadas pelo Banco Central. A autoridade monetária reduziu suas estimativas para a atividade econômica, o que repercutiu diretamente nas expectativas de mercado sobre a trajetória dos juros.",
+    "Além das mudanças nas projeções oficiais, o noticiário econômico foi movimentado por comentários de Gabriel Galípolo. As declarações e a reavaliação do cenário macroeconômico integraram o conjunto de fatores que direcionaram o comportamento dos ativos financeiros ao longo do dia."
    ],
-   "por_que_importa": "Mudanças nos procedimentos internos do Supremo afetam a previsibilidade de decisões de grande impacto político e econômico, influenciando a segurança jurídica para investidores e agentes de mercado.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
+   "por_que_importa": "A queda nas taxas de juros futuros e no câmbio reflete ajustes nas expectativas sobre a atividade econômica e a condução da política monetária, o que altera o custo de captação de recursos e a precificação de ativos financeiros no país.",
+   "o_que_nao_se_confirmou": [
+    "O peso exato de cada fator (mudanças nas projeções do BC versus falas de Galípolo) na oscilação dos ativos."
+   ],
+   "sabemos": [
+    "As taxas dos DIs e os juros futuros apresentaram queda.",
+    "O Banco Central reduziu projeções de crescimento da economia.",
+    "O dólar fechou em queda, cotado a R$ 5,6770 na venda segundo dados de mercado.",
+    "Declarações de Gabriel Galípolo integraram o noticiário econômico do dia."
+   ],
    "em_aberto": [
-    "A efetiva aprovação e os termos finais do novo regimento ou entendimento interno que será debatido pelos ministros."
+    "A intensidade e a duração do impacto das novas projeções do Banco Central sobre a curva de juros nos próximos pregões."
    ],
    "anote": [],
    "entenda": [
-    "Liminar: Decisão provisória concedida por um juiz para suspender os efeitos de um ato até que o mérito seja julgado definitivamente.",
-    "Decisão monocrática: Aquela tomada por um único ministro, sem passar pelo plenário ou turma da corte."
+    "Taxas dos DIs (Depósitos Interfinanceiros): Indicadores que refletem as expectativas do mercado financeiro para os juros futuros no Brasil.",
+    "Câmbio à vista: Mercado em que a moeda estrangeira é negociada para liquidação imediata."
    ],
    "contexto": [
-    "Decisões individuais monocráticas no STF frequentemente geram debates sobre a concentração de poder e a celeridade em relação ao plenário, impactando temas sensíveis da agenda institucional."
+    "Revisões para baixo nas projeções de crescimento costumam aliviar pressões sobre as taxas de juros de longo prazo, reduzindo o prêmio de risco embutido nos contratos futuros."
    ]
   },
   "en": {
-   "titulo": "STF: Gilmar Mendes proposes ban on cross-injunctions among justices",
-   "linha_fina": "Proposal follows conflicting decisions within the court and aims to establish new internal conduct rules.",
+   "titulo": "DI futures rates and dollar fall following central bank projections and Galípolo's remarks",
+   "linha_fina": "DI rates retreated and the US currency closed at R$ 5.6770 on the ask side, influenced by economic projections and official statements.",
    "corpo": [
-    "Supreme Federal Court (STF) Justice Gilmar Mendes introduced a proposal to bar justices from overturning injunctions issued by their peers. The initiative follows recent episodes of divergent interpretations and conflicting single-judge rulings within the court, a dynamic that gained traction after legal developments involving former congressman Deltan Dallagnol.",
-    "In addition to proposing a ban on these individual rulings, the discussion was forwarded to a newly convened extraordinary session at the court. The goal is to debate the scope of single-judge decisions and seek greater consistency and legal certainty in the court's internal procedures."
+    "DI rates and future interest rates registered declines in recent trading sessions, accompanied by a significant downward movement in the foreign exchange market. The spot dollar ended the session with a 1.74% depreciation, quoted at R$ 5.6770 on the ask side.",
+    "The retreat in future yields and the US currency occurred amid revisions to the economic growth projections released by the Central Bank. The monetary authority lowered its estimates for economic activity, which directly impacted market expectations regarding the trajectory of interest rates.",
+    "In addition to the changes in official projections, the economic news was shaped by comments from Gabriel Galípolo. The statements and the reassessment of the macroeconomic scenario were part of the set of factors that guided the behavior of financial assets throughout the day."
    ],
-   "por_que_importa": "Changes to internal Supreme Court procedures affect the predictability of rulings with major political and economic impact, influencing legal certainty for investors and market participants.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
+   "por_que_importa": "The decline in future interest rates and foreign exchange reflects adjustments in expectations regarding economic activity and the conduct of monetary policy, altering the cost of raising funds and the pricing of financial assets in the country.",
+   "o_que_nao_se_confirmou": [
+    "The exact weight of each factor (changes in BC projections versus Galípolo's remarks) in the fluctuation of assets."
+   ],
+   "sabemos": [
+    "DI rates and future interest rates decreased.",
+    "The Central Bank reduced its economic growth projections.",
+    "The spot dollar closed down at R$ 5.6770 on the ask side according to market data.",
+    "Statements by Gabriel Galípolo were part of the day's economic news."
+   ],
    "em_aberto": [
-    "The actual approval and final terms of the new internal rules or understanding to be debated by the justices."
+    "The intensity and duration of the impact of the Central Bank's new projections on the yield curve in upcoming trading sessions."
    ],
    "anote": [],
    "entenda": [
-    "Injunction: A provisional decision granted by a judge to suspend the effects of an act until the merits are definitively judged.",
-    "Single-judge ruling: A decision made by a single justice without going through the full bench or chamber of the court."
+    "DI rates (Interbank Deposits): Indicators that reflect the financial market's expectations for future interest rates in Brazil.",
+    "Spot exchange: Market where foreign currency is traded for immediate settlement."
    ],
    "contexto": [
-    "Single-judge decisions in the STF frequently spark debates regarding the concentration of power and speed compared to the full bench, impacting sensitive topics on the institutional agenda."
+    "Downward revisions to growth projections typically ease pressures on long-term interest rates, reducing the risk premium embedded in future contracts."
    ]
   },
   "chapeu": {
-   "pt": "STF",
-   "en": "STF"
+   "pt": "Mercados",
+   "en": "Markets"
   },
   "empresa": null,
   "tags": [
-   "stf",
-   "gilmar-mendes",
-   "justica",
-   "brasil",
-   "politica"
+   "juros",
+   "dolar",
+   "banco-central",
+   "galipolo",
+   "economia"
   ],
   "entidades": [
-   "Gilmar Mendes",
-   "Deltan Dallagnol",
-   "Supremo Tribunal Federal"
+   "Banco Central",
+   "Gabriel Galípolo"
   ],
   "foto": null,
   "fontes": [
    {
-    "nome": "Valor Econômico",
-    "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTmt4ZnQyTWJYa0tIcjVVb1Rvdld2ekxEM1dmZWdfRURMdE5qc253UkRtZi01MjVxZFZ6VUswMzR1R1F2Qnk2NkNFZko2ZmZ1LUVNRkZDNnhqNTVfellIdEdRZkFvRzIzWFhFb1N0dUJTcTh2bFhGbTY5Ri1tM1hnY3ktbDF4SS1iVHpuemhpVjlQaElBRkIxa3Iwb0pCWm1HMURDaDA5Y053Z2VLV1hwQV91eFRyRWNRcTk2Y0FOakowRGRzRWpHbXR1MnNpNUt0X0N2eEd2aDQ2TmpXSmY1Zi13N3p4ZFBJaHVsaGtmMUotUndHV3dXUl91TGrSAYsCQVVfeXFMUDRaMW1FbnBHMVlId0FJb2RBNlhHMXdJWVM2ZXI3MG82bEJhZFkwZmhFNU13MndRUUFsME1xa01nZ05jbWd1NkhCaXJRZk4zUWFubWI4SW9hZ2FoQzY5MTVUOFF6NlN3VlR3R2FaUkp6WGJuekF1aGJXRjhWelUxY1pPUWNhUmU3aFp6ZFpVRzVTdjhHdWJlZTZ5MGdodlZidkI2LVZxbGpqcXNaR0xHUFFhXzNOd0RYSVZ5UHQ4b1Q2WGowbDlVUmFZZ3VfdnhDbGtpeG9Rbmo3d0ZXazhnMU0wNm9LUHZacHduenNrMjJZR3pPN1dYYkVkTUlGcE1UamltbjdYdkxFZmd3?oc=5",
+    "nome": "InfoMoney",
+    "titulo": "Taxas dos DIs caem em meio a mudanças nas projeções do BC e comentários de Galípolo",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOME9aLXhjTXR3MDRGZU5XV1ZYbVZCVXMyWDlGVk56VlczRHBiYTQzZXVwLXllOFRpd3pjLTlBaWluczBmbGViZERMTWdvNTlXaE8xNzR0VWtycGV3M21pRkxhSVR3YXk5TUllbVE5YU1pZHM5U0YycTdrV2ItSW1sWkJZeWoya2xMdlZveFllbzN1eGdPVFBvR2NIMUNONHpUNExzN3lleFRyNTY1Y1V5MVJyNS1zbEMzeFRLSktMc9IBxAFBVV95cUxQV1FoQUpVNzVra1FacVoyRm8waG90MVdrMkVDN2VXV2xwOEJ4UkRtZnMyUE9CMFBrY0NYdlE3QXlPUkV2ZjltbkR0eEJNQ0Fpc0FGeTIyVEFHT1NwLXl6TU5lWWEwYWZzNnBmWXdrdkF3a2duVUlSM01JeV9ZUm5QVEM5ZVB3Z28wang0Q2lNQ0RxUXNFVzVhcHBRZmR5R1NFV1pLa0tyX1o3ekNTS3M3dWtPcnY4ZmNNNnhYaThOb1BOVkZL?oc=5",
     "tipo": "noticia"
    },
    {
-    "nome": "CartaCapital",
-    "titulo": "Gilmar Mendes reage a Fux e propõe veto a decisões individuais contra atos de outros ministros",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGg4bXVJck1VaWdzOHJoQmNwWVhMbGZUZmwwbVJqc3hYenNqTU9ncURPMmVVNmh5RmE1WF9uUFhPQXJqbllmbFNTbjc5NUJHUkpNdGNlY2d2Zmc2NTJ0VmQwMV9SZ0t3N2swNEFjNDhrQjQ1aUNJanNVdlpLQ1JBQjZ3amozYmNiZElBVEJTNHhTUUpVbkdyLWhRZDhfeFlLbUI3ckFDYUduZDQyVlR1SzVBY0JKTWg3RWZsYlpNVmJXTm10ZXJVLUQ5czhCQ1Fn?oc=5",
+    "nome": "VEJA",
+    "titulo": "Juros futuros caem após BC reduzir projeções de crescimento da economia",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEd0UEhCUXFpa3JmRHEyYzJjaklmdnlpdElzSmFXZWk3dURGRE9DYTZGUWd1TGM0c1RMdktYVnl1cG5fNUhFNzZtSWlUV3NwWVNRNnpzVU92X1FfTVlkMWNGeFRTR1JadE9oZU9lMm9BQ3YwUEdGdk5mdW1SeUNLc2xQejhSMUd1YkNYWHk5dGlCRWpXb285RXpyWHkwUHMtaERvOU1pLXVTOHl4dnN1WHBxanhUM1E1bTFueDhsdTBkZw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Portal do Holanda",
+    "titulo": "Dólar à vista fecha em queda de 1,74%, a R$5,6770 na venda",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMngtU1FpWFFZMDRzVF9JSEJKMVUwU2p4aFhSSFlCcnN1TnFQeXZ0aVV4bnQ3STd3OEdmTEVFbXFoemxGZ3E4NS1naGV1UXFuVmtGLTZ6SUdlYVFHcERCZTFiN3Z0WllhZDhzVHctcjNiQ3FzaFh3dXQ4bXVFN1JzRk45RG1DWlp3MVVvTV9WYzItMURNUHpRUmswdVpxNkdX?oc=5",
     "tipo": "checagem"
    }
   ],
   "comentario": null
  },
  {
-  "id": "petroleo-cotacoes-avancam-4-com-tensoes--4c2035",
-  "slug": "petroleo-cotacoes-avancam-4-com-tensoes-no-oriente-medio-4c2035",
-  "publicado_em": "2026-12-17T22:16:33Z",
-  "atualizado_em": "2026-12-17T22:16:33Z",
+  "id": "suzano-preve-investimentos-de-r-10-bilho-79b98e",
+  "slug": "suzano-preve-investimentos-de-r-10-bilhoes-para-o-ano-de-2027-79b98e",
+  "publicado_em": "2026-12-17T22:20:31Z",
+  "atualizado_em": "2026-12-17T22:20:31Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Money Times e UOL Economia",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Suzano prevê investimentos de R$ 10 bilhões para o ano de 2027",
+   "linha_fina": "Projeção aprovada pelo conselho de administração representa recuo de 11,5% frente aos desembolsos estimados para 2026.",
+   "corpo": [
+    "A Suzano informou ao mercado que projeta investimentos de R$ 10 bilhões para o exercício de 2027. O valor foi aprovado pelo conselho de administração da companhia em fato relevante divulgado na quinta-feira (17).",
+    "O montante previsto para 2027 representa uma redução de 11,5% em comparação com os R$ 11,3 bilhões estimados para o ano anterior, em 2026.",
+    "O cálculo dos desembolsos para 2027 considera os valores relacionados à aquisição da Arbex, empresa recentemente incorporada ao escopo da corporação."
+   ],
+   "por_que_importa": "O nível de investimentos de grandes empresas do setor industrial e de celulose indica o ritmo de expansão produtiva e a alocação de capital da economia, afetando a demanda por bens de capital e a geração de empregos na cadeia de suprimentos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O desempenho efetivo dos investimentos e o impacto financeiro real ao longo de 2027 dependem da execução futura da companhia."
+   ],
+   "anote": [],
+   "entenda": [
+    "Fato relevante é o comunicado oficial emitido por companhias abertas para informar fatos que possam influenciar de forma ponderável a decisão dos investidores de negociar os valores mobiliários."
+   ],
+   "contexto": [
+    "A projeção de R$ 10 bilhões para 2027 compara-se com a estimativa de R$ 11,3 bilhões para 2026, patamar que já incorporava os desembolsos decorrentes da compra da Arbex."
+   ]
+  },
+  "en": {
+   "titulo": "Suzano projects investments of R$ 10 billion for 2027",
+   "linha_fina": "Projection approved by the board of directors represents an 11.5% drop compared to estimated disbursements for 2026.",
+   "corpo": [
+    "Suzano announced to the market that it projects investments of R$ 10 billion for the year 2027. The amount was approved by the company's board of directors in a relevant fact released on Thursday (17).",
+    "The projected amount for 2027 represents an 11.5% reduction compared to the R$ 11.3 billion estimated for the previous year, in 2026.",
+    "The calculation of disbursements for 2027 considers the amounts related to the acquisition of Arbex, a company recently incorporated into the corporation's scope."
+   ],
+   "por_que_importa": "The investment level of major industrial and pulp companies indicates the pace of productive expansion and capital allocation in the economy, affecting the demand for capital goods and job creation along the supply chain.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The actual performance of investments and the real financial impact throughout 2027 depend on the company's future execution."
+   ],
+   "anote": [],
+   "entenda": [
+    "Relevant fact is the official statement issued by publicly traded companies to inform events that may significantly influence investors' decisions to trade securities."
+   ],
+   "contexto": [
+    "The projection of R$ 10 billion for 2027 compares with the estimate of R$ 11.3 billion for 2026, a level that already incorporated disbursements resulting from the purchase of Arbex."
+   ]
+  },
+  "chapeu": {
+   "pt": "SUZB3 · Fato relevante",
+   "en": "SUZB3 · Relevant fact"
+  },
+  "empresa": "SUZB3",
+  "tags": [
+   "suzano",
+   "investimentos",
+   "mercado",
+   "ibovespa",
+   "celulose"
+  ],
+  "entidades": [
+   "Suzano",
+   "Arbex"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+    "url": "https://www.moneytimes.com.br/suzano-suzb3-preve-investimentos-de-r-10-bilhoes-em-2027-queda-de-115-em-relacao-a-2026/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Suzano prevê R$ 10 bilhões em investimentos para 2027",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ21iazRvbmRoOUJNUnZYS21MeHdCYkM3VlRiRWZjSlZuclNsTGFDeEY3S0tRbVZSRmx3eFlTNGRHdzk1WFVrcUM2d3pUZWVtYmhFNE8tM0xJTEIwZmVLT3V1c2dvTGJUWWZnTlZ0eW1ERTJ4Vkx4N3h1M3RNc2t1cmlCM2FNREtkVHRFYXdSZktjek5lTmlPQVhvOFVFRG9tbjVFbFlQTFRndkU0RmlzN2tYX0JHeWh5ZE83eTBGWHpKR2VJdWhxVVpxa3hySTlfSGc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petroleo-cotacoes-sobem-cerca-de-4-com-t-4c2035",
+  "slug": "petroleo-cotacoes-sobem-cerca-de-4-com-tensoes-no-oriente-medio-4c2035",
+  "publicado_em": "2026-12-17T22:20:52Z",
+  "atualizado_em": "2026-12-17T22:20:52Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -56468,44 +56585,49 @@
   "formato": "padrao",
   "veredito": "confirmado",
   "origem_unica": false,
-  "origem": "Reuters",
+  "origem": "Reuters e Valor Econômico",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Petróleo: Cotações avançam 4% com tensões no Oriente Médio",
-   "linha_fina": "Preços da commodity sobem em meio a preocupações com o abastecimento e riscos gerados por ataques a petroleiros na região.",
+   "titulo": "Petróleo: Cotações sobem cerca de 4% com tensões no Oriente Médio",
+   "linha_fina": "Contratos avançam após ataques a navios-tanque na região e preocupações com a oferta.",
    "corpo": [
-    "As cotações internacionais do petróleo registraram alta de 4% nesta sessão. O movimento foi impulsionado pelo aumento das tensões geopolíticas no Oriente Médio.",
-    "A escalada no cenário de risco incluiu episódios de ataques a petroleiros na região, o que elevou as apreensões do mercado quanto à segurança das rotas de navegação e à estabilidade no fluxo global de suprimentos."
+    "Os contratos futuros de petróleo registraram alta expressiva de aproximadamente 4% nas negociações recentes, impulsionados pelo acirramento das tensões geopolíticas no Oriente Médio. O movimento foi motivado por preocupações com o transporte de energia na região, após relatos de ataques a navios-tanque no Golfo Pérsico.",
+    "A instabilidade na rota marítima gerou temores imediatos entre os operadores quanto a possíveis interrupções no fluxo global de abastecimento da commodity, refletindo-se diretamente na precificação dos contratos internacionais."
    ],
-   "por_que_importa": "A alta nas cotações do petróleo impacta diretamente os custos globais de energia, podendo exercer pressão inflacionária sobre combustíveis e derivados em diversas economias e influenciar os custos logísticos internacionais.",
+   "por_que_importa": "A alta nas cotações do petróleo impacta diretamente os custos globais de energia e combustíveis, podendo pressionar a inflação em diversos países e influenciar as decisões de política monetária de bancos centrais.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
-   "em_aberto": [],
+   "em_aberto": [
+    "A extensão exata do impacto de longo prazo sobre a arrecadação do governo brasileiro relacionada ao imposto de exportação de petróleo ainda não foi detalhada."
+   ],
    "anote": [],
    "entenda": [
-    "Ataques a embarcações em rotas estratégicas de petróleo geram temores de interrupção no fornecimento global, o que encarece o produto rapidamente nos mercados internacionais."
+    "O Golfo Pérsico é uma das rotas marítimas mais críticas para o escoamento de petróleo no mundo, o que torna o mercado sensível a qualquer sinal de conflito ou ameaça ao tráfego de petroleiros na área."
    ],
    "contexto": [
-    "A volatilidade nos preços do petróleo costuma responder de forma imediata a qualquer sinal de instabilidade em rotas estratégicas de transporte da commodity, como o Oriente Médio."
+    "Tensões geopolíticas no Oriente Médio frequentemente geram volatilidade imediata nos mercados de energia devido à concentração de rotas estratégicas de exportação na região.",
+    "Variações expressivas nos preços do petróleo tendem a repercutir nos custos de transportes e derivados, com potenciais reflexos nos índices de preços ao consumidor ao redor do globo."
    ]
   },
   "en": {
-   "titulo": "Oil: Prices rise 4% amid Middle East tensions",
-   "linha_fina": "Commodity prices climb as supply concerns and risks from tanker attacks in the region mount.",
+   "titulo": "Oil: Prices rise about 4% amid Middle East tensions",
+   "linha_fina": "Contracts advance following attacks on oil tankers in the region and supply concerns.",
    "corpo": [
-    "International oil prices recorded a 4% increase during the session. The movement was driven by escalating geopolitical tensions in the Middle East.",
-    "The heightened risk environment included reports of attacks on oil tankers in the region, raising market concerns regarding navigation safety and the stability of global supply flows."
+    "Futures oil contracts recorded a significant increase of approximately 4% in recent trading sessions, driven by escalating geopolitical tensions in the Middle East. The upward movement was triggered by concerns over energy transportation in the area following reports of attacks on oil tankers in the Persian Gulf.",
+    "The instability in the shipping route raised immediate concerns among traders regarding potential disruptions to global energy supplies, directly impacting international contract pricing."
    ],
-   "por_que_importa": "Higher oil prices directly impact global energy costs, potentially exerting inflationary pressure on fuels and derivatives across various economies and influencing international logistics expenses.",
+   "por_que_importa": "Higher oil prices directly impact global energy and fuel costs, potentially pressuring inflation in various countries and influencing monetary policy decisions by central banks.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
-   "em_aberto": [],
+   "em_aberto": [
+    "The exact long-term impact on Brazilian government revenues regarding the oil export tax has not yet been detailed."
+   ],
    "anote": [],
    "entenda": [
-    "Attacks on vessels in key oil transit routes raise fears of global supply disruptions, quickly driving up prices in international markets."
+    "The Persian Gulf is one of the most critical maritime routes for global oil shipments, making the market highly sensitive to any signs of conflict or threats to tanker traffic in the area."
    ],
    "contexto": [
-    "Oil price volatility typically reacts immediately to any sign of instability in strategic transport routes, such as the Middle East."
+    "Geopolitical tensions in the Middle East frequently generate immediate volatility in energy markets due to the concentration of strategic export routes in the region."
    ]
   },
   "chapeu": {
@@ -56516,11 +56638,12 @@
   "tags": [
    "petroleo",
    "oriente-medio",
-   "geopolitica",
-   "commodities"
+   "commodities",
+   "energia",
+   "geopolitica"
   ],
   "entidades": [
-   "Oriente Médio"
+   "Golfo Pérsico"
   ],
   "foto": null,
   "fontes": [
@@ -56531,9 +56654,9 @@
     "tipo": "noticia"
    },
    {
-    "nome": "Reuters",
-    "titulo": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+    "nome": "Terra",
+    "titulo": "Petróleo fecha com alta de 4% após ataques a navios no Oriente Médio",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUTJ5MlBqNDNNY0pqbi1XbFZhZWwycHd1VF9mUy1aYUJNVVlrRDIxOTZFaXVDY1VfNVhTVjdSbTlWZlJWU3hvMk5sSHY2elZtYTNIdnlJRFFzb2lMdzlGbzFlSy05NEIwMVktMWlvZ2Y3VG1heXBDakdvU28zRWRVTTFYV3BSdjZqX1lvQy1kdUlCR2t2WmtfZlM2TTBqYVFOeE9lUmVvM2xlR3ZCS0dUaWs2ZU91bUg4WGZRZ1NJdDdyVW5fVnEzaTNyRTJJcWo1cHRMYnZBdkctbGtldVFsWA?oc=5",
     "tipo": "checagem"
    }
   ],
