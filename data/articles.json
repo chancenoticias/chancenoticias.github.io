@@ -52524,6 +52524,24 @@
     "titulo": "Senado dos EUA aprova proibição de importação de carros da China até 2042",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-dos-eua-aprova-proibicao-de-importacao-de-carros-da-china-ate-2042.shtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Congress votes to ban Chinese vehicles for at least 15 years. It’s a boon for US automakers",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR1FYUnI1aFYycENsQ2VaSmZObFhScklsTEYtRS05a3ZIZGktbjZQVHZ6cWVnZWhvRjJVSW5ZeXVNZWxlYTB3RXRCUTV6dUxvem92MmQ1XzFJbFduQXIxbl9rSHgzZk56OEdNWEtHRnIxZkFQWE5nQzV1ZGFrUnBvTlExVVVITmxFNURNZXdjVVVDdlk?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "US House votes overwhelmingly to approve Chinese car ban",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "US House votes to approve Chinese car ban, sends to Trump",
+    "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -53716,7 +53734,7 @@
   "id": "banco-da-inglaterra-mantem-juros-em-4-e--32f675",
   "slug": "banco-da-inglaterra-mantem-juros-em-4-e-sinaliza-alta-em-fevereiro-32f675",
   "publicado_em": "2026-12-17T13:25:29Z",
-  "atualizado_em": "2026-12-17T14:18:59Z",
+  "atualizado_em": "2026-12-17T20:18:03Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 9,
@@ -53728,16 +53746,17 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Banco da Inglaterra mantém juros em 4%, libra recua e bolsas europeias avançam",
-   "linha_fina": "Decisão do BoE surpreendeu o mercado ao adiar alta e gerou queda na moeda britânica, enquanto ações de tecnologia impulsionaram os índices da região.",
+   "titulo": "Banco da Inglaterra mantém juros em 4%, revisa inflação para baixo, libra recua e bolsas avançam",
+   "linha_fina": "Decisão do BoE surpreendeu o mercado ao adiar alta, acompanhada de revisão para baixo nas projeções de inflação, gerando queda na moeda britânica e ganhos na Europa.",
    "corpo": [
     "O Banco da Inglaterra (BoE) manteve a taxa básica de juros em 4,0% nesta quinta-feira (17), decisão que pegou de surpresa investidores que esperavam um aumento. O Comitê de Política Monetária (MPC) votou por 5 a 4 para adiar a elevação, com o presidente Andrew Bailey entre os defensores da manutenção.",
+    "Junto à decisão, o BoE revisou para baixo suas projeções de inflação, sinalizando uma pausa no esperado aperto generalizado da política monetária entre os principais bancos centrais.",
     "Antes do anúncio, economistas consultados pela Reuters previam, em sua maioria, uma votação de 5 a 4 a favor de um aumento de 0,25 ponto percentual. Investidores estimavam uma probabilidade de cerca de 80% de que a taxa subisse para 4,25%, com outro aumento já precificado para o futuro próximo.",
     "Em comunicado, o MPC afirmou que, tendo aumentado a taxa em novembro, os dados recentes não justificam uma elevação consecutiva nesta reunião. No entanto, o banco central indicou que um novo aumento poderá ocorrer na próxima reunião, prevista para fevereiro, caso as pressões inflacionárias se intensifiquem.",
     "A decisão ocorre em um contexto de desaceleração econômica prevista para os últimos três meses do ano no Reino Unido. O BoE observou que a economia britânica resistiu ao choque de preços de energia causado pela guerra no Irã durante grande parte de 2026, mas agora tende a enfraquecer.",
     "Após a divulgação da decisão, a libra esterlina registrou queda no mercado de câmbio, enquanto as bolsas de valores da Europa aceleraram ganhos, impulsionadas pelo desempenho das ações do setor de tecnologia."
    ],
-   "por_que_importa": "A manutenção dos juros no Reino Unido reflete diretamente no comportamento da libra e no apetite ao risco nos mercados acionários europeus, influenciando o fluxo de capitais globais e a dinâmica do câmbio.",
+   "por_que_importa": "A manutenção dos juros e a revisão para baixo nas projeções de inflação pelo Reino Unido refletem diretamente no comportamento da libra e no apetite ao risco nos mercados acionários europeus, influenciando o fluxo de capitais globais e a dinâmica do câmbio.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -53759,34 +53778,35 @@
    ]
   },
   "en": {
-   "titulo": "Bank of England Holds Rates at 4%, Pound Drops and European Stocks Rise",
-   "linha_fina": "BoE decision to delay rate hike surprised markets, causing the pound to fall while technology stocks boosted European indexes.",
+   "titulo": "Bank of England Holds Rates at 4%, Lowers Inflation Forecast, Sterling Falls and European Stocks Rise",
+   "linha_fina": "The BoE's decision surprised markets by delaying a rate hike and revising inflation projections downward, prompting a drop in the British currency and gains across European equities.",
    "corpo": [
-    "The Bank of England (BoE) kept its benchmark interest rate at 4.0% on Thursday (17), surprising investors who had expected an increase. The Monetary Policy Committee (MPC) voted 5 to 4 to delay the hike, with Governor Andrew Bailey among those defending the hold.",
-    "Prior to the announcement, economists polled by Reuters largely expected a 5-4 vote in favor of a 0.25 percentage point increase. Investors priced in about an 80% probability of a rise to 4.25%, with further tightening anticipated in the near future.",
-    "In a statement, the MPC noted that having raised rates in November, recent data did not justify consecutive hikes at this meeting. However, the central bank indicated that another increase could occur at the next meeting scheduled for February if inflationary pressures intensify.",
-    "The decision comes amid an expected economic slowdown in the UK for the final quarter of the year. The BoE observed that the British economy weathered the energy price shock caused by the war in Iran through most of 2026, but is now showing signs of cooling.",
-    "Following the announcement, the British pound fell in foreign exchange trading, while European stock markets accelerated gains, driven by technology sector equities."
+    "The Bank of England (BoE) kept its benchmark interest rate at 4.0% on Thursday (17), surprising investors who had expected a hike. The Monetary Policy Committee (MPC) voted 5 to 4 to delay the increase, with Governor Andrew Bailey among those defending the hold.",
+    "Alongside the decision, the BoE revised its inflation projections downward, signaling a pause in the anticipated widespread monetary tightening among major central banks.",
+    "Prior to the announcement, economists polled by Reuters largely expected a 5 to 4 vote in favor of a 0.25 percentage point increase. Investors estimated an 80% probability that the rate would rise to 4.25%, with another hike already priced in for the near future.",
+    "In a statement, the MPC said that having raised rates in November, recent data do not justify a back-to-back increase at this meeting. However, the central bank indicated that a new hike could occur at the next meeting scheduled for February, should inflationary pressures intensify.",
+    "The decision comes amid a forecasted economic slowdown for the final three months of the year in the UK. The BoE noted that the British economy weathered the energy price shock caused by the war in Iran through much of 2026, but is now beginning to soften.",
+    "Following the decision, the British pound fell in the foreign exchange market, while European stock markets accelerated gains, driven by the performance of technology sector equities."
    ],
-   "por_que_importa": "The BoE's rate hold directly impacts the British pound and risk appetite across European equity markets, influencing global capital flows and exchange rate dynamics.",
+   "por_que_importa": "The hold on UK interest rates and the downward revision in inflation forecasts directly impact the behavior of the pound and risk appetite in European stock markets, influencing global capital flows and foreign exchange dynamics.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
     "The exact date for the February 2027 meeting was not specified in the material.",
-    "Whether a February rate hike will materialize depends on inflation trends leading up to that meeting."
+    "Whether the rate hike in February will take effect depends on the evolution of inflationary pressures until then."
    ],
    "anote": [
     {
      "quando": "2027-02",
-     "texto": "The next Bank of England Monetary Policy Committee meeting is scheduled for February 2027, when a rate hike could be considered."
+     "texto": "The next meeting of the Bank of England's Monetary Policy Committee is scheduled for February 2027, when a new interest rate hike may occur."
     }
    ],
    "entenda": [
-    "A 'benchmark interest rate' is the primary tool used by central banks to control inflation. Keeping rates steady suggests policymakers view inflation as contained or believe the economy requires ongoing support."
+    "The 'benchmark interest rate' is the primary tool used by central banks to control inflation. When held steady, it signals that the monetary authority considers inflation under control or that the economy needs support."
    ],
    "contexto": [
-    "The last rate change occurred in November 2026, when the BoE increased borrowing costs. Market expectations favored a continuation of the tightening cycle, making the hold a short-term trend reversal.",
-    "The energy price shock associated with the war in Iran drove inflationary pressures throughout 2026, though the BoE assessed that the economy had largely absorbed the impact prior to entering a slowdown."
+    "The last rate change occurred in November 2026, when the BoE raised rates. Market expectations for this meeting favored the continuation of that hiking cycle, making the hold decision a short-term trend reversal.",
+    "The energy price shock associated with the war in Iran was an inflationary pressure factor throughout 2026, but the BoE assesses that the economy has already absorbed part of that impact before entering a slowdown."
    ]
   },
   "chapeu": {
@@ -53863,6 +53883,12 @@
     "titulo": "Bank of England Holds Rates, Says February Hike ‘Possible’",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLU1HTEg0SGVSeTRlT0V5S3d1a3ZZUFV3R1ozbF92bXAtOGs1eWtsODNQRnRodl96aWt5S1pLNnFUYTJLUEpTMUluNUtmN2tNUjBEQUdIUmh4cmFCc1ZheGl0c1JleDE0ZXU0eHBIVkktSWdnUmhZWU1UbVJWb1dKb2JaaDZHbmhBTngta2p2a1lsSFBRNGdISWhR?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Fim da sintonia? BoE e BCE dão sinais de pausa, enquanto Fed prepara novas altas de juros em 2027",
+    "url": "https://www.moneytimes.com.br/fim-da-sintonia-boe-e-bce-dao-sinais-de-pausa-enquanto-fed-prepara-novas-altas-de-juros-lils/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -55271,6 +55297,418 @@
     "nome": "Folha de Pernambuco",
     "titulo": "Benefícios aprovados pelo Senado podem elevar alíquota da Reforma Tributária em até 0,5 pp",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWGlnRmdOY1BQUjA1akM5UlRFQnFsS3BvdDJIU1U2QkFZQzdaRy1MTXVsZGh2a2VfLTN6bWp3WTZMTVN0eUU2Q3BCc01sM2V2dkkxMzdrdmxRWG4xQUhHb0sxUUlsYW40QkNIQWR2SnYtQzYwbWFxY1V4dHExOE43S01Ca1RabHN5Q1I5SHFqM0pSaGEwMWdNQ1JXMFNZaFB5c1N3T0lqRGVQS2VDT1HSAbIBQVVfeXFMTzVheGRBYTJrbzlFOW1YTlU4d1A0NnA1WmVVZDA3QVoycmNuS3RraGZabVg2b2tzcHl1MHVKeWNiNklCYkhHcTN5UERHaXp0WHhlRnZ2U084TXJKNW1COUZWSWhfNFUxdFU0THdtUlVlWUNHV015bWZHS2lmWUxIb1JfaC1iWUczOHNrSm1xbDhQNUtFeWZEbUpubjJmNFhyNHBaVTYwZVZSZl8xOGRBdk4zUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-lula-anuncia-marcio-elias-rosa-c-77cb6a",
+  "slug": "governo-lula-anuncia-marcio-elias-rosa-como-novo-ministro-da-defesa-77cb6a",
+  "publicado_em": "2026-12-17T20:18:26Z",
+  "atualizado_em": "2026-12-17T20:18:26Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Palácio do Planalto",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo: Lula anuncia Márcio Elias Rosa como novo ministro da Defesa",
+   "linha_fina": "Atual titular do MDIC assumirá o comando da pasta a partir de janeiro de 2027.",
+   "corpo": [
+    "O Palácio do Planalto anunciou nesta quinta-feira (17) a escolha do atual ministro do Desenvolvimento, Indústria, Comércio e Serviços, Márcio Fernando Elias Rosa, para comandar o Ministério da Defesa. A transição e a assunção oficial do cargo estão programadas para janeiro de 2027.",
+    "Elias Rosa está à frente do MDIC desde abril, quando assumiu a titularidade da pasta após a saída do vice-presidente Geraldo Alckmin. Anteriormente, atuava como secretário-executivo do ministério desde o início da atual gestão federal, em janeiro de 2023.",
+    "Com a mudança, o futuro ministro passará a coordenar as políticas de defesa nacional e a interlocução política entre o governo federal e as Forças Armadas, sucedendo o atual ministro José Múcio."
+   ],
+   "por_que_importa": "A definição da cúpula ministerial sinaliza a composição da equipe econômica e política para o próximo mandato presidencial, impactando a articulação entre o Executivo federal e as Forças Armadas.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes sobre a transição e a data exata da posse dentro de janeiro de 2027.",
+    "Quem assumirá o Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) após a saída de Elias Rosa."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Márcio Elias Rosa é o terceiro nome oficializado por Luiz Inácio Lula da Silva para a futura equipe de governo, após os anúncios de Luiz Carlos Trabuco na Defesa e de Geraldo Alckmin na nova pasta de Segurança Pública."
+   ]
+  },
+  "en": {
+   "titulo": "Government: Lula announces Márcio Elias Rosa as new Defense Minister",
+   "linha_fina": "Current MDIC head will take over the ministry starting January 2027.",
+   "corpo": [
+    "The Planalto Palace announced on Thursday (17) the selection of the current Minister of Development, Industry, Commerce and Services, Márcio Fernando Elias Rosa, to lead the Ministry of Defense. The transition and official takeover of the position are scheduled for January 2027.",
+    "Elias Rosa has headed the MDIC since April, when he assumed the position following the departure of Vice President Geraldo Alckmin. Previously, he served as executive secretary of the ministry since the beginning of the current federal administration in January 2023.",
+    "With the change, the future minister will coordinate national defense policies and political dialogue between the federal government and the Armed Forces, succeeding current minister José Múcio."
+   ],
+   "por_que_importa": "The definition of the ministerial leadership signals the composition of the economic and political team for the upcoming presidential term, impacting coordination between the federal executive branch and the Armed Forces.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Details regarding the transition and the exact swearing-in date within January 2027.",
+    "Who will take over the Ministry of Development, Industry, Commerce and Services (MDIC) after Elias Rosa's departure."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Márcio Elias Rosa is the third name officially announced by Luiz Inácio Lula da Silva for his future cabinet, following announcements regarding Luiz Carlos Trabuco at Defense and Geraldo Alckmin at the new Ministry of Public Security."
+   ]
+  },
+  "chapeu": {
+   "pt": "Governo",
+   "en": "Government"
+  },
+  "empresa": null,
+  "tags": [
+   "governo",
+   "ministerio-da-defesa",
+   "marcio-elias-rosa",
+   "lula",
+   "mdic"
+  ],
+  "entidades": [
+   "Márcio Fernando Elias Rosa",
+   "Luiz Inácio Lula da Silva",
+   "Geraldo Alckmin",
+   "José Múcio",
+   "Palácio do Planalto",
+   "Ministério da Defesa",
+   "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Governo Lula anuncia Márcio Elias Rosa como ministro da Defesa no próximo mandato",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/lula-anuncia-marcio-elias-rosa-como-ministro-da-defesa.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Quem é Márcio Elias Rosa, anunciado como novo ministro da Defesa do próximo mandato de Lula",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-marcio-elias-rosa-anunciado-como-novo-ministro-da-defesa-do-proximo-mandato-de-lula.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Lula anuncia Márcio Elias Rosa para Ministério da Defesa",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREU1bGdYLUFIOTRBempYcjdHMDhERFdzUjctZTd6OTlVekNWYkdqMTZTUzQ0eGJ5TXZoTlN3ZFg1bHBid3lXV1g1NlZDdklFNVlhNFhFNi1Hbkt2a2xlalpSdVJWQ3YxZ3ByNDY2TmNGVGNpX3hiYTBqY1hTX2YzZWZZUGYwSW9NTUNrckl0NkZwRDFvaEdfMDZJNjR1V09OM2FUclhSVERxUmtkTnlRR0hnZDbSAcMBQVVfeXFMUDNSLXJLMWpqbjRKTUxNQXFfODZHVU1wZno1bmRaeFhnY0R2OUxpVEdkdzQxaUk4T05xMzFpbERMUHVWNjNOZUJSeFV4cW9LY2JQSlMwT1R5Q2VIN0lWMVRMeWpudEtyOVhqbElPekdsaG9EcmJVaUJkd284NXBzdWNkUkpINlVtWEk5R1JGSlhuT211VGZTQTVDbVBpQ01FR3o3UjV1VVB6OE93aTZOeUNJLXlXeWVWNUVSN2NlZ2V2Yk1v?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
+    "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Elias Rosa participa de 1ª agenda como futuro ministro da Defesa e conversa com comandantes das Forças Armadas",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSFp6THFNQnd5T1FjNWRCWkx1aHR2Vy16RS03cGd1dnhZRXAtUEVDbDhjYUR5VkNSM3Q0azFTNnpzU3l6N1c1RkFvak1oM0ItcDRGQ21JeW5rWkRoc0lqOFBzdnphczRDVFVTLVpPeEFuLWFrNHhMV1BHQS1XYWFya1VianlqYjdoWkVSYmNlRTFoMEdHazJTTUQzZndvR1RVVlBnajE1TElDV0FjN1pySXlzX1V1b2s5bDZwOVRPdjFtSEYxUkJkYm5nWEpGSEFIcnlHNzBEQzZYdW5JRVg4a0FSU21EWjVKOXdvd283WU43a2ZwZjMwWVRB0gGIAkFVX3lxTFAyUE1UYXBVZDVEMl9lYkNEUUhVcWV1SXZvdzdDejc3MWhka0w5Z3J1cVlJS1NyWWFMYjZ3dGsxc0lSdnFSeW16Ul9iWVdUNUtPTEoycDRNNjN4VTZKTmZ3VXFXT2ZiZTlxa3JaS240YmhvY0dNcEpRM0VUSDhSZkVkSlhzQUFkbEtGdmtwaVFpZVhkdWlEMlRUYTRPRGNsMmVmWkExSnEzZ3RGYnNSbVRreUJieWN3eVNidjZWaHZuUzdmM3dMd1pKcHhGeGlKNW5jU0swWDBfTjlFMGVjX3lrNXlYdDE2VV9TS1g3Unh1R19ncHFhd1hJZ3Q4U1hGdEFLMkx2bHlYYw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula confirma Márcio Elias Rosa como novo ministro da Defesa",
+    "url": "https://www.infomoney.com.br/politica/lula-confirma-marcio-elias-rosa-como-novo-ministro-da-defesa/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Márcio Elias Rosa será o próximo ministro da Defesa do governo Lula",
+    "url": "https://www.moneytimes.com.br/secom-nota-marcio-elias-rosa-foi-convidado-por-lula-e-sera-o-proximo-ministro-da-defesa-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Quem é Márcio Elias Rosa, que assumirá o Ministério da Defesa no governo Lula",
+    "url": "https://www.infomoney.com.br/politica/quem-e-marcio-elias-rosa-que-assumira-o-ministerio-da-defesa-no-governo-lula/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula mantém Padilha na Saúde e diz que ministeriado “está 99% pronto”",
+    "url": "https://www.infomoney.com.br/politica/lula-mantem-padilha-na-saude-e-diz-que-ministeriado-esta-99-pronto/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Lula elogia Múcio na Defesa e diz que ministro teve uma das missões mais complexas do governo",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-elogia-mucio-na-defesa-e-diz-que-ministro-teve-uma-das-missoes-mais-complexas-do-governo.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkJKbUFybndVdFZ2MW5wNUVYQzV1SVRCWE5BcS1fTmhOamRyQW1uOTJnYmpBTjRLdWpsQ1F3MTR6NkUwaXIybmVmSjZ0V2c4OEhWYVhJZEhxazNsLS00VXp3SmdvUHY3T1BUaXZqeG5idWt0dTd3Y0dpYXJzWERSQWRSenpIbWFTWUg4VWJFSGVCRVJQRXJuQXoyMTdWYlpNWEtFbHpFdF85SmtuMG5xOFUxbHlQN0NFWVZBM0R0VHZwQQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkJZRVB1d3FzUkswMUFTcHRGd21WNzJlVWdScUF3VmVSeWJKaUt5OXFJcWtQZzBCWVFUWnd3UkZjM1RxWEk0eHdyQ2xHUTV1MzRJNDVJZFJUTnE2LTBYd2N5VEdYQk52b1gyZ0ZmeHlEbW9iWUMxQUtOTF9ndnVCcDJPVy1sOW9YSnZlR2o2MEd6RFVqbVFNcnYwRG9QbTVuejFYQXIyU05HS1BuWjdZZnJFOVhScnNYOGdpTlNFazc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-forma-maioria-para-barrar-pautas-bom-36dd9c",
+  "slug": "stf-forma-maioria-para-barrar-pautas-bomba-fiscais-no-congresso-36dd9c",
+  "publicado_em": "2026-12-17T20:18:48Z",
+  "atualizado_em": "2026-12-17T20:18:48Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "G1, Valor Econômico e InfoMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF forma maioria para barrar pautas-bomba fiscais no Congresso",
+   "linha_fina": "Corte atinge leis e atos normativos que criem despesas ou renunciem a receitas sem impacto orçamentário.",
+   "corpo": [
+    "O plenário do Supremo Tribunal Federal (STF) formou maioria de votos para aprovar uma súmula vinculante com o objetivo de proibir a tramitação e a aprovação de medidas conhecidas como pautas-bomba pelo Poder Legislativo. O entendimento consolidado visa barrar propostas que criem ou alterem despesas obrigatórias ou que gerem renúncia fiscal sem a devida estimativa de impacto financeiro e orçamentário e a previsão de medidas compensatórias correspondentes.",
+    "A proposta que fundamenta a decisão foi apresentada em junho pelo decano da Corte, ministro Gilmar Mendes. Com os votos registrados até o momento, a maioria foi alcançada com seis manifestações favoráveis dos ministros, fixando a posição oficial do tribunal sobre a inconstitucionalidade desse tipo de proposição legislativa."
+   ],
+   "por_que_importa": "A fixação da súmula pelo STF reduz o risco de aprovação de medidas expansionistas sem cobertura financeira no Congresso, o que protege o equilíbrio fiscal do governo e afeta as expectativas de juros e inflação de médio prazo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Súmula vinculante é um enunciado aprovado pelo STF que consolida a jurisprudência da Corte e obriga o cumprimento por todos os demais órgãos do Poder Judiciário e da administração pública direta e indireta."
+   ],
+   "contexto": [
+    "As chamadas pautas-bomba reúnem projetos de lei que ampliam gastos públicos de forma expressiva ou reduzem a arrecadação, gerando pressão sobre a dívida pública e o orçamento federal quando aprovadas sem contrapartidas."
+   ]
+  },
+  "en": {
+   "titulo": "Supreme Court forms majority to bar fiscal 'time bombs' in Congress",
+   "linha_fina": "Ruling targets laws and regulatory acts creating mandatory expenses or tax waivers without budget impact estimates.",
+   "corpo": [
+    "The plenary of Brazil's Supreme Federal Court (STF) formed a majority vote to approve a binding precedent aimed at prohibiting the advancement and approval of legislative measures known as fiscal time bombs. The consolidated stance seeks to block proposals that create or alter mandatory expenditures or generate tax waivers without proper estimates of financial and budgetary impact alongside compensatory revenue measures.",
+    "The proposal underlying the decision was introduced in June by the court's senior justice, Gilmar Mendes. With the votes registered so far, the majority was reached with six favorable votes from the justices, establishing the court's official position on the unconstitutionality of such legislative proposals."
+   ],
+   "por_que_importa": "Establishing the precedent reduces the risk of Congress approving expansionist measures without funding, safeguarding public budget balance and influencing medium-term interest rate and inflation expectations.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "A binding precedent (súmula vinculante) is a ruling approved by the STF that consolidates its jurisprudence and mandates compliance across all other judicial bodies and public administration entities."
+   ],
+   "contexto": [
+    "So-called fiscal time bombs encompass bills that significantly expand public spending or reduce tax collection, exerting pressure on public debt and the federal budget when approved without financial offsets."
+   ]
+  },
+  "chapeu": {
+   "pt": "STF",
+   "en": "STF"
+  },
+  "empresa": null,
+  "tags": [
+   "stf",
+   "congresso",
+   "fiscal",
+   "orcamento",
+   "gastos"
+  ],
+  "entidades": [
+   "Supremo Tribunal Federal",
+   "Gilmar Mendes"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Política",
+    "titulo": "STF tem maioria para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "STF tem 6 a 0 para aprovar proposta contra ‘pautas-bomba’",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2hBVy0xNTZvZEhTZVgwZGdMbEE0RHFhMVFXYmlYRk1RM2dzZko2MTB1NG54bDZva1ZXTmNYZWFsOWRSUl9vTndRMmpvdl95YUxaRlpEcGt2Y3A2OGRjY0oxOE1ZWkJsdHVlTmpaSGFvRW51eDJyWGxtZVZUelFhWDA4WGZKeVFRN2oyUEF5am5lWFF3M2xZOGtzRm54X2l0OWlsRGM1TDBtaFdrSjM0OGtxNNIBwgFBVV95cUxQVm1mN0ZRM3JjR19yWk9JSFNkZUtEX0kyaV9vLXJWTmVxMEpjNzRIbjd3UE9zUVV1OVlIOFpSSDlKb2U3YmM3TUF2RW9oc0hFVWk5Mm1zT1BBYVRsbG9jWGwzeUpwTVN2eC05T0Zwd3I3dkRzSUdwLWlxbzZlLVViTEN2MmFZSFlfTVJYczBOZHhZOUR1UURaMnQtZTVyX1dqUGFJZjI3LXR4dlBmTFROSmVHWFpFSjM4TmRIMFM2TlRUZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "STF tem maioria para aprovar súmula contra pautas-bomba do Congresso",
+    "url": "https://www.infomoney.com.br/mercados/stf-tem-maioria-para-aprovar-sumula-contra-pautas-bomba-do-congresso/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "STF tem maioria para aprovar súmula contra pautas-bomba do Congresso",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUtBUC0waWQwTjJWYWdhWEFoTXM1enc5QTdkUnVTXzlEV2ZYNEMxTERhNzZJMmYxcUltVGdmdEFSYUd6WGd3UVBXVHFWTWdXX1FSSjBKY3Rmb0pHdGNUYmpMREtnUHhENDBXN1RvRjZsaWpyb0wwVVdvbFlYTExYdUl0S2pvM1ZrVWVoTXVpYnFtRGN5X3RHczRBNjdwREZ3YkdpMnJudEhRLU3SAbABQVVfeXFMT0NNYW95RWdPS1hYSnZGVW4wZ29LZ0dGUjlMbFNhQlZZYTFQQzNRZHZrRWRjOEhIZGNUZjUwZmY5dkpYMURNRXBQTlp0MGtJY2puRE1yU1dOWktTd0d3UVVIUHd6RERESjU2a1hHLUZZa241bXRaSk5TRlNGcXY5bTJZM0ZSdzBpSHlvaFJKSnJXUDRSUUhoal9SVnRFZzFSMmVaWUdrNy1IdkRBekF5MWo?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "STF forma maioria por proposta que veta 'pautas-bombas' no Congresso",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3FrUi1xSXJQMkJpSjlYemx6djBVTm54ZE53SzRpX0ItcEdMQlRldHJGYkhpMDBKS3lqM2g3M0JWcnN5OGxadmVYUWJWRFFaamN3Y0g3U25FYklFN0VHdEhwMFZHOGpMRi1JTEI1RWJpT2lSTXNFdlZZSm14V1YyWFJjR01XT2dLZThncnU3ZzdkdUE2RTNabFQ1eXM1dkJZVS02RzBfdHQ5U1czV1FyTkhkR01COGx4NjZGcXloMlMtZDTSAdIBQVVfeXFMTlJxcXFYUW1DYWlpeGdnUHlqa19oOTZ1VjRja3gtT0M0aHJhUUx3NHlXYXczd2FVS0VSbUJTdzl5eTd0S3hlVWJFMi1NRDE0MzlHMWtBZUxGbjV6S0hCbV9Qal9DWFpIYk9TVkpNRDNUSGhPVUxueGU1eHIwYUNnUm1IQ3JVeTkxNHZxYUtQdi0zeXhOaTZWY3Jmem1ZZklSbkpxcXl2MWtsZTY0UlJjSGJIdG5PM2RjRVlLeGlueUxnR2tUS0Vkc0FQWWM4QXI1QUJn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-confirma-alexandre-padilha-na-saude-26ba4a",
+  "slug": "lula-confirma-alexandre-padilha-na-saude-para-o-quarto-mandato-26ba4a",
+  "publicado_em": "2026-12-17T20:19:27Z",
+  "atualizado_em": "2026-12-17T20:19:27Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil / g1 / Folha de S.Paulo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula confirma Alexandre Padilha na Saúde para o quarto mandato",
+   "linha_fina": "Presidente anunciou a permanência do ministro durante cerimônia em Brasília nesta quinta-feira.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará à frente do Ministério da Saúde a partir de janeiro de 2027, data que marcará o início de seu próximo mandato presidencial. O anúncio foi feito durante cerimônia de entrega da medalha do mérito Oswaldo Cruz, realizada no Palácio do Planalto.",
+    "Em seu discurso, o presidente declarou que a permanência do atual ministro já está definida e acrescentou que a reformulação da equipe ministerial para o novo governo está em estágio avançado. Com a confirmação de Padilha, o futuro governo passa a somar quatro nomes anunciados oficialmente, após as divulgações prévias de Márcio Elias Rosa para a Defesa, Geraldo Alckmin para a Segurança Pública e Luiz Carlos Trabuco para a Fazenda.",
+    "Alexandre Padilha, médico infectologista de 55 anos e filiado ao PT, comanda o Ministério da Saúde desde março de 2025, quando substituiu Nísia Trindade. O atual ministro já havia ocupado a mesma pasta anteriormente, entre 2011 e 2014, durante o governo de Dilma Rousseff."
+   ],
+   "por_que_importa": "A definição da equipe ministerial sinaliza a condução política e as diretrizes administrativas para a próxima gestão federal, o que repercute diretamente na articulação com o Congresso e na execução de políticas públicas na área da saúde.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Divulgação dos demais integrantes que comporão a Esplanada dos Ministérios para o quarto mandato presidencial."
+   ],
+   "anote": null,
+   "entenda": [],
+   "contexto": [
+    "A composição do primeiro escalão do futuro governo é anunciada de forma gradual pelo Palácio do Planalto à medida que os nomes são definidos para o mandato com início em 2027."
+   ]
+  },
+  "en": {
+   "titulo": "Lula confirms Alexandre Padilha as Health Minister for fourth term",
+   "linha_fina": "President announced the minister's retention during a ceremony in Brasília on Thursday.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva confirmed on Thursday (17) that Alexandre Padilha will remain at the helm of the Ministry of Health starting in January 2027, when his next presidential term begins. The announcement was made during a ceremony to award the Oswaldo Cruz merit medal at the Planalto Palace.",
+    "In his speech, the president stated that the minister's retention is already decided and added that the restructuring of the ministerial team for the new government is at an advanced stage. With Padilha's confirmation, the future administration now counts four officially announced names, following prior disclosures of Márcio Elias Rosa for Defense, Geraldo Alckmin for Public Security, and Luiz Carlos Trabuco for Finance.",
+    "Alexandre Padilha, a 55-year-old infectious disease physician affiliated with the PT, has led the Ministry of Health since March 2025, when he succeeded Nísia Trindade. The current minister previously held the same portfolio from 2011 to 2014 during Dilma Rousseff's administration."
+   ],
+   "por_que_importa": "The definition of the ministerial team signals the political direction and administrative guidelines for the upcoming federal administration, directly impacting relations with Congress and the execution of public health policies.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Announcement of the remaining members who will comprise the ministerial cabinet for the fourth presidential term."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The composition of the upcoming government's cabinet is being announced gradually by the Planalto Palace as names are finalized for the term beginning in 2027."
+   ]
+  },
+  "chapeu": {
+   "pt": "Governo",
+   "en": "Government"
+  },
+  "empresa": null,
+  "tags": [
+   "lula",
+   "ministerio-da-saude",
+   "alexandre-padilha",
+   "governo",
+   "esplanada"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Alexandre Padilha",
+   "Márcio Elias Rosa",
+   "Geraldo Alckmin",
+   "Luiz Carlos Trabuco",
+   "Nísia Trindade",
+   "Dilma Rousseff"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula 4: veja os ministros já anunciados e os nomes cotados para o novo governo",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/lula-4-veja-os-ministros-ja-anunciados-e-os-nomes-cotados-para-o-novo-governo.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula deve anunciar permanência de Padilha como ministro da Saúde nesta quinta",
+    "url": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Lula confirma Padilha na Saúde e diz que Esplanada está ‘99% pronta’",
+    "url": "https://www.moneytimes.com.br/lula-confirma-permanencia-de-padilha-na-saude-e-diz-que-esplanada-esta-99-pronta-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Lula anuncia recondução de Alexandre Padilha como ministro da Saúde",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3BUOWJJN1JubnVHTUl2TDJsSk16dGNXWGllMEZYWHp3d04wWVVyd3FJMms2VEstOGNWTHBrTlR4RGhieUJaUE02cTI4LXpNVlZCazNNVE02dnBfZDNIbEhaVEQ5YTZ2UW9oUVg0dHNNSGROS1R2cWFiWHAweWFMdjVJVXd1UmxNYzhWWXNidHVDSlR4bGY2RzAxQXNlNWhWQkpKaTJSMF91QVU3cFN4Z2dIYkctclIwNE1fR21PcFBGUVXSAdIBQVVfeXFMUEpkcEpDRkVQNGFvQVFCb3h6Q05CNGl4WTEweXRwb2d5eEdiUXh5aF8zNVR0bWszdlpPNkUwT1lPZzl5bmlreUludlh4QmRtTWdQUVh0am5JODFZTjV1ZmJjZDJjNkRYRnNWbXZSa3lQN2ZGNXdsWW85UzZSRE0xSTY4V0hCeHQ4NzBBZkRiRmFHWEYyLUZhRmVrS2o2NlVJeTFiYmxaTjJRUnEtUzM5MGQwSWp4R09OLVZIVmhoandnNHdLMUxDT19UQVM3OXRDZVJ3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbVlpcWdpV3dVM3NFVWJwQnloTXV1WlNDU0NJWGNQWW83NFBFUHVidUpIRmg0d2I4V1IzV1hjeTUyLUdDQmRWUkJidjdWdUd5UndkZ2RtZTFDTF8wOThieG5zbDlMaDZobS1ob3hfYmhZUFdwYlBLY2RDNXhMUGt1eVJYQ0plc3ZoSDl0bWtfVm82LVQxZDBCSUlWcnJhSmxwLWRYbFhuejBQcWxQLWlhY0pFVFNPY3EwNVVHbWNqR1RXRjJ6bTVz0gHWAUFVX3lxTE5BbDZpMlY4dy05QWpUaUhyX1U4QUpvTUlsVU1fd29PQ2ZlRF81X0dReW5UdWQxOHJ4cFljcEN2NVl1NERCRDZKeDczQVgzWHBxanBFb3ZNVUg2eUp6WXpTbjlMeFZXdmVVWFJVeWtQQUFkQ2NxTlpMTm5hRmgxZTdYWHo1Vm1KQkNSX0h4akJUdUxfUFNTX2lEUnV0VXhkZ3pyZVpydmVfMC1RMEhtOVI3dFlKdEMtT1F5OUI4dkFhakJOYk9jRGszQXBuV2JVTy1wcnFPeXc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "PDNews",
+    "titulo": "Padilha permanece à frente do Ministério da Saúde, diz Lula",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzJhMGRhVUtMemhDenNHTzBVNFhobVRfZ3paX1VHV3M2OUdZRWFsVGlDRDAyUGpoeENobVhDei1kYmZ4UWtGQnVndUZ1NFJMSmkybl95bU5reHItZEttYUV2dVM0Z25QMVN2S0ZWcW93NVZxZ2w3cGJ1T0FmTENRWUkwRnhCOEFENXBaNDNoejJnRUtrajZidkdOLXQ?oc=5",
     "tipo": "checagem"
    }
   ],
