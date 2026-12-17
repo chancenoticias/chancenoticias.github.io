@@ -54800,7 +54800,7 @@
   "id": "fazenda-anuncia-plano-para-brb-segregaca-e7259d",
   "slug": "fazenda-anuncia-plano-para-brb-segregacao-de-r-24-bi-de-divida-ao-df-e7259d",
   "publicado_em": "2026-12-17T17:56:59Z",
-  "atualizado_em": "2026-12-17T17:56:59Z",
+  "atualizado_em": "2026-12-17T22:15:54Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -54812,32 +54812,33 @@
   "origem": "Agência Brasil",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Fazenda anuncia plano para BRB: segregação de R$ 24 bi de dívida ao DF",
-   "linha_fina": "Ministro da Fazenda apresenta proposta que retira R$ 24 bilhões de passivos do Banco de Brasília e os transfere ao Governo do Distrito Federal.",
+   "titulo": "BRB seguirá sob controle público após acordo de reestruturação, diz Celina Leão",
+   "linha_fina": "Governadora do Distrito Federal afirma que o banco não será privatizado e que o entendimento construído com a Fazenda será submetido ao STF.",
    "corpo": [
     "Na sexta‑feira, 17 de dezembro de 2026, o ministro da Fazenda, Dario Durigan, apresentou a solução para a crise do Banco de Brasília (BRB). O plano prevê a segregação de aproximadamente R$ 24 bilhões em obrigações vinculadas a depósitos judiciais e à exposição do banco ao Banco Master.",
     "Esses passivos serão retirados do balanço do BRB e transferidos para uma estrutura independente, que ficará sob a responsabilidade do Governo do Distrito Federal (GDF). O objetivo é isolar os ativos de risco e proteger as operações centrais da instituição.",
+    "A governadora do Distrito Federal, Celina Leão, afirmou que o BRB continuará sob controle público e não será privatizado. Segundo ela, o acordo construído com o governo federal será submetido à análise do ministro Luiz Fux, do Supremo Tribunal Federal (STF).",
     "Ao remover a dívida, a adequação de capital do BRB deve melhorar, facilitando futuras operações de crédito e reduzindo a necessidade de apoio estatal. O GDF passará a assumir a obrigação, incorporando o valor ao seu orçamento.",
-    "Durigan afirmou que a solução definitiva será apresentada nos próximos dias, aguardando a aprovação formal pelos órgãos de controle competentes. Não foram divulgados detalhes sobre o cronograma da efetiva transferência.",
-    "Analistas apontam que a medida elimina uma contingência significativa de um banco regional, o que pode baixar seu prêmio de risco e estabilizar os custos de captação. O efeito sobre as contas públicas do Distrito Federal dependerá da forma como a dívida será financiada."
+    "Durigan afirmou que a solução definitiva seria detalhada nos próximos dias, aguardando a aprovação formal pelos órgãos de controle competentes e pelo STF."
    ],
-   "por_que_importa": "A retirada da dívida do balanço do BRB pode melhorar sua saúde financeira e reduzir pressões sobre o crédito regional, enquanto o Distrito Federal assume um passivo que impactará seu orçamento público.",
+   "por_que_importa": "A garantia de manutenção do controle público e a transferência de passivos do BRB buscam estabilizar a instituição financeira, enquanto o Distrito Federal assume obrigações que impactarão seu orçamento.",
    "o_que_nao_se_confirmou": [
     "Formalização e aprovação final da medida pelos órgãos de controle",
     "Detalhes operacionais e cronograma exato do repasse da dívida ao Distrito Federal"
    ],
-   "sabemos": [
-    "Dario Durigan declarou que o plano para o BRB inclui a segregação de cerca de R$ 24 bilhões referentes a depósitos judiciais e exposição ao Banco Master.",
-    "O passivo será retirado do balanço da instituição e assumido pelo Governo do Distrito Federal."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "Aprov ação formal da medida pelos órgãos de controle",
+    "Aprovação formal da medida pelos órgãos de controle e pelo STF",
     "Cronograma detalhado da transferência da dívida"
    ],
    "anote": [
     {
      "quando": "2026-12-17T14:54:00-03:00",
      "texto": "Anúncio da proposta de solução para o BRB por Dario Durigan (ministro da Fazenda) em coletiva de imprensa."
+    },
+    {
+     "quando": "2026-12-17T16:00:00-03:00",
+     "texto": "Declaração da governadora Celina Leão sobre a manutenção do controle público do BRB e o envio do acordo ao STF."
     }
    ],
    "entenda": [
@@ -54846,45 +54847,46 @@
    ],
    "contexto": [
     "O BRB enfrentava uma crise de liquidez devido a passivos judiciais e à exposição ao Banco Master, o que motivou a busca por uma solução que isolasse esses riscos.",
-    "A segregação de R$ 24 bi representa cerca de 30% do total de ativos do banco, valor que, se mantido no balanço, poderia comprometer sua capacidade de concessão de crédito."
+    "A segregação de R$ 24 bilhões representa cerca de 30% do total de ativos do banco, valor que, se mantido no balanço, poderia comprometer sua capacidade de concessão de crédito."
    ]
   },
   "en": {
-   "titulo": "Finance Ministry unveils BRB plan: segregation of R$ 24 bn debt to the Federal District",
-   "linha_fina": "Finance minister presents proposal to remove R$ 24 bn of liabilities from Banco de Brasília and transfer them to the Federal District government.",
+   "titulo": "BRB will remain under public control following restructuring agreement, says DF governor",
+   "linha_fina": "District Federal Governor Celina Leão states the bank will not be privatized and that the agreement reached with the Treasury will be submitted to the Supreme Court.",
    "corpo": [
-    "On Friday, December 17, 2026, Finance Minister Dario Durigan presented the solution to the Banco de Brasília (BRB) crisis. The plan calls for the segregation of roughly R$ 24 billion in obligations tied to judicial deposits and the bank's exposure to Banco Master.",
-    "These liabilities will be removed from BRB's balance sheet and transferred to an independent structure under the responsibility of the Government of the Federal District (GDF). The aim is to isolate risky assets and protect the bank's core operations.",
-    "By extracting the debt, BRB's capital adequacy is expected to improve, facilitating future credit operations and reducing the need for state support. The GDF will assume the obligation, adding the amount to its budget.",
-    "Durigan said the definitive solution will be presented in the coming days, pending formal approval by the relevant oversight bodies. No timeline for the actual transfer was disclosed.",
-    "Analysts note that the move removes a significant contingent liability from a regional bank, which could lower its risk premium and stabilize funding costs. The impact on the Federal District's fiscal balance will depend on how the debt is financed."
+    "On Friday, December 17, 2026, Treasury Secretary Dario Durigan presented a solution for the crisis at the Bank of Brasília (BRB). The plan involves segregating approximately R$ 24 billion in liabilities linked to judicial deposits and the bank's exposure to Banco Master.",
+    "These liabilities will be removed from BRB's balance sheet and transferred to an independent structure managed by the Government of the Federal District (GDF), aiming to isolate risk assets and protect core operations.",
+    "District Federal Governor Celina Leão stated that BRB will remain under public control and will not be privatized. According to her, the agreement reached with the federal government will be submitted for review by Supreme Court Justice Luiz Fux.",
+    "By removing the debt, BRB's capital adequacy is expected to improve, facilitating future credit operations and reducing the need for state support. The GDF will assume the obligation, incorporating the amount into its budget.",
+    "Durigan stated that the final solution would be detailed in the coming days, pending formal approval from regulatory authorities and the Supreme Court."
    ],
-   "por_que_importa": "Removing the debt from BRB's balance sheet may strengthen its financial health and ease credit pressures regionally, while the Federal District assumes a liability that will affect its public finances.",
+   "por_que_importa": "The assurance of public control and the transfer of BRB's liabilities aim to stabilize the financial institution, while the Federal District assumes obligations that will impact its public budget.",
    "o_que_nao_se_confirmou": [
     "Formal approval of the measure by oversight bodies",
     "Operational details and exact timeline for the debt transfer to the Federal District"
    ],
-   "sabemos": [
-    "Dario Durigan stated that the BRB plan includes segregation of about R$ 24 billion related to judicial deposits and exposure to Banco Master.",
-    "The liability will be removed from the institution's balance sheet and assumed by the Government of the Federal District."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "Formal approval of the measure by oversight bodies",
-    "Detailed schedule for the debt transfer"
+    "Formal approval of the measure by regulatory bodies and the Supreme Court",
+    "Detailed timeline for the debt transfer"
    ],
    "anote": [
     {
      "quando": "2026-12-17T14:54:00-03:00",
-     "texto": "Announcement of the BRB solution proposal by Dario Durigan (Finance Minister) at a press briefing."
+     "texto": "Treasury Secretary Dario Durigan announces the proposed BRB solution during a press conference."
+    },
+    {
+     "quando": "2026-12-17T16:00:00-03:00",
+     "texto": "Governor Celina Leão declares that BRB will remain publicly controlled and that the agreement will be submitted to the STF."
     }
    ],
    "entenda": [
-    "Asset segregation: a transaction that moves assets or liabilities from a company to a separate entity, isolating risk.",
-    "Liability: a financial obligation that the institution must settle, such as debts or judicial deposits."
+    "Patrimonial segregation: an operation that transfers assets or liabilities from a company to a separate entity, isolating risks.",
+    "Liability: a financial obligation that an institution must pay, such as debts or judicial deposits."
    ],
    "contexto": [
-    "BRB faced a liquidity crisis due to judicial liabilities and exposure to Banco Master, prompting a search for a solution that isolates these risks.",
-    "The R$ 24 bn segregation represents roughly 30% of the bank's total assets, a level that could jeopardize its credit‑granting capacity if left on the books."
+    "BRB faced liquidity pressure due to judicial liabilities and exposure to Banco Master, prompting efforts to isolate these risks.",
+    "The R$ 24 billion segregation represents roughly 30% of the bank's total assets, an amount that could otherwise compromise its lending capacity."
    ]
   },
   "chapeu": {
@@ -54919,6 +54921,18 @@
     "titulo": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2ZTdzdFd1ZRdzlVTTA1akJnQmlXeFozUUlENDFpaVFMZlQ2SUs3VUptTVAxeGZnZVU0Q2xIRmRoRjRGaktFMHktUkp4ZnFsRG1sczMyUWtUaFh0UF90b182dElNWG4zS19rYURwbVpTNkpJODVDQUp4VDNCd0pVYm56b2VoRjdUVUZPV1Nnb2lWdnBPSFY2NFFyVHMwOUlNU1NLSVlWVTBZR0x4aEFFMmhOYmhCOHBUT2h2YXBIdDFLZjRwOFE?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "BRB continuará público após acordo para enfrentar crise, diz Celina",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-celina",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "BRB continuará público após acordo para enfrentar crise, diz governadora do DF",
+    "url": "https://www.infomoney.com.br/politica/brb-continuara-publico-apos-acordo-para-enfrentar-crise-diz-governadora-do-df/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -56343,6 +56357,183 @@
     "nome": "Exame",
     "titulo": "Sem concorrentes, Inframerica vence leilão de R$ 2,1 bi do Aeroporto de Brasília",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjg0akhEMTZOQUhMak9xTEpzLW9kZzdxQ200TEFtZGdSYVAzTGV3ckZwdVhsNFVkazNTdTRKTEd6dXRnYjdpdzl6c1BTaVc1N1MtemM2eG1fSDJxTGNIR3plX0x4NkpSU20tVWczUTlLczcwdndXQWxVc09aTks5YWVZV0QyMXdwSWFTa25MbUJUZGwtNDdzSjhkTmlEUktZV3BVUm5ob0NMNlpQRUJqbXpKZXUtbE12cUE?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-gilmar-mendes-propoe-proibir-liminar-d875c1",
+  "slug": "stf-gilmar-mendes-propoe-proibir-liminares-cruzadas-entre-ministros-d875c1",
+  "publicado_em": "2026-12-17T22:16:18Z",
+  "atualizado_em": "2026-12-17T22:16:18Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico / CartaCapital",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF: Gilmar Mendes propõe proibir liminares cruzadas entre ministros",
+   "linha_fina": "Medida surge após decisões conflitantes no tribunal e busca estabelecer novas regras de conduta interna.",
+   "corpo": [
+    "O ministro do Supremo Tribunal Federal (STF) Gilmar Mendes apresentou uma proposta para proibir que magistrados da corte derrubem liminares concedidas por seus colegas de tribunal. A iniciativa ocorre na esteira de episódios recentes de entendimentos divergentes e decisões individuais conflitantes dentro do próprio colegiado, contexto que ganhou repercussão após desdobramentos jurídicos envolvendo o ex-deputado Deltan Dallagnol.",
+    "Além da proposta de vedação a esses atos singulares, a discussão sobre o tema foi encaminhada para apreciação em uma sessão extraordinária convocada no tribunal. A intenção é debater o alcance das decisões monocráticas e buscar maior uniformidade e segurança jurídica nos procedimentos internos da mais alta corte do país."
+   ],
+   "por_que_importa": "Mudanças nos procedimentos internos do Supremo afetam a previsibilidade de decisões de grande impacto político e econômico, influenciando a segurança jurídica para investidores e agentes de mercado.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A efetiva aprovação e os termos finais do novo regimento ou entendimento interno que será debatido pelos ministros."
+   ],
+   "anote": [],
+   "entenda": [
+    "Liminar: Decisão provisória concedida por um juiz para suspender os efeitos de um ato até que o mérito seja julgado definitivamente.",
+    "Decisão monocrática: Aquela tomada por um único ministro, sem passar pelo plenário ou turma da corte."
+   ],
+   "contexto": [
+    "Decisões individuais monocráticas no STF frequentemente geram debates sobre a concentração de poder e a celeridade em relação ao plenário, impactando temas sensíveis da agenda institucional."
+   ]
+  },
+  "en": {
+   "titulo": "STF: Gilmar Mendes proposes ban on cross-injunctions among justices",
+   "linha_fina": "Proposal follows conflicting decisions within the court and aims to establish new internal conduct rules.",
+   "corpo": [
+    "Supreme Federal Court (STF) Justice Gilmar Mendes introduced a proposal to bar justices from overturning injunctions issued by their peers. The initiative follows recent episodes of divergent interpretations and conflicting single-judge rulings within the court, a dynamic that gained traction after legal developments involving former congressman Deltan Dallagnol.",
+    "In addition to proposing a ban on these individual rulings, the discussion was forwarded to a newly convened extraordinary session at the court. The goal is to debate the scope of single-judge decisions and seek greater consistency and legal certainty in the court's internal procedures."
+   ],
+   "por_que_importa": "Changes to internal Supreme Court procedures affect the predictability of rulings with major political and economic impact, influencing legal certainty for investors and market participants.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The actual approval and final terms of the new internal rules or understanding to be debated by the justices."
+   ],
+   "anote": [],
+   "entenda": [
+    "Injunction: A provisional decision granted by a judge to suspend the effects of an act until the merits are definitively judged.",
+    "Single-judge ruling: A decision made by a single justice without going through the full bench or chamber of the court."
+   ],
+   "contexto": [
+    "Single-judge decisions in the STF frequently spark debates regarding the concentration of power and speed compared to the full bench, impacting sensitive topics on the institutional agenda."
+   ]
+  },
+  "chapeu": {
+   "pt": "STF",
+   "en": "STF"
+  },
+  "empresa": null,
+  "tags": [
+   "stf",
+   "gilmar-mendes",
+   "justica",
+   "brasil",
+   "politica"
+  ],
+  "entidades": [
+   "Gilmar Mendes",
+   "Deltan Dallagnol",
+   "Supremo Tribunal Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF",
+    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTmt4ZnQyTWJYa0tIcjVVb1Rvdld2ekxEM1dmZWdfRURMdE5qc253UkRtZi01MjVxZFZ6VUswMzR1R1F2Qnk2NkNFZko2ZmZ1LUVNRkZDNnhqNTVfellIdEdRZkFvRzIzWFhFb1N0dUJTcTh2bFhGbTY5Ri1tM1hnY3ktbDF4SS1iVHpuemhpVjlQaElBRkIxa3Iwb0pCWm1HMURDaDA5Y053Z2VLV1hwQV91eFRyRWNRcTk2Y0FOakowRGRzRWpHbXR1MnNpNUt0X0N2eEd2aDQ2TmpXSmY1Zi13N3p4ZFBJaHVsaGtmMUotUndHV3dXUl91TGrSAYsCQVVfeXFMUDRaMW1FbnBHMVlId0FJb2RBNlhHMXdJWVM2ZXI3MG82bEJhZFkwZmhFNU13MndRUUFsME1xa01nZ05jbWd1NkhCaXJRZk4zUWFubWI4SW9hZ2FoQzY5MTVUOFF6NlN3VlR3R2FaUkp6WGJuekF1aGJXRjhWelUxY1pPUWNhUmU3aFp6ZFpVRzVTdjhHdWJlZTZ5MGdodlZidkI2LVZxbGpqcXNaR0xHUFFhXzNOd0RYSVZ5UHQ4b1Q2WGowbDlVUmFZZ3VfdnhDbGtpeG9Rbmo3d0ZXazhnMU0wNm9LUHZacHduenNrMjJZR3pPN1dYYkVkTUlGcE1UamltbjdYdkxFZmd3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CartaCapital",
+    "titulo": "Gilmar Mendes reage a Fux e propõe veto a decisões individuais contra atos de outros ministros",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGg4bXVJck1VaWdzOHJoQmNwWVhMbGZUZmwwbVJqc3hYenNqTU9ncURPMmVVNmh5RmE1WF9uUFhPQXJqbllmbFNTbjc5NUJHUkpNdGNlY2d2Zmc2NTJ0VmQwMV9SZ0t3N2swNEFjNDhrQjQ1aUNJanNVdlpLQ1JBQjZ3amozYmNiZElBVEJTNHhTUUpVbkdyLWhRZDhfeFlLbUI3ckFDYUduZDQyVlR1SzVBY0JKTWg3RWZsYlpNVmJXTm10ZXJVLUQ5czhCQ1Fn?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petroleo-cotacoes-avancam-4-com-tensoes--4c2035",
+  "slug": "petroleo-cotacoes-avancam-4-com-tensoes-no-oriente-medio-4c2035",
+  "publicado_em": "2026-12-17T22:16:33Z",
+  "atualizado_em": "2026-12-17T22:16:33Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petróleo: Cotações avançam 4% com tensões no Oriente Médio",
+   "linha_fina": "Preços da commodity sobem em meio a preocupações com o abastecimento e riscos gerados por ataques a petroleiros na região.",
+   "corpo": [
+    "As cotações internacionais do petróleo registraram alta de 4% nesta sessão. O movimento foi impulsionado pelo aumento das tensões geopolíticas no Oriente Médio.",
+    "A escalada no cenário de risco incluiu episódios de ataques a petroleiros na região, o que elevou as apreensões do mercado quanto à segurança das rotas de navegação e à estabilidade no fluxo global de suprimentos."
+   ],
+   "por_que_importa": "A alta nas cotações do petróleo impacta diretamente os custos globais de energia, podendo exercer pressão inflacionária sobre combustíveis e derivados em diversas economias e influenciar os custos logísticos internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Ataques a embarcações em rotas estratégicas de petróleo geram temores de interrupção no fornecimento global, o que encarece o produto rapidamente nos mercados internacionais."
+   ],
+   "contexto": [
+    "A volatilidade nos preços do petróleo costuma responder de forma imediata a qualquer sinal de instabilidade em rotas estratégicas de transporte da commodity, como o Oriente Médio."
+   ]
+  },
+  "en": {
+   "titulo": "Oil: Prices rise 4% amid Middle East tensions",
+   "linha_fina": "Commodity prices climb as supply concerns and risks from tanker attacks in the region mount.",
+   "corpo": [
+    "International oil prices recorded a 4% increase during the session. The movement was driven by escalating geopolitical tensions in the Middle East.",
+    "The heightened risk environment included reports of attacks on oil tankers in the region, raising market concerns regarding navigation safety and the stability of global supply flows."
+   ],
+   "por_que_importa": "Higher oil prices directly impact global energy costs, potentially exerting inflationary pressure on fuels and derivatives across various economies and influencing international logistics expenses.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Attacks on vessels in key oil transit routes raise fears of global supply disruptions, quickly driving up prices in international markets."
+   ],
+   "contexto": [
+    "Oil price volatility typically reacts immediately to any sign of instability in strategic transport routes, such as the Middle East."
+   ]
+  },
+  "chapeu": {
+   "pt": "Petróleo",
+   "en": "Oil"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "oriente-medio",
+   "geopolitica",
+   "commodities"
+  ],
+  "entidades": [
+   "Oriente Médio"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Petróleo sobe 4% com tensões no Oriente Médio",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUpyNVpybURzZUNsT3hwV2Y0bVVhTHdwekNXaTRIQ0tJSktva00zaktjc0xkUjhWMXM0b1BtbEs5SVpKLVFWNXpvc3pMQlNCU0x1eFVMYTVjcWdmMUlPanhTU1hkUWJYSlJmVXJTdzJ1a1gtWVRCdVVaaHZHSTlad2hUb0xON0FXd2NuQmotdzlHVTVLYThvel9zaXh3ZFpfV3pOdFpzQ3VoUjVNRVHSAbwBQVVfeXFMTnU4LUFpZW5jY2FqVzVJbjh5anBHYmFQRTVKZDg2bUVVQXVvcGk0dkstbnc2d2h1eVZRYlJoT052YXJfb2ZuUndaQmhhbW1hY3N3THgweTJnRUZKbEdPd09OaVZCRXNBZjJXSnA0UnV2dGF1RXRFaDRBd2k3RVNrZTRJX2hRTjVzb2VJQ1M1bG1tQkc4YU1iQlZSNDNkSEJIT1lxM25QQ3Zya3dpUmVkb3dvUFhrMzNhY2JBTE8?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
     "tipo": "checagem"
    }
   ],
