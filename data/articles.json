@@ -49563,6 +49563,12 @@
     "titulo": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3hGUkM3bUJOSzFBT3hQVjRSd2xKcTBucUNnTFRUX0F6Y2RHSFp0M3owZmVPTFVoMVhRXzZrVmpTUDRjMFR2b3A1VTBRR3JmaW1DRFJLeDhaRlRMWjgyX2dFbmlKMjMxTldDeXNSZFJUblh4cV9oM2QxcVFkWXV6ZFR2cFBzR24xVks5aFE5WjQ3OHpfdWFCeTB3bTkyVHNrVzJyMkQ2VGFCelpsXzdNNkVOSk4yV2tIZDdidW9XR0RrX1NvYkpTRA?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Relator do PL dos Mercados Digitais vota pela aprovação integral do texto da Câmara",
+    "url": "https://www.infomoney.com.br/politica/relator-do-pl-dos-mercados-digitais-vota-pela-aprovacao-integral-do-texto-da-camara/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -49689,6 +49695,12 @@
     "nome": "Money Times",
     "titulo": "Fux derruba decisão de Dino e determina diplomação de Deltan Dallagnol",
     "url": "https://www.moneytimes.com.br/fux-derruba-decisao-de-dino-e-determina-diplomacao-de-deltan-dallagnol-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Fux manda TRE do Paraná diplomar Deltan Dallagnol como senador",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-tre-do-parana-diplomar-deltan-dallagnol-como-senador",
     "tipo": "noticia"
    }
   ],
@@ -50376,7 +50388,7 @@
   "id": "camara-aprova-urgencia-para-projeto-de-l-200ae7",
   "slug": "camara-aprova-urgencia-para-projeto-de-lei-que-regulamenta-inteligenci-200ae7",
   "publicado_em": "2026-12-16T20:48:39Z",
-  "atualizado_em": "2026-12-16T20:48:39Z",
+  "atualizado_em": "2026-12-17T01:18:07Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -50388,45 +50400,47 @@
   "origem": "Portal da Câmara dos Deputados e grandes veículos de imprensa",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Câmara aprova urgência para projeto de lei que regulamenta inteligência artificial",
-   "linha_fina": "Plenário da Casa votou o requerimento para acelerar a tramitação do marco legal da IA nesta segunda-feira.",
+   "titulo": "Relator protocola parecer para projeto que regulamenta inteligência artificial na Câmara",
+   "linha_fina": "Apresentação do relatório ocorre após o plenário da Casa aprovar a urgência para a tramitação do marco legal da tecnologia.",
    "corpo": [
-    "A Câmara dos Deputados aprovou, por 298 votos a 145, o requerimento de urgência para a tramitação do projeto de lei que estabelece o marco regulatório da inteligência artificial no Brasil. A votação ocorreu no plenário da Casa.",
-    "Com o regime de urgência aprovado, a proposta ganha prioridade na pauta de deliberações, dispensando prazos regimentais habituais e permitindo que o texto seja votado diretamente no plenário, sem passar por todas as comissões temáticas de forma tradicional."
+    "A Câmara dos Deputados registrou o protocolo do parecer do relator para o projeto de lei que estabelece o marco regulatório da inteligência artificial no Brasil.",
+    "A movimentação ocorre na sequência da aprovação do requerimento de urgência para a proposta, que recebeu 298 votos favoráveis e 145 contrários em votação realizada no plenário da Casa.",
+    "Com o regime de urgência chancelado e o parecer protocolado, o texto ganha prioridade na pauta de deliberações, dispensando prazos regimentais habituais e permitindo a análise direta pelos deputados."
    ],
    "por_que_importa": "A regulamentação da inteligência artificial define as diretrizes jurídicas para o desenvolvimento e uso de tecnologias no país, impactando investimentos corporativos, inovação e o cumprimento de normas de proteção de dados e direitos autorais.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "O teor final do relatório e os prazos específicos para a votação do mérito da proposta em plenário ainda não foram definidos."
+    "A data exata para a apreciação do mérito da proposta em plenário ainda será definida pela Mesa Diretora e colégio de líderes."
    ],
    "anote": [],
    "entenda": [
     "O regime de urgência é um instrumento regimental que permite acelerar a análise de projetos de lei, dispensando prazos e exigências normativas para que a votação ocorra diretamente no plenário."
    ],
    "contexto": [
-    "O requerimento de urgência acelera o rito legislativo, permitindo que a proposta de marco legal da IA avance mais rapidamente no Congresso Nacional."
+    "O protocolo do parecer representa a formalização do texto que servirá de base para os debates e votação do mérito no Congresso Nacional."
    ]
   },
   "en": {
-   "titulo": "Chamber approves urgency for bill regulating artificial intelligence",
-   "linha_fina": "Lower house voted on the request to accelerate the processing of the AI legal framework on Monday.",
+   "titulo": "Rapporteur files report for artificial intelligence regulatory bill in Brazil's House",
+   "linha_fina": "Submission of the opinion follows the legislative body's approval of expedited status for the technology's legal framework.",
    "corpo": [
-    "The Brazilian Chamber of Deputies approved, by 298 votes to 145, the urgency request for the processing of the bill that establishes the regulatory framework for artificial intelligence in the country. The vote took place on the house floor.",
-    "With the urgency regime approved, the proposal gains priority in the deliberative agenda, bypassing standard regulatory deadlines and allowing the text to be voted on directly in the plenary without going through all thematic committees in the traditional manner."
+    "Brazil's Chamber of Deputies registered the filing of the rapporteur's opinion for the bill establishing the regulatory framework for artificial intelligence.",
+    "The step follows the approval of the expedited processing request for the proposal, which secured 298 favorable votes against 145 in a plenary session.",
+    "With the urgency status granted and the report filed, the measure gains priority on the deliberative agenda, bypassing standard procedural timelines to allow direct floor voting."
    ],
-   "por_que_importa": "The regulation of artificial intelligence defines the legal guidelines for the development and use of technologies in the country, impacting corporate investments, innovation, and compliance with data protection and copyright rules.",
+   "por_que_importa": "The regulation of artificial intelligence sets legal guidelines for the development and use of technologies in the country, impacting corporate investments, innovation, and compliance with data protection and copyright rules.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The final content of the report and specific deadlines for voting on the merits of the proposal in the plenary have not yet been defined."
+    "The exact date for the floor vote on the merits of the proposal has yet to be scheduled by leadership."
    ],
    "anote": [],
    "entenda": [
-    "The urgency regime is a parliamentary tool that accelerates the review of bills, bypassing standard deadlines so that a vote can take place directly on the floor."
+    "Expedited status is a procedural tool that accelerates the review of bills, waiving standard deadlines and requirements for direct voting on the floor."
    ],
    "contexto": [
-    "The urgency request accelerates the legislative process, allowing the AI legal framework proposal to advance more rapidly through the National Congress."
+    "The filing of the report formalizes the text that will serve as the basis for debates and voting on the merits in the National Congress."
    ]
   },
   "chapeu": {
@@ -50475,6 +50489,12 @@
     "titulo": "Câmara aprova regime de urgência para marco legal da IA",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVZ5bThPcHFBcjh0SllZNlp6UzBiVk1vZ3NzX2hDQ19iU1BRMUVGSUZJQk9aMU51T05HNGJaUTZtU2lfU1BzN1IwdmFDeVJkSjgxc0NmUWhwNVIzSldjOHFEcFRIaE1KSFMwckZpenJubG1Fb0JwOXdwQ2tfUG0tMEZ6cERrNHBodVNESDMyb191TnlrYUpRUkp3bkl1QzA5cFE?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Relator de projeto que regulamenta IA protocola parecer",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWG9nY0FQOXAtOWIyWHk2TEdWWnlmbElsYm5zb0JPSW90NkdDbnFiZ2NtX3pIVjhSMTRlMjYxaklNVVhHT3Nna3NzM1pvak9QLUxDMzNmNzlNV3pHZGh6bjFPWHh6eDdSMzluN2N1Uy05cnU1QkQ4Q1FvSW1mS0NFU2tkZmlyR0NpUG4xTDNlMzQ1Wl9Gckp0ZTRlczJfaFphR1BSWXhEZHJ0amJNcTdLNjRPZ9IBwgFBVV95cUxPcWwteGlMNFloa1pyc3AtVEo4ZXRxazQtVW1Oako3VnQzRThtdTJDeFFhTVB0TnNPXzlIMXR1MzBpUEEwTldhZ3lZcXk4bFlrYU9ZMmFLdlo0dmFReWNFS1dDMnQ3TFd1WjE2R1VqSDAwR081bzBsNzJTbmdPVlVFOHRWWjk5Q1FxRnZLVjh2SWpKYm1jcmJGb3ZtRmJkYW1UZXc1bHc4WnpESkVDYUhPbkp1RWJNdkpZcnVZZkQ5VzFlZw?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -51228,6 +51248,54 @@
     "titulo": "Asia Stocks Slip As AI Doubts Meet Rate Jitters",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkhpLUFIcUdyaENhSXl2cHBZNUNBd3lNOHJhcGh0Ny1pZ04zZDR6cEl0UGlPSk5fQ0M5LU9ycFBxWVdZUVE4WXZRTkVVS2ljT3RVTFMzTzFvUUZXeDZ5UDNPUFRyN2tCVFZ5cGJoMTV4T0lXc2pKX2FRa1V3Nm1VbHZn?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "ADVFN",
+    "titulo": "Ibovespa sobe após quatro quedas consecutivas, com recuperação de Wall Street e avanço dos bancos",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMlFLTnJTdXl0MFNmNWhfQUN4a1ptTV9rbmhuRS1XZVF5c3JGMTdqb2hsRmU3cUp3NWt3YzdRdnJEVXdQYkJaMkk2QXA2TVF3emRkN0Q5VXlPQ3NvcnNOZlNhdDBSc3NDSXc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "ADVFN",
+    "titulo": "Ibovespa sobe após quatro quedas consecutivas, com recuperação de Wall Street e avanço dos bancos",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcW5GYkxUZGtZMDNyVVF2UVhnS21lWkJNSWxVU1pwV293eGxuSVloLWJiN2JLOEh4VjI2WHhrWG82T0tWUU10czNQSXltZEtOT3hQZUN2QzM4SjZhWVpXc0tTS285bzJYVEhBV0FPZDItcmlpVzNoSWxicGltV1oydUtLR2JFeTVhNHFINlQ5cnljbjQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agrolink",
+    "titulo": "Dólar fecha a R$ 5,77 e Ibovespa sobe 0,70% nesta quarta-feira",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmUzdDlwdExvN1JWSVJMSDV0Uzl0Q3dfRFlwWjBWdzdfR3NPbGp2VmYwZzFTNE1namVyaEptaW5UTi16VnJMaHlqbFZXTDFvSHhZeGt1bm4zbHljTk82LXJaVmsyR2VzT1NyOE4wTGZTOEdRSVN1RDdlSC1LWVdocEhoT0tBNmltMjRzVnNvMHlWYXEzTEVUYnhHT19GcWw3eUduakFfMFFYQk1pbjIzcg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agrolink",
+    "titulo": "Milho amplia perdas na B3 e em Chicago nesta quarta-feira",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV0VDVjB5T1VZOEsyd0hMd2tYRFNGYzNwOGhsZ2YyR0lTdVBLQUJpRGY1Ung3MlVzUDlMWUJacTZRNFhJUlRocmUyakRObTEwbzZjY3BsVmJMQTIxd0ZYazBMYm5la1RrT1NDcy1WbVNzSlo3RzNjX05JTFVGTmQyOUJSQzlYc1JTQUdMc2Z3aThUMXQ0TTdBcGRrNGsxSWZ5RHJJQnZxWEVmUQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Tribuna do Paraná",
+    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0t4OEg3TS1aT3JualVqSTMyVlVBdDRhTEFjVFVTVktDNUJlaWNqM0djd1FkalRfVVd2U29MMmhyNGNsYkMxQTlPUlVZTGU2bzBac2ZRS1NvZXhLenBCd0ZDT05wSmRTOXcyTjhZNDFmZFVxZ2FQMU91dkVMeTBXeURWcC1UQmtleVNOeGFnckFHY0dTUXVrNFNOTE1hX0VPM3BOTXNXONIBrAFBVV95cUxOTEpjRDhzTVdtckNuUGhWWU9DZzhZd1ZDSlYzSG41YzhxcUczWmFuSW5JSno4RXhGWnlpTVU4MU9lRkhXQndiMFNXS29EZG5tVURhMVg5Y2NfMHNqMm5SczFrdHZMamJPX0p5ZXNxRkZzNXozT0dnUkQzby0zNE55LXhrOGdJbEFMekJYb1hrX19pNHYtbWtrM3l2TUptSUdMQVFaVXRLcnZOdF9C?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de Pernambuco",
+    "titulo": "Ibovespa sobe 0,7% e interrompe sequência de quatro quedas",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdy1CQmJTZjRkampZRWtieDBMMGYxUU50Z0d2QU96TzhBNHpjcG05eGFwOTJjSmF0MFplQ3lsODFzLXBUSkhjNGd1a0dxZVhoY0o3OWU2TndzSGJ4SFZsTHRRZ3dDbmcxNnZFdFlmNzJPc1dyelZxbjlkWFVwNWpZV2NNNkNGb0tnTU9qVWRUYjJGdEprUzRSOUpoWDFEaWNxY1HSAaYBQVVfeXFMUC1tUXkxS3VVNXNvalNFenF6TTFsZ3RDN0Znb2M3cHdHR2IzNl8zSVlIakNwalNJQUlHUWtqQ19UU2hqZkFjdGtHUWFrSFFYdll4VHRHZ1NUNy00cWNGclk4YVlFREhOdC0wZ0o3SVoyYWl5eG5TdFVEQURZV1VuVHJYX2xmV1ljX2hJc3J2Z0daSHh6dXNFYldlTkFaeGx4TFNkbUVrUQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Suno - Investimentos Inteligentes",
+    "titulo": "Ibovespa enfim reage, CSN (CSNA3) dispara 5% e Americanas (AMER3) salta 12%",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQWJrT1U3QU54SXp6NXNxOGpqUkNkQUMzckNHLVEtS1RiUktiQ1FGUUFDbmkzX1l0cUtkd1JqQmo4QXg1dnBNdldDRU51N1FQSUdZc0V5X2NnWFN3SHJrTWlTTGI1N0JZWU1OUjZhdS1pMFYyd05KRkFaONIBgAFBVV95cUxPTGw3T3g2UDhHYVZpa3lxTjJMc25GMkxORndtVTBBSDViMFVQSlpmcUQyVVljU2J0eThDNEJyMjRVNUZDdjRiV0xGNXo2eFlPVTVmQU01TmdkU1VBdDlZbXZ5TUd4MGdnbUlpcmZMRk90eDkyS3NDLWRrXzlmMzIzbA?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null,
@@ -51487,7 +51555,7 @@
   "id": "aneel-aprova-corte-na-tarifa-de-itaipu-e-e9cf7b",
   "slug": "aneel-aprova-corte-na-tarifa-de-itaipu-e-orcamento-para-subsidios-e9cf7b",
   "publicado_em": "2026-12-16T23:19:03Z",
-  "atualizado_em": "2026-12-16T23:19:03Z",
+  "atualizado_em": "2026-12-17T01:20:42Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -51499,11 +51567,11 @@
   "origem": "Valor Econômico e CNN Brasil",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Aneel aprova corte na tarifa de Itaipu e orçamento para subsídios",
-   "linha_fina": "Agência reguladora definiu redução de 27,7% na tarifa da hidrelétrica para 2027 e fixou montante para encargos do setor elétrico.",
+   "titulo": "Aneel aprova redução provisória de 27,7% na tarifa de Itaipu para 2027",
+   "linha_fina": "Agência reguladora fixou o Custo Unitário do Serviço de Eletricidade da hidrelétrica em US$ 12,76 por kW ao mês, valor que vigorará enquanto Brasil e Paraguai negociam parâmetros definitivos.",
    "corpo": [
-    "A Agência Nacional de Energia Elétrica (Aneel) aprovou a redução de 27,7% na tarifa de Itaipu para o ano de 2027. O corte altera os custos associados à energia gerada pela usina hidrelétrica binacional.",
-    "Em paralelo, a autarquia também estabeleceu o orçamento voltado aos subsídios do setor elétrico para o mesmo período de 2027, fixado em R$ 56,4 bilhões."
+    "A Agência Nacional de Energia Elétrica (Aneel) aprovou nesta quarta-feira (16) a redução de 27,7% na tarifa provisória de Itaipu para o ano de 2027. O Custo Unitário do Serviço de Eletricidade (Cuse) da usina hidrelétrica binacional foi fixado em US$ 12,76 por kW ao mês, ante o patamar anterior de US$ 17,66/kW mensais.",
+    "A decisão foi adotada de forma provisória, uma vez que os governos do Brasil e do Paraguai seguem em negociação sobre os parâmetros definitivos e a revisão do Anexo C do Tratado de Itaipu. Em paralelo, a autarquia também estabeleceu o orçamento voltado aos subsídios do setor elétrico para o mesmo período de 2027, fixado em R$ 56,4 bilhões."
    ],
    "por_que_importa": "Alterações nas tarifas de Itaipu e no volume de subsídios afetam diretamente os encargos setoriais e os custos repassados às contas de luz de consumidores em todo o país.",
    "o_que_nao_se_confirmou": [
@@ -51511,6 +51579,7 @@
    ],
    "sabemos": [],
    "em_aberto": [
+    "Definição de um acordo definitivo sobre a tarifa de Itaipu entre os governos do Brasil e do Paraguai.",
     "Impacto individualizado do novo patamar tarifário nas diferentes regiões de distribuição de energia do país."
    ],
    "anote": [],
@@ -51522,26 +51591,27 @@
    ]
   },
   "en": {
-   "titulo": "Aneel approves Itaipu tariff cut and subsidy budget",
-   "linha_fina": "Regulatory agency sets a 27.7% reduction in the hydroelectric plant's tariff for 2027 and establishes funds for power sector subsidies.",
+   "titulo": "Aneel approves provisional 27.7% cut in Itaipu tariff for 2027",
+   "linha_fina": "Regulatory agency set the hydroelectric plant's electricity service unit cost at US$ 12.76 per kW per month, a figure that will apply while Brazil and Paraguay negotiate definitive parameters.",
    "corpo": [
-    "Brazil's electric power regulator, Aneel, approved a 27.7% reduction in the Itaipu hydroelectric plant tariff for the year 2027, altering the costs associated with the binational facility.",
-    "Simultaneously, the agency also established the electric sector subsidy budget for the same 2027 period, fixed at R$ 56.4 billion."
+    "Brazil's National Electric Energy Agency (Aneel) approved on Wednesday (16) a provisional 27.7% reduction in the Itaipu tariff for 2027. The Unit Cost of Electricity Service (Cuse) of the binational hydroelectric plant was set at US$ 12.76 per kW per month, down from the previous level of US$ 17.66/kW per month.",
+    "The decision was adopted provisionally as the governments of Brazil and Paraguay continue negotiations regarding definitive parameters and the revision of Annex C of the Itaipu Treaty. Simultaneously, the regulatory agency also established the budget for electric sector subsidies for the same period in 2027, set at R$ 56.4 billion."
    ],
-   "por_que_importa": "Adjustments to Itaipu tariffs and subsidy volumes directly affect sector charges and the costs passed on to electricity bills for consumers nationwide.",
+   "por_que_importa": "Changes to Itaipu tariffs and the volume of subsidies directly affect sector charges and the costs passed on to electricity bills for consumers nationwide.",
    "o_que_nao_se_confirmou": [
     "Specific details on the final impact of the Itaipu tariff on end consumers beyond the approved percentage."
    ],
    "sabemos": [],
    "em_aberto": [
-    "Individualized impact of the new tariff level across the country's various electricity distribution regions."
+    "Reaching a definitive agreement on the Itaipu tariff between the governments of Brazil and Paraguay.",
+    "Individualized impact of the new tariff level across different energy distribution regions in the country."
    ],
    "anote": [],
    "entenda": [
-    "Electric sector subsidies are charges embedded in power rates that fund public policies, incentivized energy sources, and tariff discounts for specific consumer groups."
+    "Electric sector subsidies are charges embedded in energy tariffs that fund public policies, incentivized sources, and tariff discounts for specific consumer groups."
    ],
    "contexto": [
-    "Aneel decisions regarding Itaipu and tariff subsidies influence pricing structures and charges embedded in electricity rates paid by households and businesses."
+    "Aneel's decisions regarding the Itaipu plant and tariff subsidies influence price formation and charges embedded in electricity rates paid by households and businesses."
    ]
   },
   "chapeu": {
@@ -52030,7 +52100,7 @@
   "id": "anvisa-suspende-importacao-de-insumos-pa-86d2d1",
   "slug": "anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-manip-86d2d1",
   "publicado_em": "2026-12-17T00:19:18Z",
-  "atualizado_em": "2026-12-17T00:19:18Z",
+  "atualizado_em": "2026-12-17T01:18:28Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -52046,7 +52116,7 @@
    "linha_fina": "Medida cautelar vale por 270 dias e busca reforçar a segurança após perícia identificar irregularidades e falsificações.",
    "corpo": [
     "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu temporariamente, de forma cautelar e por 270 dias, a importação de insumos farmacêuticos ativos (IFAs) destinados a farmácias que manipulam medicamentos da classe dos agonistas de GLP-1, conhecidos como canetas para obesidade. O objetivo é pausar a entrada dos compostos até que sejam revistos os critérios regulatórios do setor.",
-    "O colegiado da agência apontou a necessidade de atualizar as normas para todas as etapas de manipulação de medicamentos estéreis. Até então, a manipulação de canetas com tirzepatida, princípio ativo do Mounjaro, era permitida apenas como exceção para doses específicas ou casos de alergia. Já a semaglutida, presente no Ozempic e no Wegovy, não podia ser manipulada por ter origem biotecnológica.",
+    "O colegiado da agência apontou a necessidade de atualizar as normas para todas as etapas de manipulação de medicamentos estéreis. Até então, a manipulação de canetas com tirzepatida, princípio ativo do Mounjaro, era permitida apenas como exceção para doses específicas ou casos de alergia. Já a semaglutida, presente no Ozempic e no Wegovy, não podia ser manipulada por ter origem biotecnológica. Na mesma decisão, a Anvisa rejeitou uma proposta que criava novas regras para a manipulação dessas substâncias, com a maioria dos diretores entendendo que as regras propostas apresentavam lacunas.",
     "Segundo a Anvisa, estabelecimentos utilizavam brechas para produzir os itens em larga escala e comercializá-los sem prescrição médica. Entidades como a Sociedade Brasileira de Endocrinologia e Metabologia (SBEM), a Sociedade Brasileira de Diabetes (SBD) e a Associação Brasileira para o Estudo da Obesidade e da Síndrome Metabólica (ABESO) alertaram para riscos associados à oferta de protocolos padronizados e estoques para aplicações sucessivas.",
     "Um relatório da Polícia Federal divulgado no mesmo dia revelou irregularidades em 341 canetas de GLP-1 apreendidas ao longo do ano. O levantamento identificou frascos sem princípio ativo, substâncias não informadas, misturas indevidas e indícios de falsificação em produtos oriundos de farmácias de manipulação.",
     "Para Thiago Campo, diretor da Anvisa, a dimensão das importações e as insuficiências nos controles sanitários recomendam a interrupção do ingresso de novos quantitativos. O diretor-presidente da agência, Leandro Safatle, afirmou que os requisitos atuais possuem lacunas técnicas diante das rápidas mudanças tecnológicas do setor.",
@@ -52054,13 +52124,9 @@
    ],
    "por_que_importa": "A suspensão altera a dinâmica do mercado de medicamentos para obesidade ao interromper a oferta de alternativas manipuladas, o que tende a direcionar a demanda exclusivamente para os produtos industrializados de grandes farmacêuticas.",
    "o_que_nao_se_confirmou": [],
-   "sabemos": [
-    "A Anvisa suspendeu por 270 dias a importação de IFAs para canetas emagrecedoras manipuladas.",
-    "A decisão ocorreu após relatório da Polícia Federal apontar fraudes e ausência de princípio ativo em amostras apreendidas.",
-    "A Associação Nacional do Magistral Estéril criticou a medida por considerá-la desproporcional."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "A efetiva revisão das normas de manipulação de medicamentos estéreis pela Anvisa ao longo do prazo de suspensão.",
+    "A efetiva revisão das normas de manipulação de medicamentos estéreis pela Anvisa ao longo do prazo de suspensão, com proposta esperada para a terceira reunião ordinária pública da agência em 2027.",
     "O impacto exato nos estoques das farmácias de manipulação durante o período da medida cautelar."
    ],
    "anote": [],
@@ -52073,34 +52139,30 @@
    ]
   },
   "en": {
-   "titulo": "Anvisa suspends import of active ingredients for compounded weight-loss pens",
-   "linha_fina": "Precautionary measure lasts 270 days and aims to enhance safety after an investigation identified irregularities and counterfeits.",
+   "titulo": "Anvisa suspends import of inputs for compounded weight-loss pens",
+   "linha_fina": "Preventive measure lasts 270 days and seeks to reinforce safety after forensic analysis identified irregularities and falsifications.",
    "corpo": [
-    "Brazil's health regulator, Anvisa, temporarily suspended for 270 days the import of active pharmaceutical ingredients (APIs) used by compounding pharmacies to produce GLP-1 receptor agonist medications, commonly known as weight-loss pens. The goal is to pause the entry of inputs while regulatory criteria for the sector are revised.",
-    "The agency's board highlighted the need to update rules covering all stages of sterile drug compounding. Previously, tirzepatide compounding was allowed only for exceptional cases, while semaglutide could not be compounded due to its biotechnological origin.",
-    "According to Anvisa, some pharmacies exploited loopholes to mass-produce and sell the devices without medical prescriptions. Medical associations warned against standardized protocols and large-scale manufacturing that deviated from personalized medical practices.",
-    "A Federal Police report released on the same day uncovered irregularities in 341 seized GLP-1 pen samples, identifying vials without active ingredients, unlisted substances, and signs of counterfeiting among compounded products.",
-    "Anvisa director Thiago Campo stated that health control deficiencies justify halting new imports, while agency president Leandro Safatle noted that current requirements contain technical gaps regarding technological advancements.",
-    "The National Association of Sterile Compounding (ANME) criticized the suspension as disproportionate, arguing it threatens patient treatments and may stimulate clandestine markets."
+    "Brazil's Health Regulatory Agency (Anvisa) temporarily suspended, as a precautionary measure for 270 days, the import of active pharmaceutical ingredients (APIs) destined for pharmacies compounding GLP-1 receptor agonist medications, known as obesity pens. The goal is to pause the entry of compounds until regulatory criteria for the sector are revised.",
+    "The agency's board pointed out the need to update rules for all stages of compounding sterile medications. Previously, compounding pens with tirzepatide, the active ingredient in Mounjaro, was permitted only as an exception for specific doses or allergy cases. Semaglutide, found in Ozempic and Wegovy, could not be compounded due to its biotechnological origin. In the same decision, Anvisa rejected a proposal that would establish new rules for compounding these substances, with the majority of directors understanding that the proposed rules had gaps.",
+    "According to Anvisa, establishments used loopholes to produce items on a large scale and commercialize them without a medical prescription. Entities such as the Brazilian Society of Endocrinology and Metabology (SBEM), the Brazilian Diabetes Society (SBD), and the Brazilian Association for the Study of Obesity and Metabolic Syndrome (ABESO) warned of risks associated with standardized protocols and stocks for successive applications.",
+    "A Federal Police report released on the same day revealed irregularities in 341 seized GLP-1 pens throughout the year. The survey identified vials without active ingredients, unreported substances, improper mixtures, and indications of falsification in products originating from compounding pharmacies.",
+    "For Thiago Campo, an Anvisa director, the scale of imports and insufficient sanitary controls recommend interrupting the entry of new quantities. Agency CEO Leandro Safatle stated that current requirements have technical gaps in the face of rapid technological changes in the sector.",
+    "In a statement, the National Association of Sterile Magistral (ANME) classified the suspension as disproportionate and advocated for stricter inspection instead of paralysis. The entity argues that the decision puts treatments at risk and may stimulate clandestine trade."
    ],
-   "por_que_importa": "The suspension alters the weight-loss drug market by halting compounded alternatives, which tends to redirect consumer demand exclusively toward industrial products from major pharmaceutical companies.",
+   "por_que_importa": "The suspension alters the dynamics of the obesity drug market by interrupting the supply of compounded alternatives, which tends to direct demand exclusively to industrialized products from major pharmaceutical companies.",
    "o_que_nao_se_confirmou": [],
-   "sabemos": [
-    "Anvisa suspended the import of APIs for compounded weight-loss pens for 270 days.",
-    "The decision followed a Federal Police report identifying fake and substandard samples.",
-    "The compounding sector association opposed the measure, citing risks to patient continuity of care."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "The final revision of sterile drug compounding regulations by Anvisa during the suspension period.",
-    "The exact impact on compounding pharmacies' existing inventories throughout the duration of the measure."
+    "The effective revision of sterile drug compounding rules by Anvisa during the suspension period, with a proposal expected at the agency's third ordinary public meeting in 2027.",
+    "The exact impact on the inventories of compounding pharmacies during the precautionary measure period."
    ],
    "anote": [],
    "entenda": [
-    "GLP-1 receptor agonists: A class of medications that mimic gut hormones to regulate appetite and blood sugar, widely prescribed for obesity and type 2 diabetes.",
-    "Compounding pharmacy: A specialized pharmacy that prepares custom medications tailored to individual patient prescriptions."
+    "GLP-1 receptor agonists: A class of medications that simulate the action of an intestinal hormone, regulating appetite and glucose, widely used in the treatment of obesity and type 2 diabetes.",
+    "Magistral pharmacy: A compounding establishment that formulates medications in a personalized way according to individual medical prescriptions."
    ],
    "contexto": [
-    "The Federal Police survey concluded in November analyzed 341 samples of weight-loss pens, covering both illicit industrial items and suspicious compounded products."
+    "The Federal Police survey concluded in November analyzed 341 samples of weight-loss pens, covering both clandestine industrialized items and suspicious compounded products."
    ]
   },
   "chapeu": {
@@ -52142,6 +52204,111 @@
     "nome": "Exame",
     "titulo": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORG9KSlhXZC0zNm1iT3Z5Q0xhdUtua0V1ZHFlWTg0VjhGal9OdUFCcFhoc2o3ak9hcmtDRjZxTDYwTDYwVU1ST3RYRmI3WFpWRFY2STRfQ1pZd3Z2TmJfMzN3MG1sUlRTT09uOERCeGl0ZUktVllQN0daTzlkU09RdTZwbFZ0TUdwTy1vSnJuckctWjFUbDUwMlpDX0xlNkc2QzFSX2cyUlBDUzBROEYzUllaeUZkUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "senado-dos-eua-aprova-proibicao-de-carro-f7d5df",
+  "slug": "senado-dos-eua-aprova-proibicao-de-carros-chineses-ate-2042-f7d5df",
+  "publicado_em": "2026-12-17T01:18:51Z",
+  "atualizado_em": "2026-12-17T01:18:51Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "CNBC / Automotive News",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Senado dos EUA aprova proibição de carros chineses até 2042",
+   "linha_fina": "Projeto visa proteger mercado automotivo nacional e agora retorna à Câmara dos Representantes.",
+   "corpo": [
+    "O Senado dos Estados Unidos aprovou por unanimidade, nesta quarta-feira (16), um projeto de lei que proíbe a presença de carros chineses no mercado americano até pelo menos 2042. A medida é considerada uma das legislações mais expressivas para o setor automotivo do país em décadas e segue agora para nova análise na Câmara dos Representantes.",
+    "A votação ocorreu após forte pressão de montadoras e de entidades representativas, como a Alliance for Automotive Innovation — que reúne fabricantes como Toyota, General Motors e Volkswagen. O setor argumenta que a importação de veículos chineses representa riscos à segurança nacional e pode resultar em perdas severas de empregos e no fechamento de fábricas locais.",
+    "Durante a tramitação, os parlamentares ajustaram as regras sobre a participação minoritária de investidores chineses em empresas do setor para destravar a aprovação. A legislação prevê ainda que o Departamento de Comércio possa prorrogar o banimento por tempo indeterminado sob a justificativa de segurança nacional.",
+    "O governo da China criticou duramente a medida, classificando-a como protecionista e repressão injustificada. O Ministério das Relações Exteriores chinês afirmou que politizar questões comerciais prejudica a estabilidade das cadeias globais. O avanço da proposta coincide com a marca recorde de 10 milhões de veículos exportados pela China nos primeiros onze meses de 2026."
+   ],
+   "por_que_importa": "O fechamento do maior mercado automotivo do mundo para fabricantes chinesas altera fluxos globais de comércio e redireciona investimentos bilionários do setor para outras regiões, como Europa e América Latina.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Aprovação final do texto ajustado na Câmara dos Representantes e eventual sanção presidencial."
+   ],
+   "anote": [],
+   "entenda": [
+    "Participação minoritária: situação em que investidores detêm uma fração menor de uma empresa sem exercer o controle acionário direto."
+   ],
+   "contexto": [
+    "Os Estados Unidos já aplicam tarifas superiores a 100% sobre veículos elétricos chineses e mantêm restrições desde 2025 para mitigar riscos de monitoramento de dados."
+   ]
+  },
+  "en": {
+   "titulo": "US Senate passes bill banning Chinese cars until 2042",
+   "linha_fina": "Legislation aims to protect the domestic automotive sector and returns to the House of Representatives.",
+   "corpo": [
+    "The United States Senate unanimously approved a bill on Wednesday (16) banning Chinese vehicles from the American market until at least 2042. The proposal is considered landmark automotive legislation and now returns to the House of Representatives.",
+    "The vote follows intense lobbying from major automakers including Toyota, General Motors, and Volkswagen, grouped under the Alliance for Automotive Innovation. Industry representatives argued that Chinese imports threaten national security and risk massive domestic job losses and plant closures.",
+    "During Senate discussions, lawmakers adjusted provisions concerning minority investments by Chinese entities to secure unanimous backing. The legislation also allows the Commerce Department to extend the ban indefinitely on national security grounds.",
+    "The Chinese government strongly criticized the move as protectionist and unjustified, stating that politicizing trade undermines global supply chains. The vote comes as China's annual car exports surpassed 10 million units for the first time during the first eleven months of 2026."
+   ],
+   "por_que_importa": "Closing the world's largest automotive market to Chinese manufacturers alters global trade flows and redirects billions in sector investments toward other regions like Europe and Latin America.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Final approval of the adjusted text by the House of Representatives and subsequent presidential sign-off."
+   ],
+   "anote": [],
+   "entenda": [
+    "Minority stake: when investors hold a fractional share of a company without holding direct operational control."
+   ],
+   "contexto": [
+    "The United States already imposes tariffs exceeding 100% on Chinese electric vehicles and has maintained restrictions since 2025 citing data security risks."
+   ]
+  },
+  "chapeu": {
+   "pt": "Automotivo",
+   "en": "Automotive"
+  },
+  "empresa": null,
+  "tags": [
+   "automoveis",
+   "china",
+   "eua",
+   "comercio",
+   "industria"
+  ],
+  "entidades": [
+   "Senado dos EUA",
+   "Câmara dos Representantes",
+   "Toyota",
+   "General Motors",
+   "Volkswagen",
+   "Alliance for Automotive Innovation",
+   "Ministério das Relações Exteriores da China"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+    "url": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNBC",
+    "titulo": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Automotive News",
+    "titulo": "Senate passes Chinese vehicle ban, sends it back to the House",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc2NwblE1cHo1TW1CamlfeHY3R2NrTkFhVDcwa0RvOG9VQWZ2WWtlYU9wSlo2OV9USXozdU5nMTY5RHExUFJ5czZLekg2d2xEZ05OYVB2bVZkU2FWTllUTWtFTEdKcERJeTRFd29uQzdfSzMwSW1zSGgzN296b3NyVmdjcUxDV3FSdGhFZ3hoWlh1NE9jMWU4?oc=5",
     "tipo": "checagem"
    }
   ],
