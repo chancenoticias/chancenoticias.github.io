@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-17",
-  "chamadas": 155,
+  "chamadas": 172,
   "com_busca": 0
  },
  "editorial": {
@@ -21,18 +21,41 @@
     "etapa": "aguardando_opiniao",
     "criado": "2026-12-15T21:21:44Z"
    },
-   "45": {
+   "49": {
     "artigo": "governo-lula-estuda-taxar-big-techs-e-li-a559a8",
-    "etapa": "aguardando_opiniao",
-    "criado": "2026-12-16T17:50:33Z"
+    "etapa": "aguardando_aprovacao",
+    "proposta": {
+     "comentario_pt": "O atual embate comercial entre Brasil e Estados Unidos traz preocupações para a economia nacional. Diante de tarifas adotadas pelo governo norte-americano, a administração federal avalia medidas de retaliação, como a elevação de tributos sobre remessas ao exterior e restrições à exportação de minerais críticos. A escalada de tensões, em vez de buscar o apaziguamento, pode resultar em maiores dificuldades para o país. É fundamental observar os desdobramentos dessas negociações e o impacto que potenciais barreiras comerciais podem gerar nos setores envolvidos, sem comprometer a estabilidade das relações econômicas internacionais.",
+     "comentario_en": "The current trade clash between Brazil and the United States raises concerns for the national economy. In response to tariffs adopted by the US government, the federal administration is considering retaliatory measures, such as increasing taxes on remittances abroad and restrictions on the export of critical minerals. Escalating tensions, rather than seeking appeasement, could result in greater difficulties for the country. It is essential to observe the developments of these negotiations and the impact that potential trade barriers may generate on the sectors involved, without compromising the stability of international economic relations.",
+     "ajustes": [
+      "Neutralizada a crítica direta à motivação pessoal do governo, mantendo a análise sobre os riscos do embate comercial.",
+      "Removidos termos com viés político e valorativo, baseando o comentário nos fatos da matéria sobre as possíveis retaliações."
+     ],
+     "alertas": [
+      "A afirmação de que o governo atua com base em 'posições pessoais e não compromissos de estado' não é sustentada pela matéria e foi retirada."
+     ]
+    },
+    "opiniao": "O governo tem atuado com base em posições pessoais não compromissos de estado. O embate comercial com Estados Unidos é ruim para o Brasil e ao invés de tentar apaziguar os ânimos o governo tem dobrado a aposta, isso pode resultar em mais dificuldade para o Brasil.",
+    "criado": "2026-12-17T17:47:36Z"
    },
-   "46": {
+   "50": {
     "artigo": "galipolo-ajuste-fiscal-pedido-a-equipe-e-1fbd1b",
-    "etapa": "aguardando_opiniao",
-    "criado": "2026-12-17T17:21:11Z"
+    "etapa": "aguardando_aprovacao",
+    "proposta": {
+     "comentario_pt": "As declarações recentes do presidente do Banco Central sobre a complexidade do ajuste fiscal refletem um debate recorrente entre a condução econômica e a realidade orçamentária. Enquanto a autoridade monetária aponta que o pacote fiscal sinaliza avanços para as contas públicas, agentes de mercado mantêm cautela diante da rigidez das despesas indexadas. O desafio central reside na necessidade de escolhas estruturais para viabilizar o equilíbrio fiscal, em meio a pressões persistentes sobre os gastos do Estado.",
+     "comentario_en": "Recent statements by the central bank president regarding the complexity of fiscal adjustment reflect a recurring debate between economic management and budgetary reality. While the monetary authority points out that the fiscal package signals progress for public accounts, market agents remain cautious in the face of rigid indexed expenditures. The core challenge lies in the need for structural choices to enable fiscal balance, amid persistent pressures on state spending.",
+     "ajustes": [
+      "Neutralizada a inclinação política e pessoal do editor (opinião sobre a falta de força de vontade do governo) para manter o tom sóbrio e sem viés, alinhando o comentário aos fatos da matéria sobre rigidez orçamentária e trade-offs."
+     ],
+     "alertas": [
+      "A afirmação do editor sobre a falta de 'força de vontade' do governo não foi sustentada textualmente pela matéria, sendo substituída pela análise factual dos agentes econômicos sobre a rigidez orçamentária."
+     ]
+    },
+    "opiniao": "Realmente é difícil de acreditar que o governo tem força de vontade de resolver as pendências fiscais, face o comportamento político e a insistente atitude de aumentar despesas públicas",
+    "criado": "2026-12-17T17:47:41Z"
    }
   },
-  "offset": 196882051
+  "offset": 196882053
  },
  "seen": {
   "3d76cd83d1c62b1c": "2026-12-13T18:17:14Z",
@@ -7894,7 +7917,65 @@
   "70d3da0da36ada4c": "2026-12-17T17:17:54Z",
   "f4682d590ba58bcf": "2026-12-17T17:17:54Z",
   "caea8ba69d7c69f4": "2026-12-17T17:17:54Z",
-  "9299ace97d276a40": "2026-12-17T17:17:54Z"
+  "9299ace97d276a40": "2026-12-17T17:17:54Z",
+  "8ec5e537bafd15c5": "2026-12-17T17:47:41Z",
+  "26ba4aa8fffd0663": "2026-12-17T17:47:41Z",
+  "b870ab71614b5b72": "2026-12-17T17:47:47Z",
+  "12bf98fd54125515": "2026-12-17T17:47:49Z",
+  "e564ee5d76daf85f": "2026-12-17T17:47:49Z",
+  "03fbd856fcde8070": "2026-12-17T17:47:49Z",
+  "6249991e49032872": "2026-12-17T17:47:50Z",
+  "4714faaf90feb098": "2026-12-17T17:47:50Z",
+  "df9d20b117dbf544": "2026-12-17T17:47:51Z",
+  "d5f294164f66d983": "2026-12-17T17:47:51Z",
+  "b5b6f736753f6931": "2026-12-17T17:47:51Z",
+  "5950bb0ff2a1550b": "2026-12-17T17:47:51Z",
+  "751b0393e32649ed": "2026-12-17T17:47:51Z",
+  "d56e9e231aec1e98": "2026-12-17T17:47:51Z",
+  "fc1a5d2ae283852e": "2026-12-17T17:47:51Z",
+  "1b1e16b658b93052": "2026-12-17T17:47:51Z",
+  "9b556e466fe62f47": "2026-12-17T17:47:51Z",
+  "f8e7c430b5865862": "2026-12-17T17:47:51Z",
+  "1d86f7ddd44e39b7": "2026-12-17T17:47:52Z",
+  "9cbb9d5e5531bd75": "2026-12-17T17:47:52Z",
+  "05ddfda2f62b2673": "2026-12-17T17:47:52Z",
+  "e728b049424457d0": "2026-12-17T17:47:52Z",
+  "33be1b2b5bde519f": "2026-12-17T17:47:52Z",
+  "932ca8407fd7357f": "2026-12-17T17:47:52Z",
+  "8f397be5a771e592": "2026-12-17T17:47:52Z",
+  "8c9bf61b0f91b442": "2026-12-17T17:47:52Z",
+  "9f0a6dd5d83cbd41": "2026-12-17T17:47:52Z",
+  "35d7e38eaa6f8f26": "2026-12-17T17:47:52Z",
+  "719e6214ca97c6ed": "2026-12-17T17:47:52Z",
+  "6c4f25d6a2b29b77": "2026-12-17T17:47:52Z",
+  "ac01701491499f3d": "2026-12-17T17:47:52Z",
+  "74d8dabeda33da73": "2026-12-17T17:47:52Z",
+  "7bfddd806e1721dc": "2026-12-17T17:47:52Z",
+  "83eb03d5895cb339": "2026-12-17T17:47:52Z",
+  "c32107bf63ba8098": "2026-12-17T17:47:52Z",
+  "d7c1ce7af67552bf": "2026-12-17T17:47:52Z",
+  "c05eb3447d4873ce": "2026-12-17T17:47:52Z",
+  "c7dac38bf38a8a13": "2026-12-17T17:47:52Z",
+  "057d73e744b791fc": "2026-12-17T17:47:52Z",
+  "f5b29ae2fe103ae4": "2026-12-17T17:47:52Z",
+  "5d0449ba12389675": "2026-12-17T17:47:54Z",
+  "5fc59049f161f0c3": "2026-12-17T17:47:54Z",
+  "c2eb70cce3606693": "2026-12-17T17:47:54Z",
+  "cfc075b3b959ab15": "2026-12-17T17:47:54Z",
+  "c3594c476191dd54": "2026-12-17T17:47:54Z",
+  "96e5ee2eeee83f4d": "2026-12-17T17:47:54Z",
+  "31bcc8ef56bfe54b": "2026-12-17T17:47:54Z",
+  "445776cc22c373d8": "2026-12-17T17:47:54Z",
+  "bbf240e8130d1cf8": "2026-12-17T17:47:54Z",
+  "8f5790e5e5d72c9e": "2026-12-17T17:47:54Z",
+  "4010235f21cb1d0b": "2026-12-17T17:47:54Z",
+  "d794cff33c989955": "2026-12-17T17:47:54Z",
+  "36e32c1d0fce8798": "2026-12-17T17:47:54Z",
+  "39954a384b781015": "2026-12-17T17:47:54Z",
+  "b2c87b2b8a377db0": "2026-12-17T17:47:54Z",
+  "4347bd9964164418": "2026-12-17T17:47:55Z",
+  "164a8bb141447134": "2026-12-17T17:47:55Z",
+  "010770001882187b": "2026-12-17T17:47:56Z"
  },
  "pool": [
   {
@@ -8078,18 +8159,6 @@
    "region": "brasil"
   },
   {
-   "id": "8c58a721ff0cee77",
-   "title": "BNDES (IGSN3) aprova R$ 2,05 bilhões para Iguá Saneamento em Sergipe",
-   "link": "https://www.moneytimes.com.br/bndes-igsn3-aprova-r-205-bilhoes-para-igua-saneamento-em-sergipe/",
-   "summary": "O Banco Nacional de Desenvolvimento Econômico e Social (BNDES) aprovou uma operação de R$ 2,05 bilhões para investimentos da Iguá Saneamento (IGSN3) na ampliação e modernização de serviços de abastecimento de água e esgotamento sanitário em Sergipe, informou o banco nessa quarta-feira (16). O apoio do BNDES se dará por meio da subscrição de R$ [&#8230;]",
-   "date": "2026-12-17T09:22:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "0ff999d12d781244",
    "title": "Ibovespa hoje acompanha relatório do BC, orçamento de 2027, juros na Europa e Micron",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XMm1jbFVLUldoNkl2ZGc2TG0zNUU0NVZGN0VEdHVSMWkwc2NMbng0RXk2cUpUc1g4Sm0xQjB5UHdDb1JnaE5KQ3lUdjc4R1ZDWXdaWDN6NklWQWc0bTNuNWF1R3hUaTZlTEpj?oc=5",
@@ -8100,30 +8169,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "8238bd0fb788297f",
-   "title": "Gold gains as dollar softens; Fed rate concerns linger",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-   "summary": "Gold gains as dollar softens; Fed rate concerns linger Reuters",
-   "date": "2026-12-17T09:20:16Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "a53949d82ffcac85",
-   "title": "German Ifo business sentiment rises for eighth consecutive month",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2doZlc4NlRLSXJrdVdUa1NOcXo4Yl9la0FyR2pTMU93MDhlWlhNYlVUcVZZemxDS1dmY0x0X21JODAwOGotTGttMVVMTWw1M0Q4cklPMEN5LTZzR1hNRlpnNzlpcHc1OExpV2lxZjYzaGNqNm9nNXpuaVdYN3Y0TF94eExPUWF5NnhOYVRONDUyNXpEUlFRdTMyQ04zMzc3NjgwRUN5MlFERUFFUzNITg?oc=5",
-   "summary": "German Ifo business sentiment rises for eighth consecutive month Reuters",
-   "date": "2026-12-17T09:31:32Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "569eb39fd339339e",
@@ -8186,18 +8231,6 @@
    "region": "mundo"
   },
   {
-   "id": "cfdbb9ceb6cf9311",
-   "title": "More than 20 injured as Russian strikes batter southeastern Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwUVU2bDUzalRwUkp5WHNKMDZmTUZadVEzeEQxUzVPUnlPMHBnZEo5aFRpR3lUS3dXSjF1NC1OcEN4enR3SUNtV3RkbDJ3eXFaWl9EYThsNDB6dlFDTzFkLWVVSUFHb1k?oc=5",
-   "summary": "More than 20 injured as Russian strikes batter southeastern Ukraine Reuters",
-   "date": "2026-12-17T09:35:38Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d1e92c3c0e1f620f",
    "title": "Radiant World founder makes rare public appearance amid legal battles",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVcyWWh1OEh5OU1OYkRMMHduYVRHMXprRF9nVnR2ZWx3NDBrZERvTXZEYkdGQmM0U0NUbXJZRmt0LWxFcmVpRkI5QzI4c2JTeW8zQ01oeU1LY2RpNldtcWUtbW5iX3NHWnhScGN2Y1hHMjVMSDFmNnpxQnpaMTIyaHJRdWQ4OEJTOGUzVERudVkwMVkwNHpMbmlZb3FmOGpxdl9GWUlRWGFVRXI3TXE1YzhKSkZEOGFGeEhnNXlkSQ?oc=5",
@@ -8246,30 +8279,6 @@
    "region": "mundo"
   },
   {
-   "id": "36c2b6ec1a8eeb80",
-   "title": "SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2N0ZFdHRVVPUmtacGs1N21HOXZTZVNzam9yblhFVWFOU0RPZEVWQ3dJREFqN2Y0T3hMQ1BXUWk0TVY0Q3JFN1laUzdLa3djMW5rZjRDVHY0OGZIdEozQXRhOTZnVzFpYW90MnpvaXpPalN3SzFYMFN2RE0wRlQ0ZGR4SHdLMk1DaXFqYkVMRkp5d1BManl4b21GV2JicTBIVFBDU2g4bzVxaFFoOHpJdnNtb0N6WF8wYjBQUzV3?oc=5",
-   "summary": "SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million Reuters",
-   "date": "2026-12-17T09:33:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d0efac82877c18cb",
-   "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3?oc=5",
-   "summary": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died AP News",
-   "date": "2026-12-17T09:18:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "df0d8af2343b665d",
    "title": "Beijing says it’s working on extending trade truce with the US",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTRveGNkNTcxeE9OSlJZUGM4NXFIYUFnRkJfanRQVk8wZFlqUlZGLVkzYWRxY3lWdDdjUFlzWktmbllPVEhqWFQ3NFExdTJUeWpsZU9UaGdqd0tLZVZwcXRvRk9namJXQkhZZWh3UG44emJydGNVRVJaTWY0cW5SMEJMVWh5Nkk?oc=5",
@@ -8278,30 +8287,6 @@
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b99c0c675a495fcb",
-   "title": "Rising demand for charity's food and fuel vouchers",
-   "link": "https://www.bbc.co.uk/news/articles/c59vwz90pwvlo?at_medium=RSS&at_campaign=rss",
-   "summary": "The charity Caring Cooks says an increasing number of working families are asking for support.",
-   "date": "2026-12-17T09:36:04Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "a0e6770ea85f3dee",
-   "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-   "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-   "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial anti-gay laws . Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on his official X account this week, describing the Anti-Homosexuality Act (AHA) as impractical. Continue reading...",
-   "date": "2026-12-17T09:45:09Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
    "lang": "en",
    "region": "mundo"
   },
@@ -8630,18 +8615,6 @@
    "region": "mundo"
   },
   {
-   "id": "1b3dfc8303802ad2",
-   "title": "Reuters Iran Briefing",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPaG54d3RfZTRtdmlSWE9sRGVRTno4cjJkS0JyVGg3eUttZkVjd1NIZE9hZmxXZFZNdzlYb2diMU04YVFSVktoQ21FWmZ0WE03X2RkY00yRTVsZ2hUSFhrRkdJRmV0U0Z0NVlfSUxpOVRfd2JSMmhFWlVRckRndGdnalZpOThGS0pzVUVlMGlKeDhXV25HbEx5OHZYc25fTGtfUnQ2X1dOMmVfYUxLUUgxUFBkc3ZOTlZEM0dLalRONFFDblRLZkg3ZHgtakpncUNsNWtoRi03OUM2am5nY1JCQXN2eGxWMlJ6Qk5HNWdUVWVkamlBc1h5NUZ5eVBwM3FKWWhmT1NMUDBpdnJtWFZFOEtROTZoTmNocDJHVjlQNG04dTdXVDFJZg?oc=5",
-   "summary": "Reuters Iran Briefing Reuters",
-   "date": "2026-12-17T09:38:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "915d67aa975cee12",
    "title": "Minnie Driver on female ambition and the art of play",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1p1aEY3QTRVMy1RV0MyYW1iZklmTUxOMmp1aXBfdXY3QWVlTVlTWlFCM1Y1djRVcFVGaHlGUjItOW1XWjNjZFJwWVlCbGxCMWlaRU9HWTJLcVFqUE8yZDFuZXl5cW1BVGRUNGRzbFFXSEo0bHpOZUNNZTJOR3M0UlBIYl9IU095dDRWUmJhb3hPc3lRZ2xDMGdFTVM0cVdwZEE?oc=5",
@@ -8702,18 +8675,6 @@
    "region": "mundo"
   },
   {
-   "id": "b7f6850ea83c92fb",
-   "title": "The world’s oldest gunmaker marks 500 years under the same family",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFJnZzB3NkJWVWNzd3dpaFpidkNUWXk3TXlRdU9KQlBRZXhQVkdEM2JNSVkwcnFOaHhQbHVKdEdkc1N6bno0cUxWUnEwWlExTVpVMHA4ZkcwS1FkMW9FcmxqZEhZMEVfVWg1OHIyeC1GbnlPODN0VzgyVUxfaDcwX09zcDdhQUlyZWNlcFBXUnFQXzk0VnpiLXR6VVdEZw?oc=5",
-   "summary": "The world’s oldest gunmaker marks 500 years under the same family AP News",
-   "date": "2026-12-17T09:41:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "3918cad9377c23d3",
    "title": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
@@ -8731,18 +8692,6 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUnMwZk5WWFA4anRlUThPQVIwbENTTjdZdnFTeTl0aXFMRGwtWWZRbjdxYVItZWxkNF9hYjVDSUdqRDk4cDJ0cmRwNjJzM0trRnZZY0staXl5aHhHZU9Qc3RsMW9lVElpR3lsYkRGbU1BWVNXMm9PMm5WMDgyUmVIXzJiMFZpZ1dmV1JHUU1LTC1vWDNFU09UVEVyd2NGNWZTZlg0dS1ya0RiMnZiRFRhUkVvWFQzNHJMa2V5dl9FWndLSk5HTWx6Qm93?oc=5",
    "summary": "Dwayne Johnson reveals Colman Domingo will play his brother in ‘Free Byrd’ AP News",
    "date": "2026-12-17T10:27:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "631c3347f9c82118",
-   "title": "Are you spending more or less this holiday season?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52UmV1Q0VSeXdURy1qNnh3bWtrQXlDenZBbzFSRnp5a1FJaS1uX0tQenpHMXNNUS1YUGpXaVFIRDRyOWREYzc1SmY2cldBaW92WHBURUxEWF9uLXcyel90S0NiTTEyTzgwb3IwNnItWmlxODBKaUdJ?oc=5",
-   "summary": "Are you spending more or less this holiday season? AP News",
-   "date": "2026-12-17T09:31:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -8901,30 +8850,6 @@
    "date": "2026-12-17T11:02:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "335c35524ed21698",
-   "title": "David Letterman and Julia Roberts make a ‘splat’ with paint stunt",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnRUd0lPRDdjbEd2ZG5xQVpnYUxlVl9GdHE4cmN1cXd0MlFPeTJMQUlyWkU0R0dWZFJvQVJpLUY2UUdRVlZRbDJFejJfUlNMazE1MU9HYUtvMHVmNEliSVdqbzAyRE41WEtibHBsVVZtRl82U1p0Nml0OUVFRGRyZ1EtcGJpT2VoTU10akxEVmxPa1hvV05JLXRaYnVsR0pqNjNXUDZKZmhEYTNicjJsaHBlVDEtOFFWa2dHd25R?oc=5",
-   "summary": "David Letterman and Julia Roberts make a ‘splat’ with paint stunt AP News",
-   "date": "2026-12-17T09:23:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1a37b0ada6d50f6b",
-   "title": "iShares MSCI South Africa ETF (EZA.N) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nNHpmVW1FU0J4NTNETXBhX0tpNkdjSFUwNFBoNjQ0OEZSMjhZOUE4Tkt0Qm03QlNRZnhCekFWTzkxM3YzTGdSdXVwTHM5MWZDU3lmbzBjYlMtc2RwWXVSVnBYSGR0c2pUaGlN?oc=5",
-   "summary": "iShares MSCI South Africa ETF (EZA.N) | Stock Price & Latest News Reuters",
-   "date": "2026-12-17T09:35:35Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -10238,18 +10163,6 @@
    "region": "mundo"
   },
   {
-   "id": "b870f31ec9c0a7ad",
-   "title": "LIS.OQ - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xaG5HY0U2RlVHZ0tMeHZ1eEM0Q0ZabE5HRzlWdzZMOGNsallXcXpoSnRMQ01MdUJyN3o5a2NFSlBjVmxjMnJZTzAtbzEyRTN4Sjl6Zi1mMldMM08xaWMtT0hjU2Y4T2hUSk9YQU4yaEx1R3dTQmVz?oc=5",
-   "summary": "LIS.OQ - | Stock Price & Latest News Reuters",
-   "date": "2026-12-17T09:39:42Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "2648cfe1f568a198",
    "title": "A company has been hacked and my data has been stolen - what should I do?",
    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
@@ -10790,18 +10703,6 @@
    "region": "mundo"
   },
   {
-   "id": "385c9f9ad505bf37",
-   "title": "Electric and Gas Technology Inc (ELGT.PK) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSENSOFZSNk9xeF9tM192b1JYRXRNbEJvejZTdVhFRWY5SUxocTAzZVhXNnhDLXk4dzNidTNYUTY0VHI2Y2I1ZjdvRUtPbS1aaU8tWDA1LUM0bmd0T0tUcFlDNVpqRWhYcldfRA?oc=5",
-   "summary": "Electric and Gas Technology Inc (ELGT.PK) | Stock Price & Latest News Reuters",
-   "date": "2026-12-17T09:35:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "8b9f6ec29b0703a2",
    "title": "1UD.F - | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HYWE1cVNaWFZnbGEwNHp1Ry1HOGN0TTJLY21pSjJqRE9pRUlEWTduRENtMFRubUJVNVNQczJyU2x2TWRJRGhsMVVFWWswbklacFZDaWtzQlZWM2dnNjI2TlpwU2tIRnB2Z252VW1yNDRNaEs3R3c?oc=5",
@@ -10944,18 +10845,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "c97b4ef11f3f507f",
-   "title": "Caso Epstein: Trump chama de 'corajoso' veto a divulgação de novos arquivos e diz que vítimas se recusaram a depor",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/17/caso-epstein-trump-se-pronuncia-apos-veto-divulgacao-novos-arquivos.ghtml",
-   "summary": "Donald Trump aparece em uma festa ao lado de Jeffrey Epstein. Reprodução/Netflix O presidente dos Estados Unidos, Donald Trump, chamou nesta quinta-feira (17) de \"corajoso\" seu veto à divulgação de novos arquivos do caso Epstein e afirmou que não quer que seu Departamento de Justiça se distraia de outros problemas que seu governo precisa combater. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Durante quatro anos, o governo Biden não fez NADA em relação a Epstein, principalmente porque seus amigos eram todos democratas. Por outro lado, nos últimos dois anos, o Departamento de Jus",
-   "date": "2026-12-17T13:38:57Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "80647f07c99978c7",
@@ -11373,18 +11262,6 @@
    "date": "2026-12-17T13:27:38Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8652d3db8c59a138",
-   "title": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-   "summary": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia AP News",
-   "date": "2026-12-17T13:12:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -11964,18 +11841,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "ca13fe33dd0ac9b0",
-   "title": "Sobe para 36 o número de mortes em explosão em mina de carvão na Índia",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/17/sobe-numero-mortes-explosao-mina-de-carvao-india.ghtml",
-   "summary": "Operação de busca e salvamento de dezenas de mineiros que ficaram presos após explosão na Bengala Ocidental, na Índia, em dezembro de 2026. REUTERS/Sahiba Chawdhary O número de mortos na explosão em uma mina de carvão no nordeste da Índia no domingo aumentou para 36, segundo um balanço atualizado divulgado nesta quinta-feira (17) pelo comandante das equipes de resgate. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"As equipes de resgate encontraram outros 15 corpos. Todos estão em estado avançado de decomposição. Estamos adotando as medidas para retirá-los da mina\", declarou Kesh",
-   "date": "2026-12-17T09:26:37Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "2317ec94fe1096da",
@@ -12590,18 +12455,6 @@
    "region": "brasil"
   },
   {
-   "id": "dd727ebb58221a84",
-   "title": "PMAM3 sobe 9,1% e Ibovespa avança 0,75% na bolsa nesta sessão",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWpyUFRiYVpNNzVzRmRDcWxuUng3Wk55Unl6ck82STJtb2ZKLXlMaFloNkV1WTVSRHJJY2xsdm5BSmlCS242LWdnc3Z5UnkzUGk1ZFlzRGg5Y0JBVS0tYWtjZFpQMXl0TlZtWXBXLUpXdE5DV2Jrc1VrRlVxZnhUMlk1X0ZkcHFOM2UzZUdXdmxsRExxR21kUF85SQ?oc=5",
-   "summary": "PMAM3 sobe 9,1% e Ibovespa avança 0,75% na bolsa nesta sessão Visno Invest",
-   "date": "2026-12-17T14:20:48Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4669a5aa293b4112",
    "title": "B3 Brasil Bolsa Balcão (B3SA3): Firma TCC com CADE sem multa",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZEVzaEZLNHlFejZMZnhMZDhqa1Fkdm8zbjB2bnBtSThBcU5Pd2NsUmJpMjgyOGRMZE9XMjNNWVRqcm1fTFJZMEM5bWhjNDl5QmRoRTlLN200TmFfMUdZaG1fTVNRbDRSN1EzZDNwTUNaWXF0Y2VJS2QxLUVPaVFnZU1sdC1ZLTVYdVlv?oc=5",
@@ -12686,47 +12539,11 @@
    "region": "mundo"
   },
   {
-   "id": "48950d733b86a1cd",
-   "title": "Commerce Secretary Lutnick arrives for grilling on Nvidia chips in China",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sdXI3V0dVUjh4UThQOXF4ZFZQMXExb0xOeWwtWG9FNnpkRDYyVUhpTFlJbEh3bDYyMUdGdkM5U1hTLVZ4T0ZxU1U3M0MyWV9GbFJiSG1wN3hvb2tQSTF6OWt5dDFqUQ?oc=5",
-   "summary": "Commerce Secretary Lutnick arrives for grilling on Nvidia chips in China Reuters",
-   "date": "2026-12-17T14:28:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "b28f8b0eae54f5f8",
    "title": "UK PM Burnham to replace upper chamber with Senate-style representatives",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQk5ZeDdCUUhfbmVVZko5S0w1a21YcVdVLWljaWk3M1NOTGlyc2F2V2JVYWhKb0hUQnNSNXZ5QVJPVTlRNFRyYTAybGZ4bFZOeFFJa3RKOEttMlhpX0ZyWnpDSkExMXJKTy1wWEVxdl9KN2RWYThFUXNGM1dFZnN5M1ZOcjZlSGNiU1hMTHFPakd6Ym9Pa3c?oc=5",
    "summary": "UK PM Burnham to replace upper chamber with Senate-style representatives Reuters",
    "date": "2026-12-17T14:11:10Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4ede23cc2b94c82d",
-   "title": "Lutnick takes oath ahead of grilling in US Senate",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IWEltZVFHbkF3TkVpdmhPU3hwYWI5U2xNM1p4UkhITHMyZVRLMnM5UTJkNzAweHp2ajg0bDktTnJOZG9FbC1wbGJOcGd6WUxEQk9EdjM2MVMtVjJGT0taaUxOMWJoQQ?oc=5",
-   "summary": "Lutnick takes oath ahead of grilling in US Senate Reuters",
-   "date": "2026-12-17T14:58:02Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "a24bedb10f7dc5f6",
-   "title": "Lutnick takes oath ahead of grilling in US Senate",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIMHMxSGl6dVpFWDRjYXQ4YkdHSTRyaGJpVVdScmt2UHVMYnlGQVNwMG5lVGg4TkZ5XzZIZnVzM0E1Zkl5bDB6dXA5MzZPalZlTXN1NFIweFEwYWF3RFJVRlV4bmxEV29IZU9abTZIWXl4VFdtMkJRLWJKOFdRQQ?oc=5",
-   "summary": "Lutnick takes oath ahead of grilling in US Senate Reuters",
-   "date": "2026-12-17T14:58:02Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -13034,18 +12851,6 @@
    "region": "mundo"
   },
   {
-   "id": "9ead4e6033806376",
-   "title": "LIS.OQ - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaThPaUxFMXZydDBNT3JrMENxUlBKb0w5Rm5hdWJrSGZlck0xQ3kwNjZZV3FjRWJ2aE5NLU8xZWpqNlRpMndyb2V4akpJTm5uWi1tdzBqcXFFZ2VZNHd5NVU3em5FWS01a2xIT3d3ZndITUtEaVZxdjJtTloyeGFEdmlmSFVqZWxrSkgtVFNwcw?oc=5",
-   "summary": "LIS.OQ - | Stock Price & Latest News Reuters",
-   "date": "2026-12-17T09:38:29Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f126e8b2636c0be1",
    "title": "Y1O.F - | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUDhfQ05uRkpmaktpRko2VVZ3d0sxVXhSUXVycG9IQWZBR0FBNHVkbDY4SngtaEs3a2plQlJiYkhPMkZDYXVSYW9CQU8tUTdNRFF5RC0ycE9xMnBVdXRfYkx4UkpFVENrRTZZX1ZUaHk2MFl2MkYtcmRHY1MzMWplVWh2TQ?oc=5",
@@ -13101,18 +12906,6 @@
    "date": "2026-12-17T13:52:29Z",
    "publisher": "BBC World",
    "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8f618e132c25bae5",
-   "title": "Image of Trump’s face on National Park Service annual pass to be replaced",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-   "summary": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass An image of a fire look-out tower in Colorado’s Medicine Bow-Routt national forest has been selected to replace an image on the National Park Service’s annual “America the Beautiful” pass that last year featured a photograph of Donald Trump. The rollback of Trump’s image, which had been set alongside a picture of George Washington, is being greeted as a victory for some – at least on social media where numerous people made celebratory posts . Continue reading...",
-   "date": "2026-12-17T14:53:07Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -13178,18 +12971,6 @@
    "region": "brasil"
   },
   {
-   "id": "90c7c15486f0ff3f",
-   "title": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
-   "summary": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a aproximadamente 0,4% do Produto Interno Bruto (PIB). Segundo o ministro, o resultado foi pressionado principalmente pelas despesas com subvenções aos combustíveis, adotadas para amenizar os efeitos da guerra no Oriente Médio sobre os preços no Brasil. Em café com jornalistas nesta quinta-feira (17), Durigan afirmou que",
-   "date": "2026-12-17T15:25:08Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "36dd9c005fed651b",
    "title": "STF tem maioria para aprovar proposta que barra votação de 'pautas-bomba' pelo Congresso",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/stf-tem-maioria-para-aprovar-proposta-que-barra-votacao-de-pautas-bomba-pelo-congresso.ghtml",
@@ -13226,18 +13007,6 @@
    "region": "brasil"
   },
   {
-   "id": "b8c9748f38953835",
-   "title": "Câmara dos EUA derruba veto de Trump à divulgação de arquivos do caso Epstein",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/17/camara-dos-eua-vota-veto-de-trump-a-divulgacao-de-novos-arquivos-do-caso-epstein.ghtml",
-   "summary": "Trump e Epstein eram amigos, mas presidente americano alega ter cortado laços com bilionários antes das primeiras acusações de exploração sexual de menores Getty Images A Câmara dos Representantes dos Estados Unidos derrubou o veto do presidente Donald Trump nesta quinta-feira (17) a um projeto de lei que obriga seu governo a divulgar mais documentos relacionados ao criminoso sexual Jeffrey Epstein. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A decisão representa uma derrota política para o republicano, que enfrenta pressão de parlamentares de seu próprio partido por mais trans",
-   "date": "2026-12-17T15:29:27Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "de9cb8032f524076",
    "title": "França prepara proibição de redes sociais para menores de 15 anos; Itália veta para menores de 13",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml",
@@ -13250,47 +13019,11 @@
    "region": "brasil"
   },
   {
-   "id": "d9eff0ce7609da69",
-   "title": "Sem subsídio a combustíveis, contas do governo ficariam no azul, diz Durigan",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sem-subsidio-a-combustiveis-contas-do-governo-ficariam-no-azul-diz-durigan.shtml",
-   "summary": "O ministro da Fazenda, Dario Durigan , afirmou nesta quinta-feira (17) que as contas do governo federal registrariam superávit primário em 2026 se não fosse o gasto com subsídios aos combustíveis . Segundo ele, a expectativa é que o resultado primário efetivo do governo termine o ano com déficit de aproximadamente 0,4% do PIB (Produto Interno Bruto), cerca de R$ 55 bilhões. Leia mais (12/17/2026 - 12h25)",
-   "date": "2026-12-17T15:25:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2e2a966b3835cf85",
-   "title": "Sob governo Eisenkot, Israel aprova 3.000 novas moradias em assentamentos ilegais na Cisjordânia",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/sob-governo-eisenkot-israel-aprova-3000-novas-moradias-em-assentamentos-ilegais-na-cisjordania.shtml",
-   "summary": "O novo ministro da Defesa de Israel , Avigdor Liberman, saudou o avanço de planos para a construção de 3.028 novas unidades habitacionais em assentamentos israelenses na Cisjordânia ocupada, mesmo com o governo prometendo reprimir colonos extremistas. Leia mais (12/17/2026 - 12h43)",
-   "date": "2026-12-17T15:43:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "8724b5fa73ea94c2",
    "title": "Alice Huang deve ser indiciada “muito em breve”, diz secretário de Comércio dos EUA",
    "link": "https://www.infomoney.com.br/mundo/alice-huang-deve-ser-indiciada-muito-em-breve-diz-secretario-de-comercio-dos-eua/",
    "summary": "Howard Lutnick afirma que ex-executiva ligada a escândalo da Nvidia, investigada em um caso de possível espionagem chinesa, deverá enfrentar acusações formais The post Alice Huang deve ser indiciada &#8220;muito em breve&#8221;, diz secretário de Comércio dos EUA appeared first on InfoMoney .",
    "date": "2026-12-17T15:35:33Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a534525b7a2acec4",
-   "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
-   "link": "https://www.infomoney.com.br/mercados/magalu-mglu3-xp-preve-lucro-maior-nos-proximos-anos-mas-mantem-avaliacao-neutra/",
-   "summary": "Cenário macroeconômico ainda representa um obstáculo, com crescimento econômico próximo da estagnação em 2027, juros elevados e consumidores pressionados pelo endividamento The post Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra appeared first on InfoMoney .",
-   "date": "2026-12-17T15:34:19Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -13315,18 +13048,6 @@
    "link": "https://www.infomoney.com.br/mundo/senado-dos-eua-aprova-proibicao-de-carros-chineses-por-15-anos/",
    "summary": "Projeto impede importação, venda e fabricação de veículos chineses nos Estados Unidos e ainda precisa passar pela Câmara e receber a sanção de Trump The post Senado dos EUA aprova proibição de carros chineses por 15 anos appeared first on InfoMoney .",
    "date": "2026-12-17T15:27:37Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4f597bd01273e24f",
-   "title": "Premiê do Reino Unido anuncia plano para acabar com Câmara dos Lordes após 700 anos",
-   "link": "https://www.infomoney.com.br/mundo/premie-do-reino-unido-anuncia-plano-para-acabar-com-camara-dos-lordes-apos-700-anos/",
-   "summary": "Governo britânico quer substituir a instituição por um Senado eleito até 2029, em uma ampla reforma para descentralizar o poder e modernizar o Estado The post Premiê do Reino Unido anuncia plano para acabar com Câmara dos Lordes após 700 anos appeared first on InfoMoney .",
-   "date": "2026-12-17T15:20:17Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -13382,18 +13103,6 @@
    "region": "brasil"
   },
   {
-   "id": "83dd030ae6c567b7",
-   "title": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcGxGM0hMN1RxNG9VemFuanVRd0tKUU1wc2RMalFWeXBteXBoN0lyRzd5WjJseEo0TlhOaXlSOFFWTVVpeUtDRUtrSnVpZF8zQnlaR05VWTFKb0JlVXc0c18zNUNOSEo0TVRPUEthSk5SeW1meFJxVy1PTzRVSGhoYy1sVXgwbktoQkFsRjlLd3dvTW1INXl6VUVJbk9ZeTdEQzc4WU5HaDl6TVlOaFZMODRtS3BHa05nNFHSAb8BQVVfeXFMUFo0VmhZTVdZQU1nZGt2RG5kdjl5Ymp1ZHJoTGlLd1llQTZDbjR1OUlMODR3U2ZmbGtwaC1ZaHZCNFpycmk4OWFUaUlpOUNkTXVaZDRRbjZ5bnlVeDROWVVHRWx5WWhxUU9ucV81VkJfTUVvTUxMSTJubTh5WndHOUFFanVFZGcwT1JtZlZYaXNhUVdmSkZLQkg0QUJ0TlU5dWVpY2JybGZfSDB6TW1BM1k5WTdSeDM5eUJBVUhnX2M?oc=5",
-   "summary": "Magalu (MGLU3): XP prevê lucro maior nos próximos anos, mas mantém avaliação neutra InfoMoney",
-   "date": "2026-12-17T15:34:19Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "ad20f91bad23d22e",
    "title": "Lula confirma presença em ato de filiação de Erika Hilton e Boulos ao PT na sexta",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT3cwZ052VV9hVmVNVk9QRmg1QWx5T0lhYTVJWGY2LVctTU5jdWpqSW1WRXZaWmM3cXMzTTRFcFJrNVItR0hCR0pWMU9aaGV2dDVNLW1oU2lMc0ZlbDJmTnJoaVJKSm5pX2wyS3JERG9saGc5WFk5VmNhaUdiVkhFSlJ2QVZiQWVHV2xIYVhMQ01lZWhnSGlBdkppYWh0cjhHVFNvLWYtZWlqb3Bja1hTT01sMldXSXM4V3preNIBwgFBVV95cUxQNXBLWk1ReHJiR1FsYmVsYnBhRndOMF9MdjNwZ1JyNE5YM0dOQ09nS2hPemVVUTVxa04wNjlMYnltYjlIdjhJV09YaUNqY2d5d01FXzNzQkM1ZUtmallUSFZIMTF1Skt6dXN2ODZUZHVoRm00VVZhQlZFMzlWajdDbXp5OUNPdXRIMi1nNVBfOFBHT1UwakRoMFdadWpDYnZRRVhCd242RHQyNGxuMlUySVF3bWx3UHlSVzFZN2lydHJzZw?oc=5",
@@ -13430,18 +13139,6 @@
    "region": "brasil"
   },
   {
-   "id": "2a422c6a760d3b56",
-   "title": "PTBL3 sobe 8,5% e Ibovespa avança 1,2% hoje; GFSA3 cai 5,0% na B3",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTi1kQnBEaEQzT1VyLXN0MEVEZW9fd1pfT3JNZkVHdnU2LUlfeUNiNFdyMG5rMmU5WFFYdnNXS0ZYR1dMcWxobVlZWE8tOWlPdTEzbTQ1YVRxb0hQSTZwNlFIakx6WFRzSm5LQ1ZvamJqM1RUSFlFV1VfcGx2VGZ5N1ZLRlFrXy1uRGFxY3g3VE02QjZLdXVTaG5GZUo?oc=5",
-   "summary": "PTBL3 sobe 8,5% e Ibovespa avança 1,2% hoje; GFSA3 cai 5,0% na B3 Visno Invest",
-   "date": "2026-12-17T15:25:47Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6fb591a11ffa36e9",
    "title": "FII terá negociações bloqueadas na B3 após ordem judicial que suspendeu dividendos",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa2s2MklGRWZFRi1MeldWaGFodjNxdUdLcjJYZXlhaHVJWHNSNnYzUVBFLXIwaUU1WlZlUlRCVHZEOWNKSlRNLU94X3JGSEJqbHBGeTFreFhMbGlpaG1rczAtZFc2NWluenBFcXNUV3Bud0gxZmtMZDZhTEhKY2lRYlRTR1p5WTA?oc=5",
@@ -13452,18 +13149,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "261c1783756b00ac",
-   "title": "Lutnick denies delaying China chips export control rule for financial gain",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LZko4SG9hX0FlRkF2dlExR3B3YUtxaVNFMzk1MW1rUE5FcHFRZ0FOWUJ2WjRVQ0RYcGl0cmJVbGhrbXAzQ05PRlMyZ3dVMWVNaWdUYXR2QXhWT1VtUWo3RXN6ZmtjLTQ?oc=5",
-   "summary": "Lutnick denies delaying China chips export control rule for financial gain Reuters",
-   "date": "2026-12-17T15:43:06Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "49113ffa24afc530",
@@ -13519,30 +13204,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXZNX3NvM3d6X0J6YWFnQ0p1dTVJRHhfeVNtVVktX00xVlFaS0VzRWdlcGktdjFmRE16Szd5YXFXTHVmNzRjUTgzbXR0dXFzbTJXUU0yR01pVTFsckxFM3l5bUFUZlgwWGFYVC1zblBOTWFvUkVvenBQQ1o3Z3pIa1gxTjd5ZURrVmJTMk5uOHJzNU92dDZ3VXZIM0R3a2hJQU9ra1U1dw?oc=5",
    "summary": "Harvey Goldsmith, British music promoter behind Live Aid concert, has died at 80 AP News",
    "date": "2026-12-17T15:32:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1abef86ed841b66c",
-   "title": "Today in Sports - Week Ahead, December 18 - 24.",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb2VmNExSd3BNVTBhVXoyelluOThnazdzUU1aNnlJb2MwaTNBbGZnYlRqeDl2bVlCak5DM3VqRW1jU0h2V3N6T0dnM0U0aWx6cXRST2x0dHRVQkJMZ2pJc1B5SkhDdTVsTVR0Z3JwTkt5dVdsUHVfOWpFeWdmejdhNEhJOU40Q21RaHYwX1dkQ0I5Q1lhSW1fbW1rQ0psN3ZaX1EyZWQ3SV9ZX08wZW9McGhLbno?oc=5",
-   "summary": "Today in Sports - Week Ahead, December 18 - 24. AP News",
-   "date": "2026-12-17T15:24:55Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "25ff684bb6e5290c",
-   "title": "Celtics sign president of basketball operations Brad Stevens to multiyear contract extension",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONUE1U2l0VHpFRXFTTVFxMGVudTJySEgxeTZDamlJT2JGcUV5cGhEeWc4UjNMZmhadUZTR1dnQzBXZFNfMXRPeVBscGczeVI2d3hBdkM0b3BXTTN5QkRkZXNrU1RkLW05ZUpXTWlYejNod21abEFvdnRGXzFNNVhqemVHTkpUNTV6ZEo0OEhUNkJRMUpJaExZMlB3STdyN1BK?oc=5",
-   "summary": "Celtics sign president of basketball operations Brad Stevens to multiyear contract extension AP News",
-   "date": "2026-12-17T15:25:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -13706,30 +13367,6 @@
    "region": "mundo"
   },
   {
-   "id": "f1f810c2cb88eb16",
-   "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-   "link": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835?maca=en-rss-en-bus-2091-rdf",
-   "summary": "The expansion of the Trump Route for International Peace and Prosperity could boost Turkish and US influence while reducing the transit leverage of Iran and Russia",
-   "date": "2026-12-17T15:24:00Z",
-   "publisher": "DW Business",
-   "feed": "DW Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4c8678ea403f0e83",
-   "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
-   "summary": "Dario Durigan, atual ministro da Fazenda. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso Nacional, pode provocar um impacto de até R$ 100 bilhões anuais nas contas públicas. O cálculo considera perdas de arrecadação da União, dos estados e dos municípios. O relator do projeto na Câmara dos Deputados, Jorge Goetten (Republicanos-SC), propôs a elevação do teto da sexta e última faixa dos atuais R$ 4,8 milhões para R$ 5,4 milhões, em julho de 2027, R$ 6 milhões, em 2028, e R$ 7 milhões, em 20",
-   "date": "2026-12-17T16:00:30Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c79981904a970015",
    "title": "TSE: Mendonça pede vista e suspende julgamento da candidatura de Deltan Dallagnol",
    "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
@@ -13737,30 +13374,6 @@
    "date": "2026-12-17T16:08:48Z",
    "publisher": "g1 Política",
    "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "cdd74536005a7f2c",
-   "title": "Caso Epstein: Mais de 200 deputados republicanos votaram para derrubar veto presidencial de Trump",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/17/caso-epstein-mais-de-200-deputados-republicanos-votaram-para-derrubar-veto-trump.ghtml",
-   "summary": "Trump e Epstein eram amigos, mas presidente americano alega ter cortado laços com bilionários antes das primeiras acusações de exploração sexual de menores Getty Images Em derrota para o presidente dos Estados Unidos, Donald Trump, Câmara dos Representantes dos Estados Unidos derrubou o veto do republicano nesta quinta-feira (17) a um projeto de lei que obriga seu governo a divulgar mais documentos relacionados ao criminoso sexual Jeffrey Epstein. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A decisão representa um revés política para o americano, que enfrenta pressão de parlame",
-   "date": "2026-12-17T16:12:05Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "f73ae2f1214f0fd5",
-   "title": "Operador de Vorcaro enviou R$ 2 bilhões ao exterior e tenta trazer dinheiro ao Brasil após delação",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/operador-de-vorcaro-enviou-r-2-bilhoes-ao-exterior-e-tenta-trazer-dinheiro-ao-brasil-apos-delacao.shtml",
-   "summary": "Operador do ex-banqueiro Daniel Vorcaro , o empresário Antônio Carlos Freixo Júnior , da Entre Investimentos, enviou mais de R$ 2 bilhões a contas nas Bahamas e nos Estados Unidos, fez remessas milionárias a contas de outros países e tenta trazer o dinheiro de volta ao Brasil após ter fechado um acordo de delação premiada com a PGR (Procuradoria-Geral da República). Leia mais (12/17/2026 - 13h04)",
-   "date": "2026-12-17T16:04:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -13862,42 +13475,6 @@
    "region": "brasil"
   },
   {
-   "id": "095d8ff968fe4e4a",
-   "title": "Durigan diz receber bem decisão da OMC para painel sobre tarifas dos EUA a Brasil",
-   "link": "https://www.infomoney.com.br/politica/durigan-diz-receber-bem-decisao-da-omc-para-painel-sobre-tarifas-dos-eua-a-brasil/",
-   "summary": "Painel deve analisar tarifas impostas pelos EUA a produtos brasileiros The post Durigan diz receber bem decisão da OMC para painel sobre tarifas dos EUA a Brasil appeared first on InfoMoney .",
-   "date": "2026-12-17T16:16:39Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "890658b4d6c75227",
-   "title": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
-   "link": "https://www.infomoney.com.br/mercados/sp-500-e-nasdaq-sobem-2-com-ganhos-de-chips-e-depoimento-de-lutnick-no-foco/",
-   "summary": "Os senadores estão questionando Lutnick sobre o papel de seu departamento em permitir que tecnologia avançada dos EUA chegue à China The post S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco appeared first on InfoMoney .",
-   "date": "2026-12-17T15:53:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "47f589d8b11217e2",
-   "title": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDhIczJuNVpXZTJ4NGpjZFdGb1hKS3QxTFFHRGo0VU5hdmQwdlprWWRzUEVyblN4bFNkLWtYU09HdjItNmFSbEptb3NPOF9CeG5ZWWRBdlhwZ29ra3IteEFzaFlBYkNmeWZXQkt4WVpXNzN2cnJxVVFEdjJEZFhydnNHc0YtYURqaDFieGJYSDQtRUlyQUdpOUhFdHUtZUtPSWU1WW9RbDJRcmZZZlJMVXlqYVnSAboBQVVfeXFMTkZaRTdOSlpoOFVXN3ZJazNsV2E0WFNQUER0eXZsWm1TTUNRaHRsUUtvN19lbjlVS09MWjlUZEZFQk1FOTdLTy1tc0VWTVhwblZUdVVxZVhoekV2YWpWekVpdjF2SDRVYVR3M3g3RU5tbk1JalJ0a2JVZThYY0FPdDBXWHZYaG1HSi1uQWczUXllZkdPMWl0U3FLVVNta25ZTUZkUVpUSjZ3T2g4SldZZHFnVWFnbHFmdXJn?oc=5",
-   "summary": "S&P 500 e Nasdaq sobem 2% com ganhos de chips e depoimento de Lutnick no foco InfoMoney",
-   "date": "2026-12-17T15:53:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "e415857083b4498d",
    "title": "O que poderia fazer o Banco Central voltar a subir a Selic? Dirigentes explicam cenário para 2027",
    "link": "https://www.moneytimes.com.br/o-que-poderia-fazer-o-banco-central-voltar-a-subir-a-selic-o-pesadelo-do-bc-para-2027-jcav/",
@@ -13934,35 +13511,11 @@
    "region": "mundo"
   },
   {
-   "id": "9d9491e88028f20b",
-   "title": "Lutnick says Nvidia CEO hated export control licensing",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RFdpR3pfeXBsVkdRV1h2c3FNZmx6dWVDTDkxY0twN0FyWDktN0hfbk1JRlBWdUl4dDdwazlJS1FocUwxeDRPTUZMQkNEU3FTaUgwYURpTUd4cXNDY2VvcGZtVUszN00?oc=5",
-   "summary": "Lutnick says Nvidia CEO hated export control licensing Reuters",
-   "date": "2026-12-17T16:13:08Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0f9080ab8cb6c9e5",
    "title": "Trondelag Sparebank (TRSB.OL) | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QM1Q1S0ZncERsQjdJN29tSlFVMmFWcWlzUVZCWnNSdGJvZl9lZmQxd0JkZTJSNGpPOEhTTFZLT2JsMm1mR1dRYm14MV9aejBlMk1BV2w4TEJCQmM0RElJ?oc=5",
    "summary": "Trondelag Sparebank (TRSB.OL) | Stock Price & Latest News Reuters",
    "date": "2026-12-17T14:39:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dba60a698cdee886",
-   "title": "Lutnick denies delaying China chips export control rule for financial gain",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TWnQ1WUlRRVQ2TTFJTnZMdUlTS08zSVVfd0swd08zVktTUlpvZ3AzTXBzZmFDYmNnZ3kyc3BYSG5pRzYyblpkb3pyNnlFbmNrWjJJZkJBSUUtbmdaRnEyckdJME1hUQ?oc=5",
-   "summary": "Lutnick denies delaying China chips export control rule for financial gain Reuters",
-   "date": "2026-12-17T15:43:06Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -13987,18 +13540,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWpySFlFb3NQTWJPNW5tdkdPbk8zRENicVFIUzhCNmQ0MlZ5c1FINDRtc3Z4UmpWQi1lS09nWkVyUllvWTJJVE14WTJMSHZQWHg4SHFnSTl0U2FudkxKQjRZUXZVaWhWcERRejVLMmhqN1RnZll2Zi01NHIzSUZZc1BlVGNHYURGcHo4aWJEX1FoZXppNnY1T2laa2FCUQ?oc=5",
    "summary": "Texas returns to the College Football Playoff, battle-tested and hosting Boise State in Round 1 AP News",
    "date": "2026-12-17T16:12:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5459e6638161f14f",
-   "title": "Fishermen say sharks are stealing their catch. Is killing sharks the answer?",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckpnTG9VM0IteEl6WHE4VURaZTZ3eEZQNVhTblBrYUltMXIza1FYTnNMN0tPQ3BsZTZfazZRRXItTFQyeHp5VTBKMnFUajNObG45MkpYN1o1V1JRenVDLWNyS0cza1dxNENqb1hlVUJFQm9DYzZGWWNIOGI1OFVISnJPWnJMN2xnRDlaVmVDempadE1ubnJxUzNGcFg1RHlhUnk5akdjOEhEdXhVcUItZXBIcw?oc=5",
-   "summary": "Fishermen say sharks are stealing their catch. Is killing sharks the answer? AP News",
-   "date": "2026-12-17T16:06:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -14150,18 +13691,6 @@
    "region": "mundo"
   },
   {
-   "id": "e7259dd9b6a26921",
-   "title": "Plano para BRB prevê repasse de dívida de R$ 24 bi ao Distrito Federal",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plano-para-brb-preve-repasse-de-divida-de-r-24-bi-ao-distrito-federal",
-   "summary": "A solução para a crise do Banco de Brasília (BRB) prevê a segregação patrimonial de aproximadamente R$ 24 bilhões em obrigações relacionadas a depósitos judiciais e à exposição ao Banco Master, disse nesta sexta-feira (17) o ministro da Fazenda, Dario Durigan. O passivo será retirado do balanço da instituição e transferido para uma estrutura independente, sob responsabilidade do Governo do Distrito Federal (GDF). Notícias relacionadas: Solução definitiva para BRB sai em poucos dias, diz governadora do DF. Ibaneis Rocha é alvo de nova fase da Operação Compliance Zero . Em café da manhã de fim d",
-   "date": "2026-12-17T15:51:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a6c6adf940f009fb",
    "title": "Caatinga, Pampa e Pantanal: 60% da flora analisada está sob ameaça",
    "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/caatinga-pampa-e-pantanal-60-da-flora-analisada-esta-sob-ameaca",
@@ -14170,18 +13699,6 @@
    "publisher": "Agência Brasil",
    "feed": "Agência Brasil",
    "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "882227c521a3d5f8",
-   "title": "Inquérito das Fake News: Mendonça revoga medidas cautelares impostas por Moraes contra auditor da Receita",
-   "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
-   "summary": "O ministro do STF, André Mendonça Antonio Augusto/STF O ministro André Mendonça, do Supremo Tribunal Federal (STF), revogou, na noite de quarta-feira (16), as principais medidas cautelares impostas ao auditor fiscal da Receita Federal Ricardo Mansano de Moraes, alvo de uma operação da Polícia Federal (PF) sobre suspeitas de acesso ilegal a dados sigilosos de ministros do Supremo e de seus parentes. ➡️A decisão atende a um pedido da Unafisco Nacional, entidade que representa auditores fiscais e que, desde fevereiro, questionava a proporcionalidade das restrições impostas ao servidor pelo minist",
-   "date": "2026-12-17T16:26:58Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -14222,35 +13739,11 @@
    "region": "brasil"
   },
   {
-   "id": "a214f81c25605bed",
-   "title": "Mendonça revoga medidas de Moraes contra auditor da Receita no inquérito das fake news",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml",
-   "summary": "O ministro do STF (Supremo Tribunal Federal) André Mendonça revogou nesta quarta-feira (16) medidas cautelares impostas por Alexandre de Moraes contra o auditor fiscal da Receita Federal Ricardo Mansano de Moraes, investigado em um desdobramento do inquérito das fake news por suspeita de vazamento de dados relacionados a integrantes da corte. Leia mais (12/17/2026 - 13h29)",
-   "date": "2026-12-17T16:29:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4a10e121d9611736",
    "title": "Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sarney-e-internado-pela-quarta-vez-com-pneumonia-e-insuficiencia-cardiaca.shtml",
    "summary": "O ex-presidente José Sarney , 96, voltou a ser internado em São Luís para tratar um quadro de pneumonia e insuficiência cardíaca. O político tem enfrentado problemas de saúde recorrentes nos últimos meses, com sucessivas internações hospitalares. Leia mais (12/17/2026 - 13h25)",
    "date": "2026-12-17T16:25:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d5f1a2dbb961b182",
-   "title": "Estudo da OCDE diz que Brasil é país que mais coopera com os EUA contra corrupção, em contraponto a Trump",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/estudo-da-ocde-diz-que-brasil-e-pais-que-mais-coopera-com-os-eua-contra-corrupcao-em-contraponto-a-trump.shtml",
-   "summary": "Em meio ao embate entre Brasil e EUA sobre o tarifaço imposto por Donald Trump , um estudo da OCDE (Organização para Cooperação e Desenvolvimento Econômico) publicado em maio tem sido lembrado em Brasília por apontar que o Brasil é o país que mais cooperou com os Estados Unidos no combate à corrupção . Leia mais (12/17/2026 - 13h16)",
-   "date": "2026-12-17T16:16:00Z",
    "publisher": "Folha Poder",
    "feed": "Folha Poder",
    "tier": "B",
@@ -14294,35 +13787,11 @@
    "region": "brasil"
   },
   {
-   "id": "0dca4ec4596f8f19",
-   "title": "Micron anuncia investimento de mais de US$ 1 bi para expansão em acordo com Apple",
-   "link": "https://www.infomoney.com.br/business/micron-anuncia-investimento-de-mais-de-us-1-bi-para-expansao-em-acordo-com-apple/",
-   "summary": "Empresas anunciaram que vão colaborar no desenvolvimento de uma solução de memória para os modems celulares 5G da Apple The post Micron anuncia investimento de mais de US$ 1 bi para expansão em acordo com Apple appeared first on InfoMoney .",
-   "date": "2026-12-17T16:31:17Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "e7aeeae6ac59a98f",
    "title": "FII tem cotas e ativos bloqueados por ordem judicial; operações são suspensas",
    "link": "https://www.infomoney.com.br/onde-investir/fii-tem-cotas-e-ativos-bloqueados-por-ordem-judicial-operacoes-sao-suspensas/",
    "summary": "O SEQR11 (Sequóia III Renda Imobiliária) teve suas operações suspensas após receber uma comunicação da Comissão de Valores Mobiliários (CVM) The post FII tem cotas e ativos bloqueados por ordem judicial; operações são suspensas appeared first on InfoMoney .",
    "date": "2026-12-17T16:29:38Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9adfc6cac45cde16",
-   "title": "Câmara aprova criação de bancada cristã com direito a voz e voto entre Líderes",
-   "link": "https://www.infomoney.com.br/politica/camara-aprova-criacao-de-bancada-crista-com-direito-a-voz-e-voto-entre-lideres/",
-   "summary": "Relator do pedido defendeu que a criação da bancada cristã reconhece a influência da religião na formação cultural do Brasil The post Câmara aprova criação de bancada cristã com direito a voz e voto entre Líderes appeared first on InfoMoney .",
-   "date": "2026-12-17T16:29:33Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -14414,42 +13883,6 @@
    "region": "brasil"
   },
   {
-   "id": "9c7975a1881ad9fa",
-   "title": "Juros futuros vs. Selic: quais as diferenças?",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ibVkyRUwxYVFNYWpEeWRLc05Fb1BWMWRFczZTZERLOEExUTBnZWQ2eHlGVVdTR2d5UFdTUzhXXy05d0dCblREWUg2cjQzZ3d5NWdBQ1JWbVo2WEw2S3Q1RWQ2ckNaT3JhdDQ2cXpmVWY?oc=5",
-   "summary": "Juros futuros vs. Selic: quais as diferenças? Investidor Sardinha",
-   "date": "2026-12-17T16:22:30Z",
-   "publisher": "Investidor Sardinha",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "306c171ab4c2890f",
-   "title": "Ibovespa avança mais de 1% e dólar cai em dia que os investidores mostram alto apetite por risco em todo o mundo",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVVLSFd5MmoycDBLT21QSzlXQy1kLUNMRHRwT1VvODQtRzNiYm5BTnl5SE9yalducW9icnBMVjBGUHlvM0tVeW1VUEhPdzBHS3RqSWRLcl80ZDFFa05LQTVOQ3FYeUJjRWJEOGdwLXRXM3VvdEZiR0k0VERiV2tXcE4wWlNWRWZaZWFhLXo5NTh5a3RwRXdz?oc=5",
-   "summary": "Ibovespa avança mais de 1% e dólar cai em dia que os investidores mostram alto apetite por risco em todo o mundo Times Brasil | CNBC",
-   "date": "2026-12-17T16:29:00Z",
-   "publisher": "Times Brasil | CNBC",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4d18d75d8aa27cac",
-   "title": "BRKM5 avança 12,3% e ONCO3 recua 11,4% na B3 nesta quinta",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEc2a1JYMGp3SVF1R1IyS2lNSHVtYzBUN2EzWlh3Ykp5X2xXazYxcWJKa3FRb2hvMU1pQl96YncxNXJIeVBxSndTN3lJaEZNZjVaUkd2YlNpM2hfd0xSS2kyaUxUd01KbTliRGNreFRJZ0F1N3R5NDQyN2dCZWxDV0t4amJROVhNSzlOT1R4TEFScU95eEE?oc=5",
-   "summary": "BRKM5 avança 12,3% e ONCO3 recua 11,4% na B3 nesta quinta Visno Invest",
-   "date": "2026-12-17T16:30:45Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "36ff375c2840bf2a",
    "title": "Backblaze Inc (BLZE.OQ) | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GcXowT1FiV1FZNVNKeEEzX2FRMzNVeUwwc3RsXzVqVnM2ZmxabXNaMHJaRkRZUUJ6eE1RUVJOOW9jYjhOZVBaZWhyTHA5NXNXcE1TQ3dNX0tBLWE5bmdJX1I3dmM2QkxpM2s4QzZhWQ?oc=5",
@@ -14515,18 +13948,6 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTHRXYVg0NGtJak5iSlVxektNUWJXUTVYQ3N4bkUzV1FUbC1nbGplRmRXbmpmQ1JZNDBydl9NTWNETENleUVTOWNMbkNwZEN4TFU5bjZpaTRGRlYtUnFRcTY3aDh2Wk1sUTc0U2NiRGViTVV1cEswdnp6dlJWRzlwWWVBYnBlcml0T0ZVd1FLeTUtTzhiWUdDSWJVTDUzMldTaUdRX1JLbUplOEVnT3c?oc=5",
    "summary": "‘I’m gonna miss it': Jack Black says goodbye to ‘Jumanji’ AP News",
    "date": "2026-12-17T16:02:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "00195c673869ca33",
-   "title": "Nuggets’ Jokic and Trail Blazers’ Morant fined $25,000 each following on-court altercation",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLWNuWllKTDVRLUhMNmxRRm9iYlZSRERJTGJvOGp6TnlCbVZfYkJkTkdhTUEtM2JYYzhIcmJRQXVfWG9Ob1pCSDlMMG1jSnN2U0ZRbFpoUEtlT1I0WTl3VDJkODg5VEd4LVQ5RXhVUm1pWS1rMGhDOFZOVmZEVUlDT0dOamFhMlhEcnc?oc=5",
-   "summary": "Nuggets’ Jokic and Trail Blazers’ Morant fined $25,000 each following on-court altercation AP News",
-   "date": "2026-12-17T16:21:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -14768,18 +14189,6 @@
    "summary": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo InvestNews",
    "date": "2026-12-17T16:46:17Z",
    "publisher": "InvestNews",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d56cc79fab995c3d",
-   "title": "Ibovespa busca recuperação, com apoio de Petrobras e Vale",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN3YzdHV0bDFJRHRLWE1BRDJkTWtpLTd2UXR3bjIzRTBDeDlHZWVvWk9LZFpRQXc0c01jSzNvNWpadE5TcDhIS2RmV1ctelpiRjBMZmVJbTRhZzNaMmlCZ1pjbUFsTHRmR1lQSVkyQTZ2anZzT1U0eVNOTmRhQUs2N21JNnNORWhvbU41a0JtMjhqUVBnVXFqRF93dmszVlZrNVpR0gGoAUFVX3lxTE9acFVPSHFSUVk1ajJFNXd0OXVQQlRHMENoUDBBOTVpX0J2eGxGZFh0ZUJMelJqS0swelJNMWp6UEJGa3JKeDBSNGRzWXpxRTZKajFmbVBLMWZTcGVKcGJWem8xTDl6YjBkbmVDcnJhcWpJNkktbmJ2UkhHQy1hdEhDLXdBYlk5S3BXQjExTUR0T3RDZFFzamJCRVgzOG81Z181emctTHdDdg?oc=5",
-   "summary": "Ibovespa busca recuperação, com apoio de Petrobras e Vale Investidor10",
-   "date": "2026-12-17T14:50:06Z",
-   "publisher": "Investidor10",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -15240,9 +14649,477 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "8ec5e537bafd15c5",
+   "title": "José Sarney está internado com pneumonia e Insuficiência cardíaca",
+   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
+   "summary": "O ex-presidente da República, José Sarney, foi internado nesta quinta-feira (17), no UDI Hospital, em São Luís, com o diagnóstico de pneumonia e insuficiência cardíaca. A informação foi divulgada nas redes sociais, pela filha do político, Roseana Sarney. “Não vou dizer que ele está bem, que está melhor, mas vamos rezar para que tudo corra bem”, afirma Roseana. Notícias relacionadas: Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde. Presença insatisfatória de agrotóxico em vegetais é a menor desde 2013. Médicos do SUS poderão usar receitas com desenhos a partir de janeiro. A",
+   "date": "2026-12-17T16:49:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "26ba4aa8fffd0663",
+   "title": "Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde",
+   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+   "summary": "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará no comando do Ministério da Saúde a partir de janeiro de 2027, quando ocorrerá a posse para seu quarto mandato presidencial. “Não preciso nem dizer que o Padilha vai continuar sendo ministro da Saúde”, declarou Lula durante a cerimônia de entrega da medalha do mérito Oswaldo Cruz a 137 personalidades e instituições que contribuem com a melhoria da saúde pública no Brasil. Notícias relacionadas: Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa. Veja a repercussão da esco",
+   "date": "2026-12-17T16:39:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b870ab71614b5b72",
+   "title": "Deputado argentino veterano da guerra das Malvinas rasga bandeira britânica",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/17/deputado-argentino-rasga-bandeira-britanica-durante-sessao-parlamentar.ghtml",
+   "summary": "O deputado argentino Aldo Leiva, veterano da Guerra das Malvinas de 1982, rasga uma bandeira do Reino Unido durante um debate sobre o arquipélago no Congresso Nacional, em Buenos Aires, em 16 de dezembro de 2026. Leiva dedicou o gesto à \"criminosa de guerra Margaret Thatcher e àqueles que a admiram\". Câmara dos Deputados da Argentina Um deputado argentino e veterano da Guerra das Malvinas rasgou uma bandeira britânica durante um debate no Parlamento do país sobre um projeto de lei que busca impedir a exploração unilateral de petróleo pelo Reino Unido nas águas do arquipélago. ✅ Siga o canal de",
+   "date": "2026-12-17T17:28:35Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "e564ee5d76daf85f",
+   "title": "TRE do Paraná mantém diplomação de Deltan Dallagnol após pedido de vista de André Mendonça",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-do-parana-mantem-diplomacao-de-deltan-dallagnol-apos-pedido-de-vista-de-andre-mendonca.shtml",
+   "summary": "A diplomação do ex-procurador da República Deltan Dallagnol (Novo) como senador eleito pelo Paraná será realizada na tarde desta quinta-feira (17) pelo TRE (Tribunal Regional Eleitoral), em Curitiba. Leia mais (12/17/2026 - 14h38)",
+   "date": "2026-12-17T17:38:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6249991e49032872",
+   "title": "A corrida por vacina de mpox em meio a surto de casos e novas mortes: 'Não é desespero, mas preocupação'",
+   "link": "https://www.bbc.com/portuguese/articles/cqz0kk472dylo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ministério da Saúde ressaltou que a vacinação contra a mpox não é destinada à população em geral. O público-alvo prioritário é restrito a pessoas vivendo com HIV e com indicador de imunodepressão grave.",
+   "date": "2026-12-17T17:27:27Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "4714faaf90feb098",
+   "title": "TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista",
+   "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+   "summary": "Sem decisão definitiva, não está claro se ex-procurador será diplomado no TRE do Paraná",
+   "date": "2026-12-17T17:28:21Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "d5f294164f66d983",
+   "title": "TSE forma maioria para barrar candidatura de Deltan; Mendonça pede vista",
+   "link": "https://www.infomoney.com.br/politica/tse-forma-maioria-para-barrar-candidatura-de-deltan-mendonca-pede-vista/",
+   "summary": "Julgamento foi suspenso com placar de 4 votos a 0 pela rejeição do registro de candidatura do ex-procurador The post TSE forma maioria para barrar candidatura de Deltan; Mendonça pede vista appeared first on InfoMoney .",
+   "date": "2026-12-17T17:26:57Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b5b6f736753f6931",
+   "title": "Quase metade das PMEs substituiu parte da mão de obra por tecnologia, diz pesquisa",
+   "link": "https://www.infomoney.com.br/business/quase-metade-das-pmes-substituiu-parte-da-mao-de-obra-por-tecnologia-diz-pesquisa/",
+   "summary": "Estudo da G4 aponta ainda que 81% das pequenas e médias empresas utilizam ferramentas de IA com resultados no negócio The post Quase metade das PMEs substituiu parte da mão de obra por tecnologia, diz pesquisa appeared first on InfoMoney .",
+   "date": "2026-12-17T17:25:24Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d56e9e231aec1e98",
+   "title": "Estatísticas do nome Silva",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQWxuZ0R2NDZxUEItMlU5VDVTM3o5WWwySXNFckNXT20wcTF3eWFoSEN6ODdDaTNyV1JyZGI0ako3b0JqZFlIYXRyWGlLd2FaRTg1c3dGWEx4TzlUUnpBZTVPT3JsWTRCbDF3ZWdJWVhxWDNXUW91Yno3VmhlcTRnVHlnRUhSY2M?oc=5",
+   "summary": "Estatísticas do nome Silva IBGE",
+   "date": "2026-12-17T16:56:38Z",
+   "publisher": "IBGE",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1b1e16b658b93052",
+   "title": "Estatísticas do nome Maraia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXJwMHBydEdyX29QaWJIdVl2a1VFaXpkajE5V09QV09SOE12M29pQ3ZBMWk3RjEzWXZPY2NhV3Y2dDZRaVBPWmYtamdMWGNOb0VOSGhSLTdTYUxORlAyR0ROQVhkVFc3WVUzR2JLZUQ1VGtZbUVKdDZJZXRGSld5U1Z3?oc=5",
+   "summary": "Estatísticas do nome Maraia IBGE",
+   "date": "2026-12-17T16:10:45Z",
+   "publisher": "IBGE",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9b556e466fe62f47",
+   "title": "Receita Federal comenta nesta sexta-feira a arrecadação do mês de novembro — Ministério da Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRVdzWTlhbU5ORUJ0dmtQVEs3Uk5YbzFHVGZvWWFOM1dfZDFYcTl2V240TkdUSVJwcGJwdU5BNnJBTU12ZEoxUGd4YlJPdnhuQ1JDTVBRNS0tQlRmN3NXNXdZajBUSlVwNlNxR3otcTh5U1ZTeGtWLXZUcUtkczBXZlpBbzNHV3FvQkk0cHQ2NWxOT0ZvMDVmeHZXZW5xbmRtSUNvNGZQYktYZHRLMDdYNHNUTW9jLW8wQlVSTjVmWjc4QXYtMXR3cnJsVDA5Y1pDODZzSjhB?oc=5",
+   "summary": "Receita Federal comenta nesta sexta-feira a arrecadação do mês de novembro — Ministério da Fazenda www.gov.br",
+   "date": "2026-12-17T16:35:00Z",
+   "publisher": "www.gov.br",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1d86f7ddd44e39b7",
+   "title": "Bolsas da Europa fecham em alta com apoio de tecnologia e decisões sobre juros",
+   "link": "https://www.moneytimes.com.br/europa-17-12-26-lils/",
+   "summary": "As bolsas europeias fecharam em alta nesta quinta-feira (17), recuperando parte das perdas recentes, impulsionadas pelo renovado otimismo com o setor de tecnologia, diante da possibilidade de ampliação das exportações de chips dos Estados Unidos para a China. O índice pan-europeu Stoxx 600 encerrou as negociações com alta de 1,20%, aos 636,55 pontos. Entre os [&#8230;]",
+   "date": "2026-12-17T17:19:04Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "05ddfda2f62b2673",
+   "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTkdOc2tKWGkxS3RPeUFlSVdiblpULWQ0bUZjRWxOWFYzSndTaWxFcHMxd0gwa3dGMzVESlo1VllDZFY0MEdJT3V2MjFlLWFzMjZmckdyZHBEaVlQY2dvbWk1NXdYdnNkRklKNWFOdndXeTM0MFAxQVZBWG1Lc0lLei0yWEJ6T1RsYmFTVkVoX19qZ2hJZktMcEhoYnp6YkdRR2xWb3A4MDZWU2FiMEhqVHVUS2x5UXpSX1hTS2tBdTRVMGhR?oc=5",
+   "summary": "US State Department takes some systems offline following 'potential security incident,' internal memo shows Reuters",
+   "date": "2026-12-17T17:43:05Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e728b049424457d0",
+   "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+   "summary": "BoE rate pause, ECB hike open door to possible policy divergence from Fed Reuters",
+   "date": "2026-12-17T17:42:28Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "33be1b2b5bde519f",
+   "title": "2313stat.HK - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQURIcHJVVkxUQmtndEs2MEF0N0E2RmllR251ME83akN6MzB0czFGR19ENV9BSDFlSm5MSl9jdk1vbnQ4bjZpUkJ4MEdrc0V4QzNwdko3cUZzU1ZtY1Z3Qkw5bnVvcERnc0oyMmpjb0pQQ0x4NVZyRzJ5c21IT2V3OUVpSHFNT2pCcHpkRS13?oc=5",
+   "summary": "2313stat.HK - | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T16:08:48Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8f397be5a771e592",
+   "title": "Spain's Acciona to absorb listed renewables unit Acciona Energia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWG5NVmF4eFNFemlIYmowMGFLYThGV0ZSdl9DV09DQWd2UGFVYU1tVUd5aFAzWm42VTBtVTBxVlVsbGpBNFQxanNHcGxxZlFwblRhbDBHelJOeXp3ZllLY3ZQV083Vnl6bV91MW04NXUxblJYdkRFTHRzSktkRE5FT09lN09GUllsSnlCVmQtcEQ2LU5selY2cjc2WW83dEJTbTFtUVBZbUNPYWEzQTY2LTIxVk1IUms?oc=5",
+   "summary": "Spain's Acciona to absorb listed renewables unit Acciona Energia Reuters",
+   "date": "2026-12-17T17:39:46Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9f0a6dd5d83cbd41",
+   "title": "Uruguay's ANCAP challenges court suspension of offshore oil exploration",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ0F5allTUnNVZGF3UGdrbGZqcExRSjZKYjE4LTJ0SVM0ZElNMW1qd29rMk1TQkl3RXZhLTFIMVBOMy1hQWpIS2NadTh2YTZVUU53aEZfMGJSUUJHd29ucExYejFaX2dwMkctZG9IX0V5bnI4aVVBSEo1WEdxQVVVY09sYy02aVdXOGR1dFY5bjJzRjNSSTd3WXRucjlhcWxDTDVhUEZzYTA5ODljVmhUZHJ5cFVjY2U3VVp0Sw?oc=5",
+   "summary": "Uruguay's ANCAP challenges court suspension of offshore oil exploration Reuters",
+   "date": "2026-12-17T17:15:28Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "719e6214ca97c6ed",
+   "title": "Italy's Enel completes $355 million deal to buy US wind farm",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDhjd1NSNUhYdVZEbU1fOG1LMXc2czI5Y3J4ZnlRVGc3enFZb1o1U1VUa2VIM2JuUjI4cmt1LV9IWERIeGZFNERoOTZnZWRrOU8wMEc1MUVUU05FNnNUald4aE1YM2J4Q3g0ZTJOcjhUS21LSl9XTm9TanA1SHlBVy0xdEhOZFZDZUc2UW5BcmhzME5Gdkw4M3RpUmF2RHN4akh1NHpiMnVISG8?oc=5",
+   "summary": "Italy's Enel completes $355 million deal to buy US wind farm Reuters",
+   "date": "2026-12-17T17:14:30Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "74d8dabeda33da73",
+   "title": "Oilers acquire F Justin Brazeau from Penguins",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSDd3aDZBSTNRaFFlWDNzdG9kbDZTSU54eUwtSWJXaWNjOWtTQ3FOSnJXTWpBb2hiYlVEVFZlUVBSX0ZrNW43NzQ2cUZlME9jMmlZckx4LVNKUHg1S3lBWXlkdFB6djJWTmQ1NFBSdXdfakVDbnJuemJUYUhYWkFPdHR3YW1wcFNCUXpvSGtJV2NkZw?oc=5",
+   "summary": "Oilers acquire F Justin Brazeau from Penguins Reuters",
+   "date": "2026-12-17T17:12:44Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7bfddd806e1721dc",
+   "title": "KLM to phase out loyalty programme citing climate concerns",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkxzUGM2YlNCWWRVRlBPeUdvNUhyQjVYSE1McDA5MjdOOGJDbWRZZGhjajlhbi1Lc3RQUTVWNjNGXzdBa1ZSbDVTU0pka2o5aWg0enRtMHJvR05YZEFtaEdrNGpFX0ZweDdzckd6Rkd1OG9fdEk4WEhEcFdvdEtiM1F6Q2VLRXN3TW9XV1I3RXBRWWxodFlCOFVpWUQ1VldFQWlpMUxTUzBwNmdrVDRF?oc=5",
+   "summary": "KLM to phase out loyalty programme citing climate concerns Reuters",
+   "date": "2026-12-17T17:11:38Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c32107bf63ba8098",
+   "title": "US records first net migration loss in more than 70 years, Census Bureau says",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNTZtd01iaVZhZ2FtS1hjRHRwb3l1QzVoQ0liRFBiSUtHVlBBamxodUxhMTFHeWhyRnNDTkxaMVBuZU9QMFN2NFlwQW0yQmF0QjRodU1WZEZCekRBbEhSY01YdlZjQlJEX3F4RU4yQ3NETTlQUTBxVGJhY1BRRUc1eWRtMEthTWV3YVBwOWtNV1c0NGU1VE9teHlSb0t5dmhQNnVudnR5ZVl6QkxYTVg5OG4yM2FGd1JBZVE?oc=5",
+   "summary": "US records first net migration loss in more than 70 years, Census Bureau says Reuters",
+   "date": "2026-12-17T17:22:24Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d7c1ce7af67552bf",
+   "title": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWTl5Zzl6THRQZFVWWHB2a1dLTWV3Wl9YNWhFX2Y4UWhqWW9HWGFtUkNONkZyck54eG5GcW05T0JnaXVMc2pGdGFGU2Jja2lnMHZfR3J5QS1GRk5ZRXJsY25jaTB5Q21pUFBkV1BQcTlmVHZ3NVRBdXUzNFBSbE16Y2lhVXFoN0RxZ1M5TkwtQ1N2eUhrbVUwMm4zLUhyY1ZXYUk3VVU2MDU3LUtPVk1LOUdGUEU2STZEdVl3UQ?oc=5",
+   "summary": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender Reuters",
+   "date": "2026-12-17T17:22:54Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c7dac38bf38a8a13",
+   "title": "Pentagon requiring reinstated transgender troops to serve 'in their birth sex'",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONW56ZVZtRW5ZYllPVkZ1eHRNWkthZEdnclo4OER1U1N5anNiRGNya3JZWmxrYktvVC1uUkFOc2FMLTNwQ2VNY0RFbzdKaHF6UllFRUdWZDA1Wk5LN3BhbFhzT2Z3V2c0Y1VWZ1NXQ3BJM3pVSml0WDFwaDQ4Vl9icGZXaEV0QUZYUGF0Q1BiQ2pwN195M1dQZ05QYkQtR3pfb09TYVJyZWU4ZVd0Q0ZzZ29zRE9wUGdoVDN3WGprbnBuQjRZ?oc=5",
+   "summary": "Pentagon requiring reinstated transgender troops to serve 'in their birth sex' Reuters",
+   "date": "2026-12-17T17:21:44Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "057d73e744b791fc",
+   "title": "New York City due to pass safety bill regulating Amazon package deliveries",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
+   "summary": "New York City due to pass safety bill regulating Amazon package deliveries Reuters",
+   "date": "2026-12-17T17:18:23Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f5b29ae2fe103ae4",
+   "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS01mNFNkN1FsdkdrTVFEWnVWczlIQ2hLSmh3S0k5eFhOcm84SVZmTnUwMUNWLS0xekc2bkNSZ1JXR29zenFYR3lPYnBkd2pwaGFvWjB6a3h5T3NfOGk2emp2Q2pKaGdKdmRLRmxjSnVKRzJpMXhjTFkweVQzZjVEVGt4RGRxQmtaQk11dTZtVnJNMWVYSWd6ZnlZbEo4eFFDQUNIT2o0R0tpSHRrWUZoT250NGpONHd1cm5v?oc=5",
+   "summary": "Jeep maker Stellantis cash burn fuels investor fears of capital raise Reuters",
+   "date": "2026-12-17T17:26:42Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c2eb70cce3606693",
+   "title": "NHL great Alex Ovechkin pulls his name from the All-Star Game ballot",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFFKUzg3OElLZWxqeVNLc2VpZFFrSW5LZ2tITTJYQkt2MWtvWTB1dlhBeWF0S1pPVHpYY1ZvcFhHSk9fN2pNN19wSHFZbU82R2hkeUs0VENwU01Sb1J0ZlpmUDhhQ2NZbXBTckRTZjhSZk5NWjlUMTBneG9tMmdDZ1labVVZd2lLdUJqOUVkbzY?oc=5",
+   "summary": "NHL great Alex Ovechkin pulls his name from the All-Star Game ballot AP News",
+   "date": "2026-12-17T17:28:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c3594c476191dd54",
+   "title": "Boilermakers continue their coaching staff revamp by naming Paul Randolph as defensive line coach",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanpnbzNIRXlLSDdiMTBxQi1sY09TQzk5TGZoYnVYcmFXdHdfdGFPZHpHYkxrUHRzdl9YRkFEQXBoeE1qS2dlRm1Ma0ttaUZsVzZRS2pnM0JYUVRKSVJXX1VRaXpUaFhIQjVIV3BwOVF3MlJnMUpXZ0M0VGgtdWRKUzBwWWdGZzVJemlFNkFFQ1ZocGhOVVJ1aXphNkJZZw?oc=5",
+   "summary": "Boilermakers continue their coaching staff revamp by naming Paul Randolph as defensive line coach AP News",
+   "date": "2026-12-17T17:22:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "96e5ee2eeee83f4d",
+   "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
+   "summary": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine AP News",
+   "date": "2026-12-17T17:25:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "31bcc8ef56bfe54b",
+   "title": "VRA.A - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmIxV2gxN21oTXJ0VGcxSEZvcWJCbVZJTjhmQlRvdUozSl8zMml5cE5sbkoxbENGUThwU1lBazFkVmp3QUdZQTVUNHZfMTdOMzk1S2ZNcUNpaUNZb2toYlZuNmVNU2NobUpNSWR0ZmtNMXgxY2VkSEkwZkRJTS1waTZlaw?oc=5",
+   "summary": "VRA.A - | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T12:23:14Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "445776cc22c373d8",
+   "title": "Berkshire Hathaway Inc (BRKa.Z) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAySDRhdUwxZ1hhYUxrRl9BY3lhWEUzci1yMlN0cnpsVXZfU1lqWGl4TGYzS1VjZ3ZvM19zb2U3RzQ2VmZZLVpwcl9vVGRpUzdqLU5MelBEMFBrZDNRYzZlUVpiTmFFTnhLN3FKYmdB?oc=5",
+   "summary": "Berkshire Hathaway Inc (BRKa.Z) | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T13:49:23Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "bbf240e8130d1cf8",
+   "title": "NNRDF.PQ - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aR1ZSUFctdWVCajZhLXVKbldQXzJ3YnJvOER1VERxLWNFUENlUHE3Mmg5WHd6VHdseU0yaXhncS1QbWpOaFo3YWZNakt1RHdCSEhodzRhOERMamdrVVZFTkJRR082Q3lENlVVQ21iQVd3VUlXbmJzWHQzQW1IUQ?oc=5",
+   "summary": "NNRDF.PQ - | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T13:09:10Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8f5790e5e5d72c9e",
+   "title": "VIAOY.GTC - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00VEh5UkZ4NW40Y0p3U1JhVlkxOG9hcjFqUXFxM1h6RXJSRnppeGJiVXZZQ2J6SkJRcFlCNk93TndOLXNuWTdGclFxSGFMZ3hUY0o4TzRna1QtNGMtUk1FZUc1TzJRUUhWczVfU0JZMWRIQQ?oc=5",
+   "summary": "VIAOY.GTC - | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T14:06:15Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4010235f21cb1d0b",
+   "title": "Sempra (SRE.Z) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZelhVeVM4dnpxOXhBTzh3N1hIOWpMdW9JYlplZm5DSUZMVzllbS14My0tNXpseVRhdndyaVZOOVZtOHNIbHJzV0xLY09rWkplZTk4QzFtMDF3ZloyRUJ5eDVaSERzYm9xRU95VQ?oc=5",
+   "summary": "Sempra (SRE.Z) | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T12:37:54Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d794cff33c989955",
+   "title": "Jimoto Holdings Inc (7161.T) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yWlFoYmNVVFF0SEFFcVBONFNOazl2WmZpamJlcjlORmJHUHBrNkNMZ0VXYUlkVG1SdjY5UE5FY1NmNE9Sd1lKaDl5aDJaMUp0Y1BUX1pYVmdUMHMtY1ZwV1BrT3hYOHFUYkVn?oc=5",
+   "summary": "Jimoto Holdings Inc (7161.T) | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T13:39:12Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "36e32c1d0fce8798",
+   "title": "Burgundy Diamond Mines Ltd (BDMMF.PK) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QQm56QXFVSm1lcDNqcU53bmYtVGlEekxEX2N6LWJCU2NoaXBVMlhJTldvWVVlZFpNNUJqVk1ldndZYjQ4UGtsS3hxTE5xbmNrdVBGam1XMDJCenNtNldCUw?oc=5",
+   "summary": "Burgundy Diamond Mines Ltd (BDMMF.PK) | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T14:10:22Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b2c87b2b8a377db0",
+   "title": "Sapura Resources Bhd (SRCS.KL) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uTEpSUTc1eHd6aUFYRmt1UFp4TlRZSjczaDVQRXdzdVo2TWRBVHhIMlR2c1pBLWFlTHItdkc4MGlaa0dHc2NBSENDUC1FcE5tb0p5YUdVanJKTGFSZXRjdzh5TF9hVkFCcGhsRQ?oc=5",
+   "summary": "Sapura Resources Bhd (SRCS.KL) | Stock Price & Latest News Reuters",
+   "date": "2026-12-17T13:28:16Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4347bd9964164418",
+   "title": "‘Rare and exciting’: orcas spotted off the coast of Wales",
+   "link": "https://www.theguardian.com/environment/2026/dec/17/rare-and-exciting-orcas-spotted-off-the-coast-of-wales",
+   "summary": "Marine experts believe killer whales travelled from waters off Spain and Portugal in pursuit of bluefin tuna Killer whales have been spotted off the coast of north Wales twice in the space of a week in “rare and exciting” sightings, a marine wildlife charity has said. Shaun Trenholme Williams, a fisher, filmed two orcas 16 nautical miles off Bardsey Island, at the tip of the Llŷn peninsula, on 4 December. On 11 December, another fisher, Arthur Jones, captured footage of five or six of the apex predators much closer to shore, near the town of Pwllheli. Continue reading...",
+   "date": "2026-12-17T17:25:29Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "164a8bb141447134",
+   "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+   "link": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+   "summary": "Tammy Bruce ousted amid reports that her relationship with Trump officials had been strained over the last year Tammy Bruce , the deputy US ambassador to the United Nations, has been fired after reports that Donald Trump had grown frustrated with her. “Yesterday was my last day serving in the Trump administration,” Bruce wrote in a social media post announcement on Thursday. “And soon, on my own terms, I’ll tell my story.” Continue reading...",
+   "date": "2026-12-17T17:32:22Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "010770001882187b",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+   "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+   "date": "2026-12-17T17:37:09Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-17T17:22:58Z",
+ "ultimo_ciclo": "2026-12-17T17:57:03Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -15955,6 +15832,7 @@
  "incompletos": {
   "49687c54f0189e6b": 1,
   "534e6b47c87d09dd": 1,
-  "8a6325a8895b7ab6": 1
+  "8a6325a8895b7ab6": 1,
+  "6076dcc5e27a0acd": 1
  }
 }
