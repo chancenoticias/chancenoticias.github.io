@@ -52390,7 +52390,7 @@
   "id": "senado-aprova-mudancas-na-reforma-tribut-147022",
   "slug": "senado-aprova-mudancas-na-reforma-tributaria-para-agro-e-reciclagem-147022",
   "publicado_em": "2026-12-17T09:19:14Z",
-  "atualizado_em": "2026-12-17T09:19:14Z",
+  "atualizado_em": "2026-12-17T13:26:52Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -52402,22 +52402,36 @@
   "origem": "G1 / CNN Brasil / Caderno Mercado / SpaceMoney",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Senado aprova mudanças na reforma tributária para agro e reciclagem",
-   "linha_fina": "Propostas adiam a cobrança de IBS e CBS sobre produtos in natura e serviços de coleta de resíduos.",
+   "titulo": "Senado aprova mudanças na reforma tributária: diferimento de IBS e CBS no agro e isenção para reciclagem",
+   "linha_fina": "Projeto 342/2026 adia a cobrança de IBS e CBS sobre produtos in natura e isenta catadores de resíduos.",
    "corpo": [
     "O Plenário do Senado Federal aprovou dois projetos de lei que modificam as regras de cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma tributária. As medidas contemplam o setor agropecuário e a cadeia de reciclagem.",
-    "O primeiro projeto, de autoria do senador Jayme Campos (União-MT) e relatado por Wellington Fagundes (PL-MT), permite que produtores rurais ou empresas que comercializam produtos in natura — como grãos, gado, peixe e madeira — optem por não pagar o IBS e a CBS no momento da venda. A escolha poderá ser indicada na nota fiscal, o que adia a cobrança para etapas posteriores da cadeia nacional. No caso de exportações, a operação permanece isenta.",
+    "A aprovação do projeto que trata do setor agropecuário ocorreu em 16 de dezembro de 2026, com 48 votos a favor e 8 contra (PLP 342/2026). O relator foi o senador Wellington Fagundes (PL‑MT) e a autoria cabe ao senador Jayme Campos (União‑MT).",
+    "O primeiro projeto permite que produtores rurais ou empresas que comercializam produtos in natura — como grãos, gado, peixe e madeira — optem por não pagar o IBS e a CBS no momento da venda. A escolha pode ser indicada na nota fiscal eletrônica, adiando a cobrança para etapas posteriores da cadeia nacional. Exportações permanecem isentas.",
+    "A líder do governo no Senado, Teresa Leitão (PT‑PE), manifestou oposição, afirmando que as emendas do relator “agravam ainda mais o projeto, inclusive com efeitos fiscais” e que o texto vai contra os esforços de preservação da reforma tributária.",
     "Para o relator Wellington Fagundes, o recolhimento de tributos seguido pela geração de créditos passíveis de ressarcimento impõe um custo financeiro que tende a ser repassado aos preços. Segundo ele, o diferimento elimina esse circuito e favorece a neutralidade.",
-    "O segundo projeto aprovado isenta catadores de materiais recicláveis e cooperativas do IBS e da CBS. A medida transfere a cobrança dos tributos para a segunda etapa do processo, recaindo sobre ferros-velhos e indústrias recicladoras, e livrando a coleta e a triagem iniciais.",
-    "Durante a tramitação, foram incluídos dispositivos adicionais, como novas regras para passagens aéreas e reduções de alíquotas para empresas aéreas regionais. O impacto total das medidas foi estimado em R$ 1,54 bilhão pelo líder do governo no Congresso, Randolfe Rodrigues (PT-AP)."
+    "O texto também estabelece que o diferimento não gera estorno ou anulação dos créditos de IBS e CBS já apropriados pelo fornecedor nas aquisições vinculadas às operações, evitando perda de créditos ao longo da cadeia produtiva.",
+    "O segundo projeto aprovado isenta catadores de materiais recicláveis e cooperativas do IBS e da CBS. A medida transfere a cobrança dos tributos para a segunda etapa do processo, recaindo sobre ferros‑velhos e indústrias recicladoras, e livrando a coleta e a triagem iniciais.",
+    "Durante a tramitação, foram incluídos dispositivos adicionais, como novas regras para passagens aéreas e reduções de alíquotas para empresas aéreas regionais.",
+    "O impacto total das medidas foi estimado em R$ 1,54 bilhão."
    ],
-   "por_que_importa": "O adiamento da cobrança de impostos e as isenções alteram o fluxo de caixa de setores relevantes e evitam a formação de créditos tributários de longo prazo, buscando simplificar a apuração dos novos tributos.",
+   "por_que_importa": "O diferimento altera o fluxo de caixa dos produtores agropecuários e evita a perda de créditos tributários, enquanto a isenção na reciclagem reduz custos para catadores e cooperativas, impactando diretamente a competitividade dos setores.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "A análise do projeto do agro na Câmara dos Deputados e a eventual sanção presidencial do projeto de reciclagem."
+    "Análise do projeto do agro na Câmara dos Deputados.",
+    "Sanção presidencial do projeto de reciclagem."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2026-12-16T10:00:00-03:00",
+     "texto": "Votação do PLP 342/2026 no Senado (48 a 8)."
+    },
+    {
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "Julgamento de Alexandre de Moraes (Toffoli) sobre cronograma da reforma tributária agendado para 17/12."
+    }
+   ],
    "entenda": [
     "IBS e CBS são os novos tributos sobre o consumo criados no âmbito da reforma tributária para substituir impostos atuais como ICMS, PIS e Cofins."
    ],
@@ -53249,6 +53263,36 @@
     "titulo": "BC corta projeção de alta do PIB em 2027 de 1,4% para 0,7%",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX3dZNUw3M3o2OHItX1pUeUc0dVNSeE5nVmVsbGgwaDNvWDRvLVNPOVlIVFJnUF8xNGYwZDJlRmpUZFRENGtSYkFZcUxoZkQtdVdSMWVUellrQ1NkcHh2ZG9GVjRfUm9HN1p6SnVTcFd1cUVpclRzMGViaEFEUGlONE9NdXBpNllnUUxFTVFjODMwSXZCdWMzeNIBngFBVV95cUxPWmxZVjZENG9XRERnSy1nSURjV1QtcWJKNkRYREgtTHlfTF9RNk9WNW5LOGJIVUxtTnBrVHZGZ0tFb3BSWlFQUU5CbHN6VkJicDhjdW1lajJUTG8tdFEtNUdTMF9lZGFPUXluLXdlbE1JZUxzMDZ1RUFwNzloSk1kcllNdUtWWFVGWDdpZkR1dE1lZ2dGUmhZZ2JqOWlyZw?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Juros futuros operam em queda em dia de entrevista de Galípolo",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT0h1SGNBSVZVT0Zac0J6ZkZMSERSN19aUU5mT3RPRGlWX1RHd1ZqQzdUcDZrcU16S3NueTIwc0NURURtTi1Kbk4yTmNQcXppX0ZIWENyUnZDVi1femx3bDBhdm82UTJad2hiREd3VVdqOTVWdHdHaFF3ZURxcnpnWFp2dVZiT2RGYWlRbTNOMS1aNWpJUmdvLWw0bXR3MkllWnZqYzBmTTNJRXBfY2tFUjl1UlVDRkVVeV9pZdIBywFBVV95cUxPay12N3NJdFBORHpCRFRwc1BRcmZjZ2pKX09hTkYwTXp0Q2RvUWJzcl9NMU0xeEJGZjR2LW9ZYVFiTGdMMW9vTGl1RGp3SERJLXp1LXdPX2dsS0tmdDNvai1ub0dCai0wUmtBYkRQR19NNk1YU2c4M3dzNWc1dVliYUk5cjBDZ3NuNUlKYjRyenBrMDVDejBsQ0tmWTBpLWo2MHYxSVN4S0dfTUltOXpYUDZBVWlhMTBlNjZuZ1JJR0hSVThvcFpSaS1yYw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "VEJA",
+    "titulo": "Juros futuros caem após BC reduzir projeções de crescimento da economia",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaEd0UEhCUXFpa3JmRHEyYzJjaklmdnlpdElzSmFXZWk3dURGRE9DYTZGUWd1TGM0c1RMdktYVnl1cG5fNUhFNzZtSWlUV3NwWVNRNnpzVU92X1FfTVlkMWNGeFRTR1JadE9oZU9lMm9BQ3YwUEdGdk5mdW1SeUNLc2xQejhSMUd1YkNYWHk5dGlCRWpXb285RXpyWHkwUHMtaERvOU1pLXVTOHl4dnN1WHBxanhUM1E1bTFueDhsdTBkZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Juros futuros recuam com dólar e repercussão do RPM",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWtHZEdCZERkQlV3dVd4c2RsdnduODBMcmNDckEwZjBzWlA4OFlTbnUzb1U0Y21Vb2p0MmpnQjdodlhVbjl4NkFWekVyUzk5aV9pV1Z0elltUDUyMjJNYzRucUgtaFh2OFM3QXp3MzFOZnhRcXdjUk9hblpialRFU1Atdmdrc0FKSDQ2U2d3aDk4OUlaZ0E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "ISTOÉ DINHEIRO",
+    "titulo": "Ibovespa Futuro sobe 0,68% após BC cortar projeção do PIB",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DT0lraFpWc0hKOG04NG9JYWhZLWc4MFJkLVJfQmVSOHRQQllYemNIWVhkMUlqbzdkX1VPcDM2MU9qZnhCaXEtcFpzeWh5NWs3MWd6VG9tZWFSOGIwd0JITzQ1N2NmMEVZQ3phWWRjbTF1ZEJMazYtTjNVMHdLM0E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Ibovespa Futuro sobe com Relatório de política monetária, Galípolo e Durigan no radar",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd1J2UWFsWDJiZURPd3JRWEQ0bmlheG1TWGdobHJTcGhKSUVqcU1fR0pxZzlLMktMWTgzNXBUNGxnZk55d1F5aUlNbnV4X05Yd3V5Y0hEcmFTTTg0b2hsNVNpMTRFVVA2UFpnZ2J3cE5yZHFUQXdDamJXbExZU1ViUkw5ai1wMEE3UUplZjh3cU1vMFJTYTYzNnJDWXRBazE4RFRxWUNvTHFVRndtT0dncFVlazNHZ1J6YjZwY2NPQUnSAcYBQVVfeXFMTUZGSzFiUmVSR09OQy1nb0JZSGpINmtvRFRmSC1xOS1tdEJlYnI3a2pKOGppSklQT3pHRElpRG1DdmtBRl84WFZnM0FHM3BMNTJxSVRHcmI1S1hPRjRZOTF1aVBLU1ZwMGFoMGI3bkJuUS0zRWlIMmZHNFBhNXRNcDFiYjFwSVNreUhEZnd4aEZDWlJnaGQ2OTdJZW1qMy1rbHVvc1UwMEFzWlh1VjVvMWRjUktMX0hVU2lxV1VjYkZUam9kTXZ3?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -53469,6 +53513,256 @@
     "nome": "Al Jazeera",
     "titulo": "California police recover $200m in stolen Nvidia chips in freeway chase",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelAzRExVcUhWNDlNcjlpLXlJM0hjX0ZUQ3UzUEduRDRLNUVKVlVBZHF3bS1xZ0NlWTNPOWJSZW9ueEpqbFZuY2xURGhuRG5ZWV8zWGdlVWhXQXlLWkJCRlctYTZPSk44ZUhwamExYTR6TjhsRFBFS2RVV2JyYkRneEl0d3c0ODQwQ0hoTEp2NXR4VXAxMEVUc0xSRXZ2TlZwMDBtN05ZQkZRaC0wMllvSkJn0gG3AUFVX3lxTFBDc1Vuc3JzMnNWeV8xdjZCUnVvdlNrQkxFemtKSnVZLVBTd0w4UnhIV0xqTEhJZU01REIxWkNFQU5xQUwxeHE2WmtDQkkzV1MyRlF6d3otcWNSMHRhNlBfazE0VHdkYjNrSm8zMjdvM2p4dDlpdHZnaXM3MGp5aDZaaU9ZRnlvVE52c3I4cDZEUVNfY21IZXRTLWZKa3ZTX05VSk5Uam4yelZfTUNyNFBYb1NhVmh1VQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "banco-da-inglaterra-mantem-juros-em-4-e--32f675",
+  "slug": "banco-da-inglaterra-mantem-juros-em-4-e-sinaliza-alta-em-fevereiro-32f675",
+  "publicado_em": "2026-12-17T13:25:29Z",
+  "atualizado_em": "2026-12-17T13:25:29Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 9,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco da Inglaterra mantém juros em 4% e sinaliza alta em fevereiro",
+   "linha_fina": "Comitê votou por 5 a 4 para adiar o aumento, surpreendendo mercado que apostava em alta imediata.",
+   "corpo": [
+    "O Banco da Inglaterra (BoE) manteve a taxa básica de juros em 4,0% nesta quinta-feira (17), decisão que pegou de surpresa investidores que esperavam um aumento. O Comitê de Política Monetária (MPC) votou por 5 a 4 para adiar a elevação, com o presidente Andrew Bailey entre os defensores da manutenção.",
+    "Antes do anúncio, economistas consultados pela Reuters previam, em sua maioria, uma votação de 5 a 4 a favor de um aumento de 0,25 ponto percentual. Investidores estimavam uma probabilidade de cerca de 80% de que a taxa subisse para 4,25%, com outro aumento já precificado para o futuro próximo.",
+    "Em comunicado, o MPC afirmou que, tendo aumentado a taxa em novembro, os dados recentes não justificam uma elevação consecutiva nesta reunião. No entanto, o banco central indicou que um novo aumento poderá ocorrer na próxima reunião, prevista para fevereiro, caso as pressões inflacionárias se intensifiquem.",
+    "A decisão ocorre em um contexto de desaceleração econômica prevista para os últimos três meses do ano no Reino Unido. O BoE observou que a economia britânica resistiu ao choque de preços de energia causado pela guerra no Irã durante grande parte de 2026, mas agora tende a enfraquecer."
+   ],
+   "por_que_importa": "A manutenção dos juros no Reino Unido pode influenciar o fluxo de capitais globais e a dinâmica do câmbio, especialmente se a sinalização de alta futura for interpretada como uma postura mais restritiva do que o esperado pelo mercado.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Data exata da reunião de fevereiro de 2027 não foi especificada no material.",
+    "Se a alta em fevereiro será efetiva depende da evolução das pressões inflacionárias até lá."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "Próxima reunião do Comitê de Política Monetária do Banco da Inglaterra está prevista para fevereiro de 2027, quando poderá haver novo aumento de juros."
+    }
+   ],
+   "entenda": [
+    "A 'taxa básica de juros' é a ferramenta principal usada por bancos centrais para controlar a inflação. Quando mantida, sinaliza que a autoridade monetária considera a inflação sob controle ou que a economia precisa de suporte."
+   ],
+   "contexto": [
+    "A última mudança na taxa ocorreu em novembro de 2026, quando o BoE elevou os juros. A expectativa de mercado para esta reunião era de continuidade desse ciclo de alta, o que torna a decisão de manutenção uma reversão de tendência no curto prazo.",
+    "O choque de preços de energia associado à guerra no Irã foi um fator de pressão inflacionária ao longo de 2026, mas o BoE avalia que a economia já absorveu parte desse impacto antes de entrar em desaceleração."
+   ]
+  },
+  "en": {
+   "titulo": "Bank of England holds rates at 4%, signals possible hike in February",
+   "linha_fina": "Committee voted 5-4 to delay the increase, surprising markets that expected an immediate hike.",
+   "corpo": [
+    "The Bank of England (BoE) kept its base interest rate at 4.0% on Thursday (17th), a decision that surprised investors who expected a rise. The Monetary Policy Committee (MPC) voted 5-4 to postpone the increase, with Governor Andrew Bailey among those favoring the hold.",
+    "Prior to the announcement, economists surveyed by Reuters mostly predicted a 5-4 vote in favor of a 0.25 percentage point increase. Investors estimated an approximately 80% probability that the rate would rise to 4.25%, with another hike already priced in for the near future.",
+    "In a statement, the MPC stated that having raised rates in November, recent data does not justify a consecutive increase at this meeting. However, the central bank indicated that a new hike could occur at the next meeting, scheduled for February, if inflationary pressures intensify.",
+    "The decision comes amid a projected economic slowdown for the last three months of the year in the UK. The BoE noted that the British economy withstood the energy price shock caused by the war in Iran for most of 2026, but now tends to weaken."
+   ],
+   "por_que_importa": "The hold in UK interest rates may influence global capital flows and exchange rate dynamics, especially if the signal of a future hike is interpreted as a more restrictive stance than expected by the market.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact date of the February 2027 meeting was not specified in the material.",
+    "Whether the hike in February will be effective depends on the evolution of inflationary pressures until then."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "The next meeting of the Bank of England's Monetary Policy Committee is scheduled for February 2027, when a new rate hike could occur."
+    }
+   ],
+   "entenda": [
+    "The 'base interest rate' is the main tool used by central banks to control inflation. When held, it signals that the monetary authority considers inflation under control or that the economy needs support."
+   ],
+   "contexto": [
+    "The last rate change occurred in November 2026, when the BoE raised rates. The market expectation for this meeting was for the continuation of that hiking cycle, making the hold a short-term trend reversal.",
+    "The energy price shock associated with the war in Iran was an inflationary pressure factor throughout 2026, but the BoE assesses that the economy has absorbed part of this impact before entering a slowdown."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "juros",
+   "banco-da-inglaterra",
+   "inflacao",
+   "reino-unido",
+   "economia"
+  ],
+  "entidades": [
+   "Banco da Inglaterra",
+   "Andrew Bailey",
+   "Reino Unido",
+   "Reuters",
+   "Irã"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Banco da Inglaterra mantém taxa de juros em 4%, mas indica possível alta em fevereiro",
+    "url": "https://www.moneytimes.com.br/banco-da-inglaterra-surpreende-investidores-e-mantem-taxa-de-juros-mas-pode-agir-em-fevereiro-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Banco da Inglaterra surpreende mercado e mantém juros, mas pode agir em fevereiro",
+    "url": "https://www.infomoney.com.br/economia/banco-da-inglaterra-surpreende-mercado-e-mantem-juros-mas-pode-agir-em-fevereiro/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Banco da Inglaterra mantém taxa de juros inalterada em 4% ao ano",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcXZzNFBlcFc0QkNmemJpaklYQmJsc3FtbEw5Q3lQc1BUUVhCaU1iRHJHcEVYendwSXFpTVF3UDliaFhFRmZXZ1oxZ2kweEZkN2x6UFkyYmFfeWY1Y0NKb205TWtENTF6bG4tQ0ZlN0NPVUZBaUdaTTNkTzU4MnVTeFR0cm4xRU5SZEJCRlI2LXNzNkdlY1p4SVFxNlV2R0tEQzRUTm1GRlhhOWdodElvWmNDM2txNTRwRU5KeDRQMVNUWmFjOUtj0gHWAUFVX3lxTFB4bjBqUFExMGpvZ3RCbWJoRHlES0cwNzBINWtheVhtQWotc01PX085elkwVjFBQjRwUi05YnFyTFZsdnZBQlBJLUhMaGJ0UkhweTV3UE1BS0JkY19LeUlOd2htczQ1UWY5cUU1ZDBwVHhfalZBUkpnYjNGbXdvQ0phcmpQLUEyTVhrb1djY2lPRHFZM0s2aHZKZ204bU5uaERXVW5OQ2c3Zk1vSlhVVWl6ODFQMEJpQlhvdHFqbXhJYXhSeUYwXzVnUU1DUVBQcWNRejBIdXc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Investing.com",
+    "titulo": "Bank of England wrong-foots investors by holding rates but could move in February By Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOX2NHcUptV3BpalpkbDZjWEJpTUh4QTF1Q3ZOSTkyZ3FFMG90aW1TeDhXZ1ZhWjZDZXdtcnhndXZfcnExbkU3M3V0VFZ6eVRqeWdHazJvNVhQNi1JREhJblc0YTZsSWRKYm15TUk2OE52dDN1RXRSYmRZMzhDaDAyU1Z4TURVeWJmaDVQOWdpOVNwU2p3ZURnWmNFaHUtRTlvNFRjckxOczktdUZ2UVJYNjMtS0ZyRklLWnRRM1E2dHFKdTgxUGRDc1Fwdmo?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "omc-autoriza-painel-para-analisar-tarifa-7d70b7",
+  "slug": "omc-autoriza-painel-para-analisar-tarifas-dos-eua-sobre-produtos-brasi-7d70b7",
+  "publicado_em": "2026-12-17T13:26:42Z",
+  "atualizado_em": "2026-12-17T13:26:42Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "cadeia_global",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "OMC autoriza painel para analisar tarifas dos EUA sobre produtos brasileiros",
+   "linha_fina": "Órgão de Solução de Controvérsias aceitou pedido do Brasil após bloqueio americano em novembro; China e UE participam como terceiras partes.",
+   "corpo": [
+    "A Organização Mundial do Comércio (OMC) aprovou nesta quinta-feira (17) o pedido do Brasil para a constituição de um painel que analisará as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros. A decisão foi tomada pelo Órgão de Solução de Controvérsias (OSC) da entidade, responsável por resolver disputas comerciais entre seus membros.",
+    "O painel foi estabelecido com base na Seção 301 da Lei de Comércio norte-americana, que fundamenta as medidas tarifárias aplicadas pelos EUA. A aprovação ocorre após um segundo pedido do Brasil, uma vez que os Estados Unidos bloquearam a solicitação inicial do país em novembro.",
+    "Ao menos 18 membros da OMC, que representam coletivamente 45 países, já reservaram o direito de participar do processo como terceiras partes. Entre os participantes destacados estão a China e a União Europeia, bloco formado por 27 países.",
+    "A decisão marca o avanço formal do litígio comercial entre as duas maiores economias do hemisfério, após a falha de uma tentativa de negociação direta entre autoridades brasileiras e americanas para resolver a questão."
+   ],
+   "por_que_importa": "A abertura do painel formaliza a disputa e pode levar a ajustes nas regras de comércio bilateral, impactando diretamente a competitividade dos exportadores brasileiros e a previsibilidade do fluxo de investimentos no setor.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Quais produtos específicos serão objeto da análise detalhada pelo painel.",
+    "Qual será a duração prevista do processo de arbitragem.",
+    "Qual o impacto econômico estimado das tarifas sobre o saldo comercial brasileiro."
+   ],
+   "anote": [],
+   "entenda": [
+    "Terceiras partes na OMC são membros que não são as partes principais da disputa, mas que têm interesse comercial significativo no resultado e podem apresentar argumentos e evidências ao painel."
+   ],
+   "contexto": [
+    "A Seção 301 da Lei de Comércio dos EUA permite a imposição de tarifas em resposta a práticas comerciais consideradas injustas ou discriminatórias por outros países.",
+    "A participação de grandes economias como China e UE como terceiras partes indica o interesse amplo da comunidade internacional no desfecho desta disputa específica."
+   ]
+  },
+  "en": {
+   "titulo": "WTO authorizes panel to analyze US tariffs on Brazilian goods",
+   "linha_fina": "Dispute Settlement Body accepted Brazil's request after US blocked initial filing in November; China and EU join as third parties.",
+   "corpo": [
+    "The World Trade Organization (WTO) approved on Thursday (17) Brazil's request to establish a panel to analyze additional tariffs imposed by the United States on Brazilian products. The decision was made by the organization's Dispute Settlement Body (DSB), which is responsible for resolving trade disputes among members.",
+    "The panel was established based on Section 301 of the US Trade Act, which underpins the tariff measures applied by the US. The approval follows a second request from Brazil, as the United States had blocked the country's initial filing in November.",
+    "At least 18 WTO members, representing 45 countries in total, have already reserved the right to participate in the process as third parties. Notable participants include China and the European Union, a bloc of 27 countries.",
+    "The decision marks a formal step in the trade litigation between the two largest economies in the hemisphere, following the failure of direct negotiations between Brazilian and American authorities to resolve the issue."
+   ],
+   "por_que_importa": "The panel's establishment formalizes the dispute and may lead to adjustments in bilateral trade rules, directly impacting the competitiveness of Brazilian exporters and investment predictability in the sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Which specific products will be the subject of the panel's detailed analysis.",
+    "What the expected duration of the arbitration process will be.",
+    "The estimated economic impact of the tariffs on Brazil's trade balance."
+   ],
+   "anote": [],
+   "entenda": [
+    "Third parties in the WTO are members who are not the main parties to the dispute but have a significant commercial interest in the outcome and may present arguments and evidence to the panel."
+   ],
+   "contexto": [
+    "Section 301 of the US Trade Act allows for the imposition of tariffs in response to trade practices deemed unfair or discriminatory by other countries.",
+    "The participation of major economies like China and the EU as third parties indicates broad international interest in the outcome of this specific dispute."
+   ]
+  },
+  "chapeu": {
+   "pt": "Comércio Exterior",
+   "en": "Trade"
+  },
+  "empresa": null,
+  "tags": [
+   "omc",
+   "eua",
+   "brasil",
+   "tarifas",
+   "comercio"
+  ],
+  "entidades": [
+   "Organização Mundial do Comércio (OMC)",
+   "Estados Unidos",
+   "Brasil",
+   "China",
+   "União Europeia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/orgao-da-omc-aceita-pedido-do-brasil-e-cria-painel-para-avaliar-tarifas-de-trump.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "OMC vai analisar tarifas adicionais dos EUA sobre produtos brasileiros",
+    "url": "https://www.moneytimes.com.br/painel-da-omc-examinara-tarifas-adicionais-dos-eua-sobre-produtos-brasileiros-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "WTO panel to examine additional US tariffs on Brazilian goods",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaU96QjBKcGsxMm9IN0RheGMzUS1lUHV2dHkyRUdpS1dvNnhXQ2J0aDRMUHdJZjhHNVU0ZWV4bV95c2xZUUNkMTVHYW5jZ2M5RU1LSmFmN1VNczFfbGpET0Z6V2FQTU1YeDJQZHljejZWbktZRVJYOFgwNjFwM3JXVHBXQ2ZrNHcxSTVseFNxLW5hTzBDTzVUcmZYRXk1TC04Q0FIMVBmZFlxdw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "G1",
+    "titulo": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXZEa3pXZE9WVG83aHFSMFQ1VlpycE1zYzY4X1RhcFZHYXNpUkw5bWV3OHJGZ0dtNkNUdjdkUldtdFJKNHl2R04wTnFSWVViLXd6MFM3TEtaV214WEFxc3dIZEVOd0JVQU5ycUVnbGlfaS1OREQ3bWFMakRCUXc0T1h3TdIBkgFBVV95cUxPYWRwTjFaVXROV1FhWXEzbklhanE5cGtnU1p0UHZuMWhhZFkwNEQ2aFJBazJsdFJFNVVMcHVnY20wOEstZ1JOSzNGN2lFd2stSzFJeldMbHlXbEZDam9kdkRLakFlYUUwdnZaTGVuRFFPdDVsNHlSNnhvNk50VFJmbW9QVnBUa0tVRlE3aWVmUU5FQQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Órgão da OMC aceita pedido do Brasil e cria painel para avaliar tarifas de Trump",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNWtlVkxobmdIUFUxWjVQWngtZkd5NkpkSjlLbENHeVNoR19tWV82a2Y5MDZ6bTVNSW1oNkFESzVFc0xrdWtpTFVFczFmVHgyN0VRNm52ZzFFMllreVpDZlRLZm9EU2paTlNxRWpoa3AzbGRPeWo3M3BGRVJwUUQwcnJqSmJYTjAwVndrNWNVT01td0lrcUU0dHZFLXNkalpFejJidWc0eHlFY2x3Y3h0QjV2aS0wcXpKZER6eElKR2xMUGs3TkRSXzUwUm4?oc=5",
     "tipo": "checagem"
    }
   ],
