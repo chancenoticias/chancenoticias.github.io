@@ -1,0 +1,17 @@
+name: Buscar fotos candidatas
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pillow
+      - run: python tools/buscar_fotos.py
+      - run: |
+          git config user.name "chance-bot"; git config user.email "bot@chancenoticias.com.br"
+          git checkout -b fotos-candidatas
+          git add fotos_candidatas
+          git commit -qm "Fotos candidatas (Wikimedia Commons)"
+          git push -f origin fotos-candidatas
