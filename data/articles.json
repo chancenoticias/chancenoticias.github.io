@@ -54955,7 +54955,7 @@
   "id": "comissao-do-congresso-aprova-orcamento-d-10f9a9",
   "slug": "comissao-do-congresso-aprova-orcamento-de-2027-com-foco-em-emendas-e-b-10f9a9",
   "publicado_em": "2026-12-17T18:19:41Z",
-  "atualizado_em": "2026-12-17T18:19:41Z",
+  "atualizado_em": "2026-12-18T01:11:05Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -54971,7 +54971,7 @@
    "linha_fina": "Texto relatado pelo senador Eduardo Braga destina entre R$ 68,7 bilhões e R$ 68,9 bilhões para indicações de parlamentares.",
    "corpo": [
     "A Comissão Mista de Orçamento aprovou nesta quinta-feira (17) o relatório da Lei Orçamentária Anual para 2027. O texto elaborado pelo relator, senador Eduardo Braga, estabelece recursos para programas sociais, incluindo o Bolsa Família, e eleva os valores voltados a emendas parlamentares.",
-    "O parecer aprovado pela comissão destina entre R$ 68,7 bilhões e R$ 68,9 bilhões para emendas de deputados e senadores. Conforme os dados apresentados, a quantia destinada às indicações de parlamentares registra um acréscimo de 11,5% em comparação com o ciclo anterior, alcançando patamares elevados para a rubrica.",
+    "O parecer aprovado pela comissão destina entre R$ 68,7 bilhões e R$ 68,9 bilhões para emendas de deputados e senadores. Desse total, R$ 57,4 bilhões referem-se a emendas parlamentares em patamar recorde, enquanto outros R$ 11,3 bilhões poderão ser indicados paralelamente em negociações com o governo.",
     "A proposta segue agora para análise do plenário do Congresso Nacional, em sessão conjunta que reúne deputados e senadores para a votação definitiva da peça orçamentária."
    ],
    "por_que_importa": "A definição do Orçamento dita a capacidade de execução de políticas públicas e o montante de recursos direcionados à articulação política por meio de emendas, impactando diretamente as contas públicas e o planejamento fiscal do país.",
@@ -54987,37 +54987,37 @@
     }
    ],
    "entenda": [
-    "A Lei Orçamentária Anual (LOA) é o instrumento que estima as receitas e fixa os despesas do governo federal para o ano seguinte, detalhando onde cada centavo do dinheiro público será aplicado."
+    "A Lei Orçamentária Anual (LOA) é o instrumento que estima as receitas e fixa as despesas do governo federal para o ano seguinte, detalhando onde cada centavo do dinheiro público será aplicado."
    ],
    "contexto": [
     "O relatório de Eduardo Braga prevê o maior volume de recursos para emendas parlamentares da história recente, elevando o total em relação aos anos anteriores e priorizando a bancada do Amazonas."
    ]
   },
   "en": {
-   "titulo": "Congress Committee Approves 2027 Budget with Focus on Amendments and Social Programs",
-   "linha_fina": "Report by Senator Eduardo Braga allocates between R$ 68.7 billion and R$ 68.9 billion for congressional amendments.",
+   "titulo": "Congress Budget Committee Approves 2027 Budget Focusing on Amendments and Welfare",
+   "linha_fina": "Report by Senator Eduardo Braga allocates between BRL 68.7 billion and BRL 68.9 billion for lawmaker suggestions.",
    "corpo": [
-    "The Joint Budget Committee approved the 2027 Annual Budget Law report on Thursday (17). The text prepared by rapporteur Senator Eduardo Braga allocates resources for social programs, including Bolsa Família, and increases funding for parliamentary amendments.",
-    "The approved report designates between R$ 68.7 billion and R$ 68.9 billion for lawmaker amendments. According to the data presented, the funds allocated for congressional recommendations register an 11.5% increase compared to the previous cycle, reaching historical highs for the category.",
-    "The proposal now proceeds to the plenary of the National Congress for a joint session of deputies and senators to conduct the final vote on the budget bill."
+    "The Joint Budget Committee approved on Thursday (17) the Annual Budget Law report for 2027. Drafted by rapporteur Senator Eduardo Braga, the text establishes resources for social programs, including the Bolsa Família, and increases funds directed toward parliamentary amendments.",
+    "The approved opinion allocates between BRL 68.7 billion and BRL 68.9 billion for amendments by deputies and senators. Of this total, BRL 57.4 billion refers to a record level of parliamentary amendments, while another BRL 11.3 billion can be indicated in parallel through negotiations with the government.",
+    "The proposal now proceeds to the plenary of the National Congress for final voting in a joint session."
    ],
-   "por_que_importa": "The definition of the budget dictates the government's execution capacity for public policies and the volume of resources directed to political negotiations via amendments, directly impacting public accounts and fiscal planning.",
+   "por_que_importa": "Budget definition dictates the capacity to execute public policies and the amount of resources directed to political maneuvering through amendments, directly impacting public accounts and fiscal planning.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The exact fiscal impact of all spending cuts included in the text and the final vote by the full Congress."
+    "The exact fiscal impact of all spending cuts included in the text and the final vote by the congressional plenary."
    ],
    "anote": [
     {
      "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "17/12, voting in a joint session of the National Congress (Brasilia)"
+     "texto": "Dec 17, voting in a joint session of the National Congress (Brasília)"
     }
    ],
    "entenda": [
-    "The Annual Budget Law (LOA) is the instrument that estimates federal revenues and fixes expenses for the following year, detailing the allocation of public funds."
+    "The Annual Budget Law (LOA) is the instrument that estimates revenues and sets federal government expenditures for the following year."
    ],
    "contexto": [
-    "Senator Eduardo Braga's report projects the highest volume of funds for parliamentary amendments in recent history, increasing the total compared to previous years."
+    "Eduardo Braga's report projects the highest volume of resources for parliamentary amendments in recent history, raising the total compared to previous years."
    ]
   },
   "chapeu": {
@@ -55068,6 +55068,12 @@
     "titulo": "Comissão aprova Orçamento de R$ 7,5 tri com cortes fiscais em 2027",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUpKMktMdmFPXzNHdDZSSE9RaDV6eWZQODFiVl83ZHMwNUdVUzlmM3EwNkFaY3NYbGRjaUltSTQydEk2XzEzOUQ0S2FlQnAzbU10V1VfNDR0aVFIcTZzQjAyV0NGcGVhcUVPS3B2bDM2VnhfS3loaG9MU1VmZDRBcl9vdEE2UnhlTlhjc2Q1ZTBkcG1pU21fZzB4UnhDdWU5MnhlTzdxZlBGVWVVX1E?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -58210,6 +58216,288 @@
     "nome": "Times Brasil | CNBC",
     "titulo": "Motta adia votação da regulamentação da IA para sexta e deixa Simples Nacional para 2027",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2pKczd5MzVPNS00dS1FMXFBcTNqQWhaWDgzc1Q1WkpWTzdGRlRaeG5HWHdVbGR1Z3A4cFJyWFdJd0tCWkd0ci1reFBacG9SdGc0RlpyTEI1Q28xc2Ixb0dISkMxYUtST0dnUVZVQ1JoTjNZOFJhdEtHQWhaWWtBWmVHNGhYV1lOZEJjV0FVelhrUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "inflacao-do-japao-acelera-para-2-6-em-no-bf2546",
+  "slug": "inflacao-do-japao-acelera-para-2-6-em-novembro-e-pressiona-banco-do-ja-bf2546",
+  "publicado_em": "2026-12-18T01:11:30Z",
+  "atualizado_em": "2026-12-18T01:11:30Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "inflacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Inflação do Japão acelera para 2,6% em novembro e pressiona Banco do Japão",
+   "linha_fina": "Aceleração do índice core reacende expectativas de nova alta de juros pela autoridade monetária japonesa.",
+   "corpo": [
+    "A inflação ao consumidor core no Japão registrou alta em novembro, alcançando 2,6% no acumulado de 12 meses, conforme dados divulgados pelas autoridades estatísticas do país. O indicador exclui os preços de itens voláteis, como alimentos frescos, para mensurar a tendência subjacente dos preços na economia japonesa.",
+    "De forma paralela, o índice geral de preços ao consumidor (CPI) avançou 2,5% no mesmo período de doze meses encerrado em novembro. A aceleração na leitura oficial ocorre em um momento de intensas avaliações nos mercados financeiros globais sobre os próximos passos da política monetária conduzida pelo Banco do Japão (BOJ).",
+    "Analistas e operadores monitoram de perto a trajetória inflacionária e os desdobramentos operacionais para definir apostas sobre eventuais ajustes na taxa básica de juros do país asiático. A persistência de pressões nos custos ao consumidor tem alimentado o debate entre economistas sobre a necessidade de novas intervenções da autoridade monetária."
+   ],
+   "por_que_importa": "A inflação persistente no Japão impacta diretamente as decisões de política monetária do Banco do Japão, o que pode alterar fluxos globais de capital e influenciar o comportamento das taxas de juros e moedas internacionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Decisão futura e calendário exato de eventuais novas altas de juros pelo Banco do Japão com base nestes dados."
+   ],
+   "anote": [],
+   "entenda": [
+    "O conceito de inflação core (ou núcleo da inflação) exclui itens de alta volatilidade, como alimentos in natura e energia, para oferecer uma leitura mais limpa da tendência duradoura dos preços."
+   ],
+   "contexto": [
+    "A trajetória da inflação japonesa tem permanecido acima da meta de estabilidade de preços monitorada pelo Banco do Japão, mantendo a expectativa de reversão gradual da política de juros ultrabaixos no país."
+   ]
+  },
+  "en": {
+   "titulo": "Japan Core Inflation Accelerates to 2.6% in November Amid BOJ Rate Path Focus",
+   "linha_fina": "Core consumer inflation in Japan picks up pace in November, heightening market anticipation regarding the central bank's upcoming policy decisions.",
+   "corpo": [
+    "Japan's core consumer inflation accelerated in November, reaching 2.6% on a 12-month basis, according to official data released by statistical authorities. The metric excludes volatile items such as fresh food to better measure the underlying price trend in the Japanese economy.",
+    "Concurrently, the headline consumer price index (CPI) rose by 2.5% over the twelve-month period ending in November. This acceleration in official readings takes place as global financial markets closely assess the upcoming monetary policy steps by the Bank of Japan (BOJ).",
+    "Analysts and market participants continue to monitor price trajectories and operational developments to gauge potential adjustments to the country's benchmark interest rate. Persistent consumer cost pressures have fueled discussions among economists regarding the potential need for further monetary tightening by the central bank."
+   ],
+   "por_que_importa": "Persistent inflation in Japan directly influences the Bank of Japan's monetary policy decisions, potentially shifting global capital flows and impacting international interest rates and currencies.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact timing and outcome of potential upcoming interest rate hikes by the Bank of Japan following these figures."
+   ],
+   "anote": [],
+   "entenda": [
+    "Core inflation strips out volatile components like fresh food and energy to provide a clearer measure of underlying price trends."
+   ],
+   "contexto": [
+    "Japan's inflation trajectory has consistently held above the central bank's price stability target, sustaining market expectations for a gradual exit from ultra-loose monetary policies."
+   ]
+  },
+  "chapeu": {
+   "pt": "Inflação",
+   "en": "Inflation"
+  },
+  "empresa": null,
+  "tags": [
+   "japao",
+   "inflacao",
+   "banco-do-japao",
+   "juros",
+   "economia"
+  ],
+  "entidades": [
+   "Banco do Japão"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Japan's core consumer inflation jumps in November",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUdHMDllZGxsZVpqcWd1bi1uZEs1YUlvRVZpNFh1bmp1cVQ5QXN5WG5nX3JIOUNkanVpS2RORXMzOWppckttenZaNm9oLVNrTHBTUUQ0UjlTT21HbGl4Y3dGdk9SZnBZNmxqYk1maFhza0VPU0R0OEZJMkMwOThvNHFwejVDWW82N1NQbU9YWVpleVlZ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Lufkin Daily News",
+    "titulo": "Japan's core consumer inflation jumps in November",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVVdyanNXRXZsYVdVcmZtMzBiaGJpOEdmNDRqSU1UeVFrLXc0dmwwc0hSUEhpVXN5RGVLOExtM1FmUzFOWDFnN2Y0NzdmMEdZczNBaVEwQmVKeVdvYmVPd211N1FCcWRTNlkwUzBTelZIZEFHY2lad1ZzQlJzaFRzZmJnbGE5c3AwTVpUOXR3NjJaUjQwYkNfcUFZV1Fxbk13N3pUZzVQZGw1WDZ5REdramhUbHppV3J3UThYcHRNRzE3Y0JKdWdJU2dOZU5mSVZJd2FXb0txQzVCamN3VnJrcE1B?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "cambio-iene-cai-com-expectativa-de-alta--ed4500",
+  "slug": "cambio-iene-cai-com-expectativa-de-alta-de-juros-e-dolar-avanca-ed4500",
+  "publicado_em": "2026-12-18T01:11:42Z",
+  "atualizado_em": "2026-12-18T01:11:42Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "cambio",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Câmbio: Iene cai com expectativa de alta de juros e dólar avança",
+   "linha_fina": "Moeda japonesa recua enquanto investidores aguardam decisão do Banco do Japão, ao passo que o dólar registra seu melhor desempenho acumulado desde 2023.",
+   "corpo": [
+    "O iene registrou desvalorização frente ao dólar nos mercados internacionais, pressionado pelas expectativas crescentes de que o Banco do Japão (BOJ) realize uma nova elevação em sua taxa básica de juros.",
+    "Paralelamente, a divisa norte-americana opera em trajetória de alta consistente, caminhando em direção ao seu período mais forte de desempenho acumulado desde o ano de 2023."
+   ],
+   "por_que_importa": "Movimentos expressivos no câmbio global e ajustes na política monetária de grandes economias afetam os fluxos de capitais internacionais, influenciando a cotação de moedas emergentes, o custo de importações e as condições globais de liquidez.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A decisão oficial de juros pelo Banco do Japão e o teor do comunicado que acompanhará o anúncio."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Banco do Japão (BOJ) é a autoridade monetária responsável por definir a taxa básica de juros e conduzir a política econômica do país.",
+    "Expectativas de alta de juros em uma economia normalmente atraem investimentos para a moeda local, embora o movimento pré-decisão possa gerar volatilidade."
+   ],
+   "contexto": [
+    "A trajetória de alta do dólar reflete ajustes nas apostas globais sobre os juros americanos, enquanto a política monetária japonesa passa por transições após longos períodos de taxas negativas."
+   ]
+  },
+  "en": {
+   "titulo": "FX Market: Yen sags on BOJ rate hike expectations as dollar eyes strong run",
+   "linha_fina": "Japanese currency declines as markets brace for a policy decision by the Bank of Japan, while the U.S. dollar heads toward its best performance streak since 2023.",
+   "corpo": [
+    "The Japanese yen recorded losses against the U.S. dollar in international markets, driven by growing investor anticipation of an upcoming interest rate hike by the Bank of Japan (BOJ).",
+    "At the same time, the U.S. currency continued to advance, heading toward its strongest sustained performance period since 2023."
+   ],
+   "por_que_importa": "Shifts in major foreign exchange rates and central bank policies alter global capital flows, impacting emerging market currencies, import costs, and international liquidity conditions.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The official rate decision by the Bank of Japan and its accompanying policy statement."
+   ],
+   "anote": [],
+   "entenda": [
+    "The Bank of Japan (BOJ) is the central institution responsible for setting monetary policy and interest rates in Japan."
+   ],
+   "contexto": [
+    "Expectations surrounding the BOJ's monetary stance and broader global currency trends continue to dictate market movements."
+   ]
+  },
+  "chapeu": {
+   "pt": "Câmbio",
+   "en": "Foreign Exchange"
+  },
+  "empresa": null,
+  "tags": [
+   "iene",
+   "dolar",
+   "juros",
+   "boj",
+   "cambio"
+  ],
+  "entidades": [
+   "Banco do Japão"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "TradingView",
+    "titulo": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkRyZFFQZF9yVkJZMUpNbU4teVpjLVZ2R3VoTVNVQWwtUzNyVnJicDhFUThSMUJ5YmdsLV92dDlKSWVSZmJ5REFVU2xQSXlDV01WU0F1cUNCNmE0TWhMOXlhZE9DbXdRVUsxemRxWGxwOGFDU3UySDdUcjRudDRiWDlyRHRaYTJyQ1lUNDZpUkZFQU1HbEx2ektKaVNOeVB0Y1RuZDhGQ2RLMzdTY2Z6NVlLeWRsTDR3Zi1LZjZYbDdTZXRTb21sYWJQMlZjb3c4TzFpeHlfWQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "japao-inflacao-nucleo-atinge-maior-nivel-dcd6a6",
+  "slug": "japao-inflacao-nucleo-atinge-maior-nivel-em-um-ano-e-pressiona-boj-dcd6a6",
+  "publicado_em": "2026-12-18T01:11:56Z",
+  "atualizado_em": "2026-12-18T01:11:56Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Japão: Inflação núcleo atinge maior nível em um ano e pressiona BOJ",
+   "linha_fina": "Aceleração da inflação e preços de energia mantêm o foco na decisão de juros do Banco do Japão.",
+   "corpo": [
+    "A inflação núcleo do Japão subiu para 2,6% em novembro, alcançando o maior patamar em um ano, pressionada principalmente pelos custos elevados de energia e de combustíveis. O índice veio em linha com as projeções do mercado e antecede a decisão de política monetária do Banco do Japão (BOJ).",
+    "A inflação cheia avançou de 2,3% para 2,5% no período, enquanto a chamada inflação núcleo-núcleo — que exclui produtos frescos e energia — manteve-se estável em 2,2%. Entre os componentes, os preços de energia dispararam 7,7% em base anual, e as contas de luz e gás subiram 8,9%, superando os 3,4% registrados no mês anterior.",
+    "Os bens duráveis também apresentaram alta expressiva de 4,3% em relação ao ano anterior, o ritmo mais rápido desde junho de 2023. Em contrapartida, a inflação de alimentos desacelerou para 1,9%, abaixo dos 2,7% de outubro, com analistas do Bank of America apontando que a queda nos preços do arroz ajudou a conter pressões adicionais no setor.",
+    "O Banco do Japão tem demonstrado preocupação com o fato de que a demanda impulsionada por inteligência artificial, o encarecimento do petróleo bruto e a desvalorização do iene possam empurrar a inflação acima da meta de 2%. O governador Kazuo Ueda projetou que a inflação núcleo mensal pode superar 3% próximo ao final do ano fiscal em março de 2027.",
+    "Paralelamente, o parlamento japonês aprovou uma redução na taxa de imposto sobre o consumo, que passará de 8% para 1% a partir de abril de 2027. Analistas esperam uma nova onda de alta nos preços de alimentos no primeiro trimestre de 2027, antecedendo a vigência da mudança tributária."
+   ],
+   "por_que_importa": "A inflação persistentemente alta no Japão e a postura do Banco do Japão influenciam as taxas de juros globais e afetam a cotação do iene, com reflexos nos fluxos de capitais internacionais e nos mercados financeiros globais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O nível exato e o momento da concretização da nova taxa de juros a ser anunciada pelo Banco do Japão."
+   ],
+   "anote": [],
+   "entenda": [
+    "Inflação núcleo: Medida que exclui itens voláteis, como alimentos frescos, para capturar a tendência estrutural dos preços.",
+    "Banco do Japão (BOJ): Autoridade monetária responsável por definir a taxa básica de juros e zelar pela estabilidade de preços no país."
+   ],
+   "contexto": [
+    "Em outubro, o banco central avaliou que a inflação subjacente estava alinhada à meta de 2% pela primeira vez em 13 anos desde a criação do objetivo.",
+    "A alta nos custos de energia e a fraqueza do iene continuam sendo os principais vetores de pressão sobre o custo de vida no país."
+   ]
+  },
+  "en": {
+   "titulo": "Japan: Core inflation hits one-year high as markets await BOJ decision",
+   "linha_fina": "Acceleration in core consumer prices and energy costs keeps attention on the Bank of Japan's rate path.",
+   "corpo": [
+    "Japan's core inflation reached 2.6% in November, marking its highest level in a year, driven largely by high oil prices and energy costs. The figure matched market forecasts and comes as the Bank of Japan prepares its latest monetary policy decision.",
+    "Headline inflation climbed from 2.3% to 2.5%, while the core-core inflation metric — excluding fresh food and energy — held steady at 2.2%. Energy prices jumped 7.7% year-on-year, and utility bills saw an increase of 8.9%, compared with 3.4% in the previous month.",
+    "Durable goods prices rose 4.3% from a year earlier, the fastest pace since June 2023. Meanwhile, food inflation softened to 1.9% from 2.7% in October, as falling rice prices helped temper broader food price increases, according to Bank of America analysts.",
+    "The central bank remains attentive to risks that artificial intelligence demand, crude oil prices, and a weaker yen could push inflation above its 2% target. BOJ Governor Kazuo Ueda indicated that monthly core inflation could exceed 3% toward the end of the fiscal year in March 2027.",
+    "Separately, Japan's parliament approved a reduction in the consumption tax to 1% from 8%, scheduled to take effect in April 2027, with analysts anticipating another wave of food price increases in the first quarter of 2027 ahead of the tax cut."
+   ],
+   "por_que_importa": "Persistent inflation in Japan and potential monetary policy shifts by the BOJ influence global bond yields, currency valuations, and international capital flows.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The precise timing and magnitude of the upcoming interest rate adjustment by the Bank of Japan."
+   ],
+   "anote": [],
+   "entenda": [
+    "Core inflation: A price index that excludes volatile items such as fresh food to measure underlying inflation trends.",
+    "Bank of Japan (BOJ): The nation's central bank tasked with setting monetary policy and maintaining price stability."
+   ],
+   "contexto": [
+    "In October, the central bank noted that underlying inflation was broadly consistent with its 2% target for the first time in 13 years.",
+    "Rising energy costs and currency depreciation remain key factors influencing domestic consumer prices."
+   ]
+  },
+  "chapeu": {
+   "pt": "Japão",
+   "en": "Japan"
+  },
+  "empresa": null,
+  "tags": [
+   "japao",
+   "inflacao",
+   "boj",
+   "juros",
+   "economia"
+  ],
+  "entidades": [
+   "Bank of Japan",
+   "Kazuo Ueda",
+   "Bank of America"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "CNBC Economy",
+    "titulo": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+    "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "investingLive",
+    "titulo": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWVkeXJMZGNtSkhULVMtNVc1WmJBMnpFX3hpUWV5a2xrQjlLczY0Y2lla3VrN1ZTNHBlRmpUdXhGMTR5cTVpQWd4MmktQW9jMzRncTM2VmxJZHE1R2lZNnlIWjd2TFNJZkZWbmdUa1BoeURvOG9OVTE2cFY3SGo0bGNzWVlMZnEyUzlISGUxTUVTdEIwbXpRSXZNTl80TmRuVHBfR1k1bzB2M3RnemNLX2tST2lyWlBseUtwSU9mVjFTdw?oc=5",
     "tipo": "checagem"
    }
   ],
