@@ -51393,6 +51393,12 @@
     "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz",
     "url": "https://www.moneytimes.com.br/petroleo-fecha-em-alta-de-mais-de-3-com-novos-ataques-no-estreito-de-ormuz-davs/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -52630,7 +52636,7 @@
   "id": "senado-aprova-mudancas-na-reforma-tribut-147022",
   "slug": "senado-aprova-mudancas-na-reforma-tributaria-para-agro-e-reciclagem-147022",
   "publicado_em": "2026-12-17T09:19:14Z",
-  "atualizado_em": "2026-12-17T17:19:00Z",
+  "atualizado_em": "2026-12-18T01:18:14Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -52642,8 +52648,8 @@
   "origem": "G1 / CNN Brasil / Caderno Mercado / SpaceMoney",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Senado aprova mudanças na reforma tributária: diferimento no agro, isenção para reciclagem e corte de 40% para aéreas",
-   "linha_fina": "Projetos aprovados pelo Senado adiam IBS e CBS no agro, isentam catadores, reduzem alíquotas para aviação regional e seguem para sanção ou análise da Câmara.",
+   "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro, enquanto Senado aprova mudanças",
+   "linha_fina": "Supremo Tribunal Federal forma maioria pela manutenção do cronograma da reforma tributária, enquanto o Senado aprova alterações no IBS e na CBS.",
    "corpo": [
     "O Plenário do Senado Federal aprovou projetos de lei complementar que modificam as regras de cobrança do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), tributos criados pela reforma tributária. As medidas contemplam o setor agropecuário, a cadeia de reciclagem e as companhias aéreas regionais.",
     "A aprovação do projeto voltado ao setor agropecuário ocorreu em 16 de dezembro de 2026, com 48 votos a favor e 8 contra (PLP 342/2026). O relator foi o senador Wellington Fagundes (PL‑MT) e a autoria cabe ao senador Jayme Campos (União‑MT).",
@@ -52653,14 +52659,16 @@
     "O texto também estabelece que o diferimento não gera estorno ou anulação dos créditos de IBS e CBS já apropriados pelo fornecedor nas aquisições vinculadas às operações, evitando perda de créditos ao longo da cadeia produtiva.",
     "O Senado também aprovou, em 16 de dezembro de 2026, por 61 votos a favor e 8 contra, a redução de 40% nas alíquotas de IBS e CBS para companhias aéreas enquadradas como regionais.",
     "Outro projeto aprovado isenta catadores de materiais recicláveis e cooperativas do IBS e da CBS. A medida transfere a cobrança dos tributos para a segunda etapa do processo, recaindo sobre ferros‑velhos e indústrias recicladoras, e livrando a coleta e a triagem iniciais.",
-    "O impacto total das medidas foi estimado em R$ 1,54 bilhão."
+    "O impacto total das medidas foi estimado em R$ 1,54 bilhão.",
+    "Paralelamente, o Supremo Tribunal Federal (STF) formou maioria para manter o início da vigência da reforma tributária em 1º de janeiro, com transição gradual prevista até 2033."
    ],
-   "por_que_importa": "O diferimento altera o fluxo de caixa dos produtores e evita a perda de créditos tributários, enquanto a isenção na reciclagem e a redução de tributos para a aviação regional alteram os custos e a competitividade desses setores.",
+   "por_que_importa": "A decisão do STF preserva o cronograma de implementação da reforma tributária, enquanto o diferimento no agro, as mudanças para aviação regional e a reciclagem alteram o fluxo de caixa, custos e a competitividade desses setores.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
     "Análise do projeto do agro na Câmara dos Deputados.",
-    "Sanção presidencial dos projetos de reciclagem e de redução de tributos para aviação regional."
+    "Sanção presidencial dos projetos de reciclagem e de redução de tributos para aviação regional.",
+    "Conclusão do julgamento no STF sobre o cronograma da reforma tributária."
    ],
    "anote": [
     {
@@ -52669,48 +52677,49 @@
     },
     {
      "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "Julgamento de Alexandre de Moraes sobre cronograma da reforma tributária agendado para 17/12."
+     "texto": "Julgamento no STF sobre o cronograma da reforma tributária."
     }
    ],
    "entenda": [
     "IBS e CBS são os novos tributos sobre o consumo criados no âmbito da reforma tributária para substituir impostos atuais como ICMS, PIS e Cofins."
    ],
    "contexto": [
-    "O texto voltado ao setor agropecuário segue agora para análise da Câmara dos Deputados, ao passo que os projetos de reciclagem e de aviação regional seguem para sanção presidencial."
+    "O texto voltado ao setor agropecuário segue agora para análise da Câmara dos Deputados, ao passo que os projetos de reciclagem e de aviação regional seguem para sanção presidencial.",
+    "A transição gradual da reforma tributária está prevista para se estender até 2033, conforme as diretrizes gerais estabelecidas."
    ]
   },
   "en": {
-   "titulo": "Senate Approves Tax Reform Changes: Agricultural Tax Deferral, Recycling Exemption, and Regional Airline Cut",
-   "linha_fina": "Senate passes bills delaying IBS and CBS on agriculture, exempting waste pickers, cutting regional airline rates, and sending measures to the Chamber or presidential sanction.",
+   "titulo": "Supreme Court forms majority to keep tax reform start date on Jan 1st, while Senate approves changes",
+   "linha_fina": "Brazil's Supreme Court forms majority to uphold tax reform timeline, as the Senate approves amendments regarding agribusiness, recycling, and regional airlines.",
    "corpo": [
-    "The Brazilian Federal Senate approved supplementary bills modifying IBS and CBS collection rules created under the tax reform, impacting agriculture, the recycling chain, and regional airlines.",
-    "The agricultural bill passed on December 16, 2026, with 48 votes in favor and 8 against (PLP 342/2026), with Senator Wellington Fagundes (PL‑MT) acting as rapporteur and Senator Jayme Campos (União‑MT) as author.",
-    "The text allows producers handling in natura goods to defer IBS and CBS payments at the point of sale via electronic invoices, postponing collection to later stages. Exports remain exempt.",
-    "Government leader in the Senate Teresa Leitão (PT‑PE) opposed the measure, stating the amendments increase fiscal effects and counter tax reform preservation efforts.",
-    "Rapporteur Wellington Fagundes stated that immediate tax collection followed by credit reimbursement creates a financial burden that is passed on to prices, and deferral eliminates this circuit.",
-    "The text establishes that deferral does not cancel previously appropriated tax credits, preventing losses along the supply chain.",
-    "Additionally, the Senate approved on December 16, 2026, by a 61-8 vote, a 40% reduction in IBS and CBS rates for regional airlines.",
-    "Another approved bill exempts recycling pickers and cooperatives from IBS and CBS, shifting collection to scrapyards and recycling industries.",
-    "The total impact of the measures was estimated at R$ 1.54 billion."
+    "The Federal Senate approved complementary bills modifying collection rules for the Goods and Services Tax (IBS) and the Contribution on Goods and Services (CBS), taxes created under the tax reform. The measures cover the agribusiness sector, the recycling chain, and regional airlines.",
+    "Approval of the agribusiness bill occurred on December 16, 2026, with 48 votes in favor and 8 against (PLP 342/2026), led by Senator Wellington Fagundes.",
+    "The text allows rural producers and companies trading in-natura goods to defer IBS and CBS payments at the time of sale, shifting collection to later stages of the national chain.",
+    "Meanwhile, the Federal Supreme Court (STF) formed a majority to maintain the implementation of the tax reform starting January 1st, with a gradual transition running through 2033."
    ],
-   "por_que_importa": "The changes alter cash flow for agricultural producers, lower costs for waste pickers and cooperatives, and adjust tax burdens for regional aviation.",
+   "por_que_importa": "The Supreme Court's decision preserves the tax reform schedule, while Senate modifications impact cash flow, costs, and competitiveness across specific sectors.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Chamber of Deputies review of the agricultural bill.",
-    "Presidential sanction for the recycling and regional aviation bills."
+    "Review of the agribusiness bill in the Chamber of Deputies.",
+    "Presidential sanction for the recycling and regional aviation tax reduction bills.",
+    "Finalization of the STF trial regarding the tax reform schedule."
    ],
    "anote": [
     {
      "quando": "2026-12-16T10:00:00-03:00",
-     "texto": "Senate votes on tax reform supplementary bills."
+     "texto": "Senate voting on tax reform bills."
+    },
+    {
+     "quando": "2026-12-17T00:00:00-03:00",
+     "texto": "STF trial regarding the tax reform timeline."
     }
    ],
    "entenda": [
-    "IBS and CBS are the new consumption taxes created under the tax reform to replace previous levies such as ICMS, PIS, and Cofins."
+    "IBS and CBS are the new consumption taxes created under the tax reform to replace existing levies like ICMS, PIS, and Cofins."
    ],
    "contexto": [
-    "The agricultural bill proceeds to the Chamber of Deputies, while the recycling and regional aviation measures advance to presidential sanction."
+    "The gradual transition of the tax reform is scheduled to run through 2033."
    ]
   },
   "chapeu": {
@@ -52763,6 +52772,12 @@
     "nome": "Money Times",
     "titulo": "Senado aprova projeto que permite adiar cobrança de IBS e CBS sobre produtos agropecuários",
     "url": "https://www.moneytimes.com.br/senado-aprova-projeto-que-permite-adiar-cobranca-de-ibs-e-cbs-sobre-produtos-agropecuarios/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro",
+    "url": "https://www.infomoney.com.br/politica/stf-forma-maioria-para-manter-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
     "tipo": "noticia"
    }
   ],
@@ -58498,6 +58513,322 @@
     "nome": "investingLive",
     "titulo": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWVkeXJMZGNtSkhULVMtNVc1WmJBMnpFX3hpUWV5a2xrQjlLczY0Y2lla3VrN1ZTNHBlRmpUdXhGMTR5cTVpQWd4MmktQW9jMzRncTM2VmxJZHE1R2lZNnlIWjd2TFNJZkZWbmdUa1BoeURvOG9OVTE2cFY3SGo0bGNzWVlMZnEyUzlISGUxTUVTdEIwbXpRSXZNTl80TmRuVHBfR1k1bzB2M3RnemNLX2tST2lyWlBseUtwSU9mVjFTdw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "conselho-do-fgts-eleva-teto-de-imoveis-e-e3f165",
+  "slug": "conselho-do-fgts-eleva-teto-de-imoveis-e-reduz-juros-no-minha-casa-min-e3f165",
+  "publicado_em": "2026-12-18T01:18:33Z",
+  "atualizado_em": "2026-12-18T01:18:33Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Conselho do FGTS eleva teto de imóveis e reduz juros no Minha Casa, Minha Vida",
+   "linha_fina": "Mudanças aprovadas em reunião extraordinária abrangem financiamentos das Faixas 1, 2 e 3, além da Classe Média.",
+   "corpo": [
+    "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17), em reunião extraordinária, alterações nas regras do programa Minha Casa, Minha Vida. As medidas incluem o reajuste nos limites de financiamento e a redução nas taxas de juros para diferentes faixas de renda.",
+    "Para as Faixas 1 e 2, que atendem famílias com renda de até R$ 5 mil, os limites dos valores dos imóveis elegíveis para financiamento tiveram um reajuste médio de 7%, alcançando o teto máximo de R$ 290 mil, conforme o porte e a classificação de cada município.",
+    "No caso da Faixa 3, voltada para famílias com renda mensal entre R$ 5 mil e R$ 7,6 mil, a taxa de juros foi reduzida de 8,16% para 7,5% ao ano. Já na modalidade Classe Média, destinada a rendas de até R$ 11,6 mil, os juros passaram de 10% para 9% ao ano.",
+    "O colegiado tripartite responsável pelas deliberações é composto por representantes de trabalhadores, de empregadores e do governo federal, sob a presidência do ministro do Trabalho e Emprego, Luiz Marinho.",
+    "Conforme dados do Ministério do Trabalho e Emprego, o FGTS destinou R$ 140,5 bilhões em recursos para o financiamento do programa ao longo de 2026, além de R$ 13 bilhões aplicados na política de descontos para ampliar o acesso à casa própria."
+   ],
+   "por_que_importa": "A ampliação do teto e a redução de juros alteram as condições de crédito imobiliário, reduzindo o custo de financiamento para famílias de média renda e ajustando os limites de compra conforme a realidade local dos municípios.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A publicação da resolução oficial detalhando os novos limites específicos por porte de município."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Conselho Curador do FGTS define as diretrizes e a aplicação dos recursos do fundo, incluindo as regras para investimentos em habitação popular, saneamento e infraestrutura."
+   ],
+   "contexto": [
+    "O Conselho Curador é formado por representantes dos trabalhadores, dos empregadores e do governo federal."
+   ]
+  },
+  "en": {
+   "titulo": "FGTS Council raises property price cap and lowers interest rates for housing program",
+   "linha_fina": "Approved changes in an extraordinary meeting cover financing brackets 1, 2, and 3, as well as the middle class category.",
+   "corpo": [
+    "The Board of Trustees of the Severance Indemnity Fund for Employees (FGTS) approved on Thursday (17), during an extraordinary meeting, rule changes for the Minha Casa, Minha Vida housing program. The measures include adjustments to financing limits and reductions in interest rates across different income brackets.",
+    "For Brackets 1 and 2, which serve families with incomes up to R$ 5,000, property price limits eligible for financing registered an average increase of 7%, reaching a maximum ceiling of R$ 290,000, depending on the size and classification of each municipality.",
+    "Regarding Bracket 3, aimed at families with monthly incomes between R$ 5,000 and R$ 7,600, the annual interest rate was lowered from 8.16% to 7.5%. In the middle class category, intended for incomes up to R$ 11,600, interest rates dropped from 10% to 9% per year.",
+    "The tripartite board responsible for the deliberations is composed of representatives from workers, employers, and the federal government, chaired by the Minister of Labor and Employment, Luiz Marinho.",
+    "According to data from the Ministry of Labor and Employment, the FGTS allocated R$ 140.5 billion in funding for the housing program throughout 2026, alongside R$ 13 billion applied in discount policies to broaden access to homeownership."
+   ],
+   "por_que_importa": "Raising the property cap and lowering interest rates alter real estate credit conditions, reducing borrowing costs for middle-income families and adjusting purchasing limits to local municipal realities.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The publication of the official resolution detailing specific new limits by municipality size."
+   ],
+   "anote": [],
+   "entenda": [
+    "The FGTS Board of Trustees sets guidelines and resource allocation for the fund, including rules for investments in affordable housing, sanitation, and infrastructure."
+   ],
+   "contexto": [
+    "The Board of Trustees comprises representatives from workers, employers, and the federal government."
+   ]
+  },
+  "chapeu": {
+   "pt": "Imóveis",
+   "en": "Housing"
+  },
+  "empresa": null,
+  "tags": [
+   "fgts",
+   "minha-casa-minha-vida",
+   "imoveis",
+   "habitacao",
+   "juros"
+  ],
+  "entidades": [
+   "Conselho Curador do FGTS",
+   "Ministério do Trabalho e Emprego",
+   "Luiz Marinho"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RqM0o4bVFib1lkMWVYQ1QtS21JQ2JiVDhJcjZMX215VVBDUWVuU0NablRBRjNocjhtZW45Y3pyNXAycWhfWkM2TXRoTHRNWlR5cnRhMHlsSlYycjFJTDFZbF90Wi00TWdFemdfeWh3MXllbjM1OG0yTlFuVTZZc05uYXVoeXlld0tGemhUVzgxdlFiUGVyOWJCUVVubGd0akI3NUZMVHlVMm9CdVpmNHo5dGhvekU0VnlwYWF3MENKMVFK?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "ES Brasil",
+    "titulo": "Minha Casa, Minha Vida: FGTS eleva teto e reduz juros",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySEYzRllLN3hmYV9oUnc0OFZLb24xTUx2MERoLW5jTlAwTUs5ODl2Rm1NbUhneU5fSUdVWHVmeXBBcWRiT3U3Z0YxX19iTDgzYnBTQ056bldweFJWb3ZFQWo2Qmw2RGFDWFBZb1BwWQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "banco-central-do-mexico-mantem-taxa-basi-71226a",
+  "slug": "banco-central-do-mexico-mantem-taxa-basica-de-juros-em-6-25-71226a",
+  "publicado_em": "2026-12-18T01:19:24Z",
+  "atualizado_em": "2026-12-18T01:19:24Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Bloomberg",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central do México mantém taxa básica de juros em 6,25%",
+   "linha_fina": "Autoridade monetária optou por estabilizar a taxa e sinalizou manutenção da diretriz nas próximas reuniões.",
+   "corpo": [
+    "O Banco Central do México manteve a taxa básica de juros em 6,25%, conforme divulgado por autoridades monetárias e veículos especializados nesta semana.",
+    "A decisão de preservar o patamar atual interrompe os movimentos recentes da política monetária do país. No comunicado oficial, a instituição indicou que os juros devem permanecer estáveis no horizonte relevante.",
+    "A manutenção da taxa reflete a avaliação do cenário econômico atual pelo banco central mexicano, sem detalhamentos adicionais sobre a trajetória futura da política de juros além da sinalização de estabilidade."
+   ],
+   "por_que_importa": "A taxa de juros no México influencia os fluxos de capitais na América Latina e afeta a percepção de risco para economias emergentes.",
+   "o_que_nao_se_confirmou": [
+    "A trajetória exata da taxa de juros nas próximas reuniões além da indicação geral de estabilidade."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "A data exata e o teor das próximas decisões do Banco Central do México."
+   ],
+   "anote": [],
+   "entenda": [
+    "Taxa básica de juros é o instrumento utilizado por bancos centrais para calibrar o custo do crédito e controlar a inflação."
+   ],
+   "contexto": [
+    "A decisão ocorre após movimentações recentes na taxa básica de juros conduzidas pelo Banco Central do México."
+   ]
+  },
+  "en": {
+   "titulo": "Bank of Mexico Holds Benchmark Interest Rate at 6.25%",
+   "linha_fina": "Monetary authority opted to keep the rate steady and signaled policy maintenance for upcoming meetings.",
+   "corpo": [
+    "The Bank of Mexico kept its benchmark interest rate at 6.25%, as reported by monetary authorities and specialized news outlets this week.",
+    "The decision to maintain the current level pauses recent shifts in the country's monetary policy. In its official statement, the institution indicated that rates are expected to remain steady over the relevant horizon.",
+    "The rate hold reflects the Mexican central bank's assessment of the current economic environment, without providing further details on the future path of monetary policy beyond the stability guidance."
+   ],
+   "por_que_importa": "Interest rates in Mexico influence capital flows across Latin America and shape risk perception for emerging economies.",
+   "o_que_nao_se_confirmou": [
+    "The exact trajectory of interest rates in upcoming meetings beyond the general stability guidance."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact date and content of the Bank of Mexico's upcoming decisions."
+   ],
+   "anote": [],
+   "entenda": [
+    "Benchmark interest rate is the tool used by central banks to calibrate borrowing costs and control inflation."
+   ],
+   "contexto": [
+    "The decision follows recent adjustments to the benchmark interest rate conducted by the Bank of Mexico."
+   ]
+  },
+  "chapeu": {
+   "pt": "Juros",
+   "en": "Interest Rates"
+  },
+  "empresa": null,
+  "tags": [
+   "mexico",
+   "banco-central",
+   "juros",
+   "economia"
+  ],
+  "entidades": [
+   "Banco Central do México"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnBJelQxT0k2clBHZ2J6NnJLa0JaU2VZd281QXhoWmZvXzFPcFR3YnFWNFkzemthT0FjOWVtNnJrSjM2Q2ZoYld0bFRpc2VyaVIxeFhMNGU2VFRYR09DLW1iZVBSS0tHWHdEY3JxTHV1ZWFJbmNPQnRndlhwUjBUTnpvQ3lBZTNVSE1xc2pZTC1UdGxRMmIyQUpncFBpbnkxM3FDSVk2UTkxemV5MVNaUTVydXhiOGFYLVZZ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg",
+    "titulo": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh6Y2lOQ3lSdGVKUEQyMVU5Rzgxb1JaT0lpSnB6WUtXM3d0LVZqaHNsWnQ0aGNpRjQ3SDVaTW8weHk1MnlMY09DQUhrMVV4bXBaUWJxejQwVkUtLXJORkxTcVF6NTktVnltS1RqMF9ES0g2a183eTE3TjYyb085Ml9ISnN4eVRmRWVUNHQ2ZWtGb0F5VXRnVExtRkhUT012LWtNcEl1aTQyZlhab0E?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "WSJ",
+    "titulo": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "spacesail-adia-inicio-de-operacao-comerc-54ecac",
+  "slug": "spacesail-adia-inicio-de-operacao-comercial-no-brasil-para-junho-de-20-54ecac",
+  "publicado_em": "2026-12-18T01:22:10Z",
+  "atualizado_em": "2026-12-18T01:22:10Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "SpaceSail adia início de operação comercial no Brasil para junho de 2027",
+   "linha_fina": "A provedora chinesa de internet via satélite, concorrente da Starlink, anunciou que começará a prestar serviços no Brasil somente em meados de 2027.",
+   "corpo": [
+    "A empresa chinesa SpaceSail, apontada como principal rival da Starlink no segmento de internet por satélite, informou que sua operação comercial no Brasil será iniciada até junho de 2027. A data representa um adiamento em relação ao cronograma inicialmente divulgado, embora o comunicado não detalhe o motivo do atraso.",
+    "A entrada da SpaceSail no mercado brasileiro ampliará a concorrência no setor de conectividade via satélite, que até o momento tem a Starlink como principal provedora estrangeira. A competição pode pressionar preços, ampliar a cobertura em áreas remotas e influenciar investimentos em infraestrutura de telecomunicações.",
+    "O Brasil tem buscado ampliar o acesso à internet de alta velocidade, sobretudo em regiões onde a fibra óptica ainda é limitada. A chegada de um novo operador satélite, proveniente da China, traz implicações regulatórias e estratégicas, considerando a crescente disputa global por participação em mercados de conectividade de baixa latência."
+   ],
+   "por_que_importa": "A presença de mais um fornecedor de internet via satélite pode reduzir custos para consumidores e empresas, além de acelerar a expansão da cobertura em áreas fora do alcance das redes terrestres. O movimento também tem repercussões estratégicas, ao diversificar a origem das tecnologias de conectividade no país.",
+   "o_que_nao_se_confirmou": [
+    "Os motivos exatos que levaram ao adiamento da estreia comercial da SpaceSail no Brasil."
+   ],
+   "sabemos": [
+    "A SpaceSail é tratada como concorrente da Starlink.",
+    "A previsão de início da operação comercial da SpaceSail no Brasil foi alterada para junho de 2027."
+   ],
+   "em_aberto": [
+    "Detalhes sobre o processo regulatório necessário para a operação da SpaceSail no Brasil.",
+    "Cronograma exato de testes e licenças que antecederão o lançamento comercial."
+   ],
+   "anote": [],
+   "entenda": [
+    "Internet via satélite utiliza constelações de satélites em órbita baixa para oferecer conexão de alta velocidade, reduzindo a latência em comparação com satélites geoestacionários tradicionais.",
+    "A competição entre provedores estrangeiros pode gerar redução de preços e maior qualidade de serviço para os usuários finais."
+   ],
+   "contexto": [
+    "A SpaceSail é considerada a principal concorrente da Starlink, que já opera no Brasil oferecendo internet de alta velocidade via constelação de satélites de baixa órbita.",
+    "O mercado brasileiro de telecomunicações tem incentivado a entrada de novos players para melhorar a penetração de banda larga em regiões rurais e remotas, onde a infraestrutura terrestre ainda é escassa."
+   ]
+  },
+  "en": {
+   "titulo": "SpaceSail pushes back start of commercial service in Brazil to June 2027",
+   "linha_fina": "The Chinese satellite‑internet provider, seen as Starlink’s main rival, will begin operations in Brazil only by mid‑2027.",
+   "corpo": [
+    "Chinese company SpaceSail, identified as the chief competitor to Starlink in the satellite‑internet segment, announced that its commercial launch in Brazil will occur by June 2027. The date marks a postponement from the previously announced schedule, although the statement did not explain the cause of the delay.",
+    "SpaceSail’s entry will increase competition in Brazil’s satellite‑internet market, which currently has Starlink as the dominant foreign provider. Greater competition could drive down prices, expand coverage in remote areas, and influence investment in telecommunications infrastructure.",
+    "Brazil has been seeking to broaden high‑speed internet access, especially in regions where fiber optics are still limited. The arrival of a new Chinese satellite operator carries regulatory and strategic implications, given the global race for market share in low‑latency connectivity services."
+   ],
+   "por_que_importa": "Having another satellite‑internet supplier may lower costs for consumers and businesses while accelerating broadband rollout in underserved locations. The development also has strategic relevance by diversifying the sources of connectivity technology in the country.",
+   "o_que_nao_se_confirmou": [
+    "The exact reasons behind the postponement of SpaceSail’s commercial debut in Brazil."
+   ],
+   "sabemos": [
+    "SpaceSail is regarded as a competitor to Starlink.",
+    "The expected start of SpaceSail’s commercial operations in Brazil has been moved to June 2027."
+   ],
+   "em_aberto": [
+    "Specific regulatory steps required for SpaceSail to operate in Brazil.",
+    "Exact timeline for testing and licensing before the commercial launch."
+   ],
+   "anote": [],
+   "entenda": [
+    "Satellite internet relies on constellations of low‑Earth‑orbit satellites to deliver high‑speed connectivity, offering lower latency than traditional geostationary satellites.",
+    "Increased competition among foreign providers can lead to lower prices and better service quality for end‑users."
+   ],
+   "contexto": [
+    "SpaceSail is seen as the main rival to Starlink, which already provides high‑speed satellite internet in Brazil.",
+    "Brazil’s telecom sector has been encouraging new entrants to improve broadband penetration in rural and remote areas where terrestrial infrastructure is scarce."
+   ]
+  },
+  "chapeu": {
+   "pt": "Satélite",
+   "en": "Satellite"
+  },
+  "empresa": null,
+  "tags": [
+   "satellite",
+   "china",
+   "brasil",
+   "telecom",
+   "internet",
+   "starlink"
+  ],
+  "entidades": [
+   "SpaceSail",
+   "Starlink",
+   "Valor Econômico",
+   "TV Sim Brasil",
+   "China",
+   "Brasil"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Chinesa SpaceSail, rival da Starlink, deve iniciar operação comercial no Brasil até junho de 2027",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWExzX3RSZFlZLWQtTDNNTHdTbmU1OUNmekk3Q19hOTFSVVh5M1NqR09nRnJqOXdJZERrOVRuWW1CRWZOSnRMYnZlVkxhcTBwVTFoeTR4dlRmQ3pkeW9Hb2dudm53dVBOSFRrQ0V6MWpwTUdUdlZrWnMxMU5KSWZUZXlXdTB6SHFFcHd0X3p3RGJWVHdUNlJkRkU1WmtiMS1xTWlmamVMZkxxMlN0MTNJUVNhNFBuZmZjbGlwdDhwUE1yN296T2dlZXN1bkZHRXpfS2MwZ1VRZEJkQ3lLRVN2WXhULUTSAfMBQVVfeXFMT3Zha2NuOEg1QWliYV90T19oMUU2N0Zkci1UZ0lGM3BWd1dqc2lUdXVOUjJjbkY2cXBiVFVSalFGQTRiTTNOOXNjbU9tSzhsSV85UEtWamNDTlJCcWFIQ0hwMEw3a1JBRXFESU95ck1jWU45UkF1M1UxSU13Y0V5eEVGeV9VZ1pHb0pmSmxBcHJSbzJNSjhicXA4WUFIM0F0V0JwaTg1VkpaRnVlX3k5a0hPeGQ3ODlDcmUwVU4zOGFGa0dXWUZhOXN0VWZFRHVYRlVQLXJ4YVB0alBpVFpTTXBmVUVKWGJ1UUxCTlE4QU5VY0VB?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "TV Sim Brasil",
+    "titulo": "SpaceSail, rival da Starlink, adia estreia comercial no Brasil",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWtEbFVKVk1yLXhfNng5SHF0TmpDYUdVRHRYUmt3X0M0eVVPaEdlRXBNYWprUU5PbWFkZWlfNE9icko3cVdiQUM4YjJ6SjgtT1hQR1R6d1BUdDB0Y0hMc1BrMFp1N083LVExeFdvQ3ZDNDFaUFRfb0tCV0ZYaHFLc0ZQRHJ2WHVzRkVyOVdvT05nZWhuNDQ4a2VFLU50MVNmMXhyWW14UExJbFdI?oc=5",
     "tipo": "checagem"
    }
   ],
