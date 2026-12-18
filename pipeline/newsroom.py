@@ -235,6 +235,10 @@ O leitor não deve precisar procurar outra fonte para entender o essencial. Nada
 CARGOS ATUAIS: use o cargo que o material indica, sem herdar o que você "lembra". Donald Trump é o presidente dos EUA
 desde janeiro de 2025 — nunca "presidente eleito". Na dúvida sobre um cargo, use o que as fontes do material dizem.
 
+NOMES EM PORTUGUÊS (no texto em português): use a grafia consagrada em português, não a do inglês das fontes —
+Estreito de Ormuz (não Hormuz), Pequim (não Beijing), Kiev, Taiwan, Coreia do Sul, Arábia Saudita, Emirados Árabes
+Unidos, Mar Vermelho, Faixa de Gaza, Cisjordânia, Iêmen, Catar, Tóquio, Nova Délhi, Moscou, Bruxelas, Genebra, Haia.
+
 RESUMO COMPLETO, NÃO RESUMO RASO: corte só o que é irrelevante, mas entregue TODO o contexto necessário para entender o
 fato. Teste obrigatório: quem ler depois as matérias originais deve encontrar apenas detalhes a mais — NUNCA uma
 informação que mude ou melhore o entendimento. Inclua, quando o material trouxer: números e variações; a causa;
