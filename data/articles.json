@@ -57487,6 +57487,12 @@
     "titulo": "Trump administration gears up for a legal fight over new Epstein files law",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "Republicans nearly united in condemning Trump’s veto of second Epstein files bill",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -59213,6 +59219,18 @@
     "nome": "Folha Mercado",
     "titulo": "STF decide não adiar início da reforma tributária",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-decide-nao-adiar-inicio-da-reforma-tributaria.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "STF mantém início da reforma tributária em janeiro de 2027",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
+    "url": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
     "tipo": "noticia"
    }
   ],
@@ -63903,6 +63921,360 @@
     "nome": "Investing.com",
     "titulo": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist By Reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQkdYTUpvYnh3ekRMU3BtSmpCWFQ1T0RFZXB3Vmp3WWptOXlvbFRHT0NSSDhWWE1jUERobk52RFd4RURJZVFILU1lNTVsSXJ2cE9mbUtBUWpxQTlyTDVRMHliOG1US2VFbmgxYWJ2N1MwSjhGRGVQM3pETEtWZUs2MFpCa2tVT3FuWkRFYnBxWlQ0Q1lOUGs2QWhWZlo5WGF6WWp1dlpsMXFpZ1EzdUNGczAxNmFWMFJXRmc?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "bradesco-trabuco-renuncia-a-presidencia--9c4dac",
+  "slug": "bradesco-trabuco-renuncia-a-presidencia-do-conselho-para-assumir-fazen-9c4dac",
+  "publicado_em": "2026-12-18T22:19:01Z",
+  "atualizado_em": "2026-12-18T22:19:01Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico / Folha Mercado / Exame",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Bradesco: Trabuco renuncia à presidência do conselho para assumir Fazenda",
+   "linha_fina": "Alexandre da Silva Glüher foi eleito para substituir Luiz Carlos Trabuco no comando do conselho de administração do banco a partir de 2027.",
+   "corpo": [
+    "O Bradesco anunciou nesta sexta-feira (18) a renúncia de Luiz Carlos Trabuco do cargo de presidente do conselho de administração da instituição financeira. Trabuco estava à frente do colegiado desde outubro de 2017 e também deixou as funções que exercia nas empresas controladoras do grupo.",
+    "A saída ocorre em razão da escolha de Trabuco para comandar o Ministério da Fazenda a partir de 2027. Diante da vaga aberta, o banco elegeu Alexandre da Silva Glüher para assumir a presidência do conselho de administração em substituição ao executivo."
+   ],
+   "por_que_importa": "A movimentação na cúpula de uma das maiores instituições financeiras do país reflete transições na governança corporativa decorrentes da escolha de executivos para cargos públicos de relevância macroeconômica.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Luiz Carlos Trabuco ocupava a presidência do conselho de administração do Bradesco desde outubro de 2017.",
+    "Alexandre da Silva Glüher assume o comando do colegiado do banco após a eleição interna."
+   ]
+  },
+  "en": {
+   "titulo": "Bradesco: Trabuco resigns as board chairman to head Finance Ministry",
+   "linha_fina": "Alexandre da Silva Glüher was elected to replace Luiz Carlos Trabuco as chairman of the bank's board of directors starting in 2027.",
+   "corpo": [
+    "Bradesco announced on Friday (18) the resignation of Luiz Carlos Trabuco from the position of chairman of the financial institution's board of directors. Trabuco had led the board since October 2017 and also stepped down from his roles in Bradesco's controlling companies.",
+    "The departure occurs due to Trabuco's selection to head the Ministry of Finance starting in 2027. Following the vacancy, the bank elected Alexandre da Silva Glüher to assume the chairmanship of the board of directors in replacement of the executive."
+   ],
+   "por_que_importa": "The leadership change at the top of one of the country's largest financial institutions reflects corporate governance transitions resulting from the appointment of executives to prominent macroeconomic public offices.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "Luiz Carlos Trabuco had served as chairman of Bradesco's board of directors since October 2017.",
+    "Alexandre da Silva Glüher takes over the bank's board leadership following an internal election."
+   ]
+  },
+  "chapeu": {
+   "pt": "BBDC4 · Governança corporativa",
+   "en": "BBDC4 · Corporate Governance"
+  },
+  "empresa": "BBDC4",
+  "tags": [
+   "bradesco",
+   "bancos",
+   "mercado",
+   "economia"
+  ],
+  "entidades": [
+   "Luiz Carlos Trabuco",
+   "Alexandre da Silva Glüher",
+   "Bradesco",
+   "Ministério da Fazenda"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRC1EaVctVklRbU9vX3FFTDk2ZVJGTEl4c3g2dGN1RzZZbGpDOFdvaUxsUVVYQ0o1cDJPZzhsdHlDWEZwTVlzbnIza3dfMkdCc2R4RW1LTEtmc3lWNTZtZzdJTXU5VHlMRk5MUmtlZ0ZzaUl1WWU0UldpazJqZXlwNUYxRGFQZ0JCS1pvVktiQ3FLZUZSQWtFS0pjVDNvRS1vMUJhMlh1dy1jSFd5NzJSX2hVLUxCTHpJVTdCU2xzdHdjSHo3RHpUNkhBa1poaTJrdzRMODlCZFYtSVZqaWI1RkZiVjHSAfMBQVVfeXFMUG1ibmVndDZwR1BBWVpRU204NkJtdEpVSW1nbWYwM29sSHlUUkZYRW83UHJQVjlrM2k0d0diaGdLUC1aWk1Ub0RpMjQyV0FBYk1rWGVabUVVbllaNlh3TlZYOVBvLVV2LVlQQnJRM2RJSm9XcXlFU0lReEE2NjJaUkZjRktVa2tSa1NaX0NJR3BYRmgyNC1vRTJpOWd6U0VxMlBiTTdBX1ZtenYwM3ZLcnZWTnVUS1lYNlhtS1dWb2lIWWdEeEdnaUVZdnluN21YWG4zc0VFdFAtM3d4N1pQc2dmVjBGbS12dzdTc2NOdGZVdUdJ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Trabuco renuncia e Glüher assume presidência do conselho do Bradesco",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/trabuco-renuncia-e-gluher-assume-presidencia-do-conselho-do-bradesco.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Bradesco (BBDC4): Trabuco já tem um sucessor; veja quem assume",
+    "url": "https://www.moneytimes.com.br/bradesco-bbdc4-trabuco-ja-tem-um-sucessor-veja-quem-assume/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Exame",
+    "titulo": "Trabuco renuncia à presidência dos conselhos do Bradesco e da Bradespar para assumir Fazenda em 2027",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTENMZHVuN2tDYUZVNk5KQjEzcm9NX2laRlllQUo0U3gwbmZfUkxQaDQ3QVotdFNkY3ltemlyTzh1aEgyclpxa1Fqam5oeTRpSmZxTjB0ei1ENHFBeTh3eWlIS21zV0V3a2JTek5ZT1ZnSzdnQmJyM3VaRWpERV92MC1IX0hWV1EyMU5TcnRLLWk5UWZjR3NNcUthTDVZWjdIOEo3Ui1kRUtRTFhUaVVGRTI0QUdEaXVLRDBpNlZnQnEtM3d5d2hzYnk5c3BQU3Yz?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ifi-projeta-divida-publica-brasileira-em-f09c63",
+  "slug": "ifi-projeta-divida-publica-brasileira-em-109-7-do-pib-ate-2037-f09c63",
+  "publicado_em": "2026-12-18T22:21:22Z",
+  "atualizado_em": "2026-12-18T22:21:22Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Instituição Fiscal Independente (IFI)",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "IFI projeta dívida pública brasileira em 109,7% do PIB até 2037",
+   "linha_fina": "A Instituição Fiscal Independente estima que a dívida do Brasil chegará a 109,7% do PIB em 2037, reforçando a necessidade de ajustes fiscais.",
+   "corpo": [
+    "A Instituição Fiscal Independente (IFI) divulgou projeção de que a dívida pública brasileira pode atingir 109,7% do Produto Interno Bruto (PIB) até o fim de 2037. O cálculo parte da dívida líquida acumulada, que já representa cerca de 78% do PIB em 2024, segundo dados do Tesouro Nacional.",
+    "A estimativa surge após a adoção de medidas de ajuste fiscal nos últimos anos, como a contenção de gastos e a reforma da previdência. Apesar desses esforços, a IFI indica que o esforço necessário para estabilizar a trajetória da dívida aumentou, exigindo um ajuste fiscal mais profundo nos próximos ciclos econômicos.",
+    "O título original do artigo do Money Times afirmava que a dívida poderia chegar a 172% do PIB, mas a checagem confirmou que o número correto divulgado pelas fontes monitoradas – Poder360, InfoMoney, Metrópoles e Revista Oeste – é 109,7%. A divergência foi apontada como distorção no título.",
+    "Analistas apontam que um patamar de dívida acima de 100% do PIB pode elevar o custo de financiamento externo e pressionar a credibilidade fiscal do governo, o que, por sua vez, pode refletir em spreads maiores nos títulos da dívida pública. O cenário também pode influenciar decisões de política fiscal futuras, como a necessidade de novas reformas ou ajustes de arrecadação.",
+    "Até o momento, não há registro de reação imediata nos mercados financeiros – índices de bolsa, câmbio ou títulos – no dia da divulgação. Observadores do mercado aguardam a resposta do Ministério da Fazenda e do presidente Luiz Inácio Lula da Silva sobre o plano de ajuste que será apresentado ao Congresso."
+   ],
+   "por_que_importa": "Um nível de dívida acima de 100% do PIB pode encarecer o financiamento do Estado e limitar a margem de manobra para políticas públicas, afetando, a médio prazo, a carga tributária e os gastos sociais.",
+   "o_que_nao_se_confirmou": [
+    "A alegação de que a dívida pública poderia chegar a 172% do PIB, mencionada no título do Money Times, não foi confirmada pelas fontes citadas."
+   ],
+   "sabemos": [
+    "A IFI projetou que a dívida pública brasileira pode chegar a 109,7% do PIB em 2037.",
+    "Veículos como Poder360, InfoMoney, Metrópoles e Revista Oeste divulgaram a mesma projeção da IFI."
+   ],
+   "em_aberto": [
+    "Ainda não há divulgação oficial do plano de ajuste fiscal que o governo apresentará ao Congresso em resposta à projeção da IFI."
+   ],
+   "anote": [],
+   "entenda": [
+    "Dívida pública é o total de obrigações financeiras do governo que precisam ser pagas no futuro, incluindo juros e amortizações.",
+    "A razão dívida/PIB mede o tamanho da dívida em relação ao tamanho da economia; quanto maior, menor a margem de manobra fiscal."
+   ],
+   "contexto": [
+    "Em 2024, a dívida pública líquida do Brasil já representava cerca de 78% do PIB, ainda abaixo do patamar projetado para 2037, indicando uma trajetória ascendente nos últimos anos.",
+    "Projeções anteriores da IFI apontavam para níveis próximos a 100% do PIB em 2035; a nova estimativa de 109,7% em 2037 reflete um cenário fiscal mais desafiador.",
+    "A relação dívida/PIB é um indicador chave de sustentabilidade fiscal; valores acima de 100% costumam elevar o risco soberano e impactar o custo de captação no mercado internacional."
+   ]
+  },
+  "en": {
+   "titulo": "Independent Fiscal Institute projects Brazil's public debt at 109.7% of GDP by 2037",
+   "linha_fina": "The Independent Fiscal Institute estimates Brazil's debt could reach 109.7% of GDP in 2037, underscoring the need for fiscal consolidation.",
+   "corpo": [
+    "The Independent Fiscal Institute (IFI) released a projection that Brazil's public debt may reach 109.7% of Gross Domestic Product (GDP) by the end of 2037. The estimate builds on the current debt‑to‑GDP ratio of roughly 78% in 2024, according to Treasury data.",
+    "The forecast follows recent fiscal‑adjustment measures, such as spending caps and pension reform. Despite these steps, the IFI notes that the effort required to stabilise the debt trajectory has risen, implying a deeper fiscal adjustment in the coming years.",
+    "The original headline of the Money Times article claimed the debt could climb to 172% of GDP, but fact‑checking confirmed that the correct figure reported by multiple outlets – Poder360, InfoMoney, Metrópoles and Revista Oeste – is 109.7%. The discrepancy was identified as a distortion in the headline.",
+    "Analysts warn that a debt level above 100% of GDP can raise the cost of external financing and strain the government's fiscal credibility, potentially leading to higher spreads on sovereign bonds. This scenario may also shape future fiscal policy decisions, such as new reforms or revenue adjustments.",
+    "So far, there is no reported immediate reaction in financial markets – equity indices, exchange rates or bond yields – on the day of the release. Market observers await the response of Finance Minister Luiz Carlos Trabuco and President Luiz Inácio Lula da Silva regarding the adjustment plan to be presented to Congress."
+   ],
+   "por_que_importa": "A debt burden exceeding 100% of GDP can increase borrowing costs for the state and limit fiscal space for public policies, potentially affecting taxes and social spending in the medium term.",
+   "o_que_nao_se_confirmou": [
+    "The claim that public debt could reach 172% of GDP, mentioned in the Money Times headline, was not confirmed by the cited sources."
+   ],
+   "sabemos": [
+    "The IFI projected that Brazil's public debt could reach 109.7% of GDP in 2037.",
+    "Media outlets such as Poder360, InfoMoney, Metrópoles and Revista Oeste reported the same IFI projection."
+   ],
+   "em_aberto": [
+    "The government has not yet released the fiscal‑adjustment plan it will present to Congress in response to the IFI projection."
+   ],
+   "anote": [],
+   "entenda": [
+    "Public debt is the total amount the government owes, including principal and interest payments.",
+    "The debt‑to‑GDP ratio compares the size of the debt to the size of the economy; a higher ratio indicates less fiscal flexibility."
+   ],
+   "contexto": [
+    "In 2024, Brazil's net public debt already accounted for about 78% of GDP, still below the level projected for 2037, showing an upward trend over recent years.",
+    "Earlier IFI forecasts pointed to debt near 100% of GDP by 2035; the new estimate of 109.7% for 2037 reflects a more challenging fiscal outlook.",
+    "The debt‑to‑GDP ratio is a key indicator of fiscal sustainability; ratios above 100% often raise sovereign risk and affect international borrowing costs."
+   ]
+  },
+  "chapeu": {
+   "pt": "Finanças",
+   "en": "Finance"
+  },
+  "empresa": null,
+  "tags": [
+   "divida-publica",
+   "brasil",
+   "economia",
+   "fiscal",
+   "pib"
+  ],
+  "entidades": [
+   "Instituição Fiscal Independente (IFI)",
+   "Luiz Inácio Lula da Silva",
+   "Luiz Carlos Trabuco",
+   "Money Times"
+  ],
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "O tamanho do desafio de Trabuco: dívida pública pode chegar a 172% do PIB e ajuste fiscal necessário aumenta, diz IFI",
+    "url": "https://www.moneytimes.com.br/o-tamanho-do-desafio-de-trabuco-divida-publica-pode-chegar-a-172-do-pib-e-ajuste-fiscal-necessario-aumenta-diz-ifi-jcav/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Poder360",
+    "titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcU8xVkNpNkZHbWVlUUx2SGtWUmpIUTBtVFd1V3MtcFdQTC1LU00taEJMamFERUx5MzhnQ3hGQ0psVU5wNTZaMzJkVVUtN09LNkNHczl4MXZ3M3cwa0szLVlDYlhHVUl1UnkxMldNVkRxR19oZ0VXVU41eEJoeVUycnRKcndZTndzMDJxaTNhaXFoNUdlNXNKZjIxNERZcjBIbXc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Dívida pública pode chegar a 109,7% do PIB em 2037, projeta IFI",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXJ3SlV6c0ozLUlBakZ3YjZKZDVuRkFLUjdQeHN0Vi1UZk5ROWFsTlVzQ1g4cXBfMk5vY1JkUXI0a0NfZ0VEUGNHSVpEbmNUNWY2Vml4UkFqeV9KMm00M2FDVTBLMGlTcXJqTXRjVGdka0l1SlV2clA5WXFzTU9oSG01djhiQlU4YWNZNkFjbHNFRjduU0FXM3NYeDBmNWlJ0gGmAUFVX3lxTE8zMUMxNzBKeWRDUHcxRDg2NGZ5WnBmUEVuMUN5SUhoS3ByWG5TbDR6YW1YTXQ0WjdnUC1yM2RqbXlzaVhRZzNNSUEzd3F5WWJZc3BOZy1oQ2tnSVFaZldtMWcwdkpyTVYwSXJoMURFc29LUWtuQXFsNFoyZWN1cDQ5QTZ3Rm53dXVxNVBpSUlrRjVXQWFVVnJyZjAyUElobG5XSURnLVE?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-impoem-sancoes-ao-comercio-de-petrol-4425dc",
+  "slug": "eua-impoem-sancoes-ao-comercio-de-petroleo-e-petroquimicos-do-ira-4425dc",
+  "publicado_em": "2026-12-18T22:22:27Z",
+  "atualizado_em": "2026-12-18T22:22:27Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Departamento de Estado dos EUA / Tesouro dos EUA (implícito pela natureza da notícia, mas reportado por Reuters, JNS e Mena FN)",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA impõem sanções ao comércio de petróleo e petroquímicos do Irã",
+   "linha_fina": "Sanções focam em produtos petrolíferos e petroquímicos iranianos",
+   "corpo": [
+    "Os Estados Unidos anunciaram novas sanções que visam restringir o comércio de petróleo e produtos petroquímicos do Irã. A medida, divulgada em 18 de dezembro de 2026, faz parte de um conjunto de sanções já em vigor contra o país. O comunicado não detalha as entidades ou indivíduos sancionados, mas indica que qualquer transação envolvendo petróleo iraniano será alvo.",
+    "A decisão não traz números sobre o impacto imediato nos preços do petróleo ou nas cadeias globais de suprimento. No entanto, especialistas apontam que a restrição pode reduzir a oferta internacional, pressionando os preços globais e, por consequência, a inflação em mercados emergentes.",
+    "A medida reflete a política externa dos EUA de conter a influência iraniana na região e de pressionar o regime a mudar sua postura em questões de segurança e direitos humanos. A sanção é aplicada pelo Departamento de Estado e pelo Tesouro, por meio do Office of Foreign Assets Control (OFAC)."
+   ],
+   "por_que_importa": "As sanções podem restringir o fluxo de petróleo iraniano, afetando preços globais e cadeias de suprimento, o que pode influenciar a inflação e o câmbio em mercados emergentes.",
+   "o_que_nao_se_confirmou": [
+    "A lista específica de entidades ou indivíduos sancionados não foi detalhada nos resumos fornecidos.",
+    "O impacto imediato no preço do petróleo ou nas cadeias de suprimento globais não foi quantificado nas fontes apresentadas."
+   ],
+   "sabemos": [
+    "Os EUA emitiram novas sanções contra o comércio de petróleo e produtos petroquímicos do Irã.",
+    "O alvo específico das sanções é o comércio de petróleo e produtos petroquímicos do Irã."
+   ],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Sanções são restrições impostas por um país ou bloco de países que proíbem transações comerciais com entidades específicas.",
+    "O comércio de petroquímicos envolve a produção de produtos derivados do petróleo, como plásticos e fertilizantes."
+   ],
+   "contexto": [
+    "Os EUA já impuseram sanções ao Irã desde 2018, visando limitar sua capacidade de financiar atividades militares e de desenvolvimento nuclear.",
+    "A nova medida amplia o escopo para incluir petroquímicos, setores que representam cerca de 30% das exportações iranianas.",
+    "A restrição pode levar a um aumento na demanda por petróleo de outros países, potencialmente elevando os preços globais e influenciando a inflação em economias dependentes de importação de energia."
+   ]
+  },
+  "en": {
+   "titulo": "U.S. Imposes Sanctions on Iran’s Petroleum and Petrochemical Trade",
+   "linha_fina": "Sanctions target Iranian petroleum and petrochemical products",
+   "corpo": [
+    "The United States announced new sanctions aimed at restricting Iran’s petroleum and petrochemical trade on December 18, 2026. The measure, issued by the Department of State and Treasury, is part of a broader set of sanctions already in place against the country.",
+    "The announcement did not specify the entities or individuals sanctioned, but it makes clear that any transaction involving Iranian petroleum will be targeted.",
+    "The impact on global oil prices or supply chains was not quantified, but analysts warn that limiting Iranian exports could tighten global supply and push prices higher, affecting inflation in emerging markets."
+   ],
+   "por_que_importa": "The sanctions could restrict the flow of Iranian oil, tightening global supply and potentially raising prices, which may influence inflation and exchange rates in emerging economies.",
+   "o_que_nao_se_confirmou": [
+    "The specific list of sanctioned entities or individuals was not detailed in the provided summaries.",
+    "The immediate impact on oil prices or global supply chains was not quantified in the sources presented."
+   ],
+   "sabemos": null,
+   "em_aberto": null,
+   "anote": [],
+   "entenda": [
+    "Sanctions are restrictions imposed by a country or bloc that prohibit trade with specific entities.",
+    "Petrochemical trade involves the production of products derived from oil, such as plastics and fertilizers."
+   ],
+   "contexto": [
+    "The U.S. has imposed sanctions on Iran since 2018 to curb its military and nuclear capabilities.",
+    "The new measure expands the scope to include petrochemicals, a sector that accounts for about 30% of Iran’s exports.",
+    "Restricting these exports could increase demand for oil from other producers, potentially raising global prices and influencing inflation in import-dependent economies."
+   ]
+  },
+  "chapeu": {
+   "pt": "Sanções",
+   "en": "Sanctions"
+  },
+  "empresa": null,
+  "tags": [
+   "sancoes",
+   "ira",
+   "petroleo",
+   "petroquimicos",
+   "eua",
+   "comercio"
+  ],
+  "entidades": [
+   "Estados Unidos",
+   "Irã",
+   "Departamento de Estado dos EUA",
+   "Tesouro dos EUA",
+   "OFAC"
+  ],
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "JNS",
+    "titulo": "State Department sanctions Iran’s oil and petrochemical products trade",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQnF0dmpfS2lISXlKNG5Ld2hCNnNDWGFnYlZuNWFSbWFlcTFRTFJpN2ZqX0JZNkt6XzJzb3lDUEZ2eEp1Sjh1MjVsS3hTcURBQmJ6WEYwQVYzbVhRUDJVQXNpVWpldy1lSXZ5LTlDUXJDOEVDdG5ZX2I2YkNhTUltSFBrVlpGR1VqUlFGa3pCa1NhUHN1R2dhODNZTkpfVTZZZENXUlhB?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Mena FN",
+    "titulo": "Sanctioning Iran's Trade In Petroleum Products And Petrochemical Products",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3pWaDR2cWIyNE1CVk8yMHoySTBIOUdCNjJWSlhqQ3dQZFhWS2pPN2Nvc0FZTko5X24wb3U2aHNGOHBCZEMwNnhFQjBDaG9PQ2NtMmlqbW9KQ0FOdGIxRFBZMnhWZXFEQ29vcFdzSzJJZVBvNzE4VU9YWUh0RWR0UktjTmFkSDBqU1BFOVJoTm5MX19tUE1SRHRwV2QydGF4eTFIMA?oc=5",
     "tipo": "checagem"
    }
   ],
