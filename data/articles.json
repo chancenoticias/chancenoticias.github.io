@@ -56052,6 +56052,12 @@
     "titulo": "FGTS corta juros do Minha Casa, Minha Vida para classe média",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHdZb1Q5NU9BRU4zMTB2RFMzYVpYQkFqcGhqQTBiWlhrMkRfU1gzUUFmeTZsRlBfY0xFUXFxTi1JanVrb05pZHQzUnlYMmdpWHo2SHN3Y3VheU8zeHcySGJMRjBiSEE0YlVzWW1tRHFLYXBVZFRiR1FEdk00bDhqNzZCYkpJVzJSQ09PWGMySlFUUndMeHhLUjcxS09za3FNQXROeFlMMHB5b1JhSUw0Yjg2NTVWUzluSmfSAcgBQVVfeXFMTzB6Q3dlRlBkMUdIZjNiSGRaWTRVUG1kTmZQNUtYMGp3VGx4R09NMnA5TnpHbVFHOTBncElRSEwtUnNsSFEwdjRvZjNmV3U0cXp5d0ZMeHAzRFU1a3BsRmd3QnJQYWNyMmxkc0xkM3JZRVBNMTUtVEx2SXkwY0FyMldnVmxXR0J1YXdCTDVadlRQTHZtY3JQcm1jT3hoVXloNU9IZGZiM0xaTURlWlJFVHhPRFV1UFNpd2lOSm9GT1M5T3R6cm5WQW0?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -56703,7 +56709,7 @@
   "id": "congresso-derruba-11-vetos-de-lula-em-ul-8ac468",
   "slug": "congresso-derruba-11-vetos-de-lula-em-ultima-sessao-de-2026-8ac468",
   "publicado_em": "2026-12-17T23:18:30Z",
-  "atualizado_em": "2026-12-18T00:18:40Z",
+  "atualizado_em": "2026-12-18T01:27:35Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 8,
@@ -56715,57 +56721,85 @@
   "origem": "G1",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Congresso derruba 17 vetos em sessão que encerra ano legislativo",
-   "linha_fina": "Parlamentares rejeitaram vetos presidenciais nesta quinta-feira (17), mantendo aumentos para servidores e votando o Orçamento de 2027.",
+   "titulo": "Congresso derruba 17 vetos, incluindo liberação de recursos para municípios inadimplentes",
+   "linha_fina": "Parlamentares rejeitaram vetos presidenciais, liberando emendas para municípios com até 65 mil habitantes e votaram o Orçamento de 2027.",
    "corpo": [
     "O Congresso Nacional derrubou 17 vetos do presidente Luiz Inácio Lula da Silva durante a última sessão deliberativa de 2026, realizada nesta quinta-feira (17). Na mesma sessão, os parlamentares mantiveram outros 23 vetos presidenciais, marcando o encerramento dos trabalhos legislativos do ano.",
     "Entre os dispositivos reestabelecidos estão normas relativas a reajustes salariais e benefícios para servidores do Poder Judiciário, do Senado, do Tribunal de Contas da União (TCU) e do Ministério Público da União (MPU). Os textos que tiveram os vetos derrubados seguem para promulgação.",
-    "A medida decorrente da derrubada dos vetos voltados ao funcionalismo tem potencial de elevar as despesas públicas em R$ 2,25 bilhões em 2027. A pauta do dia também incluiu a votação do Orçamento de 2027 no plenário, após aprovação prévia na Comissão Mista de Orçamento."
+    "A medida decorrente da derrubada dos vetos voltados ao funcionalismo tem potencial de elevar as despesas públicas em R$ 2,25 bilhões em 2027. A pauta do dia também incluiu a votação do Orçamento de 2027 no plenário, após aprovação prévia na Comissão Mista de Orçamento.",
+    "Na mesma sessão, o Congresso derrubou o veto presidencial que impedia municípios com até 65 mil habitantes, considerados inadimplentes, de receber transferências voluntárias da União e dos estados, como emendas parlamentares e recursos de convênios.",
+    "A mudança afeta cerca de 5.042 municípios, o que corresponde a aproximadamente 90,5% do total nacional, e elimina a exigência de comprovação de regularidade fiscal para novos repasses.",
+    "O dispositivo foi inserido na Lei de Responsabilidade Fiscal em setembro, por iniciativa do deputado Isnaldo Bulhões (MDB‑AL), a pedido do então líder do governo na Câmara, José Guimarães (PT‑CE).",
+    "O governo, representado pelos ministérios da Fazenda e do Planejamento, manifestou preocupação de que a flexibilização reduziria os mecanismos de controle fiscal e desestimularia a regularização das contas municipais. O líder do governo no Congresso, Randolfe Rodrigues (PT‑AP), informou que o Executivo concordou com a derrubada do veto, enquanto o presidente do Senado, Davi Alcolumbre (União‑AP), se comprometeu a acompanhar a implementação.",
+    "Em 21 de maio de 2026, o Congresso já havia derrubado outro veto de Lula que tratava de regra semelhante incluída na Lei de Diretrizes Orçamentárias (LDO) de 2026, permitindo também a municípios pequenos receberem recursos sem comprovar regularidade."
    ],
-   "por_que_importa": "A derrubada de vetos e a definição do Orçamento alteram o planejamento fiscal para o próximo ano, com impacto direto nas contas públicas devido ao incremento nas despesas com o funcionalismo.",
+   "por_que_importa": "A derrubada dos vetos altera o planejamento fiscal federal ao elevar despesas com reajustes de servidores e ao ampliar o volume de transferências voluntárias para a maioria dos municípios brasileiros, o que pode impactar a arrecadação e o controle fiscal em nível municipal e nacional.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Impacto fiscal detalhado por órgão e eventuais medidas adicionais do Executivo em resposta aos custos dos reajustes."
+    "Detalhamento do impacto fiscal da ampliação das transferências voluntárias para municípios pequenos.",
+    "Possíveis medidas adicionais do Executivo para compensar o aumento de despesas decorrentes dos reajustes salariais e da flexibilização das regras de repasse."
    ],
    "anote": [
     {
      "quando": "2026-12-17T19:43:00-03:00",
      "texto": "Sessão do Congresso que derrubou vetos presidenciais e votou o Orçamento."
+    },
+    {
+     "quando": "2026-12-17T19:45:00-03:00",
+     "texto": "Veto que impedia municípios com até 65 mil habitantes de receber transferências voluntárias foi derrubado."
     }
    ],
    "entenda": [
-    "Veto presidencial é o instrumento pelo qual o chefe do Executivo rejeita, total ou parcialmente, um projeto de lei aprovado pelo Congresso. Os parlamentares podem derrubar o veto com maioria absoluta de votos."
+    "Veto presidencial é o instrumento pelo qual o chefe do Executivo rejeita, total ou parcialmente, um projeto de lei aprovado pelo Congresso. Os parlamentares podem derrubar o veto com maioria absoluta de votos.",
+    "Transferências voluntárias são recursos repassados pela União a estados e municípios sem obrigatoriedade legal, normalmente vinculados a emendas parlamentares ou convênios.",
+    "A Lei de Responsabilidade Fiscal (LRF) estabelece requisitos de regularidade fiscal para que entes federados recebam recursos da União; a flexibilização desses requisitos pode ampliar o acesso a fundos, mas reduz mecanismos de controle."
    ],
    "contexto": [
-    "A votação ocorreu quase uma semana após a aprovação de um novo ajuste fiscal pelo Congresso."
+    "A votação ocorreu quase uma semana após a aprovação de um novo ajuste fiscal pelo Congresso.",
+    "Em maio de 2026, o Congresso já havia derrubado um veto semelhante, demonstrando uma tendência de flexibilização das regras de repasse para municípios pequenos.",
+    "A medida foi incluída originalmente no projeto de lei do Redata, que concede incentivos fiscais a data centers, mas acabou abrangendo a questão das transferências municipais."
    ]
   },
   "en": {
-   "titulo": "Congress Overrides 17 Vetos in Session Concluding Legislative Year",
-   "linha_fina": "Lawmakers rejected presidential vetoes on Thursday (17), maintaining civil servant pay raises and addressing the 2027 Budget.",
+   "titulo": "Congress overturns 17 vetoes, including release of funds for delinquent municipalities",
+   "linha_fina": "Lawmakers rejected presidential vetoes, allowing amendments for municipalities with up to 65,000 residents and approved the 2027 budget.",
    "corpo": [
-    "The National Congress overrode 17 vetoes by President Luiz Inácio Lula da Silva during the final deliberative session of 2026 on Thursday (17). Lawmakers also sustained another 23 presidential vetoes, wrapping up the year's legislative activities.",
-    "Among the reinstated provisions are rules concerning salary adjustments and benefits for employees of the Judiciary, the Senate, the Federal Court of Accounts (TCU), and the Public Prosecutor's Office (MPU). The texts whose vetoes were overturned proceed to promulgation.",
-    "The measure resulting from the overturned vetoes on public servants has the potential to increase public expenditures by R$ 2.25 billion in 2027. The agenda also included the floor vote on the 2027 Budget following its prior approval by the Joint Budget Committee."
+    "The National Congress overturned 17 presidential vetoes by President Luiz Inácio Lula da Silva during the final deliberative session of 2026, held on Thursday (December 17). In the same session, parliamentarians upheld another 23 presidential vetoes, marking the close of the legislative year.",
+    "Among the reinstated provisions are rules related to salary adjustments and benefits for employees of the Judiciary, the Senate, the Federal Court of Accounts (TCU) and the Federal Public Ministry (MPU). The texts whose vetoes were overturned are now slated for promulgation.",
+    "The reversal of the vetoes concerning public‑sector salaries could raise public spending by about R$ 2.25 billion in 2027. The agenda also included the vote on the 2027 Budget in the plenary, following prior approval by the Mixed Budget Committee.",
+    "In the same session, Congress also overturned the presidential veto that prevented municipalities with up to 65,000 inhabitants, classified as delinquent, from receiving voluntary transfers from the Union and the states, such as parliamentary amendments and covenant resources.",
+    "The change affects roughly 5,042 municipalities—about 90.5% of the national total—and removes the requirement for proof of fiscal regularity for new transfers.",
+    "The provision was inserted into the Fiscal Responsibility Law in September, at the initiative of Deputy Isnaldo Bulhões (MDB‑AL), at the request of the then government leader in the Chamber, José Guimarães (PT‑CE).",
+    "The government, represented by the Ministries of Finance and Planning, expressed concern that the relaxation would reduce fiscal control mechanisms and discourage municipalities from regularizing their accounts. Government leader in Congress Randolfe Rodrigues (PT‑AP) said the Executive agreed to the veto’s removal, while Senate President Davi Alcolumbre (União‑AP) pledged to monitor its implementation.",
+    "On May 21, 2026, Congress had already overturned another Lula veto that dealt with a similar rule included in the 2026 Budget Guidelines (LDO), also allowing small municipalities to receive resources without proving fiscal regularity."
    ],
-   "por_que_importa": "The override of vetoes and the finalization of the Budget alter fiscal planning for the next year, with a potential impact on public accounts due to increased payroll expenses.",
+   "por_que_importa": "The veto overturns modify the federal fiscal plan by increasing spending on public‑sector salary adjustments and by expanding voluntary transfers to the vast majority of Brazilian municipalities, which could affect both national and local fiscal balances and oversight.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Detailed fiscal impact by agency and potential additional measures from the Executive branch in response to the cost of adjustments."
+    "Detailed fiscal impact of the expanded voluntary transfers to small municipalities.",
+    "Potential additional Executive measures to offset the higher spending from salary adjustments and the relaxed transfer rules."
    ],
    "anote": [
     {
      "quando": "2026-12-17T19:43:00-03:00",
-     "texto": "Congress session that overrode presidential vetoes and voted on the Budget."
+     "texto": "Congressional session that overturned presidential vetoes and voted the Budget."
+    },
+    {
+     "quando": "2026-12-17T19:45:00-03:00",
+     "texto": "Veto preventing municipalities with up to 65,000 inhabitants from receiving voluntary transfers was overturned."
     }
    ],
    "entenda": [
-    "A presidential veto is the instrument by which the head of the Executive branch rejects, totally or partially, a bill approved by Congress. Lawmakers can override a veto with an absolute majority of votes."
+    "A presidential veto is the tool by which the head of the Executive rejects, in whole or in part, a bill approved by Congress. Parliamentarians can overturn a veto with an absolute majority of votes.",
+    "Voluntary transfers are funds the Union provides to states and municipalities without a legal obligation, usually linked to parliamentary amendments or covenants.",
+    "The Fiscal Responsibility Law (LRF) sets fiscal regularity requirements for sub‑national entities to receive Union resources; relaxing these requirements can broaden access to funds but reduces oversight mechanisms."
    ],
    "contexto": [
-    "The vote took place nearly a week after Congress approved a new fiscal adjustment package."
+    "The vote took place almost a week after Congress approved a new fiscal adjustment.",
+    "In May 2026, Congress had already overturned a similar veto, indicating a trend toward loosening transfer rules for small municipalities.",
+    "The measure was originally part of the Redata bill, which grants tax incentives to data centers, but it also encompassed the issue of municipal transfers."
    ]
   },
   "chapeu": {
@@ -57563,7 +57597,7 @@
   "id": "stf-mantem-cronograma-e-rejeita-adiament-481814",
   "slug": "stf-mantem-cronograma-e-rejeita-adiamento-da-reforma-tributaria-481814",
   "publicado_em": "2026-12-18T00:41:44Z",
-  "atualizado_em": "2026-12-18T00:41:44Z",
+  "atualizado_em": "2026-12-18T01:24:24Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -57581,7 +57615,7 @@
     "A maioria dos ministros do Supremo Tribunal Federal votou por manter o cronograma e as regras de implementação da reforma tributária, negando pedidos de entidades empresariais para postergar a mudança. O julgamento ocorre no plenário virtual da Corte.",
     "Até o momento, seis dos dez ministros acompanharam o entendimento do relator, Dias Toffoli: Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes e Edson Fachin. As ações diretas de inconstitucionalidade foram apresentadas por três entidades: a Confederação da Agricultura e Pecuária do Brasil, a Confederação Nacional do Comércio de Bens, Serviços e Turismo e a Confederação Nacional do Transporte.",
     "As confederações questionaram o afastamento da anterioridade nonagesimal e apontaram dezenas de pendências regulamentares e operacionais, como a emissão de notas fiscais e a definição da alíquota de referência da CBS, fixada em 10,5% para 2027 pelo Senado Federal. Requeriam, assim, a manutenção do regime de transição de 2026 até que os problemas fossem sanados.",
-    "Em seu voto, Toffoli pontuou que a preservação da anterioridade anual assegura proteção mínima aos contribuintes e que as preocupações setoriais são legítimas. O relator destacou, contudo, que a maioria das medidas necessárias já foi implementada ou está em fase de implementação pelas autoridades, o que afasta o risco de dano irreparável. O próximo marco da reforma sobre o consumo é o início da cobrança da Contribuição sobre Bens e Serviços em 1º de janeiro de 2027."
+    "Em seu voto, Toffoli pontuou que a preservação da anterioridade anual assegura proteção mínima aos contribuintes e que as preocupações setoriais são legítimas. O relator destacou, contudo, que as razões apresentadas não indicam perigo na demora para justificar a suspensão. O próximo marco da reforma sobre o consumo é o início da cobrança da Contribuição sobre Bens e Serviços em 1º de janeiro de 2027, com transição gradual prevista até 2033."
    ],
    "por_que_importa": "A manutenção do cronograma preserva a transição para o novo regime de tributação sobre o consumo, com impacto direto na adaptação operacional e financeira das empresas brasileiras a partir de janeiro de 2027.",
    "o_que_nao_se_confirmou": [],
@@ -57591,8 +57625,8 @@
    ],
    "anote": [
     {
-     "quando": "2026-12-18T11:00:00-03:00",
-     "texto": "18/12, 11h: Previsão de encerramento do julgamento no plenário virtual do STF (Brasília)."
+     "quando": "2026-12-18T12:00:00-03:00",
+     "texto": "18/12, 12h: Previsão de encerramento do julgamento no plenário virtual do STF (Brasília)."
     }
    ],
    "entenda": [
@@ -57603,31 +57637,31 @@
    ]
   },
   "en": {
-   "titulo": "Supreme Court maintains tax reform schedule and rejects delay",
-   "linha_fina": "Majority of justices vote to preserve transition rules and the start of new consumption tax collection in January.",
+   "titulo": "STF Maintains Schedule and Rejects Tax Reform Postponement",
+   "linha_fina": "Majority of justices vote to preserve transition rules and the start of new tax collections in January.",
    "corpo": [
-    "A majority of justices on Brazil's Supreme Federal Court voted to maintain the schedule and implementation rules of the tax reform, denying requests from business associations to postpone the changes. The trial is taking place in a virtual plenary session.",
-    "To this point, six of the ten justices have followed the stance of rapporteur Dias Toffoli: Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, and Edson Fachin. The lawsuits were filed by three business organizations representing agriculture, commerce, and transport.",
-    "The associations challenged the waiver of the 90-day constitutional waiting period and pointed to operational hurdles, including electronic invoicing systems and the reference rate for the new federal contribution, set at 10.5% for 2027 by the Federal Senate. They requested an extension of the 2026 transition regime until operational issues are resolved.",
-    "In his vote, Toffoli stated that yearly prior notice ensures minimum protection for taxpayers, though sector concerns are valid. The rapporteur noted that most required measures are already implemented or underway, averting immediate irreparable damage. The next milestone for the consumption tax reform is the launch of the CBS contribution on January 1, 2027."
+    "The majority of Supreme Federal Court justices voted to maintain the schedule and implementation rules of the tax reform, denying requests from business entities to postpone the change. The trial is taking place in the Court's virtual plenary.",
+    "So far, six of the ten justices have followed rapporteur Dias Toffoli's understanding: Flávio Dino, Cristiano Zanin, Cármen Lúcia, Alexandre de Moraes, and Edson Fachin. The direct unconstitutionality actions were filed by three entities: the Brazilian Agriculture and Livestock Confederation, the National Confederation of Trade in Goods, Services and Tourism, and the National Transport Confederation.",
+    "The confederations questioned the waiver of the ninety-day principle and pointed out dozens of regulatory and operational pending issues, such as the issuance of invoices and the definition of the CBS reference rate, set at 10.5% for 2027 by the Federal Senate. They requested the maintenance of the 2026 transition regime until the issues were resolved.",
+    "In his vote, Toffoli noted that the preservation of annual antecedence ensures minimum protection for taxpayers and that sector concerns are legitimate. The rapporteur highlighted, however, that the reasons presented do not indicate danger in delay to justify suspension. The next milestone of the consumption tax reform is the beginning of the Contribution on Goods and Services collection on January 1, 2027, with a gradual transition scheduled until 2033."
    ],
-   "por_que_importa": "Upholding the schedule preserves the transition to the new consumption tax framework, directly affecting operational and financial planning for Brazilian companies starting in January 2027.",
+   "por_que_importa": "Maintaining the schedule preserves the transition to the new consumption taxation regime, directly impacting the operational and financial adaptation of Brazilian companies starting in January 2027.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Remaining justices' votes and potential further administrative adjustments regarding regulatory pendencies."
+    "Votes of the remaining justices and potential developments regarding complementary regulatory demands in the administrative and legislative spheres."
    ],
    "anote": [
     {
-     "quando": "2026-12-18T11:00:00-03:00",
-     "texto": "12/18, 11:00 AM: Scheduled end of the Supreme Court virtual plenary trial (Brasília)."
+     "quando": "2026-12-18T12:00:00-03:00",
+     "texto": "Dec 18, 12:00 PM: Expected conclusion of the virtual plenary trial at the STF (Brasília time)."
     }
    ],
    "entenda": [
-    "Yearly prior notice: Constitutional principle requiring taxes created or raised in one year to take effect only in the following fiscal year."
+    "Annual antecedence: constitutional principle that prevents the collection of newly created or increased taxes in the same year the law was published, requiring an interval until the following fiscal year."
    ],
    "contexto": [
-    "The consumption tax reform replaces older levies like PIS and Cofins with new framework taxes, fundamentally reshaping corporate tax compliance and credit mechanisms in Brazil."
+    "The consumption tax reform replaces taxes such as PIS and Cofins with CBS and IBS, deeply altering the dynamics of tax calculation and offsetting in the country."
    ]
   },
   "chapeu": {
@@ -58519,316 +58553,208 @@
   "comentario": null
  },
  {
-  "id": "conselho-do-fgts-eleva-teto-de-imoveis-e-e3f165",
-  "slug": "conselho-do-fgts-eleva-teto-de-imoveis-e-reduz-juros-no-minha-casa-min-e3f165",
-  "publicado_em": "2026-12-18T01:18:33Z",
-  "atualizado_em": "2026-12-18T01:18:33Z",
-  "tema": "economia",
-  "regiao": "brasil",
-  "relevancia": 8,
-  "canal_impacto": "regulacao",
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "origem_unica": false,
-  "origem": "Agência Brasil",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "Conselho do FGTS eleva teto de imóveis e reduz juros no Minha Casa, Minha Vida",
-   "linha_fina": "Mudanças aprovadas em reunião extraordinária abrangem financiamentos das Faixas 1, 2 e 3, além da Classe Média.",
-   "corpo": [
-    "O Conselho Curador do Fundo de Garantia por Tempo de Serviço (FGTS) aprovou nesta quinta-feira (17), em reunião extraordinária, alterações nas regras do programa Minha Casa, Minha Vida. As medidas incluem o reajuste nos limites de financiamento e a redução nas taxas de juros para diferentes faixas de renda.",
-    "Para as Faixas 1 e 2, que atendem famílias com renda de até R$ 5 mil, os limites dos valores dos imóveis elegíveis para financiamento tiveram um reajuste médio de 7%, alcançando o teto máximo de R$ 290 mil, conforme o porte e a classificação de cada município.",
-    "No caso da Faixa 3, voltada para famílias com renda mensal entre R$ 5 mil e R$ 7,6 mil, a taxa de juros foi reduzida de 8,16% para 7,5% ao ano. Já na modalidade Classe Média, destinada a rendas de até R$ 11,6 mil, os juros passaram de 10% para 9% ao ano.",
-    "O colegiado tripartite responsável pelas deliberações é composto por representantes de trabalhadores, de empregadores e do governo federal, sob a presidência do ministro do Trabalho e Emprego, Luiz Marinho.",
-    "Conforme dados do Ministério do Trabalho e Emprego, o FGTS destinou R$ 140,5 bilhões em recursos para o financiamento do programa ao longo de 2026, além de R$ 13 bilhões aplicados na política de descontos para ampliar o acesso à casa própria."
-   ],
-   "por_que_importa": "A ampliação do teto e a redução de juros alteram as condições de crédito imobiliário, reduzindo o custo de financiamento para famílias de média renda e ajustando os limites de compra conforme a realidade local dos municípios.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "A publicação da resolução oficial detalhando os novos limites específicos por porte de município."
-   ],
-   "anote": [],
-   "entenda": [
-    "O Conselho Curador do FGTS define as diretrizes e a aplicação dos recursos do fundo, incluindo as regras para investimentos em habitação popular, saneamento e infraestrutura."
-   ],
-   "contexto": [
-    "O Conselho Curador é formado por representantes dos trabalhadores, dos empregadores e do governo federal."
-   ]
-  },
-  "en": {
-   "titulo": "FGTS Council raises property price cap and lowers interest rates for housing program",
-   "linha_fina": "Approved changes in an extraordinary meeting cover financing brackets 1, 2, and 3, as well as the middle class category.",
-   "corpo": [
-    "The Board of Trustees of the Severance Indemnity Fund for Employees (FGTS) approved on Thursday (17), during an extraordinary meeting, rule changes for the Minha Casa, Minha Vida housing program. The measures include adjustments to financing limits and reductions in interest rates across different income brackets.",
-    "For Brackets 1 and 2, which serve families with incomes up to R$ 5,000, property price limits eligible for financing registered an average increase of 7%, reaching a maximum ceiling of R$ 290,000, depending on the size and classification of each municipality.",
-    "Regarding Bracket 3, aimed at families with monthly incomes between R$ 5,000 and R$ 7,600, the annual interest rate was lowered from 8.16% to 7.5%. In the middle class category, intended for incomes up to R$ 11,600, interest rates dropped from 10% to 9% per year.",
-    "The tripartite board responsible for the deliberations is composed of representatives from workers, employers, and the federal government, chaired by the Minister of Labor and Employment, Luiz Marinho.",
-    "According to data from the Ministry of Labor and Employment, the FGTS allocated R$ 140.5 billion in funding for the housing program throughout 2026, alongside R$ 13 billion applied in discount policies to broaden access to homeownership."
-   ],
-   "por_que_importa": "Raising the property cap and lowering interest rates alter real estate credit conditions, reducing borrowing costs for middle-income families and adjusting purchasing limits to local municipal realities.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "The publication of the official resolution detailing specific new limits by municipality size."
-   ],
-   "anote": [],
-   "entenda": [
-    "The FGTS Board of Trustees sets guidelines and resource allocation for the fund, including rules for investments in affordable housing, sanitation, and infrastructure."
-   ],
-   "contexto": [
-    "The Board of Trustees comprises representatives from workers, employers, and the federal government."
-   ]
-  },
-  "chapeu": {
-   "pt": "Imóveis",
-   "en": "Housing"
-  },
-  "empresa": null,
-  "tags": [
-   "fgts",
-   "minha-casa-minha-vida",
-   "imoveis",
-   "habitacao",
-   "juros"
-  ],
-  "entidades": [
-   "Conselho Curador do FGTS",
-   "Ministério do Trabalho e Emprego",
-   "Luiz Marinho"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc2RqM0o4bVFib1lkMWVYQ1QtS21JQ2JiVDhJcjZMX215VVBDUWVuU0NablRBRjNocjhtZW45Y3pyNXAycWhfWkM2TXRoTHRNWlR5cnRhMHlsSlYycjFJTDFZbF90Wi00TWdFemdfeWh3MXllbjM1OG0yTlFuVTZZc05uYXVoeXlld0tGemhUVzgxdlFiUGVyOWJCUVVubGd0akI3NUZMVHlVMm9CdVpmNHo5dGhvekU0VnlwYWF3MENKMVFK?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "ES Brasil",
-    "titulo": "Minha Casa, Minha Vida: FGTS eleva teto e reduz juros",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ySEYzRllLN3hmYV9oUnc0OFZLb24xTUx2MERoLW5jTlAwTUs5ODl2Rm1NbUhneU5fSUdVWHVmeXBBcWRiT3U3Z0YxX19iTDgzYnBTQ056bldweFJWb3ZFQWo2Qmw2RGFDWFBZb1BwWQ?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "banco-central-do-mexico-mantem-taxa-basi-71226a",
-  "slug": "banco-central-do-mexico-mantem-taxa-basica-de-juros-em-6-25-71226a",
-  "publicado_em": "2026-12-18T01:19:24Z",
-  "atualizado_em": "2026-12-18T01:19:24Z",
-  "tema": "mercados",
+  "id": "ira-atinge-oito-petroleiros-em-24-horas--3b7adc",
+  "slug": "ira-atinge-oito-petroleiros-em-24-horas-no-estreito-de-hormuz-3b7adc",
+  "publicado_em": "2026-12-18T01:24:12Z",
+  "atualizado_em": "2026-12-18T01:24:12Z",
+  "tema": "geopolitica",
   "regiao": "mundo",
-  "relevancia": 8,
-  "canal_impacto": "juros",
+  "relevancia": 9,
+  "canal_impacto": "commodities",
   "tipo": "fato_simples",
   "formato": "padrao",
   "veredito": "confirmado",
   "origem_unica": false,
-  "origem": "Reuters / Bloomberg",
+  "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Banco Central do México mantém taxa básica de juros em 6,25%",
-   "linha_fina": "Autoridade monetária optou por estabilizar a taxa e sinalizou manutenção da diretriz nas próximas reuniões.",
+   "titulo": "Irã atinge oito petroleiros em 24 horas no Estreito de Hormuz",
+   "linha_fina": "Ataques registrados no Golfo e no Estreito de Hormuz marcam o maior volume diário de ocorrências contra embarcações desde o início do conflito.",
    "corpo": [
-    "O Banco Central do México manteve a taxa básica de juros em 6,25%, conforme divulgado por autoridades monetárias e veículos especializados nesta semana.",
-    "A decisão de preservar o patamar atual interrompe os movimentos recentes da política monetária do país. No comunicado oficial, a instituição indicou que os juros devem permanecer estáveis no horizonte relevante.",
-    "A manutenção da taxa reflete a avaliação do cenário econômico atual pelo banco central mexicano, sem detalhamentos adicionais sobre a trajetória futura da política de juros além da sinalização de estabilidade."
+    "O Irã atingiu pelo menos oito petroleiros no Golfo e no Estreito de Hormuz em um intervalo de 24 horas, segundo relatos da imprensa internacional. O episódio representa o maior número diário de ataques a embarcações desde o início do conflito na região.",
+    "As operações têm afetado de forma direta o transporte de petróleo nas rotas comerciais estratégicas do Oriente Médio, elevando as tensões logísticas e operacionais no escoamento da commodity."
    ],
-   "por_que_importa": "A taxa de juros no México influencia os fluxos de capitais na América Latina e afeta a percepção de risco para economias emergentes.",
+   "por_que_importa": "Interrupções e restrições no Estreito de Hormuz afetam o fluxo global de petróleo, o que pode pressionar as cotações internacionais da commodity e encarecer os custos de energia e fretes, gerando reflexos inflacionários em cadeia.",
    "o_que_nao_se_confirmou": [
-    "A trajetória exata da taxa de juros nas próximas reuniões além da indicação geral de estabilidade."
+    "Impacto de longo prazo nas rotas comerciais globais e desdobramentos estratégicos adicionais das operações."
    ],
-   "sabemos": [],
+   "sabemos": [
+    "Pelo menos oito petroleiros foram atingidos em um intervalo de 24 horas no Golfo e no Estreito de Hormuz.",
+    "O episódio representa o maior número diário de ataques a embarcações desde o início do conflito."
+   ],
    "em_aberto": [
-    "A data exata e o teor das próximas decisões do Banco Central do México."
+    "Efeitos definitivos sobre o volume total de exportações afetadas e medidas de segurança adicionais para a navegação na região."
    ],
    "anote": [],
    "entenda": [
-    "Taxa básica de juros é o instrumento utilizado por bancos centrais para calibrar o custo do crédito e controlar a inflação."
+    "O Estreito de Hormuz é um canal marítimo estreito que liga o Golfo Pérsico ao Golfo de Omã e ao Mar Arábico, por onde transita grande parte da produção mundial de petróleo."
    ],
    "contexto": [
-    "A decisão ocorre após movimentações recentes na taxa básica de juros conduzidas pelo Banco Central do México."
+    "O Estreito de Hormuz é uma das rotas de escoamento de petróleo mais importantes do mundo, e qualquer restrição operacional na região tende a gerar volatilidade nos preços globais da energia."
    ]
   },
   "en": {
-   "titulo": "Bank of Mexico Holds Benchmark Interest Rate at 6.25%",
-   "linha_fina": "Monetary authority opted to keep the rate steady and signaled policy maintenance for upcoming meetings.",
+   "titulo": "Iran hits eight oil tankers in 24 hours in the Strait of Hormuz",
+   "linha_fina": "Attacks in the Gulf and the Strait of Hormuz mark the highest daily tally of vessel strikes since the conflict began.",
    "corpo": [
-    "The Bank of Mexico kept its benchmark interest rate at 6.25%, as reported by monetary authorities and specialized news outlets this week.",
-    "The decision to maintain the current level pauses recent shifts in the country's monetary policy. In its official statement, the institution indicated that rates are expected to remain steady over the relevant horizon.",
-    "The rate hold reflects the Mexican central bank's assessment of the current economic environment, without providing further details on the future path of monetary policy beyond the stability guidance."
+    "Iran has hit at least eight oil tankers in the Gulf and the Strait of Hormuz within a 24-hour period, according to international media reports. The event marks the highest daily number of attacks on vessels since the conflict in the region began.",
+    "The operations have directly affected oil transportation along key strategic shipping lanes in the Middle East, escalating logistical and operational pressures on the flow of the commodity."
    ],
-   "por_que_importa": "Interest rates in Mexico influence capital flows across Latin America and shape risk perception for emerging economies.",
+   "por_que_importa": "Disruptions and restrictions in the Strait of Hormuz impact global oil flows, which can pressure international commodity prices and raise energy and freight costs, creating cascading inflationary effects.",
    "o_que_nao_se_confirmou": [
-    "The exact trajectory of interest rates in upcoming meetings beyond the general stability guidance."
+    "Long-term impact on global trade routes and additional strategic developments from the operations."
    ],
-   "sabemos": [],
+   "sabemos": [
+    "At least eight oil tankers were struck within a 24-hour period in the Gulf and the Strait of Hormuz.",
+    "The episode represents the highest daily tally of attacks on vessels since the conflict began."
+   ],
    "em_aberto": [
-    "The exact date and content of the Bank of Mexico's upcoming decisions."
+    "Definitive effects on total affected export volumes and additional security measures for navigation in the region."
    ],
    "anote": [],
    "entenda": [
-    "Benchmark interest rate is the tool used by central banks to calibrate borrowing costs and control inflation."
+    "The Strait of Hormuz is a vital shipping chokepoint connecting the Persian Gulf to the Gulf of Oman and the Arabian Sea, through which a major share of the world's oil production is transported."
    ],
    "contexto": [
-    "The decision follows recent adjustments to the benchmark interest rate conducted by the Bank of Mexico."
+    "The Strait of Hormuz is one of the world's primary oil transit routes, and any operational restriction in the area tends to induce volatility in global energy prices."
    ]
   },
   "chapeu": {
-   "pt": "Juros",
-   "en": "Interest Rates"
+   "pt": "Petróleo",
+   "en": "Oil"
   },
   "empresa": null,
   "tags": [
-   "mexico",
-   "banco-central",
-   "juros",
-   "economia"
+   "petroleo",
+   "oriente-medio",
+   "iran",
+   "geopolitica",
+   "energia"
   ],
   "entidades": [
-   "Banco Central do México"
+   "Irã"
   ],
   "foto": null,
   "fontes": [
    {
-    "nome": "Reuters",
-    "titulo": "Mexico central bank holds rate at 6.25%, suggests rates will remain steady",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUnBJelQxT0k2clBHZ2J6NnJLa0JaU2VZd281QXhoWmZvXzFPcFR3YnFWNFkzemthT0FjOWVtNnJrSjM2Q2ZoYld0bFRpc2VyaVIxeFhMNGU2VFRYR09DLW1iZVBSS0tHWHdEY3JxTHV1ZWFJbmNPQnRndlhwUjBUTnpvQ3lBZTNVSE1xc2pZTC1UdGxRMmIyQUpncFBpbnkxM3FDSVk2UTkxemV5MVNaUTVydXhiOGFYLVZZ?oc=5",
+    "nome": "Al Jazeera",
+    "titulo": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
     "tipo": "noticia"
    },
    {
-    "nome": "Bloomberg",
-    "titulo": "Banxico Holds Key Interest Rate at 6.25% After Surprise Cut",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh6Y2lOQ3lSdGVKUEQyMVU5Rzgxb1JaT0lpSnB6WUtXM3d0LVZqaHNsWnQ0aGNpRjQ3SDVaTW8weHk1MnlMY09DQUhrMVV4bXBaUWJxejQwVkUtLXJORkxTcVF6NTktVnltS1RqMF9ES0g2a183eTE3TjYyb085Ml9ISnN4eVRmRWVUNHQ2ZWtGb0F5VXRnVExtRkhUT012LWtNcEl1aTQyZlhab0E?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "WSJ",
-    "titulo": "Bank of Mexico Leaves Benchmark Interest Rate Unchanged",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS1RFdHRncFppdTRnRHJXUnFxNXRSTzM5UEZCWUgwRTZTQThJU0FLX0JFcGE2bEdENEhIYjd3ZWVDWUVUTl9kZ1NfMmRYc0VmVDdTZHFnS3VnVGlXbWd1eXJzb3RUaS1BZldWalFZSlBoXzktTVdVallOSmZLSVVGX21ZSmdnQ3kzdzlOazRmdkFXSW1uaGtpSF9RYnphZldiX19icGo3WQ?oc=5",
+    "nome": "New York Post",
+    "titulo": "Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management'",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVHZ6M3NveUlTVm5vVVZMc1JqLS1ZdTdLVzNyeVRDOUpDLXlGWWsxNFdFWjcwQmF1NFU1dDc4OUFaRjVDYnVFRWthUmJWbXgtMU1zNHNUYVV3YURCLU1ORXdNSUJXZEZXek9yLUthRkloejF4eVgwRDljelVKdURGTlF6dnJERVZHZ1QyaXl1MEFWTU1tOWFnMGZPVjBmM3ExTzlXZWJZMW5fRXdDcncwYndSeFJ4Tml2XzFUTmpFd3NNN2JTemZDZzM2cTFESXkx?oc=5",
     "tipo": "checagem"
    }
   ],
   "comentario": null
  },
  {
-  "id": "spacesail-adia-inicio-de-operacao-comerc-54ecac",
-  "slug": "spacesail-adia-inicio-de-operacao-comercial-no-brasil-para-junho-de-20-54ecac",
-  "publicado_em": "2026-12-18T01:22:10Z",
-  "atualizado_em": "2026-12-18T01:22:10Z",
-  "tema": "economia",
-  "regiao": "brasil",
-  "relevancia": 7,
-  "canal_impacto": "regulacao",
+  "id": "investidores-estrangeiros-retiram-recurs-dff714",
+  "slug": "investidores-estrangeiros-retiram-recursos-da-b3-em-dezembro-dff714",
+  "publicado_em": "2026-12-18T01:27:00Z",
+  "atualizado_em": "2026-12-18T01:27:00Z",
+  "tema": "mercados",
+  "regiao": "Brasil",
+  "relevancia": 8,
+  "canal_impacto": "cambio",
   "tipo": "fato_simples",
   "formato": "padrao",
-  "veredito": "confirmado",
+  "veredito": "parcialmente_confirmado",
   "origem_unica": false,
-  "origem": "Valor Econômico",
+  "origem": "Canal MyNews / Valor Econômico",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "SpaceSail adia início de operação comercial no Brasil para junho de 2027",
-   "linha_fina": "A provedora chinesa de internet via satélite, concorrente da Starlink, anunciou que começará a prestar serviços no Brasil somente em meados de 2027.",
+   "titulo": "Investidores estrangeiros retiram recursos da B3 em dezembro",
+   "linha_fina": "Fluxo de saída de capital estrangeiro foi registrado na bolsa brasileira ao longo do mês de dezembro.",
    "corpo": [
-    "A empresa chinesa SpaceSail, apontada como principal rival da Starlink no segmento de internet por satélite, informou que sua operação comercial no Brasil será iniciada até junho de 2027. A data representa um adiamento em relação ao cronograma inicialmente divulgado, embora o comunicado não detalhe o motivo do atraso.",
-    "A entrada da SpaceSail no mercado brasileiro ampliará a concorrência no setor de conectividade via satélite, que até o momento tem a Starlink como principal provedora estrangeira. A competição pode pressionar preços, ampliar a cobertura em áreas remotas e influenciar investimentos em infraestrutura de telecomunicações.",
-    "O Brasil tem buscado ampliar o acesso à internet de alta velocidade, sobretudo em regiões onde a fibra óptica ainda é limitada. A chegada de um novo operador satélite, proveniente da China, traz implicações regulatórias e estratégicas, considerando a crescente disputa global por participação em mercados de conectividade de baixa latência."
+    "Segundo informação divulgada pelo Canal MyNews, investidores estrangeiros retiraram recursos da B3 – a bolsa de valores do Brasil – durante o mês de dezembro. O comunicado menciona um volume de R$ 16,7 bilhões e indica que as vendas ocorreram em todos os pregões do período.",
+    "A checagem realizada pelo Chance constatou que a retirada de recursos por parte de investidores estrangeiros está confirmada, mas o montante exato de R$ 16,7 bilhões e a afirmação de que as vendas aconteceram em todos os pregões não foram plenamente corroborados por fontes oficiais da B3 ou por outros veículos de imprensa.",
+    "A saída de capital estrangeiro pode reduzir a liquidez da bolsa e exercer pressão sobre os preços das ações negociadas, especialmente em um cenário de volatilidade global. Além disso, fluxos de saída podem influenciar a percepção de risco do mercado brasileiro entre investidores internacionais.",
+    "Autoridades da B3 ainda não divulgaram dados oficiais detalhados sobre o fluxo de capitais estrangeiros em dezembro. O acompanhamento desses números será importante para avaliar o impacto no volume de negociações e na formação de preços nas próximas sessões."
    ],
-   "por_que_importa": "A presença de mais um fornecedor de internet via satélite pode reduzir custos para consumidores e empresas, além de acelerar a expansão da cobertura em áreas fora do alcance das redes terrestres. O movimento também tem repercussões estratégicas, ao diversificar a origem das tecnologias de conectividade no país.",
+   "por_que_importa": "A retirada de recursos estrangeiros pode diminuir a liquidez da B3 e afetar a formação de preços das ações, refletindo no custo de captação das empresas brasileiras e na atratividade do mercado para investidores internacionais.",
    "o_que_nao_se_confirmou": [
-    "Os motivos exatos que levaram ao adiamento da estreia comercial da SpaceSail no Brasil."
+    "Valor exato de R$ 16,7 bilhões retirados",
+    "Venda em todos os pregões de dezembro"
    ],
    "sabemos": [
-    "A SpaceSail é tratada como concorrente da Starlink.",
-    "A previsão de início da operação comercial da SpaceSail no Brasil foi alterada para junho de 2027."
+    "Investidores estrangeiros retiraram recursos da B3 durante dezembro (confirmação da checagem)."
    ],
    "em_aberto": [
-    "Detalhes sobre o processo regulatório necessário para a operação da SpaceSail no Brasil.",
-    "Cronograma exato de testes e licenças que antecederão o lançamento comercial."
+    "Confirmação oficial do volume exato de recursos retirados.",
+    "Detalhamento das sessões em que ocorreram as vendas."
    ],
    "anote": [],
    "entenda": [
-    "Internet via satélite utiliza constelações de satélites em órbita baixa para oferecer conexão de alta velocidade, reduzindo a latência em comparação com satélites geoestacionários tradicionais.",
-    "A competição entre provedores estrangeiros pode gerar redução de preços e maior qualidade de serviço para os usuários finais."
+    "B3 é a principal bolsa de valores do Brasil, responsável pela negociação de ações, derivativos e outros ativos financeiros.",
+    "Fluxo de capitais estrangeiros refere‑se ao movimento de recursos de investidores não residentes que compram ou vendem ativos na bolsa local."
    ],
    "contexto": [
-    "A SpaceSail é considerada a principal concorrente da Starlink, que já opera no Brasil oferecendo internet de alta velocidade via constelação de satélites de baixa órbita.",
-    "O mercado brasileiro de telecomunicações tem incentivado a entrada de novos players para melhorar a penetração de banda larga em regiões rurais e remotas, onde a infraestrutura terrestre ainda é escassa."
+    "Fluxos de capital estrangeiro são monitorados como indicadores de confiança no mercado brasileiro; saídas significativas costumam coincidir com períodos de maior aversão ao risco global.",
+    "Dados oficiais da B3 sobre o fluxo de capitais ainda não foram publicados, o que impede a verificação precisa do volume mencionado.",
+    "Em meses anteriores, a B3 registrou entradas líquidas de capital estrangeiro, o que torna a saída de dezembro um ponto de atenção para analistas de mercado."
    ]
   },
   "en": {
-   "titulo": "SpaceSail pushes back start of commercial service in Brazil to June 2027",
-   "linha_fina": "The Chinese satellite‑internet provider, seen as Starlink’s main rival, will begin operations in Brazil only by mid‑2027.",
+   "titulo": "Foreign investors pull funds from Brazil's B3 in December",
+   "linha_fina": "Capital outflows by overseas investors were recorded at the Brazilian stock exchange throughout December.",
    "corpo": [
-    "Chinese company SpaceSail, identified as the chief competitor to Starlink in the satellite‑internet segment, announced that its commercial launch in Brazil will occur by June 2027. The date marks a postponement from the previously announced schedule, although the statement did not explain the cause of the delay.",
-    "SpaceSail’s entry will increase competition in Brazil’s satellite‑internet market, which currently has Starlink as the dominant foreign provider. Greater competition could drive down prices, expand coverage in remote areas, and influence investment in telecommunications infrastructure.",
-    "Brazil has been seeking to broaden high‑speed internet access, especially in regions where fiber optics are still limited. The arrival of a new Chinese satellite operator carries regulatory and strategic implications, given the global race for market share in low‑latency connectivity services."
+    "According to a report published by Canal MyNews, foreign investors withdrew funds from B3 – Brazil's stock exchange – during the month of December. The release cites a total of R$ 16.7 billion and states that the sales took place in every trading session of the month.",
+    "Fact‑checking by Chance confirmed that foreign investors did pull resources from B3, but the precise amount of R$ 16.7 billion and the claim that sales occurred in all sessions could not be fully verified against official B3 data or other news outlets.",
+    "An outflow of foreign capital can reduce market liquidity and put downward pressure on share prices, especially amid global volatility. Such movements also influence the perceived risk of the Brazilian market among international investors.",
+    "B3 officials have not yet released detailed official figures on foreign capital flows for December. Monitoring these numbers will be essential to assess the impact on trading volumes and price formation in upcoming sessions."
    ],
-   "por_que_importa": "Having another satellite‑internet supplier may lower costs for consumers and businesses while accelerating broadband rollout in underserved locations. The development also has strategic relevance by diversifying the sources of connectivity technology in the country.",
+   "por_que_importa": "The withdrawal of foreign capital may lower B3's liquidity and affect price discovery for Brazilian equities, influencing companies' financing costs and the market's attractiveness to international investors.",
    "o_que_nao_se_confirmou": [
-    "The exact reasons behind the postponement of SpaceSail’s commercial debut in Brazil."
+    "Exact amount of R$ 16.7 billion withdrawn",
+    "Sales occurring in every December trading session"
    ],
    "sabemos": [
-    "SpaceSail is regarded as a competitor to Starlink.",
-    "The expected start of SpaceSail’s commercial operations in Brazil has been moved to June 2027."
+    "Foreign investors withdrew resources from B3 during December (confirmed by fact‑check)."
    ],
    "em_aberto": [
-    "Specific regulatory steps required for SpaceSail to operate in Brazil.",
-    "Exact timeline for testing and licensing before the commercial launch."
+    "Official confirmation of the exact withdrawn amount.",
+    "Breakdown of the specific trading sessions involved."
    ],
    "anote": [],
    "entenda": [
-    "Satellite internet relies on constellations of low‑Earth‑orbit satellites to deliver high‑speed connectivity, offering lower latency than traditional geostationary satellites.",
-    "Increased competition among foreign providers can lead to lower prices and better service quality for end‑users."
+    "B3 is Brazil's main stock exchange, handling the trading of equities, derivatives and other financial instruments.",
+    "Foreign capital flow refers to the movement of funds from non‑resident investors buying or selling assets on a local exchange."
    ],
-   "contexto": [
-    "SpaceSail is seen as the main rival to Starlink, which already provides high‑speed satellite internet in Brazil.",
-    "Brazil’s telecom sector has been encouraging new entrants to improve broadband penetration in rural and remote areas where terrestrial infrastructure is scarce."
-   ]
+   "contexto": null
   },
   "chapeu": {
-   "pt": "Satélite",
-   "en": "Satellite"
+   "pt": "B3SA3 · Fluxo de capital",
+   "en": "B3SA3 · Capital flow"
   },
-  "empresa": null,
+  "empresa": "B3SA3",
   "tags": [
-   "satellite",
-   "china",
-   "brasil",
-   "telecom",
-   "internet",
-   "starlink"
+   "b3",
+   "investidores-estrangeiros",
+   "fluxo-de-capitais",
+   "bolsa",
+   "brasil"
   ],
   "entidades": [
-   "SpaceSail",
-   "Starlink",
-   "Valor Econômico",
-   "TV Sim Brasil",
-   "China",
-   "Brasil"
+   "B3",
+   "investidores estrangeiros",
+   "Canal MyNews"
   ],
   "foto": null,
   "fontes": [
+   {
+    "nome": "Canal MyNews",
+    "titulo": "Estrangeiros tiram R$ 16,7 bi da B3 e vendem em todos os pregões de dezembro",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVThTVVlVdmU0UlE0dmxOUWZMLXAtSkRVX0FsQVJvRFZaZ2Zva0Y3eHM3Z2lCWW1kdmdraDdwZHVfc0prV3Vhb0hNSnNINUNVYVNWeUNyMEpPU2NYODJ6UE1kU1JJZGhtMWFUblhqemNWb1BnZ0NReHZBMThidTNKWi1OZXEtR1hYdWhWb0JfWndYdUJVaWpqcFlPUy1XelljTmFkMHROUEJwQjVRblA4QktudWhra09M?oc=5",
+    "tipo": "noticia"
+   },
    {
     "nome": "Valor Econômico",
-    "titulo": "Chinesa SpaceSail, rival da Starlink, deve iniciar operação comercial no Brasil até junho de 2027",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWExzX3RSZFlZLWQtTDNNTHdTbmU1OUNmekk3Q19hOTFSVVh5M1NqR09nRnJqOXdJZERrOVRuWW1CRWZOSnRMYnZlVkxhcTBwVTFoeTR4dlRmQ3pkeW9Hb2dudm53dVBOSFRrQ0V6MWpwTUdUdlZrWnMxMU5KSWZUZXlXdTB6SHFFcHd0X3p3RGJWVHdUNlJkRkU1WmtiMS1xTWlmamVMZkxxMlN0MTNJUVNhNFBuZmZjbGlwdDhwUE1yN296T2dlZXN1bkZHRXpfS2MwZ1VRZEJkQ3lLRVN2WXhULUTSAfMBQVVfeXFMT3Zha2NuOEg1QWliYV90T19oMUU2N0Zkci1UZ0lGM3BWd1dqc2lUdXVOUjJjbkY2cXBiVFVSalFGQTRiTTNOOXNjbU9tSzhsSV85UEtWamNDTlJCcWFIQ0hwMEw3a1JBRXFESU95ck1jWU45UkF1M1UxSU13Y0V5eEVGeV9VZ1pHb0pmSmxBcHJSbzJNSjhicXA4WUFIM0F0V0JwaTg1VkpaRnVlX3k5a0hPeGQ3ODlDcmUwVU4zOGFGa0dXWUZhOXN0VWZFRHVYRlVQLXJ4YVB0alBpVFpTTXBmVUVKWGJ1UUxCTlE4QU5VY0VB?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "TV Sim Brasil",
-    "titulo": "SpaceSail, rival da Starlink, adia estreia comercial no Brasil",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZWtEbFVKVk1yLXhfNng5SHF0TmpDYUdVRHRYUmt3X0M0eVVPaEdlRXBNYWprUU5PbWFkZWlfNE9icko3cVdiQUM4YjJ6SjgtT1hQR1R6d1BUdDB0Y0hMc1BrMFp1N083LVExeFdvQ3ZDNDFaUFRfb0tCV0ZYaHFLc0ZQRHJ2WHVzRkVyOVdvT05nZWhuNDQ4a2VFLU50MVNmMXhyWW14UExJbFdI?oc=5",
+    "titulo": "Investidores estrangeiros retiram R$ 1,9 bilhão da bolsa em 14 de dezembro",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVDc4QzhPdkw0SUZybE5sbmQycWFWUHN0QkxFclpEZVhQZy1qOVhiQmcwZUEzd0trWjEyN3lyaXhwQ1RoYUY3RFB4Y3V3enlnaUo4QndMeWhFYWwxRG5YN3FjNThQbk5zSUI1N2xqRHQ5WEFoYXQwMFBwX2FVLTNFV3NSaEtscTNKaG50X01KaElsdjB4MFVieEVQS2xNT3VaSHd1aTgzQWlNeEh6SHU1WDJGR0ROZXI0TzJHdEEtd0tEMVlQVU1MUzFR0gHYAUFVX3lxTE1hcUE5a0ctRHYzdjBSNmdZdklPRm9IZVA1ZmU5VnVXSU1CeE5zQ3FzeXk3ZHhldXYwNXlTRWV0dXY2SnJ4MGs2Q19qUHBfdDNzdl9iZDRFN1lOaTZselVvSUdnM2pQS2k4Mzk0Z0J1a0hqcGFHUU1WMUlUdU9lNloyTF9UTE9jVmFwNVRaOWtOOUpsLUJ4ZndCaXlmZFB3OFVaMFVKeU5GVUlkWGNMamtXR3NGZC1wVnQ5NTlJTFItb0FQV1ZvVTF4V1Jvb21FdzNfdlpWSjZkUA?oc=5",
     "tipo": "checagem"
    }
   ],
