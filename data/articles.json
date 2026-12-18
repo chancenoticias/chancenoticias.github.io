@@ -51016,6 +51016,12 @@
     "titulo": "Physical Intelligence raises $1.5B at $20.6B to build robot brains",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGFWdGJHOFA0eGtSY0k2cFRpcVlxNWU0SF9LaXEzV196S1pyMW9JUGo0UDFseWczSmZod3B5MTBEM3NNRmY5MExYcWliWUIzZDFOa3hjUFAzajA4YXJBTkZCNzRubWI5bzVmMXlIRE5VMHlxaXU0bk9LT2p5bUV1d1duSDhnbFJxZ2pEekhPTW9XYVVXZXY0ekhWYldYUHc?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "IA vira ferramenta para treinar robôs inteligentes em meio à corrida dos braços robóticos",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-vira-ferramenta-para-treinar-robos-inteligentes-em-meio-a-corrida-dos-bracos-roboticos.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -51380,6 +51386,12 @@
     "nome": "Al Jazeera",
     "titulo": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Mesmo em queda nesta sexta, petróleo caminha para alta semanal de 5%",
+    "url": "https://www.moneytimes.com.br/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5-fets/",
     "tipo": "noticia"
    }
   ],
@@ -59461,6 +59473,107 @@
     "titulo": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXRaX1FyaXNpSWdmZ3BPNWJIZUcySU0wdEhXWXVwZWhUMk05N2Z6QkxxUUdxTTVCSkpiLUk1cVVaQjIyT05zak5yZ1V5aDloY2ZQeFYwd1ppNWZGeFE3cVcyaEJNdmp3YmNBMWI0bWRoQW9LRFpjcV9sOGNGdEdfVGtSWS1SM1FuVm14bk1NOWthdXdGODJYZG52Y24zbnNPSVZoLWEzNXlxRTVCTVFOZ3lFNDF5NkRXNGFtMXRDdWdBUzdt?oc=5",
     "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "cvm-acusa-ambipar-e-diretor-por-embaraco-c52197",
+  "slug": "cvm-acusa-ambipar-e-diretor-por-embaraco-a-fiscalizacao-c52197",
+  "publicado_em": "2026-12-18T09:04:05Z",
+  "atualizado_em": "2026-12-18T09:04:05Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Folha Mercado e Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "CVM acusa Ambipar e diretor por embaraço a fiscalização",
+   "linha_fina": "Autarquia aponta que companhia e gestor impediram entrada de investigadores na sede em São Paulo.",
+   "corpo": [
+    "A CVM (Comissão de Valores Mobiliários) formulou acusações contra a Ambipar e o diretor de relações com investidores da companhia, Renato Ferreira dos Santos. A autarquia aponta suspeita de embaraço à fiscalização.",
+    "Segundo o órgão regulador, a empresa teria impedido que uma equipe de investigadores entrasse na sua sede, localizada em São Paulo, durante uma tentativa de inspeção realizada em 19 de agosto."
+   ],
+   "por_que_importa": "A atuação da CVM na fiscalização de companhias abertas busca assegurar a transparência e o cumprimento das normas do mercado de capitais, sendo essencial para a governança corporativa e a proteção dos investidores.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos do andamento do processo administrativo na CVM e eventuais defesas apresentadas pelos acusados."
+   ],
+   "sabemos": [
+    "A CVM (Comissão de Valores Mobiliários) acusa a Ambipar e diretor de relações com investidores.",
+    "A acusação envolve suspeita de impedir fiscalização ou inspeção na sede da companhia."
+   ],
+   "em_aberto": [
+    "Defesa formal da empresa e do diretor perante o colegiado da CVM."
+   ],
+   "anote": [],
+   "entenda": [
+    "O embaraço à fiscalização ocorre quando investigados ou entidades reguladas dificultam, atrasam ou impedem o trabalho de apuração dos órgãos competentes."
+   ],
+   "contexto": [
+    "A Comissão de Valores Mobiliários é o órgão federal responsável por disciplinar, normatizar e fiscalizar o mercado de valores mobiliários no Brasil."
+   ]
+  },
+  "en": {
+   "titulo": "CVM accuses Ambipar and director of obstructing inspection",
+   "linha_fina": "Regulator states that company and executive prevented investigators from entering its headquarters in São Paulo.",
+   "corpo": [
+    "Brazil's securities regulator, CVM, has filed accusations against Ambipar and the company's investor relations director, Renato Ferreira dos Santos, over suspected obstruction of regulatory oversight.",
+    "According to the agency, the company allegedly prevented a team of investigators from entering its headquarters in São Paulo during an attempted inspection on August 19."
+   ],
+   "por_que_importa": "Regulatory enforcement by the CVM is vital for maintaining market integrity, corporate governance, and investor protection in Brazil's capital markets.",
+   "o_que_nao_se_confirmou": [
+    "Specific details of the administrative proceedings within the CVM and potential defenses presented by the accused parties."
+   ],
+   "sabemos": [
+    "The CVM accuses Ambipar and its investor relations director.",
+    "The accusation involves the suspected prevention of an inspection at the company's headquarters."
+   ],
+   "em_aberto": [
+    "Formal defense arguments from the company and the director before the CVM board."
+   ],
+   "anote": [],
+   "entenda": [
+    "Obstruction of inspection occurs when regulated entities or individuals hinder or block regulatory authorities from conducting investigations."
+   ],
+   "contexto": [
+    "The CVM is the federal agency responsible for regulating and supervising securities markets in Brazil."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercado",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "cvm",
+   "ambipar",
+   "regulacao",
+   "mercado"
+  ],
+  "entidades": [
+   "CVM",
+   "Ambipar",
+   "Renato Ferreira dos Santos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "CVM acusa Ambipar e diretor de barrar inspeção na sede da empresa, em SP",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cvm-acusa-ambipar-e-diretor-de-barrar-inspecao-na-sede-da-empresa-em-sp.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "CVM acusa Ambipar e ex-diretor de impedir fiscalização na sede da companhia",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOVlsa1IzeTA3dU1mTlQ4Vk03UVQydC1NSlhyNkhNaGVkOFJmd0Qta2NVVGZ0RHFCcHZtN2lDazZZMGFSd3BTc1NtWHllY1JVeDlzUFZ6RUZzbS1iNDJoMkV3cEUzT3BRS0c1aUxMdkVrQ3Qzd0ZHLU5KNEZBTDFJblJmRVNiVElhdXktdmtrSU9ONVpDaGZHa0tFTFEyc1V1MHpXbnpOU3FMUzdSLVRHa0ZBT00tYnVjVWJzTjEzaFRpMjNSMkZmbENMRdIB2gFBVV95cUxOT2I4YU82QWZ0NFk2bE53QkFIR0xwbDVxVEkwVkVkOTAyY29Wd0hMY1B2RXVVWi1hU3J2UGJtdU1tbGZfUWxrWl9GQllyRWlJRmJ5NUpTY3UzYlNqaTM5ZjZkUWl1OEJnaTBGMmNBV0huR2NQSzhteE8tWWxzdzZMRWtoNWtjb0IxNmdtYXpxaEFfZVNEU2lhTDNaUXBWR2dvT29BN0NFN1B1MzdyOGo5NG5XTmVtU3VzWGozQkphN1dxdG1nNnZZZ2xEeGRYYzMzMm5nNFA1UlNEZw?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
