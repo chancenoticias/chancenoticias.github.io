@@ -10,9 +10,20 @@ H = {"User-Agent": "ChanceNoticias/1.0 (https://chancenoticias.com.br; contato v
 OK = re.compile(r"^(CC0|Public domain|PD|CC BY(-SA)? [0-9.]+)", re.I)
 BUSCAS = json.loads(Path("tools/fotos_buscas.json").read_text())
 out = Path("fotos_candidatas"); out.mkdir(exist_ok=True)
-meta = {}
+mp = out / "candidatas.json"
+meta = json.loads(mp.read_text()) if mp.exists() else {}
+feitas = {k.rsplit("-", 1)[0] for k in meta}
+def get(url, **kw):
+    for t in range(4):
+        r = requests.get(url, headers=H, timeout=60, **kw)
+        if r.status_code != 429:
+            return r
+        time.sleep(10 * (t + 1))
+    return r
 for chave, termo in BUSCAS.items():
-    r = requests.get(API, headers=H, params={"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
+    if chave in feitas:
+        continue
+    r = get(API, params={"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1200}, timeout=60).json()
     pags = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     n = 0
@@ -23,7 +34,7 @@ for chave, termo in BUSCAS.items():
         if not OK.match(lic) or ii.get("width", 0) < 1000 or ii.get("width", 0) < ii.get("height", 1) * 1.2:
             continue
         try:
-            img = Image.open(BytesIO(requests.get(ii["thumburl"], headers=H, timeout=60).content)).convert("RGB")
+            img = Image.open(BytesIO(get(ii["thumburl"]).content)).convert("RGB")
         except Exception:
             continue
         img.thumbnail((1200, 800))
@@ -34,6 +45,6 @@ for chave, termo in BUSCAS.items():
         n += 1
         if n >= 3:
             break
-        time.sleep(0.5)
+        time.sleep(2)
     print(chave, n)
 (out / "candidatas.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))

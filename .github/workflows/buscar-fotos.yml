@@ -8,6 +8,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q requests pillow
+      - run: |
+          git fetch -q origin fotos-candidatas && git checkout -q origin/fotos-candidatas -- fotos_candidatas || true
       - run: python tools/buscar_fotos.py
       - run: |
           git config user.name "chance-bot"; git config user.email "bot@chancenoticias.com.br"
