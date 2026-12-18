@@ -239,6 +239,11 @@ NOMES EM PORTUGUÊS (no texto em português): use a grafia consagrada em portugu
 Estreito de Ormuz (não Hormuz), Pequim (não Beijing), Kiev, Taiwan, Coreia do Sul, Arábia Saudita, Emirados Árabes
 Unidos, Mar Vermelho, Faixa de Gaza, Cisjordânia, Iêmen, Catar, Tóquio, Nova Délhi, Moscou, Bruxelas, Genebra, Haia.
 
+SEU BOLSO: marque "seu_bolso": true só quando o fato mexe DIRETAMENTE com o dinheiro do cidadão comum no Brasil
+(aposentadoria e INSS, salário mínimo, Imposto de Renda de pessoa física, FGTS, programas sociais e de renegociação de
+dívidas, juros do crédito ao consumidor, cartão e Pix, preços de combustível, energia, alimentos e aluguel). Decisões de
+mercado, empresas, juros básicos e geopolítica ficam false, mesmo que afetem a economia de forma indireta.
+
 RESUMO COMPLETO, NÃO RESUMO RASO: corte só o que é irrelevante, mas entregue TODO o contexto necessário para entender o
 fato. Teste obrigatório: quem ler depois as matérias originais deve encontrar apenas detalhes a mais — NUNCA uma
 informação que mude ou melhore o entendimento. Inclua, quando o material trouxer: números e variações; a causa;
@@ -301,7 +306,7 @@ Fotos ilustrativas genéricas disponíveis (escolha uma SOMENTE se combinar clar
 {json.dumps(fotos_ok, ensure_ascii=False)}
 
 Devolva JSON:
-{{"completo": true, "falta": "",
+{{"completo": true, "falta": "", "seu_bolso": false,
 "titulo_pt": "até 90 caracteres, informativo, sem sensacionalismo; frase gramatical com sujeito claro — se começar por um rótulo (ex.: Petróleo russo), separe com dois-pontos: 'Petróleo russo: Vostok Oil muda rota...'; nunca empilhe substantivos",
   "linha_fina_pt": "1 frase",
   "corpo_pt": ["parágrafos curtos (até ~70 palavras cada), palavras próprias, na extensão pedida acima"],
@@ -366,6 +371,7 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "regiao": decisao.get("regiao", "mundo"),
         "relevancia": decisao.get("relevancia", 6),
         "canal_impacto": decisao.get("canal_impacto"),
+        "seu_bolso": bool(texto.get("seu_bolso")) and decisao.get("regiao", "mundo") == "brasil",
         "tipo": decisao.get("tipo", "fato_simples"),
         "formato": texto.get("formato", "padrao"),
         "veredito": checagem.get("veredito"),

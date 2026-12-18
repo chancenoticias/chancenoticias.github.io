@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ t.bolso }} — {{ t.site }}{% endblock %}
+{% block desc %}{{ t.bolso_about }}{% endblock %}
+{% block main %}
+<article class="story">
+  <h1>💰 {{ t.bolso }}</h1>
+  <p class="dek">{{ t.bolso_about }}</p>
+  <ul class="latest-list">{% for a in lista %}<li><time class="hm" data-abs="{{ a.publicado_em }}">{{ a.publicado_em[8:10] }}/{{ a.publicado_em[5:7] }}</time><div><a href="{{ root }}{{ a.url.pt }}">{{ a.pt.titulo }}</a><p class="small">{{ a.pt.linha_fina }}</p></div></li>{% endfor %}</ul>
+</article>
+{% endblock %}

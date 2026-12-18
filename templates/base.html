@@ -66,6 +66,7 @@ if(n)return;var s=document.createElement("script");s.defer=true;s.src="https://s
     </span>
     <a href="{{ home }}#" data-sec="">{{ t.home }}</a>
     {% for k, nomes in temas.items() %}<a href="{{ home }}#tema={{ k }}" data-sec="{{ k }}">{{ nomes[0] if lang == 'pt' else nomes[1] }}</a>{% endfor %}
+    {% if lang == 'pt' %}<a href="{{ root }}seu-bolso.html" class="nav-bolso">💰 {{ t.bolso }}</a>{% endif %}
   </div></nav>
   {# Faixa de cotações desativada (dados com atraso de 15-45 min); reativar com MOSTRAR_COTACOES em build_site.py #}
   {% if mostrar_cotacoes and mercado and mercado.itens %}

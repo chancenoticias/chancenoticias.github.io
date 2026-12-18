@@ -3,6 +3,7 @@
 {% block title %}{{ L.titulo }} — {{ t.site }}{% endblock %}
 {% block desc %}{{ L.linha_fina or L.titulo }}{% endblock %}
 {% block head %}
+{% if a.seu_bolso and lang == 'en' %}<meta name="robots" content="noindex,follow">{% endif %}
 <meta property="og:title" content="{{ L.titulo }}">
 <meta property="og:description" content="{{ L.linha_fina or '' }}">
 <meta property="og:type" content="article">
