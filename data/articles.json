@@ -52616,6 +52616,12 @@
     "titulo": "Ban on Chinese cars makes US auto market envy of the world",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+    "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -54584,7 +54590,7 @@
   "id": "durigan-preve-deficit-de-ate-r-60-bi-em--90c7c1",
   "slug": "durigan-preve-deficit-de-ate-r-60-bi-em-2026-e-alerta-para-custo-do-si-90c7c1",
   "publicado_em": "2026-12-17T17:50:58Z",
-  "atualizado_em": "2026-12-17T18:19:02Z",
+  "atualizado_em": "2026-12-18T01:02:36Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -54596,13 +54602,13 @@
   "origem": "coletiva de imprensa do Ministério da Fazenda",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Durigan prevê déficit de até R$ 60 bi em 2026 e aponta inconstitucionalidade no Simples",
-   "linha_fina": "Ministro da Fazenda atribui rombo a subsídios a combustíveis e avalia que projeto de ampliação do regime simplificado pode gerar impacto de R$ 100 bilhões anuais sem compensação.",
+   "titulo": "Durigan prevê déficit de até R$ 60 bi em 2026 e cita risco de ir ao STF contra ampliação do Simples",
+   "linha_fina": "Ministro da Fazenda atribui rombo a subsídios a combustíveis e avalia que projeto de ampliação do regime simplificado pode gerar impacto de até R$ 100 bilhões anuais a partir de 2029, mencionando possibilidade de recurso ao Supremo.",
    "corpo": [
     "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal deve encerrar 2026 com um déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a cerca de 0,4% do Produto Interno Bruto (PIB), ou aproximadamente R$ 55 bilhões.",
     "Segundo o ministro, as contas públicas terminariam o ano em terreno positivo caso não houvesse o gasto extraordinário com subsídios aos combustíveis. O mecanismo foi adotado pelo governo para conter o repasse das oscilações de preços decorrentes dos conflitos armados no Oriente Médio ao mercado doméstico.",
-    "Durigan também alertou para as discussões no Congresso sobre o Simples Nacional. O ministro calculou que a proposta de ampliação do teto de faturamento do regime pode custar até R$ 100 bilhões anuais em receitas públicas, somando perdas para a União, estados e municípios, caso seja aprovada sem medidas de compensação.",
-    "Durante café da manhã com jornalistas em Brasília, Durigan reiterou que a proposta em tramitação na Câmara dos Deputados é inconstitucional após a promulgação da Emenda Constitucional do Ajuste Fiscal, sugerindo que o aumento da tributação dos mais ricos poderia servir como forma de compensação."
+    "Durigan também alertou para as discussões no Congresso sobre o Simples Nacional. O ministro calculou que a proposta de ampliação do teto de faturamento do regime pode custar até R$ 100 bilhões anuais em receitas públicas para a União, estados e municípios a partir de 2029, quando terminaria a implementação gradual prevista no projeto em análise na Câmara dos Deputados.",
+    "Durante café da manhã com jornalistas em Brasília, Durigan reiterou que o governo poderá recorrer ao Supremo Tribunal Federal (STF) caso o Congresso aprove medidas de impacto fiscal sem a apresentação de estimativas de custo e compensação de receitas."
    ],
    "por_que_importa": "O resultado primário indica a capacidade do governo de equilibrar suas receitas e despesas correntes, influenciando o risco soberano e a trajetória da dívida pública, enquanto renúncias tributárias amplas reduzem a arrecadação futura de todos os entes da Federação.",
    "o_que_nao_se_confirmou": [],
@@ -54617,34 +54623,32 @@
     "Simples Nacional é um regime tributário simplificado voltado a micro e pequenas empresas que unifica o recolhimento de tributos federais, estaduais e municipais."
    ],
    "contexto": [
-    "A proposta relatada na Câmara altera o teto do Simples Nacional para faixas mais elevadas de faturamento em etapas nos próximos anos.",
+    "A proposta relatada na Câmara altera o teto do Simples Nacional para faixas mais elevadas de faturamento em etapas até 2029.",
     "A concessão de subsídios a combustíveis absorveu o choque nos preços do petróleo gerado por tensões geopolíticas, transformando o que seria superávit em déficit de até R$ 60 bilhões."
    ]
   },
   "en": {
-   "titulo": "Durigan anticipates deficit up to R$ 60B in 2026 and flags unconstitutionality in Simples bill",
-   "linha_fina": "Finance Minister attributes shortfall to fuel subsidies and estimates a R$ 100 billion annual impact from the proposed expansion of the simplified tax regime.",
+   "titulo": "Durigan projects deficit of up to R$ 60 bln in 2026 and cites potential STF action over Simples expansion",
+   "linha_fina": "Finance Minister attributes shortfall to fuel subsidies and estimates that expanding the simplified tax regime could impact revenues by up to R$ 100 billion annually starting in 2029.",
    "corpo": [
-    "Finance Minister Dario Durigan stated on Thursday (17) that the federal government is expected to end 2026 with a primary deficit between R$ 50 billion and R$ 60 billion, equivalent to about 0.4% of Gross Domestic Product (GDP).",
-    "According to the minister, public accounts would have finished the year in positive territory if not for extraordinary spending on fuel subsidies, used to contain price shocks from Middle East conflicts.",
-    "Durigan also warned about discussions in Congress regarding the Simples Nacional, calculating that expanding the revenue ceiling could cost up to R$ 100 billion annually in public revenues for the Union, states, and municipalities without compensation measures.",
-    "During a breakfast with journalists in Brasília, Durigan reiterated that the proposal moving through the Chamber of Deputies is unconstitutional following the promulgation of the Fiscal Adjustment Constitutional Amendment, suggesting higher taxes on the wealthy as potential compensation."
+    "Finance Minister Dario Durigan stated on Thursday (17) that the federal government is expected to close 2026 with a primary deficit between R$ 50 billion and R$ 60 billion, equivalent to about 0.4% of Gross Domestic Product (GDP).",
+    "According to the minister, public accounts would have ended the year in positive territory were it not for extraordinary spending on fuel subsidies, adopted to curb price volatility stemming from Middle East conflicts.",
+    "Durigan also warned about discussions in Congress regarding the Simples Nacional regime, calculating that the proposed revenue cap expansion could cost up to R$ 100 billion a year in public revenues for the federal, state, and municipal governments by 2029.",
+    "During a breakfast with journalists in Brasília, Durigan stated that the government may resort to the Supreme Federal Court (STF) if Congress approves fiscal impact measures without presenting cost estimates and revenue compensations."
    ],
-   "por_que_importa": "The primary result indicates the government's ability to balance current revenues and expenses, influencing sovereign risk and public debt trajectory, while broad tax exemptions reduce future collection across all levels of government.",
+   "por_que_importa": "The primary result reflects the government's capacity to balance current revenues and expenses, influencing sovereign risk and public debt trajectory.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The legislative progress and final text of the Simples Nacional bill in the Chamber of Deputies.",
-    "The final closing of 2026 fiscal data to calculate the consolidated primary deficit."
+    "The progress and final text of the Simples Nacional amendment project in the Chamber of Deputies.",
+    "The final consolidation of fiscal data for 2026."
    ],
    "anote": [],
    "entenda": [
-    "A primary deficit occurs when government expenses exceed collected revenues, excluding public debt interest payments.",
-    "Simples Nacional is a simplified tax regime for micro and small businesses that unifies federal, state, and municipal tax collection."
+    "A primary deficit occurs when government expenses exceed revenues collected, excluding public debt interest payments."
    ],
    "contexto": [
-    "The proposed bill in the Chamber modifies the Simples Nacional revenue ceiling in stages over coming years.",
-    "Fuel subsidies absorbed oil price shocks from geopolitical tensions, shifting what would have been a surplus into a deficit of up to R$ 60 billion."
+    "The proposed bill alters the Simples Nacional revenue caps through a phased implementation leading up to 2029."
    ]
   },
   "chapeu": {
@@ -54700,7 +54704,7 @@
   "id": "acoes-de-semicondutores-impulsionam-alta-890658",
   "slug": "acoes-de-semicondutores-impulsionam-alta-de-s-p-500-e-nasdaq-890658",
   "publicado_em": "2026-12-17T17:51:47Z",
-  "atualizado_em": "2026-12-17T17:51:47Z",
+  "atualizado_em": "2026-12-18T01:02:06Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -54712,21 +54716,17 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ações de semicondutores impulsionam alta de S&P 500 e Nasdaq",
-   "linha_fina": "Principais índices americanos sobem cerca de 2% com avanço no setor de chips e monitoramento de depoimento oficial.",
+   "titulo": "Ações de tecnologia impulsionam alta de S&P 500 e avanço de cerca de 4% na Nasdaq",
+   "linha_fina": "Principais índices americanos registram forte alta puxados pelo setor tecnológico, enquanto investidores monitoram depoimentos oficiais.",
    "corpo": [
-    "Os índices S&P 500 e Nasdaq registraram alta de aproximadamente 2% durante a sessão, impulsionados principalmente pelo desempenho positivo do setor de semicondutores e de empresas produtoras de chips.",
+    "Os índices S&P 500 e Nasdaq registraram forte alta na sessão, com a Nasdaq avançando cerca de 4%, impulsionados principalmente pelo desempenho do setor de tecnologia e de semicondutores.",
     "O movimento de alta nas bolsas americanas ocorre enquanto investidores acompanham de perto o depoimento de autoridades governamentais, incluindo questionamentos sobre o fluxo de tecnologias avançadas para o mercado chinês."
    ],
    "por_que_importa": "O desempenho das bolsas globais e do setor de tecnologia nos Estados Unidos costuma ditar o apetite por risco no mercado internacional, influenciando fluxos de capital para ativos de maior e menor segurança.",
    "o_que_nao_se_confirmou": [
     "Desdobramentos regulatórios ou decisões específicas resultantes do depoimento monitorado."
    ],
-   "sabemos": [
-    "S&P 500 e Nasdaq registram alta de cerca de 2%.",
-    "O setor de chips e semicondutores lidera os ganhos na bolsa americana.",
-    "O depoimento oficial é monitorado pelos investidores."
-   ],
+   "sabemos": [],
    "em_aberto": [
     "Eventuais medidas regulatórias decorrentes das discussões sobre tecnologia e comércio exterior."
    ],
@@ -54740,29 +54740,25 @@
    ]
   },
   "en": {
-   "titulo": "Semiconductor stocks drive S&P 500 and Nasdaq gains",
-   "linha_fina": "Major US indexes rise about 2% as chip sector advances and markets monitor official testimony.",
+   "titulo": "Tech stocks power rally as Nasdaq jumps about 4%",
+   "linha_fina": "Major US indices advance strongly driven by the technology sector as investors monitor official testimonies.",
    "corpo": [
-    "The S&P 500 and Nasdaq indexes posted gains of approximately 2% during the session, driven primarily by the positive performance of the semiconductor sector and chip-making companies.",
-    "The upward movement in US stock markets comes as investors closely monitor official testimonies, including questions regarding the flow of advanced technologies to the Chinese market."
+    "The S&P 500 and Nasdaq indexes posted strong gains during the session, with the Nasdaq surging about 4%, mainly driven by the performance of the technology sector and chipmakers.",
+    "The upward movement in US stock exchanges occurs as investors closely monitor testimony from government officials, including questions regarding the flow of advanced technologies to the Chinese market."
    ],
-   "por_que_importa": "The performance of global stock markets and the US technology sector typically dictates risk appetite internationally, influencing capital flows across global financial markets.",
+   "por_que_importa": "The performance of global stock markets and the US technology sector typically dictates risk appetite in international markets, influencing capital flows to higher and lower-security assets.",
    "o_que_nao_se_confirmou": null,
-   "sabemos": [
-    "S&P 500 and Nasdaq post gains of about 2%.",
-    "The chip and semiconductor sector leads gains in the US market.",
-    "Official testimony is being monitored by investors."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "Potential regulatory measures resulting from discussions on technology and foreign trade."
+    "Potential regulatory measures arising from discussions on technology and foreign trade."
    ],
    "anote": [],
    "entenda": [
-    "S&P 500: Stock market index tracking 500 of the largest publicly traded companies in the United States.",
-    "Nasdaq: US stock exchange heavily weighted toward technology and growth companies."
+    "S&P 500: An index tracking five hundred of the largest publicly traded companies in the United States across various economic sectors.",
+    "Nasdaq: An American stock exchange known for concentrating technology and innovation companies."
    ],
    "contexto": [
-    "The technology sector and chip manufacturers have heavily influenced recent trends and volatility in major New York stock indexes."
+    "The technology sector and chip manufacturers have exerted strong influence over volatility and upward trends in major New York indices."
    ]
   },
   "chapeu": {
@@ -54806,6 +54802,18 @@
     "titulo": "Why is the stock market up today? Nvidia jumps 9% during Lutnick's testimony and chip stocks lead",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG1fOE5TQ0ZoWXVya204YVJnR3hEY0ZueVVjVkY4NlFwYUMtZkViWktGdFlIUXNjWHRYdGxieWZxNGdCbFcwZm1YY0duZHk2cmRpQVJvN3NkdkpoNmZQNUtweVlYNFAzZFNOTnJkRXhCRkFzbDJZcDN2M25rMk82R0g0aWlqOG1RbW5rMDAyeHNkeElrWHJTdGJ5UEw0UFVBR1JtZTJQckFySk9zc2JVVmpkbEhQSVE?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HSFgzNGliTWU2ZVd4WVNLLXZha1pYYV80Vk9PZXV3b2p5VVZEX3JIZzI2UVJ4aUt0UnRtSXJObVlmNG1Ka3A4WFNYOXdGQXF1bkxuZEg1bUhwdWM3b0szUENOWl9mUlZzS2lZLXdyMlNuenpKb0RJczcwdnhTZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "COMMENTARY: TRADING DAY Nvidia supercharges Wall Street surge",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcG15d3ZHazZ2ZHpLaE5PbXVxOWViYlptcHVKdS0zdnZfMmdPN1kyTDNlcXZqaEZOMmhqN2N3U2d1UzJaMnBwZ3NPMzF1TS1La1VXQWs2Q0c4MTVLMjNUYmxEczloWkNFRzlCUFU5QmtWU2ZqeDBSaDh3d1hOa1h2cmlSSmszQkE5N3QtUFZMenhkZ1JSajE3MWRVYmRpcDItVTlYeFhR?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -57964,6 +57972,244 @@
     "nome": "Folha de S.Paulo",
     "titulo": "Galípolo cita preocupação com regras para punir bancos que restringirem serviços a políticos",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMktpQkljVU5HYXFSMHlVRUhDdGVlc2hCUlF3MkNrdFVhTUt2Undyak90Tjk2X1h3VmxBczhSMVE0MlM0YXRIVnVlQlRRN0NWR1pzekRWV2FXazl1V3h6aGVrbHhBaDR6VUdXalZZVWZocmFULVg4b2s2WXJNSXRxd1Q5ZmdLLWdzZEU3aVI5WWI4VU9yZ1prVkNKaWRtMXh5Q1lNNlVQSHM2bVVoWTZxLVBOMklkclU1bGpOdXpDVElvdWFWQjVKRjcyTVBVY2hJczdkOTVDUzhidw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-gilmar-mendes-pede-sessao-urgente-pa-239f23",
+  "slug": "stf-gilmar-mendes-pede-sessao-urgente-para-limitar-decisoes-individuai-239f23",
+  "publicado_em": "2026-12-18T01:02:56Z",
+  "atualizado_em": "2026-12-18T01:02:56Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil e InfoMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF: Gilmar Mendes pede sessão urgente para limitar decisões individuais",
+   "linha_fina": "Proposta busca evitar que ministros suspendam ou modifiquem individualmente decisões de colegas.",
+   "corpo": [
+    "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), apresentou nesta quinta-feira (17) uma questão de ordem para estabelecer limites à atuação individual dos integrantes da Corte. A proposta tem o objetivo de impedir que magistrados suspendam ou modifiquem, de forma isolada, decisões tomadas por outros ministros do tribunal.",
+    "No documento enviado ao presidente do STF, Edson Fachin, Gilmar Mendes solicitou a convocação com urgência de uma sessão extraordinária do plenário para analisar a medida. O magistrado argumenta que a interferência de um integrante nas decisões de outro não deveria ser permitida e defende que eventuais divergências sejam solucionadas exclusivamente pelo colegiado, seja pelas turmas ou pelo plenário.",
+    "A iniciativa ocorre após uma sequência de decisões divergentes envolvendo a diplomação do ex-procurador Deltan Dallagnol (Novo) como senador eleito pelo Paraná. Na quarta-feira (16), o ministro Flávio Dino suspendeu a diplomação de Dallagnol e de seus suplentes até o julgamento pelo Tribunal Superior Eleitoral. Horas depois, no mesmo dia, o ministro Luiz Fux derrubou a liminar e determinou a diplomação.",
+    "Durante a sessão, Gilmar Mendes declarou que não pode acompanhar em silêncio os confrontos na Corte. Segundo o ministro, a imagem de que o tribunal seria um arquipélago corre o risco de se tornar benevolente se os magistrados continuarem suspendendo as ordens uns dos outros.",
+    "Na manhã desta quinta-feira, o TSE formou maioria para negar o registro de candidatura de Dallagnol com base na Lei da Ficha Limpa, mas o julgamento foi adiado após pedido de vista. Em meio ao impasse, Dallagnol foi diplomado à tarde em Curitiba pelo TRE-PR. O ex-procurador foi eleito em 4 de outubro com 2.904.594 votos, correspondentes a 25,14% dos válidos."
+   ],
+   "por_que_importa": "Conflitos entre ministros do STF geram instabilidade jurídica e imprevisibilidade em decisões de grande repercussão institucional e política, afetando a segurança jurídica no país.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A data e o formato da eventual sessão extraordinária para debater a questão de ordem ainda dependem de deliberação da presidência do STF."
+   ],
+   "anote": [],
+   "entenda": [
+    "Questão de ordem: instrumento processual utilizado para submeter ao plenário ou às turmas de um tribunal dúvidas sobre a aplicação do regimento interno ou sobre a condução dos procedimentos."
+   ],
+   "contexto": [
+    "O regimento interno do Supremo não prevê expressamente que um ministro possa derrubar a decisão de um colega de mesma hierarquia, prevalecendo normalmente a ordem mais recente até uma manifestação do colegiado."
+   ]
+  },
+  "en": {
+   "titulo": "STF: Gilmar Mendes requests urgent session to limit individual rulings",
+   "linha_fina": "Proposal aims to prevent Supreme Court justices from unilaterally suspending or modifying colleagues' decisions.",
+   "corpo": [
+    "Supreme Court (STF) Justice Gilmar Mendes presented a procedural question on Thursday (17) to establish limits on individual rulings by members of the Court. The proposal aims to prevent justices from unilaterally suspending or modifying decisions issued by their peers.",
+    "In a document submitted to STF President Edson Fachin, Gilmar Mendes requested the urgent convening of an extraordinary plenary session to review the measure. The justice argued that individual interference in another magistrate's decisions should not be permitted and defended that disagreements must be resolved collectively by the panels or the plenary.",
+    "The request follows a sequence of conflicting rulings regarding the certification of former prosecutor Deltan Dallagnol (Novo) as elected senator for Paraná. On Wednesday (16), Justice Flávio Dino suspended the certification of Dallagnol and his substitutes pending a trial by the Superior Electoral Court. Hours later on the same day, Justice Luiz Fux overturned the injunction and ordered the certification.",
+    "During the session, Gilmar Mendes stated that he could not silently watch the clashes within the Court, noting that internal disputes undermine institutional stability.",
+    "Earlier on Thursday, the TSE formed a majority to deny Dallagnol's candidacy registration under the Clean Record Act, though the trial was adjourned following a request for more time to review the case. Amid the deadlock, Dallagnol was certified in the afternoon in Curitiba by the regional electoral board."
+   ],
+   "por_que_importa": "Conflicts among Supreme Court justices generate legal instability and unpredictability in rulings of institutional and political significance, affecting overall legal certainty.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The date and format of the potential extraordinary session to discuss the procedural proposal remain subject to a decision by the STF presidency."
+   ],
+   "anote": [],
+   "entenda": [
+    "Procedural question: a legal instrument used to submit questions regarding internal regulations or courtroom procedures to a court's plenary or panels."
+   ],
+   "contexto": [
+    "The Supreme Court's internal rules do not explicitly allow a justice to overturn a peer's decision of equal rank, leaving the most recent ruling to take effect until the full court intervenes."
+   ]
+  },
+  "chapeu": {
+   "pt": "STF",
+   "en": "STF"
+  },
+  "empresa": null,
+  "tags": [
+   "stf",
+   "gilmar-mendes",
+   "deltan-dallagnol",
+   "politica",
+   "justica"
+  ],
+  "entidades": [
+   "Gilmar Mendes",
+   "Edson Fachin",
+   "Flávio Dino",
+   "Luiz Fux",
+   "Deltan Dallagnol",
+   "André Mendonça",
+   "STF",
+   "TSE",
+   "TRE-PR"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Guerra de liminares no STF: Gilmar Mendes pede sessão extraordinária para discutir regras que evitem decisões individuais conflitantes",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-no-stf-gilmar-mendes-pede-sessao-extraordinaria-para-discutir-regras-que-evitem-conflitos.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+    "url": "https://www.infomoney.com.br/politica/gilmar-pede-sessao-urgente-para-limitar-decisoes-individuais-no-stf/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Gilmar pede sessão urgente para limitar decisões individuais no STF",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZnB5NmVoamZDMkp6UHp6cVp5dy1nLVZfV05iRE41LTB0cDNhUi14RjdQTUR3WG05TE5PSlBfQ2VBNmVKaHgyeXF1QUNWc2ZvX3NvaFVhc3R3bnpjbUlkZzBFSGJacGhMQTAwQ1JXZ3BVY1had1l4aUdKaS1TbzdRTXo3ZTJnRGhVWlhUaEhtOFFRejRod2dQU0N5bmlpUEJZY1I2T1hSUjFrRzJpUXd5cmVETVpuczR2NnJ6Rl84NHFsTnBHeGdTeQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "motta-adia-votacao-do-simples-nacional-e-3b0db7",
+  "slug": "motta-adia-votacao-do-simples-nacional-e-marca-analise-de-ia-para-sext-3b0db7",
+  "publicado_em": "2026-12-18T01:03:24Z",
+  "atualizado_em": "2026-12-18T01:03:24Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney e Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Motta adia votação do Simples Nacional e marca análise de IA para sexta",
+   "linha_fina": "Presidente da Câmara transferiu a deliberação do projeto que atualiza o regime tributário devido à falta de consenso.",
+   "corpo": [
+    "O presidente da Câmara dos Deputados, Hugo Motta, adiou a análise do projeto de lei complementar (PLP) que propõe a atualização do Simples Nacional. A deliberação estava prevista inicialmente para ocorrer em uma sessão conjunta.",
+    "Segundo Motta, o adiamento decorreu da ausência de um acordo em torno da proposta, que envolve impasses com o governo federal, especialmente em relação à falta de compensação fiscal para a ampliação do teto do regime.",
+    "Em paralelo, o presidente da Câmara convocou uma sessão para esta sexta-feira destinada especificamente à votação do marco regulatório da inteligência artificial. A pauta sobre IA ocorreria inicialmente na quinta-feira, mas foi postergada em razão do tempo despendido em votações conjuntas do Congresso."
+   ],
+   "por_que_importa": "Alterações no Simples Nacional mexem diretamente com a carga tributária e o fluxo de caixa de micro e pequenas empresas, afetando a arrecadação pública e as condições de operação do setor de serviços e comércio.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Definição da nova data para votação do projeto de atualização do Simples Nacional após a construção de acordo político.",
+    "Impacto fiscal definitivo da proposta do Simples Nacional e formato da compensação exigida."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-19T00:00:00-03:00",
+     "texto": "19/12, horário a definir (Brasília): Sessão da Câmara dos Deputados para votação do marco regulatório da inteligência artificial."
+    }
+   ],
+   "entenda": [
+    "O Simples Nacional é um regime tributário simplificado voltado para microempresas e empresas de pequeno porte, que unifica o recolhimento de diversos impostos federais, estaduais e municipais em uma única guia."
+   ],
+   "contexto": [
+    "O marco regulatório da inteligência artificial busca estabelecer diretrizes para o desenvolvimento e o uso de tecnologias de IA no país, tema que vem sendo debatido no Congresso diante da expansão do setor."
+   ]
+  },
+  "en": {
+   "titulo": "Motta postpones Simples Nacional vote and schedules AI framework for Friday",
+   "linha_fina": "House Speaker delayed the bill updating the tax regime due to a lack of consensus among parties.",
+   "corpo": [
+    "The Speaker of the Brazilian Chamber of Deputies, Hugo Motta, postponed the review of the complementary bill that proposes updates to the Simples Nacional tax regime. The vote had been initially scheduled for a joint session.",
+    "According to Motta, the postponement was due to the lack of an agreement surrounding the proposal, which faces stalemates with the federal government regarding the absence of fiscal compensation for raising the regime's revenue ceiling.",
+    "Meanwhile, the House Speaker called a session for this Friday dedicated specifically to voting on the regulatory framework for artificial intelligence. The AI agenda was originally set for Thursday but was delayed due to time spent in joint sessions of Congress."
+   ],
+   "por_que_importa": "Changes to Simples Nacional directly impact the tax burden and cash flow of micro and small businesses, influencing public revenues and operating conditions across the commerce and service sectors.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Definition of a new date for voting on the Simples Nacional update bill following political consensus.",
+    "Final fiscal impact of the Simples Nacional proposal and the format of the required compensation."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-19T00:00:00-03:00",
+     "texto": "19/12, time to be announced (Brasília): Chamber of Deputies session to vote on the artificial intelligence regulatory framework."
+    }
+   ],
+   "entenda": [
+    "Simples Nacional is a simplified tax regime for micro and small enterprises in Brazil that consolidates multiple federal, state, and municipal taxes into a single monthly payment."
+   ],
+   "contexto": [
+    "The artificial intelligence regulatory framework aims to establish guidelines for the development and use of AI technologies in the country, a topic under debate in Congress amid sector growth."
+   ]
+  },
+  "chapeu": {
+   "pt": "Congresso",
+   "en": "Congress"
+  },
+  "empresa": null,
+  "tags": [
+   "congresso",
+   "simples-nacional",
+   "inteligencia-artificial",
+   "tributos",
+   "camara-dos-deputados"
+  ],
+  "entidades": [
+   "Hugo Motta",
+   "Câmara dos Deputados",
+   "Governo Federal"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional",
+    "url": "https://www.infomoney.com.br/mercados/motta-marca-votacao-sobre-ia-para-sexta-e-diz-que-nao-ha-acordo-no-simples-nacional/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Motta marca votação sobre IA para sexta e diz que não há acordo no Simples Nacional",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUnE1N3F3a0hsNkFpMk5jbC1KZWtTanhsZnhPNEVxLUdQOENhcW5VMHBScUEtUmt3Q1NOOGdXXzE4SzZoTHd6S0xkTk1ha2hoVWtIVmhNZXBsOUFBUWFRUFZ3TEZqUVBQMFotcVZ4UnlTZVJSOFh6d05fRkd5VUNnSzIzNEF3aUdJTEhEaHBfZWVENjJFZGhZNjRyYmF6YmZleHRxU05VdG1pd3B4Wk5NX0paSkRFOVM0VDExQTJ0QdIBxAFBVV95cUxNbjUxS092YjBLd1AwY1QyZ0g2Q3lGRF9ieXpISFgtbTR0QzB1Z25rdkJRM1ZHZlJqeUZiZ2N1MUZYMDhyT0twZllSQW5aYTlSYmhnVXhaVGxjUjZiLUc5dWsxUmIyVmVCQ0JwZXRnaV9oNldHR3V0VE5YVzJHNWlJNEpQSDNWS3lDTDdYYkRvTFBqN205Snl4ZE5nUmc4cVZiYnB3VG9zUkplYlpsMXJnZWs5TndLX2J2REpyVDQ3MFpYZURV?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Hugo Motta adia análise do PLP que atualiza o Simples Nacional",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2dWbjRmMTFibngxMWRWN0I2OFhKMlVpakd1cXdEQ09RenJxNlRoVlB5MTdVaWwwaDZ3SVBCcERfZlgydy02QnhTVnFqbVRnSVIzWlhkV3YzRWVPalUtaWVXbmtRMjNJTHVjRm90VzJqOUgtM1B3Nm1VcHd5VWp2ZmlFUVhwRUljdGxlczVKNlJyR2F5Zkp6dW1FYXc4V1FQMHBnZVVJYXpSMEVlQ3k1bjhDdVRiN1Y5YmlDRVNOMzNuUTBqRFp0R3VCNTJOTzlldlHSAeABQVVfeXFMTTdXMl9ncWtzc1JBdTM0M2trV2lLVWE2YWF6R0xuR1haY0pHMXFneTA3cmhrYlpQR0xNWkxPNWx6Rl9YdlZmTW9aVDlycVJkRlF0aHVWUUpCVnJ4cnJpRE9mNkMtQnp3N2xwd0k4WldGMlJDMUV6VllUUFF2V1RSWTVPQTBnUmdiN0Rrd28wNW5KVUtnbVhrRVR6cVlRdDMwRW1WWExnbFRUTWZmNUtJWWN1YUkxV0JjRDluTFJ6SmZKTTV5YUtEbUNQQjBuRDBsT2s4SEtPZDVYYWdVc2x4UHQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Motta convoca para esta sexta-feira sessão para votar marco regulatório da inteligência artificial",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSnZyLXVFTUJEQWo3NU8wWExxYWpoS1Z2MzRZbG5hU2VYMmtYbFlxN2R2YnVLVjUzUVkyX2N0STg1QzA0Skk3NGxQd1hhbkVtbUI1RWFlbF9mU2I5WXZiTVo0U1FNd0dFMVRZZXJGeDk4emotMkFjWHN0QkJ2aGpQSVFpdmotV1h2cDBKd0s4UHl2YUZMNThzdmR1aDZHUVpqWWJJUXhlNkh1UDRvSWxMNXVQd1FRUWlWTllJWTJubFM1UHlJRXNDUk4xRWpIU0J4VDg5WWhCY0NMVmlRNzNaMV9pWFZQOU0tSlFiT9IB-wFBVV95cUxQQk5aME1oR3lZWFBnbnFfNVU0cmpMb2RzLW5naENTcEw0eElTZHV5VTV5Tm94X0RfVzZ2bVR3ekhHZmlJNmptemJQSnA4VGl3V202dWIwdktrSkl5ajkxM1NQcHpoN3psZUJoVThKOGJ3dnVzaThqMDZYeEZ1MkYzX0lldW9RWnpzaVBVYWVySEEzdk8zNWlIdVhqanNja25FZ0VtVjhfOGpteV9pLWwwOXc2VHlHQ1prUEEzT3JnSlhHUU9HNmltZmNSUU1zWHotOU8yQ1R0Ty1RNXo0TjRjOW96ejNJc2x4Z2JRLXVaekFvUnFkZHhCNU1Hdw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Times Brasil | CNBC",
+    "titulo": "Motta adia votação da regulamentação da IA para sexta e deixa Simples Nacional para 2027",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2pKczd5MzVPNS00dS1FMXFBcTNqQWhaWDgzc1Q1WkpWTzdGRlRaeG5HWHdVbGR1Z3A4cFJyWFdJd0tCWkd0ci1reFBacG9SdGc0RlpyTEI1Q28xc2Ixb0dISkMxYUtST0dnUVZVQ1JoTjNZOFJhdEtHQWhaWWtBWmVHNGhYV1lOZEJjV0FVelhrUQ?oc=5",
     "tipo": "checagem"
    }
   ],
