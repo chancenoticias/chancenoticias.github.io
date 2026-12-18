@@ -2,16 +2,172 @@
 # Regras para incluir uma foto:
 #  - só imagens genéricas (barris, plataforma, cédulas, painel de cotações, porto com contêineres);
 #  - nunca pessoas identificáveis, nunca um evento específico, nunca logotipos;
-#  - licença livre (Unsplash ou Pexels) e crédito preenchido;
+#  - licença livre (Wikimedia Commons, Unsplash ou Pexels) e crédito preenchido;
 #  - salve o arquivo em static/fotos/ com o mesmo nome do campo "arquivo".
 # A IA só pode escolher uma foto cujo "temas" inclua o tema da matéria; na dúvida ela usa a capa desenhada.
 # Toda foto aparece com a legenda "Imagem ilustrativa, não retrata o fato".
 #
-# Exemplo:
-# fotos:
-#   - id: barris-petroleo
-#     arquivo: barris-petroleo.jpg
-#     temas: [energia]
-#     descricao: "Barris de petróleo empilhados (genérico)"
-#     credito: "Foto: Nome do Autor / Unsplash"
-fotos: []
+fotos:
+- id: banco-central-brasil
+  arquivo: banco-central-brasil.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Sede do Banco Central do Brasil, em Brasília (fachada)
+  credito: 'Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg
+- id: banco-central-europeu
+  arquivo: banco-central-europeu.jpg
+  temas:
+  - economia
+  - mercados
+  - geopolitica
+  descricao: Sede do Banco Central Europeu, em Frankfurt (fachada)
+  credito: 'Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons (CC BY-SA 3.0 de)'
+  fonte: https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg
+- id: federal-reserve
+  arquivo: federal-reserve.jpg
+  temas:
+  - economia
+  - mercados
+  - geopolitica
+  descricao: Sede do Federal Reserve, em Washington (fachada)
+  credito: 'Foto: Federal Reserve / Wikimedia Commons (domínio público)'
+  fonte: https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg
+- id: cedula-20-reais
+  arquivo: cedula-20-reais.jpg
+  temas:
+  - economia
+  - mercados
+  - politica
+  descricao: Cédula de 20 reais (dinheiro, renda, preços)
+  credito: 'Foto: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg
+- id: moeda-1-real
+  arquivo: moeda-1-real.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Moeda de 1 real (dinheiro, inflação, salário)
+  credito: 'Foto: Avelludo / Wikimedia Commons (domínio público)'
+  fonte: https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos.png
+- id: esplanada-noite
+  arquivo: esplanada-noite.jpg
+  temas:
+  - politica
+  - economia
+  descricao: Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília
+  credito: 'Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg
+- id: palacio-planalto
+  arquivo: palacio-planalto.jpg
+  temas:
+  - politica
+  - economia
+  descricao: Palácio do Planalto, sede do governo federal, à noite
+  credito: 'Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg
+- id: stf-sede
+  arquivo: stf-sede.jpg
+  temas:
+  - politica
+  descricao: Sede do Supremo Tribunal Federal, em Brasília (fachada)
+  credito: 'Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg
+- id: gado-pasto
+  arquivo: gado-pasto.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Rebanho de gado em pastagem (agropecuária)
+  credito: 'Foto: Carlos Ebert / Wikimedia Commons (CC BY 2.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Nelore_cattle_-_12704276665.jpg
+- id: colheita-graos
+  arquivo: colheita-graos.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Colheitadeira em lavoura de grãos (agronegócio, commodities)
+  credito: 'Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg
+- id: navio-petroleiro
+  arquivo: navio-petroleiro.jpg
+  temas:
+  - mercados
+  - economia
+  - geopolitica
+  descricao: Navio petroleiro em alto-mar (petróleo, transporte marítimo)
+  credito: 'Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg
+- id: porto-conteineres
+  arquivo: porto-conteineres.jpg
+  temas:
+  - economia
+  - mercados
+  - geopolitica
+  descricao: Porto com guindastes e contêineres (comércio exterior, exportações)
+  credito: 'Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Port_Santos.jpg
+- id: usina-itaipu
+  arquivo: usina-itaipu.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Usina hidrelétrica de Itaipu vista do alto (energia)
+  credito: 'Foto: Jonas de Carvalho / Wikimedia Commons (CC BY-SA 2.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Itaipu_geral.jpg
+- id: energia-eolica
+  arquivo: energia-eolica.jpg
+  temas:
+  - economia
+  - mercados
+  descricao: Turbinas eólicas (energia renovável)
+  credito: 'Foto: Crisco 1492 / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg
+- id: chips-semicondutores
+  arquivo: chips-semicondutores.jpg
+  temas:
+  - mercados
+  - economia
+  - geopolitica
+  descricao: Disco de silício com chips (semicondutores, tecnologia)
+  credito: 'Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg
+- id: data-center
+  arquivo: data-center.jpg
+  temas:
+  - mercados
+  - economia
+  descricao: Corredor de servidores em data center (tecnologia, inteligência artificial)
+  credito: 'Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+- id: pequim
+  arquivo: pequim.jpg
+  temas:
+  - geopolitica
+  - economia
+  - mercados
+  descricao: Vista de Pequim, capital da China
+  credito: 'Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg
+- id: kremlin
+  arquivo: kremlin.jpg
+  temas:
+  - geopolitica
+  descricao: Kremlin, em Moscou, à noite (Rússia)
+  credito: 'Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg
+- id: bolsa-nova-york
+  arquivo: bolsa-nova-york.jpg
+  temas:
+  - mercados
+  descricao: Fachada da Bolsa de Valores de Nova York
+  credito: 'Foto: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg
+- id: prateleiras-supermercado
+  arquivo: prateleiras-supermercado.jpg
+  temas:
+  - economia
+  descricao: Prateleiras de supermercado (preços, inflação, consumo)
+  credito: 'Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)'
+  fonte: https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg

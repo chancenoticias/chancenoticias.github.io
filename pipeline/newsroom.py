@@ -358,8 +358,9 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
 
     foto = None
     fid = texto.get("foto_id")
+    BR = {"esplanada-noite", "palacio-planalto", "stf-sede", "banco-central-brasil", "cedula-20-reais", "moeda-1-real"}
     for f in fotos:
-        if f["id"] == fid and decisao.get("tema") in f.get("temas", []):
+        if f["id"] == fid and decisao.get("tema") in f.get("temas", []) and not (f["id"] in BR and decisao.get("regiao") != "brasil"):
             foto = f
     slug_base = slugify(texto.get("titulo_pt", "materia"))
     return {

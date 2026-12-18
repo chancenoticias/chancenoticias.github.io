@@ -28757,7 +28757,6 @@
    "Cleitinho Azevedo",
    "Minas Gerais"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -28855,7 +28854,6 @@
    "Estados Unidos",
    "Ucrânia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -28942,7 +28940,6 @@
    "Banco do Brasil",
    "Downdetector"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -29050,7 +29047,6 @@
    "GPA",
    "Companhia Brasileira de Distribuicao"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -29167,7 +29163,6 @@
    "Ucrânia",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -29194,7 +29189,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "eua-classificam-praticas-de-manufatura-d-8b3c66",
@@ -29269,7 +29274,6 @@
    "Estados Unidos",
    "Mexico"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -29352,7 +29356,6 @@
    "FMI",
    "Egito"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -29436,7 +29439,6 @@
    "Rafael Fonteles",
    "Partido dos Trabalhadores"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -29542,7 +29544,6 @@
    "Donald Trump",
    "John Thune"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -29669,7 +29670,6 @@
    "Escritório de Direitos Autorais dos EUA",
    "FAA"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "BBC World",
@@ -29761,7 +29761,6 @@
    "Ibovespa",
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Vitória News",
@@ -29883,7 +29882,6 @@
    "Bradesco BBI",
    "Venezuela"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -29999,7 +29997,6 @@
    "Banco do Japão",
    "Ministério das Finanças do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -30100,7 +30097,6 @@
    "China",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -30121,7 +30117,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "ciro-nogueira-antecipa-saida-do-senado-p-296e7e",
@@ -30189,7 +30197,6 @@
    "Senado Federal",
    "Prefeitura de Teresina"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -30216,7 +30223,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "mprj-investiga-auditores-fiscais-por-sup-d15023",
@@ -30307,7 +30325,6 @@
    "Ricardo Magro",
    "Secretaria de Fazenda do Rio de Janeiro"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -30399,7 +30416,6 @@
    "Supremo Tribunal Federal",
    "Congresso"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -30519,7 +30535,6 @@
    "Ucrânia",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -30534,7 +30549,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "estiagem-e-incendios-reduzem-safra-de-gu-0437c7",
@@ -30611,7 +30636,6 @@
    "Ambev",
    "Maués"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -30632,7 +30656,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "colheita-graos",
+   "arquivo": "colheita-graos.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Colheitadeira em lavoura de grãos (agronegócio, commodities)",
+   "credito": "Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  }
  },
  {
   "id": "india-e-canada-negociam-acordo-comercial-074b99",
@@ -30706,7 +30741,6 @@
    "Índia",
    "Canadá"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -30832,7 +30866,6 @@
    "Toyota",
    "KINTO"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -30950,7 +30983,6 @@
    "Congresso Nacional",
    "Palácio da Alvorada"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -30977,7 +31009,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "governo-planeja-sobretaxa-de-25-a-import-8410c9",
@@ -31065,7 +31108,6 @@
   "entidades": [
    "Governo Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -31161,7 +31203,6 @@
    "Xi Jinping",
    "G20"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -31188,7 +31229,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "lula-critica-pedidos-de-adiamento-da-esc-3e825b",
@@ -31266,7 +31319,6 @@
    "Paulo Gonet",
    "Camilo Santana"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -31293,7 +31345,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "fed-retomara-compra-de-titulos-para-gest-0e4c13",
@@ -31379,7 +31442,6 @@
    "Fed de Nova York",
    "Comitê Federal de Mercado Aberto"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -31394,7 +31456,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "mercado-reduz-projecao-para-pib-brasilei-e53e42",
@@ -31465,7 +31539,6 @@
    "Projeções Broadcast",
    "Luiz Inácio Lula da Silva"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -31655,7 +31728,6 @@
    "Donald Trump",
    "Congresso dos Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -31739,7 +31811,6 @@
   "entidades": [
    "Stellantis"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -31832,7 +31903,6 @@
    "Rei Philippe",
    "Bélgica"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -31935,7 +32005,6 @@
   "entidades": [
    "Itaú BBA"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -32039,6 +32108,16 @@
      "Additional regulatory details regarding the implementation of the CBS starting in 2027."
     ]
    }
+  },
+  "foto": {
+   "id": "prateleiras-supermercado",
+   "arquivo": "prateleiras-supermercado.jpg",
+   "temas": [
+    "economia"
+   ],
+   "descricao": "Prateleiras de supermercado (preços, inflação, consumo)",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg"
   }
  },
  {
@@ -32109,7 +32188,6 @@
   "entidades": [
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Let's Money",
@@ -32142,7 +32220,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "colheita-graos",
+   "arquivo": "colheita-graos.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Colheitadeira em lavoura de grãos (agronegócio, commodities)",
+   "credito": "Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  }
  },
  {
   "id": "casa-branca-anuncia-acordo-comercial-ent-940863",
@@ -32229,7 +32318,6 @@
    "Vietnã",
    "Xi Jinping"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -32244,7 +32332,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "lula-convida-domingos-neto-para-assumir--cd78e5",
@@ -32326,7 +32426,6 @@
    "Domingos Neto",
    "PSD"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -32353,7 +32452,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "senado-alcolumbre-classifica-casa-como-i-39996d",
@@ -32427,7 +32537,6 @@
    "Davi Alcolumbre",
    "Senado"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -32449,7 +32558,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "governo-federal-bloqueia-mais-de-126-mil-bd0feb",
@@ -32533,7 +32653,6 @@
   "entidades": [
    "Governo Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -32626,7 +32745,6 @@
    "Rei Philippe",
    "Vooruit"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "BBC World",
@@ -32722,7 +32840,6 @@
    "União Europeia",
    "Itália"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -32809,7 +32926,6 @@
    "Emirados Árabes Unidos",
    "AFP"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -32920,7 +33036,6 @@
    "Narendra Modi",
    "Stellantis"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "SpaceMoney",
@@ -33007,7 +33122,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "justica-dos-eua-altera-diretriz-e-abre-c-be4a3c",
@@ -33082,7 +33209,6 @@
    "Departamento de Justiça dos Estados Unidos",
    "Escritório de Assessoria Jurídica"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -33203,7 +33329,6 @@
    "Irã",
    "Iêmen"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -33334,7 +33459,6 @@
    "Volodymyr Zelensky",
    "Vietnã"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -33458,7 +33582,6 @@
    "Brasil",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "SpaceMoney",
@@ -33479,7 +33602,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "colheita-graos",
+   "arquivo": "colheita-graos.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Colheitadeira em lavoura de grãos (agronegócio, commodities)",
+   "credito": "Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  }
  },
  {
   "id": "oab-aciona-stf-contra-regras-de-precator-38759e",
@@ -33573,7 +33707,6 @@
    "Beto Simonetti",
    "Jaques Wagner"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -33606,7 +33739,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "donald-trump-sedia-cupula-do-g20-na-flor-0dc42a",
@@ -33700,7 +33843,6 @@
    "Xi Jinping",
    "G20"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mundo",
@@ -33787,7 +33929,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "inteligencia-artificial-eleva-demanda-po-b1bae6",
@@ -33861,7 +34013,6 @@
   "entidades": [
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -33876,7 +34027,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  }
  },
  {
   "id": "sinopec-aponta-que-demanda-por-petroleo--179a1f",
@@ -33943,7 +34105,6 @@
    "Wang Pei",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -33958,7 +34119,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "vance-afirma-que-era-do-globalismo-acabo-9b7856",
@@ -34042,7 +34215,6 @@
    "JPMorgan Chase",
    "Anthropic"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -34147,7 +34319,6 @@
    "computadores"
   ],
   "entidades": [],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -34168,7 +34339,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "lula-embarca-para-os-estados-unidos-para-657864",
@@ -34255,7 +34438,6 @@
    "Luiz Inácio Lula da Silva",
    "Xi Jinping"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -34312,7 +34494,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "energia-limpa-para-data-centers-divide-s-adb6ff",
@@ -34388,7 +34581,6 @@
    "Irlanda",
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -34421,7 +34613,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "energia-eolica",
+   "arquivo": "energia-eolica.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Turbinas eólicas (energia renovável)",
+   "credito": "Foto: Crisco 1492 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg"
+  }
  },
  {
   "id": "copom-divulga-ata-e-define-agenda-de-jur-68e3ba",
@@ -34515,7 +34718,6 @@
    "Banco da Inglaterra",
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -34572,7 +34774,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "ucrania-zelenskyy-alerta-aliados-contra--3d46ed",
@@ -34664,7 +34877,6 @@
    "Rússia",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -34679,7 +34891,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "vietna-zera-tarifas-sobre-produtos-indus-48db18",
@@ -34764,7 +34986,6 @@
    "Vietnã",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -34785,7 +35006,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "banco-da-inglaterra-prepara-nova-alta-de-834bf7",
@@ -34872,7 +35105,6 @@
    "Banco da Inglaterra",
    "Comitê de Política Monetária"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -34982,7 +35214,6 @@
    "Neel Kashkari",
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -34991,7 +35222,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "micron-divulga-balanco-trimestral-e-avan-c003d3",
@@ -35090,7 +35333,6 @@
    "Micron Technology",
    "Nvidia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "MarketWatch",
@@ -35117,7 +35359,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "fed-kashkari-diz-que-inflacao-exige-cont-d54aa3",
@@ -35188,7 +35442,6 @@
    "Neel Kashkari",
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -35203,7 +35456,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "italac-compra-ativos-da-rezende-e-entra--5777f1",
@@ -35290,7 +35555,6 @@
    "Italac",
    "Laticínios Rezende"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -35386,7 +35650,6 @@
    "Irã",
    "Guarda Revolucionária do Irã"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "SpaceMoney",
@@ -35425,7 +35688,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "boeing-companhias-aereas-do-vietna-fecha-b11c7b",
@@ -35501,7 +35776,6 @@
    "Sun PhuQuoc Airways",
    "Bloomberg News"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -35612,7 +35886,6 @@
    "Sky News",
    "Reuters"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -35740,7 +36013,6 @@
    "Estados Unidos",
    "Miami"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -35779,7 +36051,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "nutrien-confirma-o-encerramento-de-opera-696385",
@@ -35863,7 +36147,6 @@
   "entidades": [
    "Nutrien"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -35972,7 +36255,6 @@
    "Brasil",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -36017,7 +36299,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "chineses-protestam-em-telhado-de-obra-d-801f05",
@@ -36052,7 +36346,6 @@
    "Sindticcc",
    "Ministério Público do Trabalho"
   ],
-  "foto": null,
   "comentario": null,
   "pt": {
    "titulo": "Chineses protestam em telhado de obra da BYD na Bahia por salários atrasados",
@@ -36248,7 +36541,6 @@
    "STF",
    "Congresso"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "SpaceMoney",
@@ -36408,7 +36700,6 @@
    "Paul Martin",
    "Canadá"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -36508,7 +36799,6 @@
    "Copersucar",
    "Porto de Santos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -36529,7 +36819,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "g20-lula-confirma-reunioes-bilaterais-e--a5fc7f",
@@ -36630,7 +36932,6 @@
    "México",
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -36699,7 +37000,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "chefe-militar-britanico-projeta-escalada-06d811",
@@ -36777,7 +37090,6 @@
    "Otan",
    "Vladimir Putin"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -36792,7 +37104,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "bolsas-da-asia-registram-recuperacao-e-i-9dfa29",
@@ -36868,7 +37190,6 @@
    "Nvidia",
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -36895,7 +37216,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "baker-hughes-vende-unidade-de-sistemas-d-80e600",
@@ -36972,7 +37305,6 @@
    "Baker Hughes",
    "Expro"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -37061,7 +37393,6 @@
    "Houtis",
    "Riad"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -37112,7 +37443,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "dolar-avanca-no-exterior-com-cautela-de--97d505",
@@ -37211,7 +37554,6 @@
   "entidades": [
    "Reuters"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -37298,7 +37640,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-europeu",
+   "arquivo": "banco-central-europeu.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Banco Central Europeu, em Frankfurt (fachada)",
+   "credito": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+  }
  },
  {
   "id": "reino-unido-acusa-russia-de-ataque-ciber-5152bc",
@@ -37380,7 +37734,6 @@
    "Rússia",
    "G20"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -37443,7 +37796,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "trump-sinaliza-ofensiva-contra-o-ira-e-a-94ff19",
@@ -37517,7 +37880,6 @@
    "Irã",
    "Arábia Saudita"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -37640,7 +38002,6 @@
    "António Costa",
    "Xi Jinping"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -37673,7 +38034,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "dow-jones-futuro-abre-em-alta-com-foco-e-506341",
@@ -37776,7 +38149,6 @@
    "S&P 500",
    "Nasdaq Composite"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -37809,7 +38181,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  }
  },
  {
   "id": "renault-geely-consolida-marcas-e-confirm-cfe2d4",
@@ -37899,7 +38282,6 @@
    "Volvo",
    "Renault Geely do Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -37999,7 +38381,6 @@
   "entidades": [
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -38092,6 +38473,16 @@
      "Decisions and statements from the Monetary Policy Committee (Copom)"
     ]
    }
+  },
+  "foto": {
+   "id": "prateleiras-supermercado",
+   "arquivo": "prateleiras-supermercado.jpg",
+   "temas": [
+    "economia"
+   ],
+   "descricao": "Prateleiras de supermercado (preços, inflação, consumo)",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg"
   }
  },
  {
@@ -38181,7 +38572,6 @@
    "Kevin Warsh",
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -38350,7 +38740,6 @@
    "Congresso Nacional",
    "Ministério do Planejamento"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -38514,7 +38903,6 @@
    "Banco do Japão",
    "Banco da Inglaterra"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -38693,7 +39081,6 @@
    "Câmara dos Deputados",
    "Tribunal de Contas da União"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -38724,6 +39111,17 @@
    "pt": "O Congresso Nacional analisa nesta semana vetos presidenciais que barram parcelas de reajustes salariais para servidores de órgãos federais. O governo fundamentou os vetos na Lei de Responsabilidade Fiscal, argumentando que as concessões geram impacto financeiro para mandatos futuros. A discussão ocorre de forma simultânea à tramitação de medidas de ajuste fiscal e à apreciação da Lei de Diretrizes Orçamentárias. Enquanto entidades sindicais defendem a recomposição das perdas inflacionárias e sustentam que os gastos cabem nos limites orçamentários próprios de cada Poder, analisam-se os riscos de expansão das despesas permanentes em um cenário de rigidez fiscal.",
    "en": "The National Congress is reviewing this week presidential vetoes that block portions of salary adjustments for federal employees. The government based the vetoes on the Fiscal Responsibility Law, arguing that the concessions generate financial impacts for future mandates. The discussion takes place simultaneously with the processing of fiscal adjustment measures and the evaluation of the Budget Guidelines Law. While union entities defend the recomposition of inflationary losses and maintain that the expenses fit within each Branch's own budget limits, the risks of expanding permanent expenses in a scenario of fiscal rigidity are analyzed.",
    "em": "2026-12-15T01:17:28Z"
+  },
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
   }
  },
  {
@@ -38804,7 +39202,6 @@
   "entidades": [
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -38819,7 +39216,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "governo-preve-enviar-projeto-sobre-super-56bc23",
@@ -38910,7 +39319,6 @@
    "Congresso Nacional",
    "Supremo Tribunal Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -38925,7 +39333,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "cade-aprova-uniao-de-negocios-de-couros--cbaff1",
@@ -38996,7 +39415,6 @@
    "Viva",
    "Conselho Administrativo de Defesa Econômica"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -39017,7 +39435,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "gado-pasto",
+   "arquivo": "gado-pasto.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Rebanho de gado em pastagem (agropecuária)",
+   "credito": "Foto: Carlos Ebert / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Nelore_cattle_-_12704276665.jpg"
+  }
  },
  {
   "id": "canada-inflacao-anual-desacelera-para-2--217489",
@@ -39106,7 +39535,6 @@
    "Statistics Canada",
    "Banco do Canada"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -39121,7 +39549,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "prateleiras-supermercado",
+   "arquivo": "prateleiras-supermercado.jpg",
+   "temas": [
+    "economia"
+   ],
+   "descricao": "Prateleiras de supermercado (preços, inflação, consumo)",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg"
+  }
  },
  {
   "id": "terras-raras-restricoes-chinesas-elevam--7f3f44",
@@ -39215,7 +39653,6 @@
    "China",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -39236,7 +39673,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "pib-brasileiro-cresce-0-1-em-outubro-ant-bc85fb",
@@ -39306,7 +39755,6 @@
    "Fundação Getulio Vargas",
    "FGV"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -39410,7 +39858,6 @@
    "China",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -39437,7 +39884,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "russia-anuncia-cessar-fogo-na-ucrania-pa-95bef7",
@@ -39531,7 +39990,6 @@
    "Ucrânia",
    "Ministério da Defesa da Rússia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Mundo",
@@ -39558,7 +40016,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "governo-afasta-compra-do-brb-pela-caixa--0a86aa",
@@ -39640,7 +40108,6 @@
    "Daniel Vorcaro",
    "Distrito Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -39797,7 +40264,6 @@
   "entidades": [
    "Raízen"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -39949,7 +40415,6 @@
    "Ibovespa",
    "Vale"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -40036,7 +40501,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "indice-de-precos-ao-consumidor-da-india--bbea42",
@@ -40124,7 +40601,6 @@
   "entidades": [
    "Índia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -40163,7 +40639,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "prateleiras-supermercado",
+   "arquivo": "prateleiras-supermercado.jpg",
+   "temas": [
+    "economia"
+   ],
+   "descricao": "Prateleiras de supermercado (preços, inflação, consumo)",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg"
+  }
  },
  {
   "id": "casa-branca-nao-ha-investigacao-criminal-383731",
@@ -40273,7 +40759,6 @@
    "AP News",
    "The Washington Post"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -40300,7 +40785,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "opep-eleva-projecao-de-producao-de-liqui-502083",
@@ -40396,7 +40893,6 @@
    "Traders Union",
    "Agência Nacional do Petróleo (ANP)"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -40423,7 +40919,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "china-superavit-comercial-caminha-para-r-702c93",
@@ -40497,7 +41005,6 @@
   "entidades": [
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -40506,7 +41013,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "trump-negocia-envio-de-petroleo-bruto-do-b8732e",
@@ -40593,7 +41112,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -40624,6 +41142,18 @@
    "pt": "O anúncio de negociações entre Estados Unidos e China para o envio de petróleo bruto americano com objetivo de refino ilustra a dinâmica comercial pragmática entre as maiores economias globais. Enquanto acordos bilaterais desse porte continuam a redesenhar os fluxos energéticos internacionais, surgem debates sobre a inserção externa do Brasil. Analistas apontam que a condução da política externa e o foco em diretrizes ideológicas podem impactar a competitividade do país e sua participação nas cadeias globais de suprimento, em um momento em que parceiros tradicionais buscam novas parcerias comerciais estratégicas.",
    "en": "The announcement of negotiations between the United States and China for the export of US crude oil for refining illustrates the pragmatic commercial dynamics between the world's largest economies. As bilateral agreements of this scale continue to redraw international energy flows, debates emerge regarding Brazil's external insertion. Analysts point out that the conduct of foreign policy and the focus on ideological guidelines may impact the country's competitiveness and its participation in global supply chains, at a time when traditional partners seek new strategic trade partnerships.",
    "em": "2026-12-15T01:17:29Z"
+  },
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
   }
  },
  {
@@ -40710,7 +41240,6 @@
   "entidades": [
    "Rio Tinto"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -40814,7 +41343,6 @@
    "LSEG",
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -40917,7 +41445,6 @@
   "entidades": [
    "Governo Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Governo Federal",
@@ -41020,7 +41547,6 @@
   "entidades": [
    "Petrobras"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41121,7 +41647,6 @@
   "entidades": [
    "Comissão do Orçamento"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41218,7 +41743,6 @@
    "Gilmar Mendes",
    "Polícia Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41239,7 +41763,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "opep-mantem-projecoes-de-oferta-fora-do--91369a",
@@ -41313,7 +41847,6 @@
    "Opep+",
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -41334,7 +41867,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "btg-pactual-integra-contas-de-clientes-a-4ddf2a",
@@ -41415,7 +41960,6 @@
    "Claude",
    "Grok"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41519,7 +42063,6 @@
   "entidades": [
    "Stellantis"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41628,7 +42171,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -41792,7 +42334,6 @@
    "Raoni Metuktire",
    "Ministério dos Povos Indígenas"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -41819,7 +42360,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "putin-sinaliza-disposicao-para-negociar--48387a",
@@ -41899,7 +42451,6 @@
    "Europa",
    "G20"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -41950,7 +42501,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "sabesp-aprova-programa-de-recompra-de-at-49fd4c",
@@ -42026,7 +42587,6 @@
   "entidades": [
    "Sabesp"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -42127,7 +42687,6 @@
    "Banco Central do Brasil",
    "Jeremy Allaire"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -42228,7 +42787,6 @@
   "entidades": [
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -42285,7 +42843,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "bolsas-de-nova-york-fecham-em-baixa-com--cb6f76",
@@ -42362,7 +42932,6 @@
    "Nova York",
    "Wall Street"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -42503,7 +43072,6 @@
   "entidades": [
    "Vale"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Poder360",
@@ -42640,7 +43208,6 @@
    "Ibovespa",
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Yahoo Finanças (cotações, dados não oficiais)",
@@ -42917,7 +43484,6 @@
    "Comando Vermelho",
    "Irmandade Muçulmana"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -43022,7 +43588,6 @@
   "entidades": [
    "Oracle"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -43126,7 +43691,6 @@
   "entidades": [
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -43147,7 +43711,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "bolsas-dos-eua-recuam-e-testam-patamares-9c11de",
@@ -43228,7 +43804,6 @@
    "S&P 500",
    "Nasdaq Composite"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "MarketWatch",
@@ -43352,7 +43927,6 @@
    "Estados Unidos",
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -43362,7 +43936,19 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": false
+  "seu_bolso": false,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "testamento-de-warren-buffett-destina-mil-529ae8",
@@ -43446,7 +44032,6 @@
    "The Howard G Buffett Foundation",
    "The NoVo Foundation"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -43581,7 +44166,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -43602,7 +44186,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "energia-eolica-offshore-oito-estados-pro-7a3114",
@@ -43685,7 +44281,6 @@
    "Nova York",
    "Nova Jersey"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -43706,7 +44301,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "energia-eolica",
+   "arquivo": "energia-eolica.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Turbinas eólicas (energia renovável)",
+   "credito": "Foto: Crisco 1492 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg"
+  }
  },
  {
   "id": "tim-aprova-distribuicao-de-r-435-milhoes-3d73a6",
@@ -43799,7 +44405,6 @@
    "TIM",
    "TIMS3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -43914,7 +44519,6 @@
    "Sting",
    "Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -44017,7 +44621,6 @@
    "Nvidia",
    "Donald Trump"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -44044,7 +44647,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "etfs-na-b3-superam-1-milhao-de-investido-f30b01",
@@ -44114,7 +44729,6 @@
   "entidades": [
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "ativovirtual.com.br",
@@ -44263,7 +44877,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -44278,7 +44891,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "donald-trump-pressiona-lideres-do-g20-po-925d73",
@@ -44354,7 +44979,6 @@
    "China",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -44460,7 +45084,6 @@
    "Departamento Nacional de Estatísticas da China",
    "Wind"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "CNBC Markets",
@@ -44481,7 +45104,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "eua-e-india-assinam-acordo-comercial-bil-57181a",
@@ -44562,7 +45197,6 @@
    "Estados Unidos",
    "Índia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -44625,7 +45259,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "ibovespa-mercados-monitoram-ata-do-copom-76df63",
@@ -44706,7 +45352,6 @@
    "Banco Central",
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Estadão",
@@ -44856,6 +45501,17 @@
      "Exchange rate behavior and foreign capital flows directed toward the local stock market."
     ]
    }
+  },
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
   }
  },
  {
@@ -44949,7 +45605,6 @@
    "Atlantic Council",
    "Casa Branca"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -44964,7 +45619,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "banco-central-divulga-ata-da-283a-reunia-f3a4ed",
@@ -45052,7 +45719,6 @@
    "Banco Central do Brasil",
    "Copom"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Banco Central do Brasil",
@@ -45067,7 +45733,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "policia-federal-cumpre-mandados-contra-e-41c295",
@@ -45167,7 +45844,6 @@
    "Daniel Vorcaro",
    "Edson Fachin"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -45302,7 +45978,6 @@
    "Comissão de Valores Mobiliários",
    "Daniel Vorcaro"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -45406,7 +46081,6 @@
    "SK Hynix",
    "Samsung Electronics"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -45439,7 +46113,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  }
  },
  {
   "id": "mercados-reagem-com-cautela-ao-custo-da--9de0a9",
@@ -45516,7 +46201,6 @@
   "entidades": [
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -45531,7 +46215,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "petrobras-recebe-r-9-7-bilhoes-em-parcel-28b47f",
@@ -45606,7 +46302,6 @@
    "Petrobras",
    "Comissão de Valores Mobiliários"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -45722,7 +46417,6 @@
   "entidades": [
    "IBGE"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência de Notícias - IBGE",
@@ -45743,7 +46437,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "colheita-graos",
+   "arquivo": "colheita-graos.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Colheitadeira em lavoura de grãos (agronegócio, commodities)",
+   "credito": "Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  }
  },
  {
   "id": "astrazeneca-anuncia-compra-da-rhythm-pha-bbb41b",
@@ -45818,7 +46523,6 @@
    "AstraZeneca",
    "Rhythm Pharmaceuticals"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -45924,7 +46628,6 @@
    "China",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -45957,7 +46660,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "colheita-graos",
+   "arquivo": "colheita-graos.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Colheitadeira em lavoura de grãos (agronegócio, commodities)",
+   "credito": "Foto: Michael Gäbler / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg"
+  }
  },
  {
   "id": "taxas-dos-dis-caem-apos-ata-do-copom-e-r-614ebb",
@@ -46056,7 +46770,6 @@
    "Copom",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -46095,7 +46808,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "comissao-aprova-mp-que-cria-o-programa-d-c6ff7f",
@@ -46204,7 +46928,6 @@
    "Brasil",
    "G1"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -46244,7 +46967,19 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": true
+  "seu_bolso": true,
+  "foto": {
+   "id": "cedula-20-reais",
+   "arquivo": "cedula-20-reais.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "politica"
+   ],
+   "descricao": "Cédula de 20 reais (dinheiro, renda, preços)",
+   "credito": "Foto: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg"
+  }
  },
  {
   "id": "ibovespa-recua-0-31-apos-divulgacao-da-a-8b9575",
@@ -46345,7 +47080,6 @@
    "VEJA",
    "GPS Brasília"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "VEJA",
@@ -46408,7 +47142,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "stf-mantem-inicio-da-escala-5x2-a-partir-f12e1b",
@@ -46525,7 +47270,6 @@
    "Entidades empresariais",
    "Sindicatos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -46690,7 +47434,6 @@
    "G20",
    "África do Sul"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Mundo",
@@ -46835,7 +47578,6 @@
    "Governadores",
    "Prefeitos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Poder",
@@ -46857,7 +47599,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "camara-pauta-ampliacao-do-simples-e-faze-8fcdaa",
@@ -46942,7 +47695,6 @@
    "Câmara dos Deputados",
    "Ministério da Fazenda"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -47061,7 +47813,6 @@
    "Motiva",
    "Governo de São Paulo"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -47168,7 +47919,6 @@
    "Ibovespa",
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Yahoo Finanças (cotações, dados não oficiais)",
@@ -47581,7 +48331,6 @@
    "Governo Federal",
    "Congresso Nacional"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -47691,7 +48440,6 @@
    "Supremo Tribunal Federal",
    "Conselho Nacional de Justiça"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -47754,7 +48502,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "stf-atinge-7-a-0-em-favor-da-constitucio-e5e58b",
@@ -47840,7 +48598,6 @@
    "Supremo Tribunal Federal",
    "Jair Bolsonaro"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -47897,7 +48654,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "senado-amplia-lei-da-reciprocidade-econo-1a6930",
@@ -47992,7 +48759,6 @@
    "Flávio Arns",
    "Presidência da República"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -48023,6 +48789,17 @@
    "pt": "A aprovação do projeto que amplia a Lei da Reciprocidade Econômica insere novos instrumentos na política comercial brasileira, permitindo respostas a barreiras externas por meio de restrições a capitais e contratos públicos. Enquanto defensores apontam o fortalecimento da capacidade de negociação do país e o estímulo a produtos nacionais com margens de preferência maiores, o debate econômico envolve questionamentos sobre os reflexos dessas medidas na atração de investimentos estrangeiros e na integração internacional, em um momento em que a previsibilidade regulatória é central para o setor produtivo.",
    "en": "The approval of the bill expanding the Economic Reciprocity Law introduces new instruments into Brazilian trade policy, allowing responses to external barriers through restrictions on capital and public contracts. While supporters point to the strengthening of the country's negotiating capacity and the stimulus for domestic products with higher preference margins, the economic debate involves questions regarding the impact of these measures on attracting foreign investment and international integration, at a time when regulatory predictability is central to the productive sector.",
    "em": "2026-12-16T15:17:20Z"
+  },
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
   }
  },
  {
@@ -48120,7 +48897,6 @@
    "Congresso Nacional",
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "TV Sim Brasil",
@@ -48298,7 +49074,6 @@
    "FMI",
    "Argentina"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -48384,7 +49159,6 @@
    "Jensen Huang",
    "Nvidia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -48411,7 +49185,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "trump-encerra-g20-e-diz-que-putin-quer-a-ebfee5",
@@ -48505,7 +49291,6 @@
    "Emmanuel Macron",
    "Xi Jinping"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "BBC World",
@@ -48532,7 +49317,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "kremlin",
+   "arquivo": "kremlin.jpg",
+   "temas": [
+    "geopolitica"
+   ],
+   "descricao": "Kremlin, em Moscou, à noite (Rússia)",
+   "credito": "Foto: Diego Delso / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg"
+  }
  },
  {
   "id": "trump-condiciona-regras-de-inteligencia--712412",
@@ -48611,7 +49406,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -48638,7 +49432,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "china-reforma-politica-tributaria-e-busc-a2cbef",
@@ -48719,7 +49525,6 @@
    "Natixis",
    "Bloomberg Economics"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -48740,7 +49545,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "eua-restringem-chips-a-china-e-pequim-re-b64c90",
@@ -48830,7 +49647,6 @@
    "Sean Stein",
    "Conselho Empresarial EUA-China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -48857,7 +49673,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "bank-indonesia-eleva-taxa-de-juros-para--4de2f9",
@@ -48960,7 +49788,6 @@
    "Seema Shah",
    "Reuters"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -49072,7 +49899,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -49081,7 +49907,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "vice-presidente-alckmin-sanciona-lei-que-eb631d",
@@ -49185,7 +50023,6 @@
    "investidores",
    "Diário Oficial da União"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -49267,6 +50104,17 @@
      "Impact on inflation and credit in the short term, as noted by experts."
     ]
    }
+  },
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
   }
  },
  {
@@ -49348,7 +50196,6 @@
    "Bank of America",
    "Ibovespa"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -49445,6 +50292,17 @@
      "Economic activity indicators and corporate balance sheets listed on B3."
     ]
    }
+  },
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
   }
  },
  {
@@ -49515,7 +50373,6 @@
    "Federal Reserve",
    "FactSet"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -49624,7 +50481,6 @@
    "Reuters",
    "Palácio do Planalto"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -49655,6 +50511,17 @@
    "pt": "O atual embate comercial entre Brasil e Estados Unidos traz preocupações para a economia nacional. Diante de tarifas adotadas pelo governo norte-americano, a administração federal avalia medidas de retaliação, como a elevação de tributos sobre remessas ao exterior e restrições à exportação de minerais críticos. A escalada de tensões, em vez de buscar o apaziguamento, pode resultar em maiores dificuldades para o país. É fundamental observar os desdobramentos dessas negociações e o impacto que potenciais barreiras comerciais podem gerar nos setores envolvidos, sem comprometer a estabilidade das relações econômicas internacionais.",
    "en": "The current trade clash between Brazil and the United States raises concerns for the national economy. In response to tariffs adopted by the US government, the federal administration is considering retaliatory measures, such as increasing taxes on remittances abroad and restrictions on the export of critical minerals. Escalating tensions, rather than seeking appeasement, could result in greater difficulties for the country. It is essential to observe the developments of these negotiations and the impact that potential trade barriers may generate on the sectors involved, without compromising the stability of international economic relations.",
    "em": "2026-12-17T18:17:15Z"
+  },
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
   }
  },
  {
@@ -49755,7 +50622,6 @@
    "Justiça Eleitoral",
    "Novo-PR"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -49842,7 +50708,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "lideres-de-15-partidos-anunciam-apoio-a--31eb9a",
@@ -49941,7 +50817,6 @@
    "MDB",
    "PSD"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -50077,7 +50952,6 @@
    "Virgínia",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -50116,7 +50990,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "uniao-europeia-e-india-assinam-acordo-de-cd5e4b",
@@ -50221,7 +51107,6 @@
    "Bruxelas",
    "Comissão Europeia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -50403,7 +51288,6 @@
    "Federal Trade Commission",
    "Estados Unidos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -50442,7 +51326,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  }
  },
  {
   "id": "camara-aprova-estatuto-do-aprendiz-e-tex-d11922",
@@ -50529,7 +51424,6 @@
    "Câmara dos Deputados",
    "Luiz Inácio Lula da Silva"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -50562,7 +51456,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "camara-aprova-urgencia-para-projeto-de-l-200ae7",
@@ -50638,7 +51543,6 @@
   "entidades": [
    "Câmara dos Deputados"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -50760,7 +51664,6 @@
    "ONGC",
    "Venezuela"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -50859,7 +51762,6 @@
    "ABC News",
    "NBC News"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -50991,7 +51893,6 @@
    "CNA",
    "Dealroom"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -51098,7 +51999,6 @@
    "S&P 500",
    "Nasdaq"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -51221,7 +52121,6 @@
   "entidades": [
    "Bradesco"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -51338,7 +52237,6 @@
    "Guarda Revolucionária do Irã",
    "Estreito de Ormuz"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -51395,7 +52293,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "fechamento-2026-12-16",
@@ -51451,7 +52361,6 @@
    "Ibovespa",
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Yahoo Finanças (cotações, dados não oficiais)",
@@ -51870,7 +52779,6 @@
    "Aneel",
    "Itaipu"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -51897,7 +52805,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "americanas-acao-dispara-apos-acordo-com--46845d",
@@ -51984,7 +52904,6 @@
    "Americanas",
    "Receita Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -52086,7 +53005,6 @@
    "Cade",
    "Luiz Inácio Lula da Silva"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -52131,7 +53049,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "argentina-entra-em-recessao-tecnica-com--9113cf",
@@ -52235,7 +53164,6 @@
    "Instituto Nacional de Estadística y Censos (INDEC)",
    "Javier Milei"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "BBC News Brasil",
@@ -52331,7 +53259,6 @@
    "JHSF",
    "JHSF Capital"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -52438,7 +53365,6 @@
    "ABESO",
    "ANME"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -52561,7 +53487,6 @@
    "Alliance for Automotive Innovation",
    "Ministério das Relações Exteriores da China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -52736,7 +53661,6 @@
    "Wellington Fagundes",
    "Randolfe Rodrigues"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -52775,7 +53699,18 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "governo-ve-aliquota-de-10-5-da-cbs-como--e9469e",
@@ -52868,7 +53803,6 @@
    "Eduardo Braga",
    "Fundo Monetário Internacional"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -52982,7 +53916,6 @@
    "Conselho Monetário Nacional",
    "Tesouro Nacional"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -53004,7 +53937,18 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": true
+  "seu_bolso": true,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "diretor-do-banco-central-relatou-pressao-02bb05",
@@ -53099,7 +54043,6 @@
    "Hugo Motta",
    "Davi Alcolumbre"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -53194,7 +54137,6 @@
   "entidades": [
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Estadão",
@@ -53209,7 +54151,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "china-e-eua-trabalharao-para-prorrogar-t-6c9cb3",
@@ -53285,7 +54238,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -53312,7 +54264,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "eua-definem-h200-da-nvidia-como-limite-p-6ce25e",
@@ -53402,7 +54366,6 @@
    "Estados Unidos",
    "China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -53429,7 +54392,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "banco-central-reduz-projecao-de-crescime-8632b8",
@@ -53528,7 +54503,6 @@
    "IBGE",
    "Governo Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -53699,7 +54673,6 @@
    "Polícia Federal",
    "Primeiro Comando da Capital"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Banco Central do Brasil",
@@ -53821,7 +54794,6 @@
    "Nvidia",
    "AP News"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "AP News",
@@ -53842,7 +54814,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  }
  },
  {
   "id": "banco-da-inglaterra-mantem-juros-em-4-e--32f675",
@@ -53942,7 +54926,6 @@
    "Reuters",
    "Irã"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -54107,7 +55090,6 @@
    "China",
    "União Europeia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -54158,7 +55140,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  }
  },
  {
   "id": "fed-hammack-ve-necessidade-de-mais-altas-a9d0f7",
@@ -54234,7 +55228,6 @@
    "Federal Reserve",
    "Fomc"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -54255,7 +55248,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "bce-eleva-taxa-de-referencia-em-0-25-pon-b9d4ce",
@@ -54359,7 +55364,6 @@
    "Eurozona",
    "Europa"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -54404,7 +55408,19 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-europeu",
+   "arquivo": "banco-central-europeu.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Banco Central Europeu, em Frankfurt (fachada)",
+   "credito": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+  }
  },
  {
   "id": "banco-central-aponta-chance-de-67-de-est-599955",
@@ -54485,7 +55501,6 @@
    "Banco Central",
    "Itaú"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -54609,7 +55624,6 @@
    "Gabriel Galípolo",
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -54630,7 +55644,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "durigan-preve-deficit-de-ate-r-60-bi-em--90c7c1",
@@ -54717,7 +55742,6 @@
    "Jorge Goetten",
    "Republicanos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Economia",
@@ -54751,7 +55775,18 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": false
+  "seu_bolso": false,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "acoes-de-semicondutores-impulsionam-alta-890658",
@@ -54830,7 +55865,6 @@
    "S&P 500",
    "Nasdaq"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -54875,7 +55909,17 @@
     "tipo": "noticia"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "bolsa-nova-york",
+   "arquivo": "bolsa-nova-york.jpg",
+   "temas": [
+    "mercados"
+   ],
+   "descricao": "Fachada da Bolsa de Valores de Nova York",
+   "credito": "Foto: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+  }
  },
  {
   "id": "fazenda-anuncia-plano-para-brb-segregaca-e7259d",
@@ -54981,7 +56025,6 @@
    "Governo do Distrito Federal",
    "Agência Brasil"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -55096,7 +56139,6 @@
    "Comissão Mista de Orçamento",
    "Congresso Nacional"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -55166,7 +56208,18 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": false
+  "seu_bolso": false,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "comissao-europeia-aplica-multa-recorde-a-4dbf21",
@@ -55248,7 +56301,6 @@
    "TikTok",
    "União Europeia"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -55368,7 +56420,6 @@
    "Ministério da Fazenda",
    "Banco Central"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -55493,7 +56544,6 @@
    "Ministério da Fazenda",
    "Dario Durigan"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -55509,7 +56559,18 @@
    }
   ],
   "comentario": null,
-  "seu_bolso": true
+  "seu_bolso": true,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "governo-lula-anuncia-marcio-elias-rosa-c-77cb6a",
@@ -55589,7 +56650,6 @@
    "Ministério da Defesa",
    "Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC)"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -55676,7 +56736,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "stf-forma-maioria-para-barrar-pautas-bom-36dd9c",
@@ -55747,7 +56818,6 @@
    "Supremo Tribunal Federal",
    "Gilmar Mendes"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -55780,7 +56850,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "lula-confirma-alexandre-padilha-na-saude-26ba4a",
@@ -55858,7 +56938,6 @@
    "Nísia Trindade",
    "Dilma Rousseff"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -55921,7 +57000,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  }
  },
  {
   "id": "trump-manifesta-descontentamento-com-kev-502987",
@@ -56003,7 +57093,6 @@
    "Kevin Warsh",
    "Federal Reserve"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -56018,7 +57107,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  }
  },
  {
   "id": "conselho-do-fgts-reduz-juros-do-minha-ca-73cbf2",
@@ -56097,7 +57198,6 @@
    "Conselho Curador do FGTS",
    "Minha Casa, Minha Vida"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -56219,7 +57319,6 @@
    "Câmara dos Representantes",
    "Senado dos EUA"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -56316,7 +57415,6 @@
    "economia"
   ],
   "entidades": [],
-  "foto": null,
   "fontes": [
    {
     "nome": "Poder360",
@@ -56457,7 +57555,6 @@
    "B3",
    "Ministério de Portos e Aeroportos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -56607,7 +57704,6 @@
    "Banco Central",
    "Gabriel Galípolo"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -56628,7 +57724,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "suzano-preve-investimentos-de-r-10-bilho-79b98e",
@@ -56705,7 +57812,6 @@
    "Suzano",
    "Arbex"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -56801,7 +57907,6 @@
   "entidades": [
    "Golfo Pérsico"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Valor Econômico",
@@ -56834,7 +57939,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "congresso-derruba-11-vetos-de-lula-em-ul-8ac468",
@@ -56949,7 +58066,6 @@
    "Congresso Nacional",
    "Luiz Inácio Lula da Silva"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Política",
@@ -56970,7 +58086,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "gol-obtem-garantia-para-destravar-empres-e5ff07",
@@ -57045,7 +58172,6 @@
    "Gol",
    "BNDES"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -57116,7 +58242,6 @@
    "Ibovespa",
    "B3"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Yahoo Finanças (cotações, dados não oficiais)",
@@ -57590,7 +58715,6 @@
    "Reuters",
    "Yahoo Finance"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -57611,7 +58735,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "bolsa-nova-york",
+   "arquivo": "bolsa-nova-york.jpg",
+   "temas": [
+    "mercados"
+   ],
+   "descricao": "Fachada da Bolsa de Valores de Nova York",
+   "credito": "Foto: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+  }
  },
  {
   "id": "maduro-comparece-a-tribunal-nos-eua-e-de-1d4eb2",
@@ -57701,7 +58835,6 @@
    "Estados Unidos",
    "Venezuela"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "g1 Mundo",
@@ -57817,7 +58950,6 @@
    "Edson Fachin",
    "Senado Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
@@ -57928,7 +59060,6 @@
    "Supremo Tribunal Federal",
    "Senado Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -57949,7 +59080,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "nike-registra-queda-de-31-no-lucro-do-se-2ef7db",
@@ -58020,7 +59162,6 @@
    "Nike",
    "FactSet"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -58140,7 +59281,6 @@
    "Febraban",
    "ABBC"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Poder",
@@ -58161,7 +59301,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  }
  },
  {
   "id": "stf-gilmar-mendes-pede-sessao-urgente-pa-239f23",
@@ -58249,7 +59400,6 @@
    "TSE",
    "TRE-PR"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Agência Brasil",
@@ -58276,7 +59426,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  }
  },
  {
   "id": "motta-adia-votacao-do-simples-nacional-e-3b0db7",
@@ -58366,7 +59526,6 @@
    "Câmara dos Deputados",
    "Governo Federal"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "InfoMoney",
@@ -58475,7 +59634,6 @@
   "entidades": [
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -58490,7 +59648,17 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "prateleiras-supermercado",
+   "arquivo": "prateleiras-supermercado.jpg",
+   "temas": [
+    "economia"
+   ],
+   "descricao": "Prateleiras de supermercado (preços, inflação, consumo)",
+   "credito": "Foto: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Supermarket_in_recife,_pernambuco,_Brazil.jpg"
+  }
  },
  {
   "id": "cambio-iene-cai-com-expectativa-de-alta--ed4500",
@@ -58565,7 +59733,6 @@
   "entidades": [
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -58666,7 +59833,6 @@
    "Kazuo Ueda",
    "Bank of America"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "CNBC Economy",
@@ -58765,7 +59931,6 @@
   "entidades": [
    "Irã"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Al Jazeera",
@@ -58780,7 +59945,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  }
  },
  {
   "id": "investidores-estrangeiros-retiram-recurs-dff714",
@@ -58874,7 +60051,6 @@
    "investidores estrangeiros",
    "Canal MyNews"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Canal MyNews",
@@ -58967,7 +60143,6 @@
   "entidades": [
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -59100,7 +60275,6 @@
   "entidades": [
    "Banco do Japão"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -59204,7 +60378,6 @@
    "Departamento de Estado dos EUA",
    "Ministério das Relações Exteriores da China"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "The Guardian World",
@@ -59225,7 +60398,19 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "pequim",
+   "arquivo": "pequim.jpg",
+   "temas": [
+    "geopolitica",
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Vista de Pequim, capital da China",
+   "credito": "Foto: N509FZ / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_from_the_southeast_(20210907094201).jpg"
+  }
  },
  {
   "id": "congresso-derruba-18-vetos-e-restabelece-d2c334",
@@ -59327,7 +60512,6 @@
    "Senado Federal",
    "Tribunal de Contas da União"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Money Times",
@@ -59354,7 +60538,18 @@
     "tipo": "checagem"
    }
   ],
-  "comentario": null
+  "comentario": null,
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  }
  },
  {
   "id": "totalenergies-e-nextdecade-anunciam-dese-7f4b1d",
@@ -59466,7 +60661,6 @@
    "Business Wire",
    "marketscreener.com"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Reuters",
@@ -59561,7 +60755,6 @@
    "Ambipar",
    "Renato Ferreira dos Santos"
   ],
-  "foto": null,
   "fontes": [
    {
     "nome": "Folha Mercado",
