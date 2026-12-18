@@ -5233,6 +5233,24 @@
     "titulo": "Pix bate recorde com 330,5 milhões de transações em um único dia",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlBuU1FBZmpJY19SNV92RHBiVjd4Tk54QWdMbUtZcThDeDNwTlhJb1A4MEhfaGQ4eFFJc2daRmN5M1o2dGdQSWZxZHp0eUdFczNzM3hMdTZMSW1rb255RTg3cTlobGdvNXhhWUxib05oT3hBZDZVV0R6b0hTa1RyRnhGN2w3cE5obE9ZWGwzMA?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um único dia",
+    "url": "https://www.moneytimes.com.br/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-unico-dia-mlem/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWpEWFRjLWZxMmN6QzFyVTE5d25Rd0phdEstRmlZQWY5RVhiTHctd0pDTm9uMDlQUmsybDZlOE5fOC1ScFB5R1pPcEFTTHZOQlBCX2htbW45N3FQUkJ3S2lDWUlzX29hMnZIcXJQTWZXc1NqWkwwSHhmZmtxTFd3SjhTa2JPcnB5aG5MZm5rOHpsdFFSUTJXVy1tcThsM2Fra3FvcGJFR0xqa1o0cWxWS0lxNmVfVFBjeE5r?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null,
@@ -8728,76 +8746,6 @@
    }
   ],
   "comentario": null
- },
- {
-  "id": "pix-supera-330-milhoes-de-transacoes-em--732be0",
-  "slug": "pix-supera-330-milhoes-de-transacoes-em-um-unico-dia-732be0",
-  "publicado_em": "2026-12-08T12:47:57Z",
-  "atualizado_em": "2026-12-08T12:47:57Z",
-  "tema": "economia",
-  "regiao": "brasil",
-  "relevancia": 7,
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "Pix supera 330 milhões de transações em um único dia",
-   "linha_fina": "Sistema de pagamentos instantâneos do Banco Central registrou nova marca histórica de operações em 24 horas.",
-   "corpo": [
-    "O Pix estabeleceu um novo recorde de movimentações diárias na última sexta-feira (4), ultrapassando a marca de 330 milhões de transações em um intervalo de 24 horas.",
-    "Segundo dados divulgados pelas fontes e pelo Banco Central, a ferramenta de pagamentos instantâneos atingiu 330,5 milhões de operações direcionadas a usuários finais no período."
-   ],
-   "por_que_importa": "O volume de transações pelo Pix serve como termômetro para a atividade econômica e a digitalização dos meios de pagamento no país.",
-   "o_que_nao_se_confirmou": []
-  },
-  "en": {
-   "titulo": "Pix exceeds 330 million transactions in a single day",
-   "linha_fina": "Central Bank's instant payment system registers a new historical record of operations in 24 hours.",
-   "corpo": [
-    "The Pix system set a new daily transaction record last Friday (4), surpassing 330 million operations within a 24-hour period.",
-    "According to data released by sources and the Central Bank, the instant payment tool reached 330.5 million transfers made to end users during the day."
-   ],
-   "por_que_importa": "The volume of transactions through Pix serves as an indicator for economic activity and the digitalization of payment methods in the country.",
-   "o_que_nao_se_confirmou": []
-  },
-  "chapeu": {
-   "pt": "Banco Central",
-   "en": "Central Bank"
-  },
-  "empresa": null,
-  "tags": [
-   "pix",
-   "banco-central",
-   "economia",
-   "pagamentos"
-  ],
-  "entidades": [
-   "Banco Central"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Folha Mercado",
-    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia.shtml",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Money Times",
-    "titulo": "Pix bate recorde e supera 330 milhões de transações em um único dia",
-    "url": "https://www.moneytimes.com.br/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-unico-dia-mlem/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Pix bate recorde e supera 330 milhões de transações em um dia",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcWpEWFRjLWZxMmN6QzFyVTE5d25Rd0phdEstRmlZQWY5RVhiTHctd0pDTm9uMDlQUmsybDZlOE5fOC1ScFB5R1pPcEFTTHZOQlBCX2htbW45N3FQUkJ3S2lDWUlzX29hMnZIcXJQTWZXc1NqWkwwSHhmZmtxTFd3SjhTa2JPcnB5aG5MZm5rOHpsdFFSUTJXVy1tcThsM2Fra3FvcGJFR0xqa1o0cWxWS0lxNmVfVFBjeE5r?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null,
-  "seu_bolso": true
  },
  {
   "id": "trump-ameaca-cortar-ajuda-a-ucrania-em-i-8db0fd",
@@ -59392,6 +59340,127 @@
     "titulo": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONW5GUDVrdWtWVHNJNURlVWh4bnA5WDAwX2RPWV9NRDZuQllBOGI4U1l2a2piUFJnSXp4S0JuWjNkZlF6S2pIWnlZTlJFSWdSSnRzMm9jbF9Xa20xMHRCNjA2NXgzVkpFdkstODF6aldYblEwcEVEcjBXT2FLcTVxSVI3TXlCMGEtay1ZSnduRG9KSkwxUFk2NUMtRU9aRml5bDd6d0JQSExrWUs2MXVWZUQ5V1Z6X1Q3cktreS05Z0lyeWtEWk9LM2U4Wm5zQ3VweHZvRGE3azd1Z3p4RDNlaG41WGY3MElD0gH3AUFVX3lxTE9vQUFuLURLZzZWamJxdUcwTDJLbGpyTTlacTFsdDZ2Z3l4YkUwdF8zWEZFVmlNeWJhR1hodEkzRThkOVVtVTJjQWR3dk1QNFJaM3VTT2VDZUZSRDBfQnE5OEk0Y29RTHpnbHpfUkNCOUpQZzZBdUE3MjJYX21aWmdqWXFheENYM3d2WDZxYW5zOW5VRzdTX2JJQjBJQWltQVF6WnFoS0hUQnZsSVNwalhubjJFM3F4UHIxRkt1T3BHcU1OYUE2UXpKV3dnM2RJa2FneGxhcmJ6RGZRY3FpcXJ3TExRZjhHbFdZNjlUazNNaTVJekJXdUU?oc=5",
     "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "totalenergies-e-nextdecade-anunciam-dese-7f4b1d",
+  "slug": "totalenergies-e-nextdecade-anunciam-desenvolvimento-de-tres-novos-tren-7f4b1d",
+  "publicado_em": "2026-12-18T08:50:14Z",
+  "atualizado_em": "2026-12-18T08:50:14Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "commodities",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "TotalEnergies e NextDecade anunciam desenvolvimento de três novos trens no Rio Grande LNG",
+   "linha_fina": "As empresas firmaram acordo para ampliar a capacidade de produção de GNL no complexo texano.",
+   "corpo": [
+    "TotalEnergies e NextDecade anunciaram, por meio de comunicado conjunto, a assinatura de um acordo para desenvolver três trens adicionais no complexo Rio Grande LNG, localizado no Texas, Estados Unidos. A notícia foi divulgada pela Reuters e pelo Business Wire.",
+    "O Rio Grande LNG já possui cinco trens em operação ou em fase avançada de construção; a inclusão dos três novos trens aumentará a capacidade de produção de gás natural liquefeito (GNL) do projeto. A participação acionária de cada empresa, a capacidade exata dos novos trens, o cronograma de construção e os detalhes de financiamento não foram revelados.",
+    "A expansão ocorre em um cenário de crescente demanda global por GNL, impulsionada pela transição energética e pela busca por combustíveis menos emissores de carbono. O aumento da oferta dos EUA pode influenciar os preços internacionais do gás, o que, por sua vez, pode impactar os custos de importação de energia no Brasil.",
+    "As empresas ainda precisam obter as aprovações regulatórias necessárias nos Estados Unidos antes de iniciar a construção dos novos trens. Não há informações sobre parceiros financeiros adicionais ou condições de financiamento específicas."
+   ],
+   "por_que_importa": "A ampliação da capacidade de GNL dos EUA pode alterar os preços internacionais do gás, afetando indiretamente os custos de energia importada pelo Brasil e, consequentemente, a conta de energia de consumidores e indústrias.",
+   "o_que_nao_se_confirmou": [
+    "Participação acionária exata de cada empresa nos novos trens.",
+    "Capacidade de produção dos trens adicionais.",
+    "Cronograma de construção e início de operação.",
+    "Detalhes de financiamento e possíveis parceiros adicionais.",
+    "Aprovações regulatórias necessárias."
+   ],
+   "sabemos": [
+    "TotalEnergies e NextDecade assinaram um acordo de desenvolvimento conjunto de três trens adicionais no complexo Rio Grande LNG.",
+    "O anúncio foi divulgado pela Reuters e por comunicado de imprensa distribuído via Business Wire."
+   ],
+   "em_aberto": [
+    "Participação acionária exata de cada empresa nos novos trens.",
+    "Capacidade de produção dos trens adicionais.",
+    "Cronograma de construção e início de operação.",
+    "Detalhes de financiamento e possíveis parceiros adicionais.",
+    "Aprovações regulatórias necessárias."
+   ],
+   "anote": [],
+   "entenda": [
+    "Um \"trem\" de GNL é uma unidade industrial que inclui todas as etapas de liquefação do gás natural, desde a recepção até o resfriamento e a armazenagem em tanques criogênicos.",
+    "O Rio Grande LNG é um complexo localizado na costa do Golfo do México, projetado para exportar GNL produzido a partir de gás natural extraído nos Estados Unidos."
+   ],
+   "contexto": [
+    "O Rio Grande LNG, desenvolvido pela NextDecade, é um dos maiores projetos de exportação de GNL dos EUA, contribuindo para a rápida expansão da capacidade exportadora americana.",
+    "TotalEnergies tem buscado ampliar sua presença no mercado global de GNL, diversificando sua matriz energética e atendendo ao aumento da demanda internacional."
+   ]
+  },
+  "en": {
+   "titulo": "TotalEnergies and NextDecade announce three new LNG trains at Rio Grande LNG",
+   "linha_fina": "The firms signed a deal to expand U.S. LNG production capacity at the Texas project.",
+   "corpo": [
+    "TotalEnergies and NextDecade announced, via a joint press release, that they have signed an agreement to develop three additional trains at the Rio Grande LNG complex in Texas, United States. The news was reported by Reuters and Business Wire.",
+    "Rio Grande LNG already has five trains in operation or in advanced construction; adding three more trains will increase the project's liquefied natural gas (LNG) production capacity. The exact equity split between the companies, the capacity of the new trains, the construction timeline, and financing details were not disclosed.",
+    "The expansion comes amid a growing global demand for LNG, driven by the energy transition and the search for lower‑carbon fuels. Increased U.S. supply could affect international gas prices, which may in turn influence Brazil's imported energy costs and, consequently, consumer and industrial energy bills.",
+    "Both companies still need to secure the required U.S. regulatory approvals before construction can begin. No information was provided about additional financial partners or specific financing terms."
+   ],
+   "por_que_importa": "The added U.S. LNG capacity could shift global gas prices, indirectly affecting Brazil's energy import costs and the price of electricity for households and businesses.",
+   "o_que_nao_se_confirmou": [
+    "Exact equity share of each company in the new trains.",
+    "Production capacity of the additional trains.",
+    "Construction schedule and start of operations.",
+    "Financing details and possible additional partners.",
+    "Necessary regulatory approvals."
+   ],
+   "sabemos": [
+    "TotalEnergies and NextDecade signed a joint development agreement for three additional trains at the Rio Grande LNG complex.",
+    "The announcement was reported by Reuters and a press release distributed via Business Wire."
+   ],
+   "em_aberto": [
+    "Exact equity share of each company in the new trains.",
+    "Production capacity of the additional trains.",
+    "Construction schedule and start of operations.",
+    "Financing details and possible additional partners.",
+    "Necessary regulatory approvals."
+   ],
+   "anote": [],
+   "entenda": [
+    "An LNG \"train\" is an industrial unit that includes all steps of natural gas liquefaction, from intake to cooling and storage in cryogenic tanks.",
+    "Rio Grande LNG is a Texas‑based export hub designed to ship LNG produced from U.S. natural gas resources."
+   ],
+   "contexto": null
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "energia",
+   "lng",
+   "totalenergies",
+   "nextdecade",
+   "gas",
+   "us"
+  ],
+  "entidades": [
+   "TotalEnergies",
+   "NextDecade",
+   "Rio Grande LNG",
+   "Reuters",
+   "Business Wire",
+   "marketscreener.com"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXRaX1FyaXNpSWdmZ3BPNWJIZUcySU0wdEhXWXVwZWhUMk05N2Z6QkxxUUdxTTVCSkpiLUk1cVVaQjIyT05zak5yZ1V5aDloY2ZQeFYwd1ppNWZGeFE3cVcyaEJNdmp3YmNBMWI0bWRoQW9LRFpjcV9sOGNGdEdfVGtSWS1SM1FuVm14bk1NOWthdXdGODJYZG52Y24zbnNPSVZoLWEzNXlxRTVCTVFOZ3lFNDF5NkRXNGFtMXRDdWdBUzdt?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null

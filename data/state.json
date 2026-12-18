@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-18",
-  "chamadas": 93,
+  "chamadas": 102,
   "com_busca": 0
  },
  "editorial": {
@@ -25,6 +25,11 @@
     "artigo": "stf-forma-maioria-para-barrar-pautas-bom-36dd9c",
     "etapa": "aguardando_opiniao",
     "criado": "2026-12-17T20:18:49Z"
+   },
+   "56": {
+    "artigo": "totalenergies-e-nextdecade-anunciam-dese-7f4b1d",
+    "etapa": "aguardando_opiniao",
+    "criado": "2026-12-18T08:50:15Z"
    }
   },
   "offset": 196882055
@@ -8530,7 +8535,25 @@
   "8f083db9e789f7e3": "2026-12-18T08:37:15Z",
   "131a5e9c10369726": "2026-12-18T08:37:15Z",
   "0dcea5662d9a140e": "2026-12-18T08:37:15Z",
-  "e2ee978ad07ea405": "2026-12-18T08:37:15Z"
+  "e2ee978ad07ea405": "2026-12-18T08:37:15Z",
+  "cb5a00819b9c760f": "2026-12-18T08:46:06Z",
+  "cefb530e78ef3951": "2026-12-18T08:46:06Z",
+  "913d24c96fc58d13": "2026-12-18T08:46:06Z",
+  "9dfe9a4754c9d184": "2026-12-18T08:46:06Z",
+  "9ed0ff78a3cd629e": "2026-12-18T08:46:06Z",
+  "29277915db677d9f": "2026-12-18T08:46:06Z",
+  "3e67cb8cf40abd42": "2026-12-18T08:46:07Z",
+  "2c22115a6f49ffa4": "2026-12-18T08:46:07Z",
+  "8acd46fed01fa71a": "2026-12-18T08:46:07Z",
+  "c2700ecb78505918": "2026-12-18T08:46:07Z",
+  "ae42ec94c4b48e34": "2026-12-18T08:46:07Z",
+  "d6aaf2dea70bdce5": "2026-12-18T08:46:07Z",
+  "0e121584727071d0": "2026-12-18T08:46:07Z",
+  "a4d45b06778752f1": "2026-12-18T08:46:07Z",
+  "30959d57c7b82480": "2026-12-18T08:46:07Z",
+  "01497640929faf23": "2026-12-18T08:46:07Z",
+  "371ce41d89f2c582": "2026-12-18T08:46:07Z",
+  "854f2ebaf1fe21b4": "2026-12-18T08:46:07Z"
  },
  "pool": [
   {
@@ -8774,18 +8797,6 @@
    "region": "brasil"
   },
   {
-   "id": "f141dc3ba577e3a2",
-   "title": "Menna Barreto — Planalto",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM0dGOFpwM081Yi1QeG95OXB2Rjc5SVlLRDBQaHU3MVBMM0J6a25vQUZNODN2X0U4cGtTSzhFR2l5T2dWNjZtMUR2eEU2c3hWUUZIbUkyVEdFSTMzNndudWpjRTNDSGtCaWxHOS1seWhScjExRl91T2F6VUF5elZfSEdUaFlreVYxWXZvT3RaODduQjJSTGZEZUFYeTZRdzlvOGww?oc=5",
-   "summary": "Menna Barreto — Planalto www.gov.br",
-   "date": "2026-12-18T04:18:05Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "0dd5c27d64649a88",
    "title": "SUZB3 - Suzano - Resultados, Dividendos, Cotação e Indicadores",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTG1odkhVUVZ2ckhlc1NaMzhPZGlsNlJZS1MxVEJoQlU3Y2tJU2drbHJOQUVTNngyemc4UW90X3FWUXZPd3N6RXpEU0dYWHVlaHc?oc=5",
@@ -8834,18 +8845,6 @@
    "region": "mundo"
   },
   {
-   "id": "1dea851d87c88871",
-   "title": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5",
-   "summary": "EXCLUSIVE: Dimon told bank CEOs JPMorgan is targeting July for post-quantum encryption Reuters",
-   "date": "2026-12-18T05:09:59Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0921d19ec99c6b75",
    "title": "Chinese battery company CATL sues US over military designation",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5",
@@ -8858,71 +8857,11 @@
    "region": "mundo"
   },
   {
-   "id": "ebb9e00d7bdc8353",
-   "title": "Iran's economy is under siege, but resisting collapse",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "summary": "Iran's economy is under siege, but resisting collapse Reuters",
-   "date": "2026-12-18T06:09:50Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0403ec6edd0bb8bd",
-   "title": "China seen holding lending rates for 19th month as Fed tightening looms",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX0VKZ1dQZnNsWjQ1Y2M4dVhENk1Dc0JIWGFyengwZHJqTnNlcU5PVFB6VU9iMG5fUnlHajItVTlPT2NScTlLZE5vaGdWS0lidTNCamNnWG9RWTlOOFFHRzJld3JMSXNIZXlYcHM0SXRjWVlRdDVSZUltUFdOeW5nYW1XRXpCajBYYWJfLWpoTVJaUU5NSzZPY1ZWWW9MVnRRbHh6SFNHV0IzUjNsYTdFWm9RQQ?oc=5",
-   "summary": "China seen holding lending rates for 19th month as Fed tightening looms Reuters",
-   "date": "2026-12-18T05:20:29Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "335ce785430d52f3",
-   "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibHk4RUxFUmlZVEFsd0VUcG1TeXlfZjdNa0FsYU9UM2F2RzhialBtUWJsdnEyM2tuU3RRSk5vSlZHY3NHVmowZzg1UTM1OWJiMXlqRWd4NjVnSlR2ZDBTZ09vNXBlbkxKRVZ6cXZXWVBSa251SVZaOGlqSzRwOU0?oc=5",
-   "summary": "Morning Bid: When 87% margins aren't merry enough for Santa Reuters",
-   "date": "2026-12-18T06:06:32Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "98598608af68a71f",
-   "title": "Indian consumer appliance maker Atomberg rises 31% in trading debut",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkNMMVdBVlE1a3dIN1RXQkVOVWRZUTNnNlVIa2tOU3AtczlDSC13c3BnbmRGMEpmRC01UkhBM0Vra1NyNGhleXpmeDAwamlxRXNCZnRfNjhZNE5pM2RrRmJfTzNJWmxSTkw4dnVRV1BUTGUtTUZmdUFaTFItZWlNWFVTT3FEaGxndHkwenZHU0dSSlhIOEZtanF3WWRlaDBXTGYxdnhPOXRvd2U2UnFxSQ?oc=5",
-   "summary": "Indian consumer appliance maker Atomberg rises 31% in trading debut Reuters",
-   "date": "2026-12-18T04:35:53Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "48f274bfd87e31d3",
    "title": "Colombia central bank seen torn between rate hold or hike at final meeting of year: Reuters poll",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcENaSXliNV9oSGhtNTNXa1l5R3IxZC1uMkNkUW92STlwenZWa1l4UXl1ZmUxcGVHVXFWLXVCa2s0VzRDZjJwTWs4aHZRMzB4MXdLMXdJRjBhSXlaQWVRbjRMRXhZSk5PRFRQaWNjb21VUnJzdWdFYXJaOXZYdFdMSWlHYmxMbGxzd2NGZzFwY2J4SVFCMF9SdWFKSVJkN19wOE9Ob3ZpZks3WlU1VF9YRDlXbzZIT1ctSEhmNGxRaWM1UmJRRkE?oc=5",
    "summary": "Colombia central bank seen torn between rate hold or hike at final meeting of year: Reuters poll Reuters",
    "date": "2026-12-18T05:12:10Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f1a0f0cd5d43031a",
-   "title": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-   "summary": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say Reuters",
-   "date": "2026-12-18T05:54:15Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -8959,18 +8898,6 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNG85NUFOUFU4Y001dldTT3JMVk5CQUh6YVF4NFVsNDVqODNoSUQyYmd1cHlWSUR1RDdPM2JINzdHTEdWamtfaUs0ZE5GU05ncERIQi1WRTlpcFgyeTdUWVFaSVRaeVVuQnhqWk04NXB0cnFsdWJONEJPX19Zc0ZhMmxzWmpMNlg4eTlseGpGeU1WR3pROTZpTWV1TTFvZl9ES0t4Q3dBOW9TWEdlazJ2UnBrOXIyN3owSU5qRFpKWQ?oc=5",
    "summary": "Hong Kong interbank clearing operator briefly suspends website over cybersecurity concerns Reuters",
    "date": "2026-12-18T05:24:19Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "470e3113acc177da",
-   "title": "Indian shares slip, on track for weekly loss as crude prices rise",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
-   "summary": "Indian shares slip, on track for weekly loss as crude prices rise Reuters",
-   "date": "2026-12-18T04:48:27Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9614,18 +9541,6 @@
    "region": "mundo"
   },
   {
-   "id": "4c004d6b03e3cc92",
-   "title": "Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'",
-   "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
-   "summary": "Deputada evitar criticar petista por não indicar mulheres ao STF e espera contar com seu apoio para disputar a prefeitura de São Paulo em 2028.",
-   "date": "2026-12-18T08:26:39Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "24df92b450b48048",
    "title": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação",
    "link": "https://www.infomoney.com.br/mercados/bbas3-itub4-o-que-esperar-dos-bancos-em-2027/",
@@ -9674,34 +9589,10 @@
    "region": "brasil"
   },
   {
-   "id": "5c096a6eeb8ad3f0",
-   "title": "Morgan Stanley vê Bolsa como “cubo de gelo derretendo” e prevê saída de até US$ 30 bi",
-   "link": "https://www.infomoney.com.br/mercados/morgan-stanley-ve-bolsa-brasileira-como-cubo-de-gelo-derretendo-e-preve-mais-saidas/",
-   "summary": "Investidores locais migram para a renda fixa e o exterior, e banco projeta Ibovespa em 160 mil pontos no fim de 2027; recomendação é priorizar empresas com receita em dólar The post Morgan Stanley vê Bolsa como &#8220;cubo de gelo derretendo&#8221; e prevê saída de até US$ 30 bi appeared first on InfoMoney .",
-   "date": "2026-12-18T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7854d4fe14b3d190",
    "title": "Dona do Outback quase zera prejuízo com cartões-presente que clientes nunca usaram",
    "link": "https://www.infomoney.com.br/business/global/restaurantes-dos-eua-tem-inesperada-alta-nas-receitas-cartoes-presente-nao-usados/",
    "summary": "Mudança contábil adicionou US$ 9,9 milhões ao lucro da Bloomin' Brands no trimestre; Chipotle e Cheesecake Factory também lucram com saldos esquecidos The post Dona do Outback quase zera prejuízo com cartões-presente que clientes nunca usaram appeared first on InfoMoney .",
-   "date": "2026-12-18T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0d04ec428294fd1f",
-   "title": "Por que o BCE terá apenas uma mulher no conselho após a saída de Lagarde",
-   "link": "https://www.infomoney.com.br/business/global/por-que-e-raro-ver-mulheres-no-topo-do-banco-central-europeu/",
-   "summary": "Nomeações dependem dos governos da zona do euro, e nenhum dos 17 bancos centrais nacionais que trocaram de comando desde 2019 escolheu uma mulher The post Por que o BCE terá apenas uma mulher no conselho após a saída de Lagarde appeared first on InfoMoney .",
    "date": "2026-12-18T08:00:00Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
@@ -9758,30 +9649,6 @@
    "region": "brasil"
   },
   {
-   "id": "e552d37ae57cf18d",
-   "title": "Crime usa brechas que vão desafiar Alckmin na Segurança",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeTZ1aDB2U3hpSEZPbkhGZkl0bXpiYmdPcWlXRnZaZFJndE8zZzcyUnBfU1JIVWV5MHNfTUduSUxoVXc2aDBjRHIwSlRNb3VHYU9BSHlncEZoZTQyY1JmUGZ1X1ZwcF9UOTF1Uy1Tb1M3Rk53ZVl1dzZSdWk1bzRHSDRoM3NyZnY2c05PZFM4Zlk5dXJrZjI4UV9aTVBzMnFKUVl2Z1MzU2ZpVXd2T0cwSNIBvwFBVV95cUxOT0dJbjAxa1BLVFZuR21zc00tT0ZDM3RTd28zYXhhRUtnYnkxOFVXVUZxZHRibWM5bFZ5LXlDR0x0SGg0Sk1scUpWbXZwR3VYYUFYa1ROR00taFlaTW90djRqV1VVVHV1blhBUnNFRjhOd3NVbDRBNmwweE9NRlZlbjVpbEUwWlNETnViWFZhUHVTTVNsQmUtS1lrbVlKOFM2QzJpeGdJRTRucE1uT0UyNUU0dDR6Mks0U2dXVFk1dw?oc=5",
-   "summary": "Crime usa brechas que vão desafiar Alckmin na Segurança Valor Econômico",
-   "date": "2026-12-18T08:10:24Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f3f3cdf23e261a12",
-   "title": "CNC defende equilíbrio e segurança na transição tributária",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRG9PZjJ1bDNBclBUSTh5MDlDWVlSUzRpTTZVVnQxd3FhcjRjTnktMkg3X3pSUUhRcDFMYk5sQ1FFYk9qbWdyN3JuVEhRYjJLRHRSTjlLNTB3dmxWN1lWMzNWYWp2SWhSXzRvM0Z0dmc0SG1MRWs5YjdlWV9fbUlESGctYTRWbHBrbWprQXZZdDRKWWdOSWRSd1hhc1IxblpmbjJwLWo0bkdubENEekJNVTE1UmJLY0dtdnlnUkJiLTdhUVBIUUFydtIB1wFBVV95cUxNSWd2YmdDek5mRV9MOTJyLXV1NzR4VnZtbzVWcTRJTHlnZ1ZtRWMxZWFTdEc2WVZHWWM0eGE3ZURGaDNicjFlWWFnUHUyWXhvbXNjc0pMdC0tVi1EcldXc0hDVUR1eUhkS004Y2NYaDh6c1hOWExsbmVzMzlObVFPeEtyNWhVa0JtRDFUYlVubVNFUjgxNDI3V1lxdWdLeXc4bm1HWWpUSUxvZlBweU55eW5QNURQb0ZJbWx1YUo5MHdmVW43VHlucldNcjM5UzJfbG1uOWpiNA?oc=5",
-   "summary": "CNC defende equilíbrio e segurança na transição tributária Valor Econômico",
-   "date": "2026-12-18T08:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6d4a387d15b1be8b",
    "title": "Braskem: prazo de recuperação é ampliado",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeUFYVUtWcTQ1S2g2d01mYjZhTmZRTGw3YkUwYkZiNVhJcGJqSkxTb2xOcWl1RHQzdnRQRkkyeVBQbjFJeFgtNW45MlBtZGZWajF4Yk8yT1FGX3RMbExVX2Jmd0hpLTFlTmV5NWV0ZGlQQzhMOW5rWUttZ3pRR0l3Sk5qU2hFbTI0aTlRUk5aQUlIcHR3UXM2TnhYZ0NsZ9IBrAFBVV95cUxOazc1LUJZT0IxaV9oeHZDWmJKNV83SVlOMnpRbTIzYm1qclhydnluVUR1X3BTcmxjTGZDVmQzN1JnQ0hiWXN0N3NNR2xyYVd4Ml96N3NaNjc4ZnJ3S2szS1FFejlrVVBxMkRqM205N0h4WGFSOWdNTFdkRmFqQm0yeWJQVXhqVy1EendfZmlEVXo3QlgtYm85MklraGdLT0ZUSHktV2dBaGk0TURE?oc=5",
@@ -9811,18 +9678,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0NoclZYVHc5eE8zZXdWMnhOZUpEWnl0TG1WREpvSXNQcUF1YnVVeVQ4TmNCaU9lOEFjbnotMkh2eUM0VFZPZHVwcGh1SnNNckIzeVZFczdBa3pHOW10cGx5aDdOMFZseU5HMUF3bGh5S2g5VlU1cE5ndDdXbVMzTFFEVFFaQ1l0NnF1OWQ3T2RmSXFUY3hPM045MFVPZ9IBrAFBVV95cUxPa052YWdvTGhzR0RGaENWNlk3TEVBQklTNmJibUxTaGNNakZpUHRXNFFyYmVNckNwLWdwYlZMWlNaYXVGdlViR0NOcERVekFLaW1DcnF1Yml4d0NLV09lcWhLMnUwOHBVTzBiY21GZmJtMUc0WEI0eVFjcmdkbVI5dm9kY0ZvSFozRGtHTmJhYTJCMWRWb0RhaVpIYTM0OFdQeUd6OXI1YU1MSXJR?oc=5",
    "summary": "Lula escolhe Rosa, do Mdic, para a Defesa Valor Econômico",
    "date": "2026-12-18T08:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "583810884f1bd4b4",
-   "title": "BC corta pela metade previsão de alta do PIB para 2027",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzVOb0g5Mi1ORlVoaldid2NLNVJfcUE5WmJ0TlRvWTh1bm5XbnRacF9kZE42ZVpNUUhxbUxvYlpOMEJaY0pNRFRSN0dIUFNJSERBUm0wcS1Dc01yaGQyVnBwVXdtSTFDZXBYalV6czhRZWhRdzhwaEVtbDU1QVU0YmNocVNGRWIzMFMyd2JnUkg0TllnVnd2R1c4bTJZdzZoQk9nZ3JiOU1WX3lYZDkw?oc=5",
-   "summary": "BC corta pela metade previsão de alta do PIB para 2027 Valor Econômico",
-   "date": "2026-12-18T08:05:13Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -9974,18 +9829,6 @@
    "region": "brasil"
   },
   {
-   "id": "ada9a24fc4a1dbb8",
-   "title": "BC traça cenário indigesto para 2027, com mais inflação e menos PIB",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQnlTUHZ6X0dkX3RtcHFhYUlBYlozMmlmcWlsWUpLNmN2cDRpZ2U1N0FjYm5OdHptYkF1cnlMaS1uYUNrMUlVVmxsQ0NlM0NqeERJUUJLc21sSkdUaERfU0g3N1phRk9xRXFPWi1ReE9FX2xVSkVFX1JDU1NJUHdWdEZ2ZFZUYkdJSVgtODEzRXlrRUpydU4welhBZ3pOT19kSUd5WTJxTjZrblhmNktWU9IBvwFBVV95cUxQVTY4V3M4dXcwZWpQSWFyTjY4WXpMdWtXdFpkU0NHY21qaDhOZ2pGOHlOLVRGSTVLZE8yTUlGaDlrV0dJZE0zZ21XOUd0b2dmR1QwUTJ1elo3VXdzYmptOTNsQ2NUQ2ZJXzNXb1l0YXVMV0J4RjVYYXlNTVZJdDB1WmktNkVfcEVRT1lUMUNEdVZOZjJvdjZZQzd5ZTVxVmZXZXgzd2JSblpfS0NxbGF6RTdSNEh3TVV4Z0ktalZrTQ?oc=5",
-   "summary": "BC traça cenário indigesto para 2027, com mais inflação e menos PIB Valor Econômico",
-   "date": "2026-12-18T08:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6c013c82abf78430",
    "title": "Hyundai anuncia o fim da produção do HB20S",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2V2REQ5dDk3T2MwT0pjaGpHOVd1REphcURiQnkzMmplVGlwVV9nSG1VeVJ4UDVjeEtpMHpPSi1uOFRyRDk2NWZGaVRvUXRKX1NuMW1FblFmWGhCa1lhbllHcHBjSU0zWVBlb1dUdS1jVXRwcmhuVG9CM1ZrOEpNZFU3ZmdGLU5DbXNlY1dDZEd6cmwtVDRCRXNsSDNMNURQN3fSAbABQVVfeXFMTXhjZlVfQUUxRjYyV1JGT0U2WFZYckRtdzBrOEdMSXUtb1dyVHY5Y1p5MFREOWY4VEs1SlA5cUQ4Z2tHVHVHTk02NXJ3Sk1pUHB4ekk2NGlQU1FrM1g0bFJjMkxQbXFpOVotT2poR3FBSi12VVpTVFYydG9EWFNWYTBua3k1MWNMVFlGQ3hIUHlDUGdEZzZkWTFwWXJQcW9nWjNJVzgtbDdTM3Rhcjc4dWE?oc=5",
@@ -10094,143 +9937,11 @@
    "region": "brasil"
   },
   {
-   "id": "920f9944c2ffe470",
-   "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
-   "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts Reuters",
-   "date": "2026-12-18T08:08:14Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d1aebf7fc2760dff",
    "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
    "summary": "Ukraine attacks Crimean Bridge, Moscow-installed official says Reuters",
    "date": "2026-12-18T07:50:32Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4fa4737a4927cbe8",
-   "title": "French economic recovery on hold as central bank downgrades outlook",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQXltTW0xYjUxMHVuYXlfUGUwd292TW5UbjR5c19Hc3hsTWRpcXFvMjNjQi1EWTVIdVRkd1pCODUwamE0dF9KWHRSallUbl9fUHd1eWZtWExZbmM3SVozZ085cVo2c054b2ZHVHhEekVGN2tfV1ZnbWtydm1hS0RPTGJrNGh4RXdMVTFPQ0FmdFE2TmxkRG9sNkRPdW9TRXFoWUhvWkx2bFh3ckd2VVRnZzR3?oc=5",
-   "summary": "French economic recovery on hold as central bank downgrades outlook Reuters",
-   "date": "2026-12-18T07:18:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "484155b22c1f3ef2",
-   "title": "Goldman, Citi shift BoE rate hike bets to February after December surprise",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQektmZk1sX2ljZzAtT1ZSajRZMWE3NGMtVW5IUXVMdDM5UFpISGt6dmhnRVNUY1ZsRk5UaDdDMktvQVpkRmhXdUNmcnhWVnN3STlsLTdFb1BsZlA1cm9yb1pXZWExNUZnWlQ5NGpSTFhrVUpIN3dHT3FrRUs0ZzJhUVMwamdoU3dQbTh2Tml4TWdITDQ1RjdHUTNxci1STGNtVC0xcnVCelZfcVY0U3hmNkpldjFlSTVoQUF0eDl3?oc=5",
-   "summary": "Goldman, Citi shift BoE rate hike bets to February after December surprise Reuters",
-   "date": "2026-12-18T08:23:22Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f5c3bd1a187686d2",
-   "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5",
-   "summary": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers Reuters",
-   "date": "2026-12-18T07:19:42Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cfa55bb0bb53ec32",
-   "title": "German producer prices rise at fastest pace in over three years in November",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1NSWjVHYjZ0WXM3a01jMWVLSVZkOEk5Q2xoN25oSXVQbU51TnREQjROaGNmZVBfQ3YyX1Yxb1lPZFVPYkRTVXQyaml6Z3pOQURRUkZmUHpqN2VTS3dSa1VLMHQzMnNBSldJMWhISUo3SkpGb0tBNTM0ekhMbF9fZzNheG5nRkpIUlludHdvWVRRTzRXa3A4S3E3dDlqa0J5OEc5Wm5lRzlDelVLUHZpdXNuMDR2Sk50?oc=5",
-   "summary": "German producer prices rise at fastest pace in over three years in November Reuters",
-   "date": "2026-12-18T07:58:14Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e48cfad6619958ca",
-   "title": "German consumer mood set to sour again in January, survey finds",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaTh3MnJnaUJmb05EZjk1QU13NVhGbWRCNGllVjJoeXRacmhEUUdxWkUtTjg3VnR0QU54TklEdDhBdVB0WkY0M1lpUEp4V0J2MEpXRlFoOGhweEVaNEZpOGpJV3ZSTi1WQmdNc09tdW9PX0NzS1BDU21FaFhyRWNNWkd2UjdISl9KMkdhcWRvOHpZZlZ6c1NiYWlBTndhVFJOaV9idUZRZEZyS1oy?oc=5",
-   "summary": "German consumer mood set to sour again in January, survey finds Reuters",
-   "date": "2026-12-18T07:26:20Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1437cfc063dc72cf",
-   "title": "London-listed Yellow Cake in advanced talks over $1.87 billion takeover",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVkwzRUF5SDEtN0Rrbnlselc2UVpqQWVlY042MUxLRDBfQkVqOGdmV040YkVpVXhXeTFZbjU4b3drc3VXLUwtb19WTlFmQnhIUk9WZVFSallRSVpxMGJMWkxFQnplTmJnQ2NnMFlHSFFKZjJacnRiWGpkeVdWdnhHVGdLN3VWOEllZVpYOUUxdGVTbXhidnk4LTZ1LUZKWHFTalRUdTdEZmdVeXYxbElfbFFYLTVPTVU?oc=5",
-   "summary": "London-listed Yellow Cake in advanced talks over $1.87 billion takeover Reuters",
-   "date": "2026-12-18T07:24:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5d5714911b012e62",
-   "title": "BJHN_bv.NS - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbmZlNjRWN1QzYUxRWjRCSXpSOE9icm1BaHB6MzlYZEF2QWRYTHpJUUduVHBDSUpHS0ZuMFVQbmVVV1gtXzNyb3hxWUNmX2dCbzhDNU1vTEdXd3dGOUZXNTIxajd2Y3hlNW9CV3VnUGRzRWFRLTRlVHV1Tl9iUU40cjhLZkI4cnVSTkE?oc=5",
-   "summary": "BJHN_bv.NS - | Stock Price & Latest News Reuters",
-   "date": "2026-12-18T07:18:49Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7f4b1daccc422e2d",
-   "title": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXRaX1FyaXNpSWdmZ3BPNWJIZUcySU0wdEhXWXVwZWhUMk05N2Z6QkxxUUdxTTVCSkpiLUk1cVVaQjIyT05zak5yZ1V5aDloY2ZQeFYwd1ppNWZGeFE3cVcyaEJNdmp3YmNBMWI0bWRoQW9LRFpjcV9sOGNGdEdfVGtSWS1SM1FuVm14bk1NOWthdXdGODJYZG52Y24zbnNPSVZoLWEzNXlxRTVCTVFOZ3lFNDF5NkRXNGFtMXRDdWdBUzdt?oc=5",
-   "summary": "TotalEnergies, NextDecade to develop three more trains at Rio Grande LNG site Reuters",
-   "date": "2026-12-18T07:40:12Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c203737248a014e9",
-   "title": "Bold Eagle Acquisition Corp (BEAGR.O) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ubzFMcmxOUFFRNjdRN1N0UnpMaE13YUlQb2dKYW9abGZ6cnFMTTNmanVFbU5QQmM0THc3ZV9JWXBBNHpxdnNzdHZ6engySzRuV0VEbHZBczY1UQ?oc=5",
-   "summary": "Bold Eagle Acquisition Corp (BEAGR.O) | Stock Price & Latest News Reuters",
-   "date": "2026-12-18T07:21:34Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "411c37b9114f23d3",
-   "title": "UK retailers get boost from fuel sales and new video games, ONS says",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM05IMVNKZFE5aG01RUk4dWFBbG5rX3NYdERaNUxOdjFRT2ZQbFdldnh0Sk5mUmpmbGFMWGpmREQ1NjVCRTlWamZyeWhUUmlyNlp2bkJQMzV5eHpEeWM4aVRiOFdFSFpfYkt4UDNWUnB6T1JHcU1QMERtbGhwS3FkNVJOdUNrSEVDRlpOUzJaejNPWGladUtxRV8zRjFoUjk5bDhQeUxJTnJpeXJCQnNzMERGUQ?oc=5",
-   "summary": "UK retailers get boost from fuel sales and new video games, ONS says Reuters",
-   "date": "2026-12-18T07:28:26Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10255,18 +9966,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZkVTMVY5V2lpdmU5QnpnMmNOQ2ptQS1Lb0ZhN2d6eGNKMWpMTDlINUYtdU81eUhlYjdOVENtcjlZT0VjUUFITkFpNnc1ZlNYeWFBaGhGakhuU3FzMWtDeWREYy1neGRTdnR2VHlsSTM2a0xDQ2haYkl5amJWYVB3VS1iVzJacEhJR3FaZjREMjl0ZFUzZ0p5WGVBZw?oc=5",
    "summary": "Qualcomm confirms job cuts amid smartphone chip slump Reuters",
    "date": "2026-12-18T07:50:24Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fb143126790a5233",
-   "title": "South Korea eyes AI exports as foreign interest grows, deputy PM says",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT05hTHJzNmFvb1lqb191cmhLQXVQZU4ydF8wSUJocXNvei1SRUNMc1h2S0ctQ1RwTXo4dGRMamVMTDhYc2xEak5EVTR0MjJPeXR0aVRYUWFaa2FNMXF1SjR1WUszNmtYR3p5XzRkWHFWWk0tTDVCOEZGZVYtNUhZTnR5Z0tzSTF3YTZIMFBsVkRUMXNOQTRlR3dwNmV1YnFCS2VUbXFWYldpYjYxNGVmUG9UU1c1cVVXNFlIcw?oc=5",
-   "summary": "South Korea eyes AI exports as foreign interest grows, deputy PM says Reuters",
-   "date": "2026-12-18T07:13:16Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10322,18 +10021,6 @@
    "region": "mundo"
   },
   {
-   "id": "4963e5f9b9889270",
-   "title": "UK PM Burnham wants consensual path to new 400-member Senate",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5",
-   "summary": "UK PM Burnham wants consensual path to new 400-member Senate Reuters",
-   "date": "2026-12-18T08:09:01Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f9f095e2d39bd76c",
    "title": "Four dead, 32 survivors from migrant shipwreck off Italy's Lampedusa, ANSA says",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
@@ -10346,35 +10033,11 @@
    "region": "mundo"
   },
   {
-   "id": "684bea9076660340",
-   "title": "Italy probes utility Enel over disconnection of non-paying customers",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTTZINm9qeGZyQk94T3FGbGxlR1k3UVRGRGhRWmdjVkJsLWM1M3p1OTBGOV95VVNVZE12LXA3VExCTDJmNkJPVTVIQkMzODdxVzMySUlUQVhSYkVEX3BIeUZWc19jUGxpLTh5RGlScFV2eXV0Sy14ZnJOWGRIOTVocnFZbHNXTV9qVGFfWGVjYTZrSmtuTFF0UGFXOUlUX0dnSlgxZVhhMFJEOXQwZnhDRmZ3UnFid1d6?oc=5",
-   "summary": "Italy probes utility Enel over disconnection of non-paying customers Reuters",
-   "date": "2026-12-18T08:17:35Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "58b5e8ae3c984a9b",
    "title": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd1gtWkt1bWROTjFTN1VGb3hWZzBudllPTjRHdlZLano3bU1aZHlWaHpqZE5BcnVzLU91UTdXUXN0NHRvRmYza19GbFByMDdEN1oybGQ3ZlNmSy05eVU3SlJ4aWUxMHd0MGFNdUJTUU1TVmpyM1lwSUdGTWVFRnhZclVkLU5RdFJyZTZHa2g5dlVvdkdmTVFwc2Rra3JBbURhRG1KWnQ4eUVIVDhPYmJ6Rk1LS2JnNjB0TWk3OEZ2NC1UQ1J3bWlUSWFHU1lMd2V2Z1N2eEw3aDJBVEE?oc=5",
    "summary": "VietJet settles lessor dispute, clearing way for Airbus, Boeing deliveries, sources say Reuters",
    "date": "2026-12-18T08:22:34Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "394232798f888c55",
-   "title": "Swiss chocolate maker Lindt proposes new board member, chairman to stay",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkJjakpPb1BiUlRnc0NKN1d1a2MyLVU3TURqbFZCOTR4aHhBNkZRRGxBRHhjdFMwXzRLUURFbkx0OFRtRGxlNGVKVnNYX2hjbTEyZTNlanRSR2phMnFRZmlZTlAxV3ZmLW5nY05zYVBRNGRsOUlCYW5HTk41ZzlyQUl2a0JTeWg2SVBTVXlsQlUtVW1hdVVjZ1VlekFobU1UaTZ2TWt1YnJMeEFaOWxLTzQxX2NXbFdKejJvdXUxVjEwOHFHV09Z?oc=5",
-   "summary": "Swiss chocolate maker Lindt proposes new board member, chairman to stay Reuters",
-   "date": "2026-12-18T06:46:16Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10425,18 +10088,6 @@
    "date": "2026-12-18T07:36:31Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "de0168c1b0f279ad",
-   "title": "A Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 people",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMTUtNXdEdW5FZVUzNTZfUERuSnh6Y2NMREJuMkl5MV9GZmZ3dW5TczlpQjZyWnJJbGgwY2wxTW9WM3g1U2tHei1WcXY4YjBiUWNZZldsOFI1MFFod1BrN1NTLUY1SDNzbzJ4RVZyZ0ZVdlR4enNVaGhnQk9mS05uYkl4d2p1NzNla2VtMmpwakw2bUkzUkF4REtnUDRlRVJVR0VrNUlDUmEwTnZFa2dGZTZqLVZ4eUVWQV8taG1DTnYxUlBVb2lnM0Jua2lsWlJUZk9sVzBYSmRSUnlNUjZ0eQ?oc=5",
-   "summary": "A Ukrainian shelter was the pulse of the community. Then a Russian strike killed 72 people AP News",
-   "date": "2026-12-18T07:05:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -10658,18 +10309,6 @@
    "region": "mundo"
   },
   {
-   "id": "8f083db9e789f7e3",
-   "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels?traffic_source=rss",
-   "summary": "Islamabad points to foreign interference, but questions remain over the evidence behind its claims.",
-   "date": "2026-12-18T07:20:47Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0dcea5662d9a140e",
    "title": "Former Kosovo PM released after supporters violently confront police",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/former-kosovo-pm-released-after-supporters-violently-confront-police?traffic_source=rss",
@@ -10692,9 +10331,81 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "9ed0ff78a3cd629e",
+   "title": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWF9vSkZfRVJXaUVBSVNNT0Q2OWlNQzBtSFJ1U3R2ZlpyNHkybkZHYkY5MVNjRkUxdXlqbXR5QWFrNUEtcHVYUVM4MjF1TzVLWFdSa0NIMWN4bjFuNXBGM1YtVjlBbU9KVGQ3d2FNMTVBMV9fNE12MDVpZVgxeEtqSmJNR1NDMUd1UjlN0gGQAUFVX3lxTFBET0xJakNXWWdPTzZRaWg3SmlTMklBaFV1M09DMjFRWkhJTENzcm1kOENVNHVYUWR2TGZpN2pETERfRkoyVHc1Z0k4M2pMQzh0OGRKaHNTcllvdVkwZVZpUXNsZmlUUmp2YTNuNHhVMjdpalBoVDZQeEplU0twZi1wb3dfckoyR3JNUVVtRmxxWQ?oc=5",
+   "summary": "Bancos em 2027: Itaú (ITUB4) é favorito, e BB (BBAS3) segue como maior preocupação InfoMoney",
+   "date": "2026-12-18T08:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "29277915db677d9f",
+   "title": "OMC estabelece painel para examinar sobretaxas impostas pelos EUA a produtos brasileiros",
+   "link": "https://www.moneytimes.com.br/omc-estabelece-painel-para-examinar-sobretaxas-impostas-pelos-eua-a-produtos-brasileiros-fets/",
+   "summary": "O Órgão de Solução de Controvérsias da Organização Mundial do Comércio (OMC) estabeleceu, a pedido do Brasil, painel para examinar sobretaxas impostas pelos Estados Unidos (EUA) a produtos brasileiros, segundo comunicado divulgado pelo Ministério das Relações Exteriores nesta quinta-feira (17). O estabelecimento se deu com base em duas investigações ao amparo da Seção 301 da [&#8230;]",
+   "date": "2026-12-18T08:24:00Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8acd46fed01fa71a",
+   "title": "AirBaltic wins more time to secure rescue funding under Chapter 11",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzJyaS1OZ0JVaXlIUEw0dFFEMl9ScmY4aVh5ZktoQlh6V01lNWRYcFJ1aVU3TVpJY0ZDSUFxQ3MxajNuUzlCLTVsWmhJZWxGdTdBTzA5cDYxTkZQRVk5NklYcnZRdEhYTUoxVEFuWTY2RUt4cTluMklpVTFUYVo5RFZ5VHlGdXd5RUhlUmtpcHRsTHN3U3ZiWUI5aGVfWm9adVBYMmw3NHFmVGVuWHA1RnM3bmEyelU?oc=5",
+   "summary": "AirBaltic wins more time to secure rescue funding under Chapter 11 Reuters",
+   "date": "2026-12-18T08:37:14Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c2700ecb78505918",
+   "title": "India's ethanol makers urge duty-free corn imports and rice export curbs",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRFNLNUY5dGVJNzU4Tm44Nkw2bmZ3bDRGdlByd0xrRl91MXQ5U3lKaF9oYWpEUGtVMC1IbjNMNDZWLUMzY3g3LWFldGlFdHZ1bE8tWjlEWEhpeUpCc0ZUcW45UVN1ZEF6S00xeEpkbXh1M1phNm5KSmxYcFBpYjJ5R2M1aHNRQlQ4UmJYNTdZaVIwOEUtNFhqaUxtZm96dl9UYjN1X2kxT1BGeDZheUY1SWFrYmVLZw?oc=5",
+   "summary": "India's ethanol makers urge duty-free corn imports and rice export curbs Reuters",
+   "date": "2026-12-18T08:29:20Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d6aaf2dea70bdce5",
+   "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
+   "summary": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says Reuters",
+   "date": "2026-12-18T08:32:25Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "30959d57c7b82480",
+   "title": "Flyers, buoyed by youngsters, put win streak on line vs. Red Wings",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNaclZLZzQ5MHdkckVWRmpHcXJsWmczSTZYcnV5d2ViZ3NCQ0QyUXY0T1EzLUpDR3JxeXVhdzVPZk9FMVlrMUd2VlV3dVByODdzdUprc1FMUGVkTE50SVBHR2p5VEJaTmpndVM4MHhCM01YM2d5SHFXY0thUnN0V3h6bjM5TVZnbW1KS1JTMkhkblJFX2d4ZFkzNHRwblpSM3BDN3dhSXBLZlMzb0lGc2tR?oc=5",
+   "summary": "Flyers, buoyed by youngsters, put win streak on line vs. Red Wings Reuters",
+   "date": "2026-12-18T08:30:33Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-18T08:44:54Z",
+ "ultimo_ciclo": "2026-12-18T08:50:21Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -11420,6 +11131,30 @@
    "veredito": "fonte_unica",
    "fontes": [
     "Folha Mercado"
+   ]
+  },
+  {
+   "em": "2026-12-18T08:49:37Z",
+   "titulo": "Goldman, Citi shift BoE rate hike bets to February after December surprise",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
+  },
+  {
+   "em": "2026-12-18T08:49:42Z",
+   "titulo": "German producer prices rise at fastest pace in over three years in November",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
+  },
+  {
+   "em": "2026-12-18T08:50:19Z",
+   "titulo": "Italy probes utility Enel over disconnection of non-paying customers",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
    ]
   }
  ],
