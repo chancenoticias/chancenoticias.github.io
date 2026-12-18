@@ -376,11 +376,20 @@ def build(artigos, max_home=80):
     cand = sorted(cand, key=lambda a: (-(a.get("relevancia") or 0), a["publicado_em"]))[:6]
     brt = agora - timedelta(hours=3)
     turno = "manhã" if brt.hour < 12 else ("tarde" if brt.hour < 18 else "noite")
-    linhas = [f"*CHANCE NOTÍCIAS* | {turno}, {brt.strftime('%d/%m')}", ""]
-    for a in cand:
-        linhas += [f"▪️ *{a['pt']['titulo']}*", a["pt"].get("linha_fina") or "", f"{site_url}{a['url']['pt']}", ""]
-    linhas += ["Mais notícias checadas: " + site_url]
-    render("whatsapp.html", "whatsapp.html", "pt", "", resumo="\n".join(linhas), n=len(cand))
+    ICONE = {"mercados": "📈", "economia": "💼", "politica": "🏛️", "geopolitica": "🌍"}
+    linhas = [f"*CHANCE NOTÍCIAS* · {turno}, {brt.strftime('%d/%m')}", ""]
+    for a in cand[:5]:
+        curto = a["slug"].rsplit("-", 1)[-1]
+        linhas += [f"{ICONE.get(a['tema'], '▪️')} *{a['pt']['titulo']}*", f"chancenoticias.com.br/n/{curto}", ""]
+    linhas += ["Todas as notícias: chancenoticias.com.br"]
+    render("whatsapp.html", "whatsapp.html", "pt", "", resumo="\n".join(linhas), n=min(len(cand), 5))
+
+    for a in artigos[:400]:
+        curto = a["slug"].rsplit("-", 1)[-1]
+        destino = site_url + a["url"]["pt"]
+        d = OUT / "n" / curto
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "index.html").write_text(f'<!DOCTYPE html><meta charset="utf-8"><title>{a["pt"]["titulo"]}</title><link rel="canonical" href="{destino}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={destino}"><a href="{destino}">{a["pt"]["titulo"]}</a>', encoding="utf-8")
 
     portal = montar_portal(artigos[:max_home])
     render("index.html", "index.html", "pt", "", escopo="global", **portal)
