@@ -81,6 +81,7 @@ if(n)return;var s=document.createElement("script");s.defer=true;s.src="https://s
 <footer class="foot">
   <div class="wrap">
     <p>{{ t.footer }}</p>
+    <p><a class="wa-link" href="{{ whatsapp }}" rel="noopener">📲 {{ t.wa_follow }}</a></p>
     <p>{{ t.contact }}: <a href="mailto:{{ contato }}">{{ contato }}</a> · <a href="{{ root }}{{ 'correcoes.html' if lang == 'pt' else 'en/corrections.html' }}">{{ t.corrections }}</a></p>
     <p class="small">{{ t.updated }} <time data-abs="{{ gerado_em }}">{{ gerado_em }}</time></p>
   </div>

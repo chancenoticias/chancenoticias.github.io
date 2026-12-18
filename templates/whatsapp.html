@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Resumo para o WhatsApp — {{ t.site }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex,nofollow">{% endblock %}
+{% block main %}
+<article class="story">
+  <h1>📲 Resumo para o canal</h1>
+  <p class="small">{{ n }} matérias das últimas 12 horas, das mais relevantes. Toque em copiar e cole no canal CHANCE NOTÍCIAS.</p>
+  <button id="copiar" class="btn-wa" type="button">Copiar resumo</button>
+  <a class="btn-wa sec" href="{{ whatsapp }}">Abrir o canal</a>
+  <pre id="resumo" class="wa-resumo">{{ resumo }}</pre>
+</article>
+<script>
+document.getElementById("copiar").onclick=function(){var t=document.getElementById("resumo").innerText,b=this;
+(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="✓ Copiado"},function(){var r=document.createRange();r.selectNodeContents(document.getElementById("resumo"));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selecionado: toque em Copiar"});};
+</script>
+{% endblock %}
