@@ -39,7 +39,13 @@
   ]
 } | tojson }}</script>
 {% endblock %}
-{% if cf_beacon %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ cf_beacon }}"}'></script>{% endif %}
+{% if cf_beacon %}<script>
+/* estatísticas: ?nao-contar desliga a contagem neste navegador (visitas do editor); ?contar religa */
+(function(){var k="chance_nao_contar",q=location.search,n;
+try{if(/[?&]nao-contar/.test(q))localStorage.setItem(k,"1");if(/[?&]contar(&|$)/.test(q))localStorage.removeItem(k);n=localStorage.getItem(k);}catch(e){}
+if(/[?&]nao-contar/.test(q)){var a=document.createElement("div");a.textContent="✓ Este navegador não entra mais nas estatísticas do Chance.";a.style.cssText="position:fixed;bottom:16px;left:16px;right:16px;z-index:99;background:#1f7a3a;color:#fff;padding:12px 14px;border-radius:8px;font:600 15px system-ui";document.addEventListener("DOMContentLoaded",function(){document.body.appendChild(a);setTimeout(function(){a.remove()},6000)});}
+if(n)return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "{{ cf_beacon }}"}');document.head.appendChild(s);})();
+</script>{% endif %}
 </head>
 <body>
 <header class="top">
