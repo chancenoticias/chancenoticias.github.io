@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-18",
-  "chamadas": 25,
+  "chamadas": 35,
   "com_busca": 0
  },
  "editorial": {
@@ -8341,7 +8341,19 @@
   "e5cb9ba096c68426": "2026-12-18T00:41:00Z",
   "921f8542f6d13763": "2026-12-18T00:41:00Z",
   "292c04c963953b2a": "2026-12-18T00:41:00Z",
-  "2766e05234a5056c": "2026-12-18T00:41:00Z"
+  "2766e05234a5056c": "2026-12-18T00:41:00Z",
+  "f00292924d7fa331": "2026-12-18T00:48:18Z",
+  "670c3770dc91dfb1": "2026-12-18T00:48:18Z",
+  "52e149602e596d15": "2026-12-18T00:48:18Z",
+  "bc0ceb020712bae6": "2026-12-18T00:48:18Z",
+  "675ae0a4f8e891f6": "2026-12-18T00:48:18Z",
+  "2885d5585b028130": "2026-12-18T00:48:18Z",
+  "9722af1600553b35": "2026-12-18T00:48:19Z",
+  "655b3d6c51508cae": "2026-12-18T00:48:19Z",
+  "77cf150f2ef26e0a": "2026-12-18T00:48:19Z",
+  "03c63dd3fbdcdbed": "2026-12-18T00:48:22Z",
+  "b5b4a1442e6feae8": "2026-12-18T00:48:22Z",
+  "8f53b3ec6aa2623f": "2026-12-18T00:48:23Z"
  },
  "pool": [
   {
@@ -8423,18 +8435,6 @@
    "summary": "B3 (B3SA3) terá de rever preços e abrir espaço a concorrentes após acordo com Cade Suno - Investimentos Inteligentes",
    "date": "2026-12-17T17:00:21Z",
    "publisher": "Suno - Investimentos Inteligentes",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d36352e6936d3e6e",
-   "title": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ1J3UFlhY1dvVDl2dFh6NGVHTkpBQkdhaW5rQU5zZW01aDJoOXdPOU90LUxwNlgzTkREdlh4UnV6LVlrNGFTbnFteG9kcHo5LUx0azByalpiTUl1bV9iX2dNUE1RbUs3SHMyZ1JUdlBHcEZyM2llQVpSVnJGakM1REVkYlE2X0VuX0JxMlVNY3lZdFp2a2pOZ3ViQXdYZDExMWFOMTJUbXdnYm9zR0Y3b2F5V2dtXzlHaWpFSDlhVlIxVTNSZXJoS2Vn0gHPAUFVX3lxTE5PYmtZTWU3dUF6T011eVZMRmNfV2l4NWxvemJ2OVdubkZJcmtTbUJwQjZnZndSNnEwYjNUZDNyQzFzdE15UThObTZIVkV2VjBpQmxCNjBxNGpqVk9LcWZ6OXg2ZFNYNVpKdWpIYjYwc0ZELXMxeXhBLXhRUkJSOU1VQmN3R2xsTEI3T01EOC1fYnNKalpFUFljQngzZlBXejRYQUF2SXVZWHlBdkxyNGVxRHB6bXMtWnlTUlBwNjBfRWJNLTM1ZHlYVnU0NHlkbw?oc=5",
-   "summary": "ETFs de renda fixa mais que dobram na B3 com vantagem fiscal para investir no curto prazo InvestNews",
-   "date": "2026-12-17T16:46:17Z",
-   "publisher": "InvestNews",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -8645,18 +8645,6 @@
    "region": "mundo"
   },
   {
-   "id": "8586673c8cb5f330",
-   "title": "Rodman back with the USWNT for January camp to kick off Women’s World Cup year",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2E4V05tTldaa013dklxTy11cXNPYUxmT1pSTE5NeUVaRkhoVXJtZVg2WWwzRnI5a1FMZ3pFcFNxYVRsVGc2NkJpU190cjhadHdGbFc2My1mcG9VRkxqUThWMTI5SUxWdWdXYmVhUHZ2NVVPMzZIbUJuSE1PRklwb3VXMnE?oc=5",
-   "summary": "Rodman back with the USWNT for January camp to kick off Women’s World Cup year AP News",
-   "date": "2026-12-17T16:48:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "05f9687c6e827286",
    "title": "The average US 30-year mortgage rate eased to 7.15%, the lowest level since mid-November",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWG95djBOTTFqTnVzWUhUeUtjaDNScnY0S0lHUGgzSDBRaHRTRTNadmItX08zNG1PeUstblptUGZDdG9VN2tId040VDZvby1WbGhnWXdFcUROQXc2TlNPbnVTSkJsTXA4Rjl6dVQ3ajQzTkxwVVBLaTZtSzF5VEdIMXpSLUF6OHNnR04tcWRkWFAzb3VOODM4QWZyN1Bvel9mX1Q3ZA?oc=5",
@@ -8693,35 +8681,11 @@
    "region": "mundo"
   },
   {
-   "id": "571fbe56950c815e",
-   "title": "Paul Ince charged with assaulting a police officer and motoring offences",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
-   "summary": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said. Ince, 59, is charged with failing to provide a specimen, failing to stop, exceeding a 30mph speed limit, assaulting a police constable and resisting arrest. Continue reading...",
-   "date": "2026-12-17T16:47:36Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f4682d590ba58bcf",
    "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
    "link": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss",
    "summary": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria&#039;s power grid, experts say.",
    "date": "2026-12-17T16:50:34Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9299ace97d276a40",
-   "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss",
-   "summary": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-   "date": "2026-12-17T16:42:17Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -9329,18 +9293,6 @@
    "region": "brasil"
   },
   {
-   "id": "4cab3eebeb8c5a23",
-   "title": "Governo não enviará neste ano ao Congresso projeto sobre supersalários, diz Durigan",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGRsRjdnYmZOcF9majJCLUFVSGFEb080aVJEcHdsN2liZW5KODdsR2VFbnhaRXJxZmgtRV9odnFUOHlqMUNjZkNoM0Y1eVV1eWU1dHJqWW9SbmR5VDUzLXIxcEJvNXRRd2M2cXh5ZDFBMFJoMWxBNWdROWNxaUw1V25HN1A2S1R5dFhoa0pxQjZxUi0xeXF5dU1TcUhnak5LN3dlOUpZaEpjNUswQjVmeEN2YUxVWDd5UEczcS1sem52QkNPSXluMXNVMzh1bXZITkVPU9IB4wFBVV95cUxQRnFSM1Q0QV9PaWxqU1dkTFA5LTBDd1diT2x2aWd5NWVNeGlmbm9fa043elJuTXFkejJjQ0xjS2QxLWVRMy15U0tfMU53c0ZPSVRBTHQtVmFDY1hFTHpDVHdzRkNtSVVfOWRpRlBKUEtDN3F3Nmp4ZXAxUVpvanlUakthQldVaTZGeW5td0QzQk92dWhQMUpwU21OMzh2c0tUMWhoWFJWbmpuZUhBZ1lVUHpjOWRBblR6b1ZTWVlsdzhiU0ZuaGd0X3F0TEhCc05icl9uOUx6aG5PZTE3Tm4zNjZGZw?oc=5",
-   "summary": "Governo não enviará neste ano ao Congresso projeto sobre supersalários, diz Durigan Valor Econômico",
-   "date": "2026-12-17T18:23:49Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "bd28d9324e1938af",
    "title": "Indicações para o BC serão ‘nomes técnicos’, mas ficarão para 2027, diz Durigan",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVVqZ2F6cFBsMlAyOGJuSFdQa1BkcWhacFFndTlwLUN5ZVhndTJ1QTg1c3lZalRSamd4OWFjWXR6dTAwX055dDlmWWpmQnlPTFFreXY2cm9WeVJJNVE0bWUxM2diZWhOTWJwdVdtMXA1NkgyUERxeXZ5RVFPVTNFajlNWTVFMFBKa0MzbGVBUFVfdUNBSmJUQlNrbVV4eHdEM1Zpc0VFOFdtNVhpRWE2YUpDbmF0a2taRmVUdVlKajNWXzhGa1BSbEdkazB5QdIB3AFBVV95cUxOdlVnY2xMcjdKT2pNMFlvY0JsSkRGNnhYV204bC0yZEp6WkZOVWFWRmExOVRzWTluUUEzTlZRdVk2N0VZTjF6UTRJVER2UHpidE5GVEJBM1hsQ3VGSU9obnhXUWpfTGt6cWUzdDVsTklGaHRyVXlZRGpNNHB1d3pUakhIN2puc1didTJTdjAyRGZoS1BKaXoyUV95OFhhUVYwVHJpazR6U19pZlNQR3cwZlpZSlpielpSc21PY1k3ZHNIZTlRLURTNnRWSjRMd3hTbXZIQmNGRXctNmQ3?oc=5",
@@ -9637,18 +9589,6 @@
    "publisher": "Folha Mercado",
    "feed": "Folha Mercado",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "efaf63287094ff1c",
-   "title": "Congresso analisa vetos de Lula com impacto nas contas públicas antes do recesso",
-   "link": "https://www.infomoney.com.br/politica/congresso-analisa-vetos-de-lula-com-impacto-nas-contas-publicas-antes-do-recesso/",
-   "summary": "Na pauta estão reajustes salariais de servidores, aumento do número de deputados e mudanças nas regras de combate ao crime organizado The post Congresso analisa vetos de Lula com impacto nas contas públicas antes do recesso appeared first on InfoMoney .",
-   "date": "2026-12-17T19:03:21Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -10229,18 +10169,6 @@
    "region": "mundo"
   },
   {
-   "id": "6f4b38d826d16170",
-   "title": "Malian army says it rescued 18 Chinese mining workers abducted by armed group",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeGFTVndhWk02ZEYzR2hBc09aRlhaaUNPRWZRc2ZQYzlWVXdOQmdMT1JyR0l2RjRRakhLY282bE9haW8yT2k5cVdERm5TdmRYWnF6YWxjZ0t3T2lwSnRuNWNYOVUxUGFQV2dnRXZyRTZjTW5uaFR5anZ2d1JpMFlmUTdfNjY2V1ZXNkMwYTdTakdqTHNlZTljU1VnM25Ha0g1aXJzUA?oc=5",
-   "summary": "Malian army says it rescued 18 Chinese mining workers abducted by armed group AP News",
-   "date": "2026-12-17T19:52:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "695ccbb9cd21441c",
    "title": "Deliberations begin at trial of US Special Forces soldier who won $400K betting on Maduro's ouster",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUpxSFkwOHFaTGU2NWUzQm45MlJSa1FHOW5ncFJqSVpsVVFjMDRQZ01DTUh2UEItRFNWMHlmMEttbGVteUtCN3hubGdwd2ZOVVdlSVpBUnZUeXBVQXM1dWROdTFHRy1aYkZZYUM4aUtoYnB5Nlk5VWFROVp3ZnVGQkUwVjcxTDQzTXgwYlM0d3hfVWFiczBhdG1QbnNWZ3c?oc=5",
@@ -10810,18 +10738,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmhQWFIwZkxnVHppM1hmOHhYY0JCX0dIdDV1dU5Lb3Y3TzR4RVRRdVc1dUVOU3VNY0h6Rnp1dEowTVB4RkdTb0dCWEdBaEt4RHUyazc0TG9OWlF6SUg3dWx2YXVGZmszQ1h4YUFJcUk3cVZHd1RkeWhEYm9oNTNMQmNFeGt1aVJUUGFuU2w4WS1KQTZuVUlmVFcyemdtMW5GTzMyZGVjNjBmOEZJMHdCZTByZlJab3N3S3lsbDU5dFIwZjFQM05MNXVrTkZrRFBCTTVZcUo1cHVTNXpsOFNoaEN1NzdsWjVB?oc=5",
    "summary": "Consulta pública da 2ª edição da Taxonomia Sustentável Brasileira é prorrogada até 29/12 — Ministério da Fazenda Governo Federal",
    "date": "2026-12-17T20:20:00Z",
-   "publisher": "Governo Federal",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "09c8d14b3a4759d2",
-   "title": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro — Ministério da Fazenda",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3Nkc0hyMW5URUthc1lWSHREeGRxeHREOVl3UFJZaGdyS2xwQlB0R3BORGl1Rl9FVTMtYlUtRTBMcVBBUlZ4MjZLdldOSlBBd290d2dvY3VncFc5NEJTbHlWVUtla0NsaWZKVDcxR242aDRtd3pUc1RicDA2SkNFdnlKV1VRLWVaU1pxVjc4TFFQMm9yS2xIUzNRUlQ5eXZkLWNjZ3ZoNEs4ekxMcUxSNHkxUC1iRGtJY0w5Q0dWWTAtcTB4ajNvcXczQU5OVHFlZ1dGS1VvVEFxdnhvaWc?oc=5",
-   "summary": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro — Ministério da Fazenda Governo Federal",
-   "date": "2026-12-17T20:53:51Z",
    "publisher": "Governo Federal",
    "feed": "Governo federal/BC/IBGE (via Google News)",
    "tier": "A",
@@ -12149,18 +12065,6 @@
    "region": "mundo"
   },
   {
-   "id": "3a3e5545d9f4c6d3",
-   "title": "LA28 competition to begin with men's soccer match in New York",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnoyYzFUSkxDN0l5THBKd2NnTHNPdDZGcFJQNDljbV9LYlZvcHJGTmhPYkdEbnFqM20yMU83c0tFZ1d2cFlXOHFzZEwzc0hha2czZUFuNzFKWV9Hd3BlUzdFTS1aZ1MxOXFxZDJHT2VuOXZjZHpad0tjNjlQRkpkeEpnZFBUS3pSQjZUWks3WHVVTUxvVWZJSE5oZ0J5cVdyR2h3Nk9pcw?oc=5",
-   "summary": "LA28 competition to begin with men's soccer match in New York Reuters",
-   "date": "2026-12-17T23:51:55Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c62e1b05cef3215b",
    "title": "Bears RB D’Andre Swift (knee) healthy to play vs. Bills",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnlkWWZjZ1RNb2lrQWEwa2pLb1pRdmpFeHI5NDNfRFVPZ0ZQLWZVLU9EQVVNRDY4ampVMjdxYTJ1TFh4aTJJTW11SEFheDcwM3dhdjF2S05KRnN1ZFB5ay1YRkNQWmcxVms2OUxQRU0xN0VnRzVuR2lPWHdWVGhQLTA4NEdEVU9WUGZMWUdsTGYtY0lRdE9PUDh5VjQ?oc=5",
@@ -12197,18 +12101,6 @@
    "region": "mundo"
   },
   {
-   "id": "874be5756965652f",
-   "title": "Even without Franz Wagner, Magic look to continue success vs. Nets",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWVUwY3FHYWNXeHNzZHR2TDJMOTN6ZTRjaUFkUFl4UTE3bnpZSE5HUEtqc0R3VGlyNExRQWtaY0VJaFBycmhiVVZmLTRZbUw4NE9UZnZoUUcyU1dpMUZRMWJzTFM4MWtfaU9uaGNRbXlOM1FESzhOc041UzBYeHgzYjZ4emlmVjFRc1h6Y2ppR3FRSFFNVGNHN3FoOTJYbDVTMkZTZTRpOVlCR19oS21QcmdiM3ZGOERieHFybw?oc=5",
-   "summary": "Even without Franz Wagner, Magic look to continue success vs. Nets Reuters",
-   "date": "2026-12-17T23:23:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "a226b1eae974adfc",
    "title": "Celtics look to keep streak alive vs. slumping Jazz",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVk13VXVGZ2tldS1qTjVVeUV6NGp5cWt6Zm94aXlNYzJXX2xsQkhmUTNFckdvSjA5Z1pmMW9KQnAtTGFYNjVORUV3T1JjamlvUm1BRXFpQi14R25jWnpVSzU1OGNDX0V3c05DLS1JQlpEcy1vZDN1V2RteGV3d1drek00WTFwdTdzYjlnSk5YTmZKbWw2LXJFRkliVDlyUVkxa3RSTWdrWlJQZw?oc=5",
@@ -12233,35 +12125,11 @@
    "region": "mundo"
   },
   {
-   "id": "a0ad2406e96cdfe0",
-   "title": "Trial lawyer Ted Wells retires from Paul Weiss partnership",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNmN5S1QwbGZvTDNXUmFTUGNyT1c3SDB4SUJJaHFsVEhQUUVHTkVYdHludktJbk9WRGQ0Q01RdXAxTEtkZ0Z0T1lxaWFQNnB1akhkVWYwZFNxTF80ZWpsTGpOcDJ5R0o3akNhX2JaVmJTUktFQVUzbHhwMW1Rci01Z2tfaDF0c2F3NEtVZHpsVUIxVFR2OFFhRUVfcnNIbVpMTUdWTzhrdmUtaFo0RUE?oc=5",
-   "summary": "Trial lawyer Ted Wells retires from Paul Weiss partnership Reuters",
-   "date": "2026-12-17T23:18:49Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "5caa0d532b0dde35",
    "title": "SnoCountry Mountain Reports",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5cUlRQjl0dm5aNkNlMFFOYXIwVHEyZFZvUldNbDFhd01ua0RYMGh1a0VPZ1hlTWROY0lRemtRYXpWMzJFcTBVRW9feGdTeWNkM3NKRHZFSDQ2RngyTVhtM3h6UmR0Wlh6d2tvLVNiZGZFNTNQWVJhb2tGUzk?oc=5",
    "summary": "SnoCountry Mountain Reports AP News",
    "date": "2026-12-17T23:32:48Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1af40af19e2c56ef",
-   "title": "AP reporter describes tense exchanges at Lutnick Senate hearing",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZEFGVjIzM25tWDhxMlZYaEpHeXRFNDYzR2V0amFnOGZVb0pwS3VnWnZWa2Y3M3lXM3duT0hRQ2Q3SUJlb0g4aTJRaDJnS0lONHNPWFAtS2R2N2xCNGFYLXFfX29JelJIZ3MyYUNEb0EzbFlFaTdsTHBaZDJ0U19uNm1WT0VkX0UwZFYzT2dJMllCTnVsSXptOUlWMEhNQWp1eWdXRXE3LVFkbmlLWGN5U2lBSTlUWXF5M2llOEdR?oc=5",
-   "summary": "AP reporter describes tense exchanges at Lutnick Senate hearing AP News",
-   "date": "2026-12-17T22:19:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -12286,18 +12154,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2tqZ2xEbkdEeDJ1bzRZRHRvSnhYMHJTc2FnVGp6UDB2RDFSNzdzR2JtVlc0Q3RpbjFtWWxNZ3g0b3NHWVpzeWNYQm5yaTRWQmx0MTZxaG05czFQOERWd1FxOHhvb2pwODkzYzlqamdsM2VlU2VLanc3ejlTdDRDOWNpMUc0V0pFbVd2NlFhSzFHNGwwZk1ibXYyS2ZEcV9HUTREb19oQ194am5IMWY3TXdnWQ?oc=5",
    "summary": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case AP News",
    "date": "2026-12-17T23:24:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dda28767e393359a",
-   "title": "After a big win and long break, Cardinals look to continue momentum vs. the Jets",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW1aZHlleEg2UjdyeDZsckQ1UThPOEh5d2lEbjBSNVItTVg2ek1fWHp6amNIbGoyam83bENzMWg2WWM2eTRCalU1ZTV0eUlKaVVYWTJaRFNmRTZXeGVlSnFUaG0yb3lZVkJKSXJzSTV2LUs2eUZvUVZNWW50VTRsc3ppX0xFNVRRVFE?oc=5",
-   "summary": "After a big win and long break, Cardinals look to continue momentum vs. the Jets AP News",
-   "date": "2026-12-17T23:31:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -12353,18 +12209,6 @@
    "region": "mundo"
   },
   {
-   "id": "9c2897f9f3833e22",
-   "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmZMZVUxZzBFR0xTWTFic2tQZ0hVeHhGN3p0blFmR3JEQmdKc1RxMkJTNzgxS3luRUk1UklDOGhzTm5wV2JWbU43cXY3OGl0SjJHdTJPWGw1Z0RYTUlYalAxc2R2RUpKVEhjNjBMYkVPUUtoWldjSmVaMzV1VzBNYkJmVXdxOG1WQm1idndFSzJkM2ZmOV9XYkJheTFDUmJxRk1SaXlSNW5oX0F2OWJtel9VVnNpMUhubGM4bHp3?oc=5",
-   "summary": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting AP News",
-   "date": "2026-12-18T00:06:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "2d319f78a870fe47",
    "title": "National Transportation Safety Board",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kRFJoMW1xRVE2OUo4dWVhTDY3RnFpOGl6M3Qwa250TWsyRS1pZ0N1alpiZXZMeGVTaTJkczJsVzl5bUJmVExuV0U1RDZNcDhHZEcxdFEzVHBuUHMxdWNOclBHWTlOVUI2ZlhB?oc=5",
@@ -12396,18 +12240,6 @@
    "date": "2026-12-18T00:02:50Z",
    "publisher": "BBC Business",
    "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d9ea3e8ac3b9880b",
-   "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
-   "link": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
-   "summary": "After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months A southern Louisiana detention facility failed to provide urgent and essential prenatal care to pregnant detainees, a new report by federal inspectors found, following an unannounced inspection visit. The Department of Homeland Security’s internal watchdog, the office of the inspector general (OIG), found that pregnant detainees in the South Louisiana ICE Processing Center, managed by GEO Group, were not taken to an obstetrics and gynecology specialist for urgent prenatal care for",
-   "date": "2026-12-17T23:48:50Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -12557,18 +12389,6 @@
    "region": "brasil"
   },
   {
-   "id": "25afb53af76c6027",
-   "title": "Australian shares climb on bank rebound; Woolworths hits multi-month low",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONzV0bm94R2lrVkxGVVdXSVo1UDRlWGkzNlBKYm5DSTJ0OVRZMEx6Q25IQjRiOHNKRmVBX1IzQ0pMY3dPcWlFMXI5Mm1ReWZ3MDlYdHBXVk5Dc3NMTmlkMjNybEZmY3ZLc21hUzRjcWxoSlQzRWtwWHBZMlJCSTd1OExXRkk3ZVJJaTdBdUNDSWpXSjJ0eHIyT2VDSkl1NThjWkpaNElNaWJwbXhLN1R4MFNzdEhWQjM5ZmhEUjZB?oc=5",
-   "summary": "Australian shares climb on bank rebound; Woolworths hits multi-month low Reuters",
-   "date": "2026-12-18T00:17:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "605cb2c36a5fe326",
    "title": "US Senate votes to override Trump's veto of Epstein bill",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14aFhWdE1sY0g3OXplUUhXVmY4WnRISUlUdE9JMFFLODQyNkhJdndQODVJUkVVbU5XMnZhckJ3Qm15Wlhhc0JFcUV0T0lnQWxFR3J1dkRjLXFQRkppTFJ2VU1nRmVVa2xaQjBERjJNUEZVclFi?oc=5",
@@ -12610,18 +12430,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkt4RXBOUE45dXFvQlo4ZUpXMWJSLWh4STluRkhab3JFSU1sYW94WFdsTDU2ZHNVNGlTWG91S2txQTUwWVdFeHI0b3dtQ0tNcmdLckJ0RjhEaFhGV1Q1WGxFY2Q2RFlYRmtGZTlIeEdkRURibThYNmlSZEZKTnNaZ3h6SnNFNVhZVlFjd19ZR2E2ZllEMjYwaDhKczFvNDlPSG9lX0g2NmROZjMzNnJTUk9HY0trR20tZ2FpOUZHMVVtdw?oc=5",
    "summary": "Jaafar Jackson on the art of becoming Michael Jackson | AP interview AP News",
    "date": "2026-12-17T22:47:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8b31656d3e9ae7b5",
-   "title": "California governor says he will commute 166 death sentences while awaiting court decision on others",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHYwRTVDbmhYcWo5SGdXbTB6Ykd5amRyalhJZktrYW02VktsU21ZSUc1MmhCOVRja3VLSlhJdzBnY0gwOEN6UkxydEhWdFVaTTV3dk52U0E3R0JnRlNoc0RpU3JaNnBlUDl4azR0ekpTRFZzNjNnZzE5WGNnY0JxNGtZSGxFSGZkd0lURXNKcFdQQkZ1TVdnMlZFUWVxOGc2RWtjMmR3?oc=5",
-   "summary": "California governor says he will commute 166 death sentences while awaiting court decision on others AP News",
-   "date": "2026-12-18T00:28:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -12843,9 +12651,69 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "f00292924d7fa331",
+   "title": "Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol",
+   "link": "https://www.infomoney.com.br/politica/fux-cassa-decisao-do-tse-e-mantem-diplomacao-de-deltan-dallagnol/",
+   "summary": "Apesar da diplomação, Deltan ainda aguarda um desfecho do julgamento no TSE, paralisado após pedido de vista do ministro André Mendonça The post Fux cassa decisão do TSE e mantém diplomação de Deltan Dallagnol appeared first on InfoMoney .",
+   "date": "2026-12-18T00:43:33Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "670c3770dc91dfb1",
+   "title": "Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan Dallagnol",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc0ZVZFVrSGo2UWVIdFIwVHVRdGhQbENfS1BhM3ktUVRUR2ZPOFVGUzRUU0FldmlPcmhyTXJmMmlvRUU1X09ZNEVtUGxzeU9NcFptMUdQZ2xtRnlodzhsUGcxMWt6c00xbnpiNHNTNkJfMGNMRFVHRXdFdC1ycW1SMDd4RmNaRnRqaVFrRlFMMEY5WG4zWnJCSVI0d0NPWUE5ellZSFotZDFDRFo5YjhvZHh1QVJPdVYySmk3SDN5Rm1yc2ZYVTdpV0tTakNoaUZOV2lWY3B1YXPSAecBQVVfeXFMTVhFQnA3WkVZQmxIQlN3TzlTTW1pNndzbU1yVlpvQy04Tkg4eG1UR0d5T1RWQ0R0d1h1WG5qYVJsTXYwc2FzcDA4R2hESGIteWF0UDZnRlhVeDgyMVdncDQ1bXAxdnJDNjVrcFh2RWx4d1R2aHBOT29FU1RBNEs3VmJPR3RNQXlObzVRLUNjU2M2WGNfaG1lTUc0ZTRHWHFFY1Z2S1N6SjFlc01NZWJ1M1lrbWYtWWMyclpBVGhsQXI3clpTN2JRUXEwa1ZBT00yR2d2dm5sS2RLaVZZMnJTYXhrOHJrUUhr?oc=5",
+   "summary": "Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan Dallagnol Valor Econômico",
+   "date": "2026-12-18T00:22:11Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "52e149602e596d15",
+   "title": "Fux derruba decisão de ministro do TSE e restabelece diplomação de Dallagnol",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcnRIWUtVeWlqdFBEUTVnYk1ZYUFjcWhacGJGMWpvdUtMUEJrbUtLanpTbmk5WTZqeGl2eXJtN3pzRzBkVW5OSExwcDhQNnpJZEtSdUtWdzMybWFVcDVjOEZDZGk1Z2lhRnpFeTNvaDYwYlQ5elVxSklIZ2pEQjUzRlo5UkVIdGdpU014UFlGOHYyR3ZubkJ5eURnVWpVTzZ6VW1UdzVNc0V4OHk4bDd4MXVpVnQyci1teDd6MjQyWEVsdENsMXpHNUdpc9IB2gFBVV95cUxNS3dxWUF5Vm52NFQxNVRoUVhiOHpITkNrd1VuSlBTX21YbnNRaHNNbk1oa1k4aExfb3pCenhKWG1sMTlwUm1tai0xLXRsWFAzMmZzempTZFNqRmM5OTBpejQ1OFcyWGkzVTlPZWc5NXUzX2pzQ3VJZXVyYjhRQVhKdm5qblBDVlJuM3BZaHJMS2JQOU1tU1Y5NmExMnZfTF93VkY1MmpSTGhzOHRUNHlGNXdOVlBwY1ZDb1liUU9meS1zcUVCQTl1LUJBZEk4SEFQQ25XTlBZV2lOUQ?oc=5",
+   "summary": "Fux derruba decisão de ministro do TSE e restabelece diplomação de Dallagnol Valor Econômico",
+   "date": "2026-12-18T00:40:29Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "bc0ceb020712bae6",
+   "title": "Hugo Motta adia análise do PLP que atualiza o Simples Nacional",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb2dWbjRmMTFibngxMWRWN0I2OFhKMlVpakd1cXdEQ09RenJxNlRoVlB5MTdVaWwwaDZ3SVBCcERfZlgydy02QnhTVnFqbVRnSVIzWlhkV3YzRWVPalUtaWVXbmtRMjNJTHVjRm90VzJqOUgtM1B3Nm1VcHd5VWp2ZmlFUVhwRUljdGxlczVKNlJyR2F5Zkp6dW1FYXc4V1FQMHBnZVVJYXpSMEVlQ3k1bjhDdVRiN1Y5YmlDRVNOMzNuUTBqRFp0R3VCNTJOTzlldlHSAeABQVVfeXFMTTdXMl9ncWtzc1JBdTM0M2trV2lLVWE2YWF6R0xuR1haY0pHMXFneTA3cmhrYlpQR0xNWkxPNWx6Rl9YdlZmTW9aVDlycVJkRlF0aHVWUUpCVnJ4cnJpRE9mNkMtQnp3N2xwd0k4WldGMlJDMUV6VllUUFF2V1RSWTVPQTBnUmdiN0Rrd28wNW5KVUtnbVhrRVR6cVlRdDMwRW1WWExnbFRUTWZmNUtJWWN1YUkxV0JjRDluTFJ6SmZKTTV5YUtEbUNQQjBuRDBsT2s4SEtPZDVYYWdVc2x4UHQ?oc=5",
+   "summary": "Hugo Motta adia análise do PLP que atualiza o Simples Nacional Valor Econômico",
+   "date": "2026-12-18T00:21:07Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "77cf150f2ef26e0a",
+   "title": "How Congress overrode Trump’s Epstein files veto",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQmE3emNRN1MwTC1tNHAzMmxlX0R6dGFDTW9lZVF0cW9PaThiSUVQNFZhUXByRnp1bXRkRG9qbHJkcW1FTl9iVjNYREFaTjh0QzlueHYyWXZnSzZnTGxHZzh6al92N3NBbTNTb0NHQjFJelJzV1hHaW5Tb2xsbUVDaE1JNEhZbmZrQ2ZMTGhzalFEZmtWWEppdW5TMWN2RzBnUFRGN2xPWnQ?oc=5",
+   "summary": "How Congress overrode Trump’s Epstein files veto AP News",
+   "date": "2026-12-17T23:09:40Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-18T00:42:54Z",
+ "ultimo_ciclo": "2026-12-18T00:49:32Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -13548,13 +13416,21 @@
    "fontes": [
     "g1 Política"
    ]
+  },
+  {
+   "em": "2026-12-18T00:48:54Z",
+   "titulo": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro — Ministério da Fazenda",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Governo Federal"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 327,
+  "total": 331,
   "dia": "2026-12-18",
-  "hoje": 12
+  "hoje": 16
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -13603,5 +13479,7 @@
   "dia": "2026-12-17",
   "n": 2
  },
- "incompletos": {}
+ "incompletos": {
+  "bf2546a46d089be2": 1
+ }
 }
