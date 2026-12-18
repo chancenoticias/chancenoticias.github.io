@@ -53059,6 +53059,12 @@
     "titulo": "Senado aprova PL que permite ao Cade regular big techs",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGZKVXJDSXBNN18wUG16NWtSaFFGUHE5SEhzOG5zQjY3QlZkZEtzb1doNHJZYjZONkJKNzN4c2xIOFNHTi0yU1JXQzB1cENlOF9rYUplVEFqQW9tQm51RlZiR1NZNnk2TUQ4NVBIWUVEWnRfaV9HWU1aSnpaTDBZUS1tTkRnaVNJa1lLMUxwZVh1T3ZqNDBRYmFiY0o3QW9tbFdiay1nX21XUG9iOV8tUjRR0gHAAUFVX3lxTE0wRTgxYkEyWEE1TjlrYS1jazhRNWpUYUJ4WS0yVzhmQ1dzcnBpSmY5U3RMajlMbkNXWW1kbGEzYWkwa1lRV0tFYXo1Zk5PdThoX2lYNUd4d2V5a0ZYQS01UG52cWZnMXFsNzNhazJSUGpYMU5MbFJBUlBja1ZwSmxCRXB0Vm02QlQxU2xPdVgxMlJKcU50VWxMU1hnZGloWmx6dXRUMnBjcmk5VkN3LXZFdHlPdTM5dHlXYWxWMHJ1dQ?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Governo Federal",
+    "titulo": "Congresso Nacional aprova projeto de lei que fortalece a concorrência nos mercados digitais",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnBrdEgtLW1FYWRuMXpHSWxPdG9yQ3RHRTIyU1NuSHUzbkZJWk9FYXhvUlFlaXk0QVJzSU1xWFRMNTZOR2g5dVBsY1NuazllV0pmOG54UGY3WEdMQ3BfZWxIMWJEY00xYnhpLW5uZXdNOXhZT3lBcVRENmRJTnBfdWZjajZzb0ducmJxWmZXeVloS0lPWGlXblpGMVRuUEpqdlpOeGk1clpXYW9NZzY5Rk9DdFJfRXZZdXI2N2hjSy1ranZQeURPRjlBX09QUXhVelQ3WHRHOTZyNWhDeHdDbHVkNktqVDU1N201dA?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null,
@@ -62087,7 +62093,7 @@
   "id": "governo-confirma-salario-minimo-de-r-1-7-d97221",
   "slug": "governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-d97221",
   "publicado_em": "2026-12-18T13:21:55Z",
-  "atualizado_em": "2026-12-18T13:21:55Z",
+  "atualizado_em": "2026-12-18T18:48:16Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -62101,11 +62107,11 @@
   "nivel_checagem": 1,
   "pt": {
    "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro",
-   "linha_fina": "O valor representa um aumento de 7,52% em relação aos R$ 1.621 atuais, com decreto esperado antes do Natal.",
+   "linha_fina": "O valor representa um aumento de 7,52% em relação aos R$ 1.621 atuais, com base na inflação e no crescimento do PIB.",
    "corpo": [
     "O Ministério do Planejamento e Orçamento confirmou que o salário mínimo será fixado em R$ 1.743 a partir de janeiro de 2027. O valor representa um reajuste de R$ 122, ou 7,52%, em comparação com a remuneração vigente de R$ 1.621.",
-    "Apesar de passar a valer no primeiro mês do ano, o novo montante será pago aos trabalhadores e beneficiários apenas no depósito referente a fevereiro. A oficialização da quantia ocorrerá por meio de um decreto presidencial, cuja publicação é aguardada para antes do Natal.",
-    "Com a alteração no piso nacional, diversos programas sociais e benefícios vinculados ao salário mínimo também passam por atualização. Entre os afetados estão o abono salarial do PIS/Pasep e os pagamentos realizados pelo Instituto Nacional do Seguro Social."
+    "A projeção para o piso nacional considera a aplicação da fórmula de valorização que soma o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro, que ficou em 4,89% conforme dados do IBGE, ao índice de crescimento real do Produto Interno Bruto (PIB) de dois anos anteriores.",
+    "Apesar de passar a valer no primeiro mês do ano, o novo montante será pago aos trabalhadores e beneficiários apenas no depósito referente a fevereiro. Com a alteração no piso nacional, programas sociais e benefícios vinculados ao salário mínimo também passam por atualização, incluindo o abono salarial do PIS/Pasep e os pagamentos do INSS."
    ],
    "por_que_importa": "O reajuste do salário mínimo serve como base para o piso de dezenas de milhões de benefícios sociais e previdenciários no Brasil, influenciando diretamente o consumo das famílias e as despesas obrigatórias do Orçamento federal.",
    "o_que_nao_se_confirmou": [],
@@ -62124,35 +62130,35 @@
    ],
    "contexto": [
     "O reajuste anterior, concedido para o ano de 2025, elevou o piso para R$ 1.621 após uma alta de 6,79%.",
-    "A fórmula de correção do salário mínimo brasileiro combina a inflação medida por índices oficiais com o crescimento do Produto Interno Bruto."
+    "A fórmula de correção do salário mínimo brasileiro combina a inflação medida pelo INPC com o crescimento do Produto Interno Bruto."
    ]
   },
   "en": {
-   "titulo": "Government confirms minimum wage at R$ 1,743 starting in January",
-   "linha_fina": "The amount represents a 7.52% increase from the current R$ 1,621, with a presidential decree expected before Christmas.",
+   "titulo": "Government confirms minimum wage of R$ 1,743 starting in January",
+   "linha_fina": "The amount represents a 7.52% increase compared to the current R$ 1,621, based on inflation and GDP growth.",
    "corpo": [
-    "The Ministry of Planning and Budget confirmed that Brazil's minimum wage will be set at R$ 1,743 starting in January 2027. The figure represents an increase of R$ 122, or 7.52%, compared to the current wage of R$ 1,621.",
-    "Although the new wage takes effect in January, the updated amount will only be disbursed in February payments. The official confirmation will be established through a presidential decree, expected to be published before Christmas.",
-    "With the adjustment to the national floor, social programs and benefits linked to the minimum wage will also be updated. These include the PIS/Pasep wage bonus and payments distributed by the National Social Security Institute."
+    "The Ministry of Planning and Budget confirmed that the minimum wage will be set at R$ 1,743 starting in January 2027. The figure represents an adjustment of R$ 122, or 7.52%, compared to the current remuneration of R$ 1,621.",
+    "The projection for the national floor considers the application of the valorization formula that combines the 12-month National Consumer Price Index (INPC) up to November, which stood at 4.89% according to IBGE data, with the real growth rate of the Gross Domestic Product (GDP) from two years prior.",
+    "Although it takes effect in the first month of the year, the new amount will be paid to workers and beneficiaries only in the deposit referring to February. With the change in the national floor, social programs and benefits linked to the minimum wage are also updated, including the PIS/Pasep wage bonus and INSS payments."
    ],
-   "por_que_importa": "Raising the minimum wage sets the baseline for millions of social and pension benefits across Brazil, directly affecting household consumption and federal spending.",
+   "por_que_importa": "The minimum wage adjustment serves as the baseline for tens of millions of social and social security benefits in Brazil, directly influencing household consumption and mandatory federal budget expenditures.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The actual publication of the presidential decree."
+    "The effective publication of the presidential decree with the official value."
    ],
    "anote": [
     {
      "quando": "2026-12-23T00:00:00-03:00",
-     "texto": "Expected publication of the presidential decree formalizing the minimum wage value (Brasília)"
+     "texto": "Expected publication of the presidential decree formalizing the minimum wage value (Brasília time)"
     }
    ],
    "entenda": [
-    "Social security benefits and wage bonuses in Brazil are legally tied to the national minimum wage floor, meaning changes to the baseline automatically adjust the minimum payout for these programs."
+    "The PIS/Pasep wage bonus and INSS social security floors are legally tied to the national minimum wage, meaning any change to the floor automatically raises the minimum payment for these benefits."
    ],
    "contexto": [
-    "The previous adjustment elevated the floor to R$ 1,621 following a 6.79% increase.",
-    "The minimum wage correction formula combines official inflation measures with GDP growth."
+    "The previous adjustment, granted for 2025, raised the floor to R$ 1,621 following a 6.79% increase.",
+    "The Brazilian minimum wage correction formula combines inflation measured by the INPC with Gross Domestic Product growth."
    ]
   },
   "chapeu": {
@@ -63018,6 +63024,364 @@
     "nome": "Forbes Brasil",
     "titulo": "Raízen Conclui Recuperação Extrajudicial e Inicia Nova Etapa de Reestruturação",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMkRFM3BMeHZPUzV1WlFsTlRaZDZvYmpSWURIaUVJeFlyM29wVGdNeWRCQks1RDFpY2owNU1OZ2hrU1IzaU5YTXZ1RUVjMjMtejdMeFREMlVONC1qd0NLSl9QQWEtRU9iNjNoaWx0LUJTTmdIdzBZZDFYbmlBUFMzOGtJbVRjR0xPYzItaUNaalJsX2Jpa2RSRG11MUg2UmliUTJtQmgtSG9TNUdlcFYwYU0zTlo4Vl9GMTRNVEs4OA?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "trump-vai-examinar-relatorio-da-casa-bra-a69283",
+  "slug": "trump-vai-examinar-relatorio-da-casa-branca-sobre-lisa-cook-diz-hasset-a69283",
+  "publicado_em": "2026-12-18T18:48:31Z",
+  "atualizado_em": "2026-12-18T18:48:31Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Trump vai examinar relatório da Casa Branca sobre Lisa Cook, diz Hassett",
+   "linha_fina": "Assessor econômico afirmou que o presidente dos Estados Unidos avaliará o documento em breve e definirá os próximos passos.",
+   "corpo": [
+    "O assessor econômico Kevin Hassett afirmou que o presidente dos Estados Unidos, Donald Trump, examinará em breve um relatório da Casa Branca referente à diretora do Federal Reserve, Lisa Cook.",
+    "A declaração aponta que a administração federal monitora o tema ligado à composição do banco central americano, embora os próximos desdobramentos e eventuais medidas exatas ainda não tenham sido detalhados publicamente.",
+    "A diretora do Fed, Lisa Cook, não compareceu à audiência realizada na Casa Branca que antecedeu a elaboração do relatório."
+   ],
+   "por_que_importa": "Mudanças na diretoria do Federal Reserve afetam a governança da autoridade monetária dos Estados Unidos, cujo rumo de juros impacta os mercados globais e a entrada de capital em economias emergentes, incluindo o Brasil.",
+   "o_que_nao_se_confirmou": [
+    "Quais serão as medidas exatas adotadas por Donald Trump após a análise do relatório."
+   ],
+   "sabemos": [
+    "Kevin Hassett declarou que Donald Trump avaliará em breve o relatório sobre a diretora do Fed, Lisa Cook.",
+    "A diretora do Fed, Lisa Cook, não compareceu à audiência na Casa Branca."
+   ],
+   "em_aberto": [
+    "O teor completo do relatório da Casa Branca sobre Lisa Cook.",
+    "As decisões e eventuais ações que Donald Trump tomará após a análise do documento."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Federal Reserve (Fed) funciona como o banco central dos Estados Unidos, decidindo os juros que balizam a economia global e influenciam o fluxo de capitais para países emergentes."
+   ],
+   "contexto": [
+    "O Federal Reserve é o banco central dos Estados Unidos, responsável por definir a política monetária e a taxa básica de juros do país, exercendo influência direta sobre as condições financeiras internacionais."
+   ]
+  },
+  "en": {
+   "titulo": "Trump to review White House report on Fed's Cook soon, Hassett says",
+   "linha_fina": "Economic adviser stated that the US president will evaluate the document shortly and determine next steps.",
+   "corpo": [
+    "Economic adviser Kevin Hassett stated that US President Donald Trump will soon review a White House report concerning Federal Reserve Governor Lisa Cook.",
+    "The statement indicates that the administration is monitoring governance matters at the US central bank, though specific upcoming measures have not yet been detailed.",
+    "Federal Reserve Governor Lisa Cook did not attend the hearing held at the White House prior to the report's compilation."
+   ],
+   "por_que_importa": "Changes within the Federal Reserve leadership affect the governance of the US central bank, whose monetary policy decisions influence global financial markets and capital flows worldwide.",
+   "o_que_nao_se_confirmou": [
+    "The exact measures Donald Trump will take after reviewing the report."
+   ],
+   "sabemos": [
+    "Kevin Hassett stated that Donald Trump will soon evaluate the report regarding Fed Governor Lisa Cook.",
+    "Fed Governor Lisa Cook did not attend the White House hearing."
+   ],
+   "em_aberto": [
+    "The full contents of the White House report concerning Lisa Cook.",
+    "The specific decisions and actions Donald Trump will pursue following his review of the document."
+   ],
+   "anote": [],
+   "entenda": [
+    "The Federal Reserve operates as the central bank of the United States, setting benchmark interest rates that guide global financial conditions and investor capital allocation."
+   ],
+   "contexto": [
+    "The Federal Reserve sets US monetary policy, whose direction shapes global borrowing costs and exchange rates across international markets."
+   ]
+  },
+  "chapeu": {
+   "pt": "Federal Reserve",
+   "en": "Federal Reserve"
+  },
+  "empresa": null,
+  "tags": [
+   "federal-reserve",
+   "donald-trump",
+   "kevin-hassett",
+   "lisa-cook",
+   "eua",
+   "banco-central"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Kevin Hassett",
+   "Lisa Cook",
+   "Federal Reserve",
+   "Casa Branca"
+  ],
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Trump to review White House report on Fed's Cook \"soon,\" Hassett says",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Washington Examiner",
+    "titulo": "Kevin Hassett says Trump will get Lisa Cook report soon and decide next steps",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3pYVDJCQU1nRk94SlRCYVVxbHZUNzFzQ1VmSTc4NmxydE9ncmYwcWRKdm04MGtyelRsOHp6YTVyLXN2X0ZtTDNKZnRGOG1pcGQ3c1FSR2ZpMXJ6ekVjOC1iQThoLTM3Xy1qcjgzWUNXTExYSmZGRHI4b3FiSGI4dXhQNFFTUmZiQUI4b0I3RFM4ZG9seDRhVzJxakk2c1JUSS0tQg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "arrecadacao-de-tributos-no-brasil-deve-a-74b55a",
+  "slug": "arrecadacao-de-tributos-no-brasil-deve-atingir-r-4-trilhoes-em-2026-74b55a",
+  "publicado_em": "2026-12-18T18:48:58Z",
+  "atualizado_em": "2026-12-18T18:48:58Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "fiscal",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Arrecadação de tributos no Brasil deve atingir R$ 4 trilhões em 2026",
+   "linha_fina": "Projeção da Associação Comercial de São Paulo aponta que a marca deve ser alcançada na próxima terça-feira.",
+   "corpo": [
+    "A arrecadação de tributos no Brasil tem projeção de alcançar a marca de R$ 4 trilhões em 2026, segundo levantamento da Associação Comercial de São Paulo (ACSP). O patamar deve ser atingido na próxima terça-feira (22), período de 85 dias após o país registrar o patamar de R$ 3 trilhões.",
+    "Analistas da entidade apontam que o ritmo da arrecadação é influenciado por fatores como o nível da inflação, o comportamento do mercado de trabalho com o emprego, a trajetória das taxas de juros e alterações recentes na legislação tributária.",
+    "O avanço da arrecadação ocorre em um cenário de forte desempenho das contas públicas. Recentemente, a arrecadação federal registrou recordes em novembro de 2026, somando R$ 253,9 bilhões."
+   ],
+   "por_que_importa": "O volume de arrecadação reflete a atividade econômica e o nível de cumprimento das obrigações tributárias, servindo de termômetro para a saúde fiscal do setor público.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O montante exato arrecadado no dia estipulado e o impacto isolado de cada fator econômico na marca total."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-22T00:00:00-03:00",
+     "texto": "22/12: Data projetada para o Brasil atingir a marca de R$ 4 trilhões em impostos em 2026, conforme estimativa da Associação Comercial de São Paulo."
+    }
+   ],
+   "entenda": [
+    "Arrecadação de tributos engloba o montante total de impostos, taxas e contribuições recolhidos pelos governos federal, estadual e municipal junto a contribuintes e empresas."
+   ],
+   "contexto": [
+    "A trajetória da arrecadação federal tem sido marcada por sucessivos recordes mensais ao longo do ciclo econômico recente, impulsionada pelo dinamismo da atividade e por mudanças normativas."
+   ]
+  },
+  "en": {
+   "titulo": "Brazil tax revenue projected to reach R$ 4 trillion in 2026",
+   "linha_fina": "São Paulo Trade Association projection indicates the milestone will be reached next Tuesday.",
+   "corpo": [
+    "Brazil's tax revenue is projected to hit the R$ 4 trillion mark in 2026, according to a survey by the São Paulo Trade Association (ACSP). The threshold is expected to be reached next Tuesday (22), just 85 days after the country reached R$ 3 trillion.",
+    "Association analysts point out that the revenue pace is influenced by factors such as inflation levels, labor market conditions with employment, interest rate trends, and recent changes in tax legislation.",
+    "The advance in tax collection occurs against a backdrop of strong public accounts performance. Recently, federal tax collection set records in November 2026, totaling R$ 253.9 billion."
+   ],
+   "por_que_importa": "The volume of tax collection reflects economic activity and tax compliance levels, serving as a barometer for the fiscal health of the public sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact amount collected on the projected day and the isolated impact of each economic factor on the total milestone."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-22T00:00:00-03:00",
+     "texto": "Dec 22: Projected date for Brazil to reach the R$ 4 trillion tax milestone in 2026, according to the São Paulo Trade Association estimate."
+    }
+   ],
+   "entenda": [
+    "Tax collection encompasses the total amount of taxes, fees, and contributions gathered by federal, state, and municipal governments from taxpayers and corporations."
+   ],
+   "contexto": [
+    "The trajectory of federal tax revenue has been marked by successive monthly records throughout the recent economic cycle, driven by economic dynamism and regulatory changes."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "impostos",
+   "arrecadacao",
+   "economia",
+   "governo",
+   "acsp"
+  ],
+  "entidades": [
+   "Associação Comercial de São Paulo"
+  ],
+  "foto": {
+   "id": "cedula-20-reais",
+   "arquivo": "cedula-20-reais.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "politica"
+   ],
+   "descricao": "Cédula de 20 reais (dinheiro, renda, preços)",
+   "credito": "Foto: Oleg Yunakov / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:20_Brazilian_Real_banknote_featuring_a_Golden_Lion_Tamarin_monkey.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?",
+    "url": "https://www.infomoney.com.br/economia/impostometro-brasil-4-trilhoes-tributos-2026/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Brasil deve chegar a R$ 4 tri em impostos em 2026 na 3ª feira. O que puxou a alta?",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkhTUnotRVNlMHoxcVU1dTU2bFlJNDBrMEprMzBfLWludXIxalFRQ1NrVnZyZnBKM3lDdTNJc2hUaWhqa0lSMXRZWldOaTMzN0RMZEprZDFzR3QzTFc2Zkc2dDd1QXUtRV9zckVoVEVBMFNFTl9fOGdoRi0xRlgwb0E1WGdxdzRzeG9j0gGQAUFVX3lxTE9oeGRBZDRNZzcyc0FLenMwR01mdVJLMDJiblhTeHA2dXFpZVpaZ1J2ZWQ4RnAwNWN0M25rZEdTeHlrb0p0RDdfR3NyQThGb3ZLSGQzeGNLTWpseUJSWGJxZE00UUIxSW5pRWsxN2pIa2cyQW1xQm9LZnc0OUF6Y19RcWtSNEN5eGtzQlVua1h6MQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "SBT News",
+    "titulo": "Arrecadação bate recorde em novembro e soma R$ 253,9 bi",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnY4UHdIcXAxY3VLSVpPa25NOGpLSlNYWnpZNHM4S25WVUdDaHBtU2FmQzNjNGRHcW45QS1pOGl4Y0RNZVg5a1NKdEsyN2loaFUyV08xSERVb0hYOU55QW90MGdtZ0lJMVJsUEpkWXRYZ0h0WnMtSk9CbHpZYy14cUQ4cEpKU3ZZck1pZFRIZy1lQmdlVTFUMDZOYXJQV3NWb3VGV0F4S3Q1X3gzc1hGSG1zdGRVZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-mendonca-determina-bloqueio-de-bens--a310a5",
+  "slug": "stf-mendonca-determina-bloqueio-de-bens-de-ibaneis-rocha-e-antonio-rue-a310a5",
+  "publicado_em": "2026-12-18T18:49:30Z",
+  "atualizado_em": "2026-12-18T18:49:30Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil e veículos de imprensa",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF: Mendonça determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
+   "linha_fina": "Medida ocorre no âmbito de investigações conduzidas pela Polícia Federal sobre o caso Master.",
+   "corpo": [
+    "O ministro André Mendonça, do Supremo Tribunal Federal, determinou o bloqueio de bens do ex-governador do Distrito Federal Ibaneis Rocha e do presidente do partido União Brasil, Antônio Rueda.",
+    "A decisão foi tomada no âmbito das investigações do chamado caso Master, que tramita na mais alta corte do país."
+   ],
+   "por_que_importa": "Decisões que determinam bloqueios patrimoniais de figuras públicas e dirigentes partidários repercutem no cenário político institucional e nas investigações de crimes financeiros.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Extensão exata do patrimônio atingido e valores totais bloqueados para cada investigado."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A apuração da Polícia Federal envolve suspeitas de corrupção e fraude em uma negociação de compra do antigo Banco Master pelo BRB, banco público sob controle do governo do Distrito Federal."
+   ]
+  },
+  "en": {
+   "titulo": "Supreme Court: Mendonca orders asset freeze for Ibaneis Rocha and Antonio Rueda",
+   "linha_fina": "The measure takes place within the scope of investigations conducted by the Federal Police regarding the Master case.",
+   "corpo": [
+    "Supreme Court Justice Andre Mendonca ordered the freezing of assets belonging to former Federal District Governor Ibaneis Rocha and Uniao Brasil party president Antonio Rueda.",
+    "The decision was issued within the scope of the investigations of the so-called Master case, which is being processed in the country's highest court."
+   ],
+   "por_que_importa": "Decisions ordering asset freezes of public figures and party leaders impact the institutional political landscape and financial crime investigations.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Exact extent of the targeted assets and total blocked values for each investigated individual."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The Federal Police investigation involves suspicions of corruption and fraud in a failed negotiation to acquire the former Banco Master by BRB, a public bank controlled by the Federal District government."
+   ]
+  },
+  "chapeu": {
+   "pt": "STF",
+   "en": "Supreme Court"
+  },
+  "empresa": null,
+  "tags": [
+   "stf",
+   "ibaneis-rocha",
+   "antonio-rueda",
+   "caso-master",
+   "policia-federal"
+  ],
+  "entidades": [
+   "André Mendonça",
+   "Ibaneis Rocha",
+   "Antônio Rueda",
+   "Supremo Tribunal Federal",
+   "Polícia Federal",
+   "Banco Master",
+   "BRB"
+  ],
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Mendonça determina bloqueio de bens de Ibaneis e Antônio Rueda",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mendonca-determina-bloqueio-de-bens-de-ibaneis-e-antonio-rueda.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2RRSmJIN1MyRGJRT0ZTaXJHY0dDSFVnbTZ3ZDh1cjJxcEY4aWZoVU5BeUNMVUJIaWtVcmJScElmUExCdUkyQjUtZU5ObjhmQ3NEckpXSG1HYXVQLU1WNk0zczh6NDFpQnVwUnVDbUpZZGR3QjhqMzlVRWtwbDFleFBiQjQ2ZjVHYm9jNEkxOE94Ym1WOWR6d1JWX2dWZUNkR3pTYm5MZjl5SlNDUVV2MXNCM09LUFU0UXpxVlMyS21QZmpx0gHTAUFVX3lxTE1QNk9TMEFHcUZyempGUC1LSndFRjgtN21lVk9rYnFKeWl0bnI3Y01EZjl6blRNd01iRFNjYVVFb0JTRlY2d0s0LUlkNHBlR0w0WEdwdjlaVjVCMi0zd1RDS2gyeW1lbEdSMlVpM3VManhSeVBKNWJtdzFmbDdSdnVIMm96V2NzQ0dJeGd0a2wwUEhWWHFsUzRSbHpDdEFzYTBjYS1SMEM4eHhNdGI0UkVCMnJwYUgtaVBWaG42MENab2hWTU1GZ25xRk1pVnFBZUVRSjg?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTJsRkxuTHBXMDUtUmlsbVFVT29pWkV1cHpVcWhEV3NQcmJXYnpIdW5RQ2pxa3BRa20tREtTeG1qeG51ME1jZHZwVm16N3ZQVjF1em8zSXdkT3c5VllmSVNkQ2J5V21zUjhXWnN6azZrYzdNUzJqTDEtcmFVNjJaZjJnOVFXTVozci02NjU5cks5WUZfUzF5UmRIa0N4MjlUdTlqZnhLekpOb0VUTUZLSjA4aWFjMmt4dkFpaHBwX3BCQlE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Mendonça bloqueia bens de Ibaneis e Rueda em 1º ato após reassumir relatoria do caso Master",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT2pmbHlHN1dxbWNEaEt1cU9SSTZXSUxxR0ZBek1JaGJIaHdzS3lyOVZsSC1mc2o0cWJHUDR6T3BXRnZIZTV3bkRLbDJ0OGtHNm1jcWk5UVhHdzlrU0w5U2VBOUlhVHBqcE1WWjBDd0pwb1F0dWF2ekMzVkNVQ3lDaWwwY1ZuU0xTa09EZTk1akJCS0czQ1p2QkNkUkNPaUxueUVqdWRuMTEtTW1UMGpJRjQ1UW5ISDI0ellGWjZ1STBuTW91OEpEYUdkbGdSanEzSXd0RzVMeldEQnBQbHpVYmFVWVo0R1JUVUZfYUNRNlRDWEdmMjFNRg?oc=5",
     "tipo": "checagem"
    }
   ],
