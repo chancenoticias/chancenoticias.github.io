@@ -263,4 +263,4 @@ table.basis td.num{text-align:right;font-weight:600}
 .wa-cta{border-left:4px solid #25d366;display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between}
 .wa-cta p{margin:0;flex:1 1 220px}
 .wa-link{color:#25d366;font-weight:700;text-decoration:none}
-.wa-resumo{white-space:pre-wrap;font:15px/1.5 system-ui;background:var(--card,#f4f4f4);padding:14px;border-radius:8px;margin-top:12px}
+.wa-resumo{white-space:pre-wrap;font:15px/1.5 system-ui;background:#f4f4f4;color:#111;padding:14px;border-radius:8px;margin-top:12px}
