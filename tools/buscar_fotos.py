@@ -24,7 +24,7 @@ for chave, termo in BUSCAS.items():
     if chave in feitas:
         continue
     r = get(API, params={"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
-        "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1200}, timeout=60).json()
+        "gsrnamespace": 6, "gsrlimit": 15, "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 1200}).json()
     pags = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     n = 0
     for p in pags:
