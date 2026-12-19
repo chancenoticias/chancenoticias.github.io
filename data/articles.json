@@ -56974,6 +56974,18 @@
     "titulo": "STF forma maioria por proposta que veta 'pautas-bombas' no Congresso",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN3FrUi1xSXJQMkJpSjlYemx6djBVTm54ZE53SzRpX0ItcEdMQlRldHJGYkhpMDBKS3lqM2g3M0JWcnN5OGxadmVYUWJWRFFaamN3Y0g3U25FYklFN0VHdEhwMFZHOGpMRi1JTEI1RWJpT2lSTXNFdlZZSm14V1YyWFJjR01XT2dLZThncnU3ZzdkdUE2RTNabFQ1eXM1dkJZVS02RzBfdHQ5U1czV1FyTkhkR01COGx4NjZGcXloMlMtZDTSAdIBQVVfeXFMTlJxcXFYUW1DYWlpeGdnUHlqa19oOTZ1VjRja3gtT0M0aHJhUUx3NHlXYXczd2FVS0VSbUJTdzl5eTd0S3hlVWJFMi1NRDE0MzlHMWtBZUxGbjV6S0hCbV9Qal9DWFpIYk9TVkpNRDNUSGhPVUxueGU1eHIwYUNnUm1IQ3JVeTkxNHZxYUtQdi0zeXhOaTZWY3Jmem1ZZklSbkpxcXl2MWtsZTY0UlJjSGJIdG5PM2RjRVlLeGlueUxnR2tUS0Vkc0FQWWM4QXI1QUJn?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "STF aprova, por unanimidade, proposta para conter pautas-bomba",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUEctMElSMkRZZzJpVDNyWmsxN0ViYUFYbE1TbVpDdS1vcE1NNklqTmFNcTdTVU5lNWxiMTFYaFRzWjBDWFBXckJ4TFN1eF9jWThkNXJhU2d4U05ndWw2Vkp0RTBJT2RLdG5MZUl4aDVaOVc4X3dONEd3Rk9HZF9CX18zOF9xRkRDWWRFWENfZmZuc08tWV9HSEZKMkh1bjJkTkJzbEd0LU9abmd4U255RVhJbkhZUTFPWGfSAcgBQVVfeXFMTlU4bVlSRGJkWkxYVzFrOFg4MkpsTDZmcUhxV1VQb0twVzNGbGNhb25KbVI1LXZXWmFFQlliMkc4Z25wTlVHNmJDdGtDVWZUMklLdFRFb0FhZjdjdzlkLVpteU82dnpLNUZQdmhqbjk0NGFsczBYc0Jicl9GVmxEMXp6Z1dSZkRGTDlXTkZSMXltNzR3dm9CNDV0WGFvUGhuc1pzemgwd2NQWkMzcUJ6TGljbjRxWm5qMkloREZTMnp6T0tHMHROOWM?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "STF tem maioria para aprovar proposta de Gilmar Mendes que barra pautas-bomba",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-tem-oito-votos-para-aprovar-proposta-de-gilmar-mendes-que-barra-pautas-bomba.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null,
@@ -61568,7 +61580,7 @@
   "id": "receita-federal-restringe-uso-de-credito-b8a0ff",
   "slug": "receita-federal-restringe-uso-de-creditos-de-pis-e-cofins-para-quitar-b8a0ff",
   "publicado_em": "2026-12-18T09:19:08Z",
-  "atualizado_em": "2026-12-18T09:19:08Z",
+  "atualizado_em": "2026-12-19T00:18:33Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -61581,47 +61593,59 @@
   "origem": "Valor Econômico, Consultor Jurídico, JOTA Info",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Receita Federal restringe uso de créditos de PIS e Cofins para quitar CBS",
-   "linha_fina": "Órgão regulamentou e vedou a utilização de créditos judiciais dos tributos antigos para o pagamento do novo imposto.",
+   "titulo": "Receita Federal regulamenta restrições para compensação de créditos com a CBS",
+   "linha_fina": "Órgão publicou Instrução Normativa detalhando procedimentos e vedações para o uso de saldos de PIS e Cofins no pagamento do novo imposto.",
    "corpo": [
-    "A Receita Federal estabeleceu novas regras que restringem o aproveitamento de créditos judiciais de PIS e Cofins para a quitação da Contribuição sobre Bens e Serviços (CBS). A medida foi detalhada em manifestações recentes do órgão e em apurações de veículos especializados em tributação.",
-    "Com a regulamentação, o governo veda a compensação cruzada utilizando créditos obtidos na Justiça referentes aos tributos extintos ou modificados pela reforma tributária frente à nova contribuição federal sobre consumo."
+    "A Receita Federal estabeleceu as regras para a utilização de créditos remanescentes de PIS e Cofins na compensação de débitos da Contribuição sobre Bens e Serviços (CBS), por meio da Instrução Normativa RFB nº 2.355/2026.",
+    "Segundo o órgão, os saldos credores acumulados até o final de 2026 poderão ser aproveitados para quitar a nova contribuição federal sobre consumo, mas a autarquia vedou o cruzamento ou a compensação com outros tributos federais, determinando que a CBS possui um sistema tributário próprio e fechado.",
+    "Para formalizar o procedimento, as empresas deverão apresentar o Pedido de Utilização de Crédito (PUC) por meio do sistema PER/DCOMP Web, condicionado à transmissão da EFD-Contribuições referente a dezembro de 2026 e ao atendimento de requisitos como registro prévio e validade dos saldos."
    ],
-   "por_que_importa": "A restrição ao uso de créditos judiciais altera o planejamento tributário das empresas, que contavam com esses saldos para reduzir a carga do novo imposto sobre consumo, impactando o fluxo de caixa corporativo.",
+   "por_que_importa": "A regulamentação e as restrições impostas pela Receita Federal alteram o planejamento tributário corporativo, limitando as opções de compensação e exigindo procedimentos específicos para o aproveitamento dos saldos remanescentes no fluxo de caixa das empresas.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "O impacto financeiro total e individualizado para o conjunto das empresas afetadas pela restrição."
+    "O impacto financeiro total e individualizado para o conjunto das empresas afetadas pelas restrições na transição tributária."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2027-01-01T00:00:00-03:00",
+     "texto": "Início da cobrança da CBS e vigência das novas regras de transição do modelo tributário."
+    }
+   ],
    "entenda": [
-    "A CBS (Contribuição sobre Bens e Serviços) é o novo tributo federal criado pela reforma tributária para unificar impostos sobre consumo.",
-    "Créditos judiciais de PIS e Cofins são valores reconhecidos pela Justiça que as empresas poderiam usar para abater obrigações fiscais."
+    "A CBS (Contribuição sobre Bens e Serviços) é o novo tributo federal criado pela reforma tributária para unificar impostos sobre o consumo.",
+    "O PER/DCOMP Web é o sistema da Receita Federal utilizado pelos contribuintes para realizar pedidos de restituição, ressarcimento, reembolso e declarações de compensação."
    ],
    "contexto": [
-    "A CBS substitui gradualmente tributos federais antigos, gerando debates jurídicos sobre o aproveitamento de saldos passados acumulados por contribuintes em ações judiciais."
+    "A regulamentação decorre das diretrizes estabelecidas pela Lei Complementar nº 214/2025, que tratou da manutenção de créditos da não cumulatividade remanescentes ao final da vigência dos tributos extintos."
    ]
   },
   "en": {
-   "titulo": "Brazilian Revenue Service restricts use of PIS and Cofins credits for CBS payment",
-   "linha_fina": "Agency regulated and barred the use of judicial credits from former taxes to pay the new consumption tax.",
+   "titulo": "Brazilian Tax Authority Regulates Restrictions on Credit Compensation for CBS",
+   "linha_fina": "Agency published normative instructions detailing procedures and prohibitions for using legacy tax balances to pay the new consumption tax.",
    "corpo": [
-    "The Brazilian Federal Revenue Service established new rules restricting the use of judicial credits from PIS and Cofins to pay the Contribution on Goods and Services (CBS). The measure was detailed in recent statements by the agency and reports from tax-specialized media.",
-    "With this regulation, the government bans cross-compensation using judicial credits obtained regarding older taxes against the new federal consumption contribution."
+    "Brazil's Federal Revenue has established rules for utilizing remaining PIS and Cofins tax credits to offset liabilities under the Contribution on Goods and Services (CBS), through Normative Instruction RFB No. 2,355/2026.",
+    "According to the agency, credit balances accumulated through the end of 2026 may be applied to settle the new federal consumption tax, but cross-compensation with other federal taxes has been barred, as the agency determined the CBS operates under an independent tax system.",
+    "To formalize the process, companies must submit a Credit Utilization Request (PUC) via the PER/DCOMP Web system, conditioned on the transmission of the EFD-Contributions report for December 2026 and compliance with specific registration requirements."
    ],
-   "por_que_importa": "Restricting the use of judicial credits alters corporate tax planning, affecting cash flow for companies that relied on these balances to reduce the new consumption tax burden.",
+   "por_que_importa": "The regulations and restrictions imposed by the tax authority alter corporate tax planning, limiting compensation options and requiring specific procedures for utilizing remaining balances within corporate cash flows.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The total and individualized financial impact for the companies affected by the restriction."
+    "The total and individual financial impact on companies affected by the tax transition restrictions."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2027-01-01T00:00:00-03:00",
+     "texto": "Start of CBS collection and implementation of the new tax transition rules."
+    }
+   ],
    "entenda": [
-    "CBS is the new federal tax created by the tax reform to unify consumption taxes.",
-    "Judicial credits from PIS and Cofins are amounts recognized by courts that companies could use to offset tax obligations."
+    "The CBS is the new federal tax created by the tax reform to unify consumption taxes.",
+    "PER/DCOMP Web is the Federal Revenue's system used by taxpayers to submit refund, reimbursement, and compensation declarations."
    ],
    "contexto": [
-    "CBS gradually replaces older federal taxes, sparking legal debates on how taxpayers can use past balances accumulated through lawsuits."
+    "The regulation stems from guidelines established by Complementary Law No. 214/2025, which addressed the maintenance of non-cumulative tax credits remaining at the end of the abolished taxes' term."
    ]
   },
   "chapeu": {
@@ -64802,7 +64826,7 @@
   "id": "banco-central-limita-uso-de-valores-rece-4eb4d6",
   "slug": "banco-central-limita-uso-de-valores-recebidos-a-noite-e-fins-de-semana-4eb4d6",
   "publicado_em": "2026-12-18T23:18:27Z",
-  "atualizado_em": "2026-12-18T23:18:27Z",
+  "atualizado_em": "2026-12-19T00:18:45Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -64815,45 +64839,55 @@
   "origem": "Veículos de imprensa brasileiros (InfoMoney, O Globo, R7)",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Banco Central limita uso de valores recebidos à noite e fins de semana",
-   "linha_fina": "Medida tem como objetivo conter golpes e fraudes em transações de pagamento no sistema financeiro.",
+   "titulo": "Banco Central limita repasses de dinheiro à noite e nos fins de semana a partir de março",
+   "linha_fina": "Resolução aprovada estabelece tetos para a movimentação de recursos recebidos em horários específicos para coibir fraudes.",
    "corpo": [
-    "O Banco Central anunciou que implementará novas regras para restringir a movimentação de recursos recebidos durante o período noturno, aos sábados, domingos e feriados. O objetivo da medida é mitigar a ocorrência de fraudes e golpes no sistema financeiro.",
-    "Pessoas físicas só poderão movimentar até R$ 7 mil do total de valores que receberem entre 20h e 6h, além dos finais de semana e feriados. A restrição incide especificamente sobre o montante creditado nessas janelas temporais."
+    "O Banco Central aprovou resolução para restringir a movimentação de recursos recebidos durante o período noturno, aos sábados, domingos e feriados, com vigência prevista para iniciar em março. O objetivo é mitigar fraudes e golpes no sistema financeiro.",
+    "Pessoas físicas e empresários individuais poderão movimentar até R$ 7 mil do total recebido entre 20h e 6h, além dos finais de semana e feriados. Para pessoas jurídicas não autorizadas a funcionar pelo Banco Central, o limite acumulado fixado é de R$ 30 mil."
    ],
-   "por_que_importa": "A regulamentação busca reduzir a vulnerabilidade do sistema de pagamentos a fraudes noturnas, alterando a dinâmica de liquidez imediata para valores atípicos recebidos fora do horário comercial.",
+   "por_que_importa": "A regulamentação reduz a vulnerabilidade do sistema de pagamentos a crimes cibernéticos, estabelecendo travas para a liquidez imediata de valores atípicos recebidos fora do expediente comercial.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "A data exata de início da vigência das novas restrições e os detalhes operacionais adicionais para os bancos ainda serão detalhados em regulamentação própria."
+    "O dia exato de início da vigência em março e os procedimentos operacionais específicos para as instituições financeiras ainda serão detalhados."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2027-03-01T00:00:00-03:00",
+     "texto": "Início da vigência das novas regras de restrição de movimentação de recursos pelo Banco Central."
+    }
+   ],
    "entenda": [
-    "O mecanismo de restrição por horário estabelece tetos para a movimentação de recursos logo após o recebimento, dificultando que criminosos esvaziem contas de forma imediata após fraudes."
+    "O teto incide de forma restrita sobre o montante creditado nas janelas temporais estipuladas, não representando um limite geral para o patrimônio já existente nas contas."
    ],
    "contexto": [
-    "O Banco Central monitora os índices de crimes cibernéticos e fraudes no uso de ferramentas como o Pix e transferências eletrônicas para definir travas de segurança e limites operacionais."
+    "O Banco Central monitora constantemente os índices de fraudes em ferramentas de transferência eletrônica para calibrar travas de segurança e limites operacionais."
    ]
   },
   "en": {
-   "titulo": "Central Bank limits use of funds received at night and weekends",
-   "linha_fina": "The measure aims to curb scams and fraud in payment transactions within the financial system.",
+   "titulo": "Central Bank limits nighttime and weekend fund transfers starting in March",
+   "linha_fina": "Approved resolution sets caps on the movement of funds received during specific timeframes to curb fraud.",
    "corpo": [
-    "The Central Bank announced that it will implement new rules to restrict the movement of funds received during nighttime hours, on Saturdays, Sundays, and holidays. The measure aims to mitigate fraud and scams in the financial system.",
-    "Individuals will only be able to move up to 7,000 reais of the total amounts they receive between 8 p.m. and 6 a.m., as well as on weekends and holidays. The restriction applies specifically to the amounts credited during these time windows."
+    "The Central Bank approved a resolution restricting the movement of funds received during nighttime hours, Saturdays, Sundays, and holidays, starting in March. The measure aims to mitigate financial fraud and scams.",
+    "Individuals and sole proprietors will be allowed to move up to R$ 7,000 of the total received between 8 PM and 6 AM, as well as on weekends and holidays. For legal entities not authorized to operate as financial institutions, the established cumulative limit is R$ 30,000."
    ],
-   "por_que_importa": "The regulation seeks to reduce the vulnerability of the payment system to nighttime fraud, altering the immediate liquidity dynamics for atypical funds received outside business hours.",
+   "por_que_importa": "The regulation reduces the payment system's vulnerability to cybercrimes by setting safeguards on the immediate liquidity of atypical funds received outside business hours.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The exact start date for the new restrictions and additional operational details for banks are yet to be detailed in specific regulations."
+    "The exact starting date in March and specific operational procedures for financial institutions remain to be detailed."
    ],
-   "anote": [],
+   "anote": [
+    {
+     "quando": "2027-03-01T00:00:00-03:00",
+     "texto": "Start of the new fund movement restriction rules implemented by the Central Bank."
+    }
+   ],
    "entenda": [
-    "The time-based restriction mechanism establishes caps on the movement of funds shortly after receipt, making it harder for criminals to immediately empty accounts following fraudulent activities."
+    "The cap applies exclusively to amounts credited during the stipulated time windows, rather than serving as an overall limit on pre-existing account balances."
    ],
    "contexto": [
-    "The Central Bank monitors rates of cybercrimes and fraud in the use of tools like Pix and electronic transfers to define security locks and operational limits."
+    "The Central Bank continuously monitors fraud rates across electronic transfer tools to calibrate security barriers and operational limits."
    ]
   },
   "chapeu": {
@@ -65079,6 +65113,211 @@
     "nome": "Quartz",
     "titulo": "Nvidia tells Congress it brought Jensen Huang back as it had no obvious replacement",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV1paczNtYWR4UHc0emh1WWxLTEE5Y1d4R3hmbUhZaTNvblQ1d0hndnRUQnNRaGw0OG56WWxac3lWSjdkMG9yUk5OLXIxU3F4Wkk2TUlhaE14Rl9DSzFGbW04Q19IVm9xVnZvZDRBbGFtVGhfdWxuT3FnajRERFJBbWxSOXhMdw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "b3-aprova-pagamento-de-r-925-milhoes-em--228b08",
+  "slug": "b3-aprova-pagamento-de-r-925-milhoes-em-juros-sobre-capital-proprio-228b08",
+  "publicado_em": "2026-12-19T00:19:07Z",
+  "atualizado_em": "2026-12-19T00:19:07Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "B3 aprova pagamento de R$ 925 milhões em juros sobre capital próprio",
+   "linha_fina": "O conselho de administração da B3 aprovou a distribuição de proventos aos acionistas, com previsão de pagamento para o mês de janeiro.",
+   "corpo": [
+    "O conselho de administração da B3 aprovou a distribuição de R$ 925 milhões em juros sobre capital próprio (JCP) aos acionistas da companhia, conforme divulgado pelas fontes de mercado.",
+    "O montante total aprovado será repassado aos investidores estruturado em parcelas ordinárias e extraordinárias. Os acionistas que possuírem os papéis da companhia em carteira ao final da sessão de 30 de dezembro de 2026 terão direito ao recebimento dos proventos.",
+    "A efetivação do crédito aos investidores está programada para ocorrer no mês de janeiro de 2027."
+   ],
+   "por_que_importa": "A distribuição de proventos por empresas de grande porte atrai o interesse de investidores focados em geração de renda passiva e afeta a alocação de capital no mercado acionário.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O valor exato a ser distribuído por cada ação individual não foi detalhado nos resumos divulgados."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-30T17:00:00-03:00",
+     "texto": "Data-com para definição dos acionistas com direito ao recebimento dos proventos, ao final do pregão."
+    }
+   ],
+   "entenda": [
+    "Juros sobre Capital Próprio (JCP) é uma forma de remuneração aos acionistas que, diferentemente dos dividendos, possui incidência de Imposto de Retenção na Fonte para o investidor e dedução fiscal para a empresa pagadora."
+   ],
+   "contexto": [
+    "A B3 encerrou o primeiro trimestre de 2026 com receita de R$ 2,87 bilhões e lucro líquido de R$ 1,48 bilhão, mantendo a infraestrutura central do mercado de capitais brasileiro."
+   ]
+  },
+  "en": {
+   "titulo": "B3 approves payment of R$ 925 million in interest on equity",
+   "linha_fina": "The board of directors of B3 approved the distribution of earnings to shareholders, with payment scheduled for January.",
+   "corpo": [
+    "The board of directors of B3 approved the distribution of R$ 925 million in interest on equity (JCP) to the company's shareholders, according to market sources.",
+    "The total approved amount will be distributed to investors through ordinary and regular installments. Shareholders who hold the company's shares at the end of the trading session on December 30, 2026, will be entitled to the earnings.",
+    "The actual credit to investors is scheduled to take place in January 2027."
+   ],
+   "por_que_importa": "The distribution of earnings by large corporations attracts the interest of investors focused on passive income generation and influences capital allocation in the stock market.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact amount to be distributed per individual share was not detailed in the released summaries."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-30T17:00:00-03:00",
+     "texto": "Record date for determining shareholders entitled to receive the earnings, at the end of the trading session."
+    }
+   ],
+   "entenda": [
+    "Interest on Equity (JCP) is a form of shareholder remuneration that, unlike dividends, is subject to withholding tax for the investor and provides tax deductions for the paying company."
+   ],
+   "contexto": [
+    "B3 reported a revenue of R$ 2.87 billion and a net income of R$ 1.48 billion in the first quarter of 2026, maintaining the core infrastructure of the Brazilian capital market."
+   ]
+  },
+  "chapeu": {
+   "pt": "B3SA3 · Dividendos",
+   "en": "B3SA3 · Dividends"
+  },
+  "empresa": "B3SA3",
+  "tags": [
+   "b3",
+   "b3sa3",
+   "jcp",
+   "dividendos",
+   "mercado"
+  ],
+  "entidades": [
+   "B3"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Investidor10",
+    "titulo": "B3 (B3SA3) aprova pagamento de R$ 925 milhões em JCP; confira",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkpCUmtNeGZpaFF2ZllkMDFncUxmYXBjNVhBTGZRNjRueEZIOW5lTmp3NHpLcnM2U0Y5Z1c5X2NWQmhkUi1YUG5QTWNqeG9ESXp3NG0yREdHSk5NOEREa1F4VTIzYUstb2JlOUpzSGt1ZVZvcmduQzRsZjdmR1ZIRFg3c21RbV9qSTZsUjdsZVRPMDZIc0RDR2c3bmlrYm1MWkZSRNIBqgFBVV95cUxNaUh3R0RTTEFXOFRBd0xaQ1NFUDdVaUhEaHU1VHdDTG5kSm9yVzk1Q0FHZVF1VVdneVlsZW10c0xNSzU0UWlZQldWeE85UkVTV0NCLWV1VzZFYWRDS2FhdmE5Nk1BMXMxeWcxZENaUGFPeGFuY1R2MERNMGFLQ0hlZ3hYcFk2aGZXM3g5VDRrMllWNGtGTTdYaV9XcjZNS3ZoenNSdkFickJiUQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "B3 aprova pagamento de R$ 925 milhões em juros sobre capital próprio",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQWhoMzZvbUJKMVkxanJZNFgwSndWbmdwUElzdTlzQjFXMVNscDZDeG1hX3M2WEo5UGlnbkdVZWs5eDFEZ2hpMWZ5WXZ6V0lYcHV6TV9sZTdGZ240WUd1YTBrMGxfejMzSDltNGZqSGhReHhRcXJVUDJsbUh3V0M2NldLVkVWd0toT3I2QTJKbnhvbmw1RjNISXB2cThPc3c0Y2NGQm80Nmh0MjhLaWdJcHpMc09fdUNpenBQd3dZSnFTZE8xR1E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Conselho de administração da B3 aprova JCP de R$ 925 milhões",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGJUUnFoVXdiSndUeWF5Z0tNZnQxMWtubjdWSVFoeUZBdVF6U1RibElnUG8tS2R1QTN5d3ZlWXJ4eHgzR2dnSnhDMHJoeXhLVk16dmprMXpmVjA4VmN1OGktQlNaZXczRUtDTVJTRTQ2QnNpWmQ1S0U0Wm5Gb2xPZVN5eUpzNGVwUUk5bWJVOEJaQ3hlOXpTR0lhUXZoaDVMNzBTeHpYWGpVaXNBYWxuRlhaRWTSAcMBQVVfeXFMUG1XYklSS3Z6SjlYd2VKNktxbjdhWlFpamZuaG1iRUVTaEgwUGI3SGpDc3VqTUJueHBIVEwydHUybEJ1OERGS2t1d3hPanhZR0FCeV9Lem9QdHhtZVlycnBuQkhnYkVRdzREZTFnTUZwUWxHM216TjlaNzFraHJwZ1VMRXdoWTdpZ3hqM0w0Q1Q5eG1Lel9hcmhiQjM4SDV4LU12VEFJUmhsTnkxa1ctZ0ZKVmRGaFJPNmdJb08wMkNxVWVr?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "B3 (B3SA3) vai pagar mais de R$ 900 milhões em JCP em janeiro",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOTVnaFJsdkxoZ01jTWtSeThjQU9vWHVWdy1Ndk8yMlpHN0RhemM0Nk1PWkNWbUlaX0R0UVdHejBNaG9Fem5ZTm0xVzZ4TU5MbzVuekJYODJuRDF4bUUtZExIOVJhdWZsZE93QnktUUxfa09Id3JPZDRZT2NXckpJUlNuOG13NlZER2tYbW5LanFGRXZJM2lpU3hqMmtPd9IBowFBVV95cUxQNVMxTnJkLVFOY3E5ZE1DdG9fLXFvdEQ5OWhLaVpUV0lEejlDbmRvTUs3dnNxSm85RjdsVkRxWmN3SzZQMGNUc0E2MTk5akdSb3BMeWZzQmRpNE5OU0FOZnhFemNTZTVmVXN3X1lnTDZlaEZ2Z0ozZlBWZkxFNnRIc2lZaHVuOXpPOUx3amtjNzR2Y2RBcVE5bHltYTJ3Yml4Ukxv?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "franca-aprova-orcamento-de-2027-apos-sup-b03575",
+  "slug": "franca-aprova-orcamento-de-2027-apos-superar-mocoes-de-censura-b03575",
+  "publicado_em": "2026-12-19T00:19:27Z",
+  "atualizado_em": "2026-12-19T00:19:27Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "fiscal",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Bloomberg / France 24",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "França aprova orçamento de 2027 após superar moções de censura",
+   "linha_fina": "Governo francês avança com pacote fiscal após período de impasse político no parlamento.",
+   "corpo": [
+    "O governo da França conseguiu aprovar o orçamento para o ano de 2027 após superar uma série de moções de censura apresentadas no parlamento. A votação bem-sucedida encerra um período prolongado de impasse político em torno das contas públicas do país.",
+    "A aprovação do texto ocorreu após o governo resistir aos desafios da oposição nas votações de desconfiança, viabilizando o avanço da proposta orçamentária no Legislativo francês."
+   ],
+   "por_que_importa": "A estabilidade fiscal e a governabilidade na França influenciam a confiança dos investidores nos títulos públicos da zona do euro e afetam as perspectivas para a economia do bloco europeu.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Desdobramentos de longo prazo na execução do orçamento aprovado."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A aprovação do orçamento era tratada como um teste crucial para a sustentabilidade da política fiscal francesa diante das pressões por controle de gastos na União Europeia."
+   ]
+  },
+  "en": {
+   "titulo": "France passes 2027 budget after surviving no-confidence votes",
+   "linha_fina": "French government advances fiscal package following a period of political deadlock in parliament.",
+   "corpo": [
+    "The French government successfully approved the budget for 2027 after overcoming a series of no-confidence motions in parliament. The successful vote concludes a prolonged period of political deadlock regarding the country's public finances.",
+    "The passage of the legislation occurred after the government resisted opposition challenges in the confidence votes, enabling the advancement of the budgetary proposal in the French legislature."
+   ],
+   "por_que_importa": "Fiscal stability and governance in France influence investor confidence in eurozone sovereign bonds and affect growth prospects for the European bloc.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Long-term developments regarding the execution of the approved budget."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The budget approval was treated as a crucial test for the sustainability of French fiscal policy amid pressures for spending controls in the European Union."
+   ]
+  },
+  "chapeu": {
+   "pt": "Europa",
+   "en": "Europe"
+  },
+  "empresa": null,
+  "tags": [
+   "franca",
+   "orcamento",
+   "politica",
+   "europa"
+  ],
+  "entidades": [
+   "França"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "França aprova orçamento de 2027 após meses de impasse",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOWFJbk9aMTAwR1NQUUZ1T3FacXM1dGJBYUNEZWQ3UkktZFprWjdjVWJkazVHejVNUkd1SUdLbHotRXRvQmsyVWo3aVdWMnRHMVVMWHlna1dYVWx1ZTV1SGw0b1g3R0E1cGpzMEZ5d0dQclBQWHBhVjhwamxENmxrNjlERzhocWtGNFRRR3pPaWhBMFpKN3hoWGIycXM4UFFnOTRrUnVEYzTSAbcBQVVfeXFMUGE1VThnOFRpUmtSR0hVTDdwam1qNEQzY01TSTdrcHdLMUVaNGVmVUszaDU1NmVJM0V3QXR4STRRNFVxaERubW04M21iYU5YVmoxSUhadTlrLW1sVDZWNXhPeUgxLXc0NGVoMHlRSXYweHA0SVZnSnJyV1FfYkViM2VQSXpvU1BxMnlyMml2T0VWRWl5Ul9Pa3lnZXI1TlYwNXJ5R0I4NEJtd3FkYlMteVNVOEU5UFB3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "France 24",
+    "titulo": "French government passes 2027 budget after surviving all no-confidence votes",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NhYS1IM1Q3YXAwMlJ3bml5QWc4VlEwYjNqUzFZUGg4aWdmMjVuQ3R4UUozTXRmaThxWGdyOUZ6NllWekdKWG5jQ3lrdHJub0I2dElnSFFHME5qeUk4Mi1lemdVbW81NTg0eHdQbWNpSkFiODNkcXZjS1Awb2g3YTI3Z3lGTnRYSTFSMnF5dk1MZXBmRE4wblhhYUlTQlhSWGRYdnVZTkU0NVFLWXoyQzVHdnJYSURXSlBCYg?oc=5",
     "tipo": "checagem"
    }
   ],
