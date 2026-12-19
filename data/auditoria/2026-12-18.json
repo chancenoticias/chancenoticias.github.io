@@ -1,0 +1,471 @@
+{
+ "dia": "2026-12-18",
+ "total": 43,
+ "contagem": {
+  "publicar": 18,
+  "corrigido": 11,
+  "barrar": 14,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "banco-do-japao-eleva-taxa-basica-de-juros-para-1-5-524955",
+   "titulo": "Banco do Japão eleva taxa básica de juros para 1,5%",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não menciona o dado de 2,6% para o CPI núcleo de novembro nem que foi o ritmo mais acelerado em um ano; trata-se de informação ausente nas fontes.",
+    "[grave] corpo_pt: O material não contém cotações ou variações numéricas de câmbio (0,3%, 161,1 ienes) nem o comportamento das bolsas.",
+    "[grave] corpo_en: O material não traz este dado numérico sobre o CPI de novembro.",
+    "[grave] corpo_en: O material não menciona os valores de câmbio ou o desempenho das bolsas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Banco do Japão elevou a taxa básica de juros para 1,5%, um patamar não visto em 31 anos. A decisão foi aprovada por maioria de 7 votos a 2 em reunião divulgada nesta sexta-feira.",
+     "Dois membros do colegiado votaram contra a medida. A autoridade monetária indicou que continuará a fazer aumentos na taxa de juros à frente, embora não tenha estipulado um cronograma fixo para os próximos passos.",
+     "A mudança na política de juros ocorre em meio ao controle da inflação no país e ao objetivo de normalizar gradualmente os juros.",
+     "A decisão também busca conter pressões de preços e tornar o iene mais atrativo."
+    ],
+    "corpo_en": [
+     "The Bank of Japan raised its benchmark interest rate to 1.5%, reaching a level not seen in 31 years. The decision was approved by a 7-2 majority vote by board members.",
+     "Two board members voted against the measure. The central bank signaled that it will continue increasing interest rates, though the timing and pace are not set in stone.",
+     "The move comes as inflation pressures persist above the target in the country.",
+     "The interest rate hike is also seen as a way to lift the country's currency and normalize borrowing costs."
+    ]
+   }
+  },
+  {
+   "slug": "banco-do-japao-eleva-juros-e-bolsas-asiaticas-avancam-com-rali-de-tecn-4436dd",
+   "titulo": "Banco do Japão eleva juros e bolsas asiáticas avançam com rali de tecnologia",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: números que não aparecem no material (1.94, 225, 58683.56)",
+    "[grave] corpo_en: números que não aparecem no material (1.94, 225, 58683.56)",
+    "motivo: O rascunho inventou dados numéricos específicos para o índice Nikkei 225 (1,94% e 58.683,56 pontos) que não constam em nenhuma das fontes do material base, violando a regra de nunca inventar números ou fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-rejeitam-versao-chinesa-sobre-conversa-entre-trump-e-xi-a-respeito-34c87f",
+   "titulo": "EUA rejeitam versão chinesa sobre conversa entre Trump e Xi a respeito de Taiwan",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes contém apenas os títulos (The Guardian World, Reuters, The Guardian) com a informação sobre os EUA afirmarem que a China citou incorretamente Trump sobre Taiwan. O material não menciona jantar, Miami ou terça-feira.",
+    "[grave] corpo_en: O material das fontes não contém informações sobre jantar, Miami ou terça-feira.",
+    "motivo: O rascunho inclui detalhes específicos (local e evento) que não constam no material fornecido pelas fontes, violando a regra de não inventar ou adicionar fatos sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores-publi-d2c334",
+   "titulo": "Congresso derruba 18 vetos e restabelece reajustes de servidores públicos",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material indica que os textos restabelecidos seguem para promulgação, mas não especifica se vão ao Presidente da República ou diretamente para promulgação pelo Congresso (conforme a Constituição, quando o veto é derrubado, a Mesa do Congresso promulga a lei).",
+    "revisor apontou erro grave sem trazer correção"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-do-japao-eleva-juros-basicos-a-1-5-maior-patamar-em-tres-decadas-f67ff5",
+   "titulo": "Banco do Japão eleva juros básicos a 1,5%, maior patamar em três décadas",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não menciona que é a primeira vez em 37 anos que o BOJ realiza três altas de juros em um único ano. A informação não tem base nas fontes.",
+    "[grave] corpo_en: O texto em inglês repete a afirmação sobre 37 anos que não consta no material fornecido."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Banco do Japão (BOJ) elevou nesta sexta-feira a sua taxa básica de juros para 1,5%, atingindo o nível mais alto desde 1995. A medida representa o terceiro aumento nos juros promovido pelo banco central japonês ao longo do ano, em um esforço contínuo para normalizar a política monetária após décadas de custos de empréstimos ultrabaixos.",
+     "A decisão foi aprovada por 7 votos a 2 no encerramento da reunião. A taxa anterior estava em 1,25%, após aumentos de 0,25 ponto percentual realizados em junho e setembro.",
+     "Em comunicado oficial, o BOJ apontou que a economia japonesa has se recuperado de forma moderada, embora enfrente pressões parciais decorrentes do cenário no Oriente Médio. O banco destacou que o crescimento deve continuar sendo sustentado por medidas governamentais e pela alta na demanda global por inteligência artificial, mesmo diante de custos elevados de energia e de um iene fraco.",
+     "A inflação oficial do Japão, medida pelo índice de preços ao consumidor que exclui alimentos frescos, fechou novembro em 2,6%, ficando acima da meta de 2% estabelecida pela autoridade monetária. Analistas consultados projetam novos ajustes para o próximo ano, enquanto ponderam os riscos sobre o consumo doméstico e a fragilidade da recuperação econômica geral."
+    ],
+    "corpo_en": [
+     "The Bank of Japan (BOJ) raised its benchmark interest rate to 1.5% on Friday, reaching its highest level since 1995. The move marks the central bank's third rate hike of the year as policymakers continue to normalize monetary policy following decades of ultra-low borrowing costs.",
+     "The decision was approved in a 7-2 vote, moving the rate up from 1.25% following previous 0.25 percentage-point increases in June and September.",
+     "In an official statement, the BOJ noted that Japan's economy has recovered moderately despite some weakness linked to the situation in the Middle East. The central bank stated that growth is expected to persist, supported by government stimulus and rising global demand for artificial intelligence, even amidst elevated oil prices and a weak currency.",
+     "Japan's core inflation index, excluding volatile fresh food, reached 2.6% in November, remaining above the central bank's 2% target. Analysts anticipate further normalization steps ahead, while monitoring the potential impacts of higher borrowing costs on vulnerable domestic households and businesses."
+    ]
+   }
+  },
+  {
+   "slug": "reforma-tributaria-receita-federal-orienta-pessoas-fisicas-sobre-cnpj-dbe639",
+   "titulo": "Reforma tributária: Receita Federal orienta pessoas físicas sobre CNPJ técnico",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho omitiu informações essenciais confirmadas no material, como os critérios específicos para autônomos, aluguel de imóveis (limite atualizado de R$ 260,5 mil) e produtores rurais.",
+    "motivo: O rascunho omitiu dados essenciais detalhados no material sobre os critérios de enquadramento (valores, limites de faturamento e regras para locadores, autônomos e produtores rurais) que dão contexto completo à notícia."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "receita-federal-restringe-uso-de-creditos-de-pis-e-cofins-para-quitar-b8a0ff",
+   "titulo": "Receita Federal regulamenta restrições para compensação de créditos com a CBS",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número da instrução normativa e detalhes específicos de procedimentos citados no rascunho não constam nos títulos do material fornecido.",
+    "motivo: O rascunho inclui números de atos normativos (Instrução Normativa RFB nº 2.355/2026) e detalhes procedimentais que não estão presentes no material fornecido, violando a regra de nunca inventar fatos ou números sem base nas fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-conta-corrente-do-brasil-registra-deficit-de-us-4-38-bi-1485ef",
+   "titulo": "Banco Central: Conta corrente do Brasil registra déficit de US$ 4,4 bilhões em novembro",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho inventa números detalhados de exportações, importações e percentuais que não constam nas fontes fornecidas.",
+    "[grave] corpo_en: O rascunho em inglês repete os números inventados de exportações e importações que não constam no material.",
+    "motivo: O rascunho inclui dados detalhados de exportações, importações e percentuais de crescimento que não estão presentes no material fornecido, violando a regra de nunca inventar números ou fatos sem base."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "dolar-encerra-em-forte-queda-a-r-5-68-e-bolsa-sobe-embalada-por-wall-s-bbceea",
+   "titulo": "Dólar encerra em forte queda a R$ 5,68 e Bolsa sobe embalada por Wall Street",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: Acréscimo de informação que não consta no material das fontes ('com maior apetite global por risco; Bolsa sobe com Petrobras').",
+    "[grave] linha_fina_pt: Menção a Gabriel Galípolo não aparece no material das fontes fornecidas.",
+    "[grave] corpo_pt: Número percentual não aparece no material das fontes e foi apontado pelo alerta automático.",
+    "[grave] corpo_pt: Informação não encontrada no material das fontes.",
+    "[grave] titulo_en: Acréscimo de informação que não consta no material das fontes.",
+    "[grave] linha_fina_en: Informação não consta no material das fontes.",
+    "[grave] corpo_en: Número percentual não consta no material das fontes.",
+    "[grave] corpo_en: Informação não consta no material das fontes.",
+    "motivo: O rascunho inventa e extrapola dados e menções (percentual de queda, Wall Street e Gabriel Galípolo) que não estão presentes no material das fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "tenda-aprova-emissao-de-r-200-milhoes-em-notas-comerciais-e603b8",
+   "titulo": "Tenda aprova emissão de R$ 200 milhões em notas comerciais",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O valor nominal unitário informado no rascunho é de R$ 1, mas o material da fonte indica R$ 1 mil.",
+    "[grave] corpo_en: O valor nominal unitário informado no rascunho em inglês é de R$ 1, mas o material da fonte indica R$ 1 thousand (R$ 1 mil)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A construtora Tenda aprovou a realização de sua primeira emissão de notas comerciais escriturais em série única, com o valor total de R$ 200 milhões. A operação será ofertada publicamente sob o rito de registro automático.",
+     "A captação é destinada exclusivamente a investidores profissionais. Os títulos terão valor nominal unitário de R$ 1 mil e contarão com prazo de 18 meses contados a partir da data de emissão.",
+     "A coordenação da oferta pública da construtora está sob a responsabilidade do Bradesco BBI."
+    ],
+    "corpo_en": [
+     "Construction company Tenda approved its first issuance of book-entry commercial notes in a single series, totaling R$ 200 million. The operation will be publicly offered under an automatic registration framework.",
+     "The fundraising is exclusively targeted at professional investors. The notes will have a unit nominal value of R$ 1,000 and a maturity term of 18 months from the issuance date.",
+     "The coordination of the public offering is managed by Bradesco BBI."
+    ]
+   }
+  },
+  {
+   "slug": "governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-d97221",
+   "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material de referência diz apenas que 'O decreto presidencial que confirma o valor deve ser publicado...' e cita ministros/órgãos (Dieese, Ministério do Trabalho), mas não menciona que o 'Ministério do Planejamento e Orçamento' fez a confirmação.",
+    "[grave] corpo_en: O material de referência não menciona o Ministério do Planejamento e Orçamento como fonte da confirmação.",
+    "[leve] contexto_pt: O número 6,79% não aparece no texto fornecido pelas fontes.",
+    "[leve] contexto_en: O número 6,79% não aparece no texto fornecido pelas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo confirmou que o salário mínimo será fixado em R$ 1.743 a partir de janeiro de 2027. O valor representa um reajuste de R$ 122, ou 7,52%, em comparação com a remuneração vigente de R$ 1.621.",
+     "A projeção para o piso nacional considera a aplicação da fórmula de valorização que soma o Índice Nacional de Preços ao Consumidor (INPC) acumulado de 12 meses até novembro, que ficou em 4,89%, ao índice de crescimento real do Produto Interno Bruto (PIB) de dois anos anteriores.",
+     "Apesar de passar a valer no primeiro mês do ano, o novo montante será pago aos trabalhadores e beneficiários apenas no depósito referente a fevereiro. Com a alteração no piso nacional, programas sociais e benefícios vinculados ao salário mínimo também passam por atualização, incluindo o abono salarial do PIS/Pasep e os pagamentos do INSS."
+    ],
+    "contexto_pt": [
+     "O reajuste anterior elevou o piso nacional seguindo as regras de valorização vigentes.",
+     "A fórmula de correção do salário mínimo brasileiro combina a inflação medida pelo INPC com o crescimento do Produto Interno Bruto."
+    ],
+    "corpo_en": [
+     "The government confirmed that the minimum wage will be set at R$ 1,743 starting in January 2027. The figure represents an adjustment of R$ 122, or 7.52%, compared to the current remuneration of R$ 1,621.",
+     "The projection for the national floor considers the application of the valorization formula that combines the 12-month National Consumer Price Index (INPC) up to November, which stood at 4.89%, with the real growth rate of the Gross Domestic Product (GDP) from two years prior.",
+     "Although it takes effect in the first month of the year, the new amount will be paid to workers and beneficiaries only in the deposit referring to February. With the change in the national floor, social programs and benefits linked to the minimum wage are also updated, including the PIS/Pasep wage bonus and INSS payments."
+    ],
+    "contexto_en": [
+     "The previous adjustment raised the national floor following the current valorization rules.",
+     "The Brazilian minimum wage correction formula combines inflation measured by the INPC with Gross Domestic Product growth."
+    ]
+   }
+  },
+  {
+   "slug": "brasil-assina-acordo-para-comprar-16-cacas-gripen-por-r-12-2-bi-506a6f",
+   "titulo": "Brasil assina acordo para comprar 16 caças Gripen por R$ 12,2 bi",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona o horário exato de 10h14 da formalização do acordo.",
+    "[grave] corpo_pt: Contradição com o texto e o campo 'em_aberto': o material diz que as entregas foram estendidas para 2036 e que as negociações de financiamento estão em andamento.",
+    "[grave] o_que_nao_se_confirmou_pt: O material confirma claramente que foi feito um adendo ao contrato original de 2014.",
+    "[grave] corpo_en: O material não menciona o horário exato de 10h14 da formalização do acordo.",
+    "[grave] corpo_en: O título em inglês usa US$ 12.2 bilhões, enquanto o valor correto em dólares é de cerca de US$ 2,2 bilhões (R$ 12,2 bilhões)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Na manhã de sexta‑feira, 18 de dezembro de 2026, o governo federal, liderado pelo presidente Luiz Inácio Lula da Silva, assinou um acordo para a aquisição de 16 caças Gripen E, fabricados pela empresa sueca Saab. O documento foi divulgado pelos principais veículos de imprensa.",
+     "O valor total do contrato é de 22,6 bilhões de coroas suecas, o que corresponde a R$ 12,2 bilhões, equivalente a cerca de US$ 2,2 bilhões. As condições de financiamento e pagamento continuam em andamento entre os governos brasileiro e sueco, segundo nota oficial.",
+     "Com a inclusão das novas unidades, a frota de caças Gripen da Força Aérea Brasileira passa a contar com 52 aeronaves encomendadas. O novo pedido amplia um contrato original assinado em 2014 para a compra de 36 caças. As entregas das novas aeronaves estão previstas para ocorrer até 2036.",
+     "A Saab, em comunicado oficial, ressaltou que o aditivo ao contrato demonstra a confiança mútua entre Brasil e Suécia e reforça a parceria estratégica de longo prazo. Já o Ministério da Defesa destacou que a compra contribui para a soberania nacional e para a manutenção da prontidão operacional das forças armadas.",
+     "Até o momento, não houve reação imediata nos mercados financeiros nem nas bolsas de valores, já que o acordo se enquadra em despesas de defesa que não impactam diretamente a conta pública de curto prazo. Analistas apontam que o gasto será absorvido dentro do planejamento orçamentário, sem gerar alterações relevantes nas projeções fiscais."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Detalhes específicos das condições de pagamento e linhas de financiamento, que ainda serão submetidas à aprovação dos órgãos governamentais competentes.",
+     "Impactos econômicos ou estratégicos ainda não mensurados, como efeitos sobre a indústria de defesa nacional ou sobre a balança comercial."
+    ],
+    "titulo_en": "Brazil signs deal to buy 16 Gripen jets for $2.2 billion",
+    "corpo_en": [
+     "On the morning of Friday, December 18, 2026, the federal government, led by President Luiz Inácio Lula da Silva, signed an agreement to acquire 16 Gripen E fighter jets manufactured by the Swedish company Saab. The document has been reported by major news outlets.",
+     "The total contract value is 22.6 billion Swedish kronor, equivalent to R$ 12.2 billion or roughly US$ 2.2 billion. Financing and payment conditions are currently under negotiation between the Brazilian and Swedish governments, according to an official statement.",
+     "With the addition of the new units, the Brazilian Air Force's Gripen fighter fleet now comprises 52 ordered aircraft. The new order expands an original contract signed in 2014 for the purchase of 36 jets. Deliveries of the new aircraft are scheduled to take place by 2036.",
+     "Saab, in an official statement, emphasized that the contract addendum demonstrates mutual trust between Brazil and Sweden and reinforces the long-term strategic partnership. The Ministry of Defense, for its part, highlighted that the purchase contributes to national sovereignty and the maintenance of the armed forces' operational readiness.",
+     "So far, there has been no immediate reaction in financial markets or stock exchanges, as the agreement falls under defense spending that does not directly impact the short-term public account. Analysts point out that the expenditure will be absorbed within the budget planning, without generating significant changes in fiscal projections."
+    ],
+    "o_que_nao_se_confirmou_en": [
+     "Specific details regarding payment conditions and financing lines, which will be submitted for approval by competent government bodies.",
+     "Unquantified economic or strategic impacts, such as effects on the domestic defence industry or trade balance."
+    ]
+   }
+  },
+  {
+   "slug": "inflacao-ao-produtor-na-alemanha-registra-8-5-em-novembro-maior-desde-22a7cf",
+   "titulo": "Inflação ao produtor na Alemanha registra 8,5% em novembro, maior desde 2023",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho inventa e desqualifica dados oficiais que constam claramente no material da fonte (Destatis), tratando-os como não confirmados e inserindo julgamentos indevidos.",
+    "[grave] corpo_pt: Informação sobre o PPI em 2025 que não consta no material fornecido, violando a regra de não inventar fatos ou números.",
+    "[grave] o_que_nao_se_confirmou_pt: Dado que consta explicitamente no material oficial da fonte (Destatis) foi incorretamente listado como não confirmado.",
+    "[grave] contexto_pt: Utiliza números (5,2 e 8,3) que não estão presentes no material fornecido pelas fontes.",
+    "motivo: O rascunho contém alucinações sobre dados oficiais estarem não confirmados, além de introduzir números e informações ausentes no material base, exigindo reescrita profunda."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "portonave-investe-r-2-bilhoes-e-amplia-capacidade-operacional-em-33-2f5af9",
+   "titulo": "Portonave investe R$ 2 bilhões e amplia capacidade operacional em 33%",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material indica que o ciclo de expansão e investimentos já foi realizado/concluído (cita cais renovado, equipamentos já adquiridos, capacidade que passou de 1,5 para 2 milhões de TEUs), e não que está apenas sendo anunciado para iniciar.",
+    "[grave] contexto_pt: O material diz que a capacidade anual passou de 1,5 milhão para 2 milhões de TEUs com a obra concluída, não que movimentava 2 milhões antes da expansão.",
+    "[grave] contexto_en: O material indica que a capacidade passou para 2 milhões de TEUs, sendo que de janeiro a novembro de 2026 movimentou 1.192.226 TEUs, divergindo da afirmação de que movimenta 2 milhões ao ano antes da expansão.",
+    "motivo: O rascunho trata um ciclo de investimentos concluído como um anúncio de início de obras e traz dados incorretos sobre a capacidade anterior do terminal, exigindo uma reescrita estrutural profunda que extrapola a simples correção pontual."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trump-vai-examinar-relatorio-da-casa-branca-sobre-lisa-cook-diz-hasset-a69283",
+   "titulo": "Trump declara desejo de demitir Lisa Cook, diretora do Fed, diz InfoMoney",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O rascunho atribui a informação ao InfoMoney e afirma que Trump declarou desejo de demitir Lisa Cook, mas o material das fontes (Reuters e Washington Examiner) indica apenas que Kevin Hassett disse que Trump revisará um relatório sobre Lisa Cook em breve e decidirá os próximos passos, sem menção ao InfoMoney ou a uma declaração direta de Trump de desejo de demissão.",
+    "[grave] corpo_pt: Contradição com o material das fontes e inclusão de fato sem base no material fornecido.",
+    "[grave] titulo_en: Afirmação sem base nas fontes fornecidas.",
+    "[grave] corpo_en: Afirmação sem base nas fontes fornecidas.",
+    "motivo: O rascunho inventa fatos, declarações de Trump e atribui a veículos que não constam nas fontes fornecidas. O material original apenas menciona que Kevin Hassett afirmou que Trump revisará um relatório sobre Lisa Cook em breve e decidirá os próximos passos. A divergência é profunda e extrapola o material disponível."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "tesouro-nacional-divulga-cronograma-de-leiloes-de-titulos-publicos-par-82bf5d",
+   "titulo": "Tesouro Nacional divulga cronograma de leilões de títulos públicos para 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] linha_fina_pt: O material afirma que as alterações são em relação aos vencimentos ofertados ao longo do quarto trimestre de 2026 para o cronograma do *primeiro trimestre de 2027*, e não que a autarquia implementou as alterações no passado (quarto trimestre de 2026).",
+    "[grave] linha_fina_en: Tradução/sentido equivocado em relação ao texto-base, que indica ajustes no cronograma de 2027 comparado ao 4T26."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Órgão divulgou cronograma para o primeiro trimestre de 2027 com alterações em relação aos vencimentos do quarto trimestre de 2026.",
+    "linha_fina_en": "The agency released the schedule for the first quarter of 2027 with changes regarding the maturities of the fourth quarter of 2026."
+   }
+  },
+  {
+   "slug": "stf-homologa-acordo-para-emprestimo-de-r-3-bilhoes-da-caixa-ao-brb-067a3a",
+   "titulo": "STF homologa acordo para empréstimo de R$ 3 bilhões da Caixa ao BRB e afasta federalização",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O material fornecido em nenhum momento menciona o termo 'federalização' ou a discussão sobre federalizar o banco; o texto trata de criação de nova empresa pública para passivos e manutenção do controle pelo DF, mas a palavra federalização é invenção do rascunho.",
+    "[grave] corpo_pt: O material não menciona federalização ou hipótese de federalização do BRB.",
+    "[grave] titulo_en: Contém menção a 'federalization', que não possui base no material das fontes.",
+    "[grave] corpo_en: Contém menção a federalization sem respaldo no material fornecido."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "STF homologa acordo para empréstimo de R$ 3 bilhões da Caixa ao BRB",
+    "corpo_pt": [
+     "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), homologou nesta sexta-feira (18) um acordo firmado entre a União e o governo do Distrito Federal. O pacto prevê uma linha de liquidez no valor de R$ 3 bilhões concedida pela Caixa Econômica Federal ao Banco de Brasília (BRB).",
+     "A medida tem o objetivo de socorrer a instituição financeira distrital, que passou a enfrentar dificuldades após se envolver em operações ligadas ao Banco Master, instituição alvo de investigações e escândalos recentes envolvendo o empresário Daniel Vorcaro.",
+     "Com a validação judicial da composição entre os entes públicos, o arranjo financeiro viabiliza a operação por meio do banco público federal para estabilizar a situação operacional do BRB, garantindo a manutenção do controle pelo governo distrital."
+    ],
+    "titulo_en": "STF approves $3 billion Caixa loan agreement for BRB",
+    "corpo_en": [
+     "Supreme Federal Court (STF) Justice Luiz Fux approved on Friday (18) an agreement reached between the federal government and the Federal District administration. The pact provides for a liquidity line of 3 billion reais granted by Caixa Econômica Federal to the Bank of Brasília (BRB).",
+     "The measure aims to assist the district financial institution, which faced difficulties after engaging in operations linked to Banco Master, a bank targeted by recent investigations involving businessman Daniel Vorcaro.",
+     "With the judicial validation, the financial arrangement enables the operation through the state-owned bank to stabilize BRB's operational situation, ensuring it remains under the control of the district government."
+    ]
+   }
+  },
+  {
+   "slug": "ifi-projeta-divida-publica-brasileira-em-109-7-do-pib-ate-2037-f09c63",
+   "titulo": "IFI projeta dívida pública brasileira em 109,7% do PIB até 2037",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Informação não confirmada pelas fontes e mistura dados (o material fala em dívida bruta de 78,2% ao fim de 2025, não dívida líquida em 2024).",
+    "[grave] corpo_pt: Invenção de checagem e de fontes externas (Metrópoles, Revista Oeste). O material confirma que 172% (171,7%) é o cenário pessimista da própria IFI, e não uma distorção do Money Times.",
+    "[grave] o_que_nao_se_confirmou_pt: O cenário pessimista de 172% faz parte do relatório da IFI presente no material, portanto é um dado da fonte e não algo não confirmado.",
+    "[grave] sabemos_pt: Citação de veículos (Metrópoles e Revista Oeste) que não constam no material fornecido.",
+    "[grave] corpo_en: Mesmo erro da versão em português (invenção de checagem, de veículos e distorção do cenário pessimista da IFI).",
+    "[grave] o_que_nao_se_confirmou_en: Incorreção idêntica à da versão em português.",
+    "[grave] sabemos_en: Citação de fontes ausentes no material fornecido.",
+    "motivo: O rascunho inventa checagens, atribui incorretamente um erro a uma fonte quando na verdade o dado faz parte do relatório oficial (cenário pessimista de 172%), e cita veículos de imprensa que não constam no material fornecido. A reescrita exigiria reformulação profunda de múltiplos campos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-impoem-sancoes-ao-comercio-de-petroleo-e-petroquimicos-do-ira-4425dc",
+   "titulo": "EUA impõem sanções ao comércio de petróleo e petroquímicos do Irã",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: O rascunho inclui dados estatísticos e fatos históricos nos campos de contexto que não constam no material fornecido pelas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "Os EUA já impuseram sanções anteriores ao Irã.",
+     "A restrição pode levar a um aumento na demanda por petróleo de outros países, potencialmente elevando os preços globais."
+    ],
+    "contexto_en": [
+     "The U.S. has imposed prior sanctions on Iran.",
+     "Restricting these exports could increase demand for oil from other producers, potentially raising global prices."
+    ]
+   }
+  },
+  {
+   "slug": "bb-seguridade-planeja-destinar-100-do-lucro-liquido-de-2026-aos-acioni-4dab9c",
+   "titulo": "BB Seguridade planeja destinar 100% do lucro líquido de 2026 aos acionistas",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] anote_pt: Evento com data já passada (2026-09-03) apresentado incorretamente na agenda futura do quadro 'Para anotar' (anote_pt/anote_en).",
+    "[grave] anote_en: Evento com data já passada (2026-09-03) apresentado incorretamente na agenda futura do quadro 'Para anotar'.",
+    "[grave/código] anote_pt: evento com data já passada (2026-09-03T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": "2027-02-15T00:00:00-03:00",
+      "texto": "Divulgação dos resultados do exercício de 2026 e anúncio do valor por ação, data de pagamento e data ex-dividendos, prevista para 15/02/2027."
+     },
+     {
+      "quando": null,
+      "texto": "O pagamento final do exercício de 2026 ocorrerá em até 60 dias após a divulgação dos resultados do período."
+     }
+    ],
+    "anote_en": [
+     {
+      "quando": "2027-02-15T00:00:00-03:00",
+      "texto": "Disclosure of 2026 fiscal year results and announcement of the per-share value, payment date, and ex-dividend date, scheduled for 02/15/2027."
+     },
+     {
+      "quando": null,
+      "texto": "The final payment for the 2026 fiscal year will occur within up to 60 days after the release of the period's results."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-18",
+   "titulo": "Bolsas no fechamento: Ibovespa sobe 0,02%",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: número e variação percentual que não aparecem no material das fontes",
+    "[grave] titulo_en: número e variação percentual que não aparecem no material das fontes",
+    "[grave] linha_fina_pt: promete dados de ações que subiram e caíram que o material não possui",
+    "[grave] linha_fina_en: promete dados de ações que mais se moveram que o material não possui",
+    "[grave] corpo_pt: faz referência a uma tabela de números que não existe no material nem no rascunho",
+    "[grave] corpo_en: faz referência a uma tabela de números que não existe no material nem no rascunho",
+    "motivo: O rascunho inventa percentuais de alta e promete tabelas com dados de ações e números detalhados que não constam nas fontes fornecidas."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-limita-uso-de-valores-recebidos-a-noite-e-fins-de-semana-4eb4d6",
+   "titulo": "Banco Central limita repasses de dinheiro à noite e nos fins de semana a partir de março",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material diz que o teto é de R$ 30 mil para empresas, sem a restrição \"não autorizadas a funcionar pelo Banco Central\". Além disso, o material diz que o limite vale para \"empresas\" e que pessoas físicas incluem \"empresários individuais\".",
+    "[grave] em_aberto_pt: O material afirma explicitamente que as regras passam a ser obrigatórias em 1º de março de 2027, portanto o dia exato já está confirmado e não está em aberto.",
+    "[grave] corpo_en: O material diz apenas empresas (\"Para empresas, o teto é de R$ 30 mil\"), sem a qualificação de não autorizadas a funcionar como instituições financeiras.",
+    "[grave] em_aberto_en: O dia exato de início (1º de março) está confirmado no material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Banco Central aprovou resolução para restringir a movimentação de recursos recebidos durante o período noturno, aos sábados, domingos e feriados, com vigência prevista para iniciar em março. O objetivo é mitigar fraudes e golpes no sistema financeiro.",
+     "Pessoas físicas e empresários individuais poderão movimentar até R$ 7 mil do total recebido entre 20h e 6h, além dos finais de semana e feriados. Para empresas, o limite fixado é de R$ 30 mil."
+    ],
+    "em_aberto_pt": [
+     "Os procedimentos operacionais específicos para as instituições financeiras ainda serão detalhados."
+    ],
+    "corpo_en": [
+     "The Central Bank approved a resolution restricting the movement of funds received during nighttime hours, Saturdays, Sundays, and holidays, starting in March. The measure aims to mitigate financial fraud and scams.",
+     "Individuals and sole proprietors will be allowed to move up to R$ 7,000 of the total received between 8 PM and 6 AM, as well as on weekends and holidays. For companies, the established limit is R$ 30,000."
+    ],
+    "em_aberto_en": [
+     "Specific operational procedures for financial institutions remain to be detailed."
+    ]
+   }
+  },
+  {
+   "slug": "general-motors-firma-acordo-para-comprar-fabrica-e-investir-r-1-4-bilh-9169ce",
+   "titulo": "General Motors anuncia compra de fábrica no Ceará e investimento de R$ 1,4 bilhão",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título da fonte diz 'GM agrees to buy Brazil factory, invest 1.4 billion reais', juntando a compra e o investimento em um único montante ou frase, mas o corpo do rascunho e o material indicam que os 1,4 bilhão referem-se ao investimento (ou ao pacote total), porém o rascunho afirma no corpo que o valor da aquisição não foi revelado, enquanto o título dá a entender que o 1,4 bilhão é o valor da compra ou que o investimento é somado. No entanto, o erro mais grave é que o título da fonte diz apenas que a GM concorda em comprar e investir, sem detalhar no título da fonte que o valor de 1,4 bilhão é especificamente o investimento.",
+    "revisor apontou erro grave sem trazer correção"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "b3-aprova-pagamento-de-r-925-milhoes-em-juros-sobre-capital-proprio-228b08",
+   "titulo": "B3 aprova pagamento de R$ 925 milhões em juros sobre capital próprio",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: Informação sobre receita e lucro líquido do primeiro trimestre de 2026 não consta no material fornecido pelas fontes.",
+    "[grave] contexto_en: Informação sobre receita e lucro líquido do primeiro trimestre de 2026 não consta no material fornecido pelas fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trump-ameaca-retirar-tropas-dos-eua-da-coreia-do-sul-caso-seul-nao-pag-a46d74",
+   "titulo": "Trump ameaça retirar tropas dos EUA da Coreia do Sul caso Seul não pague mais",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes menciona apenas o pagamento por tropas/custos, sem respaldo para a exigência de zerar o déficit comercial na linha fina.",
+    "[grave] corpo_pt: As fontes (Valor, Reuters, UOL) apenas citam a cobrança por custos de defesa e pagamento a mais, sem menção a exigência de zerar déficit comercial.",
+    "[grave] titulo_en: O título e a linha fina em inglês incluem exigência sobre déficit comercial que não consta nas fontes fornecidas.",
+    "[grave] corpo_en: O corpo em inglês adiciona termos sobre acordo comercial e eliminação de déficit sem base nas fontes.",
+    "motivo: O rascunho introduz informações centrais sobre acordos e déficit comercial que não estão presentes nas fontes fornecidas, violando a regra de fidelidade e base exclusiva no material."
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
