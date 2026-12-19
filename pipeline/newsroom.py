@@ -354,8 +354,13 @@ def empresa_valida(t, texto_ref=None):
     if texto_ref is None:
         return t
     ref = _sem_acento(texto_ref)
-    nomes = [w for w in re.findall(r"[a-z0-9']+", _sem_acento(emp[t])) if len(w) >= 3]
-    if t.lower() in ref or t[:4].lower() in re.findall(r"[a-z0-9]+", ref) or any(re.search(rf"\b{re.escape(w)}\b", ref) for w in nomes):
+    nome = _sem_acento(emp[t])
+    genericas = {"banco", "brasil", "brasileira", "grupo", "companhia", "cia", "sa", "s.a", "do", "da", "de", "e",
+                 "energia", "participacoes", "holding", "seguros", "seguridade"}
+    nomes = [w for w in re.findall(r"[a-z0-9']+", nome) if len(w) >= 2 and w not in genericas]
+    palavras = re.findall(r"[a-z0-9]+", ref)
+    # "BB Seguridade" não é "Banco do Brasil": nome só com palavras genéricas exige o nome inteiro
+    if t.lower() in palavras or nome in ref or any(re.search(rf"\b{re.escape(w)}\b", ref) for w in nomes):
         return t
     return None
 
