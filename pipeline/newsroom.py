@@ -361,15 +361,28 @@ def _b3():
     return _B3
 
 
-def _nome_aparece(emp, ref):
-    """O nome da empresa aparece no texto? Nome só com palavras genéricas (ex.: Banco do Brasil) exige o nome inteiro."""
-    for nome in {emp.get("pregao") or "", re.sub(r"\b(s\.?/?a\.?|ltda\.?)\s*$", "", (emp.get("razao") or ""), flags=re.I)}:
-        n = _sem_acento(nome).strip(" .")
-        if len(n) >= 3 and re.search(rf"\b{re.escape(n)}\b", ref):
+def _nomes(emp):
+    alias = {e["ticker"][:4]: e["nome"] for e in load_empresas()}
+    out = {emp.get("pregao") or "", re.sub(r"\b(s\.?/?a\.?|ltda\.?)\s*$", "", (emp.get("razao") or ""), flags=re.I),
+           alias.get(emp["codigo"], "")}
+    out |= set(re.findall(r"\(([^)]+)\)", alias.get(emp["codigo"], "")))
+    out = {re.sub(r"\s*\([^)]*\)", "", n) for n in out}
+    return {_sem_acento(n).strip(" .") for n in out if n}
+
+
+def _nome_aparece(emp, ref, estrito=False):
+    """O nome da empresa aparece no texto? estrito: só o nome inteiro (pregão, razão social ou nome usual).
+    Sem estrito, basta a primeira palavra distintiva do nome (para confirmar o ticker que a IA indicou)."""
+    sem_esp = ref.replace(" ", "")
+    for n in _nomes(emp):
+        if len(n) >= 2 and re.search(rf"\b{re.escape(n)}\b", ref):
             return True
-        toks = [w for w in re.findall(r"[a-z0-9]+", n) if len(w) >= 3 and w not in _GENERICAS]
-        if toks and re.search(rf"\b{re.escape(toks[0])}\b", ref):
+        if len(n) >= 6 and " " not in n and n in sem_esp:  # "BBSEGURIDADE" x "bb seguridade"
             return True
+        if not estrito:
+            toks = [w for w in re.findall(r"[a-z0-9]+", n) if len(w) >= 3 and w not in _GENERICAS]
+            if toks and re.search(rf"\b{re.escape(toks[0])}\b", ref):
+                return True
     return False
 
 
@@ -393,8 +406,11 @@ def empresa_valida(t, texto_ref=None):
         if m[0] in codigos:
             return (m[0] + m[1]).upper()
     # a empresa cujo nome aparece (a de nome mais longo, para não confundir "BB Seguridade" com "Banco do Brasil")
-    achadas = sorted((e for e in lista if _nome_aparece(e, ref)), key=lambda e: -len(e.get("pregao") or ""))
-    if achadas and (len({e["codigo"] for e in achadas}) == 1 or len(achadas[0].get("pregao") or "") >= 6):
+    achadas = sorted((e for e in lista if _nome_aparece(e, ref, estrito=True)), key=lambda e: -len(e.get("pregao") or ""))
+    # "Embraer recua na B3": um nome curto como B3 não desempata com um nome longo
+    if len(achadas) > 1 and len(achadas[0].get("pregao") or "") >= 5 and all(len(e.get("pregao") or "") <= 3 for e in achadas[1:]):
+        achadas = achadas[:1]
+    if achadas and len({e["codigo"] for e in achadas}) == 1:
         fim = re.sub(r"^[A-Z]{4}", "", t) or "3"
         return achadas[0]["codigo"] + fim
     return None

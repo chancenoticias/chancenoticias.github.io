@@ -11,7 +11,7 @@ empresas:
   - {ticker: B3SA3, nome: B3}
   - {ticker: ABEV3, nome: Ambev}
   - {ticker: WEGE3, nome: WEG}
-  - {ticker: ELET3, nome: Eletrobras}
+  - {ticker: AXIA3, nome: Axia Energia (Eletrobras)}
   - {ticker: SUZB3, nome: Suzano}
   - {ticker: RENT3, nome: Localiza}
   - {ticker: PRIO3, nome: PRIO}
@@ -20,4 +20,4 @@ empresas:
   - {ticker: SBSP3, nome: Sabesp}
   - {ticker: VIVT3, nome: Vivo}
   - {ticker: GGBR4, nome: Gerdau}
-  - {ticker: EMBR3, nome: Embraer}
+  - {ticker: EMBJ3, nome: Embraer}
