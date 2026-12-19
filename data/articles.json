@@ -66783,5 +66783,100 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "alemanha-adquire-50-da-knds-e-divide-con-180e21",
+  "slug": "alemanha-adquire-50-da-knds-e-divide-controle-com-a-franca-180e21",
+  "publicado_em": "2026-12-19T14:18:16Z",
+  "atualizado_em": "2026-12-19T14:18:16Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Alemanha adquire 50% da KNDS e divide controle com a França",
+   "linha_fina": "Governo alemão compra participação na fabricante de tanques para consolidar a defesa terrestre europeia.",
+   "corpo": [
+    "O governo da Alemanha adquiriu uma fatia de 50% na fabricante de equipamentos de defesa terrestre KNDS, dividindo o controle acionário da companhia de maneira igualitária com a França.",
+    "A transação consolida a sociedade na empresa de armamentos, que atualmente possui uma carteira de 33,1 bilhões de euros em pedidos acumulados.",
+    "O presidente francês, Emmanuel Macron, mencionou a iniciativa como um passo relevante para a construção de um polo unificado de defesa no continente."
+   ],
+   "por_que_importa": "A consolidação de fabricantes de defesa na Europa afeta o setor industrial de segurança e pode influenciar contratos de fornecimento militar em nível global.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Desdobramentos futuros sobre eventual oferta pública inicial (IPO) da companhia."
+   ],
+   "anote": [],
+   "entenda": [
+    "A KNDS é uma fabricante europeia especializada em veículos e equipamentos de defesa terrestre, fruto da cooperação entre países do continente."
+   ],
+   "contexto": [
+    "A KNDS atua no setor de defesa terrestre na Europa e concentra uma expressiva demanda por equipamentos militares em sua carteira de pedidos."
+   ]
+  },
+  "en": {
+   "titulo": "Germany acquires 50% of KNDS and shares control with France",
+   "linha_fina": "German government buys stake in tank manufacturer to consolidate European land defense.",
+   "corpo": [
+    "The German government has acquired a 50% stake in land defense equipment manufacturer KNDS, equally sharing ownership of the company with France.",
+    "The transaction consolidates the partnership in the weapons maker, which currently holds an order backlog of 33.1 billion euros.",
+    "French President Emmanuel Macron referred to the initiative as a relevant step toward building a unified defense hub on the continent."
+   ],
+   "por_que_importa": "The consolidation of defense manufacturers in Europe affects the industrial security sector and can influence global military supply contracts.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Future developments regarding a potential initial public offering (IPO) of the company."
+   ],
+   "anote": [],
+   "entenda": [
+    "KNDS is a European manufacturer specializing in land defense vehicles and equipment, resulting from cooperation between countries on the continent."
+   ],
+   "contexto": [
+    "KNDS operates in the European land defense sector and concentrates significant demand for military equipment in its order backlog."
+   ]
+  },
+  "chapeu": {
+   "pt": "Defesa",
+   "en": "Defense"
+  },
+  "empresa": null,
+  "tags": [
+   "alemanha",
+   "franca",
+   "europa",
+   "defesa",
+   "knds"
+  ],
+  "entidades": [
+   "Alemanha",
+   "França",
+   "KNDS",
+   "Emmanuel Macron"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Alemanha compra 50% da KNDS e divide controle da fabricante de tanques com a França",
+    "url": "https://www.infomoney.com.br/mundo/alemanha-compra-50-da-knds-e-divide-controle-da-fabricante-de-tanques-com-a-franca/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Owner families of tank maker KNDS finalise $7 billion stake sale to Germany",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0FIS1VXTUVtWWRFdXlrNGl2c0stRUtlOWFqb1pvQ29YMV9Semg3emtBX2lHZDZkLVpWaWlKVlctVUJBVy1SQlBOby1aS3U0bWRRSm56akFqdjVJQUhKSm5VSDR2Tkp3dlV3cmUtcnlpem5ETjVwZlZFdWpoYUo3eHh5Vi1hMTRDSW9WZXNPR0pIZGhGQmg5MVBtbWZjSDVRWGFGcFpqelhNRGhjZE9WMzA5bDZwSjducm1xSmdzYUNGYWlqTmZuOXBqQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
