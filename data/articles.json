@@ -67658,5 +67658,335 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "petrobras-estatal-vence-terceira-arbitra-70cefc",
+  "slug": "petrobras-estatal-vence-terceira-arbitragem-na-b3-contra-acionistas-mi-70cefc",
+  "publicado_em": "2026-12-19T18:18:16Z",
+  "atualizado_em": "2026-12-19T18:18:16Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Consultor Jurídico / Estadão",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petrobras: Estatal vence terceira arbitragem na B3 contra acionistas minoritários",
+   "linha_fina": "Decisão da Câmara de Arbitragem do Mercado rejeita pedidos de reparação por perdas financeiras.",
+   "corpo": [
+    "A Petrobras obteve uma nova vitória na Câmara de Arbitragem do Mercado (CAM) da B3 em disputas movidas por acionistas minoritários. Este é o terceiro processo arbitral encerrado com resultado favorável à estatal.",
+    "As demandas foram ajuizadas por investidores que buscavam reparação financeira por supostas perdas decorrentes de falhas informacionais da companhia. Com o desfecho, a estatal amplia o histórico de decisões favoráveis nesse foro especializado."
+   ],
+   "por_que_importa": "Arbitragens corporativas definem passivos e segurança jurídica para grandes empresas de capital aberto, impactando a previsibilidade de riscos legais na gestão.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos sobre os valores pleiteados pelos acionistas nesta arbitragem não foram detalhados pelas fontes."
+   ],
+   "sabemos": [
+    "A Petrobras venceu a terceira arbitragem na Câmara de Arbitragem do Mercado (CAM) da B3.",
+    "A disputa envolveu acionistas minoritários que buscavam reparação por perdas financeiras e falhas informacionais."
+   ],
+   "em_aberto": [
+    "A divulgação de eventuais novos desdobramentos ou de valores envolvidos nas disputas arbitrais anteriores."
+   ],
+   "anote": [],
+   "entenda": [
+    "O que é arbitragem: método privado de resolução de conflitos em que árbitros especializados decidem litígios de forma mais célere que a Justiça comum, comum em disputas societárias."
+   ],
+   "contexto": [
+    "A Câmara de Arbitragem do Mercado é o órgão da B3 voltado para a solução de controvérsias relativas a regras de governança corporativa e disputas entre acionistas e companhias listadas."
+   ]
+  },
+  "en": {
+   "titulo": "Petrobras Wins Third B3 Arbitration Against Minority Shareholders",
+   "linha_fina": "Market Arbitration Chamber rules in favor of state-owned oil company in investor loss disputes.",
+   "corpo": [
+    "Petrobras has secured a new victory at the Market Arbitration Chamber (CAM) of B3 in lawsuits filed by minority shareholders. This marks the third arbitration proceeding concluded in favor of the company.",
+    "The claims were brought by investors seeking financial compensation for alleged losses stemming from corporate disclosure issues. With this outcome, the state-run company expands its track record of favorable rulings in this specialized forum."
+   ],
+   "por_que_importa": "Corporate arbitrations establish liabilities and legal certainty for publicly traded companies, influencing risk predictability in corporate governance.",
+   "o_que_nao_se_confirmou": [
+    "Specific figures regarding the amounts claimed by shareholders in this arbitration were not detailed by the sources."
+   ],
+   "sabemos": [
+    "Petrobras won its third arbitration at the B3 Market Arbitration Chamber against minority shareholders.",
+    "The dispute involved investors seeking compensation for financial losses and informational failures."
+   ],
+   "em_aberto": [
+    "Potential further developments or specific financial figures regarding previous arbitration disputes."
+   ],
+   "anote": [],
+   "entenda": [
+    "What is arbitration: a private dispute resolution method where specialized arbitrators resolve conflicts more swiftly than traditional courts, widely used in corporate matters."
+   ],
+   "contexto": [
+    "The Market Arbitration Chamber is the B3 body dedicated to resolving disputes related to corporate governance rules and conflicts between shareholders and listed companies."
+   ]
+  },
+  "chapeu": {
+   "pt": "Petrobras",
+   "en": "Petrobras"
+  },
+  "empresa": null,
+  "tags": [
+   "petrobras",
+   "b3",
+   "arbitragem",
+   "mercado",
+   "acoes"
+  ],
+  "entidades": [
+   "Petrobras",
+   "B3",
+   "Câmara de Arbitragem do Mercado"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Consultor Jurídico",
+    "titulo": "Petrobras vence terceira arbitragem na B3 contra acionistas minoritários",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMjEwS3RkQ1U1VHlsbUhQcWFqdzEtdnh2WWtCUkJaY0d3TFpXVU43T2NwcHNkclhmZGhXcmdIR2hRNTBaZ1VxS3JmRWFwbUNMbzAwZFA2dmFtQm1tRVNRVEgtYXB4Mnk0aU1OZFhkUGxZVk42SEZvT3A3d01kdHlHZGpDcmZJdzNhVnpFMjhneWljSFJmS1BjUUZpRmRmWmF5RDEybm16cE1GODA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Estadão",
+    "titulo": "Disputa por prejuízos de acionistas da Petrobras tem novo desfecho favorável à estatal",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTE5OcEdoalRGSFBIanlxVkFaeENvd01zYnQxaDA4MllrYUN2YlZBVWZ1TkZqUnZ6S3hsaGdsclRaR25SUzU0bmd5cG9ONjQtU291WVFZM2FWR29Za1cwdHZncEF1RldIcWhUWDlQcjVTZWtpczc5SFM1eVR3SDJQSU04a2pmejJ5ckYzMUZwa0thWXFrWGYxWEdfWFIwRXNUb0NZNW1zdUJUNE92ejJGZ25vYTBsMGJDYWtsTnAzQ0lVWnVpUkFoVkFLZ1JMWnRLSUdINXdZV1B1eHAyeGfSAeMBQVVfeXFMTVZJeG5Qb2JIS3BJQURmMG1ocmlLcHgtdHoxMzB1UXhPRm40QkljMFdVRDNocVltYzhRM2MwWF9CczFmblU3ZjNwYUY1NktINW9URU1rMGtIUXpOTXoxSThJQkIwY1d0dG1DME5nZWhaZlVZV3FsYjN0bGo1X1JoMG1RaEVGOGY3VnVxTnhxNVZOVHYwRDNUNGtlOUlSWnZXTjRCeXBHRGFtcTdIeFdTZ3hVYWdwSUtsZE9Fd2ZnSWR6bGZzbXpzRWRXdzBMY1ZONXdDWk4wWmxaSnVUWXY4SWpyN2c?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "stf-gilmar-mendes-marca-audiencia-sobre--eef9d6",
+  "slug": "stf-gilmar-mendes-marca-audiencia-sobre-reparacao-as-vitimas-de-brumad-eef9d6",
+  "publicado_em": "2026-12-19T18:18:41Z",
+  "atualizado_em": "2026-12-19T18:18:41Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "STF: Gilmar Mendes marca audiência sobre reparação às vítimas de Brumadinho",
+   "linha_fina": "Encontro no Supremo Tribunal Federal foi agendado para o dia 25 de janeiro, data em que o desastre ambiental completa oito anos.",
+   "corpo": [
+    "O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), marcou para o dia 25 de janeiro uma audiência para debater a reparação e o auxílio financeiro às vítimas do rompimento da barragem de rejeitos da Vale, ocorrido em Brumadinho, Minas Gerais.",
+    "A data escolhida para a sessão coincide com o aniversário de oito anos do desastre ambiental no Córrego do Feijão.",
+    "O colapso das estruturas é apontado em registros oficiais como o maior acidente de trabalho já ocorrido no Brasil, além de figurar entre as maiores tragédias ambientais do país."
+   ],
+   "por_que_importa": "A discussão sobre reparações e auxílios financeiros impacta diretamente a contingência de passivos judiciais da Vale e as expectativas em torno de acordos de compensação de grande porte no setor de mineração.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O resultado prático ou a decisão final que será tomada na audiência sobre a continuidade ou o fim dos auxílios financeiros."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-25T00:00:00-03:00",
+     "texto": "25/01 (Supremo Tribunal Federal, Brasília) - Audiência convocada pelo ministro Gilmar Mendes sobre a reparação às vítimas de Brumadinho."
+    }
+   ],
+   "entenda": [],
+   "contexto": [
+    "O rompimento da barragem em Brumadinho resultou na morte de 272 pessoas, incluindo dois bebês e duas grávidas, conforme os números oficiais consolidados."
+   ]
+  },
+  "en": {
+   "titulo": "Supreme Court schedules hearing on Brumadinho victim reparations",
+   "linha_fina": "Hearing at the STF was set for January 25, marking the exact date of the eight-year anniversary of the environmental disaster.",
+   "corpo": [
+    "Supreme Court Justice Gilmar Mendes scheduled a hearing for January 25 to discuss reparations and financial aid for victims of the Vale tailings dam collapse in Brumadinho, Minas Gerais.",
+    "The date chosen for the session coincides with the eight-year anniversary of the environmental disaster at Córrego do Feijão.",
+    "The structural collapse is officially recorded as the largest workplace accident in Brazil's history, alongside being one of the country's worst environmental tragedies."
+   ],
+   "por_que_importa": "Discussions regarding reparations and financial aid directly affect Vale's legal liability provisions and expectations surrounding major settlement agreements in the mining sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The practical outcome or final decision to be made at the hearing regarding the continuation or termination of financial aid."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-25T00:00:00-03:00",
+     "texto": "January 25 (Supreme Court, Brasília) - Hearing called by Justice Gilmar Mendes regarding reparations for Brumadinho victims."
+    }
+   ],
+   "entenda": [],
+   "contexto": [
+    "The dam failure in Brumadinho resulted in 272 deaths, including two babies and two pregnant women, according to official consolidated figures."
+   ]
+  },
+  "chapeu": {
+   "pt": "STF",
+   "en": "Supreme Court"
+  },
+  "empresa": null,
+  "tags": [
+   "stf",
+   "brumadinho",
+   "vale",
+   "mineracao",
+   "justica"
+  ],
+  "entidades": [
+   "Gilmar Mendes",
+   "Supremo Tribunal Federal",
+   "Vale"
+  ],
+  "foto": {
+   "id": "stf-sede",
+   "arquivo": "stf-sede.jpg",
+   "temas": [
+    "politica"
+   ],
+   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
+   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Agência Brasil",
+    "titulo": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-voltara-ao-caso-brumadinho-no-dia-em-que-o-desatre-fara-8-anos",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "STF voltará ao caso Brumadinho no dia em que o desastre fará 8 anos",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGtNc1ZIbXFyZ3RSdlI3VklpMUNRYUJyckg2U3VJWXcwQ2RoTjdKYWhqcE1pWjVVX2xXMGZRUnAxbWdFQ3VSZUFaLTh0ZE5pZTc0dFpsOXJPMzBLMVEyZGNObjlDMW54c0pjOTAyYkFjTzZzWHBYS29HM0plQVYyZE9ZUzdNV2RaUE5uZC13dkVqV0dpdUl4RmtrOWRMLThSTkR1aUI3RFE4WUsxR2tYY0M0U0dSWmhuOGxKemQ1dXY?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Consultor Jurídico",
+    "titulo": "STF terá audiência sobre pedido por fim de auxílio a vítimas de Brumadinho",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZGxYNkZjX19MQmtCS0E4bmlCbkZZVnpURTFQdVEwT1BGbFBPMDFBeUpjVHdBa280M29HbWd3WUdGNUc1bnY5Mnh4bU81WDBfUEFGOE5IZFBra0dBU3lUcVF0QUtMbmpMV2xydXJQSWVEN2lJUXppd0lnRC15bnkzdnB0QXBOV21LTjZCYmxBaUZ3Q3ViTW1waDIta1JzbnRJX3VjMm5oR1ZBQmNfUEE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Metrópoles",
+    "titulo": "Gilmar Mendes marca audiência sobre indenizações a vítimas de Brumadinho",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjFFdllWMkw4QmxyQWdJdElSUklEZWcxOUxrc2Z2cmYyTXNYQ2gzZmg3VU1TZzAyZVdrOHJrSzRMeW5JMVNLM05LdWNDS0Jqc3AwS1JjSUs0cFVTQzBkLU1JeEF5NVd2MzFPOGVVcEplbWxPNEt4ZjlZRVdtRWRmY3FEX0VxUGVXdmhJTFAxeUJVNjFtdDQ0U01mSFpYS3J2VHdzZ2JxcU9fSHM2WERqSk9KVDJuTFhRYURlQVlVR2JNVk0?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ciberseguranca-ataques-turbinados-por-ia-90f622",
+  "slug": "ciberseguranca-ataques-turbinados-por-ia-disparam-e-atingem-marcas-90f622",
+  "publicado_em": "2026-12-19T18:19:04Z",
+  "atualizado_em": "2026-12-19T18:19:04Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 6,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "BBC News Brasil / G1 / BBC",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Cibersegurança: Ataques turbinados por IA disparam e atingem marcas",
+   "linha_fina": "Ocorrências que utilizam inteligência artificial avançaram nos últimos dois meses, mirando prestadores de serviços e grandes empresas.",
+   "corpo": [
+    "Os ataques cibernéticos registraram disparada nos últimos dois meses, afetando prestadores de serviços e grandes marcas ao redor do mundo. A movimentação tem sido impulsionada pelo uso de ferramentas de inteligência artificial, que vêm turbinando a atuação de hackers e intensificando os riscos operacionais.",
+    "Especialistas apontam que a nova fase da cibersegurança é marcada pela facilitação e pelo aumento no volume de investidas digitais proporcionados por tecnologias automatizadas. A expansão dessas ameaças coloca corporações e infraestruturas em estado de alerta diante da velocidade e da complexidade das ocorrências."
+   ],
+   "por_que_importa": "O avanço de incidentes cibernéticos amplia os riscos operacionais e financeiros para corporações globais, exigindo maiores investimentos em proteção de dados e sistemas tecnológicos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Extensão total dos danos financeiros e operacionais causados globalmente."
+   ],
+   "anote": [],
+   "entenda": [
+    "Inteligência artificial em ataques cibernéticos refere-se ao uso de algoritmos para automatizar e acelerar investidas contra sistemas, tornando-as mais difíceis de detectar."
+   ],
+   "contexto": [
+    "O uso de inteligência artificial por grupos maliciosos eleva a escala e a sofisticação de ameaças digitais, desafiando barreiras tradicionais de proteção em redes corporativas."
+   ]
+  },
+  "en": {
+   "titulo": "Cybersecurity: AI-driven attacks surge and target major brands",
+   "linha_fina": "Incidents utilizing artificial intelligence advanced over the past two months, targeting service providers and major corporations.",
+   "corpo": [
+    "Cyberattacks recorded a sharp increase over the past two months, affecting service providers and major brands worldwide. The trend has been driven by the use of artificial intelligence tools, which have boosted hackers' operations and heightened operational risks.",
+    "Experts point out that the new phase of cybersecurity is marked by the facilitation and increase in the volume of digital assaults provided by automated technologies. The expansion of these threats puts corporations and infrastructures on high alert due to the speed and complexity of the occurrences."
+   ],
+   "por_que_importa": "The rise of cyber incidents broadens operational and financial risks for global corporations, requiring greater investments in data protection and technological systems.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Full extent of the financial and operational damages caused globally."
+   ],
+   "anote": [],
+   "entenda": [
+    "Artificial intelligence in cyberattacks refers to the use of algorithms to automate and accelerate assaults against systems, making them harder to detect."
+   ],
+   "contexto": [
+    "The use of artificial intelligence by malicious groups increases the scale and sophistication of digital threats, challenging traditional protection barriers in corporate networks."
+   ]
+  },
+  "chapeu": {
+   "pt": "Cibersegurança",
+   "en": "Cybersecurity"
+  },
+  "empresa": null,
+  "tags": [
+   "ciberseguranca",
+   "ia",
+   "tecnologia",
+   "ataques"
+  ],
+  "entidades": [
+   "BBC News Brasil",
+   "G1",
+   "BBC"
+  ],
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "BBC News Brasil",
+    "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+    "url": "https://www.bbc.com/portuguese/articles/cr4gnn1p5lp4o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "Como ferramenta de IA está turbinando ataques hackers: 'Caos na cibersegurança chegou'",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVWRxZGs5ejJWMm1lNC1DTVZuY2V2VjF6RVhTMkhvejhSZzhPT1pMcDFJTnJFNnVEQU4yS0dQQk4wcF8teEV3ZlZ2OHR2cDNZLVhpdzJXbko0RDlJRTVJX0J1Zjl3M2prNEtJeGlPVXVGVHhvcXF1UF9qVTF2V1pybUM2Rm5qcW10d3VuN3A0N0VGdi1GWlltRjFuN2pjQ09kZ3Fad1MxODl4dVhtLVdFeFptcC1JZ0IwcU9zUDlqcHBRTDNIYUJFNzZ0dG0yenFmVU5hcXlZZ9IB5gFBVV95cUxNVGpYZ1lvOTV1alF2TERSbGVzd2F0SXV0U09YT1h4OEM2TmR6bWdJZDloNTdwdi03Y0tUWlhvRjdWQTdMMEtYOEUzZ2xFal9hcHBuVUJvbWFiNlNBTHZiU0dxSk9YaXpWcGVVY2pSaVZDbkhtS21LeC1STG1XRXNQcnRxb29fM3hwTk4tY3NJakNVaC01OVBVRDVyMVU4eEwwcWZuYy1kbklHRzFYRE14Rnd0bzdLQm41TjJoc3RKM1d0b2QwSjhVU2cyTXlTNTl4TkxsMDFaMFRGVHdROXBGd2FQUTFmdw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "How one AI tool is fuelling the 'chaos phase of cyber-security'",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNFhmRmpLZFVEZEZ4YWJCQk5TVFJiUmU1dDRNSnNFMDJQWTNvZzUtWTQ1cWtRS0NNZGw5cWktVEZfQWJWVjlCMHROSGVvalE2MDM4M21GZWhaZWM?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
