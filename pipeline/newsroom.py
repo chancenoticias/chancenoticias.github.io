@@ -46,7 +46,6 @@ def triage(ai, clusters, recentes, max_clusters=30):
             "manchetes": [i["title"] for i in c["itens"][:5]],
             "resumo": c["itens"][0]["summary"][:300],
         })
-    TICKERS = ", ".join(f"{e['ticker']} ({e['nome']})" for e in load_empresas())
     prompt = f"""Faça a triagem destes grupos de notícias recém-publicadas (cada grupo já reúne matérias parecidas).
 
 Já publicadas nas últimas 48h (para evitar repetição):
@@ -71,10 +70,10 @@ Para CADA grupo devolva um objeto com:
 - personalidade_relevante: true se o fato central for morte, doença grave, aposentadoria, renúncia, prisão ou sucessão de figura
   de grande peso em mercados, economia ou política (ex.: Warren Buffett, presidente de banco central, CEO de empresa gigante,
   chefe de Estado de grande economia, ministro da Fazenda); false nos demais casos
-- empresa: ticker (um de {TICKERS}) se o fato central for evento corporativo relevante dessa empresa — resultado trimestral,
-  fato relevante, aquisição, fusão, joint venture, venda de ativos, dividendos ou JCP extraordinários, recompra, troca de CEO/presidente,
-  grande contrato ou investimento; null para rotina (assembleia, agenda, recomendação de analista, cotação do dia) ou para
-  empresa que NÃO está nessa lista (nunca use o ticker de uma concorrente ou empresa parecida)
+- empresa: ticker na B3 (de qualquer companhia listada, ex.: PETR4, BBSE3, MOVI3) se o fato central for evento corporativo
+  relevante dessa empresa — resultado trimestral, fato relevante, aquisição, fusão, joint venture, venda de ativos, dividendos
+  ou JCP extraordinários, recompra, troca de CEO/presidente, grande contrato ou investimento; null para rotina (assembleia,
+  agenda, recomendação de analista, cotação do dia) ou empresa sem ações na B3. O código será conferido na lista oficial da B3
 - sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
 - consulta_busca: 3 a 8 palavras-chave para buscar o MESMO fato em outros veículos, na língua da notícia
 - consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
@@ -344,30 +343,66 @@ def _sem_acento(x):
     return "".join(c for c in unicodedata.normalize("NFD", (x or "").lower()) if unicodedata.category(c) != "Mn")
 
 
+_B3 = None
+_GENERICAS = {"banco", "brasil", "brasileira", "brasileiro", "grupo", "companhia", "cia", "sa", "s", "a", "do", "da", "de",
+              "dos", "das", "e", "energia", "participacoes", "holding", "seguros", "seguridade", "industria", "industrias",
+              "comercio", "servicos", "investimentos", "nacional", "geral", "central", "sul", "norte", "novo", "nova",
+              "ltda", "on", "pn", "unt", "vale"}
+
+
+def _b3():
+    """Lista oficial da B3 (config/b3_empresas.json, atualizada todo mês): [{codigo, pregao, razao, tickers}]."""
+    global _B3
+    if _B3 is None:
+        try:
+            _B3 = json.load(open("config/b3_empresas.json", encoding="utf-8"))
+        except Exception:
+            _B3 = [{"codigo": e["ticker"][:4], "pregao": e["nome"], "razao": e["nome"]} for e in load_empresas()]
+    return _B3
+
+
+def _nome_aparece(emp, ref):
+    """O nome da empresa aparece no texto? Nome só com palavras genéricas (ex.: Banco do Brasil) exige o nome inteiro."""
+    for nome in {emp.get("pregao") or "", re.sub(r"\b(s\.?/?a\.?|ltda\.?)\s*$", "", (emp.get("razao") or ""), flags=re.I)}:
+        n = _sem_acento(nome).strip(" .")
+        if len(n) >= 3 and re.search(rf"\b{re.escape(n)}\b", ref):
+            return True
+        toks = [w for w in re.findall(r"[a-z0-9]+", n) if len(w) >= 3 and w not in _GENERICAS]
+        if toks and re.search(rf"\b{re.escape(toks[0])}\b", ref):
+            return True
+    return False
+
+
 def empresa_valida(t, texto_ref=None):
-    """Ticker só vale se estiver na lista E se o nome da empresa (ou o ticker) aparecer no material — evita, por
-    exemplo, marcar uma notícia da Movida com RENT3 (Localiza) só porque a Movida não está na lista."""
+    """Confere o ticker na lista oficial da B3. Só vale se o código existir e o nome da empresa aparecer no material.
+    Se o código não bater (ex.: RENT3 numa notícia da Movida), procura na lista a empresa citada e usa o código dela."""
     t = (t or "").strip().upper()
-    emp = {e["ticker"]: e["nome"] for e in load_empresas()}
-    if t not in emp:
+    if not t:
         return None
+    lista = _b3()
     if texto_ref is None:
-        return t
+        return t if any(t[:4] == e["codigo"] for e in lista) else None
     ref = _sem_acento(texto_ref)
-    nome = _sem_acento(emp[t])
-    genericas = {"banco", "brasil", "brasileira", "grupo", "companhia", "cia", "sa", "s.a", "do", "da", "de", "e",
-                 "energia", "participacoes", "holding", "seguros", "seguridade"}
-    nomes = [w for w in re.findall(r"[a-z0-9']+", nome) if len(w) >= 2 and w not in genericas]
-    palavras = re.findall(r"[a-z0-9]+", ref)
-    # "BB Seguridade" não é "Banco do Brasil": nome só com palavras genéricas exige o nome inteiro
-    if t.lower() in palavras or nome in ref or any(re.search(rf"\b{re.escape(w)}\b", ref) for w in nomes):
+    palavras = set(re.findall(r"[a-z0-9]+", ref))
+    dono = next((e for e in lista if t[:4] == e["codigo"]), None)
+    if dono and (t.lower() in palavras or _nome_aparece(dono, ref)):
         return t
+    # o código citado no próprio texto (ex.: "Movida (MOVI3)"), se for de empresa listada
+    codigos = {e["codigo"].lower() for e in lista}
+    for m in re.findall(r"\b([a-z]{4})(\d{1,2})\b", ref):
+        if m[0] in codigos:
+            return (m[0] + m[1]).upper()
+    # a empresa cujo nome aparece (a de nome mais longo, para não confundir "BB Seguridade" com "Banco do Brasil")
+    achadas = sorted((e for e in lista if _nome_aparece(e, ref)), key=lambda e: -len(e.get("pregao") or ""))
+    if achadas and (len({e["codigo"] for e in achadas}) == 1 or len(achadas[0].get("pregao") or "") >= 6):
+        fim = re.sub(r"^[A-Z]{4}", "", t) or "3"
+        return achadas[0]["codigo"] + fim
     return None
 
 
 def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
     agora = iso(now_utc())
-    ref_emp = " ".join([i.get("title", "") for i in cluster["itens"]] + [texto.get("titulo_pt") or "", " ".join(texto.get("corpo_pt") or [])])
+    ref_emp = " ".join([i.get("title", "") for i in cluster["itens"]] + [texto.get("titulo_pt") or "", texto.get("linha_fina_pt") or ""])
     fontes = []
     vistos = set()
     for i in cluster["itens"]:
@@ -589,7 +624,7 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     material_txt = _plano(material) + " " + _plano(checagem)
     empresa = decisao.get("empresa")
     graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa, agora)
-    nomes = {e["ticker"]: e["nome"] for e in load_empresas()}
+    nomes = {tk: e["pregao"] for e in _b3() for tk in e["tickers"]}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
 confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,

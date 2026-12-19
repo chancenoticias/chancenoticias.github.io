@@ -31,17 +31,9 @@ def main():
             break
         pag += 1
     print("emissores:", len(emissores))
-    out = []
-    for i, e in enumerate(emissores):
-        det = call("GetDetail", {"codeCVM": e.get("codeCVM"), "language": "pt-br"}) or {}
-        cods = sorted({c.get("code") for c in (det.get("otherCodes") or []) if c.get("code")})
-        if not cods:
-            continue
-        out.append({"codigo": e.get("issuingCompany"), "pregao": (e.get("tradingName") or "").strip(),
-                    "razao": (e.get("companyName") or "").strip(), "tickers": cods})
-        if i % 50 == 0:
-            print(i, e.get("issuingCompany"), cods)
-        time.sleep(0.2)
+    # o código de negociação é o código do emissor + classe (3 = ON, 4 = PN, 11 = unit...): a conferência usa o emissor
+    out = [{"codigo": e.get("issuingCompany"), "pregao": (e.get("tradingName") or "").strip(),
+            "razao": (e.get("companyName") or "").strip()} for e in emissores if e.get("issuingCompany")]
     if len(out) < 200:
         sys.exit(f"lista curta demais ({len(out)}); não grava")
     json.dump(sorted(out, key=lambda x: x["codigo"]), open("config/b3_empresas.json", "w"), ensure_ascii=False, indent=0)
