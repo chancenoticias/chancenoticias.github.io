@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-19",
-  "chamadas": 94,
+  "chamadas": 107,
   "com_busca": 0
  },
  "editorial": {
@@ -7863,7 +7863,22 @@
   "dc1e8b3588abedd0": "2026-12-19T15:17:35Z",
   "3d7fc5c5c4c01cf6": "2026-12-19T15:17:35Z",
   "2f0fd408457d211f": "2026-12-19T15:17:35Z",
-  "8f5ca7d8d631fe4f": "2026-12-19T15:17:36Z"
+  "8f5ca7d8d631fe4f": "2026-12-19T15:17:36Z",
+  "ae99af0a448dee65": "2026-12-19T15:35:09Z",
+  "a684b6b43f56697e": "2026-12-19T15:35:09Z",
+  "b7ff8c299c60f9f1": "2026-12-19T15:35:09Z",
+  "9fbf3682ea413812": "2026-12-19T15:35:09Z",
+  "ba7a57806ccdd012": "2026-12-19T15:35:09Z",
+  "160c62d2cd8af122": "2026-12-19T15:35:09Z",
+  "0a1f1f90beb2972e": "2026-12-19T15:35:09Z",
+  "1331a0a28ed693d2": "2026-12-19T15:35:09Z",
+  "6240964bbb92fac6": "2026-12-19T15:35:10Z",
+  "a3c43ee42a1de651": "2026-12-19T15:35:10Z",
+  "0dc0a5e6e38d37bf": "2026-12-19T15:35:10Z",
+  "03622027f3392ca2": "2026-12-19T15:35:10Z",
+  "4682b6e98c79a667": "2026-12-19T15:35:10Z",
+  "1841e82d06917db3": "2026-12-19T15:35:12Z",
+  "6874971a9131a38e": "2026-12-19T15:35:12Z"
  },
  "pool": [
   {
@@ -7915,42 +7930,6 @@
    "region": "mundo"
   },
   {
-   "id": "19062dd1dfb30779",
-   "title": "Descubra agora 3 ETFs que pagam dividendos mensais",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZSHB2Y0xtbE4zU19qVEthb3c4ckdHTGktT1l4VnphSEN3VHBDZEgxQlRFcWI1UVlMdjVoTHhLb1ZrdmJOX3hkbU1ScVhNbkFnY2RjWXhteGt6dkwxM0FmeVNkaGdEUWRs0gFuQVVfeXFMUDJ5dEZIOE1qdWRYd1RfcGhLemk0dVM2Y25ERjZIX3RsS1d5TUpHU2hxYUdUY1dmNlRWcjVjdkNoY3Zfdy1pMS16a0JLdkNoOHZ0VmxfUFZJTUFQMGdEX3Z3ZTRLTTNRb3VHN0U5QUE?oc=5",
-   "summary": "Descubra agora 3 ETFs que pagam dividendos mensais Nord Investimentos",
-   "date": "2026-12-19T10:50:50Z",
-   "publisher": "Nord Investimentos",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "18572cb425c56db2",
-   "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-   "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-   "summary": "The IRGC says tankers swapping cargo at sea will be watched &#039;with greater sensitivity and seriousness&#039;.",
-   "date": "2026-12-19T13:29:43Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fed1b009d5c87233",
-   "title": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
-   "summary": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o maior já registrado para o período e representa um crescimento de 7,88% em relação aos mesmos meses de 2025, quando os gastos somaram US$ 9,4 bilhões. Segundo a pasta, o resultado supera, com um ano de antecedência, as metas de arrecadação e de chegada de turistas internacionais estabelecidas para 2027 no Plano Nacional de Turismo. A meta de receita prevista para 2026 era de US$ 7,",
-   "date": "2026-12-19T14:55:32Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "784b217ce751444a",
    "title": "Governo francês mobiliza 70 mil policiais para proibir protestos contra aumento do custo de vida",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/19/governo-frances-mobiliza-70-mil-policiais-para-proibir-protestos-contra-aumento-do-custo-de-vida.ghtml",
@@ -7960,78 +7939,6 @@
    "feed": "g1 Mundo",
    "tier": "B",
    "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "6e05e43fb4993893",
-   "title": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
-   "summary": "O CNJ (Conselho Nacional de Justiça) regulamentou um mecanismo que permite à União, aos estados e ao Distrito Federal questionar a regularidade de precatórios e suspender temporariamente o pagamento dos créditos . Leia mais (12/19/2026 - 12h12)",
-   "date": "2026-12-19T15:12:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3639413e13d726c6",
-   "title": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-acena-para-fora-da-esquerda-com-trabuco-e-alckmin-mas-deve-ter-mais-petistas-em-novo-governo.shtml",
-   "summary": "Depois de acenar para fora da esquerda ao confirmar Luiz Carlos Trabuco como ministro da Fazenda e Geraldo Alckmin ( PSB ) como chefe da Segurança Pública, o presidente Lula ( PT ) deve aumentar o número de petistas no primeiro escalão de seu próximo mandato em relação ao início de seu atual governo, em 2023. Leia mais (12/19/2026 - 12h03)",
-   "date": "2026-12-19T15:03:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "499b27951f3853f8",
-   "title": "TRE-PR diz só ter sido notificado sobre Dallagnol após início da diplomação",
-   "link": "https://www.moneytimes.com.br/tre-pr-diz-so-ter-sido-notificado-sobre-dallagnol-apos-inicio-da-diplomacao/",
-   "summary": "O Tribunal Regional Eleitoral do Paraná explicou ao ministro do Supremo Tribunal Federal (STF) Flávio Dino o porquê diplomou o senador eleito Deltan Dallagnol (Novo) mesmo após uma decisão em contrário da Suprema Corte. Segundo o presidente do TRE-PR, o desembargador Luciano Carrasco Falavinha, a Justiça Eleitoral do Paraná só foi notificada da decisão do [&#8230;]",
-   "date": "2026-12-19T14:52:30Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ab7b6fd5712fa609",
-   "title": "Ibovespa cai 0,07%, mas está praticamente estável",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tT01tNWcwU2hzTUMzejVRbXFndmV3WFVubW43YTFnQkE2TjFReEZ0b25KTFNTVjBLaUNVVEJiZk9IX3puSDFVNzJoM3NhTFYyN29mMFhlQVA4NjBQb0hpd1JobnhKenZUM2hLOFc2THNhSDNYTzBLVnR1LXI?oc=5",
-   "summary": "Ibovespa cai 0,07%, mas está praticamente estável Webitcoin",
-   "date": "2026-12-19T11:30:38Z",
-   "publisher": "Webitcoin",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "19d5fb45d90ccc69",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-   "date": "2026-12-19T15:05:05Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2c0deb85597d7f8e",
-   "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-   "link": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-   "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first time. She is protesting against the “corporations that displace human delivery workers in order to enrich their own bottom line”. She’s not wrong. Some corporations are replacing people with technology. And, if you believe the predictions, the future looks kind of terrifying for the typical worker. Continue reading...",
-   "date": "2026-12-19T12:00:38Z",
-   "publisher": "The Guardian Business",
-   "feed": "The Guardian Business",
-   "tier": "B",
-   "lang": "en",
    "region": "mundo"
   },
   {
@@ -8045,9 +7952,21 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "ba7a57806ccdd012",
+   "title": "Justiça proíbe Trump de enviar imigrantes que aguardam deportação a Guantánamo",
+   "link": "https://www.infomoney.com.br/mundo/justica-proibe-trump-de-enviar-imigrantes-que-aguardam-deportacao-a-guantanamo/",
+   "summary": "O presidente Donald Trump anunciou, em 2025, que seu governo usaria um centro de detenção em Guantánamo para abrigar dezenas de milhares dos \"piores criminosos estrangeiros\" The post Justiça proíbe Trump de enviar imigrantes que aguardam deportação a Guantánamo appeared first on InfoMoney .",
+   "date": "2026-12-19T15:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-19T15:26:19Z",
+ "ultimo_ciclo": "2026-12-19T15:36:40Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -8968,13 +8887,29 @@
    "fontes": [
     "Estadão"
    ]
+  },
+  {
+   "em": "2026-12-19T15:36:15Z",
+   "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "g1 Economia"
+   ]
+  },
+  {
+   "em": "2026-12-19T15:36:40Z",
+   "titulo": "Lula acena para fora da esquerda com Trabuco e Alckmin, mas deve ter mais petistas em novo governo",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Poder"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 387,
+  "total": 389,
   "dia": "2026-12-19",
-  "hoje": 25
+  "hoje": 27
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -9023,5 +8958,19 @@
   "dia": "2026-12-19",
   "n": 2
  },
- "incompletos": {}
+ "incompletos": {},
+ "revisoes": [
+  {
+   "em": "2026-12-19T15:35:50Z",
+   "titulo": "CNJ regulamenta câmara para revisar precatórios e suspender pagamentos",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-19T15:36:40Z",
+   "titulo": "Lula confirma Luiz Carlos Trabuco na Fazenda e Geraldo Alckmin na Segurança",
+   "decisao": "publicar",
+   "problemas": []
+  }
+ ]
 }
