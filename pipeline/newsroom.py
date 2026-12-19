@@ -1,5 +1,7 @@
 """Triagem, checagem em até 3 níveis e redação das matérias (PT/EN)."""
 import json
+import re
+from datetime import timedelta
 
 from .search import google_news
 from .collect import load_empresas
@@ -71,7 +73,8 @@ Para CADA grupo devolva um objeto com:
   chefe de Estado de grande economia, ministro da Fazenda); false nos demais casos
 - empresa: ticker (um de {TICKERS}) se o fato central for evento corporativo relevante dessa empresa — resultado trimestral,
   fato relevante, aquisição, fusão, joint venture, venda de ativos, dividendos ou JCP extraordinários, recompra, troca de CEO/presidente,
-  grande contrato ou investimento; null para rotina (assembleia, agenda, recomendação de analista, cotação do dia) ou outras empresas
+  grande contrato ou investimento; null para rotina (assembleia, agenda, recomendação de analista, cotação do dia) ou para
+  empresa que NÃO está nessa lista (nunca use o ticker de uma concorrente ou empresa parecida)
 - sugerir_opiniao: true só se o tema for relevante, gerar debate legítimo e um comentário sóbrio do editor agregar valor
 - consulta_busca: 3 a 8 palavras-chave para buscar o MESMO fato em outros veículos, na língua da notícia
 - consulta_busca_en: a mesma consulta em inglês (ou null se o fato for só do Brasil)
@@ -149,6 +152,9 @@ Critérios:
 - "falso": há evidência clara em contrário.
 - "precisa_aprofundar": depende de documento original ou de contexto histórico que ainda não apareceu.
 - "nao_confirmado": não há base suficiente.
+- DATAS: confira a data de cada resultado de busca. Anúncio de outro ano ou de outra ocasião (ex.: proventos do ano
+  anterior, resultado de outro trimestre, decisão de outra reunião) NÃO confirma nem contradiz este fato — não é
+  divergência. No máximo vira contexto, com a data dele.
 Use só o que está acima; não presuma nada.
 
 Devolva JSON:
@@ -326,16 +332,34 @@ Devolva JSON:
   "foto_id": "id da foto ou null"}}"""
     resp, _ = ai.ask(prompt, system=SISTEMA)
     resp["formato"] = formato
+    resp["_material"] = itens  # o revisor confere o rascunho contra exatamente este material
     return resp
 
 
-def empresa_valida(t):
+def _sem_acento(x):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", (x or "").lower()) if unicodedata.category(c) != "Mn")
+
+
+def empresa_valida(t, texto_ref=None):
+    """Ticker só vale se estiver na lista E se o nome da empresa (ou o ticker) aparecer no material — evita, por
+    exemplo, marcar uma notícia da Movida com RENT3 (Localiza) só porque a Movida não está na lista."""
     t = (t or "").strip().upper()
-    return t if t in {e["ticker"] for e in load_empresas()} else None
+    emp = {e["ticker"]: e["nome"] for e in load_empresas()}
+    if t not in emp:
+        return None
+    if texto_ref is None:
+        return t
+    ref = _sem_acento(texto_ref)
+    nomes = [w for w in re.findall(r"[a-z0-9']+", _sem_acento(emp[t])) if len(w) >= 3]
+    if t.lower() in ref or t[:4].lower() in re.findall(r"[a-z0-9]+", ref) or any(re.search(rf"\b{re.escape(w)}\b", ref) for w in nomes):
+        return t
+    return None
 
 
 def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
     agora = iso(now_utc())
+    ref_emp = " ".join([i.get("title", "") for i in cluster["itens"]] + [texto.get("titulo_pt") or "", " ".join(texto.get("corpo_pt") or [])])
     fontes = []
     vistos = set()
     for i in cluster["itens"]:
@@ -382,8 +406,8 @@ def montar_artigo(cluster, decisao, checagem, texto, fontes_busca, fotos):
         "pt": {k: texto.get(k + "_pt") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda", "contexto")},
         "en": {k: texto.get(k + "_en") for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto", "anote", "entenda", "contexto")},
         "chapeu": ({"pt": f"{emp} · {texto.get('chapeu_pt') or 'Empresas'}", "en": f"{emp} · {texto.get('chapeu_en') or 'Companies'}"}
-                   if (emp := empresa_valida(decisao.get("empresa"))) else {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")}),
-        "empresa": empresa_valida(decisao.get("empresa")),
+                   if (emp := empresa_valida(decisao.get("empresa"), ref_emp)) else {"pt": texto.get("chapeu_pt"), "en": texto.get("chapeu_en")}),
+        "empresa": empresa_valida(decisao.get("empresa"), ref_emp),
         "tags": [slugify(t, 30) for t in (texto.get("tags") or [])][:6],
         "entidades": (texto.get("entidades") or [])[:10],
         "foto": foto,
@@ -435,6 +459,12 @@ Se "mudou" for false, os demais campos podem ser omitidos."""
     r, _ = ai.ask(prompt, system=SISTEMA)
     if not isinstance(r, dict) or not r.get("mudou") or not r.get("corpo_pt"):
         return False
+    # revisor também nas atualizações: a nova versão não substitui a atual se tiver erro grave
+    material = [{"materia_atual": atual}] + novos
+    dec, probs, r = revisar(ai, material, {}, r, {"empresa": art.get("empresa")})
+    log(f"  revisor (atualização): {dec}" + (f" — {' | '.join(probs)[:240]}" if probs else ""))
+    if dec == "barrar":
+        return False
     for lang in ("pt", "en"):
         for k in ("titulo", "linha_fina", "corpo", "por_que_importa", "em_aberto", "anote", "entenda", "contexto"):
             v = r.get(f"{k}_{lang}")
@@ -468,3 +498,145 @@ Devolva JSON: {{"mesmo_fato": "id da matéria ou null"}}"""
     r, _ = ai.ask(prompt, system=SISTEMA)
     mid = r.get("mesmo_fato") if isinstance(r, dict) else None
     return mid if mid in {a["id"] for a in recentes} else None
+
+
+# ---------------------------------------------------------------- revisor (antes de publicar)
+CAMPOS_TEXTO = ("titulo", "linha_fina", "corpo", "por_que_importa", "o_que_nao_se_confirmou", "sabemos", "em_aberto",
+                "anote", "entenda", "contexto")
+
+
+def _numeros(txt):
+    """Números normalizados de um texto (1.234,5 / 1,234.5 / 17,5% → '1234.5', '17.5')."""
+    out = set()
+    for m in re.findall(r"\d[\d.,]*\d|\d", txt or ""):
+        n = m
+        if re.fullmatch(r"\d{1,3}(\.\d{3})+(,\d+)?", n):
+            n = n.replace(".", "").replace(",", ".")
+        elif re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", n):
+            n = n.replace(",", "")
+        else:
+            n = n.replace(",", ".")
+        n = n.rstrip(".")
+        if "." in n:
+            n = n.rstrip("0").rstrip(".")
+        out.add(re.sub(r"^0+(?=\d)", "", n))
+    return out
+
+
+def _plano(v):
+    if isinstance(v, list):
+        return " ".join(_plano(x) for x in v)
+    if isinstance(v, dict):
+        return " ".join(_plano(x) for x in v.values())
+    return str(v or "")
+
+
+def checagens_automaticas(texto, material_txt, empresa=None):
+    """Conferências feitas por código, que não dependem da IA. Devolve (graves, alertas)."""
+    graves, alertas = [], []
+    agora = now_utc()
+    # 1. números do texto em português que não aparecem em nenhum lugar do material
+    base = _numeros(material_txt)
+    ano = agora.year
+    for campo in ("titulo_pt", "linha_fina_pt", "corpo_pt", "anote_pt", "contexto_pt", "em_aberto_pt", "o_que_nao_se_confirmou_pt"):
+        v = texto.get(campo)
+        if campo == "anote_pt" and isinstance(v, list):
+            v = [i.get("texto") for i in v if isinstance(i, dict)]
+        soltos = sorted(n for n in _numeros(_plano(v)) - base
+                        if not (n.isdigit() and (int(n) <= 31 or ano - 2 <= int(n) <= ano + 2)))
+        if soltos:
+            alertas.append(f"{campo}: números que não aparecem no material: {', '.join(soltos[:8])}")
+    # 2. datas do quadro "Para anotar": evento já passado ou ano estranho
+    for i in texto.get("anote_pt") or []:
+        q = isinstance(i, dict) and i.get("quando")
+        if not q:
+            continue
+        try:
+            from datetime import datetime
+            d = datetime.fromisoformat(str(q).replace("Z", "+00:00"))
+            if d.tzinfo is None:
+                from datetime import timezone
+                d = d.replace(tzinfo=timezone.utc)
+        except Exception:
+            alertas.append(f"anote_pt: data ilegível {q!r}")
+            continue
+        if d < agora - timedelta(hours=12):
+            graves.append(f"anote_pt: evento com data já passada ({q}) apresentado como próximo passo")
+        elif d.year > ano + 2:
+            alertas.append(f"anote_pt: data muito distante ({q})")
+    # 3. título com valor vago quando o corpo tem o número
+    tit = texto.get("titulo_pt") or ""
+    if re.search(r"\b(milh[õo]es|bilh[õo]es|trilh[õo]es)\b", tit, re.I) and not re.search(r"\d", tit):
+        alertas.append("titulo_pt: fala em 'milhões/bilhões' sem o número; se o valor está confirmado, ele deve estar no título")
+    # 4. ticker sem relação com o texto
+    if empresa and not empresa_valida(empresa, _plano([texto.get("titulo_pt"), texto.get("corpo_pt"), material_txt])):
+        alertas.append(f"empresa: ticker {empresa} não corresponde à empresa da notícia")
+    return graves, alertas
+
+
+def revisar(ai, material, checagem, texto, decisao):
+    """Revisor independente: confere o rascunho contra o material antes de publicar.
+    Devolve (decisao, problemas, texto). decisao: 'publicar', 'corrigido' ou 'barrar'."""
+    material_txt = _plano(material) + " " + _plano(checagem)
+    empresa = decisao.get("empresa")
+    graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa)
+    nomes = {e["ticker"]: e["nome"] for e in load_empresas()}
+    rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
+    prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
+confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,
+não reescreva por estilo: procure o que está errado. Leia o material e o rascunho com atenção, campo por campo.
+
+Hoje (Brasília): {_hoje_brasilia()}.
+
+ERRO GRAVE (impede publicar como está):
+- número, valor, percentual, data, horário, nome, cargo, empresa ou ticker diferente do material, ou sem base nele;
+- fato de outra data ou de outro ano tratado como se fosse deste fato (ex.: proventos do ano passado, resultado de
+  outro trimestre, decisão de outra reunião); "divergência" que na verdade compara anúncios diferentes;
+- afirmação que o material não sustenta, ou conclusão apresentada como fato;
+- contradição entre título, linha fina, corpo e quadros; título ou linha fina que o corpo não entrega;
+- texto em inglês com fato diferente do português;
+- data errada no quadro "Para anotar" (evento já passado, ano trocado, data-com/data-ex/pagamento invertidos);
+- informação essencial que está confirmada no material mas foi omitida ou ficou vaga (ex.: "aprova milhões" quando o
+  valor está no material);
+- recomendação de investimento, preço-alvo ou indicação de compra/venda (Resolução CVM 20).
+ERRO LEVE: redundância entre quadro e corpo, frase confusa, grafia, termo impreciso que não muda o fato.
+
+Empresa marcada no rascunho: {empresa or "nenhuma"}{f" ({nomes.get(empresa)})" if empresa else ""}.
+Alertas da conferência automática (confira cada um; podem ser falso alarme, como conversão de horário ou cálculo
+simples correto): {json.dumps(alertas + graves_cod, ensure_ascii=False) if (alertas or graves_cod) else "nenhum"}
+
+Material das fontes (com o que se sabe de cada uma):
+{json.dumps(material, ensure_ascii=False)}
+
+Resultado da checagem:
+{json.dumps(checagem, ensure_ascii=False)}
+
+Rascunho:
+{json.dumps(rascunho, ensure_ascii=False)}
+
+Devolva JSON:
+{{"problemas": [{{"gravidade": "grave" ou "leve", "campo": "nome do campo", "trecho": "trecho curto", "problema": "o que está errado e o que o material diz"}}],
+  "correcoes": {{"campo_pt ou campo_en": "valor corrigido COMPLETO do campo (mesmo formato do rascunho), só para os campos com erro grave que dá para corrigir com o material"}},
+  "pode_publicar_apos_correcoes": true ou false,
+  "motivo_se_nao": "se false: por que nem corrigindo dá para publicar (ex.: fato central não sustentado, datas impossíveis de confirmar)"}}
+Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "pode_publicar_apos_correcoes" true."""
+    r, _ = ai.ask(prompt, system=SISTEMA)
+    if not isinstance(r, dict):
+        return "barrar", ["revisor sem resposta válida"], texto
+    probs = [p for p in (r.get("problemas") or []) if isinstance(p, dict)]
+    graves = [p for p in probs if p.get("gravidade") == "grave"]
+    resumo = [f"[{p.get('gravidade')}] {p.get('campo')}: {p.get('problema')}" for p in probs] + [f"[grave/código] {g}" for g in graves_cod]
+    if not graves and not graves_cod:
+        return "publicar", resumo, texto
+    if not r.get("pode_publicar_apos_correcoes"):
+        return "barrar", resumo + [f"motivo: {r.get('motivo_se_nao')}"], texto
+    validos = {f"{c}_{l}" for c in CAMPOS_TEXTO for l in ("pt", "en")}
+    novo = dict(texto)
+    for k, v in (r.get("correcoes") or {}).items():
+        if k in validos and v:
+            novo[k] = v
+    # confere de novo só por código; se ainda houver erro grave detectável, não publica
+    g2, _ = checagens_automaticas(novo, material_txt, empresa)
+    if g2 or not r.get("correcoes"):
+        return "barrar", resumo + [f"após correção: {x}" for x in g2] + ([] if r.get("correcoes") else ["revisor apontou erro grave sem trazer correção"]), texto
+    return "corrigido", resumo, novo

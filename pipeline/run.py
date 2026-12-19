@@ -23,7 +23,7 @@ from . import impacto
 from . import b3
 from .fontes import base_checagem
 from .related import GENERICAS, _palavras, duplicado
-from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, triage, verificar
+from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, triage, verificar
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -300,6 +300,18 @@ def ciclo():
                     rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "assunto_trocado", "fontes": g["publishers"]})
                     log("  não publicado: texto redigido fala de outro assunto:", texto.get("titulo_pt"))
                     continue
+                # revisor: confere o rascunho contra o material antes de publicar (erros grosseiros não vão ao ar)
+                material = texto.pop("_material", None) or []
+                decisao_rev, probs, texto = revisar(ai, material, chk, texto, d)
+                revisoes = state.setdefault("revisoes", [])
+                revisoes.append({"em": iso(now_utc()), "titulo": texto.get("titulo_pt") or titulo, "decisao": decisao_rev, "problemas": probs[:12]})
+                del revisoes[:-300]
+                if decisao_rev == "barrar":
+                    rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "revisor", "fontes": g["publishers"], "problemas": probs[:6]})
+                    log("  não publicado (revisor):", " | ".join(probs)[:300])
+                    continue
+                if decisao_rev == "corrigido":
+                    log("  revisor corrigiu:", " | ".join(probs)[:300])
                 art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
                 if art["id"] in por_id:
                     continue
