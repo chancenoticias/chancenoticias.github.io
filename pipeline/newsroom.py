@@ -213,6 +213,9 @@ def aprofundar(tavily, cluster, consulta=None, forte=False):
             if r["texto"] or r["trecho"]:
                 out.append({"fonte": r["fonte"], "titulo": r["titulo"], "texto": r["texto"] or r["trecho"]})
     out = out[:6 if forte else 4]
+    # conteúdo patrocinado não é notícia: descarta (ex.: MoneyLab do InfoMoney, publieditorial)
+    pat = re.compile(r"conte[úu]do patrocinado|moneylab|publieditorial|conte[úu]do de marca|branded content|sponsored content", re.I)
+    out = [e for e in out if not pat.search((e.get("texto") or "")[:1500] + " " + (e.get("titulo") or ""))]
     log(f"  aprofundar: {len(out)} textos completos ({sum(len(e['texto']) for e in out)} caracteres)")
     return out
 
