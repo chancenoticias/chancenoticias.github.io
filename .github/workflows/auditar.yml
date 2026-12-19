@@ -1,0 +1,37 @@
+name: Auditoria das matérias publicadas
+on:
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Dia a auditar (AAAA-MM-DD); vazio = o mais recente ainda não auditado"
+        default: ""
+  schedule:
+    - cron: "40 5 * * *"   # 2h40 em Brasília, um dia por noite
+permissions:
+  contents: write
+concurrency:
+  group: chance
+  cancel-in-progress: false
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt trafilatura googlenewsdecoder
+      - run: python tools/auditar_dia.py "${{ inputs.dia }}"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+          CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID || 'f62d6ae08b3772cfbc8d5406e0469c1d' }}
+      - name: Salvar relatório
+        run: |
+          git config user.name "chance-bot"
+          git config user.email "chance-bot@users.noreply.github.com"
+          git add data/auditoria
+          git diff --cached --quiet || (git commit -m "auditoria $(date -u +%Y-%m-%d)" && git pull --rebase -X theirs && git push)

@@ -531,10 +531,11 @@ def _plano(v):
     return str(v or "")
 
 
-def checagens_automaticas(texto, material_txt, empresa=None):
-    """Conferências feitas por código, que não dependem da IA. Devolve (graves, alertas)."""
+def checagens_automaticas(texto, material_txt, empresa=None, agora=None):
+    """Conferências feitas por código, que não dependem da IA. Devolve (graves, alertas).
+    agora: momento de referência (na auditoria de matéria antiga, a data de publicação)."""
     graves, alertas = [], []
-    agora = now_utc()
+    agora = agora or now_utc()
     # 1. números do texto em português que não aparecem em nenhum lugar do material
     base = _numeros(material_txt)
     ano = agora.year
@@ -574,20 +575,20 @@ def checagens_automaticas(texto, material_txt, empresa=None):
     return graves, alertas
 
 
-def revisar(ai, material, checagem, texto, decisao):
+def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     """Revisor independente: confere o rascunho contra o material antes de publicar.
     Devolve (decisao, problemas, texto). decisao: 'publicar', 'corrigido' ou 'barrar'."""
     material_txt = _plano(material) + " " + _plano(checagem)
     empresa = decisao.get("empresa")
-    graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa)
+    graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa, agora)
     nomes = {e["ticker"]: e["nome"] for e in load_empresas()}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
 confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,
 não reescreva por estilo: procure o que está errado. Leia o material e o rascunho com atenção, campo por campo.
 
-Hoje (Brasília): {_hoje_brasilia()}.
-
+Hoje (Brasília): {_hoje_brasilia() if agora is None else (agora - timedelta(hours=3)).strftime("%d/%m/%Y %H:%M")}.
+{nota}
 ERRO GRAVE (impede publicar como está):
 - número, valor, percentual, data, horário, nome, cargo, empresa ou ticker diferente do material, ou sem base nele;
 - fato de outra data ou de outro ano tratado como se fosse deste fato (ex.: proventos do ano passado, resultado de
@@ -636,7 +637,7 @@ Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "po
         if k in validos and v:
             novo[k] = v
     # confere de novo só por código; se ainda houver erro grave detectável, não publica
-    g2, _ = checagens_automaticas(novo, material_txt, empresa)
+    g2, _ = checagens_automaticas(novo, material_txt, empresa, agora)
     if g2 or not r.get("correcoes"):
         return "barrar", resumo + [f"após correção: {x}" for x in g2] + ([] if r.get("correcoes") else ["revisor apontou erro grave sem trazer correção"]), texto
     return "corrigido", resumo, novo
