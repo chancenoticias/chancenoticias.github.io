@@ -62301,6 +62301,12 @@
     "titulo": "Tenda (TEND3), Marcopolo (POMO4), Sanepar (SAPR11) e outros destaques desta sexta-feira (18)",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSEE5WTZQOHlQVGd6bUVYeEFlQXEyMXRFdFphcUR2Ti0yMjU5TjZGaDN0bXBQS0tEdlRyMVQ0S3MtQk1mS2c5V2xUYzY1VmlTejdRQzV0d1hBSjFBbXUtekE5ZktORmV4U1EzUkpaUFJfR3dLaExTOXVEeTkxUXMxU0xxTnptQ2owemF1Y1dqTzZFOHRQamxjMkd4TG5tUDNZNU5TU0NSQ2dSc3cwdHpSa3dnVXhFQQ?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Tenda (TEND3) aprova venda de carteira de recebíveis de até R$ 350 milhões",
+    "url": "https://www.moneytimes.com.br/tenda-tend3-aprova-venda-de-carteira-de-recebiveis-de-ate-r-350-milhoes/",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -66110,6 +66116,261 @@
     "titulo": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
     "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "movida-aprova-milhoes-em-jcp-e-sinaliza--7a9583",
+  "slug": "movida-aprova-milhoes-em-jcp-e-sinaliza-aumento-de-capital-7a9583",
+  "publicado_em": "2026-12-19T12:19:26Z",
+  "atualizado_em": "2026-12-19T12:19:26Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "parcialmente_confirmado",
+  "origem_unica": false,
+  "origem": "Money Times",
+  "nivel_checagem": 2,
+  "pt": {
+   "titulo": "Movida aprova milhões em JCP e sinaliza aumento de capital",
+   "linha_fina": "Conselho de administração da locadora aprovou proventos e indicou intenção de realizar emissão privada de ações.",
+   "corpo": [
+    "A Movida aprovou a distribuição de juros sobre capital próprio (JCP) aos acionistas e sinalizou a realização de um aumento de capital privado. A decisão foi tomada pelo conselho de administração da companhia.",
+    "Segundo comunicado divulgado pela empresa, terão direito aos proventos os investidores posicionados nos papéis até o encerramento do pregão de 23 de dezembro de 2026. A partir do dia 28 do mesmo mês, os ativos passarão a ser negociados sem direito ao benefício.",
+    "O pagamento dos JCP será efetuado até 31 de dezembro de 2027, sem incidência de atualização monetária ou remuneração adicional entre a data de declaração e a efetiva distribuição. Sobre o montante bruto, haverá retenção de 17,5% de Imposto de Renda na fonte, exceto para investidores com isenção ou imunidade legal.",
+    "Paralelamente, a empresa indicou a intenção de conduzir um aumento de capital privado, cujo modelo poderá permitir que os acionistas utilizem os créditos líquidos dos JCP anunciados para a subscrição de novas ações, evitando desembolso adicional de caixa. A controladora Simpar já manifestou intenção de participar da operação."
+   ],
+   "por_que_importa": "A distribuição de proventos e a sinalização de capitalização refletem a gestão de liquidez e da estrutura financeira de empresas do setor de locação de veículos. Tais movimentações afetam diretamente a alocação de recursos pelos investidores e a composição acionária das companhias listadas na bolsa.",
+   "o_que_nao_se_confirmou": [
+    "Aprovação exata de R$ 300,15 milhões em JCP, valor que diverge de registros oficiais anteriores que apontavam R$ 255 milhões.",
+    "O valor bruto unitário de R$ 0,7076 por ação, divergindo de estimativas que indicavam R$ 0,75."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Montante total definitivo aprovado para o aumento de capital privado.",
+    "Preço de emissão e quantidade exata de novas ações a serem emitidas na capitalização.",
+    "Cronograma e regras detalhadas para a subscrição com utilização dos créditos de JCP."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-23T17:00:00-03:00",
+     "texto": "Último dia com direito aos JCP anunciados pela Movida (data-com), com encerramento do pregão."
+    },
+    {
+     "quando": "2026-12-28T10:00:00-03:00",
+     "texto": "Início da negociação das ações sem direito aos JCP (data ex)."
+    },
+    {
+     "quando": "2027-12-31T23:59:00-03:00",
+     "texto": "Prazo máximo para a realização do pagamento dos proventos aos acionistas."
+    }
+   ],
+   "entenda": [
+    "Juros sobre o Capital Próprio (JCP) são uma forma de remuneração aos acionistas semelhante aos dividendos, mas que oferecem vantagens fiscais para a empresa na apuração do imposto de renda.",
+    "Aumento de capital privado é a emissão de novas ações pela empresa para captar recursos diretamente com os acionistas existentes ou novos investidores convidados."
+   ],
+   "contexto": [
+    "A Movida integra o setor de aluguel de carros e gestão de frotas, caracterizado por alta intensidade de capital para renovação de veículos.",
+    "A operação de conversão de JCP em créditos para subscrição de ações busca preservar a posição de caixa da companhia."
+   ]
+  },
+  "en": {
+   "titulo": "Movida approves JCP payout and signals capital increase",
+   "linha_fina": "Car rental company's board approved earnings distribution and indicated plans for a private capital increase.",
+   "corpo": [
+    "Movida approved the distribution of interest on equity (JCP) to shareholders and signaled plans to carry out a private capital increase. The decision was made by the company's board of directors.",
+    "According to a statement released by the firm, shareholders with positions in the stock by the end of the trading session on December 23, 2026, will be entitled to the payout. Starting December 28, the shares will trade ex-rights.",
+    "The payment of the JCP will be made by December 31, 2027, without monetary adjustment or additional remuneration between the declaration date and effective distribution. The gross amount will be subject to a 17.5% withholding income tax, except for investors with legal tax exemption.",
+    "Simultaneously, the company indicated its intention to conduct a private capital increase, under a model that may allow shareholders to use the net JCP credits to subscribe for new shares without requiring additional cash outlays. Parent company Simpar has already stated its intention to participate."
+   ],
+   "por_que_importa": "Earnings distributions and capitalization signals reflect liquidity management and financial structure strategies within the car rental sector, directly impacting asset allocation for investors.",
+   "o_que_nao_se_confirmou": [
+    "The exact approval of R$ 300.15 million in JCP, which diverges from earlier official records indicating R$ 255 million.",
+    "The gross per-share value of R$ 0.7076, differing from estimates pointing to R$ 0.75."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Definitive total amount approved for the private capital increase.",
+    "Emission price and exact quantity of new shares to be issued during the capitalization.",
+    "Detailed schedule and rules for subscription using JCP credits."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-23T17:00:00-03:00",
+     "texto": "Last day to be entitled to Movida's announced JCP (record date), at market close."
+    },
+    {
+     "quando": "2026-12-28T10:00:00-03:00",
+     "texto": "Trading begins without entitlement to the JCP payouts (ex-date)."
+    },
+    {
+     "quando": "2027-12-31T23:59:00-03:00",
+     "texto": "Deadline for the payment of earnings to shareholders."
+    }
+   ],
+   "entenda": [
+    "Interest on Equity (JCP) is a form of shareholder remuneration similar to dividends, offering tax deductions for the distributing company.",
+    "A private capital increase involves issuing new shares to raise funds directly from existing shareholders or invited investors."
+   ],
+   "contexto": [
+    "Movida operates in the vehicle rental and fleet management sector, which requires substantial capital intensity for fleet renewal.",
+    "The mechanism allowing JCP credits to fund share subscriptions aims to preserve the company's cash position."
+   ]
+  },
+  "chapeu": {
+   "pt": "RENT3 · Fato relevante",
+   "en": "RENT3 · Corporate Action"
+  },
+  "empresa": "RENT3",
+  "tags": [
+   "movida",
+   "movi3",
+   "jcp",
+   "simpar",
+   "mercado"
+  ],
+  "entidades": [
+   "Movida",
+   "Simpar"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Movida (MOVI3) aprova R$ 300 milhões em JCP e sinaliza aumento de capital; veja quem recebe",
+    "url": "https://www.moneytimes.com.br/movida-movi3-aprova-r-300-milhoes-em-jcp-e-sinaliza-aumento-de-capital-veja-quem-recebe/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "br.advfn.com",
+    "titulo": "Movida anuncia R$ 255 milhões em JCP e planeja aumento de capital para reforçar estrutura financeira | ADVFN News",
+    "url": "https://br.advfn.com/jornal/2025/12/movida-anuncia-r-255-milhoes-em-jcp-e-planeja-aumento-de-capital-para-reforcar-estrutura-financeira",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "www.estadao.com.br",
+    "titulo": "Movida (MOVI3) paga R$ 255 milhões em JCP; veja quem recebe e o valor por ação - Estadão",
+    "url": "https://www.estadao.com.br/amp/einvestidor/cenarios-e-mercado/movida-movi3-pagamento-jcp-data-base-valor",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "agu-processa-meta-e-tiktok-por-lucros-co-37b657",
+  "slug": "agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-apostas-37b657",
+  "publicado_em": "2026-12-19T12:19:53Z",
+  "atualizado_em": "2026-12-19T12:19:53Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Gov",
+  "nivel_checagem": 2,
+  "pt": {
+   "titulo": "AGU processa Meta e TikTok por lucros com anúncios de apostas",
+   "linha_fina": "Ação civil pública cobra ao menos R$ 3,14 milhões das plataformas e exige interrupção de novas propagandas irregulares.",
+   "corpo": [
+    "A Advocacia-Geral da União ajuizou uma ação civil pública contra as empresas Meta e TikTok. O processo cobra o valor mínimo de R$ 3,14 milhões referentes aos lucros obtidos com a veiculação de anúncios de apostas online, conhecidas como bets.",
+    "Do montante cobrado, R$ 1,77 milhão refere-se à Meta, enquanto R$ 1,37 milhão diz respeito ao TikTok. Além da reparação financeira, a petição inclui pedidos de indenização por danos morais coletivos.",
+    "A iniciativa também requer uma decisão urgente da Justiça para barrar a exibição de novas propagandas irregulares de apostas nas plataformas. O pedido estabelece multa mínima diária de R$ 1 mil por cada anúncio que descumpra a eventual determinação."
+   ],
+   "por_que_importa": "A movimentação jurídica intensifica o cerco regulatório sobre a publicidade de apostas online no país, mirando na responsabilidade das grandes plataformas de tecnologia sobre o conteúdo comercializado em seus espaços.",
+   "o_que_nao_se_confirmou": [
+    "Decisão judicial liminar ou de mérito sobre o caso",
+    "Defesa detalhada ou posicionamento oficial atualizado das empresas citadas"
+   ],
+   "sabemos": [
+    "A AGU moveu ação civil pública contra Meta e TikTok.",
+    "O processo cobra o valor mínimo de R$ 3,14 milhões referente aos lucros obtidos com anúncios de bets, sendo R$ 1,77 milhão da Meta e R$ 1,37 milhão do TikTok.",
+    "A ação inclui pedidos de indenização por danos morais coletivos."
+   ],
+   "em_aberto": [
+    "Posicionamento oficial das empresas Meta e TikTok sobre a ação judicial"
+   ],
+   "anote": [],
+   "entenda": [
+    "Ação civil pública é um instrumento jurídico movido por órgãos legitimados, como o Ministério Público e a AGU, para proteger interesses coletivos e pedir reparações por danos à sociedade."
+   ],
+   "contexto": [
+    "A ação civil pública é o instrumento jurídico utilizado para reparar danos causados a interesses difusos ou coletivos, como o consumidor e a ordem econômica."
+   ]
+  },
+  "en": {
+   "titulo": "AGU sues Meta and TikTok over betting ads profits",
+   "linha_fina": null,
+   "corpo": [
+    "Brazil's Office of the Attorney General filed a public civil lawsuit against Meta and TikTok. The legal action demands a minimum of R$ 3.14 million regarding profits generated from online gambling advertisements, known as bets.",
+    "Out of the total amount demanded, R$ 1.77 million corresponds to Meta, while R$ 1.37 million involves TikTok. In addition to financial restitution, the petition includes requests for collective moral damages compensation.",
+    "The initiative also requests an urgent court decision to block the display of new irregular gambling advertisements on the platforms. The petition establishes a minimum daily fine of R$ 1,000 for each ad that violates the potential ruling."
+   ],
+   "por_que_importa": "The legal action intensifies the regulatory crackdown on online gambling advertising in the country, targeting the responsibility of major technology platforms regarding commercial content displayed on their services.",
+   "o_que_nao_se_confirmou": [
+    "Preliminary or final court decisions on the case",
+    "Detailed defense or updated official statements from the cited companies"
+   ],
+   "sabemos": [
+    "The AGU filed a public civil lawsuit against Meta and TikTok.",
+    "The lawsuit demands a minimum of R$ 3.14 million in profits from betting ads, consisting of R$ 1.77 million from Meta and R$ 1.37 million from TikTok.",
+    "The action includes requests for collective moral damages compensation."
+   ],
+   "em_aberto": [
+    "Official statements from Meta and TikTok regarding the lawsuit"
+   ],
+   "anote": [],
+   "entenda": [
+    "A public civil lawsuit is a legal instrument used by authorized bodies to protect collective or diffuse interests and seek reparations for damages to society."
+   ],
+   "contexto": [
+    "Public civil lawsuits are utilized in Brazil to address and penalize widespread damages affecting consumers and public regulations."
+   ]
+  },
+  "chapeu": {
+   "pt": "Justiça",
+   "en": "Law"
+  },
+  "empresa": null,
+  "tags": [
+   "agu",
+   "meta",
+   "tiktok",
+   "bets",
+   "justica"
+  ],
+  "entidades": [
+   "AGU",
+   "Meta",
+   "TikTok"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "AGU processa Meta e TikTok por anúncios de bets e cobra ao menos R$ 3,14 milhões",
+    "url": "https://www.infomoney.com.br/politica/agu-processa-meta-e-tiktok-por-anuncios-de-bets-e-cobra-ao-menos-r-314-milhoes/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "agenciagov.ebc.com.br",
+    "titulo": "AGU processa Meta e TikTok por lucrarem com anúncios de bets — Agência Gov",
+    "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "www.cearaenoticia.com.br",
+    "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets Ação pede restituição de R$ 3,14 milhões como indenização",
+    "url": "https://www.cearaenoticia.com.br/2026/12/agu-processa-meta-e-tiktok-por-lucros.html",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
