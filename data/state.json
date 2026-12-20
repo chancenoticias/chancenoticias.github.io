@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-20",
-  "chamadas": 231,
+  "chamadas": 252,
   "com_busca": 0
  },
  "editorial": {
@@ -63,13 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "beecc75007b8396b": "2026-12-16T22:17:36Z",
-  "6422fc32773eb69c": "2026-12-16T22:17:36Z",
-  "f0f3bb59c3be0af3": "2026-12-16T22:17:36Z",
-  "37b90443d4e2e6a3": "2026-12-16T23:17:29Z",
-  "c37cc3a523ea2eb8": "2026-12-16T23:17:29Z",
-  "8acdb8a8f08c2763": "2026-12-16T23:17:29Z",
-  "83d77639ab7da1c1": "2026-12-16T23:17:29Z",
   "b60b28843f670534": "2026-12-16T23:17:35Z",
   "2167c2a602725ebb": "2026-12-16T23:17:35Z",
   "abbc6851620198c6": "2026-12-16T23:17:35Z",
@@ -7148,33 +7141,58 @@
   "5a3d2d02b970b636": "2026-12-20T22:17:33Z",
   "f166c9ab79d3ba4e": "2026-12-20T22:17:33Z",
   "de89c6f608fb9d37": "2026-12-20T22:17:34Z",
-  "2771bb4b18519904": "2026-12-20T22:17:36Z"
+  "2771bb4b18519904": "2026-12-20T22:17:36Z",
+  "d9a17c3337958f42": "2026-12-20T23:17:26Z",
+  "d05c5765c5bb7f8a": "2026-12-20T23:17:26Z",
+  "e760c9e03a8a9674": "2026-12-20T23:17:27Z",
+  "275d21f9bcbb347c": "2026-12-20T23:17:28Z",
+  "88385b469056922c": "2026-12-20T23:17:28Z",
+  "0fee8ee109921144": "2026-12-20T23:17:28Z",
+  "e7c5a760ecf03111": "2026-12-20T23:17:29Z",
+  "6a88c9469e34444c": "2026-12-20T23:17:29Z",
+  "ca8ebe548cecb700": "2026-12-20T23:17:29Z",
+  "6214078ef54bf6ae": "2026-12-20T23:17:29Z",
+  "b0e5e00781120b59": "2026-12-20T23:17:29Z",
+  "eee04620aa851936": "2026-12-20T23:17:29Z",
+  "553b4b9d775467ba": "2026-12-20T23:17:29Z",
+  "53d11b6ef7ec0423": "2026-12-20T23:17:29Z",
+  "f0b30e5be16fe97e": "2026-12-20T23:17:29Z",
+  "7bbf05779112b666": "2026-12-20T23:17:30Z",
+  "3a1ad3ac3e88d82b": "2026-12-20T23:17:30Z",
+  "c3d726618956e0bc": "2026-12-20T23:17:30Z",
+  "3addbfeef8d66452": "2026-12-20T23:17:30Z",
+  "3def6d3dffb1be1d": "2026-12-20T23:17:30Z",
+  "a55aef04a3fec9ba": "2026-12-20T23:17:30Z",
+  "d792091dfe795b18": "2026-12-20T23:17:30Z",
+  "0ae9f6b45e28db8f": "2026-12-20T23:17:30Z",
+  "c076b8922ff520b8": "2026-12-20T23:17:30Z",
+  "59541e7664976ce0": "2026-12-20T23:17:30Z",
+  "747ed437c6f7c0ec": "2026-12-20T23:17:31Z",
+  "8f824a52ffe936fa": "2026-12-20T23:17:31Z",
+  "62e6bd19aec653c3": "2026-12-20T23:17:31Z",
+  "2bac5b9bd6d34c99": "2026-12-20T23:17:31Z",
+  "8b996b62688c86b5": "2026-12-20T23:17:31Z",
+  "51f9f791992110d6": "2026-12-20T23:17:31Z",
+  "f4477e090408f34d": "2026-12-20T23:17:31Z",
+  "99beacc7a074fc08": "2026-12-20T23:17:31Z",
+  "bb109ac2ac7fb92f": "2026-12-20T23:17:31Z",
+  "67cb3282a11f9a9a": "2026-12-20T23:17:31Z",
+  "374ff7a0e7ff3b9d": "2026-12-20T23:17:31Z",
+  "c56d9ba455e9aafc": "2026-12-20T23:17:31Z",
+  "cf119e6e1918f0e5": "2026-12-20T23:17:31Z",
+  "ad37af1ccca7e02a": "2026-12-20T23:17:31Z",
+  "3b917d1abd81f7c3": "2026-12-20T23:17:31Z",
+  "1f2b1a1e08bf761c": "2026-12-20T23:17:31Z",
+  "db4f2a898cf26ae2": "2026-12-20T23:17:31Z",
+  "e08b9a693f567687": "2026-12-20T23:17:31Z",
+  "6e45d3ec04060c2b": "2026-12-20T23:17:31Z",
+  "7ea297ebc3dba6cb": "2026-12-20T23:17:31Z",
+  "558675e2e4cb144c": "2026-12-20T23:17:31Z",
+  "91755809834a306d": "2026-12-20T23:17:31Z",
+  "05c1c49c1c9914dd": "2026-12-20T23:17:31Z",
+  "42483f8405e51ef0": "2026-12-20T23:17:33Z"
  },
  "pool": [
-  {
-   "id": "9a3dcabf29b4cc40",
-   "title": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMHo1NDkxcy1ONnZmalkxeU9sZDhLdS15Z2ZjUzdqTkVJbVVnOVI2MGRNclRNemNCenZ2cFdEQlJsRC11ZG9XQTBURnBfWGptWTVMTS1YR21uSmJ0RUR1MWs1TmZILTJmT3VrOTVSbTFMVTVwSFYyM213anJHcDRSRVlQYzZoZVhob3JXLWZndjhJSHFRZDRMZHhzcVZpaHZUZjNjTkJZVkYxYWM3WVNNcjFOODZ1cTQ0aEFwSkZ5Y2drMDZFTVo4NGFaUUZHME1Xc0hwYVhsaWI4UTZ2RjVCV21vU1M5cExGeHR2cXRLMWxTeTc4QmZERQ?oc=5",
-   "summary": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas Estadão",
-   "date": "2026-12-20T17:00:53Z",
-   "publisher": "Estadão",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4ca55feefcf2055b",
-   "title": "Entidades elogiam escolha de novo chanceler e cobram medidas de valorização dos diplomatas profissionais",
-   "link": "https://g1.globo.com/politica/politico/noticia/2026/12/20/entidades-elogiam-escolha-de-novo-chanceler-e-cobram-medidas-de-valorizacao-dos-diplomatas-profissionais.ghtml",
-   "summary": "Audo Faleiro Vinícius Toledo / FPA Entidades que representam servidores do Ministério das Relações Exteriores (MRE) elogiaram a escolha do presidente Luiz Inácio Lula da Silva de indicar o embaixador Audo Faleiro para comandar o Itamaraty, mas aproveitaram o anúncio para cobrar medidas de valorização das carreiras e recomposição do orçamento da pasta. Atualmente, Faleiro é assessor especial da Presidência da República e integra a equipe do ex-chanceler Celso Amorim. A Associação e Sindicato dos Diplomatas Brasileiros (ADB Sindical) classificou a escolha como \"acertada\" e manifestou disposição ",
-   "date": "2026-12-20T21:34:34Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "fc11ce6f687edcc0",
    "title": "SpaceX cancela lançamento da Starship após vazamento de combustível",
@@ -7186,18 +7204,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "e51c0bcd0f872590",
-   "title": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
-   "link": "https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/",
-   "summary": "Irmãos Dario e Daniela Amodei foram reconhecidos pela influência no desenvolvimento da inteligência artificial e no debate sobre a segurança da tecnologia The post Financial Times elege irmãos fundadores da Anthropic como personalidades do ano appeared first on InfoMoney .",
-   "date": "2026-12-20T22:11:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "a20684802164256c",
@@ -7234,9 +7240,57 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "0fee8ee109921144",
+   "title": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnQ4SEx6M1hkMkdFSlhqeElFNW5LYThjWDFSSmpWMjVSWHowNUVNZmhfTUZSdFNzZFB1bGxnX1lodldtV25FUlVSUjU1VDQtQ1ZXdTdHTmxQY1pFS09HSDdrQjY3TUZUcDZtb2FMcjZnbjVoZXRUdDlad1NNbEdESjVfZ3RPbWtUaTNzZmlaNzlyRmVzYXFTQTFQZnJmX1BVbEZLNHB6ZXRvYzFWZjVVMXBYYXIxR2w5Q0FlZFFSYzRHdld6YlVSQW5PSG0wckQ5aW1uMGdSTm9NTHE1MFV6amUzWTFWV3l3ajdrWNIB-wFBVV95cUxPMnFfUFEtUDRGMFBvdG1vREJEQmJuTlNWUC1iZ0xfWnZORkdnQUNPcGRNRERFX3FqS2FVSlBWb1lZUnJWZjFPOU9zRlVpcTVNTTQxUmNkaU9pRjE3S1U4YUdCQXZrV2g5V3NLYk14a2dhdnVFM0ttcXNxZmRGa1BJNWpjeDM1UXBiN2JseFZqVnR3SV8zVEU2d2swb1FMQkE4RkdNM0xPd2VMeWk5Zkw2eGx5ZGpzU1ExOVJXSzRpSmtTbGhDdXJMMUFXWVA0OTg3dzhNMHFiNEtLNVVzUW1lTU5MNEozZmMzZ2szY3NKTWVFU1VkT2E1azhucw?oc=5",
+   "summary": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno Valor Econômico",
+   "date": "2026-12-20T22:22:50Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b0e5e00781120b59",
+   "title": "Fala de Luca de Meo sobre equipe da Gucci gera atrito",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjFXcldxWmZ3Q1Z2a1B0UG1RbVZsSjVVaTBrUzZIWVFveGJ6T1VWOFdXMnBRVGlNT00wMWRJR2FtUkMxSThUNmMxZHpkTVhKNy1CLVVuVF9pamtYcTA4S2x3aERtUFVnd2x2Zlk3NUNHMFRWWDkwcW1tQXpsMGpxdlg0WFBzbVIwX0dBbGt4ajJwX2M3UEE?oc=5",
+   "summary": "Fala de Luca de Meo sobre equipe da Gucci gera atrito SpaceMoney",
+   "date": "2026-12-20T22:21:33Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "eee04620aa851936",
+   "title": "Entidades cobram verbas e revisão de carreira no Itamaraty",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWFJmVEVyd3k3ZVJBSVlLV3Y3NlNKMzVQMUJ1Um1uaFNRdGhaZjAzQkItT2x0QzRkb28yREs0cmdxMGdtcWJBRVJMNVZwRGFhMEEyVWVrSXdHRFhDRTc2TV9DMVQ3Qm9rSVkwVXRYNGFTRXptOGVoMmplaGVvZmt2MUJjenduMFJHVEZhQg?oc=5",
+   "summary": "Entidades cobram verbas e revisão de carreira no Itamaraty SpaceMoney",
+   "date": "2026-12-20T22:25:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f0b30e5be16fe97e",
+   "title": "TSE abre ação contra Flávio Bolsonaro e Bruno Reis",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzU2WXR1SEdTbHdwbmdxcW5KN00tV01YVmp3RjNhcktRUnJRNUpNSkd5dVRpR0p4Q3ZxUG5yNks3T29nWFF5SkhmTmVUdVF3aGw1bmNLNWxVTU5pT2tzNTZ6aklwYWFjR19iRG1ZNHIxd1U0RXV5TXZkWTA2VEJlRGVCNlhQZEZId0RsbXRnX3FDcDMwSk5BZ3N6OThWamo0?oc=5",
+   "summary": "TSE abre ação contra Flávio Bolsonaro e Bruno Reis SpaceMoney",
+   "date": "2026-12-20T22:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-20T22:18:14Z",
+ "ultimo_ciclo": "2026-12-20T23:19:42Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -8559,6 +8613,30 @@
   {
    "em": "2026-12-20T21:10:14Z",
    "titulo": "Gestoras globais direcionam foco para juros do Brasil e dívida em dólar",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T23:18:41Z",
+   "titulo": "Arábia Saudita: Coalizão relata ataque Houthi em píer industrial de Jazan",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T23:18:59Z",
+   "titulo": "Índia: Número de mortos em explosão de mina sobe para 50",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T23:19:17Z",
+   "titulo": "Varejo e serviços avaliam reflexos econômicos de discussões sobre o fim da escala 6x1",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T23:19:42Z",
+   "titulo": "Indulto de Natal: Governo deve manter restrições a Bolsonaro e condenados pelo 8 de Janeiro",
    "decisao": "publicar",
    "problemas": []
   }
