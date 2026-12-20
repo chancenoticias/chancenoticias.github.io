@@ -68668,7 +68668,7 @@
   "id": "ministerio-da-fazenda-pede-ao-stf-adiame-c04f3b",
   "slug": "ministerio-da-fazenda-pede-ao-stf-adiamento-da-reforma-tributaria-para-c04f3b",
   "publicado_em": "2026-12-20T12:12:17Z",
-  "atualizado_em": "2026-12-20T12:12:17Z",
+  "atualizado_em": "2026-12-20T20:18:27Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -68682,13 +68682,14 @@
   "nivel_checagem": 1,
   "pt": {
    "titulo": "Ministério da Fazenda pede ao STF adiamento da reforma tributária para março de 2027",
-   "linha_fina": "Pasta aceitou proposta de acordo feita por entidades empresariais, após corte manter calendário original.",
+   "linha_fina": "Pasta aceita estender testes até 1º de março, mantendo PIS, Cofins e IPI nos primeiros meses, com impacto estimado em até R$ 10 bilhões para a União.",
    "corpo": [
-    "O Ministério da Fazenda informou que aceita a proposta de acordo apresentada por entidades empresariais para adiar por dois meses o início da reforma tributária no país. Com a decisão, a pasta protocolou um pedido junto ao Supremo Tribunal Federal para que o cronograma de transição das novas regras seja prorrogado para março de 2027.",
-    "A movimentação ocorre após a corte votar pela manutenção do calendário original, que previa a alteração normativa na virada do ano. A decisão final sobre o atendimento ou não do pedido de adiamento caberá agora ao Supremo Tribunal Federal.",
+    "O Ministério da Fazenda informou que aceita a proposta apresentada por entidades empresariais para adiar o início da reforma tributária no país. Com a decisão, a pasta protocolou um pedido junto ao Supremo Tribunal Federal para que o cronograma de transição das novas regras seja prorrogado.",
+    "A proposta encaminhada ao STF prevê a extensão dos testes até 1º de março e a manutenção de PIS, Cofins e IPI nos meses de janeiro e fevereiro. Até que a Corte delibere sobre o pedido, permanece válido o calendário original que previa alterações na virada do ano.",
+    "Estimativas indicam que a prorrogação do cronograma tributário poderá gerar um impacto de até R$ 10 bilhões para a União.",
     "Especialistas jurídicos apontam que, embora o pleito seja visto como necessário para garantir um período adequado de adaptação e preparação pelas empresas, o eventual adiamento ainda estará sujeito a contestações no âmbito legal."
    ],
-   "por_que_importa": "O adiamento do cronograma tributário afeta o planejamento fiscal e operacional das empresas, permitindo maior tempo de adaptação às novas exigências legais sem alterar as diretrizes de arrecadação de longo prazo.",
+   "por_que_importa": "O adiamento do cronograma tributário afeta o planejamento fiscal e operacional das empresas, além de impactar as projeções de arrecadação da União.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -68703,25 +68704,26 @@
    ]
   },
   "en": {
-   "titulo": "Ministry of Finance asks Supreme Court to postpone tax reform start to March 2027",
-   "linha_fina": "Government accepted an agreement proposal from business entities after the court maintained the original schedule.",
+   "titulo": "Ministry of Finance asks STF to postpone tax reform to March 2027",
+   "linha_fina": "Portfolio accepts extending tests until March 1st, keeping PIS, Cofins, and IPI in the early months, with an estimated impact of up to BRL 10 billion for the Union.",
    "corpo": [
-    "The Ministry of Finance reported that it accepts an agreement proposal presented by business entities to postpone the start of the country's tax reform by two months. Following the decision, the agency filed a request with the Supreme Federal Court to extend the transition schedule for the new rules to March 2027.",
-    "The move comes after the court voted to maintain the original calendar, which scheduled the regulatory change for the turn of the year. The final decision on whether to grant the postponement request now rests with the Supreme Court.",
-    "Legal experts point out that while the request is seen as necessary to ensure adequate preparation and adaptation time for companies, any postponement will still be subject to legal challenges."
+    "The Ministry of Finance reported that it accepts the proposal presented by business entities to postpone the start of the tax reform in the country. With the decision, the portfolio filed a request with the Federal Supreme Court to extend the transition schedule for the new rules.",
+    "The proposal sent to the STF provides for the extension of tests until March 1st and the maintenance of PIS, Cofins, and IPI in January and February. Until the Court deliberates on the request, the original calendar remains valid, which provided for changes at the turn of the year.",
+    "Estimates indicate that the extension of the tax schedule could generate an impact of up to BRL 10 billion for the Union.",
+    "Legal experts point out that, although the request is seen as necessary to guarantee an adequate period of adaptation and preparation by companies, the eventual postponement will still be subject to legal challenges."
    ],
-   "por_que_importa": "Postponing the tax timeline affects corporate fiscal and operational planning, allowing more time for companies to adapt to new legal requirements without altering long-term tax collection guidelines.",
+   "por_que_importa": "The postponement of the tax schedule affects the fiscal and operational planning of companies, in addition to impacting the Union's revenue projections.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The official ruling by the Supreme Federal Court on the government's extension request."
+    "The official deliberation of the Federal Supreme Court regarding the government's extension request."
    ],
    "anote": [],
    "entenda": [
-    "The tax reform alters consumption tax collection in Brazil, unifying levies and requiring adjustments to corporate accounting and operational systems."
+    "The tax reform alters the collection of consumption taxes in Brazil, unifying taxes and requiring adjustments in companies' accounting and operational systems."
    ],
    "contexto": [
-    "The Supreme Federal Court had previously decided to maintain the initial tax reform schedule for the turn of the year, a ruling that prompted business entities to lobby the government."
+    "The Federal Supreme Court had previously decided to maintain the initial calendar of the tax reform for the turn of the year, a decision that motivated the articulation of business entities with the government."
    ]
   },
   "chapeu": {
@@ -68800,6 +68802,18 @@
     "nome": "Valor Econômico",
     "titulo": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWpVeWM5UVlmR2M4cVV0QmJ3aWRNR3JOcmtxcWo5QUJEcWd4VDVQM1VYSS1qSURMNGV0MzQ0ZDAybGlETTlFWmc0cTBZUWJfWFRwMTMycG1VZHV0YlRrUXU1eU4zWVM1d2hXVFhIbGJrVm9kNjBYYXpTQlhHUXEtUmhPaHg0UmZ0cHZxaUt6aTRuaF9tc0hHOEt0Rkw3RTY2NTVWOHM1VHFNX2dfZ0poWk1JaFczbmlERFlWWnJGYWxsdUlWYTdzN01iUdIB2gFBVV95cUxNXzdIWDlQTzdkV05KWGJ0TlpsZ1B1SGx4OXN1RUpvMy14MlRXYmRQa0szckJfdGd5LVhjTTc1WGZxbF93YjM5Y3VxYm1SXzNXMlEwNmFyRnE4UWNjU2FEeFdTLS1DRkRBUndHdXdibUZCYmFCM0tobW5jSjI5Z3lsZlNPTmFNcDlfMDdPY1dHcHE1ZDhiaHZkanhWd3l0MkVaWHVnc1ZGUTJKRGRQSE4yZ0gzT29YNDVsMWJsM3k0WkZ0NGFqS3R1MVRsbHh2Uko5U2VITFJPaDRQQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
+    "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Empresários apoiam adiamento de tributos; aval é do STF",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOC1PZHJtV19POC1keHdHZnBiRUVzeHcyREF1U0JwZG10NkYwT2Y0Q1lDUTJjTlBWRFdGMGVWRU5fZWRvM1JpUllwMVBvRTNMYzZpYThHTGRiV1JQc2ZTLUdhdERMVWE1TUFpX2ZaRVBRQm9FX2h0UGxIY0Z4cV9NTVVJMEV3cVE?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -68936,6 +68950,12 @@
     "nome": "Al Jazeera",
     "titulo": "Cuba ‘ready for dialogue’, ambassador to UN says",
     "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.shtml",
     "tipo": "noticia"
    }
   ],
@@ -69723,6 +69743,12 @@
     "titulo": "Senate sinks $1.15 trillion defense bill",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVnFQd2ZBbEtaTlFjbmpyLXhGS0lHMV83Z0FIVTVaQ3JQS2VzakpRd3pSQnF6c1otNVRqUXVFWGJVcWMtOXhPM1dBVm1nRXRObmplckVWcE5nLVVnMld1cFlCZ2pJTVU2M256bW5PRlhpMjJVRTBNVjVQbGJTcmVfVEFnOHRUczTSAYwBQVVfeXFMTWFZcElmeDBmdW1fWHpFaFRuVmRvcVBNaXdsUUw5S016ZWtwZ2lSZDY3U1NwN1dlY19WMWRWYVJybzVZNFd4a3BwN1dMUldPUG9yd0JzcFRidmhvR0RidUdFTzBaZHZ4dE9GUkxKakU3ZDJLUUpac3o2MFNxVDVhXzhyZ3l6WUhLb3Z4d24?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -71017,7 +71043,7 @@
   "id": "senado-dos-eua-aprova-controle-de-chips--5810e3",
   "slug": "senado-dos-eua-aprova-controle-de-chips-apos-escandalo-de-contrabando-5810e3",
   "publicado_em": "2026-12-20T18:19:40Z",
-  "atualizado_em": "2026-12-20T18:19:40Z",
+  "atualizado_em": "2026-12-20T20:18:50Z",
   "tema": "economia",
   "regiao": "mundo",
   "relevancia": 8,
@@ -71030,64 +71056,61 @@
   "origem": "Bloomberg",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Senado dos EUA aprova controle de chips após escândalo de contrabando",
-   "linha_fina": "Pacote com três medidas de restrição à exportação de semicondutores segue para análise na Câmara dos Representantes.",
+   "titulo": "Senado dos EUA aprova controle de chips após votação unânime",
+   "linha_fina": "Pacote com restrições à exportação de semicondutores avançou no Senado e segue para análise na Câmara dos Representantes.",
    "corpo": [
-    "O Senado dos Estados Unidos aprovou um pacote com três medidas de controle de exportação de chips, buscando fechar lacunas nas restrições comerciais após um escândalo envolvendo o contrabando de semicondutores avançados de inteligência artificial para a China.",
-    "A votação ocorre em meio a pressões crescentes sobre o Departamento de Comércio. Na véspera, o secretário de Comércio, Howard Lutnick, foi questionado por parlamentares de ambos os partidos em comissão no Senado sobre falhas na fiscalização e a demora em incluir empresas suspeitas em listas de restrição.",
+    "O Senado dos Estados Unidos aprovou por unanimidade um pacote com três medidas de controle de exportação de chips, buscando fechar lacunas nas restrições comerciais após um escândalo envolvendo o contrabando de semicondutores avançados de inteligência artificial para a China.",
+    "A votação ocorreu de forma acelerada após o travamento de um projeto anual de defesa e antecede o recesso de fim de ano. Parlamentares debatem o tema em meio a pressões sobre o Departamento de Comércio e questionamentos sobre falhas na fiscalização.",
     "O pacote inclui a Lei MATCH, que restringe a venda de ferramentas avançadas de fabricação de chips; a Lei AI OVERWATCH, para ampliar a supervisão congressista sobre decisões de exportação; e a Lei de Segurança de Chips, que exige mecanismos de segurança para evitar desvios ilegais.",
-    "Paralelamente, o Departamento de Comércio adicionou 47 novas entidades estrangeiras à sua lista de restrições comerciais, incluindo uma unidade da Megaspeed na Indonésia, a empresa japonesa Ubitus e a singapuriana Novagate Cloud, por riscos de desvio de tecnologia para fins sensíveis."
+    "Caso o texto não seja votado rapidamente pela Câmara dos Representantes, a tramitação poderá ser retomada em janeiro com uma nova composição legislativa."
    ],
    "por_que_importa": "O endurecimento das regras de exportação de semicondutores busca impedir que a tecnologia de inteligência artificial americana seja direcionada ao setor militar de potências rivais, afetando a cadeia global de suprimentos de tecnologia.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Aprovação final do pacote de restrições na Câmara dos Representantes dos EUA.",
-    "Efetivação de possíveis acusações criminais contra figuras centrais investigadas no escândalo de contrabando."
+    "Aprovação do pacote de restrições na Câmara dos Representantes dos EUA.",
+    "Sanção presidencial caso o texto seja aprovado pelo Legislativo."
    ],
    "anote": [
     {
      "quando": "2026-12-21T00:00:00-02:00",
-     "texto": "21/12 (Segunda-feira): Retorno dos legisladores da Câmara dos Representantes para novas votações e análise do pacote de chips."
+     "texto": "21/12 (Segunda-feira): Previsão de análise do pacote de restrições a chips na Câmara dos Representantes."
     }
    ],
    "entenda": [
-    "Lista de entidades (Entity List): registro do governo dos EUA que restringe o comércio de itens sensíveis com empresas estrangeiras consideradas de risco para a segurança nacional.",
-    "Chips de inteligência artificial: semicondutores de alto desempenho essenciais para o desenvolvimento de modelos computacionais avançados e supercomputadores."
+    "Aprovação por unanimidade: procedimento em que uma medida é aprovada sem votação nominal formal, por falta de oposição dos legisladores presentes."
    ],
    "contexto": [
-    "O avanço das restrições ocorre após revelações de que empresas intermediárias teriam facilitado o envio de servidores com chips de ponta da Nvidia para o mercado chinês em escala industrial.",
-    "Se as medidas forem aprovadas também na Câmara dos Representantes, o cerco regulatório sobre a cadeia de semicondutores tende a se intensificar, com potenciais impactos operacionais para companhias globais de tecnologia."
+    "O avanço das restrições ocorre após revelações de que empresas intermediárias teriam facilitado o envio de servidores com chips de ponta para o mercado chinês em escala industrial."
    ]
   },
   "en": {
-   "titulo": "US Senate passes chip export controls following smuggling probe",
-   "linha_fina": "A package of three semiconductor export restriction measures moves to the House of Representatives for consideration.",
+   "titulo": "US Senate passes chip export control bills amid Nvidia scandal",
+   "linha_fina": "Package with semiconductor export restrictions heads to the House of Representatives for review.",
    "corpo": [
-    "The U.S. Senate approved a package of three chip export control measures, aiming to close loopholes in trade restrictions following a scandal involving the smuggling of advanced artificial intelligence semiconductors to China.",
-    "The vote comes amid mounting pressure on the Commerce Department. A day earlier, Commerce Secretary Howard Lutnick faced questioning by lawmakers from both parties in a Senate committee regarding enforcement failures and delays in blacklisting suspect firms.",
-    "The legislative package includes the MATCH Act, restricting sales of advanced chipmaking tools; the AI OVERWATCH Act, expanding congressional oversight on export decisions; and the Chip Security Act, requiring security mechanisms to prevent illegal diversions.",
-    "Concurrently, the Commerce Department added 47 new foreign entities to its trade blacklist, including an Indonesian unit of Megaspeed, Japan-based Ubitus, and Singapore's Novagate Cloud, citing risks of diverting sensitive technology to unauthorized end users."
+    "The United States Senate unanimously passed a package of three chip export control measures, aiming to close commercial loopholes following a scandal involving the smuggling of advanced artificial intelligence semiconductors to China.",
+    "The vote occurred in an expedited bipartisan push after a must-pass annual defense bill stalled, ahead of the legislative holiday recess.",
+    "The package includes the MATCH Act, restricting the sale of advanced chip manufacturing tools; the AI Overwatch Act, expanding congressional oversight on export decisions; and the Chip Security Act, requiring safeguards to prevent illegal diversions.",
+    "If the package is not cleared by the House of Representatives, the legislative process may need to restart in January with a newly composed Congress."
    ],
-   "por_que_importa": "Stricter semiconductor export rules aim to prevent American AI technology from reaching rival military sectors, reshaping global tech supply chains.",
+   "por_que_importa": "The tightening of semiconductor export rules aims to prevent American artificial intelligence technology from being directed toward rival military sectors, impacting the global tech supply chain.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
     "Final approval of the restriction package in the U.S. House of Representatives.",
-    "Filing of potential criminal indictments against key figures investigated in the smuggling scandal."
+    "Presidential signature if the legislation clears Congress."
    ],
    "anote": [
     {
      "quando": "2026-12-21T00:00:00-02:00",
-     "texto": "December 21: House of Representatives lawmakers return for further votes and review of the chip package."
+     "texto": "December 21 (Monday): Expected review of the chip export control package in the House of Representatives."
     }
    ],
    "entenda": [
-    "Entity List: A U.S. government roster restricting sensitive trade with foreign companies deemed a risk to national security.",
-    "AI chips: High-performance semiconductors essential for developing advanced computing models and supercomputers."
+    "Unanimous consent: a procedural mechanism allowing legislation to pass without a formal roll-call vote when no objections are raised."
    ],
    "contexto": [
-    "The tightening of restrictions follows revelations that intermediary firms allegedly facilitated the shipment of high-end Nvidia servers to the Chinese market on an industrial scale."
+    "The advancement of export restrictions follows disclosures regarding intermediaries allegedly facilitating the shipment of advanced servers to the Chinese market."
    ]
   },
   "chapeu": {
@@ -71468,6 +71491,133 @@
     "nome": "EUalive",
     "titulo": "NYT: U.S. intelligence blames Russian spies for deadly blasts at Serbian explosives plant",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcnRablNsWGwtb19yamYyRllmWC03eTRHTUpxVFZSUmZpYXBRMUZCTTJmcEFGd1ZSdHVpZlBKSEdsclZDb01NYmhKRHZlTlNKZ0Y5SUktVVNfOUcwdjZyNEoxQ3dNdVp2WTRZd1Q3bThJcENkb2hsNnpXTHdBeHJXcmNzWS1oZEl4VWhLZGZPSlA3dXRjLTJaa1FnQnlDdEQ3a19mbUF2VQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "dois-petroleiros-sao-atingidos-por-drone-3893f1",
+  "slug": "dois-petroleiros-sao-atingidos-por-drones-em-portos-no-iraque-3893f1",
+  "publicado_em": "2026-12-20T20:19:17Z",
+  "atualizado_em": "2026-12-20T20:19:17Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Autoridades locais e agências internacionais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
+   "linha_fina": "Embarcações sofreram impactos na área de transferência de cargas de Basra, sem registro de vítimas.",
+   "corpo": [
+    "Dois petroleiros foram atingidos por um drone neste domingo na área de transferência de cargas entre navios nos portos de Basra, no Iraque, conforme autoridades de segurança e portuárias locais. Um drone não identificado atingiu a chaminé do petroleiro SHT2, que navega sob bandeira das Ilhas Marshall em águas territoriais iraquianas, fazendo com que a estrutura caísse no mar.",
+    "Detritos do equipamento também atingiram o petroleiro OPHELIA1, com bandeira do Panamá, que estava ancorado nas proximidades. A assessoria de imprensa do comandante-chefe das Forças Armadas do Iraque informou que não houve registro de vítimas no incidente.",
+    "Em paralelo, a agência Operações de Comércio Marítimo do Reino Unido (UKMTO) relatou que um projétil desconhecido atingiu um petroleiro a cerca de 22,5 milhas náuticas ao sul de Al Faw, também no Iraque, causando danos. A entidade declarou que um terceiro navio informou ter recebido um pedido de socorro da embarcação, acrescentando que não houve feridos e que as autoridades investigam se o caso tem relação com o ataque ao SHT2."
+   ],
+   "por_que_importa": "Ocorrências em rotas de escoamento e portos do Oriente Médio elevam a cautela no transporte marítimo de energia, podendo influenciar prêmios de risco geopolítico para o petróleo.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes sobre a extensão dos danos estruturais exatos nas embarcações e eventuais vazamentos de óleo de grande escala.",
+    "Autoria específica do ataque por drones no local."
+   ],
+   "sabemos": [
+    "Dois petroleiros sofreram impactos de drones em portos no Iraque, conforme autoridades e fontes locais.",
+    "O incidente ocorreu nos portos de Basra."
+   ],
+   "em_aberto": [
+    "Identificação da origem e dos responsáveis pelo lançamento dos drones.",
+    "Conclusão das investigações conduzidas pelas autoridades portuárias e de segurança sobre os projéteis."
+   ],
+   "anote": [],
+   "entenda": [
+    "A transferência de carga entre navios em alto-mar ou portos consiste na movimentação de petróleo diretamente de uma embarcação para outra, prática utilizada para otimizar rotas ou realizar operações logísticas intermediárias."
+   ],
+   "contexto": [
+    "A região de Basra e o Golfo Pérsico concentram fluxos logísticos cruciais para a exportação global de petróleo, tornando portos e rotas marítimas locais pontos de atenção frequente para a segurança de embarcações."
+   ]
+  },
+  "en": {
+   "titulo": "Two oil tankers struck by drone at ports in Iraq",
+   "linha_fina": "Vessels sustained impacts in the Basra ship-to-ship transfer area, with no casualties reported.",
+   "corpo": [
+    "Two oil tankers were struck by a drone on Sunday in the ship-to-ship transfer area at Iraq's Basra ports, according to security and port sources. An unidentified drone hit the funnel of the Marshall Islands-flagged tanker SHT2 in Iraqi territorial waters, causing it to fall into the sea.",
+    "Debris from the drone also fell on the Panama-flagged tanker OPHELIA1, which was anchored nearby. The press office of the Iraqi Armed Forces' commander-in-chief reported that no casualties were registered.",
+    "Separately, the United Kingdom Maritime Trade Operations (UKMTO) stated that an unknown projectile struck a tanker about 22.5 nautical miles south of Al Faw, Iraq, causing damage. The agency noted it received a distress call from the vessel, adding that no injuries were reported and authorities were investigating whether the incident is linked to the SHT2 strike."
+   ],
+   "por_que_importa": "Incidents in Middle Eastern shipping lanes and ports raise caution in global energy maritime transport, potentially influencing geopolitical risk premiums for crude oil.",
+   "o_que_nao_se_confirmou": [
+    "Specific details on exact structural damage to the vessels and potential large-scale oil spills.",
+    "Specific authorship of the drone attack."
+   ],
+   "sabemos": [
+    "Two oil tankers sustained drone impacts at ports in Iraq, according to local authorities and sources.",
+    "The incident took place at the ports of Basra."
+   ],
+   "em_aberto": [
+    "Identification of the origin and responsible parties for the drone launches.",
+    "Conclusion of investigations conducted by port and security authorities regarding the projectiles."
+   ],
+   "anote": [],
+   "entenda": [
+    "Ship-to-ship cargo transfer involves moving crude oil directly from one vessel to another at sea or in port areas, a practice used to optimize logistics and transport routes."
+   ],
+   "contexto": [
+    "The Basra region and the Persian Gulf concentrate critical logistical flows for global petroleum exports, making local ports and shipping routes frequent focal points for vessel security."
+   ]
+  },
+  "chapeu": {
+   "pt": "Petróleo",
+   "en": "Oil"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "iraque",
+   "oriente-medio",
+   "transporte",
+   "geopolitica"
+  ],
+  "entidades": [
+   "Iraque",
+   "Forças Armadas do Iraque",
+   "UKMTO",
+   "SHT2",
+   "OPHELIA1"
+  ],
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Dois petroleiros são atingidos por drone em portos no Iraque",
+    "url": "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Terra",
+    "titulo": "Dois petroleiros são atingidos por drone nos portos de Basra, no Iraque, segundo fontes",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVFJ4cHZDTlBOcFVuWnhBblpOb2ZiWkFLQjZUOExSSnZzUFJVRzFheWRDLWlEb203OFhaTVlxa0VmWnp6bVdQc3psZUptYXlwWnhWRWRaREsxc3ZOOTFqTDd1aXFnS1oyZjh4SjF6TkhWeFNNcTBza282eDJWU0h4VlFPUmI5WEdkdWxpMjkwR21xMG10WGZUV2UydTh2Wm5xR1JQSEV3SjZpeDRzTWZpclJVYl9IVmdHdmFaOEstZzBiUE51c2RjYXJLV3NldFEyWElqWDE1TVduLVFVR2FuMDFGdHRHbFpVeU5WMldEZXhvUVFtNzh3V2o3UXJycHp2?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "gCaptain",
+    "titulo": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaTFZEQ3BmclJKanRGdE5idkZIZUdqOExRcmVMNjhFcGVlNHN3VHBHbGJjZTcxTWF0ek5lVjVZalEzOWR5ellabkhmaFZqaWd2cHZCSWVxSmhPdVlFaUVHOGtmU25uV0pCMTR5RW9jQ1pRNGFIakdZNWVLNzBVb0E?oc=5",
     "tipo": "checagem"
    }
   ],
