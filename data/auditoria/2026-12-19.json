@@ -1,0 +1,217 @@
+{
+ "dia": "2026-12-19",
+ "total": 26,
+ "contagem": {
+  "publicar": 15,
+  "corrigido": 5,
+  "barrar": 6,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "congresso-dos-eua-aprova-lei-que-proibe-importacao-de-carros-chineses-7063b8",
+   "titulo": "Congresso dos EUA aprova lei que proíbe importação de carros chineses por 15 anos",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material diz apenas que a medida foi aprovada pelo Senado, sem mencionar \"aval unânime\".",
+    "[grave] corpo_en: O material diz apenas que a medida foi aprovada pelo Senado, sem mencionar aprovação unânime."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Câmara dos Representantes dos Estados Unidos aprovou na quinta-feira (17) a legislação que proíbe a importação, a fabricação e a venda de veículos chineses no país por um período de ao menos 15 anos. O texto já havia recebido o aval do Senado americano e foi encaminhado para a sanção do presidente Donald Trump.",
+     "A nova legislação, intitulada Lei de Segurança de Veículos Conectados de 2026, restringe automóveis, softwares e hardwares automotivos vinculados à China, Rússia, Irã ou Coreia do Norte. O foco principal da medida é a indústria automotiva chinesa, cujos veículos elétricos vêm ganhando espaço global devido a preços competitivos.",
+     "Parlamentares e defensores da proposta argumentam que os automóveis modernos coletam grandes volumes de dados de localização e informações pessoais, representando riscos à segurança nacional e à infraestrutura crítica caso sejam controlados por governos estrangeiros. A restrição formaliza e amplia restrições anteriores adotadas em 2025 e soma-se a tarifas já existentes.",
+     "O texto aprovado estabelece exceções reguladas. Segundo o senador Bernie Moreno, o projeto foi modificado para permitir que entidades chinesas mantenham até 20% de participação em ativos nos EUA até 1º de janeiro de 2030, o que protege empresas como a Mercedes-Benz.",
+     "O Ministério do Exterior da China criticou a medida, classificando-a como politização de questões comerciais e prometendo salvaguardar os interesses de suas empresas. Em contrapartida, sindicatos e montadoras americanas celebraram a aprovação como uma vitória para a competitividade da indústria nacional."
+    ],
+    "corpo_en": [
+     "The United States House of Representatives gave final approval on Thursday (17) to legislation banning the import, manufacturing, and sale of Chinese vehicles in the country for at least 15 years. The text had previously passed in the U.S. Senate and was forwarded for the signature of President Donald Trump.",
+     "Entitled the Connected Vehicle Security Act of 2026, the new legislation restricts automobiles, software, and automotive hardware linked to China, Russia, Iran, or North Korea. The primary focus of the measure is China's automotive industry, whose electric vehicles have gained global market share due to competitive pricing.",
+     "Lawmakers and supporters of the bill argue that modern automobiles collect vast amounts of location data and personal information, posing risks to national security and critical infrastructure if controlled by foreign governments. The restriction formalizes and expands previous curbs adopted in 2025 and adds to existing heavy tariffs.",
+     "The approved text establishes regulated exceptions. According to Senator Bernie Moreno, the project was modified to allow Chinese entities to hold up to a 20% stake in U.S. assets until January 1, 2030, which protects automakers such as Mercedes-Benz.",
+     "China's Foreign Ministry criticized the measure, labeling it as the politicization of commercial issues and pledging to safeguard the interests of its companies. Meanwhile, U.S. labor unions and domestic automakers celebrated the approval as a victory for national industrial competitiveness."
+    ]
+   }
+  },
+  {
+   "slug": "eua-marco-rubio-abre-caminho-para-deportar-refugiados-somalis-68bc46",
+   "titulo": "EUA: Marco Rubio abre caminho para deportar refugiados somalis",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho diz que o Departamento de Estado definiu que esses indivíduos representam ameaça, mas o material diz que Rubio determinou que eles 'present serious adverse foreign policy consequences' e menciona 'persistent terrorist threat emanates from Somalia’s territory'. O texto suaviza ou imprecisa a justificativa oficial dada no material.",
+    "motivo: O rascunho omitiu o número específico mencionado pela Casa Branca (mais de 4.400 somalis) e apresentou imprecisão na justificativa exata da política externa ('foreign policy consequences' e ameaça terrorista da Somália) conforme detalhado no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "anthropic-amplia-salvaguardas-e-restricoes-de-pesquisas-em-inteligenci-4cf71a",
+   "titulo": "Anthropic amplia salvaguardas e restrições de pesquisas em inteligência artificial",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes traz apenas títulos curtos ('Anthropic expands safeguards on AI research' e 'Expanding our safeguards on AI research'). A menção específica ao modelo 'Claude Opus' e detalhes sobre pré-treinamento e barreiras adicionais não constam no material fornecido, configurando extrapolação ou inclusão de fatos não confirmados pelas fontes listadas.",
+    "[grave] corpo_en: Detalhes específicos como 'Claude Opus' não encontram sustentação no material fornecido pelas fontes.",
+    "motivo: O rascunho detalha especificações técnicas e nomes de modelos (como a linha Opus) que não estão presentes no material fornecido pelas fontes, violando a regra de nunca inventar fatos ou adicionar informações sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "movida-aprova-milhoes-em-jcp-e-sinaliza-aumento-de-capital-7a9583",
+   "titulo": "Movida aprova R$ 300 milhões em JCP e sinaliza novo aumento de capital",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho inventou ou utilizou dados de outra operação histórica (provavelmente confundindo notícias de anos anteriores ou inventando fatos) que não constam no material fornecido sobre este fato atual. Os números 106, 152.5, 179.4, 6.65 e 75.6 não aparecem em nenhuma das fontes do material.",
+    "[grave] corpo_en: Versão em inglês reproduz o mesmo trecho com fatos e números sem base no material fornecido."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Movida (MOVI3) aprovou a distribuição de cerca de R$ 300 milhões em juros sobre capital próprio (JCP) aos acionistas, segundo o Money Times, e sinalizou a realização de um novo aumento de capital privado. A decisão foi tomada pelo conselho de administração da companhia.",
+     "Segundo comunicado divulgado pela empresa, terão direito aos proventos os investidores posicionados nos papéis até o encerramento do pregão de 23 de dezembro de 2026. A partir do dia 28 do mesmo mês, os ativos passarão a ser negociados sem direito ao benefício.",
+     "O pagamento dos JCP será efetuado até 31 de dezembro de 2027, sem incidência de atualização monetária ou remuneração adicional entre a data de declaração e a efetiva distribuição. Sobre o montante bruto, haverá retenção de 17,5% de Imposto de Renda na fonte, exceto para investidores com isenção ou imunidade legal.",
+     "Paralelamente, a empresa indicou a intenção de conduzir um aumento de capital privado, cujo modelo poderá permitir que os acionistas utilizem os créditos líquidos dos JCP anunciados para a subscrição de novas ações, evitando desembolso adicional de caixa. A controladora Simpar já manifestou intenção de participar da operação."
+    ],
+    "corpo_en": [
+     "Movida (MOVI3) approved the distribution of about R$ 300 million in interest on equity (JCP) to shareholders, according to Money Times, and signaled a new private capital increase. The decision was made by the company's board of directors.",
+     "According to a statement released by the firm, shareholders with positions in the stock by the end of the trading session on December 23, 2026, will be entitled to the payout. Starting December 28, the shares will trade ex-rights.",
+     "The payment of the JCP will be made by December 31, 2027, without monetary adjustment or additional remuneration between the declaration date and effective distribution. The gross amount will be subject to a 17.5% withholding income tax, except for investors with legal tax exemption.",
+     "Simultaneously, the company indicated its intention to conduct a private capital increase, under a model that may allow shareholders to use the net JCP credits to subscribe for new shares without requiring additional cash outlays. Parent company Simpar has already stated its intention to participate."
+    ]
+   }
+  },
+  {
+   "slug": "romenia-presidente-atribui-a-russia-ataques-com-drones-contra-navios-n-034e4b",
+   "titulo": "Romênia: Presidente atribui à Rússia ataques com drones contra navios no Mar Negro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material não menciona convocação oficial de reunião de segurança.",
+    "[grave] corpo_pt: O material não traz informação sobre convocação de reunião de cúpula.",
+    "[grave] linha_fina_en: O material não menciona reunião oficial de segurança.",
+    "[grave] corpo_en: O material não traz informação sobre convocação de reunião de cúpula."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Três embarcações comerciais foram atingidas na costa romena, em meio ao aumento de incidentes e tensões no Mar Negro.",
+    "corpo_pt": [
+     "O presidente da Romênia atribuiu diretamente à Rússia os ataques com drones que atingiram três embarcações comerciais na costa do país, no Mar Negro. A ocorrência mobilizou as autoridades locais e gerou forte repercussão diplomática na Europa.",
+     "A autoria dos disparos contra os navios foi apontada pelo governo romeno com base nos desdobramentos recentes do monitoramento marítimo na área. As embarcações afetadas navegavam próximas ao litoral da Romênia quando foram alcançadas pelos projéteis não tripulados, acendendo o alerta para a navegação comercial no Mar Negro."
+    ],
+    "linha_fina_en": "Three commercial vessels were hit off the Romanian coast amid rising incidents and tensions in the Black Sea.",
+    "corpo_en": [
+     "The Romanian president directly blamed Russia for drone strikes that hit three commercial vessels off the country's coast in the Black Sea. The incident mobilized local authorities and sparked strong diplomatic reactions across Europe.",
+     "The responsibility for the attacks on the ships was pointed out by the Romanian government based on recent developments in maritime monitoring in the area. The affected vessels were sailing near the Romanian coast when they were struck by the unmanned projectiles, raising concerns for commercial navigation in the Black Sea."
+    ]
+   }
+  },
+  {
+   "slug": "governo-trump-contorna-congresso-para-avancar-venda-de-armas-a-israel-d748d3",
+   "titulo": "Governo Trump se prepara para enviar quase US$ 7 bi em armas a Israel, afirma autoridade",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título e o corpo acrescentam que a informação foi dita por uma 'autoridade' e que o governo 'se prepara para enviar', enquanto os títulos das fontes informam apenas que o governo 'contorna o Congresso para vender' os armamentos.",
+    "[grave] corpo_pt: O rascunho atribui a declaração a uma 'autoridade' não presente nos títulos das fontes, que apenas indicam a ação do governo de contornar o Congresso para a venda.",
+    "[grave] titulo_en: A versão em inglês também inclui menção a declaração de autoridade ('official says') que não consta nas fontes fornecidas.",
+    "[grave] corpo_en: Atribuição a uma autoridade sem base nos títulos das fontes informadas.",
+    "motivo: O rascunho introduz elementos não presentes nas fontes (declarações de autoridade e alteração do escopo de venda para envio/preparação), exigindo reescrita completa baseada estritamente nos títulos fornecidos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "taiwan-refuta-afirmacao-de-trump-de-que-chips-avancados-sao-fabricados-c2e502",
+   "titulo": "Taiwan refuta afirmação de Trump de que chips avançados são fabricados na China",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material de fonte não menciona horário específico (12h00) para a declaração de Trump.",
+    "[grave] corpo_en: O material de fonte não menciona horário específico (12h00) para a declaração de Trump."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "No sábado, 19 de dezembro de 2026, o presidente dos Estados Unidos, Donald Trump, afirmou que os chips avançados eram \"fabricados na China\".",
+     "O governo de Taiwan respondeu no mesmo dia, rejeitando a alegação e afirmando que os componentes são produzidos na ilha. Em comunicado oficial, autoridades taiwanesas ressaltaram que a indústria local de semicondutores continua responsável pela fabricação dos dispositivos citados.",
+     "Taiwan mantém posição de destaque no mercado global de semicondutores, sendo reconhecida como um dos principais fornecedores de chips avançados utilizados em inteligência artificial, servidores e dispositivos móveis. A afirmação de Trump, portanto, contraria a realidade reconhecida pelos próprios produtores taiwaneses.",
+     "Embora a troca de declarações não tenha gerado movimentos imediatos nos mercados financeiros, o episódio pode influenciar a percepção internacional sobre a cadeia de suprimentos de tecnologia. Analistas apontam que declarações equivocadas podem gerar dúvidas sobre a origem dos componentes críticos, afetando decisões de investimento e políticas comerciais."
+    ],
+    "corpo_en": [
+     "On Saturday, December 19, 2026, U.S. President Donald Trump stated that advanced chips were \"manufactured in China.\"",
+     "Taiwan’s government responded the same day, rejecting the claim and asserting that the components are produced on the island. In an official statement, Taiwanese authorities emphasized that the local semiconductor industry is responsible for the cited devices.",
+     "Taiwan remains a leading global supplier of advanced semiconductors, providing chips used in artificial intelligence, servers and mobile devices. Trump’s assertion therefore contradicts the reality acknowledged by Taiwanese manufacturers.",
+     "While the exchange of statements did not trigger immediate movements in financial markets, the episode may affect international perception of the technology supply chain. Analysts note that inaccurate statements can create doubts about the origin of critical components, influencing investment decisions and trade policies."
+    ]
+   }
+  },
+  {
+   "slug": "eua-propoem-regra-para-desativar-chips-de-ia-que-cheguem-a-china-ea03c6",
+   "titulo": "EUA propõem regra para desativar chips de IA que cheguem à China",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Howard Lutnick é o secretário de Comércio dos Estados Unidos e foi quem anunciou/propôs a regra, e não alguém de fora que a 'trouxe ao órgão'.",
+    "[grave] corpo_pt: O próprio Lutnick disse explicitamente no material: 'coloquem em seu software, tipo, o equivalente a um GPS, que diz que, quando ele vai para a China, trava e desliga'. Afirmar que a analogia 'extrapola o que foi oficialmente anunciado' contradiz a própria declaração oficial do secretário.",
+    "[grave] o_que_nao_se_confirmou_pt: A analogia foi dita diretamente por Howard Lutnick, secretário de Comércio (fonte oficial).",
+    "[grave] corpo_en: Lutnick é o secretário do próprio Departamento de Comércio.",
+    "[grave] corpo_en: Contradição com a fala literal de Lutnick sobre o equivalente a um GPS no software.",
+    "[grave] o_que_nao_se_confirmou_en: A analogia foi dita pelo próprio secretário de Comércio.",
+    "motivo: O rascunho apresenta contradições internas graves ao afirmar que a analogia ao GPS não foi confirmada por fontes oficiais, sendo que o próprio secretário de Comércio (Howard Lutnick) utilizou exatamente essa expressão em declaração oficial reportada no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-autoriza-delator-do-caso-master-a-reorganizar-fundos-com-meta-de-d-a727e1",
+   "titulo": "STF autoriza delator do caso Master a reorganizar fundos com meta de devolução entre R$15 e R$18 bilhões",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto diz que não foram divulgados detalhes sobre entidades responsáveis, mas o material afirma claramente que o trabalho foi determinado para ser monitorado pelo BC e pela CVM.",
+    "[grave] contexto_pt: O material menciona operações em 2025 e 2026, mas não sustenta que o caso Master é investigado desde 2022 (alerta da conferência automática sobre o ano 2022 sem base no texto).",
+    "[grave] corpo_pt: Atribui efeito fiscal direto nas contas do governo federal (consolidação fiscal/déficit) sem que o material sustente isso; trata-se de devolução de reparação de danos no âmbito de fundos privados e investigação de crimes/fraudes.",
+    "motivo: O rascunho apresenta erros graves de contradição com o material original (omite que o BC e a CVM monitoram o trabalho, apesar de o texto original trazer isso explicitamente) e insere especulações macroeconômicas não suportadas pelas fontes (impacto na consolidação fiscal do governo federal)."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "inadimplencia-de-empresas-atinge-9-5-milhoes-de-cnpjs-em-outubro-21185c",
+   "titulo": "Inadimplência de empresas atinge 9,5 milhões de CNPJs em outubro",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto omitiu informações essenciais e confirmadas no material, como o volume total das dívidas (R$ 254,2 bilhões), a quantidade de contas em atraso (70,2 milhões) e a divisão por porte (micro/pequenas, médias e grandes) ou setores.",
+    "motivo: O rascunho omitiu dados financeiros essenciais presentes na fonte (como o valor total das dívidas de R$ 254,2 bilhões e o número de contas em atraso), exigindo reescrita ampla que ultrapassa a simples correção pontual."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "chile-regulador-ambiental-suspende-mina-los-bronces-por-10-dias-apos-v-e38d62",
+   "titulo": "Chile: Regulador ambiental suspende mina Los Bronces por 10 dias após vazamento",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material da BBC afirma que o watchdog ambiental acusou a filial de possíveis violações que podem resultar em multa de até US$ 13,8 milhões e que promotores abriram uma investigação criminal. Dizer que não foram divulgados desdobramentos jurídicos contradiz o texto.",
+    "[grave] o_que_nao_se_confirmou_pt: A investigação criminal e a menção a multas de até US$ 13,8 milhões já foram divulgadas pelas autoridades, portanto não se enquadram como não confirmadas da mesma forma que o rascunho apresenta.",
+    "[grave] corpo_en: Mesmo problema da versão em português: o material aponta investigação criminal e multa potencial de até US$ 13,8 milhões.",
+    "[grave] o_que_nao_se_confirmou_en: Contradiz a menção a investigação criminal e multas potenciais trazidas no material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O regulador ambiental do Chile determinou a interrupção das atividades na mina de cobre Los Bronces, operada pela Anglo American, por um período de 10 dias.",
+     "A medida foi adotada pelas autoridades chilenas na sequência de um vazamento atribuído à unidade mineradora, localizada a leste da capital do país.",
+     "A Superintendência do Meio Ambiente (SMA) apontou possíveis violações e promotores abriram uma investigação criminal, enquanto a mineradora pode enfrentar sanções e multas de até US$ 13,8 milhões."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "O valor exato da multa definitiva a ser aplicada pelo regulador ambiental."
+    ],
+    "corpo_en": [
+     "Chile's environmental watchdog has ordered a 10-day suspension of operations at the Los Bronces copper mine, operated by Anglo American.",
+     "The enforcement action was taken by authorities following a spill reported at the mining unit, located east of the country's capital.",
+     "The Environmental Superintendency (SMA) previously pointed to potential violations and prosecutors opened a criminal investigation, with the company facing potential fines of up to $13.8 million."
+    ],
+    "o_que_nao_se_confirmou_en": [
+     "The final amount of the fine to be formally issued by the environmental watchdog."
+    ]
+   }
+  }
+ ]
+}
