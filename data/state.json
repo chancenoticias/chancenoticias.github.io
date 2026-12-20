@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-20",
-  "chamadas": 204,
+  "chamadas": 222,
   "com_busca": 0
  },
  "editorial": {
@@ -63,48 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "4540ea9ae222716d": "2026-12-16T20:47:21Z",
-  "11fb9b023744af18": "2026-12-16T20:47:22Z",
-  "7b255ac30806d336": "2026-12-16T20:47:26Z",
-  "9f521a43b038cadb": "2026-12-16T20:47:27Z",
-  "22375bb83bb1707f": "2026-12-16T20:47:27Z",
-  "c3631042419ef0c1": "2026-12-16T20:47:28Z",
-  "3790b67d6d9bd00d": "2026-12-16T20:47:29Z",
-  "7c51439cee533535": "2026-12-16T20:47:29Z",
-  "887fa247e64abfad": "2026-12-16T20:47:29Z",
-  "2363cf402ad69923": "2026-12-16T20:47:29Z",
-  "06a8d0cacbab53b5": "2026-12-16T20:47:29Z",
-  "c561ad4bd6471e68": "2026-12-16T20:47:29Z",
-  "a81722ba572b810f": "2026-12-16T20:47:29Z",
-  "9ac848d37718bb34": "2026-12-16T20:47:30Z",
-  "c5b1640b35757d19": "2026-12-16T20:47:30Z",
-  "22072784ec43cc49": "2026-12-16T20:47:30Z",
-  "1cc1e6b5856f24e7": "2026-12-16T20:47:30Z",
-  "548609856052c5ee": "2026-12-16T20:47:30Z",
-  "f37df170147f1e74": "2026-12-16T20:47:30Z",
-  "c92681e74982e691": "2026-12-16T20:47:30Z",
-  "0eacb3466eb80547": "2026-12-16T20:47:30Z",
-  "a4e951076cd4b511": "2026-12-16T20:47:30Z",
-  "67c55b786334504b": "2026-12-16T20:47:30Z",
-  "5805549b8cb4e279": "2026-12-16T20:47:30Z",
-  "67fc432db5a99ed8": "2026-12-16T20:47:30Z",
-  "58722b378057338a": "2026-12-16T20:47:30Z",
-  "67354c88681a2ff5": "2026-12-16T20:47:30Z",
-  "5220c12ee6bb6c67": "2026-12-16T20:47:30Z",
-  "6d40f9f8f5c9234c": "2026-12-16T20:47:30Z",
-  "0739fc641e6ea2c2": "2026-12-16T20:47:30Z",
-  "ff57c1ee1dd380ac": "2026-12-16T20:47:30Z",
-  "d1174c2c91e0380a": "2026-12-16T20:47:30Z",
-  "24d8717e6985243e": "2026-12-16T20:47:30Z",
-  "d7c0bd1d10f6f77a": "2026-12-16T20:47:30Z",
-  "4bba97e7a5585cd2": "2026-12-16T20:47:30Z",
-  "5deb2be61ba10070": "2026-12-16T20:47:30Z",
-  "ed6ae4f9abff62e6": "2026-12-16T20:47:30Z",
-  "e091886884d28ceb": "2026-12-16T20:47:30Z",
-  "7921406f14da8d20": "2026-12-16T20:47:30Z",
-  "7073558b3323d1ae": "2026-12-16T20:47:32Z",
-  "75a52138830eb45b": "2026-12-16T20:47:32Z",
-  "645bc4b778b42926": "2026-12-16T20:47:32Z",
   "7d2cd1943d7907f4": "2026-12-16T21:22:43Z",
   "a4847377663f174f": "2026-12-16T21:22:46Z",
   "521acc3189b495f3": "2026-12-16T21:22:48Z",
@@ -7282,21 +7240,40 @@
   "231408f13d508e11": "2026-12-20T20:17:35Z",
   "2b6f94d278f272f8": "2026-12-20T20:17:35Z",
   "3262a91c4288c34a": "2026-12-20T20:17:36Z",
-  "4f50e7b151bda8f1": "2026-12-20T20:17:36Z"
+  "4f50e7b151bda8f1": "2026-12-20T20:17:36Z",
+  "b851e244e3ac6a89": "2026-12-20T21:08:26Z",
+  "fc27bdc107f6eafe": "2026-12-20T21:08:33Z",
+  "42f9755e8cb42d4e": "2026-12-20T21:08:33Z",
+  "9b4e7df7d8019041": "2026-12-20T21:08:34Z",
+  "1d72093f8f15ac23": "2026-12-20T21:08:35Z",
+  "8d5fcbc0f5aa6d26": "2026-12-20T21:08:36Z",
+  "fb5d004d6208750a": "2026-12-20T21:08:36Z",
+  "517753158b9dc7a4": "2026-12-20T21:08:36Z",
+  "e475456ef8d5ae3f": "2026-12-20T21:08:36Z",
+  "df40c40946845cf2": "2026-12-20T21:08:36Z",
+  "a945b413d407d2f8": "2026-12-20T21:08:36Z",
+  "fa3d3de37f4f25b7": "2026-12-20T21:08:36Z",
+  "2f04067a881fc259": "2026-12-20T21:08:36Z",
+  "47d7deeb0074f7fc": "2026-12-20T21:08:36Z",
+  "00faae16b793df72": "2026-12-20T21:08:36Z",
+  "c719a0240207d318": "2026-12-20T21:08:36Z",
+  "936df83043215731": "2026-12-20T21:08:36Z",
+  "efd608322ee79a04": "2026-12-20T21:08:36Z",
+  "24b8411fa40c5a7a": "2026-12-20T21:08:36Z",
+  "b2e27b1f5d2f843b": "2026-12-20T21:08:36Z",
+  "a8d369087375aba2": "2026-12-20T21:08:36Z",
+  "ca423f3b9db8d2af": "2026-12-20T21:08:36Z",
+  "535443cfabb81867": "2026-12-20T21:08:36Z",
+  "58238b3f02d96487": "2026-12-20T21:08:36Z",
+  "d41a322f3418c2a6": "2026-12-20T21:08:36Z",
+  "29db757b6ad04e16": "2026-12-20T21:08:36Z",
+  "3b5712d880cc85b1": "2026-12-20T21:08:36Z",
+  "9b66c5a75b90e8a5": "2026-12-20T21:08:36Z",
+  "22af0c0c1f22edd6": "2026-12-20T21:08:36Z",
+  "cd2e3d6ff8dba315": "2026-12-20T21:08:39Z",
+  "ece37fa2bf523aed": "2026-12-20T21:08:39Z"
  },
  "pool": [
-  {
-   "id": "fc185133a6ce96b9",
-   "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
-   "link": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
-   "summary": "Carmaker says some I-Pace models now require software update cutting maximum capacity to 90% due to ‘thermal overload’ risk Thousands of Jaguar owners are being stopped from fully charging their electric cars because of fears that the battery could catch fire. Owners of some types of Jaguar Land Rover’s top-selling I-Pace have been told they need a software update that will reduce the maximum charge of the battery to 90% of its capacity. Continue reading...",
-   "date": "2026-12-20T15:33:54Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "dc943bb425ef3246",
    "title": "Explosion near Tehran kills two in suspected assassination",
@@ -7322,54 +7299,6 @@
    "region": "brasil"
   },
   {
-   "id": "f70a5e8fbc09fed3",
-   "title": "Gestoras miram juros do Brasil e dívida em dólar em 2027",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd0xWLXRGOGhyT0RUMENfSy1sSUFob3BDdmtxRHlzRkprN2hxVmpOODhnX3QxcDFKcFBpNGlsRHJVa1FRTUhRdDdjWVlwUWtrakgzYXEwNWpMbkdKSmZtMlhOWGRfRDVPWm9oeUpuMjRWMVYwY29FajRndUZDOEhtQzc5QkxGNWlZMUh1N21XNHcxa3A4NXZHa3F2YmRublpqQUQtR1NsMA?oc=5",
-   "summary": "Gestoras miram juros do Brasil e dívida em dólar em 2027 SpaceMoney",
-   "date": "2026-12-20T18:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ea77af3eb84ed7dc",
-   "title": "Mauro Vieira publica nota com tom de despedida das Relações Exteriores e deseja sucesso ao sucessor",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPckkwTGpnYkJncXUtaUFyV19rTmNWYk93SUt6WEltVElHTVhNS3B0R2FDNmx0ZHZrYzhFNEtQZFFmLVpiS00yMmhFZHhrM081RENoblN6dEtlV1JoQzFhSE41UzBVWHRRSmlBdW9XZHZCS3FfTFJSVmtwY2Q1MDFyaXUtbzRBWE1hX1d6NGF2VXpUaHhIVmVmT214Uk5RdEMzOUJpNGxpeGxuZnFEVGhwdkQyMlFLM3diRUIyUDFTX2k0aDd6ZWdGNTBPc0xIYTd1OUQ5RExuelRRU1V0Mlc3QXV3VUpXZXpz0gH3AUFVX3lxTE85UEpiTGJRVFFabHVHd1JiMVRkQTBFTy1qNVNQUVU3N0dtUmxuU0FyX0ZOU2h6Mnl4OFNERG1RZFprY3lsdXpCY0pOQ0VielFmdXhwR0R0eFNXaXduUWNkbE1Bc1RCZDZldldVa1lWV0JYXzYtLUVBQnViaHZxWXZhclBwekN0WHAyTDhpczNfdnZJMGE3Sm9aS0JCbkY4X1lqUGN4d0JFMDdubnNfa2E3elBtNThPc1FJdUNydmZBT2gzLWdoQmg4S2xyV0NVQTNpc0RJR2VhVWxSZTNaSlJiMnJyRzhSSjMtMUwyLWNGLU5XcUJoVDQ?oc=5",
-   "summary": "Mauro Vieira publica nota com tom de despedida das Relações Exteriores e deseja sucesso ao sucessor Valor Econômico",
-   "date": "2026-12-20T19:55:36Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5e9c295f72f92f55",
-   "title": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFdBeWN2UW5zcWVCeDROMHFWUzR6bzhDUTN1ZGpZWjNuWF9hYlpQZkhzZzdKb1J2NGlTd1l2MzZnVTdYVUREejJKOE0xOUZ5ZFByMWhzWDVLcjdMNGNYMmJPbk5DSl9sVXF0SjNGSTVOUXA1Tng3WUpNT2dIYkxidmhFYUJLQ0l2RHYySmkzR1hqY2hVWmVXdUw0Z1FwY3RnX3VvVFNOYnBiU1Ryb3pTXzRLbGVpN3N3SXBWSGNGUER4RmtuUUduX3J4VFBRM3VHb1pCcFdxS2NhaTdpLVJBZzVFdkozTlFLWFAzbVBB0gH8AUFVX3lxTFBXaGIxMXUyUExJRGZkN1F5WEpkRVNLY3NtTF9pMkI3SU14SFVYNHRTTWRYY21VanJ4aUJ2T0xNems5YmhVVDRqRzUxWGJUbU8wMUFpU0ZyZkRMVTBLR19vZGJmSG96RThXRzJmMTN4SWNtbEt2SXVfSzdLb0Eyc19DYm1fS05weDQxajNCMU5uVGFoRFFhVVBkZ3JrLWNFSnp3NmhpbVdBUGJicm0zMzk4MG1VTVowXzQwd3dLVk94Vm4yTzJWMDIwVTJHN0VpZW9zR0VoUXNpT25qOHVVU1B4Sm1SaC1qSmNlY0RWSzJjcm9MMDhGdHdWdGZkdw?oc=5",
-   "summary": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras Valor Econômico",
-   "date": "2026-12-20T19:39:51Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fb3da1181fc3afb1",
-   "title": "Natal na B3: 15 empresas distribuem dividendos e/ou JCP nesta semana",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdUQ2YVB4U21kN3BPUmdHSHBrQnhKanh6TFBLUk5FZ0otYzMwN09qSmNQZmRmblNJY3lZY0hNX3ZYVUZNd284cFdIWGJJN2ptQ3hUbEdKa19IT0RTUnUzUm14Sm9GYVBZa1NXZFBWZkl6VjgwelFpelBZa0I4NzdyNFRuMjdndWRmUG1SUElqd3lhSXdLaUhrZG1oYk1Pd3FDLVZkbWZ6X3NPS3Y2UGl2b29n0gG3AUFVX3lxTE0tM1JVS3lJM1JBTUZJLXhmQ25CTmdoNGdJcF9jdXppRmNndllITUpmeF9rTlJRRkV5ZXF2SmpYakhpY1puLW5WV1FQWFBfak5saWZid3ZNWTRnQ2pNM3Y4YnlieFh1SDNpUUtZTnFmdW5xU0ljcnkyS3ZkZ1JJZU1Qem5vdm85ajM5MEdHOFlsTmo4YXg0UEhlazVqM09oRzhFcnl4STNsWG5kWWNFWlladTBoNGtXZw?oc=5",
-   "summary": "Natal na B3: 15 empresas distribuem dividendos e/ou JCP nesta semana Investidor10",
-   "date": "2026-12-20T17:32:27Z",
-   "publisher": "Investidor10",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "9a3dcabf29b4cc40",
    "title": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMHo1NDkxcy1ONnZmalkxeU9sZDhLdS15Z2ZjUzdqTkVJbVVnOVI2MGRNclRNemNCenZ2cFdEQlJsRC11ZG9XQTBURnBfWGptWTVMTS1YR21uSmJ0RUR1MWs1TmZILTJmT3VrOTVSbTFMVTVwSFYyM213anJHcDRSRVlQYzZoZVhob3JXLWZndjhJSHFRZDRMZHhzcVZpaHZUZjNjTkJZVkYxYWM3WVNNcjFOODZ1cTQ0aEFwSkZ5Y2drMDZFTVo4NGFaUUZHME1Xc0hwYVhsaWI4UTZ2RjVCV21vU1M5cExGeHR2cXRLMWxTeTc4QmZERQ?oc=5",
@@ -7380,105 +7309,9 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "8459d21f7106c738",
-   "title": "Coinbase custodia Bitcoin da BlackRock e lança tokens",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaG9xbElZNERGeFVoV0kxNjFGejRxenluWHZrWXNLT3lQOTJBall3Z2Z1bDR4RzVsZTFBbmI4VTRqTkJaZkdEM3F3UVhKbVAtSDRYVVpwZkNpMm9uazFvY2o3c0pOWEdhaUE3RExMTVptU1luWk5TVmZSeVBhMFRyOWR0dXNoVW80V0pxcDRrSzZKcFJJNHBITA?oc=5",
-   "summary": "Coinbase custodia Bitcoin da BlackRock e lança tokens SpaceMoney",
-   "date": "2026-12-20T19:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e559b4e18265b2c1",
-   "title": "Relatório aponta stablecoins como motor cripto regional",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSTJ3aUNTSy1venVUWmhaQjFFU08xb0JyU2xhdWlXbm8waWRmN3VsWUlMejd1TGZJUGNmVHRNbFFCZVR5X3FodmtZRGdvaHc4TkRqWVJBTFM2MFg2WERHbUl0MUJrblRpOUVzY1dPdHZLSm0xdHR0bWNJWDFwN3M5SVU3MlhGUi1xSFFkRw?oc=5",
-   "summary": "Relatório aponta stablecoins como motor cripto regional SpaceMoney",
-   "date": "2026-12-20T20:14:53Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "8d31215741db7e36",
-   "title": "QI Tech coordena série de R$ 180 mi do Multiplike Plus",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbzdWbEt5RzhvcE1pSzNNVUpydi12bzJEWXQ5RVhkdTZqUF95TGhtYmNpODdoclQ1dUpISGQxV3Znak5EZFBiVEdjZ0U3SmhBV3JidlBOSXFJQTNrOVVKVmxtUW5GUUNEblpzbjJROTl2aHlUcTBLUXkyb1ItRGI0YlFmOVUtMS1PQVV6TW02MGVqTFpVRHhNZi1PRl9FZTdDNFRPeA?oc=5",
-   "summary": "QI Tech coordena série de R$ 180 mi do Multiplike Plus SpaceMoney",
-   "date": "2026-12-20T19:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "83016b0ae3b6774b",
-   "title": "Vieira deixa Itamaraty e saúda Audo Faleiro como sucessor",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOG12Tm9jZzE2SXNteGdFQUJWVkpzWGIwNHowenN1S1dsMWRVdXhzUENzLWVtbXZVSmFpaXBfUUtnVjdmOUh2a0lCWjQzMVZ0WUhEVDAwRXV5Q0VEZlEyYmxvRTFQTjZJWmJJRjF4dFhzRC1JSjNjcUtqamthbmFsSnpHdWlWUQ?oc=5",
-   "summary": "Vieira deixa Itamaraty e saúda Audo Faleiro como sucessor SpaceMoney",
-   "date": "2026-12-20T19:25:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "8845675e5bc64590",
-   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
-   "summary": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says Reuters",
-   "date": "2026-12-20T19:55:10Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "08eec2af02bfada1",
-   "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
-   "summary": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations AP News",
-   "date": "2026-12-20T19:46:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2196ada781470711",
-   "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-   "link": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-   "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It has been 18 months since ministers promised to compel supermarkets and high street outlets such as Greggs and Starbucks to meet Whitehall-set targets to increase their sales of more nutritious products and reveal how much of what they sell is unhealthy. Continue reading...",
-   "date": "2026-12-20T19:24:32Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2b6f94d278f272f8",
-   "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
-   "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to override the president’s veto of the latest Epstein Files Transparency Act. “On balance, I thought the equities of the House needed to be respected,” Johnson said on Sunday on CNN’s State of the Union in explaining why he voted in favor of the override. Continue reading...",
-   "date": "2026-12-20T19:52:11Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-20T20:19:29Z",
+ "ultimo_ciclo": "2026-12-20T21:10:26Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -8491,9 +8324,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 445,
+  "total": 446,
   "dia": "2026-12-20",
-  "hoje": 45
+  "hoje": 46
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8783,6 +8616,24 @@
   {
    "em": "2026-12-20T20:19:17Z",
    "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T21:09:26Z",
+   "titulo": "Canadá aprova suporte de US$ 3,15 bi para orçamento ucraniano em 2027",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T21:09:50Z",
+   "titulo": "Congresso dos EUA articula endurecimento em controles de exportação de chips",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-20T21:10:14Z",
+   "titulo": "Gestoras globais direcionam foco para juros do Brasil e dívida em dólar",
    "decisao": "publicar",
    "problemas": []
   }
