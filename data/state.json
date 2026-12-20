@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-20",
-  "chamadas": 222,
+  "chamadas": 226,
   "com_busca": 0
  },
  "editorial": {
@@ -7271,33 +7271,35 @@
   "9b66c5a75b90e8a5": "2026-12-20T21:08:36Z",
   "22af0c0c1f22edd6": "2026-12-20T21:08:36Z",
   "cd2e3d6ff8dba315": "2026-12-20T21:08:39Z",
-  "ece37fa2bf523aed": "2026-12-20T21:08:39Z"
+  "ece37fa2bf523aed": "2026-12-20T21:08:39Z",
+  "af9ad7e4ba20b130": "2026-12-20T21:17:23Z",
+  "bcfb453bceaccabc": "2026-12-20T21:17:32Z",
+  "e8a2146dae54c407": "2026-12-20T21:17:34Z",
+  "2172e77861da3d7e": "2026-12-20T21:17:34Z",
+  "30955576c19ea054": "2026-12-20T21:17:34Z",
+  "31f4dcef793b3603": "2026-12-20T21:17:34Z",
+  "0b00d3fa54dfdfe5": "2026-12-20T21:17:34Z",
+  "cf662adcbaa65372": "2026-12-20T21:17:34Z",
+  "edabc1698337c225": "2026-12-20T21:17:34Z",
+  "9891d3f4e1092af6": "2026-12-20T21:17:34Z",
+  "908d75ee1e92d707": "2026-12-20T21:17:34Z",
+  "4e0efa91cc00fd26": "2026-12-20T21:17:34Z",
+  "c520a21c85cb9cbc": "2026-12-20T21:17:34Z",
+  "04c553cd984e7e2c": "2026-12-20T21:17:34Z",
+  "fc647dd3221f57a1": "2026-12-20T21:17:34Z",
+  "03a1e9c13b724510": "2026-12-20T21:17:34Z",
+  "c0b6ea03f4baceea": "2026-12-20T21:17:34Z",
+  "c3a9a2a53048e18c": "2026-12-20T21:17:34Z",
+  "a95ff0b5ae84374d": "2026-12-20T21:17:34Z",
+  "53481c861774549f": "2026-12-20T21:17:34Z",
+  "5404baf270aee126": "2026-12-20T21:17:34Z",
+  "696519d59f9f4354": "2026-12-20T21:17:34Z",
+  "aa0be7229b534b08": "2026-12-20T21:17:34Z",
+  "c51c7659aaadee9c": "2026-12-20T21:17:35Z",
+  "757914606effb522": "2026-12-20T21:17:36Z",
+  "e0ed8673d540430d": "2026-12-20T21:17:36Z"
  },
  "pool": [
-  {
-   "id": "dc943bb425ef3246",
-   "title": "Explosion near Tehran kills two in suspected assassination",
-   "link": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
-   "summary": "Iran&#039;s judiciary orders an inquiry into the blast that killed &#039;senior expert&#039; and his driver.",
-   "date": "2026-12-20T14:58:40Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f11c325be512182a",
-   "title": "TSE abre ação para apurar frota de ônibus em Salvador no 2º turno; Flávio Bolsonaro e prefeito são alvos",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
-   "summary": "O TSE (Tribunal Superior Eleitoral) admitiu a abertura de uma ação de investigação judicial eleitoral contra o senador Flávio Bolsonaro (PL-RJ) e o prefeito de Salvador , Bruno Reis ( União Brasil ) por suspeita de abuso de poder político relacionado à frota de ônibus no segundo turno das eleições . Leia mais (12/20/2026 - 14h02)",
-   "date": "2026-12-20T17:02:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "9a3dcabf29b4cc40",
    "title": "Fim da escala 6x1 pode custar mais que todo lucro de varejista da B3; veja as mais e menos afetadas",
@@ -7311,7 +7313,7 @@
    "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-20T21:10:26Z",
+ "ultimo_ciclo": "2026-12-20T21:17:58Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -8324,9 +8326,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 446,
+  "total": 448,
   "dia": "2026-12-20",
-  "hoje": 46
+  "hoje": 48
  },
  "tavily_validado": true,
  "chat_id_avisado": [
