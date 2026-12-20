@@ -640,7 +640,7 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     material_txt = _plano(material) + " " + _plano(checagem)
     empresa = decisao.get("empresa")
     graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa, agora)
-    nomes = {tk: e["pregao"] for e in _b3() for tk in e["tickers"]}
+    nomes = {e["codigo"]: e["pregao"] for e in _b3()}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
 confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,
@@ -661,7 +661,7 @@ ERRO GRAVE (impede publicar como está):
 - recomendação de investimento, preço-alvo ou indicação de compra/venda (Resolução CVM 20).
 ERRO LEVE: redundância entre quadro e corpo, frase confusa, grafia, termo impreciso que não muda o fato.
 
-Empresa marcada no rascunho: {empresa or "nenhuma"}{f" ({nomes.get(empresa)})" if empresa else ""}.
+Empresa marcada no rascunho: {empresa or "nenhuma"}{f" ({nomes.get(empresa[:4])})" if empresa else ""}.
 Alertas da conferência automática (confira cada um; podem ser falso alarme, como conversão de horário ou cálculo
 simples correto): {json.dumps(alertas + graves_cod, ensure_ascii=False) if (alertas or graves_cod) else "nenhum"}
 
