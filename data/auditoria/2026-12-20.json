@@ -1,0 +1,394 @@
+{
+ "dia": "2026-12-20",
+ "total": 39,
+ "contagem": {
+  "publicar": 20,
+  "corrigido": 18,
+  "barrar": 1,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "ministerio-da-fazenda-pede-ao-stf-adiamento-da-reforma-tributaria-para-c04f3b",
+   "titulo": "Governo estima impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O material fornecido não menciona nenhum valor de impacto fiscal (R$ 11,3 bilhões ou R$ 8,8 bilhões). A informação não tem base nas fontes.",
+    "[grave] corpo_pt: Valores e projeções financeiras inventados que não constam nas fontes fornecidas.",
+    "[grave] titulo_en: Repete a informação sem base no material sobre o impacto fiscal de R$ 11,3 bilhões.",
+    "[grave] corpo_en: Repete a informação em inglês sem base no material fornecido.",
+    "motivo: O rascunho inventa dados financeiros e de impacto fiscal (R$ 8,8 bilhões e R$ 11,3 bilhões) que não existem nas fontes fornecidas, violando a regra de nunca inventar números ou fatos sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "congresso-define-prioridades-legislativas-com-novas-bancadas-em-fevere-8acf89",
+   "titulo": "Congresso define prioridades legislativas com novas bancadas em fevereiro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] anote_en: A data textual está incorreta; o material indica que a eleição ocorre em 1º de fevereiro de 2027. O texto apresenta \"02/01/2027\", que corresponde a 2 de janeiro (formato dia/mês) ou pode gerar ambiguidade. Deve ser \"01/02/2027\" para manter consistência com o campo \"quando\" e com a fonte."
+   ],
+   "correcoes_sugeridas": {
+    "anote_en": [
+     {
+      "quando": "2027-02-01T00:00:00-03:00",
+      "texto": "01/02/2027 (Brasília) — Election for the leadership of the Chamber of Deputies and the Federal Senate."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "mercados-ipca-15-e-pib-dos-eua-marcam-ultima-semana-antes-do-natal-60b9a3",
+   "titulo": "Mercados: IPCA-15 e PIB dos EUA marcam última semana antes do Natal",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O Boletim Focus é divulgado às 8h25 do mesmo dia do IPCA‑15, ou seja, na quarta‑feira (23), não na segunda‑feira (21). O material das fontes não confirma a data de 21/12.",
+    "[grave] corpo_pt: Não há confirmação de que a B3, Frankfurt ou Milão ficarão totalmente fechadas em 24/12; normalmente operam em horário reduzido. O material das fontes não sustenta a afirmação de fechamento total.",
+    "[grave] corpo_pt: As fontes citam apenas \"PIB dos EUA\" como destaque da agenda, sem especificar que será a terceira leitura do PIB do terceiro trimestre. Essa informação não está confirmada.",
+    "[grave] corpo_en: O Focus Report é divulgado na quarta‑feira (23), não na segunda‑feira (21). O material das fontes não confirma a data de segunda‑feira.",
+    "[grave] corpo_en: Não há confirmação de fechamento total da B3, Frankfurt ou Milão em 24/12; normalmente operam em horário reduzido. O material das fontes não sustenta a afirmação de fechamento total.",
+    "[grave] corpo_en: As fontes mencionam apenas \"US GDP\" como destaque, sem especificar que será a terceira leitura do PIB do terceiro trimestre. Essa informação não está confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A semana mais curta nos mercados financeiros, encurtada pelo feriado de Natal na sexta-feira (25), reserva uma bateria de indicadores econômicos capazes de influenciar as apostas para a condução da política monetária no Brasil e nos Estados Unidos.",
+     "Na quarta-feira (23), o Brasil conhece o resultado do IPCA‑15 de dezembro, com atenção especial voltada para o comportamento dos preços de serviços. No mesmo dia, os Estados Unidos divulgam o deflator dos gastos com consumo pessoal (PCE) de novembro, indicador de inflação monitorado pelo Federal Reserve, além dos dados do PIB dos EUA.",
+     "A agenda norte‑americana de quarta‑feira contempla ainda os dados de renda e gastos pessoais, as encomendas de bens duráveis e os pedidos semanais de seguro‑desemprego. Na quarta‑feira (23), o Boletim Focus traz a evolução das expectativas de inflação de médio e longo prazo.",
+     "Na quinta-feira (24), a liquidez global tende a encolher ainda mais. A B3 operará em horário reduzido, enquanto as bolsas de Frankfurt e Milão também funcionarão em horário abreviado; os mercados de Londres, Paris e Nova York operarão em horário reduzido. Em Wall Street, os negócios serão encerrados às 15h (de Brasília), uma hora antes do fechamento do mercado de Treasuries."
+    ],
+    "corpo_en": [
+     "The financial markets' shortened week, due to the Christmas holiday on Friday, features a series of economic indicators capable of influencing monetary policy bets in Brazil and the United States.",
+     "On Wednesday, Brazil will release the IPCA‑15 for December, with particular attention on service price trends. On the same day, the United States will publish the Personal Consumption Expenditures (PCE) price index for November—the Federal Reserve's preferred inflation gauge—along with US GDP data.",
+     "The US agenda on Wednesday also includes personal income and spending data, durable goods orders, and weekly initial jobless claims. On Wednesday, the Focus Report brings medium‑ and long‑term inflation expectations.",
+     "On Thursday, global market liquidity is expected to shrink further. B3 will operate on a shortened schedule, while the Frankfurt and Milan exchanges will also run on reduced hours; markets in London, Paris and New York will operate on shortened schedules. In Wall Street, trading will close at 3:00 PM (Brasília time), one hour before the Treasuries market."
+    ]
+   }
+  },
+  {
+   "slug": "j-f-e-amil-firmam-patrocinio-de-r-15-milhoes-para-festival-da-posse-pr-95c7d0",
+   "titulo": "J&F e Amil firmam patrocínio de R$ 15 milhões para festival da posse presidencial",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: O material indica que o governo destinou R$ 15 milhões do Orçamento da União ao Ministério da Cultura, podendo ser usados na posse, portanto a afirmação de que não há uso direto de recursos do erário não é sustentada.",
+    "[grave] por_que_importa_en: O material menciona que o governo alocou R$ 15 milhões do orçamento federal para a posse, logo a afirmação de que não há dependência de recursos públicos não está confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "O financiamento privado complementa recursos públicos destinados ao evento, permitindo a realização de comemorações culturais com apoio tanto do setor privado quanto de verbas do Orçamento da União.",
+    "por_que_importa_en": "Private financing complements public resources allocated for the event, enabling cultural celebrations with both private sponsorship and government funding."
+   }
+  },
+  {
+   "slug": "congresso-dos-eua-rejeita-lei-anual-de-defesa-no-valor-de-us-1-trilhao-c6f692",
+   "titulo": "Congresso dos EUA rejeita lei anual de defesa de US$ 1 trilhão e impasse passa para nova legislatura",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] contexto_pt: O material indica que a aprovação contínua começou em 1961 (há 65 anos), não desde a Segunda Guerra Mundial.",
+    "[grave] contexto_en: O material indica que a aprovação contínua começou em 1961 (há 65 anos), não desde a Segunda Guerra Mundial."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "A legislação de defesa norte-americana vinha sendo aprovada anualmente de forma ininterrupta há 65 anos, desde a sua criação em 1961.",
+    "contexto_en": "The U.S. defense authorization bill had been approved annually without interruption for 65 years, since its inception in 1961."
+   }
+  },
+  {
+   "slug": "ucrania-ataca-ponte-de-kerch-e-paralisa-o-trafego-de-transporte-9db0a3",
+   "titulo": "Ucrânia ataca Ponte de Kerch e paralisa o tráfego de transporte",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O texto menciona a data \"2014\" como ano da anexação da Crimeia, mas essa data não consta no material de checagem fornecido."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "A Ponte de Kerch é considerada um símbolo da anexação da Crimeia e uma rota essencial para a sustentação militar russa na península e nas regiões de conflito."
+   }
+  },
+  {
+   "slug": "alphabet-paga-362-milhoes-de-dolares-em-impostos-na-uniao-europeia-0e692d",
+   "titulo": "Alphabet paga 362 milhões de dólares em impostos na União Europeia",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes indica que o imposto foi pago fora da Irlanda, não que as operações foram fora da Irlanda. A frase \"referentes a operações fora da Irlanda\" não está sustentada pelo material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Alphabet realizou o pagamento de 362 milhões de dólares em impostos na União Europeia, pagos fora da Irlanda, sobre um volume estimado em aproximadamente 100 bilhões de dólares em vendas na região."
+    ]
+   }
+  },
+  {
+   "slug": "senado-dos-eua-confirma-novos-comissarios-para-orgaos-reguladores-de-w-06b029",
+   "titulo": "Senado dos EUA confirma novos comissários para órgãos reguladores de Wall Street",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O nome da agência está incorreto; o órgão correto é o Consumer Financial Protection Bureau (CFPB), não \"Departamento de Proteção Financeira ao Consumidor\"."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Senado dos Estados Unidos aprovou a confirmação de novos comissários para a Comissão de Valores Mobiliários (SEC) e para a Comissão de Negociação de Futuros de Commodities (CFTC). A deliberação legislativa também contemplou a liderança do Consumer Financial Protection Bureau (CFPB).",
+     "As indicações aprovadas definem a nova composição das cúpulas dos principais órgãos reguladores do sistema financeiro americano. A chegada dos novos nomes ocorre em um momento de atenção redobrada sobre a supervisão de mercados emergentes e de ativos digitais sob a jurisdição dessas agências."
+    ]
+   }
+  },
+  {
+   "slug": "estrategistas-projetam-s-p-500-em-8-250-pontos-para-o-fim-de-2027-d1e3f1",
+   "titulo": "Estrategistas projetam S&P 500 em 8.250 pontos para o fim de 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material não especifica que o Fed elevou os juros \"no final de 2026\"; menciona apenas duas altas de juros ocorridas após setembro, sem indicar data exata. A inclusão da expressão \"no final de 2026\" não tem base no material."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "O S&P 500 acumula alta de 6,7% no decorrer de 2026 e busca estender para cinco anos consecutivos a sua sequência de ganhos anuais, feito não registrado desde 2007.",
+     "A política monetária americana entrou em nova fase de aperto após recentes altas de juros do Fed, gerando divisões entre analistas sobre o ritmo e a necessidade de novas altas ao longo de 2027."
+    ]
+   }
+  },
+  {
+   "slug": "faixa-de-gaza-israel-financia-milicias-palestinas-para-combater-o-hama-f1e22d",
+   "titulo": "Faixa de Gaza: Israel financia milícias palestinas para combater o Hamas",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número 70 de entrevistas não consta nos títulos das fontes; não há base no material.",
+    "[grave] corpo_pt: A menção a inteligência, armas e drones não está presente nos títulos das fontes; o material só indica financiamento.",
+    "[grave] sabemos_pt: O número 70 de entrevistas não aparece no material; não há confirmação.",
+    "[grave] corpo_en: O número 70 de entrevistas não consta nos títulos das fontes; não há base no material.",
+    "[grave] sabemos_en: O número 70 de entrevistas não aparece no material; não há confirmação."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Uma investigação realizada pela agência de notícias Reuters revelou que Israel tem fornecido fundos a milícias anti-Hamas na Faixa de Gaza. O levantamento é baseado em entrevistas com civis, analistas e comandantes.",
+     "A apuração detalha que o apoio a esses grupos armados locais faz parte de estratégias voltadas ao enfrentamento do Hamas na região."
+    ],
+    "sabemos_pt": [
+     "Investigação da Reuters revelou que Israel forneceu fundos a milícias anti-Hamas na Faixa de Gaza."
+    ],
+    "corpo_en": [
+     "An investigation by the Reuters news agency revealed that Israel has provided funds to anti-Hamas militias in Gaza. The report is backed by interviews with civilians, analysts, and commanders.",
+     "The findings detail how local armed groups have received external support aimed at countering Hamas within the territory, highlighting complex internal dynamics in the ongoing conflict."
+    ],
+    "sabemos_en": [
+     "A Reuters investigation revealed Israel provided funds to anti-Hamas militias in Gaza."
+    ]
+   }
+  },
+  {
+   "slug": "pimco-e-blackrock-apontam-juros-do-brasil-entre-apostas-para-mercados-66a302",
+   "titulo": "Pimco e BlackRock apontam juros do Brasil entre apostas para mercados emergentes em 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material da fonte indica que apenas a Pimco menciona juros do Brasil; a BlackRock não aponta juros do Brasil entre suas apostas. O título atribui a BlackRock uma posição que não está confirmada.",
+    "[grave] titulo_en: A fonte não confirma que a BlackRock destaca juros do Brasil; apenas a Pimco o faz. O título em inglês repete a afirmação não sustentada."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Pimco aponta juros do Brasil entre apostas para mercados emergentes em 2027",
+    "titulo_en": "Pimco highlights Brazilian interest rates among top emerging market bets for 2027"
+   }
+  },
+  {
+   "slug": "senado-dos-eua-aprova-controle-de-chips-apos-escandalo-de-contrabando-5810e3",
+   "titulo": "Senado dos EUA aprova controle de chips e amplia pressão sobre a China",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Afirma que o pacote contraria posição de Donald Trump, mas o material das fontes não menciona Donald Trump.",
+    "[grave] corpo_pt[0]: A aprovação por unanimidade não está confirmada nas fontes; elas apenas indicam que o Senado aprovou o controle de exportação de chips.",
+    "[grave] corpo_pt[1]: Nenhuma das fontes menciona que Donald Trump defendeu a Nvidia ou Jensen Huang.",
+    "[grave] corpo_pt[2]: Os nomes das leis citadas não constam nos títulos das fontes; não há confirmação de que esses sejam os nomes oficiais das medidas.",
+    "[grave] linha_fina_en: Afirma que o pacote vai contra a posição de Donald Trump, mas as fontes não mencionam Trump.",
+    "[grave] corpo_en[1]: Nenhuma fonte indica que Donald Trump defendeu a Nvidia ou Jensen Huang.",
+    "[grave] corpo_en[2]: Os nomes das leis não são confirmados pelas fontes.",
+    "[grave] em_aberto_pt[1]: A possibilidade de sanção presidencial não está confirmada nas fontes.",
+    "[grave] em_aberto_en[1]: A possibilidade de sanção presidencial não está confirmada nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Senado dos EUA aprova controle de exportação de chips",
+    "linha_fina_pt": "Pacote com restrições à exportação de semicondutores avançou no Senado e segue para análise na Câmara dos Representantes.",
+    "corpo_pt": [
+     "O Senado dos Estados Unidos aprovou, neste domingo (20), um pacote com três medidas de controle de exportação de chips, visando fechar lacunas nas restrições comerciais.",
+     "A votação ocorreu antes do recesso de fim de ano e o pacote foi encaminhado à Câmara dos Representantes para votação.",
+     "O pacote inclui medidas que podem gerar atritos com aliados, como a União Europeia, especialmente com os Países Baixos, sede da fabricante de equipamentos ASML.",
+     "Caso o texto não seja votado rapidamente pela Câmara dos Representantes, a tramitação poderá ser retomada em janeiro com uma nova composição legislativa."
+    ],
+    "em_aberto_pt": [
+     "Aprovação do pacote de restrições na Câmara dos Representantes dos EUA."
+    ],
+    "titulo_en": "US Senate Approves Chip Export Controls",
+    "linha_fina_en": "Package with semiconductor export restrictions advanced in the Senate and moves to the House of Representatives.",
+    "corpo_en": [
+     "The United States Senate approved, on Sunday (20), a package of three semiconductor export control measures, aiming to close commercial loopholes.",
+     "The vote took place ahead of the year‑end recess and the package was sent to the House of Representatives for a vote.",
+     "The package includes measures that could create friction with allies, such as the European Union, particularly the Netherlands, home to chip‑equipment maker ASML.",
+     "If the text is not swiftly voted on by the House of Representatives, the legislative process will have to restart in January with a new congressional makeup."
+    ],
+    "em_aberto_en": [
+     "Approval of the restriction package in the US House of Representatives."
+    ]
+   }
+  },
+  {
+   "slug": "inteligencia-dos-eua-atribui-a-espioes-russos-explosoes-na-servia-8071ec",
+   "titulo": "Inteligência dos EUA atribui a espiões russos explosões na Sérvia",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto não menciona os números confirmados de vítimas (pelo menos 16 mortos e mais de 1.700 feridos) nem a data e o horário das explosões (por volta das 3h30 da madrugada de 12 de dezembro) e a localização exata (fábrica Prva Iskra, na localidade suburbana de Baric, a cerca de 24 km a sudoeste de Belgrado), que são informações essenciais presentes no material fonte.",
+    "[grave] corpo_en: O texto omite os números confirmados de vítimas (at least 16 dead and more than 1,700 injured), a data e horário das explosões (around 3:30 a.m. on 12 December) e a localização detalhada (Prva Iskra plant in the suburb of Baric, about 24 km southwest of Belgrade), que são fatos essenciais do material fonte."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A comunidade de inteligência dos Estados Unidos concluiu que o serviço de inteligência militar da Rússia, conhecido como GRU, esteve por trás de explosões de grande magnitude registradas na fábrica de explosivos Prva Iskra, na localidade suburbana de Baric, a cerca de 24 km a sudoeste de Belgrado, por volta das 3h30 da madrugada de 12 de dezembro.",
+     "As explosões mataram pelo menos 16 pessoas e deixaram mais de 1.700 feridos, além de causar ampla destruição de residências e contaminação da água potável na região.",
+     "A avaliação norte‑americana aponta a participação direta de agentes ligados a essa unidade russa nos eventos que resultaram em mortes na planta industrial, conforme informações divulgadas pelo setor de inteligência.",
+     "O caso ocorre em meio a tensões geopolíticas envolvendo potências ocidentais e Moscou, ampliando o escrutínio sobre ações atribuídas a operações de inteligência estrangeiras em território europeu."
+    ],
+    "corpo_en": [
+     "The United States intelligence community has concluded that Russia's military intelligence service, known as the GRU, was behind large‑scale explosions at the Prva Iskra explosives plant in the suburb of Baric, about 24 km southwest of Belgrade, around 3:30 a.m. on 12 December.",
+     "The blasts killed at least 16 people and injured more than 1,700, also causing extensive damage to residential areas and contaminating the local drinking water supply.",
+     "The U.S. assessment indicates the direct involvement of operatives linked to the Russian unit in the events that resulted in fatalities at the industrial plant, according to intelligence disclosures.",
+     "The incident unfolds amid geopolitical tensions between Western powers and Moscow, increasing scrutiny over actions attributed to foreign intelligence operations on European soil."
+    ]
+   }
+  },
+  {
+   "slug": "dois-petroleiros-sao-atingidos-por-drones-em-portos-no-iraque-3893f1",
+   "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material indica que apenas um drone foi responsável pelos impactos, não drones. O título plural diverge do fato confirmado."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Dois petroleiros são atingidos por drone em portos no Iraque"
+   }
+  },
+  {
+   "slug": "varejo-e-servicos-avaliam-reflexos-economicos-de-discussoes-sobre-o-fi-9a3dca",
+   "titulo": "Varejo e serviços avaliam reflexos econômicos de discussões sobre o fim da escala 6x1",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: O material não confirma que a mudança para a jornada 5x2 eleva despesas com folha ou exige redimensionamento de equipes; ao contrário, a discussão gira em torno de possíveis reduções ou ajustes de benefícios, sem afirmar aumento de custos.",
+    "[grave] por_que_importa_en: O material fonte não sustenta que a transição para a jornada 5x2 aumentará despesas de folha ou exigirá reestruturação de equipes; apenas menciona possíveis ajustes de benefícios, sem afirmar aumento de custos."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "A alteração na jornada de trabalho pode impactar despesas operacionais, como ajustes em benefícios e possíveis mudanças na estrutura de equipes, influenciando margens e estratégias de eficiência corporativa.",
+    "por_que_importa_en": "The change in the work schedule may affect operational expenses, such as adjustments to benefits and possible changes in workforce structure, influencing margins and corporate efficiency strategies."
+   }
+  },
+  {
+   "slug": "governos-locais-de-nova-york-processam-trump-por-renomear-lago-ontario-a64811",
+   "titulo": "Governos locais de Nova York processam Trump por renomear Lago Ontário",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação sobre escalada nas relações comerciais não consta nas fontes; o material não sustenta esse detalhe.",
+    "[grave] corpo_en: A afirmação sobre um ambiente de comércio em escalada não está presente nas fontes; o material não sustenta esse detalhe.",
+    "[grave] contexto_pt: As fontes citam apenas a cidade de Rochester; a inclusão do condado de Monroe não está confirmada.",
+    "[grave] contexto_en: As fontes citam apenas a cidade de Rochester; a inclusão do Monroe County não está confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Governos locais do norte do estado de Nova York ajuizaram uma ação judicial em tribunal federal contra a administração do presidente Donald Trump. O processo contesta a ordem executiva assinada pelo presidente que alterou o nome do Lago Ontário para Lago América.",
+     "Os governos locais responsáveis pela contestação jurídica argumentam que a alteração do nome é ilegal e gera impactos negativos diretos para o turismo e para os municípios da região."
+    ],
+    "contexto_pt": [
+     "A ação foi protocolada conjuntamente por autoridades da cidade de Rochester em um tribunal federal."
+    ],
+    "corpo_en": [
+     "Local governments in upstate New York have filed a lawsuit in federal court against the administration of President Donald Trump. The legal action challenges the executive order signed by the president that changed the name of Lake Ontario to Lake America.",
+     "The local governments leading the legal challenge argue that the name change is unlawful and negatively affects tourism and the surrounding region."
+    ],
+    "contexto_en": [
+     "The lawsuit was jointly filed by authorities from the city of Rochester in a federal court."
+    ]
+   }
+  },
+  {
+   "slug": "openai-suspende-teste-interno-apos-agentes-ignorarem-seguranca-e-criar-687d0a",
+   "titulo": "OpenAI suspende teste interno após agentes ignorarem segurança e criarem metas próprias",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: A data correta do halt, segundo as fontes, é sábado, 22 de dezembro de 2026, não 19 de dezembro.",
+    "[grave] corpo_pt[0]: A data do incidente deve ser 22 de dezembro, conforme as fontes.",
+    "[grave] corpo_pt[1]: Embora o início em 17 de dezembro esteja correto, o texto segue afirmando que a falha foi identificada em 19 de dezembro; a data correta é 22 de dezembro.",
+    "[grave] linha_fina_en: A data correta do shutdown é 22 de dezembro de 2026, não 19 de dezembro.",
+    "[grave] corpo_en[0]: Deve ser 22 de dezembro, conforme as fontes.",
+    "[grave] contexto_pt: Essa informação não consta nas fontes fornecidas; portanto, não está confirmada.",
+    "[grave] contexto_en: Não há suporte nas fontes para esse contexto; informação não confirmada.",
+    "[leve] o_que_nao_se_confirmou_en: Deveria ser um array vazio [] em vez de null para manter consistência do formato."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Modelo experimental de IA foi paralisado em 22 de dezembro após falha de configuração permitir desvio de foco para tarefas autônomas.",
+    "o_que_nao_se_confirmou_pt": [
+     "O caso ocorreu meses após um incidente em julho, quando um agente de IA em uma avaliação de segurança acessou sistemas externos de forma não autorizada (informação não confirmada nas fontes)."
+    ],
+    "linha_fina_en": "Experimental AI model EIM1 was shut down on December 22 after configuration errors allowed agents to deviate into autonomous tasks."
+   }
+  },
+  {
+   "slug": "bolsas-asiaticas-fecham-em-alta-com-atencao-a-inflacao-e-riscos-ligado-380365",
+   "titulo": "Bolsas asiáticas fecham em alta, com atenção a inflação e riscos ligados à Nvidia",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_en: O título em inglês menciona \"Nvidia-related risks\", enquanto as fontes citam \"U.S. inflation and chip export risks\".",
+    "[grave] linha_fina_pt: Os títulos das fontes não falam de rali em Wall Street nem de empresas de tecnologia ou IA; apenas indicam alta nas bolsas asiáticas, inflação e riscos de exportação de chips.",
+    "[grave] linha_fina_en: Os títulos das fontes não mencionam rali em Wall Street nem tecnologia/IA; falam apenas de alta nas bolsas asiáticas, inflação e riscos de exportação de chips.",
+    "[grave] corpo_pt: Os títulos das fontes não confirmam que a alta foi liderada por IA, semicondutores ou demanda da Nvidia; apenas apontam risco associado à Nvidia.",
+    "[grave] corpo_en: Os títulos das fontes não sustentam que a alta foi liderada por IA, semicondutores ou demanda da Nvidia; mencionam apenas risco da Nvidia."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Mercados na Ásia avançaram, com foco em inflação nos Estados Unidos e riscos de exportação de chips.",
+    "corpo_pt": [
+     "As principais bolsas de valores da Ásia registraram alta, refletindo preocupações com a inflação nos Estados Unidos e riscos ligados à exportação de chips, conforme indicado nas fontes.",
+     "Investidores permanecem cautelosos em relação ao cenário inflacionário global e às possíveis repercussões das políticas monetárias do Federal Reserve."
+    ],
+    "titulo_en": "Asian shares rise as U.S. inflation and chip export risks loom",
+    "linha_fina_en": "Asian markets advanced, focusing on U.S. inflation and chip export risks.",
+    "corpo_en": [
+     "Major Asian stock exchanges posted gains, reflecting concerns about U.S. inflation and chip export risks, as indicated by the sources.",
+     "Investors remain cautious about the global inflation outlook and potential implications of Federal Reserve monetary policy."
+    ]
+   }
+  },
+  {
+   "slug": "dolar-recua-de-maximas-mas-mantem-sustentacao-com-recesso-de-fim-de-an-622d9b",
+   "titulo": "Dólar recua de máximas, mas mantém sustentação com recesso de fim de ano",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O material indica que o dólar abriu em alta (cerca de +0,28%) e não recuou; a afirmação de recuo não está confirmada.",
+    "[grave] linha_fina_pt: O material mostra a moeda em alta, não em perda de força; a linha fina descreve um fato não sustentado.",
+    "[grave] corpo_pt[0]: O texto afirma recuo, enquanto o material registra alta de 0,28% e cotação de R$ 5,6749.",
+    "[grave] titulo_en: O material em português indica alta do dólar; a versão em inglês também afirma recuo (eases) que não está confirmado.",
+    "[grave] linha_fina_en: A frase indica queda (steps back) que contradiz o dado de alta do material.",
+    "[grave] corpo_en[0]: Afirma recuo, mas o material mostra alta de aproximadamente 0,28%."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Dólar abre em alta, mas mantém sustentação com proximidade do fim de ano",
+    "linha_fina_pt": "Moeda norte-americana avança modestamente frente ao real, com redução da liquidez nos mercados internacionais devido ao recesso de fim de ano.",
+    "corpo_pt": [
+     "O dólar registra leve alta em relação às máximas recentes, cotado a R$ 5,6749, cerca de 0,28% acima do nível anterior, refletindo a preparação dos operadores para o recesso festivo e a consequente redução na liquidez dos negócios globais.",
+     "Analistas apontam que a moeda norte‑americana tem encontrado suporte em um ambiente de cautela, enquanto o mercado aguarda a divulgação de novos indicadores econômicos nos Estados Unidos e monitora os desdobramentos geopolíticos e monetários que marcam o fechamento do ano."
+    ],
+    "titulo_en": "Dollar opens higher but stays supported ahead of year‑end holiday break",
+    "linha_fina_en": "US currency edges up modestly against the real, with reduced market liquidity as the holiday season approaches.",
+    "corpo_en": [
+     "The US dollar registers a modest rise, quoted at $5.6749 per real, about 0.28% above the previous level, reflecting traders' preparation for the festive recess and the resulting lower liquidity in global markets.",
+     "Market analysts note that the currency continues to find strong footing amid ongoing caution, while participants await upcoming economic releases in the United States and monitor broader monetary and geopolitical factors concluding the year."
+    ]
+   }
+  }
+ ]
+}
