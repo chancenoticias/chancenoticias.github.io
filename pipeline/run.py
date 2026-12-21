@@ -149,7 +149,7 @@ def ciclo():
             raise AIUnavailable("nada novo")
         if ai.remaining() < RESERVA_COMENTARIOS + 3:
             raise AIUnavailable("cota do dia reservada")
-        grupos = cluster(list(pool.values()))
+        grupos = [g for g in cluster(list(pool.values())) if not _fechamento_fora_de_hora(g)]
         recentes = [{"id": a["id"], "titulo": a["pt"]["titulo"]} for a in artigos
                     if a["publicado_em"] >= iso(now_utc() - timedelta(hours=48))][:60]
 
@@ -432,6 +432,21 @@ def ciclo():
     except Exception as e:  # o canal nunca derruba o ciclo
         log("canal falhou:", repr(e)[:200])
     log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}; buscas Tavily: {tavily.uso} (teto hoje {tavily.teto_hoje})")
+
+
+def _fechamento_fora_de_hora(g):
+    """Notícia de fechamento de mercado (Ibovespa/dólar/bolsas fecham, encerram a semana) só vale no mesmo dia útil,
+    a partir das 16h30 de Brasília. Fora disso é material velho republicado (ex.: fechamento de sexta saindo na segunda)."""
+    import re
+    tit = " ".join(i.get("title", "") for i in g["itens"]).lower()
+    if not (re.search(r"\b(fecha|fecham|encerra|encerram|fechamento)\b", tit)
+            and re.search(r"ibovespa|d[óo]lar|bolsa|b3|wall street|nasdaq|s&p|dow jones", tit)):
+        return False
+    brt = now_utc() - timedelta(hours=3)
+    fora = brt.weekday() >= 5 or (brt.hour, brt.minute) < (16, 30)
+    if fora:
+        log("  descartado (fechamento fora do dia):", tit[:90])
+    return fora
 
 
 def mock():
