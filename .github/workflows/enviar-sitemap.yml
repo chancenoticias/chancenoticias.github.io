@@ -1,0 +1,14 @@
+name: Reenviar sitemaps ao Google
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 13 * * 1,4"
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - run: python tools/enviar_sitemap.py
+        env:
+          GSC_KEY: ${{ secrets.GSC_KEY }}
