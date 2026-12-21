@@ -196,7 +196,8 @@ def load_json_safe(nome):
         return []
 
 
-CONTATO = "supwhta@gmail.com"
+CONTATO = "contato@chancenoticias.com.br"
+EDITOR = "Glauco Ventin"
 
 _STOP = set("a o e de da do das dos em no na nos nas para por com que se um uma ao à as os é foi será the of and to in on for".split())
 
@@ -309,7 +310,7 @@ def build(artigos, max_home=80):
     mercado = load_json("mercado.json", {})
     for i in mercado.get("itens", []):
         i.pop("_raw", None)
-    comum = dict(whatsapp="https://whatsapp.com/channel/0029Vb9gLr2CnA7xKuNqww3h", contato=CONTATO, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense, cf_beacon=_token_cf(os.environ.get("CF_BEACON", "")))
+    comum = dict(whatsapp="https://whatsapp.com/channel/0029Vb9gLr2CnA7xKuNqww3h", contato=CONTATO, editor=EDITOR, mostrar_cotacoes=MOSTRAR_COTACOES, site_url=site_url, og_site=og_site, mercado=mercado, temas=TEMAS, gerado_em=iso(now_utc()), build_id=now_utc().strftime("%Y%m%d%H%M"), adsense=adsense, cf_beacon=_token_cf(os.environ.get("CF_BEACON", "")))
 
     PARES = [("materia/", "en/story/"), ("opiniao/", "en/opinion/"), ("impacto/", "en/impact/"), ("brasil.html", "en/brazil.html"), ("index.html", "en/index.html")]
 

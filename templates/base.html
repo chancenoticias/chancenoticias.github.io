@@ -33,7 +33,12 @@
   "@graph": [
     {"@type": "NewsMediaOrganization", "name": "Chance", "url": site_url,
      "logo": site_url ~ "static/icons/icon-512.png", "email": contato,
-     "sameAs": ["https://t.me/chancenoticias"]},
+     "publishingPrinciples": site_url ~ "sobre.html",
+     "correctionsPolicy": site_url ~ "sobre.html#correcoes",
+     "masthead": site_url ~ "sobre.html#expediente",
+     "actionableFeedbackPolicy": site_url ~ "sobre.html#correcoes",
+     "founder": {"@type": "Person", "name": editor},
+     "sameAs": ["https://t.me/chancenoticias", "https://whatsapp.com/channel/0029Vb9gLr2CnA7xKuNqww3h"]},
     {"@type": "WebSite", "name": "Chance", "url": site_url, "inLanguage": "pt-BR",
      "potentialAction": {"@type": "SearchAction", "target": site_url ~ "busca.html?q={q}", "query-input": "required name=q"}}
   ]
