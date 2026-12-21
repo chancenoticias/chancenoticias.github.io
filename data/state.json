@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-21",
-  "chamadas": 97,
+  "chamadas": 115,
   "com_busca": 0
  },
  "editorial": {
@@ -7125,7 +7125,19 @@
   "da69fb83420086cc": "2026-12-21T12:18:40Z",
   "0fb7ec81740b2e4a": "2026-12-21T12:18:40Z",
   "c143722d244c3c70": "2026-12-21T12:18:40Z",
-  "639fc9e5c2b6e3d3": "2026-12-21T12:18:40Z"
+  "639fc9e5c2b6e3d3": "2026-12-21T12:18:40Z",
+  "f0d5a53242d4dd3c": "2026-12-21T12:20:18Z",
+  "9ead196c47fd572d": "2026-12-21T12:20:20Z",
+  "6415ef5ed1480d1a": "2026-12-21T12:20:20Z",
+  "aeda837e37e0c51e": "2026-12-21T12:20:20Z",
+  "e30bd5b7d90f5cb3": "2026-12-21T12:20:20Z",
+  "2caacb72fe3b2da1": "2026-12-21T12:20:20Z",
+  "5b3182b801a9cc27": "2026-12-21T12:20:20Z",
+  "e48564469f6ffa65": "2026-12-21T12:20:20Z",
+  "080065ad672c8b60": "2026-12-21T12:20:20Z",
+  "a2b620b5cf5e4dc2": "2026-12-21T12:20:22Z",
+  "f5fc6c5af73a4842": "2026-12-21T12:20:22Z",
+  "09dc7d4505e23a43": "2026-12-21T12:20:22Z"
  },
  "pool": [
   {
@@ -8737,30 +8749,6 @@
    "region": "mundo"
   },
   {
-   "id": "236acddc16b320b7",
-   "title": "Comer e beber demais nas festas de fim de ano faz tão mal quanto parece?",
-   "link": "https://www.bbc.com/portuguese/articles/c9333njmp2xmo?at_medium=RSS&at_campaign=rss",
-   "summary": "Açúcar e gordura estão em alta, enquanto fibras estão em baixa - nutricionistas e personal trainers explicam o que essas poucas semanas de excessos significam para o nosso corpo.",
-   "date": "2026-12-21T09:33:09Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "2802a2c40b4d3cc5",
-   "title": "ETF rende mais que o Tesouro Selic? O que está por trás da diferença de rentabilidade",
-   "link": "https://www.infomoney.com.br/onde-investir/etf-ou-tesouro-selic-quanto-rendem-10-mil/",
-   "summary": "Simulação da XP com R$ 10 mil mostra como dois ETFs atrelados à Selic podem apresentar retornos distintos após o desconto de impostos e taxas The post ETF rende mais que o Tesouro Selic? O que está por trás da diferença de rentabilidade appeared first on InfoMoney .",
-   "date": "2026-12-21T10:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "57883e6e923a5c15",
    "title": "FIIs compram recorde de R$ 32,2 bi em imóveis em 2026, com galpões em falta",
    "link": "https://www.infomoney.com.br/onde-investir/fiis-batem-recorde-de-compras-em-mercado-imobiliario-aquecido-diz-cbre/",
@@ -8857,35 +8845,11 @@
    "region": "brasil"
   },
   {
-   "id": "664bafd0a7a39676",
-   "title": "Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana",
-   "link": "https://www.moneytimes.com.br/petrobras-petr4-copel-cple3-jcp-pagamento-proventos-dividendos-nesta-semana-mlem/",
-   "summary": "Algumas companhias listadas no Ibovespa, como Petrobras (PETR4) e Copel (CPLE3), distribuem dividendos ou juros sobre capital próprio (JCP) aos seus acionistas nesta semana. A petroleira domina o calendário semanal. Na segunda-feira (21), a estatal abre a semana remunerando seus acionistas com posição até o dia 21 de agosto deste ano. No caso dos detentores [&#8230;]",
-   "date": "2026-12-21T10:05:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7bfc815de270deeb",
    "title": "IPOs de brasileiras: após mais um ano fraco, ofertas ensaiam retomada gradual em 2027; entenda o cenário",
    "link": "https://www.moneytimes.com.br/ipos-de-brasileiras-apos-mais-um-ano-fraco-ofertas-ensaiam-retomada-gradual-em-2027-ffgo/",
    "summary": "Empresas de infraestrutura e serviços essenciais, como saneamento e energia, e tecnologia estão no radar do mercado em 2027",
    "date": "2026-12-21T10:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ea4701797d01bcd3",
-   "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-   "link": "https://www.moneytimes.com.br/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento-fets/",
-   "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), vem dando sucessivas sinalizações de que pretende levar ao plenário da Corte o julgamento sobre a constitucionalidade das emendas parlamentares impositivas, aquelas que obrigam o governo federal a pagar os recursos indicados por deputados federais e senadores. A discussão coloca em xeque o poder conquistado pelo [&#8230;]",
-   "date": "2026-12-21T09:53:00Z",
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
@@ -8905,18 +8869,6 @@
    "region": "brasil"
   },
   {
-   "id": "ffc4e105dc245948",
-   "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-   "link": "https://www.moneytimes.com.br/turistas-estrangeiros-gastaram-recorde-de-r-555-bi-no-brasil-em-2026-fets/",
-   "summary": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo. O valor é o maior já registrado para o período e representa um crescimento de 7,88% frente aos R$ 51,7 bilhões (US$ 9,4 bilhões) registrados [&#8230;]",
-   "date": "2026-12-21T09:23:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "538feceb7a10676c",
    "title": "Bolsas da Ásia fecham em alta ajudadas por renovação de otimismo com setor de tecnologia",
    "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-ajudadas-por-renovacao-de-otimismo-com-setor-de-tecnologia-fets/",
@@ -8929,48 +8881,12 @@
    "region": "brasil"
   },
   {
-   "id": "08d84b4df110530a",
-   "title": "Ibovespa acompanha Boletim Focus e marco da IA no Congresso nesta segunda",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82X1pFbFQ4XzF6N2pPR1Bubk1GQURJelBaSVd4WnpVUUJMZUwzNENGM1dIOFVucnpRRE5uYWtZXzNqdnBwUVRJQnphWUcxME5uRHRvQk8tV050WHBfR1o0azRrR1RDNnJmaF9J?oc=5",
-   "summary": "Ibovespa acompanha Boletim Focus e marco da IA no Congresso nesta segunda Exame",
-   "date": "2026-12-21T09:25:50Z",
-   "publisher": "Exame",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3abbcc1de05cde64",
-   "title": "Juros futuros recuam no Brasil enquanto a Selic permanece em 11,75%",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEMxUWZaNnJXUVZ6OGQxMDFKenpDMllJcGY0RmtIaGNBeTNhRHB5MzhMTUNMSFhiQnk3dHUydWV6RWxfMk80ODhmYmFvOU5hUzg3T2ZCNlJIcDd1OFUtR05lTlNiOXdiMHpBclJJSy01OUZoaDNhUGljMkFwRnVjR3d3bEVEZjE0NnNTX3RBUng?oc=5",
-   "summary": "Juros futuros recuam no Brasil enquanto a Selic permanece em 11,75% Acia Araçatuba",
-   "date": "2026-12-21T09:27:09Z",
-   "publisher": "Acia Araçatuba",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "398b18cdf7516131",
    "title": "IPOs de brasileiras: após mais um ano fraco, ofertas ensaiam retomada gradual em 2027; entenda o cenário",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR2Y1ZmE2eVRtTEZNQzhXa01XOWQxRkRlQzcwbHhIcTg4aVI4aUpOWXhMMHdPaUJmcWRXUWd5b2VxT0gyQm5NdF9vRkxmT2E1NTg1TjV3bmZWLTRHSC16WjJObXA4c1pqUWhYNUdfMGhSeUc1dW9iVG1ZOHkxVlVhTWRDY09uZDA1RXJ4bmwzT2IwenlRd2tOb1Y1YUtlUlRfUFZFR3B0dFlLekp1dW1YbXIzTGFYQXBNWWxV?oc=5",
    "summary": "IPOs de brasileiras: após mais um ano fraco, ofertas ensaiam retomada gradual em 2027; entenda o cenário Money Times",
    "date": "2026-12-21T10:00:00Z",
    "publisher": "Money Times",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0b6762ae8140c43c",
-   "title": "Quanto rendem R$ 1.000 hoje (21/12): poupança, Tesouro e CDB",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaGFseV9LQnhvR2w0SEhYX3MzX19raXdyX3hKZnl5R1VNOUpPdTFyN0k4b2dnb2lhZjBqaHE2MnFUd053RUJOVGJyNDhaUkVaUEVDbmRjR1k0eE1FSnlQRVl2amlnNWRsdkRLNExYS0dTTzJhZVNfYTR0UEFjQXNYTlhsWHJXNU15RmlTRHhfeFhpTDdGWVAtOFRMang?oc=5",
-   "summary": "Quanto rendem R$ 1.000 hoje (21/12): poupança, Tesouro e CDB SpaceMoney",
-   "date": "2026-12-21T10:07:00Z",
-   "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -9073,30 +8989,6 @@
    "region": "mundo"
   },
   {
-   "id": "bba63d6100688293",
-   "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZU5Sem5JSXdyWmg3WDRDVUYzOXZDR1puZHVPRDlzOVlnWFB3X1ZvVDMzSGJoOWI5ZjlUendHMVlvaVV0Tl9GYmRLSWZMUVhNT1k2ZWdjQ19mMFBtWjBxOE5PUkxwUTZ3cG9kdzhQellMYVdZcXNsRWtZY3VjYkF2ZGs2cmZDa1ctUGZmY1ZpUl9YZzlPNHJIZ0JvZDM3WlQwMlhZbmtpRmVKU3p5VHpKOEZzR09DekJOUWRVVEwtWWpNSHZN?oc=5",
-   "summary": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike Reuters",
-   "date": "2026-12-21T10:09:46Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "46b068c2be31796c",
-   "title": "India's SpiceJet employees protest at airline's headquarters over unpaid salaries",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcHktYmhlMVBRUFBybEpzblhaVXV0THdPMlhjaTVwbHlZQU1DZ1JBNVdFY2Via2lkQnB4X2FPNFRTemdPRWFjdmoyeHBsRVRQeUJhdkpMQ0VrRG5EUlZMd1pkMFNSZnd3SjJ2WENoZ2g2a3prRmhMR3VZMUtka1VOalZncHhyYjRPVUphdEg1U3BoMVh2TjN3THZDQVRPUTBmS0NiZjllVk51T1BUM1VKTGxXVDE1ZzJ1V0tVU0xNY2l6MGlPaHNwWEllYzNmQVdU?oc=5",
-   "summary": "India's SpiceJet employees protest at airline's headquarters over unpaid salaries Reuters",
-   "date": "2026-12-21T10:07:13Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c1e0d371f1c8f37e",
    "title": "Subzero Greek town gripped between between cold and costs",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwRXlhSkh4dmtTNmNYeWNzR2VleTE2YmgzMmpub0N1QjNScWV5RDRhZ2JmeFNIcDBrc3kteFZmVW9kclVzTDRrdm1YbzI0OXByNldTUF9BOWpxWTZ5eDBuRTdSWUZwc00?oc=5",
@@ -9138,18 +9030,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMm9Dc0JhMUNURENhNE5jYUpHZGZDU3JZcmtMT1lVcjQ5UGxROTBYZW5VVDJuMlVCRjVBM0dJV2tLU29WeEloYzJOZGVDV25fN0p2VHQtMWZsajhpTHBoS0RoLV9lMVBITEZkVXkza2tuMEIwMl9hcXp5UGRCNjVVMmRYR3NDdXRBSHA1MGFHcjZDWm1xN0E?oc=5",
    "summary": "EU allocates €61.2 million to finance defence projects Reuters",
    "date": "2026-12-21T09:01:41Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f4d06453b855f135",
-   "title": "Fact Check: Post about British comedian Izzard editing women's radio show is from parody account",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLUV3ZDBiN0RQRVlyN25GQUpoZ1dCcGhkWGFiNkVHLU9pYlEtVElwNE5BUExqaDE5NkNSbUNXZFY3Ul9YdFQ3cWY5dnB5VzR3bmh6NU1RX1pJSWsxemhMcWF4RExGTnhwWmtKNXdDRDlEaG9iamZuSDN6NDZMYXFVNzQtSUlITjFPOUhaVnVidElQTTYyNXNkUEl5MHN0cWdvRlBrZUlZNHo0Q1ZWZEZpT1l1RGE2ZUZWUTNFdnYtWEpLc2s?oc=5",
-   "summary": "Fact Check: Post about British comedian Izzard editing women's radio show is from parody account Reuters",
-   "date": "2026-12-21T10:10:00Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9289,34 +9169,10 @@
    "region": "mundo"
   },
   {
-   "id": "71b1e4d4c03cdfb9",
-   "title": "Purdue plays Cal Baptist, seeks 4th straight win",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU1lUNmNucV9zX3Uwa0g5T2hOakJBYk5jT0VCaVlkWWVsVEVlYm9KTUlnakdRVDZnajFSZ0dvUE52VmRicENJeU9nMnMwa3lzZFJtTzlCemw3WUFoZ2x0UjI2SDNQT09xUGVjaEZGR3VnMmVxVmRxOUhGNmFIU1RMRHFpakw2RGVwM3I5Z3hrUjNLVjE1T3dtYU9JQ3hFeHhobnhTaFBtRm9Hd2F1RVJUampEVmdGTWJLRHJSRE5lMjJRekdZdEZsLWwwUnd4QlRTUUVr?oc=5",
-   "summary": "Purdue plays Cal Baptist, seeks 4th straight win AP News",
-   "date": "2026-12-21T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "6e8a2cd201c8df59",
    "title": "San Francisco Dons face the Tulsa Golden Hurricane",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUlJKampubFlxbDNJbjFVNzBQV3NTOGxJZjFUdWpqckJIeDRSdTVUX2lQZUdUZUVMbzMtRllTcHkzbFBoMm1sMTNKRzg4X3NoYlVLV3Q1eFJPdVhwbzF2czhOaUFJcVppMldVckZzZ29hSExnbl9KZ0JmaGtvdHFqODRZRTlRY1N3ajhZRnlsdFFKLWhVV0FrbTJQeFJPbmlzeVNUTThhNDZyRlB3MGVXRGk1eE56Nlo5ZnAxLUZzZUdMSVd6SEFBZUxKT0QycXpjMmFvQ281LUwxZWExZXdrMHhRX2R0ZGM4TFBWQ2hxUQ?oc=5",
    "summary": "San Francisco Dons face the Tulsa Golden Hurricane AP News",
-   "date": "2026-12-21T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6a803ab59b8f1183",
-   "title": "Maine takes on Merrimack, seeks to halt 3-game slide",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT0k1VDZRQXNJbDA4UDdzdl9KcnI0cUdMNmdNNDVjaDdBc2xqb3JyMlIyVUVPRXR5QXI3UHJmcU9rQnd2bW5ERFNIYXVwaHBjTElUSTVfcGUzeGRpbGQ3T0p2OFRJN3JUVXBGckw4dTZRREFIV3ByVXQ5SXliVTJkVmJCN2lOdEd5SmUxNUNCcERDc0lQNlVmbUJoeXVCS1lGVkxNYWZlM2phY2g0ZmNEVlA3TkxxUHd0VEJOOU1RbVU?oc=5",
-   "summary": "Maine takes on Merrimack, seeks to halt 3-game slide AP News",
    "date": "2026-12-21T09:42:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
@@ -9345,18 +9201,6 @@
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1275fdb724419397",
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-   "date": "2026-12-21T09:28:34Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
    "lang": "en",
    "region": "mundo"
   },
@@ -9489,18 +9333,6 @@
    "publisher": "Agência Brasil",
    "feed": "Agência Brasil",
    "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "393e16562da73c70",
-   "title": "Como uma pequena cidade rica em terras raras no interior de Goiás virou peça-chave da disputa global entre EUA e China",
-   "link": "https://g1.globo.com/go/goias/noticia/2026/12/21/como-uma-pequena-cidade-rica-em-terras-raras-no-interior-de-goias-virou-peca-chave-da-disputa-global-entre-eua-e-china.ghtml",
-   "summary": "Terras raras: mineradora de Goiás conquista destaque mundial na mineração Manoel Valdemy Macedo caminha devagar e orgulhoso entre coqueiros, pés de jenipapo, cajá, graviola e abacate na sua chácara de 43 hectares na zona rural de Minaçu, no norte de Goiás. Tudo que existe ali foi ele mesmo quem plantou. Seu Valdemy, como é conhecido, chegou a Minaçu em 2005, como assentado da reforma agrária. Construiu a casa onde vive e cultiva principalmente para o consumo da família. ✅ Clique e siga o canal do g1 GO no WhatsApp \"Olha esse pé de abacate. Olha o quanto é bonito a gente ver o bichinho assim, t",
-   "date": "2026-12-21T10:33:59Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -9721,18 +9553,6 @@
    "region": "brasil"
   },
   {
-   "id": "1a9a873e5421422b",
-   "title": "Agenda de dividendos da semana: quem paga de 21/12 a 25/12",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzk1STR0VXh5S2poZW1pblczZC13NlNCSU1pVEpBd3ZTS0VVS3pwQS1aNW5iVFBoYkoyajhvUmlKU216aTB4eVVud2tnaWdWTEh1ZUsyZUFKX0l0M3FVdE1McGpGbGhKVUo1NFY1Y3E3Q1NQNUE3R0pwXzhyWjZYQXJlN05lWWk1NDVQMWFXOGNVS0hlNVNDTGRXWFlFYjZmaFZGQUd0eDVnOGR6TlF3U0cyUU90Zw?oc=5",
-   "summary": "Agenda de dividendos da semana: quem paga de 21/12 a 25/12 SpaceMoney",
-   "date": "2026-12-21T10:16:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "1c2884c4dc9e7ab8",
    "title": "Day trade: definir a perda máxima reduz o medo, diz trader",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWjVHYmxqTUNqdDViZVUzbXJHUWRzdkpwMkRaVkNSd1BVQVVLNFZubThCN0ZwR2ppZjlOWlhvLVF3ZzNvMkxsQjh5UXVTcWN1amgwcDZSWEdCalhyOXV1NUNpb2hMcDEtb3lzV2xrRkozQ2VscV9tSkZRUmoxM2hPR3lLQzVRVVI1ckJtZnBWS2tRb0lKNHdBQUhVdHQ?oc=5",
@@ -9913,18 +9733,6 @@
    "region": "mundo"
   },
   {
-   "id": "002b601b37b10ba3",
-   "title": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcThaVXNpZmVvYnRWak9INWhhSGtDMkdmZTl4bHpROHdGSTdTLWd2cmg3RTB5VGpfckV6UExZNTliSy0wSXA5NEs3clVIMGxhOUNCODFibmNMSEhma0wyLURLNEtnLXVxam9lUk9qbE9BWVotbFhCLXgxSXVkT3lueEtJT0xtZVNGTkdPaEtRdF9qYmVXSTBicEt5R1ppamdfVXh3X09tT3M0SVFhc2pMT2U3S01zWlluZ3VKcVRyNGoxMUE?oc=5",
-   "summary": "HSBC to absorb Hang Seng investment arm in first major post-buyout integration Reuters",
-   "date": "2026-12-21T10:15:45Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f1799fb3f445a521",
    "title": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
@@ -10009,18 +9817,6 @@
    "region": "mundo"
   },
   {
-   "id": "dc51dae181fe40e0",
-   "title": "Egypt's president and Israeli PM discuss Gaza in phone call, Egyptian presidency says",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEJtdzJQeDlxeEtJOTJnX2RTcVh3SV90blpxNnVrSzI2UVZmNDVHLWZtaWhGYVEyc3J4eWhWVW5uQjZQU09CTFpBZWVqY0Z2UkJLdUluRjlkOFpVdHp1dWpWV2FWOHJQMnI0TXNhR3JJX1pSZWVFelBsQWNsQlN5Y0wzT3ZZaTY4Uk1iWlR4bDdoTGlzOVJzUW53NldmS1F4R2JhR21nRUczYTVwcDFYamRtc1ZjSzFjYVI3ZTVuajRFb0d2c3loT29B?oc=5",
-   "summary": "Egypt's president and Israeli PM discuss Gaza in phone call, Egyptian presidency says Reuters",
-   "date": "2026-12-21T11:04:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c82e9c3830213964",
    "title": "Italy considers joining plan for Rwanda migrant deportation hub",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3dWeHdtNnVzQllOdlpvRW50emZyY2h5UmFCdUdzUVphdTBleWpJeXNyc2FSbFJWOVBGVTJmRXphdzRkSXJOb0RTTzItVjhnekxZdEZFSVVvdVViZmVKWlJsU0N0eV9tbkM3X0dkTFBSYUZqUE5POC1rUW9aVVVjcmdUdEhpSzJvQkNmWWNhbkZfNjBhNDhMOTlvSlllQWJPWEx3?oc=5",
@@ -10050,18 +9846,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lWVldzcHo0bHIxSThFX0NnTnFGdVE0R2FQYlRuaU1LQzYtdUdsejQzYllQR0tyNlAwTmxWS3ZuNlFkQVZidUFIUkxFckJ5X01ITFRMTnFnN0ZzMC1aTEtuV3J4RUZHbnAxWEFtWTc3dEpmOHRpOWIzVjJFblV4b3BtM2N0R2h5SDlITk1RQ3pEeHV3LWFTRkxhNjBwdTM5VnNENGs3TGZpU3RIa2JaWVllRXJHVjRhUE9aRDR2VGpHOGs?oc=5",
    "summary": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project Reuters",
    "date": "2026-12-21T10:47:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6f97e89ccfdd1119",
-   "title": "Nvidia's troubles spur shareholder push for boardroom changes",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
-   "summary": "Nvidia's troubles spur shareholder push for boardroom changes Reuters",
-   "date": "2026-12-21T11:05:56Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10129,18 +9913,6 @@
    "region": "mundo"
   },
   {
-   "id": "fa82a7bd5347fc84",
-   "title": "France’s foreign minister visits Gaza crossing as Israeli strikes kill 7, and other Mideast news",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWdlWExxUFdDbWp4Z2tJMmw3eW4zbmF6SjFlNGRwY2V4Z3MxYjRyeldhMGpzUGNVX2RUMVZLckp6ZUZ6ZmV2UkJ2ZVBKN3AxSjhpY2xLQ3lNLTg4X1NDVjBtMFBXWjRjcGQ1b2E2M1AxOW94RThvVXpHTlJsVGtMa3hvY0hJSnZqd1JQV0I0UEhZYmxBcHF0S0tPTkd5ekI0V0RwZ1Rn?oc=5",
-   "summary": "France’s foreign minister visits Gaza crossing as Israeli strikes kill 7, and other Mideast news AP News",
-   "date": "2026-12-21T10:59:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "cef322aa442af070",
    "title": "How an Olympic snowboarder winning medals for Russia helped spawn a college sports overhaul",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkJKcFRFbExDZW9jYy1LV1NuTGdNdm5PM1BwTGo5ZExwNVJQb09uS3pKeE5fNlNtb0RhWU1DLUl5bVpOSnVjbWs1cC1fUWhjZWZLZGhTUEVJSTR3WHNWc05rWFZYTFBySVc1MGQwTGF3MS1RVjBkc3A0NHlvbXRSQmcxX1diY21yTGR3NDFVc0lOYTJxcTcw?oc=5",
@@ -10158,18 +9930,6 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXJSNnJEM19ieDd4UWpyb1NERmhPdGpGelNtSzVIZy0wN00yeGJkUzFXcGhfUHZzc2c1VmZ5WmJxTVNQdTFvbXRrWkJYWWltNk5WYlgtWUdlamhtWUNNV2I4cFRUUUtGX0FFUXk5MWtrTzNHUFJiZ1Q4LUl1ZlVVYVJScUV3UEVSWTFJSUxMRHhIaXE4cXRjTGFJcFpteDQ?oc=5",
    "summary": "Panthers make a statement with dominant, division-winning victory over the Bengals AP News",
    "date": "2026-12-21T11:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6f7ca3b70a7eddc6",
-   "title": "Coppin State visits Lee and James Madison",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMHM3RWNMa2J6NGJZNVM3TFVaY00xWG5PV2k1bUE2YnFhQ09yZDl0SjJqRkRCMEl1OXEwOHdzbWZjQ3F0eGNPRm54UjdYbUJxcHFNSmluZ09yNzBGYkdaVEo2VlQwdVRNTmhhRlYtNExCMTFucnd4RGVUczh5S3pyQWtmc3hCWFF4bHB2RUsycU5OWFY4QTQ4NEhRa0dGQUR6ZHpMT0R0Q19mdXl1T3N6ckpZeGhUVUhFOE9tbUhoajhCMFZSaFNmUEtxTU5oWHpld0NvTXR6eE5HWTFhN1ItTjBB?oc=5",
-   "summary": "Coppin State visits Lee and James Madison AP News",
-   "date": "2026-12-21T09:57:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -10273,18 +10033,6 @@
    "region": "mundo"
   },
   {
-   "id": "5cf3c131c81b0c7f",
-   "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
-   "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-   "summary": "The market maker attributes stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-   "date": "2026-12-21T11:08:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d173ee94be44290b",
    "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
    "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
@@ -10381,30 +10129,6 @@
    "region": "mundo"
   },
   {
-   "id": "36ecc16dc277f4f3",
-   "title": "Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWxQMnFqOUxneExxV0h4cUhjd0NRbGtHWnlNUGN3N1d3TmhsRGdtRDBmN0Y4QXcydXZlWTBGNFh3N0daUERCRVlwWEFTLURxckIxVXlYVXFYVnBJMWtZRFZFT0FSS3BmdXBtbTlxMVd2cC1iRml5LVNoYmFLTUlmLTZ3?oc=5",
-   "summary": "Petrobras paga dividendos e JCP hoje; veja quem recebe e quanto cai por ação Exame",
-   "date": "2026-12-21T09:00:00Z",
-   "publisher": "Exame",
-   "feed": "Empresas (Google Notícias)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3f7beccf5ce6c1bc",
-   "title": "Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3dGYUJ2SFRxVmoyN2FUN2Y2Z3NqbkFzaDZTaXdUU01mUm9OLVZoS0JnYkFaUWh6ZkZsRFBOZXFKU083VVJRYTRUMS1yYVRGWWpqdGE5VFRaRDhleWFhLUVwcHBZV2c4aE1ZczJyVFpURTVXOENVbE01c0drVHlWN2tCdzJESUpfSk1YVUJPMnJ6emtUNFdLd2JPMDRiQ0swdi1lU2xHdzdDYzdQY3lXRQ?oc=5",
-   "summary": "Petrobras (PETR4), Copel (CPLE3) e mais duas empresas pagam dividendos nesta semana Money Times",
-   "date": "2026-12-21T10:05:00Z",
-   "publisher": "Money Times",
-   "feed": "Empresas (Google Notícias)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c50335cf50a0f1d6",
    "title": "Carro de prefeita de Aracaju é alvo de tiros",
    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/carro-de-prefeita-de-aracaju-e-alvo-de-tiros",
@@ -10441,30 +10165,6 @@
    "region": "brasil"
   },
   {
-   "id": "25577087d799405d",
-   "title": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/economistas-preveem-inflacao-mais-alta-e-pib-e-selic-menores-no-proximo-ano.shtml",
-   "summary": "Os economistas aumentaram a previsão para a inflação nos próximos dois anos e reduziram para o PIB (Produto Interno Bruto) e a taxa de juros em 2027. Leia mais (12/21/2026 - 08h51)",
-   "date": "2026-12-21T11:51:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "56dab9f4d52a0b53",
-   "title": "Casas Bahia tem prejuízo de quase R$ 4,5 bi no 3º trimestre com transição para recuperação judicial",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/casas-bahia-tem-prejuizo-de-quase-r-45-bi-no-3o-trimestre-com-transicao-para-recuperacao-judicial.shtml",
-   "summary": "A Casas Bahia registrou um prejuízo líquido de quase R$ 4,48 bilhões no terceiro trimestre, período marcado pela transição do grupo para o contexto da recuperação judicial . Leia mais (12/21/2026 - 08h25)",
-   "date": "2026-12-21T11:25:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "45afe740d1107ccf",
    "title": "Chanceler da França é o primeiro a entrar em Gaza desde início da guerra",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-franca-e-o-primeiro-a-entrar-em-gaza-desde-inicio-da-guerra.shtml",
@@ -10487,18 +10187,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "881f3b80554c776a",
-   "title": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-futuro-recua-com-inflacao-dos-eua-e-reforma-tributaria-no-radar/",
-   "summary": "Os mercados internacionais davam novos sinais de recuperação após as turbulências recentes, embora persistissem dúvidas sobre o boom da IA The post Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar appeared first on InfoMoney .",
-   "date": "2026-12-21T12:07:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "4301bda804066555",
@@ -10537,42 +10225,6 @@
    "region": "brasil"
   },
   {
-   "id": "9d5acdfeb6fd04d1",
-   "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
-   "link": "https://www.infomoney.com.br/mercados/boletim-focus-projecoes-21122026/",
-   "summary": "Mercado também reduz estimativa de crescimento do PIB em 2027 pela décima semana consecutiva e eleva projeção para o dólar The post Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 appeared first on InfoMoney .",
-   "date": "2026-12-21T11:34:39Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "428ad4441d53dd7e",
-   "title": "Como será o funcionamento dos bancos no Natal e no Ano-Novo? Veja horários",
-   "link": "https://www.infomoney.com.br/brasil/funcionamento-bancos-ultima-semana-ano/",
-   "summary": "Agências abrem das 9h às 11h no dia 24, fecham no dia 31 e só voltam ao normal em 4 de janeiro The post Como será o funcionamento dos bancos no Natal e no Ano-Novo? Veja horários appeared first on InfoMoney .",
-   "date": "2026-12-21T11:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "552fd6269d0d7685",
-   "title": "China mantém taxas de juros entre 3,00% e 3,50% pelo 19º mês consecutivo",
-   "link": "https://www.infomoney.com.br/economia/china-mantem-taxas-de-juros-entre-300-e-350-pelo-19o-mes-consecutivo/",
-   "summary": "A decisão de manter as taxas ressaltou que o ⁠aperto ‌monetário nas principais ⁠economias no exterior limitou a margem de manobra de Pequim para flexibilizar a política monetária The post China mantém taxas de juros entre 3,00% e 3,50% pelo 19º mês consecutivo appeared first on InfoMoney .",
-   "date": "2026-12-21T11:24:29Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "60ed7ef6c09cedea",
    "title": "Fachin já arquivou 30 de cem apurações ligadas ao inquérito das fake news; veja casos",
    "link": "https://www.infomoney.com.br/politica/fachin-ja-arquivou-30-de-cem-apuracoes-ligadas-ao-inquerito-das-fake-news-veja-casos/",
@@ -10597,18 +10249,6 @@
    "region": "brasil"
   },
   {
-   "id": "83ef7481178c9c2e",
-   "title": "Focus: PIB em 2026 cede de 1,70% para 1,69%",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjlRM0MwQXp0QVQzcV9Ib1ZXczQ1S2VhV2ZDS2xoYlBaai1lQl9vRTlESTFFM2UtYnYxUUFlSDlwdTBrUjk2UDhHY3NWSWxYWW9hWnRwNzlwV2ZyeHZxeXA1MWZ6MThrcFRrTThwODRha2w1WjFoSHRrWTgtV3FXdmdaemo1dm1zejdZX0xCWUU1dkRYamJFUG91bG9Ua0l0UjJrMUdFbkNNSWkzVVRXUjhOQdIBwgFBVV95cUxORUM2VVZEeVQ2OUJRdXJvODFJeE5qSDc4QktWbzdzeDNZN1FTZTFKYzJWQXF4VDBod1FRcXpPLUI1c3I3VEFXNHlxR3Ryb3JJNHkwS2oxdTFuREF0d0lQT2xpNWJ3alF1TnYxb3QtSTRlUGloTWl3U041UVJnc0d1QlBNcDlxamU3Sjg2dkFaVmxMQURnWXhlNlJrdEhVb2VQc3hxYk92S1o1ZGREOEI2NnpydEFBT1pBWFJvcHFtUnBGZw?oc=5",
-   "summary": "Focus: PIB em 2026 cede de 1,70% para 1,69% Valor Econômico",
-   "date": "2026-12-21T11:43:42Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4dc9b7f9ec1e4b73",
    "title": "Arábia Saudita diz que ataque ao porto de Jazan deixou um morto e dois feridos",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVk1nSlZlRlpMQ256YzU2YWhxUGxaQXEyTS1GVHlJbVY5a0hlTnlaR2lEbDNvanJ2TnBhTEVyVVFUa0VnZUJmT0E5UXkxYng3dUIwVmg0Y0o3c01kY1pMOFl3Zk4wbmJYWF81OUxVTllBNWlQLUFwY0pMWHJ6YVJVNFZod0dmMFd1VHhlUWlQOUllbXJkMjdRQ2pHVWI2ZENnaHpYOEczZHNOSjFDOUtES2JUTXBXOXpQSVNCYVhSZVFBbFJQVkh0T1VVdzDSAdsBQVVfeXFMTVZzSWFDRDhjWE9CdGJvalJqMmZfQ0c3TnAtS0Q4RnVhVjljSkdYdTh4TGNRVEpkRTZnQkE4VzhrWVNEVkNNYnE5aDFlbEFuU2FIckZIM3pOeHBLVHJjQm40T19xWTgtVXJVTXJGSWJFb2hxSTYyLVdhaTZfOVlkZkN5YUpXMmNPdmk3eWJ5YUpTajdjOHNLYUxGRi1ERVFjVWVoZHcxbXZobDRwTWhOMExnRGNZdFFXdkZFWF9mZVlIT28tZzZxM09hc1pUcG5uMHV0TjhSUXByakpB?oc=5",
@@ -10626,18 +10266,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX0NIdElQTG12dUNoTDFHRTJUNUVrbVoydXdrQlZscUdFUGF0czRXaURnbGRWZkJYX0FkZmw4YmRiaHFHQ3FUazd6Y0FxQUpTdUN1UENFeXF1MDR3Z0JHMktzMWdDNFMzZHFjVDVtaFNfbWFpT2ZDaE4ySFVmYU8yb2w5RU9BME1TY2htazJnQnFyenNtWkR5d2dBcDZLanB0dVJMbVpTMmNrSzlqamVyMUZTNGU2QWRQby1F0gHKAUFVX3lxTE9jaEdieGNUX3ZTTVVFWWJ4X1MwRXF3bDFOWmJxUjNwMmhoVkVDc2FzTDJRcXBqRGtTTG9FWFVmUjA1ckJ4LVRmTWNtbjNWYUhhMHZ4QU05SllydTAxbHAzNmE0SVVHenBKYnRxaDBib3BFMlZnaTVSNml6YjBvN1BMY1A3UTI3SDd6Q1R0TjlVSUs4NFAwNmRoSzN2anBuck9JNEtUQU5ZMUFzZV9Va3dGQk9yNVpUV21sSDJLb0FWTmZJNG9LOTBUcVE?oc=5",
    "summary": "Raízen avança em cisão de negócio de combustíveis; veja agenda Valor Econômico",
    "date": "2026-12-21T11:59:58Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "26de429990fc9bc3",
-   "title": "Em recuperação judicial, Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3º tri",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0g1TlktNzRmMnpDUkRiaUtfT0NMWjVRUHhyZnE3Qy0xeGRIZEpRYTBkNkJvVy11SU54bnFqb2JBTE5CZDBBYWlTMm01b19wa1FtdDR6WUZjbnFUMGMzTTVhZ1FiTXJ2LXhpek82Q0c5WmdES0ZTcF9jalpnTnZDMVkzVG1GQ0xEaTY4RlVEdmlHQ1VRRjFYUEZUcHhzR1dVRFpySm9pcmFFVlI3eVdCUERJODVKLVFwOWEyclpUT3VmcFExbzNnWFVJNlJMUdIB3AFBVV95cUxPSTNwbG4yZU5VaDBrMXdmM085Q0cwalVWV2Z6MnY5SG0tbXZSc1N5T3lNQjBjN3ZQVG8yVlpfWHBxOThYZ3NBUGVONEFZRHV4M1B2SHVFcmlUdnIyMlMzTVoyaVpOMW84NmM3X25qbWZ4Q2g0bktyMGhKUEFmanBUTnpETEtYTzlzTUNnd3A3WEN6bnRsYzJmVjh3OEdCZFJweGkzWmdITDdCZ1FaamRzRmdTTTBzQkxyX0tlZFNsakxNT3ExaktpYm83MkFqbVVocHRpMXB5Q0lORjVf?oc=5",
-   "summary": "Em recuperação judicial, Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3º tri Valor Econômico",
-   "date": "2026-12-21T11:31:56Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -10741,47 +10369,11 @@
    "region": "brasil"
   },
   {
-   "id": "60fa959c653d3262",
-   "title": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OcWRvZjNteVFDa0NYT1NKdDlwTzFBeFBFODA1NWxkS0txckpuNVFTeHp6OFpjVEF6V3NEa2RDdjV6OTJ4OTBOY1pUTjZKR2FQMWJTVzNoN1Q3YWY1UjZSRTJCYUd1elpaaVMwNTYyWjZMbWR4Sy05TzNHRdIBgAFBVV95cUxNYTlfX1V4UElEN0Y2cjV5NVJaM1JQR3VCemp4NHVqZGVSM3NTeU1kbjM5TjlLMHdQdjhNeVJRenJCRzk4M0lhd2F2OU9pLWppVTB1YUwxU2NyYXIxcDBJbTZZUkNoS3Z0Uk9rNGwyMXVESXo4YzZmcWw5b3ctWm1RUA?oc=5",
-   "summary": "Boletim Focus eleva projeção de inflação e reduz estimativa da Selic para 2027 InfoMoney",
-   "date": "2026-12-21T11:34:39Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "bd4c937f3bf70ba1",
-   "title": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzhqYUFEdnlnaUthek5Zd1MxM25xel82NmRjWWZ6cThCUC10UXAwVGxKdTBLVjFEWkU0MHk1MlZ0Yy1TdEZYeThNdWt6S2dPZjJCbXVpcXhiVlFYUmFmTTR6NTZXcUNZQjBSdEtqVm1lZEF0NjVXRWUxTVNwQzhNbXRaS0ZXWkdBSWEyQ0JrNGhJQ1F4RkNFZ3BCR2dyR2F2aFVEa2YwVEU2QW5YMmNzR9IBtgFBVV95cUxNeHdoMWVaeG5hTF9vU1czM0xaS2FkTjA0RElrR2FweXFLV0FycFpmRkljWmV4SXdPR0NBUmF3SzBVUzJNZWpiTWdXSks5eWdhUHhKbmdhcnYzZ2p3SjdKaGJNOGJFTjFTS05vRDZDOG9Qak1zbHFoM25xTERpcE5WRmFrM1dlVnF6bnJYMDdIS2pXSEdMRmJaemh4X1Q3Ni01YlhJRU5mcGVwSE9LWkd2S3dqbFZuQQ?oc=5",
-   "summary": "Ibovespa Futuro recua com inflação dos EUA e reforma tributária no radar InfoMoney",
-   "date": "2026-12-21T12:07:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5f63d504224fd5ce",
    "title": "Trump anuncia relatório e afirma que as eleições nos EUA ‘são fraudadas’",
    "link": "https://www.moneytimes.com.br/trump-anuncia-relatorio-e-afirma-que-as-eleicoes-nos-eua-sao-fraudadas/",
    "summary": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta segunda-feira (21) que as eleições no país norte-americano &#8220;são fraudadas&#8221;, horas depois de anunciar a apresentação de um relatório sobre possível fraude eleitoral e possível interferência estrangeira, no âmbito de suas denúncias após os resultados das eleições de meio de mandato de novembro. &#8220;Isso é algo [&#8230;]",
    "date": "2026-12-21T11:59:54Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5d16da5459673fc7",
-   "title": "Economistas pioram projeções para inflação e PIB de 2027; veja o Focus desta segunda-feira (21)",
-   "link": "https://www.moneytimes.com.br/economistas-pioram-projecoes-para-inflacao-e-pib-de-2027-veja-o-focus-desta-segunda-feira-21-igdl/",
-   "summary": "Os economistas ouvidos pelo Banco Central (BC) aumentaram as expectativas para a inflação de 2027, mostrou o Relatório Focus divulgado nesta segunda-feira (21). A projeção mediana para o Índice de Preços ao Consumidor Amplo (IPCA) do ano que vem subiu de 5,32% para 5,38%, em uma piora que se espalhou à frente. Isso porque, para [&#8230;]",
-   "date": "2026-12-21T11:41:03Z",
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
@@ -10801,72 +10393,12 @@
    "region": "brasil"
   },
   {
-   "id": "f38477d472f30509",
-   "title": "Ibovespa acompanha Boletim Focus e marco da IA no Congresso hoje",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUx3SWNqS19wMkY5RlA5VHVxX1JHcGdaZjFYWWZ6TWtnekVCOGhjXzUwbGFIQUVDQkp2ZndXbndNMjA3eno2WWN1dnliYWduSDBGY1RxZFNtbWtGT0ZUVndwdVF3V1J1Z3llNWlzTnoxNDVhc29tTHRvbEd3cHVKRWlvaXRVNEdjbTFZRlBsejBjWm40X2g5dE9ZQlZuclczZ3MwRFpCd1Rmbksx?oc=5",
-   "summary": "Ibovespa acompanha Boletim Focus e marco da IA no Congresso hoje SBT News",
-   "date": "2026-12-21T11:58:06Z",
-   "publisher": "SBT News",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "8af10a12626d6d13",
    "title": "Uma ação, 47 tokens: o risco de dispersão que a B3 precisa evitar na negociação 24 horas",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkE1YVZTQTFuMzVIMUwwb0NsanRzV1FqWWR2UUxVWHlrRF85TXkyRFVVMmc3SkpkQzMtM3BtUkd6VE94QlNJN3FucWN3aVFmWFFuNVBPc09HTGhkU2NpS3hHcWFqZVk4eWEyLWgzbS1XZG1fdGpaRVhuZEo0Q3ZWTi1ybklDTmNVMU5DSTgwT1RrSWRwY19jSzdhWmVtTUR3TEJXczlSbVUtZ3hFQjcxZmNObHVtNUQ2dW5udjRZZHcxS3gyUDVrbmwyOA?oc=5",
    "summary": "Uma ação, 47 tokens: o risco de dispersão que a B3 precisa evitar na negociação 24 horas Finsiders Brasil",
    "date": "2026-12-21T12:01:09Z",
    "publisher": "Finsiders Brasil",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "739695a471cbeaf5",
-   "title": "Selic a 13,75%: três ETFs de renda fixa da Investo",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT1diR2l6UEI0QTk3T1NwcElMOERnaDFuczVZWVBsbV9UOThoVGVqbE1qQzlPTjhQWnNPRFpQbHdWbHhHMVR3Qkw1U1VtbjA1bnk4MGFUTHBndHNmMm1MUHRNRmxoUHRobmZMUW1VNXlYcnpsYTdhNWF2X1BfaWFYa0pB?oc=5",
-   "summary": "Selic a 13,75%: três ETFs de renda fixa da Investo SpaceMoney",
-   "date": "2026-12-21T12:07:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fd52f94bcd3d71b3",
-   "title": "Tecnologia puxa bolsas da Ásia e PCE guia semana nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYXZGSFhPTVQxZVNad2xPRk1ueWFaS3NNNmllSEdHUC1GYm52VmJyMV9FdTdfbHdIS0VPblFKallDQTc3Yzh6Z09tOGlqaWhRcm9pUGFjLUZBbFFQUGdWYVZUWG1YSVpyOTNVZEJneHZqZlRtR29JNHU0OGNwcjQ1TVRWa1ZmTWhveFE?oc=5",
-   "summary": "Tecnologia puxa bolsas da Ásia e PCE guia semana nos EUA SpaceMoney",
-   "date": "2026-12-21T11:33:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "50682fafceec5f71",
-   "title": "Mina em Goiás vira ponto de tensão entre EUA e China",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWhMVk4ta2d1THJPalRlNlkzOVc1dkthUzI4WFhnM1ZoaUpfVXF6ZFp6VzN1RFZ0MTl4azNMNl91QVYyQ1BadXhwQzVOamZONXhwTndSNFY0NDFsY3R3TE02cHp3MERGaG1lNklLcXFmbkx4TVo2dEw5NmRBZmJsRTVn?oc=5",
-   "summary": "Mina em Goiás vira ponto de tensão entre EUA e China SpaceMoney",
-   "date": "2026-12-21T11:39:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "cfc4ec29514e83cf",
-   "title": "Quem paga dividendos hoje (21/12): veja a lista",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDBWNzdNcEE0c2d0cUU2ZkNjang4QTVkMHBTbDNLRm5pXzhmcTdTUmdXS09OUEhBcmJ2X2M3VWVRRDlDaVZObFJLX3g5a2ZuVEJEREJGWnJ3V1kxdzVLcENYQ0xHT1VrME5aVUx2a1piVmNWYmk0enM3ZjdxOGR0d3V1WmllYTAyLVg2MkVteTdSdnhUWEo3UFRET0Fzbjhyb1RaLXRjTzgtYXhn?oc=5",
-   "summary": "Quem paga dividendos hoje (21/12): veja a lista SpaceMoney",
-   "date": "2026-12-21T11:54:00Z",
-   "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -11053,18 +10585,6 @@
    "region": "mundo"
   },
   {
-   "id": "a5ea98e34f947431",
-   "title": "Sterling nudges up versus dollar, falls against euro",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWm5JV1pvck1wQWxBd2hqdmp1eU9jUnRpMFh5dFdVR3NoUUY2NXpsVkIzcm5FSFIycmlnOWhBcXZYQmxEaG16RHdGcGRDcEhxT2JWMk04REZfM3BTVU9IS0pRNklmNzQxbkVCVzFPdGZDNFhCb0tFS2dwemNXNVhTbjdIYWE5LXVlX0tuOU5ONGhaXzBoNmRDaVlXcmg?oc=5",
-   "summary": "Sterling nudges up versus dollar, falls against euro Reuters",
-   "date": "2026-12-21T11:45:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "1adf04898f944924",
    "title": "COMMENTARY: From online betting to AI, legal battles could reshape the rules in 2027",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnA4T1h0Y05kRmVQVG81Y3VnRzFtUWZGWnhVSVUya0d4R2QwQi15UXVkYW5YZFM2bHFsR1lQTk9WUUZ6c3h2c2wtSXRLM2pxOENGcFBEQ3NFd0lUdFdKWXZKMnhWTWR3eXExSDRnWHlHb1hCWVQweDdDVEtZWXRzQkRabFlncm5ETmdIazNGRWJTdGVyYUdwMlZNRVZrRGw4MTVmVFZ2NWVVcnhhcXc?oc=5",
@@ -11077,35 +10597,11 @@
    "region": "mundo"
   },
   {
-   "id": "8c00dc3a8a8af0e4",
-   "title": "Puma turnaround troubles raise prospect of further cost cuts and investor support",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
-   "summary": "Puma turnaround troubles raise prospect of further cost cuts and investor support Reuters",
-   "date": "2026-12-21T12:06:25Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c7f54fedfeb61273",
    "title": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFh0S3dGR2hTaW93dS16ZWFzQ2ZFSmJnMVRJMjRPRUEwSHVKWXFJZ0NRMUx6eHdEYkJ6bEdsdVZhZXliMFlHdF9vWXJySDQzbDNwSDlsc2J3ckY0SDNtLXhwbXk3V1JVWWFYY0sycWFRcUpIdWZJN205Zmh2VFpiZWV1Rk5oZmNVOTBTSHlEYklaZjllYkZOUkJwc3ZON2trUVlVZnl0TnhIOGlwRkNhRUlB?oc=5",
    "summary": "Anglo American wins appeal ruling in Zambia lead poisoning lawsuit Reuters",
    "date": "2026-12-21T11:33:29Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "de0f77eeb2addfea",
-   "title": "India's November infrastructure output rises 4.5% on-year, slowest pace in six months",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTnkyWk51SlZqSzM5NENZTlFvcFJXMTd4aU5pT3hkOWNVN2xydGw2TWduT2wwN0NFWTRTbkpEU1VYSHRKX0RkN0c5ZUFDTHc3Y05UUkxrSkZ5WXlRbUpqY19EWGx4dnZocURWXzludEZvZk91cEFES2tVamkzOTNPVlVaXzVLQVR5aWFWYjJTV3dZUlo5RnJPTDhYY0JGZw?oc=5",
-   "summary": "India's November infrastructure output rises 4.5% on-year, slowest pace in six months Reuters",
-   "date": "2026-12-21T12:00:48Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -11161,35 +10657,11 @@
    "region": "mundo"
   },
   {
-   "id": "e3ee9980e3956364",
-   "title": "Poland tells state firms to boost cybersecurity spending amid growing threats",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2ZIeDlCcDBmak5xRERXSjBndVZwWF9GOVVYVXBpQnJSX1FORDhHZnRYTFFySmVLSHpUZmFlLXhnZUZwRktRbkUzTmk2bzRFWW9IWVNkdlpkUXl3SThYMlJvb0tqOFlNVWJBSXJuQmlVODlMcTFWY25lZmVHOUFNMjBBX0FYSWtsNE1oN0tSSWpsWTVFYVNzcUFLbWMyWG94YjJDUXdRLWUybmhSajE1S2NoUWRvMnFpUUJwNGZ3?oc=5",
-   "summary": "Poland tells state firms to boost cybersecurity spending amid growing threats Reuters",
-   "date": "2026-12-21T12:02:52Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "3051d12ba574b570",
    "title": "United States to host Billie Jean King Cup Finals from 2027",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTG1xYThFa0NvM0xHNW1ZbHA2aHpBdEtaanZndE5OUDM0OE8wel95UGk3a01rTnpURXRETnV3NlMtamJMQ2c0dmMtcWtwd0hMeUFqQ1hQU1doVXBZZVBaQ1owTm1VeXlKWGt0QkFyclBQQWlncDBVUXdqdEg3cXJDRUlQcDFOaE9DMlVSNXdFTXdSNnp5S0NCZUVyZGNtNV9vQmdR?oc=5",
    "summary": "United States to host Billie Jean King Cup Finals from 2027 Reuters",
    "date": "2026-12-21T12:08:02Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c4a6db3f91958869",
-   "title": "DuPont to buy Nelipak for $1.63 billion",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ1ZoMG1uOHVGWDBwNkJaMldhWVVGRnphZXhyNWNSU0M1MkNEYTIxaWdXMWdVeG1kRl83Q1N6WVROZ2NlTjVwQ3FMbkM3MFVhbThoMGxteDdaeWdRZjdoRWY2Rm5hUjdTZGkyZGNQeVQzekI4YVg4Z2xZeDlzbWNSb0pHSnNzM0JrQ2F5OFdvOA?oc=5",
-   "summary": "DuPont to buy Nelipak for $1.63 billion Reuters",
-   "date": "2026-12-21T12:01:34Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -11233,30 +10705,6 @@
    "region": "mundo"
   },
   {
-   "id": "7a3286a38e711f1b",
-   "title": "FIFPRO warns of mounting workload pressures on women footballers",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONEFsaF9MNi0tNEhPRFAwblB0N0pGQVJuN0d4NXhuQnVjcDlpVGhwczlweGRKc2xHMlhZZ2trR1pic0s3c2QzY1AwUWhod3JwaEljc3RnNy1yUEJtcFY3OE1SOGRvLS1vR0I0TjI2cVJYVnNSUzhSeTVueTB6YnhXVGtRS2EzMUVyYXpzOVlsQjNyaDZBUmpYN3VfWVFpQWw2STdwSWw3R0ptRFZC?oc=5",
-   "summary": "FIFPRO warns of mounting workload pressures on women footballers Reuters",
-   "date": "2026-12-21T11:09:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f9612702a6714d6a",
-   "title": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGhqTHZucTU5V2RLX0dxSU1IXzdHZWwtVGJsX1ptbDFKMWVrOG1UZXg2b2ZEdUNjQmE5Vk42LTZ3QllHZmQ1dzg4bkUxU3VwSjJUWUZlM0JkaXQ2VFpWeWdNcGwwbm0tRDNOeWRCREtYai1iMDJzenBZaW1aUG52UlZCSzFMZzBUaWQ1bXFXX0JuMXE1Wl93d0UtUnlrWHBuZTVKOVRRR1RkdTBIa2Uxei1TSGdMVTJwUm9WQjV0NkV4cnBDd0JF?oc=5",
-   "summary": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says Reuters",
-   "date": "2026-12-21T11:53:24Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fdb557406d6f8190",
    "title": "WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODcwVnpUZklqZkxPNGR4Um1ycGZFVzlrdHBBak56QlUyVzFoTU9nY19ZX0V2aU5yMjV5Wm03ZWRwS3JzN3hZVzJmZVB3emNwX0ZJVkJzZlNRdmFRc0FzWnJJQVpXa0pSWUlYbUpHckhuZVdiM2JpSmtyeHJLbXZhcmNHVjNmMW5lcWJPclZ4ZWpyQXVIMlNVSHhlMVZrQVVL?oc=5",
@@ -11274,18 +10722,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlV3WnR3Z0ttaUQ2ajRfaGEwb3BKR0NxXzFqSFprZUo4NUM2RG9UNlFpN3gwdDhDQk5JNmk2ZVpRZ2NOdzFMdzVBbVZ4TUwxNW9uV2pINWk3cVFyZzI1ZXdPZElnendRNXA1ai1ZdlpDWGVCaGlSRFlFMDdpc29xSXdXTXNFOEMtWE4zM0hzcW5kWUt1Y3lBQkRZS0puVkZZdmU4bmo5Z3ZWNHJt?oc=5",
    "summary": "Meet Dorothy, Karen and Travis: The AI agents we sent to catch scammers AP News",
    "date": "2026-12-21T12:12:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1db766ceec776821",
-   "title": "Pasha leads Bryant against George Mason after 37-point showing",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcU1oYWlUUG1KVHRjSGphSGxTQV9ad0YtODAtQUFzM2dXbTlsR3YzVUlkdkVwZVhHOTFFdkRnS2VvaEswbUhYZUxMcHVMalo2TmFZMVNDR2htb21LNWYzRmgwRlJweGVKRXd0UFNnQjd3eXlvRENObDJhOENEVnNQUHU5ZHNUSzBNaFZXZmRUaXN3RDIteUN0ME1QWUx4RzcxeDh0SU1vRmdvV09NczU2QnhUaDBzZkliekxqdDV3YUp6QzZWOUl1N0pNT2JmNnhmeWRXeS1xRWxTalEyYzZkV3gwbDZ5enJGWWdlVFQ2V2ViclFSTlE?oc=5",
-   "summary": "Pasha leads Bryant against George Mason after 37-point showing AP News",
-   "date": "2026-12-21T11:19:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -11317,30 +10753,6 @@
    "region": "mundo"
   },
   {
-   "id": "28a1b3b04d77c4a9",
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "date": "2026-12-21T11:21:05Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0dba65d184ccdf0c",
-   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-   "link": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-   "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks.",
-   "date": "2026-12-21T10:43:28Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "9a910e48c615f0e9",
    "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
    "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
@@ -11358,18 +10770,6 @@
    "link": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
    "summary": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadline More than half of people sleeping rough in England were offered a route off the streets in the second month of Andy Burnham’s landmark programme to get everyone in by Christmas. Government figures show 5,800 people sleeping rough were offered a bed or support in November, an increase of 2,494 compared with October. An estimated 9,369 people slept rough across England in September, the latest month where data was available, meaning about six in 10 were offered the support. Continue reading.",
    "date": "2026-12-21T11:25:56Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5c95d9be51db996a",
-   "title": "Mike Johnson warns of ‘harmful lawfare’ after overriding Trump’s Epstein veto | First Thing",
-   "link": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
-   "summary": "Departing Republican House speaker expresses concern over how the bill was formulated. Plus, can the world’s most colossal trees survive an era of megafires? Good morning. Good morning. Mike Johnson, a staunch Donald Trump ally, has defended overriding the president’s veto of the Epstein Files Transparency Act, saying he weighed “the sum total of everything”. Still, Johnson echoed Trump’s concerns over how the bill was drafted, warning it “opens the door for needless and, I think, harmful lawfare”. The act requires the US Department of Justice to release remaining records on convicted sex offe",
-   "date": "2026-12-21T12:11:49Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
@@ -11413,35 +10813,11 @@
    "region": "mundo"
   },
   {
-   "id": "da69fb83420086cc",
-   "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-   "link": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
-   "summary": "The government orders an investigation into the death of a protester as Hezbollah talks down fears of sectarian strife.",
-   "date": "2026-12-21T11:59:08Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0fb7ec81740b2e4a",
    "title": "Manchester United fans watch their team sink to 90-year low",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
    "summary": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
    "date": "2026-12-21T11:43:14Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c143722d244c3c70",
-   "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-   "link": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-   "summary": "Demonstrators condemn new Victoria government&#039;s plan to dump groundbreaking treaty 12 months after signing.",
-   "date": "2026-12-21T11:34:23Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -11459,9 +10835,81 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "9ead196c47fd572d",
+   "title": "DDD.V - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWwyVGNJcnNSSWFaYVlqamZ6MDhVekdCQm9xWHVmdE1Kc0lTaEZaSU5JNGdkMGg1M3pxdDhEZHFpTTQ2cElBZzRERTNtdnBQLXBBWFJFaXYxVUpSZ0VUVHJfa0VsaGhfNmJsdDROdWtFeG9SWEVPR1RzSjU5VFVWeEE2Szc2UFVPVVlrMEJB?oc=5",
+   "summary": "DDD.V - | Stock Price & Latest News Reuters",
+   "date": "2026-12-21T10:41:56Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e48564469f6ffa65",
+   "title": "Adidas AG (ADSGn.DE) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FbHJ2UDRWM05MTTFHb0JId3pUdnd1Q21GQTdoNXJ2U0NIREhSMUkwLWU0QjdjaTEtT2VEWll0T1VES2lBQlh6dW1Bck9uYkxRcGt1LVd5cVVGNDJEMFFJNQ?oc=5",
+   "summary": "Adidas AG (ADSGn.DE) | Stock Price & Latest News Reuters",
+   "date": "2026-12-21T10:54:24Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "080065ad672c8b60",
+   "title": "Reuters Misinformation Monitor",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWmp4R21nMUU1cjNhTmpOUTUzZWRPSm5aSHZ3dy1TTENyUnFfeW5SRGoyOGxKUlpaRWk2MENpb0c2NVpUN0hJSUZ4cnU4ZE9GQ1ZHbUI3VU1jVEcwMjRHNFpGZldweWx6YWpYTEtERFhoOTA1dEZLMkNUZV80dzRkNmNlWXZIZUtqSk5jN21GazFtVEhwTDRzaVlaQzdqMmhXdWF3Ty1FNjZoenBhTmxBUkFidWM0RkhDUEllQjlfVW5Ea2JsaGxyTzROeURlRWh3aTJPMGItRzI5ZlhObncyQ3ZiVEVoTjg3MmxKcFhiZzJFTUQxNTBWVW9raTlxYmpfNlNfSnE4U2g4bGpHWnZvSFR2ZWk?oc=5",
+   "summary": "Reuters Misinformation Monitor Reuters",
+   "date": "2026-12-21T11:02:30Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "a2b620b5cf5e4dc2",
+   "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
+   "summary": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+   "date": "2026-12-21T12:13:02Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f5fc6c5af73a4842",
+   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+   "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+   "summary": "Pyongyang has carried out six nuclear tests, has an estimated 60 warheads and has missiles that can reach the US.",
+   "date": "2026-12-21T12:12:28Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "09dc7d4505e23a43",
+   "title": "‘Door to Gaza is open’: French FM calls on Israel to lift blockade",
+   "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+   "summary": "Jean-Noel Barrot demands more aid, diplomacy, transparency as Israeli military continues hostilities.",
+   "date": "2026-12-21T12:12:28Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-21T12:19:11Z",
+ "ultimo_ciclo": "2026-12-21T12:33:35Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -12537,13 +11985,21 @@
    "fontes": [
     "InfoMoney"
    ]
+  },
+  {
+   "em": "2026-12-21T12:33:35Z",
+   "titulo": "China mantém taxas de juros entre 3,00% e 3,50% pelo 19º mês consecutivo",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "InfoMoney"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 471,
+  "total": 475,
   "dia": "2026-12-21",
-  "hoje": 23
+  "hoje": 27
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -13002,6 +12458,42 @@
    "problemas": [
     "[grave] corpo_pt: O valor R$ 1,889 bilhão não consta no material; o número correto informado nas fontes é R$ 1,89 bilhão.",
     "[grave] corpo_en: O valor R$1.889 billion não consta no material; o número correto informado nas fontes é R$1.89 billion."
+   ]
+  },
+  {
+   "em": "2026-12-21T12:21:31Z",
+   "titulo": "China ameaça adotar medidas após Senado dos EUA aprovar controle de chips",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T12:24:13Z",
+   "titulo": "STF prepara julgamento sobre a constitucionalidade das emendas parlamentares impositivas",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T12:30:27Z",
+   "titulo": "Casas Bahia registra prejuízo de quase R$ 4,5 bi no 3º trimestre de 2026",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: O valor exato de R$ 4,48 bi não está confirmado; as fontes apresentam variação entre R$ 4,48 bi e R$ 4,5 bi. O material indica apenas \"quase R$ 4,5 bi\".",
+    "[grave] corpo_pt: Casas Bahia não está listada no Ibovespa; a afirmação não consta no material e é factualmente incorreta.",
+    "[grave] linha_fina_en: O valor exato de R$4.48 bn não está confirmado; o material indica apenas \"nearly R$4.5 bn\".",
+    "[grave] corpo_en: Casas Bahia não está listada no Ibovespa; a afirmação não consta no material e é factualmente incorreta."
+   ]
+  },
+  {
+   "em": "2026-12-21T12:33:35Z",
+   "titulo": "China mantém LPR em 3,00%/3,50% pelo 19º mês consecutivo",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: Afirmação de motivação que não consta no material; a decisão foi anunciada sem detalhar as razões.",
+    "[grave] corpo_pt: Conclusão apresentada como fato não confirmada pelo material; o comunicado não especificou esses efeitos.",
+    "[grave] contexto_pt: Menciona cortes iniciados em 2022, informação que não aparece no material.",
+    "[grave] corpo_en: Afirmação de motivação que não consta no material; a decisão foi anunciada sem detalhar as razões.",
+    "[grave] corpo_en: Conclusão apresentada como fato não confirmada pelo material; o comunicado não especificou esses efeitos.",
+    "[grave] contexto_en: Menciona cortes iniciados em 2022, informação que não aparece no material."
    ]
   }
  ]
