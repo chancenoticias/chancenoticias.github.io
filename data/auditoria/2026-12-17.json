@@ -1,0 +1,536 @@
+{
+ "dia": "2026-12-17",
+ "total": 50,
+ "contagem": {
+  "publicar": 17,
+  "corrigido": 11,
+  "barrar": 22,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "senado-aprova-mudancas-na-reforma-tributaria-para-agro-e-reciclagem-147022",
+   "titulo": "STF forma maioria para manter início da reforma tributária em 1º de janeiro, enquanto Senado aprova mudanças",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido sobre o STF ('STF forma maioria para manter início da reforma tributária em 1º de janeiro') não traz nenhuma informação sobre 'transição gradual prevista até 2033'.",
+    "[grave] contexto_pt: Informação sobre 'transição gradual até 2033' não consta no material das fontes fornecido.",
+    "[grave] corpo_en: Informação sobre o ano de 2033 não aparece no material fornecido pelas fontes.",
+    "[grave] contexto_en: Menção a 2033 ausente no material das fontes.",
+    "[leve] anote_pt: Evento com data já passada apresentado como agendamento futuro no quadro 'Para anotar'.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-16T10:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-16T10:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "congresso-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-72757c",
+   "titulo": "Congresso aprova Desenrola 3 com compra de dívidas pela União",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material fornecido não menciona que o programa foi lançado em setembro de 2026; trata-se de informação externa não sustentada pelo texto base.",
+    "[grave] contexto_en: O material fornecido não menciona que o programa foi lançado em setembro de 2026; trata-se de informação externa não sustentada pelo texto base.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-16) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-16) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "china-e-eua-trabalharao-para-prorrogar-tregua-comercial-6c9cb3",
+   "titulo": "China e EUA trabalharão para prorrogar trégua comercial",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona conversas em Miami nem encontro de líderes; a inclusão dessa informação detalhada sem base nas fontes viola a regra de nunca inventar fatos ou detalhes não presentes no material.",
+    "[grave] corpo_en: Versão em inglês contém o mesmo detalhe não confirmado pelas fontes sobre conversas em Miami.",
+    "motivo: O rascunho inventa um detalhe geográfico e de encontro ('em Miami', 'entre os líderes') que não consta no material fornecido pelas fontes, exigindo reescrita estrutural do corpo da matéria."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-definem-h200-da-nvidia-como-limite-para-venda-de-chips-a-china-6ce25e",
+   "titulo": "EUA definem H200 da Nvidia como limite para venda de chips à China",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O texto menciona que a Procuradoria de NY investiga a Nvidia (conforme Valor Econômico), mas essa informação essencial foi totalmente omitida no rascunho, apesar de constar no material das fontes.",
+    "motivo: A matéria omitiu um fato importante confirmando a investigação da Procuradoria de Nova York sobre a Nvidia, informação presente nas fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-reduz-projecao-de-crescimento-do-pib-de-2027-para-0-7-8632b8",
+   "titulo": "Ibovespa Futuro sobe com Relatório de Política Monetária do BC",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: números que não aparecem no material: 0.68, 167740 (violação da regra de nunca inventar números sem base no material).",
+    "[grave] anote_pt: data não consta no material fornecido das fontes.",
+    "motivo: O rascunho inventa cotações e pontos de índice de mercado (Ibovespa Futuro, 0,68%, 167.740 pontos) que não constam em nenhuma das fontes do material, além de incluir evento futuro sem base nas fontes fornecidas."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-decreta-a-liquidacao-extrajudicial-da-bk-instituicao-de-39e835",
+   "titulo": "Banco Central decreta a liquidação extrajudicial da BK Instituição de Pagamento",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] contexto_pt: O material fornecido não menciona estatísticas sobre o número total de liquidações decretadas pelo Banco Central em 2026. Trata-se de dado sem base no material.",
+    "[grave] contexto_en: O material fornecido não menciona estatísticas sobre o número total de liquidações decretadas pelo Banco Central em 2026. Trata-se de dado sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "california-policia-recupera-chips-da-nvidia-furtados-avaliados-em-us-2-d406a5",
+   "titulo": "Califórnia: Polícia recupera chips da Nvidia furtados avaliados em US$ 200 milhões",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho afirma que houve prisões, mas os títulos das fontes informam apenas a perseguição e a recuperação dos chips, sem menção a prisões.",
+    "[grave] sabemos_pt: Afirmação não confirmada pelas fontes disponíveis no material.",
+    "[grave] corpo_en: A menção a prisões não consta nas fontes fornecidas.",
+    "[grave] sabemos_en: Afirmação não sustentada pelas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Autoridades policiais na Califórnia interceptaram um caminhão e apreenderam uma carga de chips da Nvidia estimada em mais de US$ 200 milhões.",
+     "A operação policial envolveu uma perseguição nas rodovias da região após o furto dos semicondutores de alta tecnologia.",
+     "A investigação prossegue para esclarecer a totalidade dos envolvidos na ação criminosa."
+    ],
+    "sabemos_pt": [
+     "Autoridades policiais na Califórnia interceptaram um caminhão e apreenderam chips da Nvidia avaliados em mais de US$ 200 milhões."
+    ],
+    "corpo_en": [
+     "Law enforcement authorities in California intercepted a tractor-trailer and seized a shipment of Nvidia chips valued at over $200 million.",
+     "The police operation involved a freeway pursuit following the theft of the high-tech semiconductors.",
+     "The investigation continues to identify all individuals involved in the criminal activity."
+    ],
+    "sabemos_en": [
+     "Law enforcement authorities in California intercepted a tractor-trailer and seized Nvidia chips valued at over $200 million."
+    ]
+   }
+  },
+  {
+   "slug": "omc-autoriza-painel-para-analisar-tarifas-dos-eua-sobre-produtos-brasi-7d70b7",
+   "titulo": "Governo brasileiro avalia positivamente decisão da OMC sobre painel de tarifas dos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona nenhuma declaração do ministro da Fazenda Dario Durigan sobre o assunto. Atribuição de declaração sem base no material.",
+    "[grave] corpo_pt: O material diz que são 'Ao menos 19 membros da OMC'. Erro de contagem/número.",
+    "[grave] corpo_en: Trecho em inglês espelha a fala inventada de Dario Durigan, sem base no material.",
+    "[grave] corpo_en: Erro repetido em inglês, o correto segundo o material é 19.",
+    "motivo: O rascunho inventa uma declaração inteira atribuída a uma autoridade (Dario Durigan) que não consta em nenhuma das fontes fornecidas, além de errar o número de membros da OMC (citando 18 em vez de 19)."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "bce-eleva-taxa-de-referencia-em-0-25-ponto-para-2-75-ao-ano-b9d4ce",
+   "titulo": "BCE eleva taxa de referência em 0,25 ponto, para 2,75% ao ano",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes não menciona conflito no Irã. Trata-se de informação sem base no material fornecido.",
+    "[grave] corpo_pt: A menção ao conflito no Irã não consta nas fontes fornecidas.",
+    "[grave] linha_fina_en: O texto em inglês repete a menção ao conflito no Irã, que não está no material.",
+    "[grave] corpo_en: O texto em inglês repete a menção ao conflito no Irã, que não está no material."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "O Banco Central Europeu aumentou a taxa de depósito para 2,75% ao ano, em um movimento para conter pressões inflacionárias persistentes.",
+    "corpo_pt": [
+     "Na quinta-feira, 17 de dezembro de 2026, o Banco Central Europeu (BCE) decidiu elevar suas principais taxas de juros em 25 pontos-base. A taxa de depósito subiu para 2,75% ao ano, retomando o ciclo de aperto monetário para combater a inflação persistente na zona do euro.",
+     "A alta ocorre em meio às pressões inflacionárias e uma semana depois de o Federal Reserve também elevar suas taxas. O Índice de Preços ao Consumidor (CPI) da região registrou 3,7% em novembro, ante 4% em outubro, bem acima da meta de 2% estipulada pelo banco central.",
+     "Analistas e operadores consultados por agências internacionais apontam a expectativa de que este pode ser o último aumento do ciclo atual.",
+     "A decisão ocorre em um cenário de aperto monetário global, na mesma semana em que outros grandes bancos centrais adotaram medidas de alta de juros ou mantiveram posturas restritivas diante do atual ambiente macroeconômico."
+    ],
+    "linha_fina_en": "The European Central Bank increased its deposit rate to 2.75% per year, moving to curb persistent inflationary pressures.",
+    "corpo_en": [
+     "On Thursday, December 17, 2026, the European Central Bank (ECB) decided to raise its key interest rates by 25 basis points, lifting the deposit rate to 2.75% per year as part of its ongoing monetary tightening cycle.",
+     "The hike follows inflationary pressures and comes a week after the Federal Reserve also raised its rates. Eurozone consumer price inflation slowed to 3.7% in November from 4% in October, remaining well above the central bank's 2% target.",
+     "Analysts assess that this may be the final rate hike of the current cycle.",
+     "The decision aligns with a broader global tightening trend among major central banks as they navigate persistent inflationary pressures."
+    ]
+   }
+  },
+  {
+   "slug": "banco-central-aponta-chance-de-67-de-estouro-da-meta-de-inflacao-em-20-599955",
+   "titulo": "Taxas dos DIs caem após Banco Central revisar projeção de alta do PIB de 2027 para 0,7%",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não menciona Paulo Picchetti nem traz essa declaração sobre recessão. A citação e o nome do diretor não têm base no material das fontes.",
+    "[grave] corpo_en: Versão em inglês repete a atribuição incorreta ao diretor Paulo Picchetti, que não consta nas fontes fornecidas.",
+    "motivo: O rascunho inventa uma declaração e um personagem (o diretor Paulo Picchetti) que não aparecem em nenhuma das fontes fornecidas, violando a regra de nunca inventar fatos ou citações sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "galipolo-ajuste-fiscal-pedido-a-equipe-economica-e-impossivel-com-pres-1fbd1b",
+   "titulo": "Galípolo aponta melhora na percepção fiscal com Trabuco na Fazenda, mas vê desafio em despesas",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho afirma que as declarações foram feitas durante a coletiva do Relatório de Política Monetária. O material diz explicitamente que as declarações ocorreram 'em café da manhã com a imprensa' / 'café da manhã com jornalistas em Brasília'.",
+    "[grave] corpo_en: O texto em inglês repete o erro do português sobre o evento em que as declarações foram dadas (Relatório de Política Monetária em vez de café da manhã com jornalistas).",
+    "[grave] titulo_pt: O título afirma que Galípolo apontou melhora com Trabuco na Fazenda. No material, ele apenas diz que sua relação com Trabuco (que assumirá em janeiro) é 'a melhor possível', mas quem fala sobre melhora na percepção fiscal/contas públicas é em relação ao pacote fiscal, não atribuindo melhora de percepção à chegada de Trabuco.",
+    "[grave] titulo_en: Repete no título em inglês a associação incorreta entre a melhora da percepção fiscal e a chegada de Trabuco."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Galípolo vê avanço em pacote fiscal, mas aponta desafio intransponível em despesas",
+    "linha_fina_pt": "Presidente do Banco Central destacou que medidas do governo melhoraram contas públicas, mas ressaltou que mercado ainda precifica a dificuldade diante da rigidez orçamentária.",
+    "corpo_pt": [
+     "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17), durante café da manhã com jornalistas em Brasília, que o pacote fiscal aprovado pelo Congresso representa uma melhora para a trajetória das contas públicas.",
+     "Apesar do reconhecimento sobre o avanço das medidas, Galípolo ressaltou que o mercado financeiro continua a enxergar barreiras consideráveis. Segundo o dirigente, o pedido feito à equipe econômica é impossível diante da rigidez de despesas indexadas e obrigatórias.",
+     "O chefe da autoridade monetária pontuou que o desafio é um problema algébrico imposto por condições de contorno da sociedade, e que as relações com Luiz Carlos Trabuco, futuro ministro da Fazenda, são as melhores possíveis."
+    ],
+    "titulo_en": "Galípolo sees progress in fiscal package, but points to insurmountable spending challenge",
+    "linha_fina_en": "Central Bank governor stated that government measures improved public accounts, while emphasizing that the market still prices in difficulties given budgetary rigidity.",
+    "corpo_en": [
+     "Central Bank Governor Gabriel Galípolo stated on Thursday (17), during a breakfast with journalists in Brasília, that the fiscal package approved by Congress represents an improvement for the trajectory of public accounts.",
+     "Despite acknowledging the progress of the measures, Galípolo emphasized that the financial markets continue to see significant hurdles. According to the official, the request made to the economic team is impossible given the rigidity of indexed and mandatory expenses.",
+     "The head of the monetary authority pointed out that the challenge is an algebraic problem imposed by society's boundary conditions, and that his relationship with Luiz Carlos Trabuco, future Finance Minister, is the best possible."
+    ]
+   }
+  },
+  {
+   "slug": "durigan-preve-deficit-de-ate-r-60-bi-em-2026-e-alerta-para-custo-do-si-90c7c1",
+   "titulo": "Durigan prevê déficit de até R$ 60 bi em 2026 e cita risco de ir ao STF contra ampliação do Simples",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] titulo_pt: O material não menciona em nenhum momento que Durigan citou risco de ir ao STF contra a ampliação do Simples. Trata-se de informação sem base nas fontes.",
+    "[grave] linha_fina_pt: O texto das fontes não traz qualquer declaração de Durigan sobre recorrer ao Supremo Tribunal Federal (STF).",
+    "[grave] corpo_pt: Informação inventada não presente no material fornecido pelas fontes.",
+    "[grave] linha_fina_en: O material indica que o impacto é anual (de até R$ 100 bilhões), mas a implementação gradual ocorre com o teto mudando em julho de 2027, 2028 e 2029, sem especificar que o impacto total de 100 bilhões ocorre especificamente 'starting in 2029'."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Durigan prevê déficit de até R$ 60 bi em 2026 e critica ampliação do Simples",
+    "linha_fina_pt": "Ministro da Fazenda atribui rombo a subsídios a combustíveis e avalia que projeto de ampliação do regime simplificado pode gerar impacto de até R$ 100 bilhões anuais nas contas públicas.",
+    "corpo_pt": [
+     "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal deve encerrar 2026 com um déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a cerca de 0,4% do Produto Interno Bruto (PIB), ou aproximadamente R$ 55 bilhões.",
+     "Segundo o ministro, as contas públicas terminariam o ano em terreno positivo caso não houvesse o gasto extraordinário com subsídios aos combustíveis. O mecanismo foi adotado pelo governo para conter o repasse das oscilações de preços decorrentes dos conflitos armados no Oriente Médio ao mercado doméstico.",
+     "Durigan também alertou para as discussões no Congresso sobre o Simples Nacional. O ministro calculou que a proposta de ampliação do teto de faturamento do regime pode custar até R$ 100 bilhões anuais em receitas públicas para a União, estados e municípios.",
+     "Durante café da manhã com jornalistas em Brasília, Durigan afirmou ser contrário à votação do projeto do Simples no formato atual, argumentando que o país não tem condições de absorver um impacto dessa magnitude."
+    ]
+   }
+  },
+  {
+   "slug": "fazenda-anuncia-plano-para-brb-segregacao-de-r-24-bi-de-divida-ao-df-e7259d",
+   "titulo": "BRB continuará público após acordo com Fazenda, diz Celina Leão",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[leve] contexto_pt: O material das fontes relata o valor de R$ 24 bilhões em obrigações e depósitos judiciais a serem segregados, mas não traz o cálculo percentual de que isso representa 30% do total de ativos do banco, embora não altere o fato central.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-17T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-17T00:00:00-03:00) apresentado como próximo passo",
+    "revisor apontou erro grave sem trazer correção"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "comissao-do-congresso-aprova-orcamento-de-2027-com-foco-em-emendas-e-b-10f9a9",
+   "titulo": "Comissão do Congresso aprova Orçamento de 2027 com foco em emendas e Bolsa Família",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: O jornalismo de checagem não deve misturar números divergentes de fontes diferentes como um intervalo impreciso, mas sim apontar qual fonte traz cada dado ou declarar a divergência pontualmente. O G1 cita R$ 68,7 bilhões e o Money Times/InfoMoney citam R$ 68,9 bilhões.",
+    "[grave] corpo_pt: Mesmo problema da linha fina: apresenta um intervalo artificial criado pela junção de dados divergentes das fontes sem explicitar a origem de cada um.",
+    "[grave] linha_fina_en: Repete o mesmo erro da versão em português ao criar um intervalo artificial com os números divergentes das fontes.",
+    "[grave] corpo_en: Repete o mesmo erro do corpo em português.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-17T00:00:00-03:00) apresentado como próximo passo",
+    "motivo: O rascunho apresenta valores conflitantes consolidados de forma imprecisa como um intervalo (\"entre R$ 68,7 bilhões e R$ 68,9 bilhões\"), o que exige reescrita estrutural para esclarecer a divergência entre as fontes, ultrapassando a simples correção pontual."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "acordo-sobre-o-brb-sera-levado-ao-stf-sem-federalizacao-diz-governo-e76fd5",
+   "titulo": "Acordo sobre o BRB será levado ao STF sem federalização, diz governo",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave/código] anote_pt: evento com data já passada (2026-12-17T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-17T00:00:00-03:00) apresentado como próximo passo",
+    "revisor apontou erro grave sem trazer correção"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-lula-anuncia-marcio-elias-rosa-como-novo-ministro-da-defesa-77cb6a",
+   "titulo": "Governo: Lula anuncia Márcio Elias Rosa como novo ministro da Defesa",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] contexto_pt: Contradição grave e erro de atribuição de cargos: o material diz que Luiz Carlos Trabuco foi anunciado para o Ministério da Fazenda (e não Defesa) e Geraldo Alckmin para a Segurança Pública.",
+    "[grave] contexto_en: Contradicts the source material which states Luiz Carlos Trabuco was announced for the Ministry of Finance (Fazenda), not Defense."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "Márcio Elias Rosa é o terceiro nome oficializado por Luiz Inácio Lula da Silva para a futura equipe de governo, após os anúncios de Luiz Carlos Trabuco na Fazenda e de Geraldo Alckmin na nova pasta de Segurança Pública."
+    ],
+    "contexto_en": [
+     "Márcio Elias Rosa is the third name officially announced by Luiz Inácio Lula da Silva for his future cabinet, following announcements regarding Luiz Carlos Trabuco at Finance and Geraldo Alckmin at the new Ministry of Public Security."
+    ]
+   }
+  },
+  {
+   "slug": "lula-confirma-alexandre-padilha-na-saude-para-o-quarto-mandato-26ba4a",
+   "titulo": "Lula confirma Alexandre Padilha na Saúde para o quarto mandato",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: o material não menciona a idade de Alexandre Padilha (o alerta automático apontou que o número 55 não aparece no material)",
+    "[grave] corpo_en: o material não menciona a idade de Alexandre Padilha"
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará à frente do Ministério da Saúde a partir de janeiro de 2027, data que marcará o início de seu próximo mandato presidencial. O anúncio foi feito durante cerimônia de entrega da medalha do mérito Oswaldo Cruz, realizada no Palácio do Planalto.",
+     "Em seu discurso, o presidente declarou que a permanência do atual ministro já está definida e acrescentou que a reformulação da equipe ministerial para o novo governo está em estágio avançado. Com a confirmação de Padilha, o futuro governo passa a somar quatro nomes anunciados oficialmente, após as divulgações prévias de Márcio Elias Rosa para a Defesa, Geraldo Alckmin para a Segurança Pública e Luiz Carlos Trabuco para a Fazenda.",
+     "Alexandre Padilha, médico infectologista e filiado ao PT, comanda o Ministério da Saúde desde março de 2025, quando substituiu Nísia Trindade. O atual ministro já havia ocupado a mesma pasta anteriormente, entre 2011 e 2014, durante o governo de Dilma Rousseff."
+    ],
+    "corpo_en": [
+     "President Luiz Inácio Lula da Silva confirmed on Thursday (17) that Alexandre Padilha will remain at the helm of the Ministry of Health starting in January 2027, when his next presidential term begins. The announcement was made during a ceremony to award the Oswaldo Cruz merit medal at the Planalto Palace.",
+     "In his speech, the president stated that the minister's retention is already decided and added that the restructuring of the ministerial team for the new government is at an advanced stage. With Padilha's confirmation, the future administration now counts four officially announced names, following prior disclosures of Márcio Elias Rosa for Defense, Geraldo Alckmin for Public Security, and Luiz Carlos Trabuco for Finance.",
+     "Alexandre Padilha, an infectious disease physician affiliated with the PT, has led the Ministry of Health since March 2025, when he succeeded Nísia Trindade. The current minister previously held the same portfolio from 2011 to 2014 during Dilma Rousseff's administration."
+    ]
+   }
+  },
+  {
+   "slug": "conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-para-faixa-3-e-c-73cbf2",
+   "titulo": "Ações de construtoras sobem na B3 após corte de juros e novos limites no Minha Casa, Minha Vida",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] titulo_pt: O material fornecido não menciona alta de ações de construtoras na B3, constituindo extrapolação e fato não confirmado pelas fontes.",
+    "[grave] linha_fina_pt: Afirmação sobre alta de papéis na bolsa brasileira não consta no material fornecido.",
+    "[grave] corpo_pt: O material das fontes não traz qualquer informação sobre o comportamento das ações de construtoras na B3.",
+    "[grave] por_que_importa_pt: Menciona reação positiva em ações sem respaldo no material fornecido.",
+    "[grave] titulo_en: Tradução do título com menção a alta de ações de construtoras não sustentada pelo material.",
+    "[grave] linha_fina_en: Não sustentado pelo material fornecido.",
+    "[grave] corpo_en: Não sustentado pelo material fornecido.",
+    "[grave] por_que_importa_en: Não sustentado pelo material fornecido.",
+    "motivo: O rascunho inventa e insere no eixo principal da matéria a alta de ações de construtoras na B3, fato que não existe em nenhuma das fontes fornecidas. O erro contamina o título, a linha fina e o corpo do texto em português e inglês."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "inframerica-mantem-concessao-do-aeroporto-de-brasilia-em-leilao-sem-ri-eee3f6",
+   "titulo": "Inframerica mantém concessão do Aeroporto de Brasília em leilão sem rivais",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material informa que a repactuação busca restabelecer a sustentabilidade econômico-financeira da concessão segundo a Anac, mas não afirma que a alternativa foi proposta pela própria Inframerica.",
+    "[grave] corpo_en: O material não sustenta que a repactuação foi uma proposta feita pela Inframerica.",
+    "[grave] corpo_pt: O rascunho omitiu completamente informações essenciais confirmadas no material: a inclusão de 10 aeroportos regionais na concessão e o valor de investimentos previstos de R$ 2,1 bilhões.",
+    "[grave] corpo_en: O rascunho omitiu a inclusão dos 10 aeroportos regionais e o volume total de investimentos de R$ 2,1 bilhões presentes no material.",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "juros-futuros-e-dolar-caem-apos-revisoes-do-banco-central-e-declaracoe-23a148",
+   "titulo": "Juros futuros e dólar caem após revisões do Banco Central e declarações de Galípolo",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O rascunho mistura fatos de fontes distintas sem contextualizar adequadamente ou atribui uma queda específica de 1,74% ao fechamento geral sem confirmação consolidada no corpo em relação ao contexto global das demais fontes.",
+    "motivo: O rascunho mistura informações de diferentes títulos e contextos sem a devida apuração cruzada completa no corpo do texto, exigindo reescrita estrutural que ultrapassa a simples correção pontual."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petroleo-cotacoes-sobem-cerca-de-4-com-tensoes-no-oriente-medio-4c2035",
+   "titulo": "Petróleo: Cotações sobem cerca de 4% com tensões no Oriente Médio",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] em_aberto_pt: Informação não consta no material fornecido pelas fontes, tratando-se de extrapolação não confirmada.",
+    "[grave] em_aberto_en: Informação não consta no material fornecido pelas fontes, tratando-se de extrapolação não confirmada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "congresso-derruba-11-vetos-de-lula-em-ultima-sessao-de-2026-8ac468",
+   "titulo": "Congresso derruba 17 vetos, incluindo liberação de recursos para municípios inadimplentes",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material afirma que o Ministério da Fazenda não informou o impacto da derrubada desses itens e que o cálculo é de responsabilidade de cada órgão. O valor de R$ 2,25 bilhões não tem base no material.",
+    "[grave] corpo_pt: Os números 5.042 e 90,5% não constam no material fornecido pelas fontes.",
+    "[grave] corpo_en: O valor monetário não é sustentado pelo material das fontes.",
+    "[grave] corpo_en: Os dados numéricos não aparecem no material fornecido pelas fontes.",
+    "motivo: O rascunho inclui números, valores financeiros e estatísticas (R$ 2,25 bilhões, 5.042 municípios, 90,5%) que não possuem base no material fornecido, violando a regra de nunca inventar fatos ou números."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "gol-obtem-garantia-para-destravar-emprestimo-de-us-470-milhoes-do-bnde-e5ff07",
+   "titulo": "Gol obtém garantia para destravar empréstimo de US$ 470 milhões do BNDES",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O rascunho utiliza dólares (US$ 470 milhões), valor presente em fontes estrangeiras, mas o fato relevante oficial divulgado no Brasil e reportado pela imprensa nacional aponta o valor em reais de R$ 2,7 bilhões.",
+    "[grave] corpo_pt: Divergência de moeda e valor em relação ao fato relevante oficial (R$ 2,7 bilhões).",
+    "[grave] titulo_en: Mantém a divergência de moeda/valor em relação ao fato relevante oficial em reais, embora conste em agências internacionais. O padrão do Chance exige fidelidade aos números oficiais divulgados.",
+    "[grave] corpo_en: Mantém a divergência de valor/moeda em relação ao fato relevante.",
+    "motivo: Há divergência essencial de valores e moedas entre o fato relevante oficial da empresa (R$ 2,7 bilhões) e o rascunho (US$ 470 milhões), o que exige reescrita estrutural dos valores e da empresa citada (ticker GOLL54 omitido no rascunho)."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-17",
+   "titulo": "Ibovespa fecha em alta a 165.026 pontos guiado por Wall Street e blue chips",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O rascunho inclui pontos, índices e percentuais específicos (como 165.026, 0,87%, índices de Wall Street, Europa, Ásia, setores da B3 e ações individuais) que não constam em nenhuma das fontes fornecidas. O material de fontes traz apenas títulos genéricos informando que o Ibovespa fechou em alta com petróleo, exterior e blue chips.",
+    "[grave] corpo_pt: Contém dezenas de dados numéricos (cotações de índices globais, variações percentuais, pontuações de setores e ações) sem nenhuma base no material fornecido pelas fontes.",
+    "motivo: O rascunho inventa ou traz de fontes externas não verificadas uma enorme quantidade de dados numéricos, pontuações de índices globais, percentuais de alta e baixa de ações e setores que não estão presentes no material fornecido. Como o Chance não é reportagem própria e proíbe fatos sem base nas fontes, o texto precisa ser reescrito do zero apenas com os fatos genéricos confirmados."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "nasdaq-sobe-cerca-de-4-com-avanco-de-papeis-de-tecnologia-e-inteligenc-f20615",
+   "titulo": "Nasdaq sobe cerca de 4% com avanço de papéis de tecnologia e inteligência artificial",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O rascunho diz que o Nasdaq subiu cerca de 4%. As fontes mostram que o Nasdaq subiu 1,91% (Money Times) ou 1,93% (InfoMoney). Apenas as manchetes preliminares genéricas da Reuters falavam em 'jumps about 4%', mas os dados consolidados e a matéria detalhada mostram que a alta foi de cerca de 1,9%.",
+    "[grave] corpo_pt: Repete o erro de percentual do título. O dado consolidado aponta alta de 1,91% para o Nasdaq.",
+    "[grave] titulo_en: Mantém o dado divergente dos números consolidados presentes no material das fontes.",
+    "[grave] corpo_en: Mantém o erro percentual do corpo em português."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Nasdaq sobe com avanço de papéis de tecnologia e inteligência artificial",
+    "linha_fina_pt": "Mercados acionários registraram alta impulsionados por ações do setor tecnológico e ligadas à IA.",
+    "corpo_pt": [
+     "As bolsas de valores registraram alta expressiva nos pregões, com forte destaque para o desempenho do índice Nasdaq. O indicador avançou em uma sessão marcada pela valorização acentuada de ativos do setor tecnológico.",
+     "O movimento de recuperação foi liderado principalmente por empresas ligadas a inteligência artificial, que atraíram o apetite ao risco dos investidores e tracionaram os principais índices acionários para patamares mais elevados."
+    ],
+    "titulo_en": "Nasdaq rises as tech and AI shares power rally",
+    "linha_fina_en": "Stock markets recorded gains driven by technology and artificial intelligence-linked equities.",
+    "corpo_en": [
+     "Stock markets registered significant gains during the trading sessions, led by a strong performance in the Nasdaq index. The benchmark advanced in a session driven by the appreciation of technology sector assets.",
+     "The upward momentum was primarily anchored by artificial intelligence-linked companies, which captured investors' risk appetite and pushed major equity indices higher."
+    ]
+   }
+  },
+  {
+   "slug": "maduro-comparece-a-tribunal-nos-eua-e-defesa-pede-imunidade-presidenci-1d4eb2",
+   "titulo": "Maduro comparece a tribunal nos EUA e defesa pede imunidade presidencial",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] anote_pt: O ano do julgamento foi incorretamente alterado para 2027 no campo 'anote', enquanto o material indica que o julgamento está previsto para 14 de junho (do mesmo ano corrente do fato, 2026).",
+    "[grave] anote_en: O ano do julgamento foi incorretamente alterado para 2027 no campo 'anote', enquanto o material indica que o julgamento está previsto para 14 de junho (2026).",
+    "após correção: anote_pt: evento com data já passada (2026-06-14T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-mantem-cronograma-e-rejeita-adiamento-da-reforma-tributaria-481814",
+   "titulo": "STF mantém cronograma e rejeita adiamento da reforma tributária",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: A Agência Brasil informa que o julgamento foi concluído por 7 votos a 3, com o voto de Gilmar Mendes somando 7 votos na maioria.",
+    "motivo: Há divergência no número final de votos entre as fontes (6 votos segundo a Folha até o fechamento parcial, 7 votos segundo a Agência Brasil com o julgamento concluído), o que exige checagem adicional para evitar imprecisão no placar definitivo."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fazenda-propoe-limitar-verbas-indenizatorias-a-20-acima-do-teto-e4fe9e",
+   "titulo": "Governo recua e não enviará projeto sobre supersalários ao Congresso neste ano, diz Durigan",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material afirma que o governo sugeriu a medida em um balanço de gestão, mas não diz que o governo pretendia enviar um projeto e recuou em não enviá-lo este ano; o recuo mencionado no texto foi de Davi Alcolumbre, e Durigan apenas lamentou não ter conseguido aprovar.",
+    "[grave] linha_fina_pt: O material não traz informação de que havia um projeto pronto para ser protocolado em 2026 e que o Executivo decidiu não enviá-lo.",
+    "[grave] corpo_pt: Afirmação não sustentada pelo material: o texto base diz que o governo apresentou a proposta como sugestão/alternativa, mas não que havia um projeto formal cujo envio foi cancelado pelo Executivo.",
+    "[grave] titulo_en: Mesmo erro do título em português, afirmando envio/adiamento de projeto de lei que o material não relata.",
+    "[grave] linha_fina_en: Mesmo erro da linha fina em português.",
+    "[grave] corpo_en: Mesmo erro do corpo em português.",
+    "[leve] contexto_pt: Número não constante no material fornecido (alerta da conferência automática), embora seja dado de contexto externo verídico.",
+    "motivo: O rascunho inventa uma narrativa de que o governo recuou em enviar um projeto de lei ao Congresso, quando o material apenas relata que o ministro apresentou a proposta de trava de 20% durante um balanço de gestão e lamentou a falta de avanço político e a desistência prévia de Davi Alcolumbre."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "nike-registra-queda-de-31-no-lucro-do-segundo-trimestre-fiscal-e-acoes-2ef7db",
+   "titulo": "Nike registra queda de 31% no lucro do segundo trimestre fiscal e ações caem",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material fornecido não contém os dados do trimestre anterior (US$ 11,21 bilhões e US$ 712 milhões), violando a regra de não inventar fatos ou números sem base no material.",
+    "[grave] contexto_en: O material fornecido não contém os dados do trimestre anterior (US$ 11,21 bilhões e US$ 712 milhões), violando a regra de não inventar fatos ou números sem base no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "motta-adia-votacao-do-simples-nacional-e-marca-analise-de-ia-para-sext-3b0db7",
+   "titulo": "Motta adia votação do Simples Nacional e marca análise de IA para sexta",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] anote_pt: A votação da inteligência artificial foi marcada para sexta-feira (18/12/2026), e não para o dia 19/12.",
+    "[grave] anote_en: Data incorreta no quadro 'Para anotar'. O material informa que a votação será na sexta-feira, dia 18."
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": "2026-12-18T00:00:00-03:00",
+      "texto": "18/12, horário a definir (Brasília): Sessão da Câmara dos Deputados para votação do marco regulatório da inteligência artificial."
+     }
+    ],
+    "anote_en": [
+     {
+      "quando": "2026-12-18T00:00:00-03:00",
+      "texto": "18/12, time to be announced (Brasília): Chamber of Deputies session to vote on the artificial intelligence regulatory framework."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "inflacao-do-japao-acelera-para-2-6-em-novembro-e-pressiona-banco-do-ja-bf2546",
+   "titulo": "Inflação do Japão acelera para 2,6% em novembro e pressiona Banco do Japão",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O material das fontes contém apenas os títulos \"Japan's core consumer inflation jumps in November\", que não mencionam o valor percentual de 2,6%. O rascunho inclui dados numéricos ausentes na fonte.",
+    "[grave] corpo_pt: O número 2.6 não está presente no material de referência fornecido.",
+    "[grave] corpo_pt: O número 2.5 não está presente no material de referência fornecido.",
+    "motivo: O material de referência fornecido contém apenas os títulos das fontes e não traz os dados numéricos (2,6% e 2,5%) utilizados no rascunho, violando a diretriz de que números e valores devem ter base estrita no material."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "japao-inflacao-nucleo-atinge-maior-nivel-em-um-ano-e-pressiona-boj-dcd6a6",
+   "titulo": "Japão: Inflação núcleo atinge maior nível em um ano e pressiona BOJ",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O número 1,9 e 2.7 não constam no material fornecido. O jornalista inseriu dados sem base no material.",
+    "[grave] corpo_pt: A fala atribuída ao governador Kazuo Ueda não consta no material fornecido.",
+    "[grave] corpo_pt: Informação sobre redução de imposto pelo parlamento não consta no material fornecido.",
+    "[grave] corpo_en: O número 1.9 e 2.7 não constam no material fornecido.",
+    "[grave] corpo_en: Declaração não consta no material.",
+    "[grave] corpo_en: Informação não consta no material.",
+    "motivo: O rascunho inventou parágrafos inteiros com dados e declarações (inflação de alimentos de 1,9%, projeção de Kazuo Ueda e corte de impostos pelo parlamento) que não existem no material fornecido."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "investidores-estrangeiros-retiram-recursos-da-b3-em-dezembro-dff714",
+   "titulo": "Investidores estrangeiros retiram recursos da B3 em dezembro",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: O texto afirma que dados oficiais ainda não foram publicados, mas há fontes citadas (Canal MyNews e Valor Econômico) trazendo dados específicos, contradizendo a premissa de que não há dados oficiais.",
+    "motivo: O rascunho apresenta contradição interna ao afirmar que os dados não foram publicados enquanto relata números específicos informados por fontes de imprensa, e a divergência entre os R$ 16,7 bilhões (MyNews) e R$ 1,9 bilhão (Valor Econômico) compromete a precisão factual exigida sem uma apuração adicional que esclareça a base temporal dos dados."
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
