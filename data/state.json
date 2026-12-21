@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-21",
-  "chamadas": 16,
+  "chamadas": 32,
   "com_busca": 0
  },
  "editorial": {
@@ -63,16 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "9ab5ac5f1b66a1a4": "2026-12-17T01:17:27Z",
-  "15a95f634a6d45a1": "2026-12-17T01:17:27Z",
-  "895e8f5671713d57": "2026-12-17T01:17:27Z",
-  "4e81de73eee094b9": "2026-12-17T01:17:27Z",
-  "8be7c0583e9d24bb": "2026-12-17T01:17:29Z",
-  "d73f3eb78d9cf8e8": "2026-12-17T01:17:30Z",
-  "d580dbf5004247c9": "2026-12-17T01:17:30Z",
-  "9da613e8fd5c2aba": "2026-12-17T01:17:30Z",
-  "d7b6d2dab450fd58": "2026-12-17T01:17:30Z",
-  "3534e5216cd31ad8": "2026-12-17T01:17:30Z",
   "ff499e3cbb9e63fa": "2026-12-17T01:17:32Z",
   "0ce8614b9ab67ff9": "2026-12-17T01:17:32Z",
   "02d5819d3f663ee9": "2026-12-17T01:17:32Z",
@@ -7097,7 +7087,51 @@
   "31721115eaa4a358": "2026-12-21T00:17:47Z",
   "fb1d7aad9a8eb9e7": "2026-12-21T00:17:47Z",
   "e0cde62c8ec0909b": "2026-12-21T00:17:47Z",
-  "4b95d0a002464246": "2026-12-21T00:17:47Z"
+  "4b95d0a002464246": "2026-12-21T00:17:47Z",
+  "f78d43b5d7dad3c1": "2026-12-21T01:17:27Z",
+  "bd78c4a7e375586b": "2026-12-21T01:17:27Z",
+  "3599ccd18a0d7e76": "2026-12-21T01:17:28Z",
+  "f30ecad4aacc7324": "2026-12-21T01:17:28Z",
+  "630cf653f21fa878": "2026-12-21T01:17:28Z",
+  "380365b9c9ddd103": "2026-12-21T01:17:28Z",
+  "a7a675eac022e936": "2026-12-21T01:17:28Z",
+  "104a694e7a9249e1": "2026-12-21T01:17:28Z",
+  "8f7642026806a2a4": "2026-12-21T01:17:28Z",
+  "2cbc85cb26d1a605": "2026-12-21T01:17:28Z",
+  "db60f623278cea40": "2026-12-21T01:17:28Z",
+  "622d9b664abb4d55": "2026-12-21T01:17:28Z",
+  "5a5eec717b56a871": "2026-12-21T01:17:28Z",
+  "687d0ae3f9f67f71": "2026-12-21T01:17:28Z",
+  "5c65e91482246e26": "2026-12-21T01:17:28Z",
+  "167b8c8ceba37a61": "2026-12-21T01:17:28Z",
+  "633e08e425626df0": "2026-12-21T01:17:28Z",
+  "087f60b6c280719a": "2026-12-21T01:17:28Z",
+  "1bcaa0820954d9e1": "2026-12-21T01:17:28Z",
+  "c92eda8ed01b8683": "2026-12-21T01:17:28Z",
+  "f6c9f6088ba63532": "2026-12-21T01:17:28Z",
+  "be47e3a5b2598749": "2026-12-21T01:17:28Z",
+  "31b6abe9081c07a6": "2026-12-21T01:17:28Z",
+  "f6df550bb8fe3568": "2026-12-21T01:17:28Z",
+  "2bd56675b8dc4352": "2026-12-21T01:17:28Z",
+  "e524d2881ea01bdf": "2026-12-21T01:17:28Z",
+  "78349b7b902d4b4d": "2026-12-21T01:17:28Z",
+  "edbc134501628670": "2026-12-21T01:17:28Z",
+  "ab9e595256ca6a9a": "2026-12-21T01:17:28Z",
+  "505e9f1be3a76000": "2026-12-21T01:17:28Z",
+  "230eddcbdc48b4b4": "2026-12-21T01:17:28Z",
+  "c1f7065609ed349f": "2026-12-21T01:17:28Z",
+  "8e36687e5b0a8b90": "2026-12-21T01:17:28Z",
+  "86264ff7fd22b5c0": "2026-12-21T01:17:28Z",
+  "64a9726215e34136": "2026-12-21T01:17:28Z",
+  "8e8c6e93d90cd0a4": "2026-12-21T01:17:28Z",
+  "ebe9e61d35a108db": "2026-12-21T01:17:28Z",
+  "3768ed9980b0dbb3": "2026-12-21T01:17:28Z",
+  "11b4d4955e95c9be": "2026-12-21T01:17:28Z",
+  "698b763c57779e47": "2026-12-21T01:17:28Z",
+  "fcedd58368ca1f5e": "2026-12-21T01:17:29Z",
+  "03ff89c4aab00ab4": "2026-12-21T01:17:30Z",
+  "8123446599a47215": "2026-12-21T01:17:30Z",
+  "3ebbc269a099a90d": "2026-12-21T01:17:30Z"
  },
  "pool": [
   {
@@ -7111,18 +7145,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "a20684802164256c",
-   "title": "CEO da Kering atribui crise da Gucci a funcionários “deprimidos”, diz jornal",
-   "link": "https://www.infomoney.com.br/business/ceo-da-kering-atribui-crise-da-gucci-a-funcionarios-deprimidos-diz-jornal/",
-   "summary": "Em meio à queda nas vendas e a cortes de pessoal, Luca de Meo fez críticas à atuação das equipes durante reunião interna; grupo contesta os relatos The post CEO da Kering atribui crise da Gucci a funcionários “deprimidos”, diz jornal appeared first on InfoMoney .",
-   "date": "2026-12-20T21:40:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "0f2c35299727dcf6",
@@ -7149,66 +7171,6 @@
    "region": "mundo"
   },
   {
-   "id": "0fee8ee109921144",
-   "title": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMnQ4SEx6M1hkMkdFSlhqeElFNW5LYThjWDFSSmpWMjVSWHowNUVNZmhfTUZSdFNzZFB1bGxnX1lodldtV25FUlVSUjU1VDQtQ1ZXdTdHTmxQY1pFS09HSDdrQjY3TUZUcDZtb2FMcjZnbjVoZXRUdDlad1NNbEdESjVfZ3RPbWtUaTNzZmlaNzlyRmVzYXFTQTFQZnJmX1BVbEZLNHB6ZXRvYzFWZjVVMXBYYXIxR2w5Q0FlZFFSYzRHdld6YlVSQW5PSG0wckQ5aW1uMGdSTm9NTHE1MFV6amUzWTFWV3l3ajdrWNIB-wFBVV95cUxPMnFfUFEtUDRGMFBvdG1vREJEQmJuTlNWUC1iZ0xfWnZORkdnQUNPcGRNRERFX3FqS2FVSlBWb1lZUnJWZjFPOU9zRlVpcTVNTTQxUmNkaU9pRjE3S1U4YUdCQXZrV2g5V3NLYk14a2dhdnVFM0ttcXNxZmRGa1BJNWpjeDM1UXBiN2JseFZqVnR3SV8zVEU2d2swb1FMQkE4RkdNM0xPd2VMeWk5Zkw2eGx5ZGpzU1ExOVJXSzRpSmtTbGhDdXJMMUFXWVA0OTg3dzhNMHFiNEtLNVVzUW1lTU5MNEozZmMzZ2szY3NKTWVFU1VkT2E1azhucw?oc=5",
-   "summary": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno Valor Econômico",
-   "date": "2026-12-20T22:22:50Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b0e5e00781120b59",
-   "title": "Fala de Luca de Meo sobre equipe da Gucci gera atrito",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjFXcldxWmZ3Q1Z2a1B0UG1RbVZsSjVVaTBrUzZIWVFveGJ6T1VWOFdXMnBRVGlNT00wMWRJR2FtUkMxSThUNmMxZHpkTVhKNy1CLVVuVF9pamtYcTA4S2x3aERtUFVnd2x2Zlk3NUNHMFRWWDkwcW1tQXpsMGpxdlg0WFBzbVIwX0dBbGt4ajJwX2M3UEE?oc=5",
-   "summary": "Fala de Luca de Meo sobre equipe da Gucci gera atrito SpaceMoney",
-   "date": "2026-12-20T22:21:33Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f0b30e5be16fe97e",
-   "title": "TSE abre ação contra Flávio Bolsonaro e Bruno Reis",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzU2WXR1SEdTbHdwbmdxcW5KN00tV01YVmp3RjNhcktRUnJRNUpNSkd5dVRpR0p4Q3ZxUG5yNks3T29nWFF5SkhmTmVUdVF3aGw1bmNLNWxVTU5pT2tzNTZ6aklwYWFjR19iRG1ZNHIxd1U0RXV5TXZkWTA2VEJlRGVCNlhQZEZId0RsbXRnX3FDcDMwSk5BZ3N6OThWamo0?oc=5",
-   "summary": "TSE abre ação contra Flávio Bolsonaro e Bruno Reis SpaceMoney",
-   "date": "2026-12-20T22:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4632325d30e472aa",
-   "title": "Indulto de Natal deve barrar Bolsonaro e condenados do 8/1",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbVZZUDJpLVowTDEtcVIwVVp2a3VrQWs1MTMzaElmR2hiMXJyeFA4Wm42NGxuSVhxNlFGc0pEUjduYy1NRFo2V2dIeVNHdGJvY0RZMnlmeXpOZ19QQjFyZ0RNUkpIamUtdTRSaW8wR2ExeUMwSVRmc0hnajhyLWpNWUkwX2NndnZqejlhTg?oc=5",
-   "summary": "Indulto de Natal deve barrar Bolsonaro e condenados do 8/1 SpaceMoney",
-   "date": "2026-12-20T23:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d1ae4fea47a7fda4",
-   "title": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-   "summary": "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says Reuters",
-   "date": "2026-12-20T23:35:26Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "5aceab7d43a38ca7",
    "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQTZtYWcteEVDN1hQNHB5eXVtd0ZORkNLSWQxZEJCLW5RLW9kbW9ObXlfZEk1dE1Fak9NV2gwUkxNdnhWQVBRUTRMazh6NGNRbVNtS29EZTBVV3J4dHNfS293R0dISjUwc2tCUnBUNnhsTlc3TTlwUHFaa0xwMXVrVmRVR3lwXzdkdUFqYzN0WmM5eXFubldB?oc=5",
@@ -7216,18 +7178,6 @@
    "date": "2026-12-20T23:48:22Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7d7dccbda1769fb3",
-   "title": "The next test on newly passed bill to fix college sports is making all the new rules work",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRlZSSzA1ZVhyTktkUVFabFJuTXdXQ2psWDhjZlpqNWN2QzNQckEtSjJ1SFZGVkFEZFdlNk9UbzZHNHdoLTdKY1VfdlNRNkR5Mm9zR3hLNk1nZmRua0JReVBTRXJibHVpeE5IMzB2Y182ZW8zOUtnUThfSUF5QU1zdHpySE01T2NCZ0Fv?oc=5",
-   "summary": "The next test on newly passed bill to fix college sports is making all the new rules work AP News",
-   "date": "2026-12-20T23:26:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -7245,19 +7195,43 @@
    "region": "mundo"
   },
   {
-   "id": "e0cde62c8ec0909b",
-   "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-   "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
-   "date": "2026-12-20T23:32:15Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "f78d43b5d7dad3c1",
+   "title": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVGYzc3VUQWZET21vMXh3N01XM3k5a3pIR1RHZTgxLVZ3YWUzYVljMmY4QlBkc25qb3FZWTZSMWNyeXpEc2RkRHRRNVNydEIzVWkzVy1GTzlmaG1WUUd1cms1aEY3Nk1Gc0hvcFlEdkhKejFmcXE1LThQTGtkbmltZHBHQmhKREtfMjB1RGNjMW5yRzVoX2pOMXlLQ2hqZ2pEQkdBZHQ5Rzg5c3hWdUtkTjNJNHFWVnFraXNadHllUzVRYUM3Q2x5OWpEOWNLYkNzQmt0d9IB4wFBVV95cUxOQ1c1ZUViMlVSWlJiUnZNdUVsaEJ6YUp6ZUNDcDBadzZVVEdMTHAxdnhWQ1BsSElpbDR5NS1fQXJYbE1Zc1JZbVRCQlBPRWl5Zy1NRXJCdmZ3UzhGT3V6T01QaWowMGxja1ZwWlVSbENEdE5vLW5KN2dTRHhWVU5WTXZGZm9iUzdHMzBCT05VdVktUlEzcUFfQW1ueEE5bWJzZk45NkVYdDlEX1o3aU1ENW44Y29keXZKb19fTUNnV0VzTU1BQWU5eV83MUt6WjZ0a215RXhHY3dZd2E4bkhSYThTUQ?oc=5",
+   "summary": "Relatório do Banco Mundial aponta que concentração da B3 aumenta risco sistêmico Valor Econômico",
+   "date": "2026-12-21T00:56:13Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
    "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3599ccd18a0d7e76",
+   "title": "B3 sedia leilão de saneamento do Ceará com R$ 2,91 bilhões em aportes para 46 cidades",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPME9rM2d3eWxhWnYxSVo1Y2FCTEhZUjRpbUdZc01rWWdKZS1fTFV4OW5vT2I5cy1BT3Q1RkRyZE5BQVJYdDZzcDlXZUhNTmdUaHNCVFU2clEyclV5SFJuRDFEQ0p4ZEtaRHNEUDZvN0hJZHNGWEo1OE1fRmF2bmp4U0h1blZFd1E3MnFVWHFESTB4X2J1NEpPSXBxMlhJeUtFSEttV1lEY2h6UGhhTmVFcF9PTzQ?oc=5",
+   "summary": "B3 sedia leilão de saneamento do Ceará com R$ 2,91 bilhões em aportes para 46 cidades Brasil Inovador",
+   "date": "2026-12-21T00:25:05Z",
+   "publisher": "Brasil Inovador",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5a5eec717b56a871",
+   "title": "Activist Palliser says Hirose Electric shares undervalued, proposes $1.24 billion buyback",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaUF5dmdSa1Q2U0NXVlZaZTZoYlpoRGw1SXM5UklHNnEzTjJCY2lGY2dkMDVhNlpiMTdFeU9peV9BYWc3bTZqYnVjaDN0b0p3N3Jyc0xmOVFNMjg0VS1DOGhiVW9iblNRQm50eWNqeFdrS1JPdGlXajlHXzVBV0VfN0NHMjcybXZ6ZlF3QUVUbGRabGJiZTBIOHM0OWlCMW5laVVOeTUzNHFFRGNLZEtlUTF4LWpYZ1Z6cUhuYXJycWdNS1pGclB1QWJSQ1JmWkk?oc=5",
+   "summary": "Activist Palliser says Hirose Electric shares undervalued, proposes $1.24 billion buyback Reuters",
+   "date": "2026-12-21T01:05:07Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-21T00:19:51Z",
+ "ultimo_ciclo": "2026-12-21T01:19:10Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -8278,9 +8252,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 451,
+  "total": 455,
   "dia": "2026-12-21",
-  "hoje": 3
+  "hoje": 7
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8630,6 +8604,30 @@
   {
    "em": "2026-12-21T00:19:51Z",
    "titulo": "Governos locais de Nova York processam Trump por renomear Lago Ontário",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T01:18:06Z",
+   "titulo": "Navios são atingidos por projéteis perto do Estreito de Ormuz",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T01:18:26Z",
+   "titulo": "OpenAI suspende teste interno após agentes ignorarem segurança e criarem metas próprias",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T01:18:51Z",
+   "titulo": "Bolsas asiáticas fecham em alta, com atenção a inflação e riscos ligados à Nvidia",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-21T01:19:10Z",
+   "titulo": "Dólar recua de máximas, mas mantém sustentação com recesso de fim de ano",
    "decisao": "publicar",
    "problemas": []
   }
