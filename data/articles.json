@@ -53871,7 +53871,7 @@
   "id": "congresso-aprova-desenrola-3-com-compra--72757c",
   "slug": "congresso-aprova-desenrola-3-com-compra-de-dividas-pela-uniao-72757c",
   "publicado_em": "2026-12-17T09:19:45Z",
-  "atualizado_em": "2026-12-17T09:19:45Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -53897,18 +53897,11 @@
    "em_aberto": [
     "Aprovação final do texto revisado na Câmara dos Deputados e posterior sanção presidencial."
    ],
-   "anote": [
-    {
-     "quando": "2026-12-16",
-     "texto": "Nova votação da proposta na Câmara dos Deputados (Brasília-DF)"
-    }
-   ],
+   "anote": [],
    "entenda": [
     "A desoneração e a compra de dívidas por meio de leilões utilizam recursos públicos para adquirir créditos podres com grandes descontos, facilitando acordos diretos com os credores."
    ],
-   "contexto": [
-    "O Desenrola Brasil 3.0 foi lançado inicialmente em setembro de 2026 para abranger débitos de pessoas físicas com atrasos de dois a quatro anos e meio."
-   ]
+   "contexto": []
   },
   "en": {
    "titulo": "Congress Approves Desenrola 3 with Government Debt Purchase",
@@ -53925,18 +53918,11 @@
    "em_aberto": [
     "Final approval of the revised text in the Chamber of Deputies and subsequent presidential sanction."
    ],
-   "anote": [
-    {
-     "quando": "2026-12-16",
-     "texto": "Reconsideration of the bill in the Chamber of Deputies (Brasilia, DF)"
-    }
-   ],
+   "anote": [],
    "entenda": [
     "Debt buybacks via government auctions utilize public funds to acquire distressed assets at steep discounts, enabling direct settlements with creditors."
    ],
-   "contexto": [
-    "The Desenrola Brasil 3.0 program was originally launched in September 2026 to target individual debts overdue between two and four and a half years."
-   ]
+   "contexto": []
   },
   "chapeu": {
    "pt": "Crédito",
@@ -54643,7 +54629,7 @@
   "id": "banco-central-decreta-a-liquidacao-extra-39e835",
   "slug": "banco-central-decreta-a-liquidacao-extrajudicial-da-bk-instituicao-de-39e835",
   "publicado_em": "2026-12-17T12:19:29Z",
-  "atualizado_em": "2026-12-17T12:19:29Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -54759,7 +54745,7 @@
   "id": "california-policia-recupera-chips-da-nvi-d406a5",
   "slug": "california-policia-recupera-chips-da-nvidia-furtados-avaliados-em-us-2-d406a5",
   "publicado_em": "2026-12-17T12:19:44Z",
-  "atualizado_em": "2026-12-17T12:19:44Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "mundo",
   "relevancia": 7,
@@ -54775,7 +54761,7 @@
    "linha_fina": "Apreensão ocorreu após perseguição policial a um caminhão no estado americano.",
    "corpo": [
     "Autoridades policiais na Califórnia interceptaram um caminhão e apreenderam uma carga de chips da Nvidia estimada em mais de US$ 200 milhões.",
-    "A operação policial envolveu uma perseguição nas rodovias da região e resultou em prisões relacionadas ao furto dos semicondutores de alta tecnologia.",
+    "A operação policial envolveu uma perseguição nas rodovias da região após o furto dos semicondutores de alta tecnologia.",
     "A investigação prossegue para esclarecer a totalidade dos envolvidos na ação criminosa."
    ],
    "por_que_importa": "O furto e a recuperação de componentes avançados de tecnologia refletem a alta valorização e a escassez global de semicondutores utilizados em inteligência artificial e computação de alto desempenho, bens que se tornaram alvos frequentes de crimes logísticos.",
@@ -54784,8 +54770,7 @@
     "A rota exata que havia sido planejada para o transporte do material furtado."
    ],
    "sabemos": [
-    "Autoridades policiais na Califórnia interceptaram um caminhão e apreenderam chips da Nvidia avaliados em mais de US$ 200 milhões.",
-    "Houve prisões relacionadas à ocorrência."
+    "Autoridades policiais na Califórnia interceptaram um caminhão e apreenderam chips da Nvidia avaliados em mais de US$ 200 milhões."
    ],
    "em_aberto": [
     "Detalhes sobre a rota planejada para o material furtado e a identificação completa dos envolvidos."
@@ -54803,7 +54788,7 @@
    "linha_fina": "Seizure followed a freeway pursuit of a tractor-trailer in the state.",
    "corpo": [
     "Law enforcement authorities in California intercepted a tractor-trailer and seized a shipment of Nvidia chips valued at over $200 million.",
-    "The police operation involved a freeway pursuit and resulted in arrests linked to the theft of the high-tech semiconductors.",
+    "The police operation involved a freeway pursuit following the theft of the high-tech semiconductors.",
     "The investigation continues to identify all individuals involved in the criminal activity."
    ],
    "por_que_importa": "The theft and recovery of advanced technology components highlight the high market value and global scarcity of semiconductors used in artificial intelligence and high-performance computing, making them frequent targets for cargo theft.",
@@ -54812,8 +54797,7 @@
     "The exact planned route for the stolen cargo."
    ],
    "sabemos": [
-    "Law enforcement authorities in California intercepted a tractor-trailer and seized Nvidia chips valued at over $200 million.",
-    "Arrests were made in connection with the incident."
+    "Law enforcement authorities in California intercepted a tractor-trailer and seized Nvidia chips valued at over $200 million."
    ],
    "em_aberto": [
     "Details regarding the planned route for the stolen materials and the complete identification of those involved."
@@ -55072,7 +55056,7 @@
   "id": "omc-autoriza-painel-para-analisar-tarifa-7d70b7",
   "slug": "omc-autoriza-painel-para-analisar-tarifas-dos-eua-sobre-produtos-brasi-7d70b7",
   "publicado_em": "2026-12-17T13:26:42Z",
-  "atualizado_em": "2026-12-17T19:18:50Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -55084,13 +55068,12 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Governo brasileiro avalia positivamente decisão da OMC sobre painel de tarifas dos EUA",
-   "linha_fina": "Executivo nacional declarou recepção favorável à aprovação do Órgão de Solução de Controvérsias, conforme divulgado nesta quinta-feira (17).",
+   "titulo": "OMC aprova painel pedido pelo Brasil para analisar tarifas dos EUA",
+   "linha_fina": "Órgão de Solução de Controvérsias aprovou nesta quinta-feira (17) o segundo pedido do Brasil, depois de os EUA bloquearem o primeiro.",
    "corpo": [
     "A Organização Mundial do Comércio (OMC) aprovou nesta quinta-feira (17) o pedido do Brasil para a constituição de um painel que analisará as tarifas adicionais impostas pelos Estados Unidos a produtos brasileiros. A decisão foi tomada pelo Órgão de Solução de Controvérsias (OSC) da entidade, responsável por resolver disputas comerciais entre seus membros.",
     "O painel foi estabelecido com base na Seção 301 da Lei de Comércio norte-americana, que fundamenta as medidas tarifárias aplicadas pelos EUA. A aprovação ocorre após um segundo pedido do Brasil, uma vez que os Estados Unidos bloquearam a solicitação inicial do país em novembro.",
-    "O ministro da Fazenda, Dario Durigan, afirmou receber de forma positiva a decisão do colegiado internacional de avançar com o painel. Segundo o ministro, as sobretaxas possuem motivação política, e a atuação da entidade é relevante para preservar o diálogo e evitar uma escalada de conflitos comerciais, destacando que as medidas adotadas desde 2025 carecem de sentido econômico.",
-    "Ao menos 18 membros da OMC, que representam coletivamente 45 países, já reservaram o direito de participar do processo como terceiras partes. Entre os participantes destacados estão a China e a União Europeia, bloco formado por 27 países.",
+    "Ao menos 19 membros da OMC, que representam coletivamente 45 países, já reservaram o direito de participar do processo como terceiras partes. Entre os participantes destacados estão a China e a União Europeia, bloco formado por 27 países.",
     "A decisão marca o avanço formal do litígio comercial entre as duas maiores economias do hemisfério, após a falha de uma tentativa de negociação direta entre autoridades brasileiras e americanas para resolver a questão."
    ],
    "por_que_importa": "A abertura do painel formaliza a disputa e pode levar a ajustes nas regras de comércio bilateral, impactando diretamente a competitividade dos exportadores brasileiros e a previsibilidade do fluxo de investimentos no setor.",
@@ -55111,13 +55094,12 @@
    ]
   },
   "en": {
-   "titulo": "Brazilian government evaluates positively WTO decision on US tariffs panel",
-   "linha_fina": "National executive branch declared favorable reception to the approval by the Dispute Settlement Body, as disclosed on Thursday (17).",
+   "titulo": "WTO approves panel requested by Brazil to examine US tariffs",
+   "linha_fina": "The Dispute Settlement Body approved Brazil's second request on Thursday (17), after the US blocked the first.",
    "corpo": [
     "The World Trade Organization (WTO) approved on Thursday (17) Brazil's request for the establishment of a panel to examine additional tariffs imposed by the United States on Brazilian products. The decision was made by the entity's Dispute Settlement Body (DSB), responsible for resolving trade disputes among its members.",
     "The panel was established based on Section 301 of the U.S. Trade Act, which underlies the tariff measures applied by the U.S. The approval follows a second request by Brazil, after the United States blocked the country's initial request in November.",
-    "Finance Minister Dario Durigan stated that he views the international body's decision to advance with the panel positively. According to the minister, the surcharges have political motivation, and the entity's role is relevant to preserve dialogue and avoid an escalation of trade conflicts, noting that the measures adopted since 2025 lack economic sense.",
-    "At least 18 WTO members, collectively representing 45 countries, have already reserved the right to participate in the process as third parties. Notable participants include China and the European Union, a bloc of 27 countries.",
+    "At least 19 WTO members, collectively representing 45 countries, have already reserved the right to participate in the process as third parties. Notable participants include China and the European Union, a bloc of 27 countries.",
     "The decision marks the formal advancement of the trade dispute between the two largest economies in the hemisphere, following the failure of a direct negotiation attempt between Brazilian and American authorities to resolve the issue."
    ],
    "por_que_importa": "The opening of the panel formalizes the dispute and could lead to adjustments in bilateral trade rules, directly impacting the competitiveness of Brazilian exporters and the predictability of investment flows in the sector.",
@@ -55338,7 +55320,7 @@
   "id": "bce-eleva-taxa-de-referencia-em-0-25-pon-b9d4ce",
   "slug": "bce-eleva-taxa-de-referencia-em-0-25-ponto-para-2-75-ao-ano-b9d4ce",
   "publicado_em": "2026-12-17T13:57:10Z",
-  "atualizado_em": "2026-12-17T14:19:15Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 9,
@@ -55351,11 +55333,11 @@
   "nivel_checagem": 1,
   "pt": {
    "titulo": "BCE eleva taxa de referência em 0,25 ponto, para 2,75% ao ano",
-   "linha_fina": "O Banco Central Europeu aumentou a taxa de depósito para 2,75% ao ano, em um movimento para conter pressões inflacionárias decorrentes do conflito no Irã.",
+   "linha_fina": "O Banco Central Europeu aumentou a taxa de depósito para 2,75% ao ano, em um movimento para conter pressões inflacionárias persistentes.",
    "corpo": [
     "Na quinta-feira, 17 de dezembro de 2026, o Banco Central Europeu (BCE) decidiu elevar suas principais taxas de juros em 25 pontos-base. A taxa de depósito subiu para 2,75% ao ano, retomando o ciclo de aperto monetário para combater a inflação persistente na zona do euro.",
-    "A alta é impulsionada pelos impactos do conflito no Irã sobre os preços de energia, dado que a Europa apresenta alta dependência de importações energéticas. O Índice de Preços ao Consumidor (CPI) da região registrou 3,7% em novembro, bem acima da meta de 2% estipulada pelo banco central.",
-    "Analistas e operadores consultados por agências internacionais apontam a expectativa de que o BCE realize novos ajustes no próximo ano para assegurar o retorno da inflação à meta.",
+    "A alta ocorre em meio às pressões inflacionárias e uma semana depois de o Federal Reserve também elevar suas taxas. O Índice de Preços ao Consumidor (CPI) da região registrou 3,7% em novembro, ante 4% em outubro, bem acima da meta de 2% estipulada pelo banco central.",
+    "Analistas e operadores consultados por agências internacionais apontam a expectativa de que este pode ser o último aumento do ciclo atual.",
     "A decisão ocorre em um cenário de aperto monetário global, na mesma semana em que outros grandes bancos centrais adotaram medidas de alta de juros ou mantiveram posturas restritivas diante do atual ambiente macroeconômico."
    ],
    "por_que_importa": "Taxas mais altas encarecem o crédito na zona do euro, reduzem a demanda interna e podem fortalecer o euro, o que afeta as exportações brasileiras e o custo da dívida externa denominada em dólares.",
@@ -55384,11 +55366,11 @@
   },
   "en": {
    "titulo": "ECB Raises Key Reference Rate by 0.25 Percentage Point to 2.75%",
-   "linha_fina": "The European Central Bank increased its deposit rate to 2.75% per year, moving to curb inflationary pressures stemming from the conflict in Iran.",
+   "linha_fina": "The European Central Bank increased its deposit rate to 2.75% per year, moving to curb persistent inflationary pressures.",
    "corpo": [
     "On Thursday, December 17, 2026, the European Central Bank (ECB) decided to raise its key interest rates by 25 basis points, lifting the deposit rate to 2.75% per year as part of its ongoing monetary tightening cycle.",
-    "The hike reflects rising energy costs driven by the conflict in Iran, heavily impacting Europe due to its strong reliance on energy imports. Eurozone consumer price inflation stood at 3.7% in November, remaining well above the central bank's 2% target.",
-    "Analysts and market participants expect additional policy adjustments next year to ensure inflation returns sustainably toward the target level.",
+    "The hike follows inflationary pressures and comes a week after the Federal Reserve also raised its rates. Eurozone consumer price inflation slowed to 3.7% in November from 4% in October, remaining well above the central bank's 2% target.",
+    "Analysts assess that this may be the final rate hike of the current cycle.",
     "The decision aligns with a broader global tightening trend among major central banks as they navigate persistent inflationary pressures."
    ],
    "por_que_importa": "Higher interest rates increase borrowing costs within the eurozone, dampen domestic demand, and can influence currency valuations, with potential indirect effects on international trade flows.",
@@ -55522,7 +55504,7 @@
   "id": "banco-central-aponta-chance-de-67-de-est-599955",
   "slug": "banco-central-aponta-chance-de-67-de-estouro-da-meta-de-inflacao-em-20-599955",
   "publicado_em": "2026-12-17T17:19:15Z",
-  "atualizado_em": "2026-12-17T21:23:58Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -55539,7 +55521,6 @@
    "corpo": [
     "O Banco Central estimou em 67% a probabilidade de o IPCA superar o centro da meta de inflação em 2027, de acordo com o Relatório de Política Monetária divulgado pela autarquia.",
     "O documento apontou ainda uma chance de 43% de a inflação ultrapassar o teto do intervalo de tolerância da meta. Em relação ao ritmo da atividade econômica, o risco de contração do Produto Interno Bruto (PIB) subiu para 33%. Na mesma publicação, a instituição reduziu sua projeção de alta para o PIB em 2027 de 1,4% para 0,7%.",
-    "Ao comentar os números, o diretor de Política Econômica do Banco Central, Paulo Picchetti, afirmou que a instituição não descarta a ocorrência de recessão entre o fim do ano e o início de 2027. Picchetti disse que a autoridade monetária projeta ao menos uma desaceleração expressiva em razão do aperto monetário e, no limite, \"até um número negativo, recessão\".",
     "No mercado financeiro, as taxas dos DIs registraram queda em meio às mudanças nas projeções do Banco Central e a comentários adicionais do presidente da autarquia, Gabriel Galípolo. Economistas e analistas divergem quanto aos prazos e ao ritmo para eventual retomada de cortes na taxa Selic, enquanto o Itaú calcula que preços livres tenderão à meta a partir do terceiro trimestre de 2028."
    ],
    "por_que_importa": "Projeções de inflação persistente combinadas à revisão para baixo no crescimento econômico alteram as expectativas dos agentes financeiros, impactando a curva de juros futuros e a condução da política monetária.",
@@ -55563,7 +55544,6 @@
    "corpo": [
     "The Central Bank estimated a 67% probability of the IPCA inflation index exceeding the central target for 2027, according to the Monetary Policy Report released by the monetary authority.",
     "The document also pointed to a 43% chance of inflation breaching the upper tolerance limit. Regarding economic activity, the risk of a Gross Domestic Product (GDP) contraction rose to 33%. In the same report, the institution lowered its 2027 GDP growth projection from 1.4% to 0.7%.",
-    "Commenting on the figures, Central Bank Director of Economic Policy Paulo Picchetti stated that the institution does not rule out a recession between late 2027 and early 2028. Picchetti said the monetary authority projects at least a significant slowdown due to monetary tightening and, ultimately, \"even a negative number, a recession.\"",
     "In financial markets, DI interest rates fell amid changes in the Central Bank's projections and further comments from authority president Gabriel Galípolo. Economists and analysts diverge on the timeline and pace for a potential resumption of Selic rate cuts, while Itaú estimates that free prices will converge toward the target starting in the third quarter of 2028."
    ],
    "por_que_importa": "Persistent inflation projections combined with a downward revision in economic growth alter market expectations, impacting the yield curve and the course of monetary policy.",
@@ -55635,7 +55615,7 @@
   "id": "galipolo-ajuste-fiscal-pedido-a-equipe-e-1fbd1b",
   "slug": "galipolo-ajuste-fiscal-pedido-a-equipe-economica-e-impossivel-com-pres-1fbd1b",
   "publicado_em": "2026-12-17T17:21:10Z",
-  "atualizado_em": "2026-12-17T18:19:22Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -55647,12 +55627,12 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Galípolo aponta melhora na percepção fiscal com Trabuco na Fazenda, mas vê desafio em despesas",
-   "linha_fina": "Presidente do Banco Central destacou que anúncios do governo trouxeram avanço, mas ressaltou que mercado ainda precifica a dificuldade diante da rigidez orçamentária.",
+   "titulo": "Galípolo vê avanço em pacote fiscal, mas aponta desafio intransponível em despesas",
+   "linha_fina": "Presidente do Banco Central destacou que medidas do governo melhoraram contas públicas, mas ressaltou que mercado ainda precifica a dificuldade diante da rigidez orçamentária.",
    "corpo": [
-    "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17), durante a coletiva do Relatório de Política Monetária, que a chegada de Luiz Carlos Trabuco ao Ministério da Fazenda e os recentes anúncios de medidas de ajuste fiscal melhoraram a percepção do mercado sobre o cenário brasileiro.",
-    "Apesar do reconhecimento sobre o avanço trazido pelas iniciativas econômicas, Galípolo ressaltou que o mercado financeiro continua a enxergar barreiras consideráveis. Segundo o dirigente, persiste a precificação de dificuldades para promover o ajuste fiscal sem alterar despesas que possuem indexação.",
-    "O chefe da autoridade monetária pontuou que o pacote fiscal traz perspectivas de melhora para as contas públicas, mas reiterou que o ceticismo dos agentes econômicos permanece concentrado na rigidez do orçamento."
+    "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17), durante café da manhã com jornalistas em Brasília, que o pacote fiscal aprovado pelo Congresso representa uma melhora para a trajetória das contas públicas.",
+    "Apesar do reconhecimento sobre o avanço das medidas, Galípolo ressaltou que o mercado financeiro continua a enxergar barreiras consideráveis. Segundo o dirigente, o pedido feito à equipe econômica é impossível diante da rigidez de despesas indexadas e obrigatórias.",
+    "O chefe da autoridade monetária pontuou que o desafio é um problema algébrico imposto por condições de contorno da sociedade, e que as relações com Luiz Carlos Trabuco, futuro ministro da Fazenda, são as melhores possíveis."
    ],
    "por_que_importa": "A avaliação sobre a condução da política fiscal e a rigidez das contas públicas impacta a percepção de risco país, influenciando diretamente as expectativas para a trajetória dos juros e da inflação.",
    "o_que_nao_se_confirmou": [
@@ -55676,12 +55656,12 @@
    ]
   },
   "en": {
-   "titulo": "Galípolo highlights fiscal perception boost with Trabuco at Finance, but notes spending challenges",
-   "linha_fina": "Central Bank governor stated that recent government announcements improved market sentiment, while maintaining caution over rigid budget expenditures.",
+   "titulo": "Galípolo sees progress in fiscal package, but points to insurmountable spending challenge",
+   "linha_fina": "Central Bank governor stated that government measures improved public accounts, while emphasizing that the market still prices in difficulties given budgetary rigidity.",
    "corpo": [
-    "Central Bank Governor Gabriel Galípolo stated on Thursday (17), during the Monetary Policy Report press conference, that the arrival of Luiz Carlos Trabuco at the Ministry of Finance and recent fiscal adjustment announcements have improved market perception regarding Brazil's fiscal scenario.",
-    "Despite acknowledging the progress brought by these economic initiatives, Galípolo emphasized that financial markets continue to see significant hurdles. According to the official, the pricing of difficulties in promoting fiscal adjustment without altering indexed expenses persists.",
-    "The head of the monetary authority pointed out that the fiscal package brings prospects for improvement in public accounts, though economic agents' skepticism remains focused on budgetary rigidity."
+    "Central Bank Governor Gabriel Galípolo stated on Thursday (17), during a breakfast with journalists in Brasília, that the fiscal package approved by Congress represents an improvement for the trajectory of public accounts.",
+    "Despite acknowledging the progress of the measures, Galípolo emphasized that the financial markets continue to see significant hurdles. According to the official, the request made to the economic team is impossible given the rigidity of indexed and mandatory expenses.",
+    "The head of the monetary authority pointed out that the challenge is an algebraic problem imposed by society's boundary conditions, and that his relationship with Luiz Carlos Trabuco, future Finance Minister, is the best possible."
    ],
    "por_que_importa": "The evaluation of fiscal policy management and public spending rigidity impacts country risk perception, directly influencing expectations for the trajectory of interest rates and inflation.",
    "o_que_nao_se_confirmou": [
@@ -55757,7 +55737,7 @@
   "id": "durigan-preve-deficit-de-ate-r-60-bi-em--90c7c1",
   "slug": "durigan-preve-deficit-de-ate-r-60-bi-em-2026-e-alerta-para-custo-do-si-90c7c1",
   "publicado_em": "2026-12-17T17:50:58Z",
-  "atualizado_em": "2026-12-18T01:02:36Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -55769,13 +55749,13 @@
   "origem": "coletiva de imprensa do Ministério da Fazenda",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Durigan prevê déficit de até R$ 60 bi em 2026 e cita risco de ir ao STF contra ampliação do Simples",
-   "linha_fina": "Ministro da Fazenda atribui rombo a subsídios a combustíveis e avalia que projeto de ampliação do regime simplificado pode gerar impacto de até R$ 100 bilhões anuais a partir de 2029, mencionando possibilidade de recurso ao Supremo.",
+   "titulo": "Durigan prevê déficit de até R$ 60 bi em 2026 e critica ampliação do Simples",
+   "linha_fina": "Ministro da Fazenda atribui rombo a subsídios a combustíveis e avalia que projeto de ampliação do regime simplificado pode gerar impacto de até R$ 100 bilhões anuais nas contas públicas.",
    "corpo": [
     "O ministro da Fazenda, Dario Durigan, afirmou nesta quinta-feira (17) que o governo federal deve encerrar 2026 com um déficit primário entre R$ 50 bilhões e R$ 60 bilhões, o equivalente a cerca de 0,4% do Produto Interno Bruto (PIB), ou aproximadamente R$ 55 bilhões.",
     "Segundo o ministro, as contas públicas terminariam o ano em terreno positivo caso não houvesse o gasto extraordinário com subsídios aos combustíveis. O mecanismo foi adotado pelo governo para conter o repasse das oscilações de preços decorrentes dos conflitos armados no Oriente Médio ao mercado doméstico.",
-    "Durigan também alertou para as discussões no Congresso sobre o Simples Nacional. O ministro calculou que a proposta de ampliação do teto de faturamento do regime pode custar até R$ 100 bilhões anuais em receitas públicas para a União, estados e municípios a partir de 2029, quando terminaria a implementação gradual prevista no projeto em análise na Câmara dos Deputados.",
-    "Durante café da manhã com jornalistas em Brasília, Durigan reiterou que o governo poderá recorrer ao Supremo Tribunal Federal (STF) caso o Congresso aprove medidas de impacto fiscal sem a apresentação de estimativas de custo e compensação de receitas."
+    "Durigan também alertou para as discussões no Congresso sobre o Simples Nacional. O ministro calculou que a proposta de ampliação do teto de faturamento do regime pode custar até R$ 100 bilhões anuais em receitas públicas para a União, estados e municípios.",
+    "Durante café da manhã com jornalistas em Brasília, Durigan afirmou ser contrário à votação do projeto do Simples no formato atual, argumentando que o país não tem condições de absorver um impacto dessa magnitude."
    ],
    "por_que_importa": "O resultado primário indica a capacidade do governo de equilibrar suas receitas e despesas correntes, influenciando o risco soberano e a trajetória da dívida pública, enquanto renúncias tributárias amplas reduzem a arrecadação futura de todos os entes da Federação.",
    "o_que_nao_se_confirmou": [],
@@ -56045,7 +56025,7 @@
   "id": "fazenda-anuncia-plano-para-brb-segregaca-e7259d",
   "slug": "fazenda-anuncia-plano-para-brb-segregacao-de-r-24-bi-de-divida-ao-df-e7259d",
   "publicado_em": "2026-12-17T17:56:59Z",
-  "atualizado_em": "2026-12-17T22:19:36Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -56076,12 +56056,7 @@
     "Análise da proposta pelo ministro Luiz Fux no STF",
     "Cronograma detalhado da transferência da dívida"
    ],
-   "anote": [
-    {
-     "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "Celina Leão afirma que o BRB continuará público e que o acordo será submetido ao STF."
-    }
-   ],
+   "anote": [],
    "entenda": [
     "Segregação patrimonial: operação que transfere ativos ou passivos de uma empresa para uma entidade separada, isolando riscos.",
     "Passivo: obrigação financeira que a instituição deve pagar, como dívidas ou depósitos judiciais."
@@ -56111,12 +56086,7 @@
     "Analysis of the proposal by STF Justice Luiz Fux",
     "Detailed schedule for the debt transfer"
    ],
-   "anote": [
-    {
-     "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "Celina Leão states that BRB will remain public and that the agreement will be submitted to the STF."
-    }
-   ],
+   "anote": [],
    "entenda": [
     "Patrimonial segregation: operation that transfers assets or liabilities from a company to a separate entity, isolating risks.",
     "Liability: financial obligation that the institution must pay, such as debts or judicial deposits."
@@ -56489,7 +56459,7 @@
   "id": "acordo-sobre-o-brb-sera-levado-ao-stf-se-e76fd5",
   "slug": "acordo-sobre-o-brb-sera-levado-ao-stf-sem-federalizacao-diz-governo-e76fd5",
   "publicado_em": "2026-12-17T19:19:22Z",
-  "atualizado_em": "2026-12-17T19:19:22Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -56514,12 +56484,7 @@
    "em_aberto": [
     "Eficácia a longo prazo do plano de repasse de dívida ao Distrito Federal."
    ],
-   "anote": [
-    {
-     "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "17/12: Apresentação do acordo sobre o BRB ao ministro Luiz Fux, no Supremo Tribunal Federal (Brasília)."
-    }
-   ],
+   "anote": [],
    "entenda": [
     "Federalização de banco estadual ocorre quando a União assume o controle acionário e as dívidas da instituição para evitar sua quebra e proteger o sistema financeiro."
    ],
@@ -56541,12 +56506,7 @@
    "em_aberto": [
     "Long-term effectiveness of the debt transfer plan to the Federal District."
    ],
-   "anote": [
-    {
-     "quando": "2026-12-17T00:00:00-03:00",
-     "texto": "17/12: Submission of the BRB agreement to Justice Luiz Fux at the Supreme Federal Court (Brasília)."
-    }
-   ],
+   "anote": [],
    "entenda": [
     "Federalization of a state-owned bank happens when the federal government assumes control and liabilities to prevent failure and protect the financial system."
    ],
@@ -56732,7 +56692,7 @@
   "id": "governo-lula-anuncia-marcio-elias-rosa-c-77cb6a",
   "slug": "governo-lula-anuncia-marcio-elias-rosa-como-novo-ministro-da-defesa-77cb6a",
   "publicado_em": "2026-12-17T20:18:26Z",
-  "atualizado_em": "2026-12-17T20:18:26Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 8,
@@ -56761,7 +56721,7 @@
    "anote": [],
    "entenda": [],
    "contexto": [
-    "Márcio Elias Rosa é o terceiro nome oficializado por Luiz Inácio Lula da Silva para a futura equipe de governo, após os anúncios de Luiz Carlos Trabuco na Defesa e de Geraldo Alckmin na nova pasta de Segurança Pública."
+    "Márcio Elias Rosa é o terceiro nome oficializado por Luiz Inácio Lula da Silva para a futura equipe de governo, após os anúncios de Luiz Carlos Trabuco na Fazenda e de Geraldo Alckmin na nova pasta de Segurança Pública."
    ]
   },
   "en": {
@@ -56782,7 +56742,7 @@
    "anote": [],
    "entenda": [],
    "contexto": [
-    "Márcio Elias Rosa is the third name officially announced by Luiz Inácio Lula da Silva for his future cabinet, following announcements regarding Luiz Carlos Trabuco at Defense and Geraldo Alckmin at the new Ministry of Public Security."
+    "Márcio Elias Rosa is the third name officially announced by Luiz Inácio Lula da Silva for his future cabinet, following announcements regarding Luiz Carlos Trabuco at Finance and Geraldo Alckmin at the new Ministry of Public Security."
    ]
   },
   "chapeu": {
@@ -57040,7 +57000,7 @@
   "id": "lula-confirma-alexandre-padilha-na-saude-26ba4a",
   "slug": "lula-confirma-alexandre-padilha-na-saude-para-o-quarto-mandato-26ba4a",
   "publicado_em": "2026-12-17T20:19:27Z",
-  "atualizado_em": "2026-12-17T20:19:27Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -57057,7 +57017,7 @@
    "corpo": [
     "O presidente Luiz Inácio Lula da Silva confirmou, nesta quinta-feira (17), que Alexandre Padilha continuará à frente do Ministério da Saúde a partir de janeiro de 2027, data que marcará o início de seu próximo mandato presidencial. O anúncio foi feito durante cerimônia de entrega da medalha do mérito Oswaldo Cruz, realizada no Palácio do Planalto.",
     "Em seu discurso, o presidente declarou que a permanência do atual ministro já está definida e acrescentou que a reformulação da equipe ministerial para o novo governo está em estágio avançado. Com a confirmação de Padilha, o futuro governo passa a somar quatro nomes anunciados oficialmente, após as divulgações prévias de Márcio Elias Rosa para a Defesa, Geraldo Alckmin para a Segurança Pública e Luiz Carlos Trabuco para a Fazenda.",
-    "Alexandre Padilha, médico infectologista de 55 anos e filiado ao PT, comanda o Ministério da Saúde desde março de 2025, quando substituiu Nísia Trindade. O atual ministro já havia ocupado a mesma pasta anteriormente, entre 2011 e 2014, durante o governo de Dilma Rousseff."
+    "Alexandre Padilha, médico infectologista e filiado ao PT, comanda o Ministério da Saúde desde março de 2025, quando substituiu Nísia Trindade. O atual ministro já havia ocupado a mesma pasta anteriormente, entre 2011 e 2014, durante o governo de Dilma Rousseff."
    ],
    "por_que_importa": "A definição da equipe ministerial sinaliza a condução política e as diretrizes administrativas para a próxima gestão federal, o que repercute diretamente na articulação com o Congresso e na execução de políticas públicas na área da saúde.",
    "o_que_nao_se_confirmou": [],
@@ -57077,7 +57037,7 @@
    "corpo": [
     "President Luiz Inácio Lula da Silva confirmed on Thursday (17) that Alexandre Padilha will remain at the helm of the Ministry of Health starting in January 2027, when his next presidential term begins. The announcement was made during a ceremony to award the Oswaldo Cruz merit medal at the Planalto Palace.",
     "In his speech, the president stated that the minister's retention is already decided and added that the restructuring of the ministerial team for the new government is at an advanced stage. With Padilha's confirmation, the future administration now counts four officially announced names, following prior disclosures of Márcio Elias Rosa for Defense, Geraldo Alckmin for Public Security, and Luiz Carlos Trabuco for Finance.",
-    "Alexandre Padilha, a 55-year-old infectious disease physician affiliated with the PT, has led the Ministry of Health since March 2025, when he succeeded Nísia Trindade. The current minister previously held the same portfolio from 2011 to 2014 during Dilma Rousseff's administration."
+    "Alexandre Padilha, an infectious disease physician affiliated with the PT, has led the Ministry of Health since March 2025, when he succeeded Nísia Trindade. The current minister previously held the same portfolio from 2011 to 2014 during Dilma Rousseff's administration."
    ],
    "por_que_importa": "The definition of the ministerial team signals the political direction and administrative guidelines for the upcoming federal administration, directly impacting relations with Congress and the execution of public health policies.",
    "o_que_nao_se_confirmou": [],
@@ -57305,7 +57265,7 @@
   "id": "conselho-do-fgts-reduz-juros-do-minha-ca-73cbf2",
   "slug": "conselho-do-fgts-reduz-juros-do-minha-casa-minha-vida-para-faixa-3-e-c-73cbf2",
   "publicado_em": "2026-12-17T20:51:13Z",
-  "atualizado_em": "2026-12-17T21:24:46Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 8,
@@ -57317,13 +57277,12 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Ações de construtoras sobem na B3 após corte de juros e novos limites no Minha Casa, Minha Vida",
-   "linha_fina": "Papéis de empresas do setor imobiliário registraram alta na bolsa brasileira com as decisões do Conselho Curador do FGTS.",
+   "titulo": "Conselho do FGTS reduz juros do Minha Casa, Minha Vida e eleva limites de financiamento",
+   "linha_fina": "Na Faixa 3, a taxa cai de 8,16% para 7,5% ao ano; limites das faixas 1 e 2 sobem 7%.",
    "corpo": [
     "O Conselho Curador do FGTS aprovou nesta quinta-feira (17) a redução das taxas de juros em modalidades do programa habitacional Minha Casa, Minha Vida voltadas à Faixa 3 e à Classe Média, além de elevar os limites de financiamento.",
     "Na Faixa 3, destinada a famílias com renda mensal entre R$ 5 mil e R$ 7,6 mil, a taxa de juros passará de 8,16% para 7,5% ao ano. Para o grupo com renda de até R$ 11,6 mil, houve reestruturação, com redução de 10% para 9% ao ano na faixa entre R$ 9.600 e R$ 11 mil.",
-    "O colegiado também aprovou a elevação de 7% nos limites de financiamento para imóveis das faixas 1 e 2.",
-    "A decisão repercutiu no mercado financeiro, com alta registrada nas ações de construtoras listadas na B3 após o anúncio das medidas."
+    "O colegiado também aprovou a elevação de 7% nos limites de financiamento para imóveis das faixas 1 e 2."
    ],
    "por_que_importa": "As mudanças nas condições de crédito imobiliário e a consequente reação positiva nas ações de empresas do setor refletem a expectativa de impacto na demanda por moradias e na atividade da construção civil.",
    "o_que_nao_se_confirmou": [],
@@ -57340,13 +57299,12 @@
    ]
   },
   "en": {
-   "titulo": "Homebuilder stocks rise on B3 following FGTS council decisions on Minha Casa, Minha Vida",
-   "linha_fina": "Shares of real estate companies posted gains on the Brazilian stock exchange after the FGTS council approved lower rates and higher loan limits.",
+   "titulo": "FGTS board cuts Minha Casa, Minha Vida rates and raises financing limits",
+   "linha_fina": "In Tier 3, the rate falls from 8.16% to 7.5% a year; limits for tiers 1 and 2 rise 7%.",
    "corpo": [
     "The FGTS Curador Council approved on Thursday (17) lower interest rates for the Minha Casa, Minha Vida housing program targeting Tier 3 and the middle class, alongside higher funding limits.",
     "For Tier 3, covering monthly incomes between R$ 5,000 and R$ 7,600, the interest rate drops from 8.16% to 7.5% per year. For incomes up to R$ 11,600, rates for the bracket between R$ 9,600 and R$ 11,000 were cut from 10% to 9% per year.",
-    "The board also approved a 7% increase in financing limits for properties in Tiers 1 and 2.",
-    "The decision echoed in the financial market, with shares of homebuilders listed on B3 posting gains following the announcement."
+    "The board also approved a 7% increase in financing limits for properties in Tiers 1 and 2."
    ],
    "por_que_importa": "Changes in mortgage conditions and the positive market reaction reflect expectations regarding housing demand and construction activity.",
    "o_que_nao_se_confirmou": [],
@@ -57729,7 +57687,7 @@
   "id": "inframerica-mantem-concessao-do-aeroport-eee3f6",
   "slug": "inframerica-mantem-concessao-do-aeroporto-de-brasilia-em-leilao-sem-ri-eee3f6",
   "publicado_em": "2026-12-17T21:21:45Z",
-  "atualizado_em": "2026-12-17T21:21:45Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "economia",
   "regiao": "brasil",
   "relevancia": 7,
@@ -57746,7 +57704,7 @@
    "corpo": [
     "A Inframerica venceu o leilão de repactuação do contrato de concessão do Aeroporto Internacional de Brasília. O certame foi realizado na tarde desta quinta-feira (17) na sede da B3, na capital paulista.",
     "A empresa foi a única a participar da disputa e apresentou uma alíquota de contribuição variável de 30,07%. Com o resultado, a concessionária, que já opera o terminal desde 2012, continuará responsável pela administração do aeroporto.",
-    "O processo de repactuação foi uma alternativa proposta pela própria Inframerica ao Ministério de Portos e Aeroportos com o objetivo de restabelecer o equilíbrio econômico-financeiro do contrato de concessão."
+    "Segundo a Anac, a repactuação busca restabelecer a sustentabilidade econômico-financeira da concessão. O novo contrato inclui 10 aeroportos regionais e prevê R$ 2,1 bilhões em investimentos."
    ],
    "por_que_importa": "A repactuação de contratos de concessão de infraestrutura busca reajustar obrigações e investimentos para garantir a continuidade dos serviços prestados à população sem interrupções operacionais.",
    "o_que_nao_se_confirmou": [],
@@ -57768,7 +57726,7 @@
    "corpo": [
     "Inframerica won the renegotiation auction for the concession contract of Brasília International Airport. The bidding session took place on Thursday afternoon (17) at the B3 headquarters in São Paulo.",
     "The company was the only participant in the process and offered a variable contribution rate of 30.07%. With the outcome, the concessionaire, which has operated the terminal since 2012, will remain responsible for managing the airport.",
-    "The contract renegotiation process was an alternative proposed by Inframerica itself to the Ministry of Ports and Airports to restore the economic and financial balance of the concession agreement."
+    "According to Anac, the renegotiation seeks to restore the concession's economic and financial sustainability. The new contract includes 10 regional airports and foresees R$ 2.1 billion in investments."
    ],
    "por_que_importa": "Infrastructure concession renegotiations aim to adjust obligations and investments to ensure the continuity of services provided to the public without operational interruptions.",
    "o_que_nao_se_confirmou": [],
@@ -58144,7 +58102,7 @@
   "id": "petroleo-cotacoes-sobem-cerca-de-4-com-t-4c2035",
   "slug": "petroleo-cotacoes-sobem-cerca-de-4-com-tensoes-no-oriente-medio-4c2035",
   "publicado_em": "2026-12-17T22:20:52Z",
-  "atualizado_em": "2026-12-17T22:20:52Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -58263,7 +58221,7 @@
   "id": "congresso-derruba-11-vetos-de-lula-em-ul-8ac468",
   "slug": "congresso-derruba-11-vetos-de-lula-em-ultima-sessao-de-2026-8ac468",
   "publicado_em": "2026-12-17T23:18:30Z",
-  "atualizado_em": "2026-12-18T01:27:35Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 8,
@@ -58280,9 +58238,8 @@
    "corpo": [
     "O Congresso Nacional derrubou 17 vetos do presidente Luiz Inácio Lula da Silva durante a última sessão deliberativa de 2026, realizada nesta quinta-feira (17). Na mesma sessão, os parlamentares mantiveram outros 23 vetos presidenciais, marcando o encerramento dos trabalhos legislativos do ano.",
     "Entre os dispositivos reestabelecidos estão normas relativas a reajustes salariais e benefícios para servidores do Poder Judiciário, do Senado, do Tribunal de Contas da União (TCU) e do Ministério Público da União (MPU). Os textos que tiveram os vetos derrubados seguem para promulgação.",
-    "A medida decorrente da derrubada dos vetos voltados ao funcionalismo tem potencial de elevar as despesas públicas em R$ 2,25 bilhões em 2027. A pauta do dia também incluiu a votação do Orçamento de 2027 no plenário, após aprovação prévia na Comissão Mista de Orçamento.",
+    "A pauta do dia também incluiu a votação do Orçamento de 2027 no plenário, após aprovação prévia na Comissão Mista de Orçamento. O Ministério da Fazenda não informou o impacto da derrubada dos vetos.",
     "Na mesma sessão, o Congresso derrubou o veto presidencial que impedia municípios com até 65 mil habitantes, considerados inadimplentes, de receber transferências voluntárias da União e dos estados, como emendas parlamentares e recursos de convênios.",
-    "A mudança afeta cerca de 5.042 municípios, o que corresponde a aproximadamente 90,5% do total nacional, e elimina a exigência de comprovação de regularidade fiscal para novos repasses.",
     "O dispositivo foi inserido na Lei de Responsabilidade Fiscal em setembro, por iniciativa do deputado Isnaldo Bulhões (MDB‑AL), a pedido do então líder do governo na Câmara, José Guimarães (PT‑CE).",
     "O governo, representado pelos ministérios da Fazenda e do Planejamento, manifestou preocupação de que a flexibilização reduziria os mecanismos de controle fiscal e desestimularia a regularização das contas municipais. O líder do governo no Congresso, Randolfe Rodrigues (PT‑AP), informou que o Executivo concordou com a derrubada do veto, enquanto o presidente do Senado, Davi Alcolumbre (União‑AP), se comprometeu a acompanhar a implementação.",
     "Em 21 de maio de 2026, o Congresso já havia derrubado outro veto de Lula que tratava de regra semelhante incluída na Lei de Diretrizes Orçamentárias (LDO) de 2026, permitindo também a municípios pequenos receberem recursos sem comprovar regularidade."
@@ -58321,9 +58278,8 @@
    "corpo": [
     "The National Congress overturned 17 presidential vetoes by President Luiz Inácio Lula da Silva during the final deliberative session of 2026, held on Thursday (December 17). In the same session, parliamentarians upheld another 23 presidential vetoes, marking the close of the legislative year.",
     "Among the reinstated provisions are rules related to salary adjustments and benefits for employees of the Judiciary, the Senate, the Federal Court of Accounts (TCU) and the Federal Public Ministry (MPU). The texts whose vetoes were overturned are now slated for promulgation.",
-    "The reversal of the vetoes concerning public‑sector salaries could raise public spending by about R$ 2.25 billion in 2027. The agenda also included the vote on the 2027 Budget in the plenary, following prior approval by the Mixed Budget Committee.",
+    "The session also included the plenary vote on the 2027 Budget, after prior approval by the Joint Budget Committee. The Finance Ministry did not disclose the impact of overturning the vetoes.",
     "In the same session, Congress also overturned the presidential veto that prevented municipalities with up to 65,000 inhabitants, classified as delinquent, from receiving voluntary transfers from the Union and the states, such as parliamentary amendments and covenant resources.",
-    "The change affects roughly 5,042 municipalities—about 90.5% of the national total—and removes the requirement for proof of fiscal regularity for new transfers.",
     "The provision was inserted into the Fiscal Responsibility Law in September, at the initiative of Deputy Isnaldo Bulhões (MDB‑AL), at the request of the then government leader in the Chamber, José Guimarães (PT‑CE).",
     "The government, represented by the Ministries of Finance and Planning, expressed concern that the relaxation would reduce fiscal control mechanisms and discourage municipalities from regularizing their accounts. Government leader in Congress Randolfe Rodrigues (PT‑AP) said the Executive agreed to the veto’s removal, while Senate President Davi Alcolumbre (União‑AP) pledged to monitor its implementation.",
     "On May 21, 2026, Congress had already overturned another Lula veto that dealt with a similar rule included in the 2026 Budget Guidelines (LDO), also allowing small municipalities to receive resources without proving fiscal regularity."
@@ -58973,7 +58929,7 @@
   "id": "nasdaq-sobe-cerca-de-4-com-avanco-de-pap-f20615",
   "slug": "nasdaq-sobe-cerca-de-4-com-avanco-de-papeis-de-tecnologia-e-inteligenc-f20615",
   "publicado_em": "2026-12-18T00:18:28Z",
-  "atualizado_em": "2026-12-18T00:18:28Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 8,
@@ -58985,10 +58941,10 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Nasdaq sobe cerca de 4% com avanço de papéis de tecnologia e inteligência artificial",
-   "linha_fina": "Mercados acionários registraram forte alta impulsionados por ações do setor tecnológico e ligadas à IA.",
+   "titulo": "Nasdaq sobe com avanço de papéis de tecnologia e inteligência artificial",
+   "linha_fina": "Mercados acionários registraram alta impulsionados por ações do setor tecnológico e ligadas à IA.",
    "corpo": [
-    "As bolsas de valores registraram alta expressiva nos pregões, com forte destaque para o desempenho do índice Nasdaq. O indicador avançou aproximadamente 4% em uma sessão marcada pela valorização acentuada de ativos do setor tecnológico.",
+    "As bolsas de valores registraram alta expressiva nos pregões, com forte destaque para o desempenho do índice Nasdaq. O indicador avançou em uma sessão marcada pela valorização acentuada de ativos do setor tecnológico.",
     "O movimento de recuperação foi liderado principalmente por empresas ligadas a inteligência artificial, que atraíram o apetite ao risco dos investidores e tracionaram os principais índices acionários para patamares mais elevados."
    ],
    "por_que_importa": "A alta nas bolsas internacionais, especialmente em tecnologia, reflete o apetite ao risco global e pode influenciar o fluxo de capitais para ativos de maior rentabilidade, impactando as condições de liquidez nos mercados financeiros.",
@@ -59004,10 +58960,10 @@
    ]
   },
   "en": {
-   "titulo": "Nasdaq jumps about 4% as tech and AI shares power rally",
-   "linha_fina": "Stock markets recorded sharp gains driven by technology and artificial intelligence-linked equities.",
+   "titulo": "Nasdaq rises as tech and AI shares power rally",
+   "linha_fina": "Stock markets recorded gains driven by technology and artificial intelligence-linked equities.",
    "corpo": [
-    "Stock markets registered significant gains during the trading sessions, led by a strong performance in the Nasdaq index. The benchmark advanced by approximately 4% in a session driven by the appreciation of technology sector assets.",
+    "Stock markets registered significant gains during the trading sessions, led by a strong performance in the Nasdaq index. The benchmark advanced in a session driven by the appreciation of technology sector assets.",
     "The upward momentum was primarily anchored by artificial intelligence-linked companies, which captured investors' risk appetite and pushed major equity indices higher."
    ],
    "por_que_importa": "Strong gains in international equity markets, particularly in tech sectors, reflect global risk appetite and can influence capital flows toward higher-yield assets, affecting overall financial market liquidity.",
@@ -59511,7 +59467,7 @@
   "id": "nike-registra-queda-de-31-no-lucro-do-se-2ef7db",
   "slug": "nike-registra-queda-de-31-no-lucro-do-segundo-trimestre-fiscal-e-acoes-2ef7db",
   "publicado_em": "2026-12-18T00:42:19Z",
-  "atualizado_em": "2026-12-18T00:42:19Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 7,
@@ -59856,7 +59812,7 @@
   "id": "motta-adia-votacao-do-simples-nacional-e-3b0db7",
   "slug": "motta-adia-votacao-do-simples-nacional-e-marca-analise-de-ia-para-sext-3b0db7",
   "publicado_em": "2026-12-18T01:03:24Z",
-  "atualizado_em": "2026-12-18T01:03:24Z",
+  "atualizado_em": "2026-12-21T13:00:00Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -59884,8 +59840,8 @@
    ],
    "anote": [
     {
-     "quando": "2026-12-19T00:00:00-03:00",
-     "texto": "19/12, horário a definir (Brasília): Sessão da Câmara dos Deputados para votação do marco regulatório da inteligência artificial."
+     "quando": "2026-12-18T00:00:00-03:00",
+     "texto": "18/12, horário a definir (Brasília): Sessão da Câmara dos Deputados para votação do marco regulatório da inteligência artificial."
     }
    ],
    "entenda": [
@@ -59912,8 +59868,8 @@
    ],
    "anote": [
     {
-     "quando": "2026-12-19T00:00:00-03:00",
-     "texto": "19/12, time to be announced (Brasília): Chamber of Deputies session to vote on the artificial intelligence regulatory framework."
+     "quando": "2026-12-18T00:00:00-03:00",
+     "texto": "18/12, time to be announced (Brasília): Chamber of Deputies session to vote on the artificial intelligence regulatory framework."
     }
    ],
    "entenda": [
