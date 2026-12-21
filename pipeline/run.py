@@ -23,7 +23,7 @@ from . import impacto
 from . import b3
 from .fontes import base_checagem
 from .related import GENERICAS, _palavras, duplicado
-from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, triage, verificar
+from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, ampliar, triage, verificar
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -221,7 +221,9 @@ def ciclo():
                 retirar(g)  # sem canal de impacto econômico claro: fora da linha editorial
             elif fora_do_radar(d):
                 retirar(g)  # fato interno de país pequeno, sem efeito fora dele
-            elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 6:
+            elif _nota_de_cotacao(g, d):
+                retirar(g)  # movimento de cotação do dia: vai para os panoramas de abertura/fechamento
+            elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 7:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
         candidatos.sort(key=lambda x: (-x[0], -x[2].get("peso", 0)))  # empate de relevância: o assunto mais quente primeiro
         for a, novos_itens in atualizacoes:
@@ -282,6 +284,8 @@ def ciclo():
                 rel = d.get("relevancia") or 0
                 extra = aprofundar(tavily, g, forte=rel >= 9) if _vale_aprofundar(tavily, rel) else []
                 texto = redigir(ai, g, d, chk, fotos, extra)
+                if isinstance(texto, dict) and texto.get("completo") is not False:
+                    texto = ampliar(ai, texto, rel)
                 if isinstance(texto, dict) and texto.get("completo") is False:
                     chave = g["itens"][0]["id"]
                     tent = state.setdefault("incompletos", {})
@@ -432,6 +436,25 @@ def ciclo():
     except Exception as e:  # o canal nunca derruba o ciclo
         log("canal falhou:", repr(e)[:200])
     log(f"site gerado com {len(artigos)} matérias; IA hoje: {ai.uso}; buscas Tavily: {tavily.uso} (teto hoje {tavily.teto_hoje})")
+
+
+def _nota_de_cotacao(g, d):
+    """Nota solta sobre o movimento de índices, dólar, juros futuros ou commodities no dia (ex.: "Bolsas asiáticas
+    avançam", "Ibovespa futuro sobe", "Petróleo recua"). Esse assunto fica nos panoramas; só passa se for excepcional
+    (relevância 9+)."""
+    import re
+    if (d.get("relevancia") or 0) >= 9:
+        return False
+    tit = (g["itens"][0].get("title") or "").lower()
+    ativo = r"ibovespa|bolsas?\b|índices|wall street|nasdaq|s&p|dow jones|nikkei|hang seng|stoxx|d[óo]lar|c[âa]mbio|iene|" \
+            r"\bdis?\b|juros futuros|taxas futuras|treasur|petr[óo]leo|brent|wti|min[ée]rio de ferro|ouro|bitcoin|\boil\b|stocks|shares|\byen\b|dollar|\bgold\b"
+    mov = r"\b(sobe|sobem|cai|caem|recua|recuam|avan[çc]a|avan[çc]am|abre|abrem|fecha|fecham|opera|operam|oscila|" \
+          r"oscilam|dispara|disparam|despenca|despencam|renova|renovam|ganha|perde|alta|queda|valoriza|desvaloriza|" \
+          r"rises?|falls?|gains?|drops?|slips?|climbs?|jumps?|edges?)\b"
+    if re.search(ativo, tit) and re.search(mov, tit):
+        log("  fica para o panorama (cotação do dia):", tit[:90])
+        return True
+    return False
 
 
 def _fechamento_fora_de_hora(g):

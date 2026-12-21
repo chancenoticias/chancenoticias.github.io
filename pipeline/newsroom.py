@@ -7,6 +7,7 @@ from .search import google_news
 from .collect import load_empresas
 from .fontes import grupo, via_agencia
 from .util import iso, log, now_utc, slugify
+from .ai import AIUnavailable
 
 TEMAS = {
     "politica": ("Política", "Politics"),
@@ -700,3 +701,44 @@ Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "po
     if g2 or not r.get("correcoes"):
         return "barrar", resumo + [f"após correção: {x}" for x in g2] + ([] if r.get("correcoes") else ["revisor apontou erro grave sem trazer correção"]), texto
     return "corrigido", resumo, novo
+
+
+def ampliar(ai, texto, rel):
+    """Matéria curta com material farto: uma segunda passada para acrescentar o que agrega conhecimento (números,
+    comparação, o que muda e para quem, próximo passo, contexto curto). Sem enchimento: se o material não tem mais nada
+    relevante, fica como está."""
+    corpo = texto.get("corpo_pt") or []
+    palavras = len(" ".join(corpo).split())
+    alvo = 250 if rel >= 8 else 160
+    material = texto.get("_material") or []
+    tam_mat = len(_plano(material).split())
+    if palavras >= alvo or tam_mat < palavras * 2.5 or tam_mat < 250:
+        return texto
+    prompt = f"""A matéria abaixo ficou curta ({palavras} palavras), mas o material das fontes tem mais. Acrescente o que
+AGREGA CONHECIMENTO ao leitor, usando SÓ o material: números relevantes (valores, comparação com período anterior),
+o que muda na prática e para quem, próximos passos com data, e contexto curto que ajude a entender. Integre ao texto
+de forma natural, em parágrafos curtos. Proibido: enchimento, repetir o que já está dito, opinião, "analistas apontam"
+sem nome, fato de outra data, recomendação de investimento. Se o material não tiver nada relevante a acrescentar,
+devolva o corpo como está. Meta: até cerca de {alvo + 150} palavras, nunca inventar para chegar lá.
+
+Material:
+{json.dumps(material, ensure_ascii=False)}
+
+Matéria atual:
+{json.dumps({k: texto.get(k) for k in ("titulo_pt", "linha_fina_pt", "corpo_pt", "corpo_en")}, ensure_ascii=False)}
+
+Devolva JSON: {{"corpo_pt": [parágrafos], "corpo_en": [mesmos parágrafos em inglês]}}"""
+    try:
+        r, _ = ai.ask(prompt, system=SISTEMA)
+    except AIUnavailable:
+        raise
+    except Exception as e:
+        log("  ampliar falhou:", repr(e)[:120])
+        return texto
+    if isinstance(r, dict) and isinstance(r.get("corpo_pt"), list) and isinstance(r.get("corpo_en"), list) and \
+            len(" ".join(r["corpo_pt"]).split()) > palavras:
+        novo = dict(texto)
+        novo["corpo_pt"], novo["corpo_en"] = r["corpo_pt"], r["corpo_en"]
+        log(f"  ampliada: {palavras} → {len(' '.join(r['corpo_pt']).split())} palavras")
+        return novo
+    return texto
