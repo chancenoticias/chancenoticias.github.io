@@ -68967,6 +68967,12 @@
     "titulo": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.shtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "Escalating US threats against Cuba raise fears of surprise attack",
+    "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -73197,6 +73203,12 @@
     "titulo": "Dólar abre em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
     "url": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Dólar abre em alta nesta segunda (21), a R$ 5,68",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-em-alta-nesta-segunda-21-a-r-568.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -74110,288 +74122,13 @@
   "comentario": null
  },
  {
-  "id": "china-ameaca-adotar-medidas-apos-senado--28a1b3",
-  "slug": "china-ameaca-adotar-medidas-apos-senado-dos-eua-aprovar-controle-de-ch-28a1b3",
-  "publicado_em": "2026-12-21T12:21:31Z",
-  "atualizado_em": "2026-12-21T12:21:31Z",
-  "tema": "geopolitica",
-  "regiao": "mundo",
-  "relevancia": 8,
-  "canal_impacto": "cadeia_global",
-  "seu_bolso": false,
-  "tipo": "afirmacao_polemica",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "origem_unica": false,
-  "origem": "BBC, Bloomberg e Tom's Hardware",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "China ameaça adotar medidas após Senado dos EUA aprovar controle de chips",
-   "linha_fina": "Pequim classificou a investida norte-americana como abuso de segurança nacional, enquanto votação na Câmara dos Deputados está prevista para esta segunda-feira.",
-   "corpo": [
-    "O governo da China declarou nesta segunda-feira (21) que adotará medidas firmes para proteger seus interesses, após o Senado dos Estados Unidos aprovar um pacote de projetos de lei para endurecer o controle sobre a exportação de semicondutores avançados de inteligência artificial. O movimento ocorre em meio a crescentes tensões comerciais e investigações sobre o direcionamento de tecnologia sensível para o mercado chinês.",
-    "Durante um briefing regular em Pequim, o porta-voz do Ministério das Relações Exteriores chinês afirmou que o país vai salvaguardar sua soberania e os direitos das empresas nacionais. A administração chinesa acusou Washington de distorcer o conceito de segurança nacional e de utilizar restrições comerciais de forma abusiva, instando os Estados Unidos a cessarem a politização de pautas econômicas.",
-    "A aprovação no Senado norte-americano aconteceu no início de domingo, impulsionada por parlamentares de ambos os partidos. As novas regras preveem restrições a países que constroem equipamentos com insumos tecnológicos dos Estados Unidos e exigem o rastreamento rigoroso de semicondutores para evitar o desvio por meio de intermediários.",
-    "O debate sobre o endurecimento das normas ganhou tração após o envolvimento do diretor-executivo da Nvidia, Jensen Huang, em questionamentos no Congresso dos Estados Unidos. Parlamentares interrogaram o executivo sobre o envio de chips avançados a empresas estrangeiras investigadas por repassar os componentes à China.",
-    "A votação do texto pela Câmara dos Deputados está agendada para esta segunda-feira. Enquanto isso, governos aliados, como o de Singapura, informaram que avaliam alterações regulatórias e investigações sobre operações de empresas locais suspeitas de envolvimento em embarques irregulares de tecnologia."
-   ],
-   "por_que_importa": "O acirramento das restrições tecnológicas entre as maiores economias globais afeta diretamente as cadeias globais de suprimento de semicondutores, insumo crítico para a indústria mundial. Disputas nessa área alteram custos de produção, redirecionam fluxos comerciais e geram volatilidade nos mercados de tecnologia e ativos de risco.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "Quais serão as medidas específicas adotadas pela China em retaliação às novas leis.",
-    "O desfecho da votação na Câmara dos Deputados dos Estados Unidos e a regulamentação definitiva das regras de rastreamento."
-   ],
-   "anote": [
-    {
-     "quando": "2026-12-22T00:00:00-03:00",
-     "texto": "Votação do pacote de controle de exportação de chips na Câmara dos Deputados dos EUA, prevista para esta segunda-feira (Washington, EUA)."
-    }
-   ],
-   "entenda": [
-    "Chips de inteligência artificial: semicondutores de alto desempenho projetados para processar grandes volumes de dados rapidamente, considerados essenciais para aplicações avançadas de computação e defesa.",
-    "Controle de exportação: conjunto de leis e regulamentações governamentais que limitam a venda de tecnologias sensíveis para determinados países por motivos de segurança nacional."
-   ],
-   "contexto": [
-    "O avanço das restrições reflete a prioridade estratégica dos Estados Unidos de manter a liderança global em inteligência artificial frente à China.",
-    "Analistas apontam que eventuais retaliações de Pequim podem atingir não apenas empresas norte-americanas, mas também aliados e parceiros comerciais envolvidos nas novas exigências."
-   ]
-  },
-  "en": {
-   "titulo": "China threatens measures as US Senate passes advanced AI chip restrictions",
-   "linha_fina": "Beijing criticized Washington for overstretching national security concepts, while the House of Representatives is scheduled to vote on the legislation on Monday.",
-   "corpo": [
-    "The Chinese government announced on Monday that it will take resolute measures to protect its interests after the United States Senate passed a package of bills tightening controls on advanced artificial intelligence chip exports. The development follows intensified trade scrutiny and investigations into technology shipments to restricted markets.",
-    "Speaking at a regular news briefing in Beijing, a Foreign Ministry spokesperson stated that China will safeguard its sovereignty and the legitimate rights of domestic enterprises. Beijing accused Washington of overstretching national security arguments and abusing export controls, urging the US to halt the politicization of economic issues.",
-    "The legislation cleared the US Senate early Sunday with backing from lawmakers across political parties. The proposed rules impose controls on countries building equipment containing US AI components and mandate strict semiconductor tracking to prevent smuggling to restricted nations.",
-    "Legislative momentum accelerated following congressional hearings involving Nvidia Chief Executive Jensen Huang regarding the alleged diversion of advanced chips through third-party firms to China.",
-    "The US House of Representatives is scheduled to vote on the legislation on Monday. Meanwhile, governments such as Singapore's reported they are reviewing legal adjustments and probing local firms suspected of handling unauthorized technology shipments."
-   ],
-   "por_que_importa": "Stricter technology controls between major global economies impact worldwide supply chains for semiconductors, a vital input for global industries. Such trade conflicts reshape commercial routes and influence sentiment in technology sectors and broader financial markets.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "The specific retaliatory actions China might implement in response to the new laws.",
-    "The final outcome of the US House vote and the ultimate implementation details of the tracking mandates."
-   ],
-   "anote": [
-    {
-     "quando": "2026-12-22T00:00:00-03:00",
-     "texto": "Vote on the chip export control legislation in the US House of Representatives, scheduled for Monday (Washington, US)."
-    }
-   ],
-   "entenda": [
-    "AI chips: High-performance semiconductors designed to process massive datasets rapidly, deemed critical for advanced computing and military applications.",
-    "Export controls: Government regulations that restrict the transfer of sensitive technologies to specific foreign entities or nations based on national security concerns."
-   ],
-   "contexto": [
-    "The tightening regulations underscore Washington's strategic focus on preserving its technological lead in artificial intelligence against foreign competitors.",
-    "Analysts note that potential retaliation from Beijing could target both the United States and allied nations required to enforce the new compliance measures."
-   ]
-  },
-  "chapeu": {
-   "pt": "Tecnologia",
-   "en": "Technology"
-  },
-  "empresa": null,
-  "tags": [
-   "chips",
-   "china",
-   "eua",
-   "tecnologia",
-   "comercio"
-  ],
-  "entidades": [
-   "Nvidia",
-   "Jensen Huang",
-   "Howard Lutnick",
-   "Chuck Schumer",
-   "Jim Banks",
-   "Thea Kendler",
-   "Megaspeed"
-  ],
-  "foto": {
-   "id": "chips-semicondutores",
-   "arquivo": "chips-semicondutores.jpg",
-   "temas": [
-    "mercados",
-    "economia",
-    "geopolitica"
-   ],
-   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
-   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
-   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
-  },
-  "fontes": [
-   {
-    "nome": "BBC Business",
-    "titulo": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "BBC",
-    "titulo": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6NFd0N3BmemctTTNaaUNzejZ0NWlLUWppNHlOQXZwNzdnWlRPTkJlYzBBSDJZM29yOHRKUVE3eWdPcXlsbE9hNTdqaWRBSHBadnYtcXpRQ3Mxak91ZXc?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "Bloomberg.com",
-    "titulo": "China Warns of ‘Silicon Curtain’ as US Moves on Export Controls",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkR4OEhrYXJHdm0xZmhUU3hJT2hBYXhrRDh3QmFJTXJWeUI2bkxodzFyWkNrYmNHM19sSS1XdXJoRUtYcVpVWmdWT0NOc3dqT21aN29WM25SSzFKTlZyY3ZKZXFuQWpDemszWWRZRnZueC1hb1l5N29sUWtBUlQ2UnVTVll6Q003QXJNQmMtZHlyZ0RZSVVVMVpHeWR0STdvREFNVlVxUjRES0ZrbWF6VzZR?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "stf-prepara-julgamento-sobre-a-constituc-ea4701",
-  "slug": "stf-prepara-julgamento-sobre-a-constitucionalidade-das-emendas-parlame-ea4701",
-  "publicado_em": "2026-12-21T12:24:13Z",
-  "atualizado_em": "2026-12-21T12:24:13Z",
-  "tema": "politica",
+  "id": "grupo-casas-bahia-registra-prejuizo-de-r-56dab9",
+  "slug": "grupo-casas-bahia-registra-prejuizo-de-r-4-48-bilhoes-no-terceiro-trim-56dab9",
+  "publicado_em": "2026-12-21T12:36:00Z",
+  "atualizado_em": "2026-12-21T12:36:00Z",
+  "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
-  "canal_impacto": "institucional",
-  "seu_bolso": false,
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "origem_unica": false,
-  "origem": "Estadão / Rádio Itatiaia",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "STF prepara julgamento sobre a constitucionalidade das emendas parlamentares impositivas",
-   "linha_fina": "Ministro Flávio Dino sinaliza intenção de levar o tema ao plenário da Corte após o recesso do Judiciário, colocando em xeque o poder do Congresso sobre o Orçamento.",
-   "corpo": [
-    "O Supremo Tribunal Federal (STF) prepara a retomada do julgamento sobre a constitucionalidade das emendas parlamentares impositivas, mecanismo que obriga o governo federal a executar os recursos indicados por deputados federais e senadores. A movimentação é liderada pelo ministro Flávio Dino, relator das ações sobre o tema na Corte.",
-    "A discussão ganha tração após o Congresso aprovar o Orçamento de 2027 com um montante recorde de R$ 68,9 bilhões em emendas parlamentares, superando a proposta inicial enviada pelo Executivo, que previa R$ 44,8 bilhões em recursos impositivos. Desse total aprovado, R$ 57,5 bilhões referem-se a emendas individuais, de bancada e de comissão sob controle dos parlamentares, enquanto R$ 11,43 bilhões dizem respeito a verbas de comissão e bancada sob gestão do Poder Executivo.",
-    "A possibilidade de revisão do modelo pelo Judiciário ocorre em um cenário de sensibilidade institucional. O presidente Luiz Inácio Lula da Silva inicia seu quarto mandato negociando a composição da nova gestão com uma base aliada reduzida em um Congresso de perfil mais conservador. O próprio chefe do Executivo já sinalizou a intenção de rever as regras de execução orçamentária para recuperar o espaço do Planalto na articulação política.",
-    "A atuação do ministro Flávio Dino na relatoria dos processos gera divisão de opiniões. Parlamentares da oposição veem na condução dos casos uma ação coordenada entre Executivo e Judiciário para enfraquecer o Legislativo. Em contrapartida, a deputada federal Adriana Ventura (Novo-SP) defendeu a iniciativa, afirmando que a cobrança por transparência e a apuração de irregularidades representam um freio de arrumação necessário.",
-    "Para o cientista político Leandro Cosentino, levar a constitucionalidade das imendas impositivas ao plenário tende a aprofundar o conflito entre o Supremo e o Congresso, ao ameaçar um dos principais instrumentos de poder acumulados pelos parlamentares na última década."
-   ],
-   "por_que_importa": "A revisão das emendas impositivas pelo STF pode redefinir o equilíbrio de forças entre os Poderes Executivo e Legislativo, alterando o controle sobre a execução de dezenas de bilhões de reais do Orçamento e impactando a governabilidade e a condução da política fiscal do país.",
-   "o_que_nao_se_confirmou": [
-    "A data exata em que o julgamento ocorrerá no plenário do STF em 2027.",
-    "O impacto financeiro definitivo que será estabelecido pela decisão judicial sobre os valores aprovados."
-   ],
-   "sabemos": [
-    "O ministro Flávio Dino sinalizou a intenção de levar ao plenário do STF a discussão sobre a constitucionalidade das emendas impositivas.",
-    "O Congresso aprovou o Orçamento de 2027 com um total de R$ 68,9 bilhões em emendas parlamentares.",
-    "O presidente do STF, Edson Fachin, orientou a retomada dos julgamentos sobre o tema após o recesso do Judiciário."
-   ],
-   "em_aberto": [
-    "O teor final da decisão do plenário do STF sobre a validade do modelo impositivo.",
-    "Os desdobramentos das investigações sigilosas sobre desvios em emendas parlamentares."
-   ],
-   "anote": [
-    {
-     "quando": null,
-     "texto": "Julgamento das ações sobre emendas impositivas será pautado pelo STF após o fim do recesso do Judiciário, em data a ser definida pelo presidente da Corte, Edson Fachin (Brasília)."
-    }
-   ],
-   "entenda": [
-    "Emendas impositivas são recursos do Orçamento federal cuja execução pelo governo é obrigatória por lei, diferindo das emendas discricionárias, cuja liberação fica a critério do Poder Executivo."
-   ],
-   "contexto": [
-    "As emendas parlamentares impositivas foram criadas em 2015, durante a gestão de Eduardo Cunha na Câmara dos Deputados, transformando o pagamento de indicações de congressistas em obrigação legal para o governo federal.",
-    "O avanço das discussões no STF coincide com inquéritos criminais sobre suspeitas de desvios de verbas de emendas, que somam mais de 80 investigações na Corte e resultaram em condenações na Primeira Turma do tribunal."
-   ]
-  },
-  "en": {
-   "titulo": "Brazilian Supreme Court prepares trial on mandatory congressional budget amendments",
-   "linha_fina": "Justice Flávio Dino signals intention to bring the constitutionality of mandatory budget amendments to the court's plenary, challenging legislative power over the federal budget.",
-   "corpo": [
-    "Brazil's Supreme Federal Court (STF) is preparing to resume the trial on the constitutionality of mandatory parliamentary amendments, which require the federal government to disburse funds designated by lawmakers. The proceedings are led by Justice Flávio Dino, the case rapporteur.",
-    "The discussion unfolds after Congress approved the 2027 budget featuring a record R$ 68.9 billion in parliamentary amendments, surpassing the executive branch's initial proposal of R$ 44.8 billion in mandatory funds. Out of the approved total, R$ 57.5 billion correspond to traditional individual, committee, and caucus amendments under lawmakers' control, while R$ 11.43 billion comprise committee and caucus funds managed by the executive branch.",
-    "A potential review of the framework by the judiciary occurs during a sensitive political phase. President Luiz Inácio Lula da Silva is starting his fourth term negotiating the new administration's structure with a smaller allied base in a conservative-leaning Congress. Lula has previously signaled his intention to review budget execution rules to restore the executive branch's leverage in political negotiations.",
-    "Justice Dino's handling of the cases has drawn mixed reactions. Opposition lawmakers view the restrictions as a coordinated effort between the executive and judiciary to undermine the legislature. Conversely, federal deputy Adriana Ventura (Novo-SP) defended the measures, stating that demanding transparency and investigating irregularities serves as a necessary correction.",
-    "Political scientist Leandro Cosentino notes that bringing the constitutionality of mandatory amendments to the plenary risks deepening tensions between the Supreme Court and Congress by challenging a core instrument of legislative power."
-   ],
-   "por_que_importa": "A potential ruling by the Supreme Court on mandatory budget amendments could reshape the balance of power between the executive and legislative branches, altering control over tens of billions of reais in public funds and impacting government governance.",
-   "o_que_nao_se_confirmou": [
-    "The exact date when the trial will take place in the Supreme Court's plenary in 2027.",
-    "The definitive financial impact that the judicial decision will impose on the approved budget figures."
-   ],
-   "sabemos": [
-    "Justice Flávio Dino signaled intentions to bring the constitutionality of mandatory amendments to the Supreme Court's plenary.",
-    "Congress approved the 2027 budget containing a record R$ 68.9 billion in parliamentary amendments.",
-    "Supreme Court President Edson Fachin oriented the resumption of related trials following the judicial recess."
-   ],
-   "em_aberto": [
-    "The final ruling of the Supreme Court's plenary regarding the validity of the mandatory budget model.",
-    "The developments of confidential investigations into irregularities involving parliamentary amendments."
-   ],
-   "anote": [
-    {
-     "quando": null,
-     "texto": "The Supreme Court trial regarding mandatory amendments is scheduled to resume after the judiciary recess, following directions from court president Edson Fachin (Brasília)."
-    }
-   ],
-   "entenda": [
-    "Mandatory amendments are budget funds whose execution by the government is legally required, unlike discretionary amendments, which depend on the executive branch's approval for release."
-   ],
-   "contexto": [
-    "Mandatory parliamentary amendments were established in 2015, making the disbursement of funds requested by lawmakers a legal obligation for the federal government.",
-    "The judiciary's scrutiny aligns with ongoing criminal investigations into suspected embezzlement of budget amendments, encompassing over 80 inquiries and recent convictions by the Supreme Court."
-   ]
-  },
-  "chapeu": {
-   "pt": "STF",
-   "en": "Supreme Court"
-  },
-  "empresa": null,
-  "tags": [
-   "stf",
-   "orcamento",
-   "congresso",
-   "flavio-dino",
-   "governo-federal"
-  ],
-  "entidades": [
-   "Supremo Tribunal Federal",
-   "Flávio Dino",
-   "Luiz Inácio Lula da Silva",
-   "Edson Fachin",
-   "Alexandre de Moraes",
-   "Adriana Ventura",
-   "Leandro Cosentino",
-   "Congresso Nacional"
-  ],
-  "foto": {
-   "id": "stf-sede",
-   "arquivo": "stf-sede.jpg",
-   "temas": [
-    "politica"
-   ],
-   "descricao": "Sede do Supremo Tribunal Federal, em Brasília (fachada)",
-   "credito": "Foto: Rodrigo Rocatto / Wikimedia Commons (CC BY-SA 4.0)",
-   "fonte": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Supremo_Tribunal_Federal_-_Bras%C3%ADlia_-_20210206174604.jpg"
-  },
-  "fontes": [
-   {
-    "nome": "Money Times",
-    "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-    "url": "https://www.moneytimes.com.br/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento-fets/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Rádio Itatiaia",
-    "titulo": "STF prepara julgamento que pode tirar poder do Congresso sobre emendas de R$ 68,9 bilhões",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUVJNYXZaOEw0QnptdC1NbXlkcy1pd3RrOXhzSkdKTGoxMEpjOF9GZ3NVMjVOcDhmQXlaaktPYVdVSTc1TW1PNnNCQ0syRGtRN0EtVjhHVUhpNjJxamNyR1hGZTRFM3Rhbkp4LW5DR1ozcUIwV3BsV2FsVEZXX3FWWDRqTUlmLXdfek05UnJOcjN0VGxqV3plRzhIZ3hYUGxZd2tNa1lqUGZlOEh0LTZFVjZ2QnVkWnY4RHBzQmJBckNYS3c?oc=5",
-    "tipo": "checagem"
-   }
-  ],
-  "comentario": null
- },
- {
-  "id": "casas-bahia-registra-prejuizo-de-quase-r-56dab9",
-  "slug": "casas-bahia-registra-prejuizo-de-quase-r-4-5-bi-no-3o-trimestre-de-202-56dab9",
-  "publicado_em": "2026-12-21T12:30:27Z",
-  "atualizado_em": "2026-12-21T12:30:27Z",
-  "tema": "economia",
-  "regiao": "brasil",
-  "relevancia": 7,
   "canal_impacto": "acoes_empresa",
   "seu_bolso": false,
   "tipo": "fato_simples",
@@ -74401,84 +74138,54 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Casas Bahia registra prejuízo de quase R$ 4,5 bi no 3º trimestre de 2026",
-   "linha_fina": "O grupo reportou um resultado líquido negativo de quase R$ 4,5 bilhões enquanto avança no processo de recuperação judicial.",
+   "titulo": "Grupo Casas Bahia registra prejuízo de R$ 4,48 bilhões no terceiro trimestre",
+   "linha_fina": "Resultado reflete a transição para a recuperação judicial e a redução da escala operacional da varejista.",
    "corpo": [
-    "A Casas Bahia, empresa do setor de varejo, divulgou neste dia 21 de dezembro de 2026 que registrou um prejuízo líquido de quase R$ 4,5 bilhões no terceiro trimestre de 2026. O número foi apresentado pelos veículos Folha Mercado, Valor Econômico, entre outros, e corresponde ao período de julho a setembro.",
-    "As fontes citam o valor exato como R$ 4,48 bilhões, embora algumas reportem o número arredondado em R$ 4,5 bilhões. A diferença de arredondamento não altera a compreensão geral de que o resultado foi fortemente negativo.",
-    "O prejuízo está ligado à transição da empresa para o regime de recuperação judicial, iniciado no início de 2026. Esse processo envolve a reestruturação de dívidas, renegociação de contratos e ajustes operacionais, o que costuma gerar custos extraordinários e redução de margem nos primeiros meses.",
-    "Até o momento, não há registro de reação imediata nos mercados financeiros – índices, moedas ou ações – nas informações disponibilizadas pelos veículos citados. Os analistas ainda não divulgaram estimativas de impacto futuro para a companhia.",
-    "A empresa não informou datas de próximos comunicados ou eventos relacionados ao plano de recuperação. O acompanhamento dos relatórios trimestrais subsequentes será essencial para avaliar a eficácia das medidas adotadas."
+    "O Grupo Casas Bahia encerrou o terceiro trimestre de 2026 com um prejuízo líquido de quase R$ 4,48 bilhões, valor significativamente superior à perda de R$ 496 milhões registrada no mesmo período do ano anterior. A companhia apontou que o desempenho foi impactado pela transição para o contexto da recuperação judicial e pela redução de sua escala operacional."
    ],
-   "por_que_importa": "O resultado evidencia a profundidade dos desafios financeiros da empresa, o que pode influenciar a confiança dos credores e a disponibilidade de crédito no varejo, afetando indiretamente o consumo no Brasil.",
-   "o_que_nao_se_confirmou": [
-    "Valor exato do prejuízo (R$ 4,48 bi vs R$ 4,5 bi) não foi uniformemente confirmado."
-   ],
-   "sabemos": [
-    "Prejuízo líquido próximo a R$ 4,5 bilhões no 3º trimestre de 2026.",
-    "Empresa está em processo de recuperação judicial."
-   ],
-   "em_aberto": [
-    "Detalhamento completo do plano de recuperação judicial ainda não foi divulgado.",
-    "Impacto exato sobre a dívida total da empresa permanece incerto."
-   ],
+   "por_que_importa": "O desempenho financeiro e operacional de grandes redes varejistas repercute na cadeia de fornecedores, no setor de crédito e no comércio eletrônico brasileiro.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
    "anote": [],
    "entenda": [
-    "Recuperação judicial: processo legal que permite à empresa renegociar dívidas e reorganizar suas operações sob supervisão judicial, visando evitar a falência."
+    "Recuperação judicial é um mecanismo legal que permite a empresas em crise suspender cobranças temporariamente para negociar dívidas com credores e manter as operações."
    ],
    "contexto": [
-    "A recuperação judicial é um mecanismo previsto na Lei nº 11.101/2005 que permite a reestruturação de empresas em dificuldade, buscando preservar a atividade econômica e os empregos.",
-    "O varejo brasileiro tem enfrentado pressão de alta inflação e desaceleração do consumo, fatores que podem agravar os resultados de empresas como a Casas Bahia."
+    "O grupo entrou em recuperação judicial para renegociar um passivo bilionário e vem promovendo uma reestruturação drástica de sua rede física."
    ]
   },
   "en": {
-   "titulo": "Casas Bahia posts nearly R$4.5 bn loss in Q3 2026",
-   "linha_fina": "The retailer reported a net loss of nearly R$4.5 bn while proceeding with its judicial recovery process.",
+   "titulo": "Grupo Casas Bahia Reports R$ 4.48 Billion Loss in Third Quarter",
+   "linha_fina": "Result reflects transition to judicial reorganization and reduction in operational scale.",
    "corpo": [
-    "Casas Bahia, a retailer, announced on December 21, 2026 that it recorded a net loss of almost R$4.5 billion for the third quarter of 2026, covering the July‑September period.",
-    "Sources cite the exact figure as R$4.48 billion, although some outlets round it to R$4.5 billion. The rounding difference does not change the overall assessment of a strongly negative result.",
-    "The loss is linked to the company's transition to judicial recovery, a process started earlier in 2026. This regime involves debt restructuring, contract renegotiations and operational adjustments, which typically generate extraordinary costs and compress margins in the initial months.",
-    "No immediate market reaction—such as movements in indices, currencies or the stock price—has been reported in the material consulted. Analysts have not yet released forecasts on the longer‑term impact for the firm.",
-    "The company did not disclose dates for upcoming communications or events related to its recovery plan. Monitoring subsequent quarterly reports will be essential to gauge the effectiveness of the measures being implemented."
+    "Grupo Casas Bahia closed the third quarter of 2026 with a net loss of nearly R$ 4.48 billion, significantly higher than the R$ 496 million loss recorded in the same period of the previous year. The company stated that the performance was impacted by the transition to judicial reorganization and the reduction of its operational scale."
    ],
-   "por_que_importa": "The result highlights the depth of the company's financial challenges, which may affect creditor confidence and credit availability in the retail sector, indirectly influencing consumer spending in Brazil.",
-   "o_que_nao_se_confirmou": [
-    "Exact loss amount (R$4.48 bn vs R$4.5 bn) was not uniformly confirmed."
-   ],
-   "sabemos": [
-    "Net loss of approximately R$4.5 bn in Q3 2026.",
-    "Company is undergoing judicial recovery."
-   ],
-   "em_aberto": [
-    "Full details of the recovery plan have not yet been released.",
-    "Exact impact on the company's total debt remains uncertain."
-   ],
+   "por_que_importa": "The financial and operational performance of major retail chains affects suppliers, the credit sector, and Brazilian e-commerce.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
    "anote": [],
    "entenda": [
-    "Judicial recovery: a legal procedure under Brazil's Law 11.101/2005 that allows a distressed company to renegotiate its debts and reorganize operations under court supervision, aiming to avoid bankruptcy."
+    "Judicial reorganization is a legal mechanism that allows companies in financial distress to temporarily suspend debt collections while negotiating with creditors to maintain operations."
    ],
    "contexto": [
-    "Judicial recovery is designed to preserve economic activity and jobs while giving companies a chance to restructure their balance sheets.",
-    "Brazil's retail sector faces high inflation and slowing consumer demand, which can exacerbate results for firms like Casas Bahia."
+    "The group entered judicial reorganization to renegotiate a multi-billion-real liability and has been carrying out a drastic restructuring of its physical store network."
    ]
   },
   "chapeu": {
-   "pt": "Resultado",
-   "en": "Result"
+   "pt": "Varejo",
+   "en": "Retail"
   },
   "empresa": null,
   "tags": [
+   "casas-bahia",
    "varejo",
    "recuperacao-judicial",
-   "perdas",
-   "brasil",
-   "ibovespa",
-   "casas-bahia"
+   "balanco"
   ],
   "entidades": [
-   "Casas Bahia",
-   "Grupo Casas Bahia",
-   "Ibovespa"
+   "Grupo Casas Bahia"
   ],
   "foto": null,
   "fontes": [
@@ -74493,6 +74200,153 @@
     "titulo": "Em recuperação judicial, Grupo Casas Bahia tem prejuízo de R$ 4,5 bi no 3º tri",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0g1TlktNzRmMnpDUkRiaUtfT0NMWjVRUHhyZnE3Qy0xeGRIZEpRYTBkNkJvVy11SU54bnFqb2JBTE5CZDBBYWlTMm01b19wa1FtdDR6WUZjbnFUMGMzTTVhZ1FiTXJ2LXhpek82Q0c5WmdES0ZTcF9jalpnTnZDMVkzVG1GQ0xEaTY4RlVEdmlHQ1VRRjFYUEZUcHhzR1dVRFpySm9pcmFFVlI3eVdCUERJODVKLVFwOWEyclpUT3VmcFExbzNnWFVJNlJMUdIB3AFBVV95cUxPSTNwbG4yZU5VaDBrMXdmM085Q0cwalVWV2Z6MnY5SG0tbXZSc1N5T3lNQjBjN3ZQVG8yVlpfWHBxOThYZ3NBUGVONEFZRHV4M1B2SHVFcmlUdnIyMlMzTVoyaVpOMW84NmM3X25qbWZ4Q2g0bktyMGhKUEFmanBUTnpETEtYTzlzTUNnd3A3WEN6bnRsYzJmVjh3OEdCZFJweGkzWmdITDdCZ1FaamRzRmdTTTBzQkxyX0tlZFNsakxNT3ExaktpYm83MkFqbVVocHRpMXB5Q0lORjVf?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Com 299 lojas a menos, Casas Bahia reporta prejuízo de R$ 4,5 bi no 3º tri",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM25lWkZ4NkhZLXVYZ3ZkV0FyTWd2ZlpqT1Zta0dtX05zdGpNV0ZoRFFWWElyM2RrX0ZhZ1cyejZrNF9jbzgwVUNKMlpHOFBNcWktRWpXYmxMbDR5U1BUM1dubXlyeFlGOGZHYkx1VGpYYmlEZ2JpVTlxN19wWEtBS2NlNE9oVTdaRnVld2JR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "ecb-atualiza-estrategia-macroprudencial--462ec4",
+  "slug": "ecb-atualiza-estrategia-macroprudencial-e-enfatiza-buffers-de-capital-462ec4",
+  "publicado_em": "2026-12-21T12:42:19Z",
+  "atualizado_em": "2026-12-21T12:42:19Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "European Central Bank",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "ECB atualiza estratégia macroprudencial e enfatiza buffers de capital liberáveis",
+   "linha_fina": "Novo plano busca reforçar a resiliência bancária e garantir crédito em choques sistêmicos.",
+   "corpo": [
+    "Em 21 de dezembro de 2026, o Banco Central Europeu (BCE) divulgou a atualização da sua estratégia de política macroprudencial para o setor bancário, com o objetivo de assegurar que o sistema financeiro permaneça suficientemente resiliente a riscos sistêmicos e continue fornecendo crédito a famílias e empresas quando choques se materializarem.",
+    "Elemento central da nova estratégia é o apoio à construção precoce e gradual de buffers de capital liberáveis. Esses buffers criam margem para que as autoridades liberem capital rapidamente em situações de perdas generalizadas, mitigando ciclos de feedback adversos.",
+    "A estratégia também descreve a prática de medidas baseadas no tomador de crédito para empréstimos habitacionais – limites vinculados à renda do mutuário ou ao valor do imóvel – que, embora sob responsabilidade dos reguladores nacionais, interagem com as ferramentas baseadas em capital sob a alçada macroprudencial do BCE.",
+    "O documento reforça a necessidade de uso consistente e harmonizado de ferramentas macroprudenciais baseadas em capital em toda a união bancária, ao mesmo tempo em que mantém flexibilidade para identificar riscos emergentes, como vínculos entre bancos e instituições não‑bancárias, ameaças cibernéticas e dependência de provedores de serviços comuns.",
+    "Por fim, a estratégia sublinha a complementaridade entre política macroprudencial e supervisão bancária, prevendo um diálogo permanente entre as duas áreas para garantir uma visão holística da demanda de capital dentro e entre os países da zona do euro. Para consultas à imprensa, o BCE disponibilizou os contatos de Mila Quacquarelli e Tim Breutner."
+   ],
+   "por_que_importa": "A medida pode influenciar a disponibilidade de crédito na zona do euro, afetando empresas e consumidores que dependem de empréstimos. Ao facilitar a liberação rápida de capital em momentos de tensão, a estratégia busca evitar restrições de crédito que poderiam desacelerar a atividade econômica.",
+   "o_que_nao_se_confirmou": [
+    "Níveis quantitativos específicos dos buffers de capital liberáveis.",
+    "Cronograma detalhado para a implementação das novas medidas.",
+    "Impactos projetados sobre a concessão de crédito e a estabilidade financeira."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes quantitativos dos buffers de capital ainda não foram divulgados.",
+    "Calendário de entrada em vigor das novas diretrizes permanece indefinido.",
+    "Efeitos concretos sobre a oferta de crédito dependerão de futuras decisões regulatórias nos países da zona do euro."
+   ],
+   "anote": [],
+   "entenda": [
+    "Política macroprudencial: conjunto de instrumentos regulatórios que visam conter riscos sistêmicos ao sistema financeiro, complementando a política monetária.",
+    "Buffers de capital: reservas de capital que os bancos mantêm acima dos requisitos mínimos; os “releasáveis” podem ser reduzidos temporariamente para absorver perdas em crises.",
+    "Medidas baseadas no tomador: limites de empréstimo vinculados à renda ou ao valor do imóvel, usados pelos reguladores nacionais para conter o endividamento excessivo."
+   ],
+   "contexto": [
+    "Desde 2014, o ECB assumiu responsabilidades macroprudenciais na UE, coordenando medidas de capital para prevenir riscos sistêmicos; a atualização de 2026 amplia esse mandato ao focar em buffers liberáveis.",
+    "A construção de buffers de capital faz parte das reformas da união bancária europeia, que visam fortalecer a resiliência dos bancos e evitar que crises de crédito se espalhem entre os países membros."
+   ]
+  },
+  "en": {
+   "titulo": "ECB updates macroprudential strategy, stresses releasable capital buffers",
+   "linha_fina": "New framework aims to boost banking resilience and sustain credit during systemic shocks.",
+   "corpo": [
+    "On 21 December 2026, the European Central Bank (ECB) released an updated macroprudential policy strategy for the banking sector, aiming to ensure that the financial system remains sufficiently resilient to systemic risks and continues providing credit to households and firms when shocks materialise.",
+    "A central element of the new strategy is support for an early and gradual build‑up of releasable capital buffers. These buffers create room for authorities to release capital quickly in situations of widespread losses, mitigating adverse feedback loops.",
+    "The strategy also outlines borrower‑based measures for housing loans – limits linked to borrowers’ income or the value of the property – which, while under national regulators’ mandate, interact with the ECB’s capital‑based macroprudential tools.",
+    "The document emphasizes the need for consistent and harmonised use of capital‑based macroprudential tools across the banking union, while keeping the assessment framework flexible to address emerging risks such as links between banks and non‑bank entities, cyber threats, and reliance on common service providers.",
+    "Finally, the strategy underlines the complementary role of macroprudential policy and banking supervision, foreseeing ongoing dialogue between the two areas to maintain a holistic view of capital demand within and across euro‑area countries. Media contacts were provided for Mila Quacquarelli and Tim Breutner."
+   ],
+   "por_que_importa": "The measure could affect credit availability across the euro area, influencing businesses and consumers that rely on loans. By enabling rapid capital releases during stress periods, the strategy seeks to prevent credit tightening that could slow economic activity.",
+   "o_que_nao_se_confirmou": [
+    "Specific quantitative levels of the releasable capital buffers.",
+    "Detailed timeline for implementing the new measures.",
+    "Projected impact on credit provision and financial stability."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Quantitative details of the releasable buffers have not been disclosed.",
+    "The exact rollout schedule for the new guidelines remains undefined.",
+    "Concrete effects on credit supply will depend on future regulatory decisions in euro‑area countries."
+   ],
+   "anote": [],
+   "entenda": [
+    "Macroprudential policy: a set of regulatory tools aimed at containing systemic risks to the financial system, complementing monetary policy.",
+    "Capital buffers: extra capital that banks hold above minimum requirements; “releasable” buffers can be temporarily reduced to absorb losses during crises.",
+    "Borrower‑based measures: loan limits tied to income or property value, used by national authorities to curb excessive indebtedness."
+   ],
+   "contexto": [
+    "Since 2014, the ECB has held macroprudential responsibilities in the EU, coordinating capital measures to prevent systemic risks; the 2026 update expands this mandate by focusing on releasable buffers.",
+    "Building capital buffers is part of broader EU banking‑union reforms aimed at strengthening banks’ resilience and preventing credit crises from spreading across member states."
+   ]
+  },
+  "chapeu": {
+   "pt": "Banco Central Europeu",
+   "en": "ECB"
+  },
+  "empresa": null,
+  "tags": [
+   "ecb",
+   "macroprudencial",
+   "bancos",
+   "politica-monetaria",
+   "europa",
+   "estabilidade-financeira"
+  ],
+  "entidades": [
+   "Banco Central Europeu",
+   "Mila Quacquarelli",
+   "Tim Breutner",
+   "Frank Elderson"
+  ],
+  "foto": {
+   "id": "banco-central-europeu",
+   "arquivo": "banco-central-europeu.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Banco Central Europeu, em Frankfurt (fachada)",
+   "credito": "Foto: Thomas Wolf, www.foto-tw.de / Wikimedia Commons (CC BY-SA 3.0 de)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Banco Central Europeu",
+    "titulo": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "European Central Bank",
+    "titulo": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGF0OU9QX2IxcDdHcWI4aG9aRjkwYUtYa01ZaktmWjgwM3F3LWdIWlNzakNOQUVrOUhtWEhlMUs3NWhURFFCNzI0OHFmZEhSM1Y0MnlQRFk0WFlwRFBKcDRFNzNfVWdIaEZsZU5LRVJaczRiTzdMTFZuR0RvWEhTVEdVV2I4eDFh?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "IndexBox",
+    "titulo": "ECB updates strategy for banking sector macroprudential policy - News and Statistics",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmdxdGdNVUJMQzVPZGxIMkplZEwtcEt1Vzh1Z19MU0Ztd0xIVGxsTWhPLTRBalFpb2dHYW11UGd0enVIWVhEc1NROHV3Rm16b0ctcGF6MzhDWEZOTmduRHItaFVuN25zc2hPVFlzdzZsLTdDeFdnQjB0SWg0Q1NGcG1mQ2RyMnJWclZN?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Securities.io",
+    "titulo": "ECB Backs Early Releasable Buffer Build-Up to Sustain Lending",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc2JFV0J2QzhXUzF2dEQ4VndLbnM4dndfTzJCZUdWeElkUVRWUWxOSnZHNkgxNER5QTljTTEwcXBST3JEeUtWeTZmUWstclc5UW9kOFF3VEo5enR0YklVLTlfVDF6aUd6a0t2R1YxODBJMEdlZHdvaGNFV3ZNMi1GTncxLW0yQkI0a0hwcWwtRjFuQQ?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
