@@ -79814,6 +79814,12 @@
     "titulo": "Trabuco escolhe Samuel Pessôa para a SPE, e Santoro para nº 2 da pasta",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTmJsdEVweDVEODFNZFhZVTNoekw5bE9KalVTNEVudVR3Tm1Cd0g2czhxMW44cXlTTm9BR1FKWk1TS3NyREpGZW1MUWpCWk0yMkhpajc0aG9aRHhrWG13YnlUR0Y3VHc3VXlDZWl2ZjFLRlNDS0kwR0V6VHlZZVhxQUFuU1hmY0pXNDVONm5TZVlsR2hDVWk4SXk3X0tUd0VwdHgxbWp2T0Z2cE1vUHl0dDdmX2E4Uk5YVVV3VElxa3dscGJPNlU2QllvcWpETXQ2M1JN?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Às vésperas do Natal, Samuel Pessôa dá algum alento à Faria Lima",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVUhTUFlid2sxRVJGZWhqaWVDOUlJVzlXMFJiX0s2UVhBc0ROZzNrWVh5WGs1WUQtbUZEQ055YkotSTFvLXZlOXN4aXNWUGNKOXg2TzhHdkF5aHBaWWt2SWU1OVZEWXFzRGtiTnJhWHByVEdhcmlObkRkQ3psLTNkNG5kZTZmVG16aVh0Vk9GVnFjUVRVOVdKMkRWNndQR2RXSjh5N3h3ZWY2UUdPanVUUWQwVjBYX2cwN2F6amJzTzJrdjlnc2N5NFB30gHYAUFVX3lxTE1pa1Mwb2k2N2pjRkZCUGxSWXQ3dGtOWjBNV2NaQXIySUZUZGFsNWUxQTY3azFsVzQ3aWt3bDFmd2xFdDI5bk15WVN3djN4SFRSTHRxUHZRbUdxWHlpQ0JidVVXdm1zQWI5Vi1sTWlPcWhGU3ZudkNuWGdsVVo0WUxGMFA5RUttYlB5d0RlRENXSGVGWUpXX3BTNW9iRUJnOHowdHQzR2FBUGlhRUpwWGVTcjVLN2hwSlpWZ1BXUU1zek5PVkhVZ29YQ1pnZnU2Z0U2NTBGcEpHYw?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -80298,5 +80304,467 @@
    "hora": "18:18",
    "data": "2026-12-22"
   }
+ },
+ {
+  "id": "banco-central-e-cvm-fecham-parceria-para-c5b8e0",
+  "slug": "banco-central-e-cvm-fecham-parceria-para-regulacao-de-ativos-tokenizad-c5b8e0",
+  "publicado_em": "2026-12-22T23:21:15Z",
+  "atualizado_em": "2026-12-22T23:21:15Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Folha de S.Paulo / InfoMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central e CVM fecham parceria para regulação de ativos tokenizados",
+   "linha_fina": "As duas instituições anunciaram ações coordenadas para supervisionar criptoativos e valores mobiliários digitais.",
+   "corpo": [
+    "O Banco Central e a Comissão de Valores Mobiliários anunciaram uma iniciativa conjunta para coordenar a regulação e a supervisão de ativos tokenizados e criptoativos no mercado financeiro.",
+    "Segundo as autarquias, o acordo prevê o compartilhamento contínuo de informações técnicas entre os órgãos para fortalecer o acompanhamento desse segmento.",
+    "Como parte da cooperação, representantes do Banco Central vão integrar os testes de operações com valores mobiliários conduzidos no programa experimental da CVM voltado ao mercado de capitais."
+   ],
+   "por_que_importa": "A integração entre os reguladores busca dar mais segurança jurídica e padronização à expansão de ativos digitais, alinhando a supervisão de criptoativos e instrumentos financeiros tradizionais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhes específicos sobre o cronograma completo dos testes experimentais e novas resoluções conjuntas ainda não foram divulgados pelas autarquias."
+   ],
+   "anote": [],
+   "entenda": [
+    "Ativos tokenizados são a representação digital de bens, direitos ou ativos financeiros tradicionais em uma rede blockchain, enquanto criptoativos são moedas digitais nativas de sistemas descentralizados."
+   ],
+   "contexto": [
+    "O movimento ocorre em meio ao crescimento de iniciativas de tokenização e uso de tecnologias descentralizadas no sistema financeiro, exigindo maior alinhamento entre diferentes reguladores para evitar lacunas de supervisão."
+   ]
+  },
+  "en": {
+   "titulo": "Central Bank and CVM Partner on Tokenized Assets",
+   "linha_fina": "Both institutions announced coordinated actions to supervise crypto assets and digital securities.",
+   "corpo": [
+    "Brazil's Central Bank and the Securities and Exchange Commission announced a joint initiative to coordinate the regulation and supervision of tokenized assets and crypto assets in the financial market.",
+    "According to the authorities, the agreement provides for the continuous sharing of technical information between the agencies to strengthen monitoring of this segment.",
+    "As part of the cooperation, representatives from the Central Bank will join the testing of securities operations conducted within the CVM's regulatory sandbox program for the capital markets."
+   ],
+   "por_que_importa": "The integration between regulators aims to provide greater legal certainty and standardization for the expansion of digital assets, aligning the oversight of crypto assets with traditional financial instruments.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Specific details regarding the full schedule of experimental tests and upcoming joint regulations have not yet been released."
+   ],
+   "anote": [
+    {
+     "quando": null,
+     "texto": "Cooperation agreement announced by the Central Bank and CVM on December 22, 2026."
+    }
+   ],
+   "entenda": [
+    "Tokenized assets are the digital representation of goods, rights, or traditional financial assets on a blockchain network."
+   ],
+   "contexto": [
+    "The move comes amid the growth of tokenization initiatives and decentralized technologies in the financial system, requiring closer coordination among different regulators."
+   ]
+  },
+  "chapeu": {
+   "pt": "Criptoativos",
+   "en": "Crypto"
+  },
+  "empresa": null,
+  "tags": [
+   "banco-central",
+   "cvm",
+   "criptoativos",
+   "tokenizacao",
+   "regulacao"
+  ],
+  "entidades": [
+   "Banco Central",
+   "Comissão de Valores Mobiliários"
+  ],
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/banco-central-e-cvm-vao-atuar-em-conjunto-na-supervisao-de-ativos-tokenizados.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+    "url": "https://www.infomoney.com.br/mercados/bc-atuara-com-cvm-na-regulacao-e-supervisao-de-ativos-tokenizados-e-criptoativos/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "BC atuará com CVM na regulação e supervisão de ativos tokenizados e criptoativos",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRGNKMG4wemozQWJTT0RpNFNQWnN5UnE1REhrejNDR3ZJRnVyTldDNW55S1dBYU8tVFQ5MW43WHRoMV9CQTROdXc3YWVaUHgwb3pHM01xRUpDT3B1aExHM1VpNUZzNm9TaWc1cnFadGJVQllOYWhQTGxIUFN3dW0zaGZXcTNLSndkZklmWno2R0hkRERYWFBfMXRUREl1ZUYwNUxfYmQ5elJ5SkQ5Z3RCTTEyTzBza0FyME9V0gHAAUFVX3lxTFBqUWowVWMzQlpCU1FRNUdjRXZ4dWtRYnNqamh1N2JoMjEtYzBILWRBQjh6X1BYbXZ1V2R5SlBNelJLNW5ORXhKRmJCS2c3R0tqQjRDWmMzTVluYTlkQXE2ZUJ4Ml90WHFub25aYnNwZ09qR093NkV1OXZndTlDWmZPZ1ZaSF9saDhZRVZfMzBLTGEzOENha19mODlZV2hwTjRZUlBQVmlXOVA4YllwRzR2eEVfYU1tbjQzak5RY3YzOA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Banco Central e CVM vão atuar em conjunto na supervisão de ativos tokenizados",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGxqZ24xamdZeEk5ajVOMG1RZVRSOEZtdWdJR1ZXNGFHRmNCcHk3TUkxWlBaYi1leTRYcnhDeW1mMWZuZWFDbHpTM2JrSVozNURjVXdPVW15aTEtV1FCZEUyMjJ5YzNYSFMxbC1fRXdfcnNES21fLXVxYmhaTlRkTjhvUlJaeHRSckpBQm1SMjFQNzlQS2lLYlg2cGdLMHROaVpoYUlpdGVDcXRYdmszWDNxS1J3elhSWlIwVTktOGd3ZHB5RThwYw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "banco-central-vazamento-atinge-471-8-mil-d121c4",
+  "slug": "banco-central-vazamento-atinge-471-8-mil-chaves-pix-na-neon-pagamentos-d121c4",
+  "publicado_em": "2026-12-22T23:22:06Z",
+  "atualizado_em": "2026-12-22T23:22:06Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Banco Central do Brasil",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central: Vazamento atinge 471,8 mil chaves Pix na Neon Pagamentos",
+   "linha_fina": "Incidente de segurança ocorreu devido a falhas pontuais nos sistemas da instituição de pagamento, segundo o órgão regulador.",
+   "corpo": [
+    "O Banco Central comunicou a ocorrência de um incidente de segurança que resultou na exposição de dados pessoais vinculados a 471.843 chaves Pix sob a responsabilidade da Neon Pagamentos S.A. - Instituição de Pagamento.",
+    "De acordo com o órgão regulador, o problema decorreu de falhas pontuais nos sistemas da instituição. As informações expostas incluem nome do usuário, CPF, instituição de relacionamento, número da agência, número e tipo da conta, além de estatísticas de fraude e a própria chave Pix.",
+    "O Banco Central informou em nota que os dados vazados são de natureza cadastral e não permitem a movimentação de recursos financeiros. O órgão destacou ainda que nenhuma informação sensível, como senhas ou saldos, foi exposta."
+   ],
+   "por_que_importa": "Vazamentos de dados cadastrais exigem atenção redobrada de clientes e instituições contra tentativas de golpes e fraudes baseadas em engenharia social, embora chaves Pix e dados cadastrais por si só não permitam movimentações bancárias.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Possíveis desdobramentos regulatórios ou sanções administrativas aplicadas pelo Banco Central à Neon Pagamentos."
+   ],
+   "anote": [],
+   "entenda": [
+    "Chave Pix: É o identificador da conta do usuário (como CPF, e-mail, número de telefone ou chave aleatória) que vincula dados pessoais ao endereço na rede de pagamentos instantâneos, facilitando transferências."
+   ],
+   "contexto": [
+    "O Banco Central monitora incidentes de segurança cibernética em instituições financeiras e de pagamento reguladas, aplicando os procedimentos previstos em normativas do setor para apurar falhas e responsabilidades."
+   ]
+  },
+  "en": {
+   "titulo": "Central Bank: Data leak affects 471,800 Pix keys at Neon Pagamentos",
+   "linha_fina": "Security incident occurred due to specific system failures at the payment institution, according to the regulator.",
+   "corpo": [
+    "The Central Bank announced a security incident resulting in the exposure of personal data linked to 471,843 Pix keys under the responsibility of Neon Pagamentos S.A. - Payment Institution.",
+    "According to the regulatory body, the issue stemmed from specific failures in the institution's systems. The exposed information includes user names, CPFs, relationship institutions, branch numbers, account numbers and types, as well as fraud statistics and the Pix key itself.",
+    "The Central Bank stated in a note that the leaked data is cadastral in nature and does not allow the movement of financial resources. The agency also highlighted that no sensitive information, such as passwords or account balances, was exposed."
+   ],
+   "por_que_importa": "Data exposure events require heightened vigilance from customers and institutions against potential scams and social engineering attempts, even though cadastral data and Pix keys alone do not permit bank transfers.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Potential regulatory developments or administrative sanctions applied by the Central Bank to Neon Pagamentos."
+   ],
+   "anote": [],
+   "entenda": [
+    "Pix key: An identifier linked to a user's bank account that simplifies instant transfers, which can include tax IDs, emails, phone numbers, or random codes."
+   ],
+   "contexto": [
+    "The Central Bank monitors cybersecurity incidents across regulated financial and payment institutions to ensure compliance with sectoral regulations."
+   ]
+  },
+  "chapeu": {
+   "pt": "Segurança",
+   "en": "Security"
+  },
+  "empresa": null,
+  "tags": [
+   "banco-central",
+   "pix",
+   "vazamento-de-dados",
+   "seguranca",
+   "neon-pagamentos"
+  ],
+  "entidades": [
+   "Banco Central do Brasil",
+   "Neon Pagamentos S.A."
+  ],
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Banco Central do Brasil",
+    "titulo": "BC comunica ocorrência em instituição",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GVDM2Ykd0RW1idHVDdlF5RllTTXc4SGtLUld2OFo3VEVFaEZzVmZWY21sOThtRFpaZlcyOG9yMmpYWWxoa2lWWUpsa2RBS0dxV2hYVEUwWFlNX3Bh?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+    "url": "https://g1.globo.com/economia/noticia/2026/12/22/bc-comunica-vazamento-de-dados-de-mais-de-400-mil-chaves-pix-de-clientes-da-neon-pagamentos.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Neon Pagamentos teve dados vazados de 471.843 chaves Pix",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXFrZXhWSWVFQ1F6M2psM2ptVnBaMGVVSXA0UFg4aEIwd0dveE1UVUVVemNmSUp6OE1IYjAyY1lLU3ZOT29BZXJWU2x6ZTFseFhLOUs4MHdRNXpLa0gyUWJpYWdzNWxoMUxkd2p0ckJTRHFnMVhxa05vWVpzRGRGaUUzdUNmWXFnTG50Qmw1TDN0WndWTTd2dUJKeGd2aGIwbFFsRzM1VXFRb1NJdFhrbXdsZ9IBwgFBVV95cUxOVTRPV1Q2Ml9WVWo4NWRKM2J6MzZYVXNZNmlXWm9ObGRpOXBWdUxOaXA2YTRPZmlLN2x1NWwxb3lvMnpnN1FoY0k4XzdyU0xKMWhnQzdfWjY2T3E3YUJrYzVLLWVwZVk4RERxZ3N4ZHJxdTZIemo2S2ExQmcyTVJXQWt5V0lrRjFFQkNkdjlObW10ZTVFVE5DLWZCNlAyYkRuMjJmU1ZWRGVfUXNnMWxXNXh1b2hBdnpTMkM5RXFkV3FJQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+    "url": "https://www.infomoney.com.br/brasil/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGpfZ3NYX0haN0xlMGs0LUZHSlZKN0RpTXlIbWNCT1JLd1BLajdFR2Q3R3pONmFCazZueWhmT2xHNDlDenlkTGtnWHRaWERKUXByWVNjSzFJYTNjaUpTeHBHYkczNWUyLU4zM2k3WTJYMS1QMi10alFIR3g4TWJNeTgzTWdUU1dmd2ktLWtnVTR3ZmNjMnpvLXpGUnFidWpTX2FIQmp4MGphM0RPYk9vTWh5NjhyY0Z00gG7AUFVX3lxTE02V0dDekhHRW5PY1JSdzUtb1J1V2tXRHB6STBkcFFtNkdEUGZOVXg0YmJGb2E1a1FQaE5aWjJvdDRGTm51cWp5WGZkS3dKT2hjWDk0bnNKcDF0cGFHRV9qVTBoRVdFZ0FVN24tVEt6cG9MQVR5YWJ2TGFMb0w2QnFMODB2cVM5a1hVRUdsMWpjZUVtV0Fwb2wyTEU0Y20wS0dDYU8yT0NMVEpaNmMwRWhyN1VHMVRqYWx4VFk?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Banco Central comunica ocorrência de incidente de segurança na Neon Pagamentos",
+    "url": "https://www.moneytimes.com.br/banco-central-comunica-ocorrencia-de-incidente-de-seguranca-na-neon-pagamentos/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "G1",
+    "titulo": "BC comunica vazamento de dados de mais de 471 mil chaves Pix de clientes da Neon Pagamentos",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZSaDZub1B4LVhlZ3VWc1FQcFo4MWxpRkxuQ1UtcTdvUklKdVlDZjRhcUVXUlVsRl9abVBIUW16QTNHR2hBa3RUajFMNHZ3LWI5Z01sM3lfTkxYVlc5d0tqY0taNTdWYVZhY0ZnSEYxZWI5Y0ctaEpvOUdQazdiV1hSdzJtZjl3cUlnVFNUUE1IQTI3QW14cDdUMGQ0eTcyWXdEaDZEZlJvNGpYMkN1ODhZOEFnVU40WjN6emlEdTVoZmZYck1WYWtscnVWYjJGVHczSTc5YW0yQVJ3anVJ0gHuAUFVX3lxTE1famE4Wk9CcTdSU3ZBQmtDMjZqVUYtbWJLemVfamZGQlA3S1FMN3RYT3cyRldOTkd0dFNjSnd5a2VmVGQ3UUlKdWVnVXVaWlcxRzlPTEhhYnU4UVQ2R1JlQXVtVkhXTzFaU3dkU0pINUYwSlBRanZETEFnTElMcFo4OWtTeE1FVkM3VXhrWHdmbEZIVzZWLWxnYzBOcGNPOGVISjZxWFhjWG8tVjBLZ1JvUWw0bzUtMFFrbEJXSVNtZzl2TXQ1T0tTSFcxZjRWd1ZyaFQwZmQxejM4RmdhR0NWWWdLdENmSkFua1Z0T2c?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "BC comunica exposição de dados de 471 mil chaves Pix",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petrobras-estende-prazo-para-apurar-poli-976df0",
+  "slug": "petrobras-estende-prazo-para-apurar-politica-de-precos-de-combustiveis-976df0",
+  "publicado_em": "2026-12-22T23:22:51Z",
+  "atualizado_em": "2026-12-22T23:22:51Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney / UOL Economia / Poder360",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petrobras estende prazo para apurar política de preços de combustíveis",
+   "linha_fina": "A estatal deu mais seis meses para a avaliação da estratégia voltada ao diesel e à gasolina.",
+   "corpo": [
+    "A Petrobras prorrogou o período de apuração referente à política de preços de combustíveis. Com a decisão, o prazo para a avaliação da estratégia comercial de diesel e gasolina foi estendido.",
+    "Pela determinação, o intervalo poderá abranger os valores acumulados desde o dia 1º de janeiro deste ano até a nova data limite de 30 de junho de 2027."
+   ],
+   "por_que_importa": "A mudança no cronograma de apuração altera o horizonte de análise da política de preços da companhia, o que pode influenciar a forma como a estatal monitora a paridade e o repasse das cotações internacionais para o mercado doméstico.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Impactos exatos da extensão do prazo sobre os preços futuros repassados ao consumidor final."
+   ],
+   "anote": [],
+   "entenda": [
+    "A política de preços de combustíveis da Petrobras define como a empresa alinha os valores cobrados nas refinarias com as oscilações do mercado internacional, como o petróleo e o câmbio."
+   ],
+   "contexto": [
+    "A extensão do prazo para o meio de 2027 amplia o ciclo de observação dos valores acumulados da estratégia comercial de diesel e gasolina, oferecendo um período mais longo para a mensuração dos impactos da política de preços da estatal."
+   ]
+  },
+  "en": {
+   "titulo": "Petrobras extends fuel pricing policy assessment period",
+   "linha_fina": "The state-owned company prolonged by six months the evaluation framework for diesel and gasoline strategy.",
+   "corpo": [
+    "Petrobras has extended the assessment period regarding its fuel pricing policy. With this decision, the timeframe for evaluating the commercial strategy for diesel and gasoline has been prolonged.",
+    "Under the measure, the monitoring interval may encompass accumulated values from January 1 of this year until the new deadline of June 30, 2027."
+   ],
+   "por_que_importa": "The adjustment in the assessment schedule shifts the company's pricing policy evaluation horizon, potentially influencing how the state-run firm monitors international parity and domestic fuel price adjustments.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Exact impacts of the timeline extension on future prices passed on to final consumers."
+   ],
+   "anote": [],
+   "entenda": [
+    "Petrobras's fuel pricing policy determines how the company aligns refinery prices with international market fluctuations, such as crude oil and foreign exchange rates."
+   ],
+   "contexto": [
+    "Extending the deadline to mid-2027 widens the observation cycle of accumulated values for the diesel and gasoline commercial strategy, providing a longer timeframe to measure the impacts of the state-owned enterprise's pricing policy."
+   ]
+  },
+  "chapeu": {
+   "pt": "PETR4 · Fato relevante",
+   "en": "PETR4 · Corporate news"
+  },
+  "empresa": "PETR4",
+  "tags": [
+   "petrobras",
+   "combustiveis",
+   "diesel",
+   "gasolina",
+   "mercado"
+  ],
+  "entidades": [
+   "Petrobras"
+  ],
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Petrobras estende prazo de avaliação de política de preços de combustíveis",
+    "url": "https://www.infomoney.com.br/mercados/petrobras-petr4-estende-periodo-para-apuracao-de-politica-de-precos-de-combustiveis/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Petrobras (PETR4) estende período para apuração de política de preços de combustíveis",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaTA0UmdZcEhCOGNRQmZjMnhmM0dJcFYtQVdfdlgydkpweVVjZGlWZE02SFRqUHQ5b3A1R2R4RXFINmZBdXZXQjJ0d0VfcllMVEoyUFhjXzdlNzR3aThvaFhOV0NsMUZ1MHBvMG8yXzJGUmkzMWk4NXd3aVI5aWVGdUlObGxFVWx1bDExOU5VRHJLS05TYmE3OUtOQ0g3MjJRZmU2MHBIdWx0cmthM0hqRXN4R0tMcTlJdVlVME4wOA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Poder360",
+    "titulo": "Petrobras estende prazo de comparação de preços ao mercado internacional",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdV9qdW1EUTdjQ2dZTUpmUkFCSHE5OUxoaVM3TG5mX0xyLTFoOFBEbzZseFhsVGZvYmxKZzJCRU5ydnc3VGU3SUVXWVJkZFRjYkNnZG8zVTB3UThSemxpT1JSZnlQZUVENkRUVWt1VU5kTkRYYmVHMmd0TU8tS2ZQWV9DS1BIY095UHp1cGI0bU4tV3dBcHBqV1RWQnNCSWRoRlNMclpMQllDdHFwSnlTYWFWaktFWWc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Economia",
+    "titulo": "Petrobras dá mais 6 meses para apurar estratégia para diesel e gasolina",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekwwMmQ2Tk5hVjJnYUJVZi1LdDJWQl9xSEFGQXAwRE9rcFh4WlNzazRmWU1PVWxHandud0VKZG1RMWZGR0ZoTWVoVXBBYjlvQVl5MU9iS05jdElySEE0MDViZWo0T29xRUlkOVNCS1dtQXBEVmpMUlZWWkdDSlpDc1hVbjllZ2VtX0tqXzIxLUR3eXVud2pvQzY4elpfNHJxazkzZXFaaWVhNkRDNXItMW95YXpwUVBwdk9oUnJpNGltQ00?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "fmi-aprova-us-1-6-bilhao-para-apoiar-a-u-b53651",
+  "slug": "fmi-aprova-us-1-6-bilhao-para-apoiar-a-ucrania-b53651",
+  "publicado_em": "2026-12-22T23:24:01Z",
+  "atualizado_em": "2026-12-22T23:24:01Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters / Bloomberg.com",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "FMI aprova US$ 1,6 bilhão para apoiar a Ucrânia",
+   "linha_fina": "Recursos buscam dar sustentação à economia ucraniana diante da pressão exercida pelos ataques russos.",
+   "corpo": [
+    "O Fundo Monetário Internacional (FMI) aprovou um novo pacote de financiamento no valor de aproximadamente US$ 1,6 bilhão para a Ucrânia. A decisão ocorre em um momento de forte pressão sobre a atividade econômica do país europeu, intensificada pelos constantes ataques militares da Rússia."
+   ],
+   "por_que_importa": "O aporte financeiro internacional ajuda a manter o funcionamento básico do Estado ucraniano em meio ao conflito prolongado, com reflexos sobre a estabilidade macroeconômica da região e os mercados globais de commodities.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detalhamento completo do impacto macroeconômico a médio prazo das projeções de crescimento para os próximos anos."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Fundo Monetário Internacional é uma organização internacional que fornece assistência financeira a países membros em dificuldades econômicas para ajudar a estabilizar suas moedas e economias."
+   ],
+   "contexto": [
+    "A Ucrânia depende de ajuda financeira externa e de empréstimos multilaterais para cobrir o déficit fiscal gerado pela guerra, que afeta a infraestrutura e a capacidade produtiva do país."
+   ]
+  },
+  "en": {
+   "titulo": "IMF approves $1.6 billion to support Ukraine",
+   "linha_fina": "Funds aim to sustain the Ukrainian economy amid the pressure exerted by Russian attacks.",
+   "corpo": [
+    "The International Monetary Fund (IMF) approved a new financing package worth approximately $1.6 billion for Ukraine. The decision comes at a time of severe pressure on the country's economic activity, intensified by ongoing Russian military attacks."
+   ],
+   "por_que_importa": "International financial support helps maintain the basic functioning of the Ukrainian state amid the protracted conflict, with reflections on regional macroeconomic stability and global commodity markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Complete breakdown of the medium-term macroeconomic impact of growth projections for coming years."
+   ],
+   "anote": [],
+   "entenda": [
+    "The International Monetary Fund is an international organization that provides financial assistance to member countries facing economic difficulties to help stabilize their currencies and economies."
+   ],
+   "contexto": [
+    "Ukraine relies heavily on external financial assistance and multilateral loans to cover the fiscal deficit generated by the war, which impacts infrastructure and the country's productive capacity."
+   ]
+  },
+  "chapeu": {
+   "pt": "Guerra na Ucrânia",
+   "en": "War in Ukraine"
+  },
+  "empresa": null,
+  "tags": [
+   "ucrania",
+   "fmi",
+   "economia",
+   "russia",
+   "guerra"
+  ],
+  "entidades": [
+   "FMI",
+   "Ucrânia",
+   "Rússia"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "IMF Approves $1.6 Billion in Fresh Financing for Ukraine",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTdlREVQbUNUZzVUa3ZNdkgzWWRaQjlpUHlyQ0FDanNaRk9lLTgtZEdRcWlsWm4zTDN5dF9meEx0MTBSei1uUkJxTGpGNVl4SlFtWUJWeGJ0MmpfRXBVV2IwX2NxeWZ3T0VwaE9NNFZKcWhGWnRDNWlEeWZmTmRXaTcyejV1LWZVdkxMb3hmUUJoZ3pBNmxENXJtLU50ZUx5NE9lTzBtNXRWUQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
