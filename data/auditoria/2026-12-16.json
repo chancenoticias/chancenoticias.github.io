@@ -1,0 +1,345 @@
+{
+ "dia": "2026-12-16",
+ "total": 32,
+ "contagem": {
+  "publicar": 10,
+  "corrigido": 9,
+  "barrar": 13,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "trump-encerra-g20-e-diz-que-putin-quer-acordo-enquanto-zelensky-nao-ebfee5",
+   "titulo": "Trump encerra G20 e diz que Putin quer acordo enquanto Zelensky não",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não contém nenhuma declaração de Andy Burnham dizendo que Putin é o único capaz de encerrar o conflito nem criticando a postura de Moscou. O texto da BBC apenas cita que Burnham descreveu a presidência como um 'momento de orgulho'. Atribuir essa opinião a ele é inventar fato.",
+    "[grave] corpo_pt: O material fornecido não menciona Emmanuel Macron nem qualquer declaração dele sobre a omissão do conflito na declaração final. Este fato não está sustentado pelas fontes listadas.",
+    "[grave] corpo_pt: O material não contém declarações de Burnham sobre riscos de IA nem menção a Xi Jinping ou discussões de salvaguardas mútuas entre EUA e China. O texto da BBC menciona que o G20 discutiu 'a batalha pela IA', mas não atribui essas falas específicas a esses líderes.",
+    "[grave] anote_pt: A data informada (15/11/2026) é anterior à data da publicação da matéria (16/12/2026). O alerta automático identificou corretamente que o evento está no passado. Além disso, o material diz que a próxima cúpula será em 'novembro' do próximo ano (2027, já que a atual é 2026), não em novembro de 2026. A data no quadro está errada em relação ao ano e ao status temporal.",
+    "[grave/código] anote_pt: evento com data já passada (2026-11-15T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, encerrou nesta terça-feira a cúpula do G20 em seu resort de golfe em Miami, defendendo sua relação com o presidente da Rússia, Vladimir Putin. Trump afirmou a jornalistas que acredita ter um pressentimento de que Putin deseja um acordo para encerrar o conflito na Ucrânia, mas expressou dúvidas sobre a mesma disposição por parte do presidente ucraniano, Volodymyry Zelensky.",
+     "A guerra na Ucrânia dominou as discussões do evento, que reuniu líderes das 20 maiores economias e representantes de 16 nações convidadas. Putin participou por vídeo e argumentou que a ação militar não foi uma invasão, mas uma operação para proteger direitos de autodeterminação, além de pedir o fim das sanções. A fala gerou reações de líderes europeus.",
+     "O primeiro-ministro do Reino Unido, Andy Burnham, cuja nação assumirá a presidência do G20 no próximo ano para uma cúpula em Manchester em novembro, descreveu o momento como de orgulho para o país. A presidência do G20 foi formalmente transferida para o Reino Unido no encerramento do evento.",
+     "Em paralelo às discussões geopolíticas, o G20 tratou de regulação de inteligência artificial e segurança energética."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2027-11-01T00:00:00-03:00",
+      "texto": "Próxima cúpula do G20 será realizada no Reino Unido, em Manchester, sob a presidência britânica (data exata não especificada no material, apenas o mês de novembro de 2027)."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "trump-condiciona-regras-de-inteligencia-artificial-a-acoes-da-china-712412",
+   "titulo": "Trump condiciona regras de inteligência artificial a ações da China",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes, sem o texto completo. As citações literais atribuídas a Trump não estão presentes no material de referência. A instrução é clara: 'Nunca invente fatos, números, datas, citações ou fontes. Na dúvida, declare que não foi confirmado.' Como o texto completo não pôde ser lido, não é possível verificar a autenticidade dessas citações. Publicar citações específicas sem base no material disponível constitui invenção de fato/citação.",
+    "[grave] corpo_pt: O material (títulos) confirma apenas que Trump disse que a postura dos EUA depende da China e que ele discutirá 'guardrails' com Xi. Não há base no material para as afirmações de que Trump 'destacou que os dois países lideram o desenvolvimento tecnológico' ou que a discussão é 'necessária diante do avanço da superinteligência'. Esses detalhes específicos não estão nos títulos fornecidos e, sem o texto completo, não podem ser confirmados. Atribuir essas declarações específicas a Trump sem evidência no material é um erro grave de atribuição."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, declarou que a política americana sobre salvaguardas regulatórias em inteligência artificial dependerá diretamente das atitudes da China. A declaração foi feita a jornalistas pouco antes de um jantar com o líder chinês, Xi Jinping, durante o encerramento da cúpula do G20.",
+     "Segundo os títulos das fontes, Trump indicou que a postura dos EUA sobre as 'guardrails' (salvaguardas) de IA está condicionada às ações da China. Não foi possível confirmar citações literais ou detalhes adicionais sobre a liderança tecnológica dos países ou a menção à superinteligência, pois o texto completo das fontes não estava disponível para verificação."
+    ]
+   }
+  },
+  {
+   "slug": "china-reforma-politica-tributaria-e-busca-estimular-o-consumo-diante-d-a2cbef",
+   "titulo": "China reforma política tributária e busca estimular o consumo diante de desaceleração",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (Folha Mercado) está truncado e termina exatamente na frase 'Os investimentos imobiliários seguem no ritmo de queda mais acentuado da…'. Não há confirmação no texto disponível de que seja 'desde o início da série histórica em 1992'. Atribuir essa especificidade temporal sem base no material é inventar fato.",
+    "[grave] corpo_pt: Os números específicos de 15% e 25% não aparecem no trecho do material fornecido. O texto da fonte termina antes de detalhar esses percentuais. Não é possível confirmar esses dados com o material disponível.",
+    "[grave] corpo_pt: O nome 'Gary Ng', o cargo 'economista sênior' e a instituição 'Natixis' não constam no material das fontes fornecido. Atribuir opinião a uma pessoa específica sem que ela esteja no texto de origem é grave.",
+    "[grave] contexto_pt: Esta informação não está presente no material das fontes fornecido (Folha Mercado, Folha de S.Paulo, Bloomberg). O título da Bloomberg menciona apenas a desaceleração da produção industrial. Incluir dados de estimativa da Bloomberg Economics sem o texto correspondente no material é adicionar fato não confirmado.",
+    "motivo: O rascunho contém múltiplos fatos específicos (percentuais de queda no setor imobiliário, citação de economista específico, estimativa de PIB por setor) que não estão presentes no material das fontes fornecido. Como o material está truncado ou incompleto em relação a esses detalhes, não é possível confirmar a veracidade desses dados com base apenas no que foi disponibilizado. Publicar sem confirmação viola o princípio de não inventar fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-restringem-chips-a-china-e-pequim-responde-com-controle-de-robos-e-b64c90",
+   "titulo": "EUA restringem chips à China e Pequim responde com controle de robôs e minerais",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "bank-indonesia-eleva-taxa-de-juros-para-6-25-visando-conter-desvaloriz-4de2f9",
+   "titulo": "Bank Indonesia eleva taxa de juros para 6,25% visando conter desvalorização da rupia",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: O material das fontes (apenas títulos) não contém nenhuma informação sobre a decisão do Federal Reserve, nem sobre a data, nem sobre a taxa de juros dos EUA. O alerta automático apontou o número '4.25' como não presente no material. Inserir dados específicos de outra instituição (Fed) que não estão nas fontes fornecidas viola a regra de não inventar fatos ou números sem base no material."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "A elevação de 25 pontos‑base ocorre em um contexto de pressão sobre moedas emergentes, com menções às fontes sobre a influência do Fed e do dólar, embora os detalhes específicos da política monetária americana não estejam presentes no material analisado.",
+     "Historicamente, o Bank Indonesia tem usado ajustes de taxa para conter volatilidade cambial; a surpresa desta decisão indica que a rupia estava em trajetória de desvalorização mais acentuada."
+    ]
+   }
+  },
+  {
+   "slug": "trump-e-xi-encerram-reunioes-sem-acordo-sobre-tarifas-terras-raras-e-c-5c864d",
+   "titulo": "Trump e Xi encerram reuniões sem acordo sobre tarifas, terras raras e chips",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[leve] corpo_pt: O material de fonte (Reuters) não contém data específica nem dia da semana. Atribuir a data '16' e o dia 'quarta-feira' é uma inferência não sustentada pelo texto da fonte fornecido, embora seja plausível dado o contexto da publicação. Como o material não confirma a data exata da divulgação, é tecnicamente uma adição não verificada, mas leve pois não altera o fato central (encerramento sem acordo).",
+    "[leve] corpo_pt: O título da fonte menciona 'tariffs, rare earths and chips unresolved'. O corpo do rascunho adiciona detalhes sobre 'busca por garantias' e 'fluxo de minerais essenciais' que não estão explícitos no título fornecido. Embora seja contexto comum, o material bruto não sustenta essa narrativa específica de 'busca por garantias' antes do encontro. É uma inferência de contexto, não um fato direto da fonte.",
+    "[grave/código] texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento",
+    "após correção: texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento",
+    "revisor apontou erro grave sem trazer correção"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "vice-presidente-alckmin-sanciona-lei-que-cria-taxa-para-big-techs-aume-eb631d",
+   "titulo": "Publicada lei que cria Cide-Digital, eleva CSLL de bancos e taxa investimentos",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "gestores-latino-americanos-ampliam-projecao-de-queda-do-pib-brasileiro-3d98f7",
+   "titulo": "Gestores latino-americanos ampliam projeção de queda do PIB brasileiro em 2027",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fux-suspende-liminar-de-dino-e-libera-diplomacao-de-deltan-dallagnol-68d9bf",
+   "titulo": "Fux suspende liminar de Dino e libera diplomação de Deltan Dallagnol",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "lideres-de-15-partidos-anunciam-apoio-a-reeleicao-de-motta-na-camara-31eb9a",
+   "titulo": "Líderes de 15 partidos anunciam apoio à reeleição de Motta na Câmara",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material não afirma que o PL é a 'maior bancada da Casa'. Embora seja um fato político conhecido, o princípio de não inventar fatos ou usar informações externas não presentes nas fontes exige a remoção dessa afirmação ou sua qualificação como contexto não confirmado. Além disso, o material fala em 'isolamento' e 'pedido explícito do PT', mas não detalha a 'dinâmica de poder' de forma analítica. A afirmação de que o PL é a maior bancada é um fato externo não sustentado pelo texto das fontes fornecidas.",
+    "[grave] corpo_pt: O material não afirma que o objetivo é 'garantir a maioria necessária'. O material diz que o grupo 'isola o PL' e que houve um 'pedido explícito por parte do PT' para esse isolamento. Atribuir a intenção de 'garantir maioria' é uma inferência analítica não presente nas fontes. As fontes falam em apoio à reeleição e isolamento do PL, não em cálculo de maioria para a Mesa Diretora especificamente (embora a presidência dependa de maioria, o texto das fontes foca no isolamento do rival).",
+    "[leve] o_que_nao_se_confirmou_pt: As fontes (G1 e Money Times) listam explicitamente 15 partidos. Não há 'sem consenso total' nem 'lista parcial' que impeça a confirmação da lista de 15. O G1 lista: PT, PSD, Republicanos, Solidariedade, Avante, Podemos, PSDB, PP, União, PV, PRD, PCdoB, PSB, PDT, MDB. São exatamente 15. O Money Times lista os mesmos 15. Portanto, a lista está confirmada. O item 'o que não se confirmou' está incorreto ao sugerir que a lista não está completa ou consensual.",
+    "[leve] em_aberto_pt: Assim como no item anterior, a lista dos 15 partidos está presente e consistente nas fontes G1 e Money Times. Não está 'em aberto' a lista, mas sim os termos específicos do acordo (cargos). Manter a lista como 'em aberto' é um erro de verificação, pois ela está confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Líderes de 15 partidos anunciaram nesta quarta-feira (16) apoio à recondução de Hugo Motta (Republicanos-PB) à Presidência da Câmara dos Deputados. O anúncio foi feito em um ato conjunto que reuniu representantes das principais siglas que irão compor a Casa a partir de fevereiro de 2027.",
+     "O grupo de apoio inclui partidos de diferentes espectros políticos, como PT, PCdoB, PV, União Brasil, PP, MDB, Republicanos, PSD, Podemos, PSB, PDT, PSDB e Avante. A articulação visa consolidar a base de Motta para o próximo mandato, isolando o Partido Liberal (PL) da disputa.",
+     "A formação desse bloco de 15 partidos resulta no isolamento do Partido Liberal (PL) na disputa pela presidência da Câmara. O PL não integra o grupo que declarou apoio formal a Motta, uma exigência explícita do PT, o que altera a dinâmica de poder no Legislativo para o biênio 2027-2028.",
+     "A decisão ocorre em um momento de reorganização partidária no Brasil, com a definição das composições partidárias para as eleições de 2026 e a formação das bancadas para a legislatura seguinte. O apoio de 15 partidos sinaliza uma tentativa de criar uma frente ampla em torno da figura de Motta, independentemente de alinhamentos ideológicos mais rígidos."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Se o acordo inclui a exclusão formal do PL da Mesa Diretora, conforme sugerido por alguns títulos, mas não detalhado nos resumos."
+    ],
+    "em_aberto_pt": [
+     "Os termos específicos do acordo entre os partidos, incluindo possíveis trocas de cargos na Mesa Diretora."
+    ]
+   }
+  },
+  {
+   "slug": "apple-e-micron-assinam-acordo-de-us-8-5-bi-para-producao-de-chips-de-m-e65ba8",
+   "titulo": "Apple e Micron assinam acordo de US$ 8,5 bi para produção de chips de memória nos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "uniao-europeia-e-india-assinam-acordo-de-livre-comercio-em-bruxelas-cd5e4b",
+   "titulo": "União Europeia e Índia assinam acordo de livre comércio após 20 anos de negociações",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material afirma que o acordo foi concluído 'menos de um ano após a conclusão das negociações'. A afirmação de que as negociações duraram 20 anos não está presente nas fontes fornecidas e contradiz a informação de que as negociações se encerraram há menos de um ano.",
+    "[grave] linha_fina_pt: Igual ao título, o material indica que as negociações foram concluídas há menos de um ano, não há base para afirmar que duraram duas décadas.",
+    "[grave] corpo_pt: O texto da fonte InfoMoney diz explicitamente 'menos de um ano após a conclusão das negociações'. Afirmar 20 anos é um erro factual grave não sustentado pelas fontes.",
+    "[grave] corpo_pt: O número '100 bilhões' não aparece em nenhuma das fontes fornecidas. O alerta automático também flagrou esse número. Não se pode inventar dados de mercado.",
+    "[grave] contexto_pt: A duração de 'duas décadas' e as razões específicas ('agricultura e propriedade intelectual') não estão no material. O material apenas diz que as negociações foram concluídas há menos de um ano.",
+    "[leve] corpo_pt: As fontes não especificam o local da cerimônia (Bruxelas). Embora seja provável, não está confirmado no material. Deveria ser removido ou marcado como não confirmado, mas como é um detalhe de contexto comum, é leve, porém tecnicamente não sustentado."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "União Europeia e Índia assinam acordo de livre comércio",
+    "linha_fina_pt": "Tratado foi firmado em 16/12/2026 com a presença de Narendra Modi, menos de um ano após o fim das negociações.",
+    "corpo_pt": [
+     "Na tarde de 16 de dezembro de 2026, a União Europeia e a Índia concluíram a assinatura de um acordo de livre comércio. A cerimônia ocorreu com a presença do primeiro-ministro indiano Narendra Modi, que assinou o documento ao lado de representantes da Comissão Europeia, menos de um ano após a conclusão das negociações.",
+     "O tratado estabelece um marco de cooperação comercial entre os dois blocos, envolvendo áreas como energias renováveis, tecnologia limpa, produtos químicos, manufatura avançada e tecnologia. A presidente da Comissão Europeia, Ursula von der Leyen, afirmou que o primeiro passo é agir rapidamente para implementar o acordo comercial.",
+     "Nenhuma reação imediata dos mercados financeiros foi reportada nas fontes consultadas. Von der Leyen pontuou a criação da iniciativa Startups UE-Índia e o estabelecimento de uma plataforma de parceria. A Índia está se juntando ao Horizon Europe, o programa de pesquisa e inovação da UE, permitindo que pesquisadores indianos acessem financiamento diretamente a partir de janeiro.",
+     "O próximo passo consiste na implementação rápida do acordo. Até que o texto oficial seja detalhado, permanecem incertos o calendário exato de entrada em vigor e as condições específicas de financiamento."
+    ],
+    "contexto_pt": [
+     "As negociações para o acordo de livre comércio entre a UE e a Índia foram concluídas há menos de um ano, segundo a InfoMoney.",
+     "A assinatura ocorre em um momento em que a UE busca diversificar parceiros comerciais, enquanto a Índia procura ampliar acesso a mercados europeus.",
+     "A ratificação exigirá aprovação dos parlamentos da UE e da Índia."
+    ]
+   }
+  },
+  {
+   "slug": "google-aceita-pagar-us-1-bilhao-e-permite-que-escolas-nos-eua-desligue-92f27b",
+   "titulo": "Google aceita pagar US$ 1 bilhão e permite que escolas nos EUA desliguem IA nas buscas",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "camara-aprova-estatuto-do-aprendiz-e-texto-segue-para-sancao-presidenc-d11922",
+   "titulo": "Câmara mantém exceções do Estatuto do Aprendiz para agro, transporte e segurança",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] titulo_pt: O material das fontes não menciona exceções para os setores de agropecuária, transporte ou segurança. A fonte g1 Política menciona apenas que o Senado vetou que funções insalubres/perigosas contassem para a cota, mas não lista esses setores específicos como exceções gerais. O título afirma um fato (exceções para agro/transporte/segurança) que não está sustentado pelo material fornecido.",
+    "[grave] linha_fina_pt: Assim como o título, a linha fina afirma a existência de exceções para 'setores específicos' definidas pelo Senado, informação que não consta no material. O material fala em veto a funções insalubres, não em exceções setoriais amplas como agro/transporte.",
+    "[grave] corpo_pt: O corpo repete a afirmação não confirmada de que há exceções para agropecuária, transporte e segurança. O material apenas cita o veto a funções insalubres/perigosas no cálculo da cota. Atribuir isso a exceções setoriais específicas é uma inferência não sustentada.",
+    "[grave] anote_pt: O material não informa o horário exato da votação (15h30). A fonte Agência Brasil diz apenas 'nesta quarta-feira (16)'. Incluir um horário específico sem base no material é inventar um detalhe.",
+    "[leve] corpo_pt: Redundância gramatical ('obrigadas que não cumprirem'). Poderia ser 'Empresas que não cumprirem'.",
+    "após correção: anote_pt: evento com data já passada (2026-12-16) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "physical-intelligence-levanta-us-1-5-bilhao-e-anuncia-novo-modelo-de-r-2bed29",
+   "titulo": "Physical Intelligence levanta US$ 1,5 bilhão e anuncia novo modelo de robô",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-16",
+   "titulo": "Ibovespa interrompe perdas e sobe com bancos; NY avança e Europa cai",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Os números 0,70% e 163.610 não aparecem em nenhum dos títulos das fontes fornecidos. O título do Yahoo Finanças é genérico ('Cotações de fechamento') e o do Valor Econômico menciona 'alta forte' mas não fornece o valor exato. Como o texto completo não pôde ser lido, esses dados específicos não podem ser confirmados com base apenas no material disponível, violando a regra de não inventar fatos/números sem base no material.",
+    "[grave] corpo_pt: Os valores e percentuais específicos dos índices americanos não estão presentes nos títulos das fontes. A fonte Reuters apenas diz 'US stocks rally, powered by tech shares'. Sem o texto completo, não há base para confirmar esses números exatos.",
+    "[grave] corpo_pt: Os valores e percentuais específicos dos índices europeus não estão presentes nos títulos das fontes. Não há fonte específica citada no material para esses dados, apenas a menção genérica de 'dados fracos na Europa' no rascunho, mas os números exatos não são sustentados pelo material fornecido.",
+    "[grave] corpo_pt: Os valores e percentuais específicos dos índices asiáticos não estão presentes nos títulos das fontes. Não há fonte específica citada no material para esses dados.",
+    "[grave] corpo_pt: Os percentuais setoriais e os movimentos específicos de ações individuais não estão presentes nos títulos das fontes. O título do Yahoo Finanças é genérico. Sem o texto completo, esses detalhes não podem ser confirmados.",
+    "motivo: A maioria dos dados numéricos específicos (índices globais, setoriais e ações individuais) não está presente no material fornecido (apenas títulos). Como o texto completo das fontes não pôde ser lido, não é possível confirmar a veracidade desses números. Publicar números não confirmados viola o princípio de não inventar fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "aneel-aprova-corte-na-tarifa-de-itaipu-e-orcamento-para-subsidios-e9cf7b",
+   "titulo": "Aneel aprova redução provisória de 27,7% na tarifa de Itaipu para 2027",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "americanas-acao-dispara-apos-acordo-com-a-receita-sobre-divida-46845d",
+   "titulo": "Americanas: Ação dispara após acordo com a Receita sobre dívida",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material afirma que o valor de R$ 7,5 bilhões equivale a 75% do passivo tributário federal, não que o passivo total seja de R$ 7,5 bilhões. Além disso, a frase 'fechado em 75 desse total' está gramaticalmente incorreta e ambígua (faltou o símbolo de porcentagem ou a palavra 'por cento'). O passivo total seria aproximadamente R$ 10 bilhões (7,5 / 0,75), mas o texto do rascunho inverte a relação, sugerindo que o total é 7,5 bi e o acordo é 75 (unidade indefinida) desse total.",
+    "[leve] corpo_pt: O material cita 12,68%. Arredondar para 12,7% é aceitável, mas a precisão original é 12,68%. Não é erro grave, mas vale notar a diferença mínima. O título usa 12,7% também. Como o material diz 12,68%, o uso de 12,7% é uma aproximação válida, mas o contexto_pt tem erro grave que impede a publicação."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "O valor do acordo de R$ 7,5 bilhões equivale a 75% do passivo tributário federal acumulado pelo grupo."
+    ]
+   }
+  },
+  {
+   "slug": "senado-aprova-projeto-que-amplia-poderes-do-cade-sobre-big-techs-ec7d1b",
+   "titulo": "Senado aprova projeto que amplia poderes do Cade sobre big techs",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: Os números 39 e 34 não aparecem no material fornecido. O texto da Folha Mercado afirma apenas que o Senado aprovou o projeto, sem especificar a contagem dos votos. Incluir números específicos sem base na fonte é um erro grave de verificação.",
+    "[grave] corpo_pt: O número 4675 não aparece no material fornecido. Embora o alerta automático tenha flagado este número, ele não está presente em nenhum dos trechos de texto ou títulos das fontes listadas. Atribuir um número de PL específico sem confirmação no material é um erro grave.",
+    "[grave] corpo_pt: Os valores de R$ 5 bilhões e R$ 50 bilhões não aparecem no material fornecido. O texto da fonte menciona 'obrigações específicas para empresas com grande poder de mercado', mas não detalha os critérios de faturamento. Inventar ou assumir detalhes numéricos não presentes na fonte é um erro grave.",
+    "[grave] corpo_pt: O material não menciona a criação de uma 'superintendência específica'. A fonte fala em 'amplia os poderes do Cade' e 'estabeleça obrigações específicas', mas não detalha a estrutura organizacional interna (criação de superintendência). Isso é uma afirmação não sustentada pelo material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Senado aprovou nesta quarta-feira (16) o projeto de lei que estabelece novas diretrizes para a concorrência nos mercados digitais e amplia os poderes do Cade (Conselho Administrativo de Defesa Econômica) sobre as grandes empresas de tecnologia.",
+     "A proposta, criada no Ministério da Fazenda, muda a forma como o Brasil fiscaliza a atuação das grandes empresas de tecnologia. A principal inovação é permitir que o Cade estabeleça obrigações específicas para empresas com grande poder de mercado antes mesmo de ficar caracterizada uma infração à ordem econômica.",
+     "O objetivo é evitar que plataformas dominantes usem sua posição para dificultar a entrada de concorrentes, favorecer os próprios produtos ou impor condições comerciais abusivas. A matéria concluiu sua etapa no Congresso Nacional e segue para a sanção do presidente Luiz Inácio Lula da Silva."
+    ]
+   }
+  },
+  {
+   "slug": "argentina-entra-em-recessao-tecnica-com-queda-de-1-6-no-pib-no-3o-trim-9113cf",
+   "titulo": "Argentina entra em recessão técnica com queda de 1,6% no PIB no 3º trimestre de 2026",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] contexto_pt: O número 150% não aparece em nenhuma das fontes fornecidas. O material menciona 'alta inflação' e 'desafios estruturais', mas não fornece o índice específico de 150%. Incluir um dado numérico não presente no material viola a regra de não inventar fatos/números.",
+    "[leve] corpo_pt: O material define recessão técnica como 'dois trimestres consecutivos de retração do PIB', mas não atribui essa definição explicitamente a 'organismos internacionais' (como FMI ou Banco Mundial). É uma generalização não sustentada pelo texto das fontes."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "No segundo trimestre de 2026, o PIB argentino já havia registrado queda de 0,6%, indicando início de um processo de contração que se aprofundou no trimestre seguinte.",
+     "Dois trimestres consecutivos de queda (0,6% e 1,6%) configuram recessão técnica, critério usado por organismos como o FMI para avaliar a saúde macroeconômica de um país.",
+     "A economia argentina tem enfrentado alta inflação e déficits fiscais elevados, fatores que dificultam a estabilização do crescimento."
+    ]
+   }
+  },
+  {
+   "slug": "anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras-manip-86d2d1",
+   "titulo": "Anvisa suspende importação de insumos para canetas emagrecedoras manipuladas",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] linha_fina_pt: O material não menciona 'perícia' nem que a suspensão tenha como objetivo 'reforçar a segurança' diretamente. O objetivo declarado é 'pausar a entrada de insumos até que os critérios que regulam esse mercado sejam revistos' e 'atualizar a norma'. A menção à perícia/irregularidades aparece no corpo como contexto (relatório da PF), mas não como justificativa direta da medida cautelar na linha fina, o que cria uma causalidade não sustentada pelas fontes fornecidas.",
+    "[grave] corpo_pt: O material fornecido (trechos de InfoMoney e Exame) NÃO contém nenhuma menção a um relatório da Polícia Federal, nem ao número 341, nem a apreensões. Essa informação não está presente nas fontes listadas. Incluir fatos não presentes no material de referência é proibido.",
+    "[grave] corpo_pt: Os nomes 'Thiago Campo' e 'Leandro Safatle' e seus cargos não aparecem no material fornecido. O material menciona apenas 'O colegiado da agência reguladora' e 'diretores'. Inventar nomes e cargos específicos sem base no material é um erro grave.",
+    "[grave] corpo_pt: A menção à ANME e sua reação não está presente no material fornecido. O material cita apenas a decisão da Anvisa e a reação de analistas de mercado (Bradesco BBI, Itaú BBA, etc.). Não há base para incluir a reação da ANME.",
+    "[grave] contexto_pt: Assim como no corpo, esta informação sobre a Polícia Federal, o mês de novembro e o número 341 não consta no material das fontes. É um fato inventado ou trazido de fora sem confirmação no material de referência."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Medida cautelar vale por 270 dias e visa pausar a entrada de insumos até a revisão dos critérios regulatórios do setor.",
+    "corpo_pt": [
+     "A Agência Nacional de Vigilância Sanitária (Anvisa) suspendeu temporariamente, de forma cautelar e por 270 dias, a importação de insumos farmacêuticos ativos (IFAs) destinados a farmácias que manipulam medicamentos da classe dos agonistas de GLP-1, conhecidos como canetas para obesidade. O objetivo é pausar a entrada dos compostos até que sejam revistos os critérios regulatórios do setor.",
+     "O colegiado da agência apontou a necessidade de atualizar as normas para todas as etapas de manipulação de medicamentos estéreis. Até então, a manipulação de canetas com tirzepatida, princípio ativo do Mounjaro, era permitida apenas como exceção para doses específicas ou casos de alergia. Já a semaglutida, presente no Ozempic e no Wegovy, não podia ser manipulada por ter origem biotecnológica. Na mesma decisão, a Anvisa rejeitou uma proposta que criava novas regras para a manipulação dessas substâncias, com a maioria dos diretores entendendo que as regras propostas apresentavam lacunas.",
+     "A decisão foi vista como positiva para as ações brasileiras do setor por analistas do mercado financeiro. A avaliação é de que a medida, mais restritiva do que o esperado, pode favorecer redes de farmácias e fabricantes de medicamentos registrados, com potencial de elevar em até 13% o lucro de algumas companhias listadas na Bolsa brasileira em 2027. Entre as principais beneficiadas estão RD Saúde (RADL3), Pague Menos (PGMN3), Panvel (PNVL3) e Hypera (HYPE3)."
+    ]
+   }
+  },
+  {
+   "slug": "senado-dos-eua-aprova-proibicao-de-carros-chineses-ate-2042-f7d5df",
+   "titulo": "Senado dos EUA aprova proibição de carros chineses até 2042",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
