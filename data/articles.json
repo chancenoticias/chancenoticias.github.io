@@ -77355,5 +77355,142 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "reino-unido-divida-publica-cresce-menos--bc510a",
+  "slug": "reino-unido-divida-publica-cresce-menos-que-o-esperado-em-novembro-bc510a",
+  "publicado_em": "2026-12-22T10:09:04Z",
+  "atualizado_em": "2026-12-22T10:09:04Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "fiscal",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Reino Unido: dívida pública cresce menos que o esperado em novembro",
+   "linha_fina": "Empréstimo líquido de £8,7 bi ficou abaixo das projeções, mas analistas apontam efeito contábil de empréstimos estudantis e juros recorde.",
+   "corpo": [
+    "O governo do Reino Unido registrou um empréstimo líquido de £8,7 bilhões em novembro, segundo dados oficiais divulgados pelo Office for National Statistics (ONS). O valor ficou abaixo das expectativas do mercado, que projetavam cerca de £10 bilhões, e também inferior à previsão de £9,2 bilhões da Office for Budget Responsibility (OBR).",
+    "Apesar do número menor, especialistas alertam que o resultado foi influenciado por uma mudança na forma de contabilizar os empréstimos estudantis apoiados pelo Estado. Essa alteração técnica reduziu o déficit em £5,9 bilhões, mascarando parcialmente a pressão sobre as finanças públicas.",
+    "Enquanto o empréstimo líquido caiu, o governo britânico pagou £8,1 bilhões em juros da dívida no mês, um recorde para o mês de novembro. O aumento nos custos de financiamento reflete o ambiente de taxas de juros globais mais elevadas.",
+    "Paul Dales, economista-chefe do Reino Unido na Capital Economics, avaliou que a redução menor do que o esperado no endividamento público não é tão positiva quanto parece para o chanceler. Ele destacou que o dado não reflete uma melhora estrutural nas contas, mas sim um ajuste contábil.",
+    "Além da dívida, o crescimento econômico do Reino Unido no terceiro trimestre (julho a setembro) foi revisado para baixo, de 0,7% para 0,6%. A revisão foi atribuída principalmente à queda na atividade do setor de construção civil.",
+    "A Pantheon Macroeconomics observou que as finanças públicas se mantiveram relativamente estáveis apesar dos juros e preços mais altos desde o início do conflito no Irã, mas apontou desafios futuros relacionados à revisão de gastos do governo."
+   ],
+   "por_que_importa": "A trajetória da dívida britânica impacta a percepção de risco soberano e pode influenciar as taxas de juros globais, afetando o custo do crédito internacional e a estabilidade cambial em mercados emergentes.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Impacto real da revisão de gastos (Spending Review) nas contas públicas futuras.",
+    "Evolução dos pagamentos de juros da dívida britânica nos próximos meses."
+   ],
+   "anote": [],
+   "entenda": [
+    "Empréstimo líquido é a diferença entre o que o governo arrecada (impostos) e o que gasta. Quando o gasto supera a arrecadação, o governo precisa se endividar para cobrir a diferença."
+   ],
+   "contexto": [
+    "O pagamento de juros de £8,1 bilhões em novembro representa um recorde histórico para o mês, indicando que o custo da dívida está pressionando o orçamento mesmo com o empréstimo líquido menor.",
+    "A revisão do PIB para 0,6% no 3º trimestre sugere uma desaceleração econômica, o que pode limitar a capacidade do governo de aumentar receitas fiscais no curto prazo."
+   ]
+  },
+  "en": {
+   "titulo": "UK public debt rises less than expected in November",
+   "linha_fina": "Net borrowing of £8.7bn came in below forecasts, but analysts point to student loan accounting effects and record interest payments.",
+   "corpo": [
+    "The UK government recorded net borrowing of £8.7 billion in November, according to official data released by the Office for National Statistics (ONS). The figure was lower than market expectations of around £10 billion and also below the £9.2 billion forecast by the Office for Budget Responsibility (OBR).",
+    "Despite the lower figure, experts warn that the result was influenced by a change in how state-backed student loans are accounted for. This technical adjustment reduced the deficit by £5.9 billion, partially masking pressure on public finances.",
+    "While net borrowing fell, the British government paid £8.1 billion in debt interest during the month, a record for November. The rise in financing costs reflects the environment of higher global interest rates.",
+    "Paul Dales, chief UK economist at Capital Economics, assessed that the smaller-than-expected rise in public borrowing is not as positive as it looks for the chancellor. He noted that the data does not reflect a structural improvement in accounts, but rather an accounting adjustment.",
+    "In addition to debt, UK economic growth in the third quarter (July to September) was revised down from 0.7% to 0.6%. The revision was attributed mainly to declining activity in the construction sector.",
+    "Pantheon Macroeconomics observed that public finances have held up relatively well despite higher interest rates and prices since the start of the conflict in Iran, but pointed to future challenges related to the government's spending review."
+   ],
+   "por_que_importa": "The trajectory of British debt impacts sovereign risk perception and can influence global interest rates, affecting international credit costs and exchange rate stability in emerging markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Real impact of the Spending Review on future public accounts.",
+    "Evolution of UK debt interest payments in the coming months."
+   ],
+   "anote": [],
+   "entenda": [
+    "Net borrowing is the difference between what the government collects (taxes) and what it spends. When spending exceeds revenue, the government must borrow to cover the difference."
+   ],
+   "contexto": [
+    "The £8.1 billion interest payment in November represents a historical record for the month, indicating that debt costs are pressuring the budget even with lower net borrowing.",
+    "The GDP revision to 0.6% in Q3 suggests economic slowdown, which may limit the government's ability to increase fiscal revenues in the short term."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia Global",
+   "en": "Global Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "reino-unido",
+   "divida-publica",
+   "juros",
+   "economia",
+   "ons"
+  ],
+  "entidades": [
+   "Reino Unido",
+   "Office for National Statistics",
+   "Office for Budget Responsibility",
+   "Capital Economics",
+   "Pantheon Macroeconomics",
+   "Paul Dales"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "UK borrowed less-than-expected £8.7 bln in November",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS2NONWh5MEFlZmV4eUlzeXhqQzJUY1lhNWs3RW9uRGVqZmJTSGRxODhOc1VWR0o4TVI1b0xTRF9DTjJPeXVlYjNVWFBUVWhtczRjRE5RNXRld0h5SkZiNlRBak1hSnp4UWhTZlZjR1liaFVyekhqZXBiSUhpZHBZVlpoZnR2eUcwZkdXY1hjbllpNXMteUE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "UK borrows less than expected in November as debt interest rates fall",
+    "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC Business",
+    "titulo": "UK government borrows less than expected in November",
+    "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian",
+    "titulo": "UK borrows less than expected in November as debt interest rates fall",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeDNDYjQ2eURaWlJKWkctcmk2bFdEb1luVXNhQVBfYWE2X3p5Njc4eHB6Z21ROXdtNVdxQkhUaks5TmdwR3lGSWZ6aERvWDBWUW9rckdIRkJDcFFhVnlZbVZrZ2pLZmlIMHhndktMTG5UY24xbUFzUzZLUXZrRDVuS2VkbDRZREY5MzJLcjZxcEU4RUNMZmFxWmpuN0VqbG5EUWluekZGUVk?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "BBC",
+    "titulo": "Government borrows less than expected in November",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KUkh4TVVHSGlNWlhIMDRaRmtuMVRRX1ZJT2MxdHU3VHNiYlRTWWlPWW9JOElXV3hBbVlBVl9waWlMdk5kcUVlX25aelhxUGx3SXNPZTVYa3NzREk4aFE?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "UK Government Borrowed Less Than Forecast in November",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejlodnlzQVFpLXFiRFdFb1hFeGpEUXRoSm43MWxfSWI4VnJiUHR0OUk0bFI3ZkpGbXRXSEcxZXdVTUhtbDJFVGtKaXhERzBVb0NhTnlCbTNvSWxBTDY4Qjh0WnZFbXJPbFRKcm9rT254aWx1TVhFRFpJLVpzUC1oTDJoRThmdnlnbVY3dXZUbW5CRlZicEx5YnNnNDUyZ1dPOE5KZnhnaw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "WSJ",
+    "titulo": "U.K. Government Cut Borrowing in November",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdENlRmNVV2tKZnVJMDk3TmotZWdHbU9xTU04SjdfS250OERLVlRES0UzbnVJTkJSNDZmR1RJM2lSaHF6MUk5bXRERFk3UjZ5d0pucXhyWmtYRUhVdWFjdlRENkxTczFoTnNudkZTT1FKaHFkVUhhcHJHME5UakIxQVVZdlk?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
