@@ -41,12 +41,12 @@ class Gemini:
         return self.daily_budget - self.uso["chamadas"]
 
     def ask(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
-            temperature: float = 0.2):
+            temperature: float = 0.2, modelo: str = None):
         # fila: Gemini → Cloudflare Workers AI → Groq. Quem cai fica de fora até o fim do ciclo
         # (não perde minutos de novas tentativas a cada chamada).
         if not getattr(self, "_gemini_fora", False):
             try:
-                return self._ask_gemini(prompt, system, search, want_json, temperature)
+                return self._ask_gemini(prompt, system, search, want_json, temperature, modelo)
             except AIUnavailable as e:
                 if search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e) or not (self.cf_token or self.groq_key):
                     raise
@@ -138,7 +138,7 @@ class Gemini:
         return como_objeto(extract_json(text)) if want_json else text
 
     def _ask_gemini(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
-                    temperature: float = 0.2):
+                    temperature: float = 0.2, modelo_pedido: str = None):
         """Retorna (resposta, fontes_da_busca). resposta é dict/list se want_json."""
         if not self.key:
             raise AIUnavailable("GEMINI_API_KEY não configurada")
@@ -158,9 +158,10 @@ class Gemini:
         espera = MIN_INTERVALO - (time.time() - self._ultima)
         if espera > 0:
             time.sleep(espera)
+        principal = modelo_pedido or self.model
         for attempt in range(4):
             self._ultima = time.time()
-            modelo = self.model if attempt < 2 else self.reserva
+            modelo = principal if attempt < 2 else self.reserva
             try:
                 r = requests.post(API.format(model=modelo), json=body, timeout=120,
                                   headers={"x-goog-api-key": self.key})
@@ -170,6 +171,11 @@ class Gemini:
                 if attempt == 3:
                     raise AIUnavailable(f"Gemini sem resposta: {e.__class__.__name__}")
                 time.sleep(15 * (attempt + 1))
+                continue
+            if r.status_code in (429, 404) and principal != self.model:
+                # modelo pedido (ex.: o do revisor) sem cota ou indisponível: segue com o modelo padrão
+                log(f"Gemini {r.status_code} em {principal}; usando {self.model}")
+                principal = self.model
                 continue
             if r.status_code in (429, 500, 502, 503, 504):
                 if attempt == 1 and r.status_code != 429:

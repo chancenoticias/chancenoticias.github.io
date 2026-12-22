@@ -1,5 +1,6 @@
 """Triagem, checagem em até 3 níveis e redação das matérias (PT/EN)."""
 import json
+import os
 import re
 from datetime import timedelta
 
@@ -625,6 +626,11 @@ def checagens_automaticas(texto, material_txt, empresa=None, agora=None):
             graves.append(f"anote_pt: evento com data já passada ({q}) apresentado como próximo passo")
         elif d.year > ano + 2:
             alertas.append(f"anote_pt: data muito distante ({q})")
+    # 2b. "fechou/encerrou" sem que a fonte fale em fechamento (cotação parcial vira fechamento)
+    rasc = _sem_acento(_plano([texto.get("titulo_pt"), texto.get("linha_fina_pt"), texto.get("corpo_pt")]))
+    if re.search(r"\b(fech(ou|aram|a|am)|encerr(ou|aram)|terminou o dia)\b", rasc) and \
+            not re.search(r"settle|clos(e|ed|ing)|fech|encerr|end(ed)? the (day|session)", _sem_acento(material_txt)):
+        graves.append("texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento")
     # 3. título com valor vago quando o corpo tem o número
     tit = texto.get("titulo_pt") or ""
     if re.search(r"\b(milh[õo]es|bilh[õo]es|trilh[õo]es)\b", tit, re.I) and not re.search(r"\d", tit):
@@ -675,13 +681,25 @@ Resultado da checagem:
 Rascunho:
 {json.dumps(rascunho, ensure_ascii=False)}
 
+CONFERÊNCIAS OBRIGATÓRIAS (faça cada uma, uma a uma):
+1. Cada número do rascunho: está no material, com o mesmo valor e a mesma unidade/moeda?
+2. Tempo dos fatos: "fechou", "encerrou", "terminou o dia" só se a fonte falar em fechamento (settled, closed,
+   fechamento). Cotação parcial ("by 0130 GMT", "nas primeiras negociações", "no pregão asiático", "nesta manhã")
+   NÃO é fechamento. Data/dia da semana dos fatos batem com a fonte?
+3. Contradição interna: um parágrafo diz o contrário de outro (ex.: "estoques acima do esperado" e depois "estoques
+   caíram")? Título e linha fina dizem o mesmo que o corpo?
+4. Cada nome, cargo e instituição está no material?
+5. Cada citação ou opinião tem autor identificado no material?
+Na dúvida entre "grave" e "leve" para um fato, é grave.
+
 Devolva JSON:
 {{"problemas": [{{"gravidade": "grave" ou "leve", "campo": "nome do campo", "trecho": "trecho curto", "problema": "o que está errado e o que o material diz"}}],
   "correcoes": {{"campo_pt ou campo_en": "valor corrigido COMPLETO do campo (mesmo formato do rascunho), só para os campos com erro grave que dá para corrigir com o material"}},
   "pode_publicar_apos_correcoes": true ou false,
   "motivo_se_nao": "se false: por que nem corrigindo dá para publicar (ex.: fato central não sustentado, datas impossíveis de confirmar)"}}
 Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "pode_publicar_apos_correcoes" true."""
-    r, _ = ai.ask(prompt, system=SISTEMA)
+    # revisor com modelo mais forte que o redator (se houver cota); senão, o padrão
+    r, _ = ai.ask(prompt, system=SISTEMA, modelo=os.environ.get("REVISOR_MODEL") or "gemini-flash-latest")
     if not isinstance(r, dict):
         return "barrar", ["revisor sem resposta válida"], texto
     probs = [p for p in (r.get("problemas") or []) if isinstance(p, dict)]
