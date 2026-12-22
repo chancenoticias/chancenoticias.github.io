@@ -460,3 +460,29 @@ Devolva JSON:
     for a in art["pt"], art["en"]:
         a["o_que_nao_se_confirmou"] = []
     return art, pn
+
+
+def variacoes(simbolo: str):
+    """Variação do último pregão em andamento/encerrado e do pregão anterior, para conferir o que a matéria afirma.
+    Devolve {"atual": pct, "dia_atual": data, "anterior": pct, "dia_anterior": data, "preco": v} ou None."""
+    for host in HOSTS:
+        try:
+            r = requests.get(f"{host}/v8/finance/chart/{requests.utils.quote(simbolo)}",
+                             params={"range": "10d", "interval": "1d"}, headers=UA, timeout=15)
+            if r.status_code != 200:
+                continue
+            res = r.json()["chart"]["result"][0]
+            meta = res["meta"]
+            pts = [(datetime.fromtimestamp(ts, BRT).date(), c) for ts, c in
+                   zip(res.get("timestamp") or [], res["indicators"]["quote"][0].get("close") or []) if c]
+            preco = meta.get("regularMarketPrice")
+            dia = datetime.fromtimestamp(meta.get("regularMarketTime"), BRT).date()
+            pts = [p for p in pts if p[0] < dia] + [(dia, preco)]
+            if len(pts) < 3:
+                return None
+            (d2, c2), (d1, c1), (d0, c0) = pts[-3], pts[-2], pts[-1]
+            return {"atual": (c0 / c1 - 1) * 100, "dia_atual": d0.isoformat(),
+                    "anterior": (c1 / c2 - 1) * 100, "dia_anterior": d1.isoformat(), "preco": float(c0)}
+        except Exception as e:
+            log("variações falharam:", simbolo, str(e)[:100])
+    return None

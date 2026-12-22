@@ -647,6 +647,16 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     material_txt = _plano(material) + " " + _plano(checagem)
     empresa = decisao.get("empresa")
     graves_cod, alertas = checagens_automaticas(texto, material_txt, empresa, agora)
+    fatos_reais = []
+    if agora is None:  # matéria nova: confronta o que ela afirma sobre preços com a cotação real
+        try:
+            g_real, fatos_reais = confronto_realidade(texto)
+            graves_cod += g_real
+        except Exception as e:
+            log("confronto com cotações falhou:", repr(e)[:120])
+    if graves_cod and any("cotação real" in g for g in graves_cod):
+        # fora da realidade: não publica, nem tenta corrigir
+        return "barrar", [f"[grave/realidade] {g}" for g in graves_cod], texto
     nomes = {e["codigo"]: e["pregao"] for e in _b3()}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
@@ -669,6 +679,8 @@ ERRO GRAVE (impede publicar como está):
 ERRO LEVE: redundância entre quadro e corpo, frase confusa, grafia, termo impreciso que não muda o fato.
 
 Empresa marcada no rascunho: {empresa or "nenhuma"}{f" ({nomes.get(empresa[:4])})" if empresa else ""}.
+Dados reais de mercado (cotação no momento da revisão; use para checar se o que a matéria diz sobre preços bate
+com a realidade): {"; ".join(fatos_reais) if fatos_reais else "não se aplica"}
 Alertas da conferência automática (confira cada um; podem ser falso alarme, como conversão de horário ou cálculo
 simples correto): {json.dumps(alertas + graves_cod, ensure_ascii=False) if (alertas or graves_cod) else "nenhum"}
 
@@ -760,3 +772,47 @@ Devolva JSON: {{"corpo_pt": [parágrafos], "corpo_en": [mesmos parágrafos em in
         log(f"  ampliada: {palavras} → {len(' '.join(r['corpo_pt']).split())} palavras")
         return novo
     return texto
+
+
+# ---------------------------------------------------------------- confronto com a realidade (cotações)
+ATIVOS_REAIS = [  # (padrão no texto, símbolo Yahoo, nome)
+    (r"petr[oó]leo|brent", "BZ=F", "Petróleo Brent"), (r"\bwti\b", "CL=F", "Petróleo WTI"),
+    (r"\bibovespa\b|bolsa brasileira|\bb3 (sobe|cai|fecha|recua|avan)", "^BVSP", "Ibovespa"),
+    (r"\bd[oó]lar\b", "BRL=X", "Dólar"), (r"s&p ?500", "^GSPC", "S&P 500"), (r"\bnasdaq\b", "^IXIC", "Nasdaq"),
+    (r"dow jones", "^DJI", "Dow Jones"), (r"\bouro\b", "GC=F", "Ouro"), (r"\bbitcoin\b", "BTC-USD", "Bitcoin"),
+]
+SOBE = r"\b(sobe|sobem|subiu|subiram|em (leve |forte )?alta|avan[çc]a|avan[çc]am|avan[çc]ou|dispara|disparou|valoriza|valorizou|ganha|ganhou|recupera|recuperou|renova m[áa]xima)\b"
+DESCE = r"\b(cai|caem|caiu|ca[ií]ram|em (leve |forte )?(queda|baixa)|recua|recuam|recuou|cede|cedem|cedeu|despenca|despencou|perde|perdeu|desvaloriza|desvalorizou|recuo)\b"
+
+
+def confronto_realidade(texto):
+    """Se o título/linha fina afirma que um ativo subiu ou caiu, confere com a cotação real (Yahoo).
+    Devolve (graves, fatos): graves = contradições claras; fatos = dados reais para o revisor."""
+    from .market import variacoes
+    frase = (texto.get("titulo_pt") or "") + " . " + (texto.get("linha_fina_pt") or "")
+    f = frase.lower()
+    graves, fatos = [], []
+    for pad, sim, nome in ATIVOS_REAIS:
+        if not re.search(pad, f):
+            continue
+        sobe, desce = bool(re.search(SOBE, f)), bool(re.search(DESCE, f))
+        if sobe == desce:
+            continue  # sem direção clara (ou as duas): nada a conferir
+        v = variacoes(sim)
+        if not v:
+            continue
+        corpo = _sem_acento(" ".join(texto.get("corpo_pt") or []) + " " + frase)
+        fechou = bool(re.search(r"\b(fech(ou|aram|a|am)|encerr(ou|aram|a|am)|terminou o dia)\b", corpo))
+        agora = now_utc() - timedelta(hours=3)
+        # "fechou" fala do último pregão completo: se o de hoje ainda não acabou, é o anterior
+        if fechou and v["dia_atual"] == agora.date().isoformat() and agora.hour < 19:
+            pct, dia = v["anterior"], v["dia_anterior"]
+        else:
+            pct, dia = v["atual"], v["dia_atual"]
+        fatos.append(f"{nome}: variação real de {pct:+.2f}% no pregão de {dia} (cotação {v['preco']:.2f}); "
+                     f"pregão anterior: {v['anterior'] if pct == v['atual'] else v['atual']:+.2f}%")
+        if (desce and pct > 0.15) or (sobe and pct < -0.15):
+            graves.append(f"a matéria diz que {nome} {'caiu' if desce else 'subiu'}, mas a cotação real "
+                          f"{'subiu' if pct > 0 else 'caiu'} {abs(pct):.2f}% no pregão de {dia}")
+        break
+    return graves, fatos
