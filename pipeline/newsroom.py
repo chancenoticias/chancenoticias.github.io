@@ -663,7 +663,8 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
         if g_real:
             return "barrar", [f"[grave/realidade] {g}" for g in g_real], texto
         # afirmação secundária contradita: o revisor precisa corrigir ou retirar o trecho; sem correção, não publica
-        graves_cod += [f"contradito por fontes atuais (corrija ou retire o trecho): {x}" for x in a_real]
+        graves_cod += [f"contradito por fontes atuais (corrija ou retire o trecho): {x}" for x in a_real if not x.startswith("SEM CONF")]
+        alertas += [x for x in a_real if x.startswith("SEM CONF")]
     nomes = {e["codigo"]: e["pregao"] for e in _b3()}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
@@ -709,6 +710,10 @@ CONFERÊNCIAS OBRIGATÓRIAS (faça cada uma, uma a uma):
    caíram")? Título e linha fina dizem o mesmo que o corpo?
 4. Cada nome, cargo e instituição está no material?
 5. Cada citação ou opinião tem autor identificado no material?
+6. Coerência e plausibilidade: a história é possível no mundo real e coerente do começo ao fim (tempos, distâncias,
+   valores, sequência dos fatos, quem pode fazer o quê)? Algo impossível ou incoerente sem explicação no texto é grave.
+7. O que não tem confirmação está apresentado COMO não confirmado (no texto e em "o que falta confirmar")? Afirmar como
+   fato algo que as fontes só sugerem é grave; informar que não está confirmado é correto.
 Na dúvida entre "grave" e "leve" para um fato, é grave.
 
 Devolva JSON:
@@ -859,6 +864,9 @@ Devolva SÓ um JSON:
         return [], [], []
     graves, alertas = [], []
     for a in r.get("afirmacoes") or []:
+        if isinstance(a, dict) and a.get("central") and a.get("resultado") == "nao_verificavel":
+            alertas.append(f"SEM CONFIRMAÇÃO NA WEB (pode publicar, mas a matéria precisa dizer que não está confirmado): "
+                           f"{a.get('afirmacao')}")
         if not isinstance(a, dict) or a.get("resultado") != "contradita":
             continue
         msg = f"{a.get('afirmacao')} — realidade: {a.get('evidencia')}"
