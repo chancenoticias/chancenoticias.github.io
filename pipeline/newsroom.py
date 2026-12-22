@@ -659,8 +659,8 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     if graves_cod and any("cotação real" in g for g in graves_cod):
         # fora da realidade: não publica, nem tenta corrigir
         return "barrar", [f"[grave/realidade] {g}" for g in graves_cod], texto
-    if agora is None:
-        # checagem de realidade com busca: afirmação central contradita pela realidade não vai ao ar
+    if agora is None and (decisao.get("relevancia") or 0) >= 8 and not getattr(ai, "_gemini_fora", False):
+        # checagem de realidade com busca (cota gratuita pequena: só nas mais relevantes e com o Gemini no ar): afirmação central contradita pela realidade não vai ao ar
         g_real, a_real, _ = checar_realidade(ai, texto)
         if g_real:
             return "barrar", [f"[grave/realidade] {g}" for g in g_real], texto
@@ -765,8 +765,8 @@ def ampliar(ai, texto, rel):
     """Matéria curta com material farto: uma segunda passada para acrescentar o que agrega conhecimento (números,
     comparação, o que muda e para quem, próximo passo, contexto curto). Sem enchimento: se o material não tem mais nada
     relevante, fica como está."""
-    if getattr(ai, "_compacto", False):
-        return texto  # IA de reserva com limite pequeno: sem segunda passada
+    if getattr(ai, "_compacto", False) or getattr(ai, "_gemini_fora", False) or rel < 8:
+        return texto  # poupa a cota gratuita: segunda passada só nas mais relevantes e com o Gemini no ar
     corpo = texto.get("corpo_pt") or []
     palavras = len(" ".join(corpo).split())
     alvo = 250 if rel >= 8 else 160
