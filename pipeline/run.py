@@ -450,7 +450,7 @@ def _nota_de_cotacao(g, d):
             r"\bdis?\b|juros futuros|taxas futuras|treasur|petr[óo]leo|brent|wti|min[ée]rio de ferro|ouro|bitcoin|\boil\b|stocks|shares|\byen\b|dollar|\bgold\b"
     mov = r"\b(sobe|sobem|cai|caem|recua|recuam|avan[çc]a|avan[çc]am|abre|abrem|fecha|fecham|opera|operam|oscila|" \
           r"oscilam|dispara|disparam|despenca|despencam|renova|renovam|ganha|perde|alta|queda|valoriza|desvaloriza|" \
-          r"rises?|falls?|gains?|drops?|slips?|climbs?|jumps?|edges?)\b"
+          r"rises?|falls?|gains?|drops?|slips?|climbs?|jumps?|edges?|inch(es)?|eases?|dips?|steady|holds?|rebounds?|extends?|slides?|tumbles?|surges?|retreats?|rall(y|ies)|sinks?|soars?|plunges?|mixed)\b"
     if re.search(ativo, tit) and re.search(mov, tit):
         log("  fica para o panorama (cotação do dia):", tit[:90])
         return True
