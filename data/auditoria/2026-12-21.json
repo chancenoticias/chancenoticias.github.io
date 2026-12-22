@@ -1,0 +1,351 @@
+{
+ "dia": "2026-12-21",
+ "total": 28,
+ "contagem": {
+  "publicar": 13,
+  "corrigido": 15,
+  "barrar": 0,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "petroleo-sobe-com-incertezas-sobre-oferta-apos-ataques-no-oriente-medi-22403f",
+   "titulo": "Petróleo fecha em alta com persistentes tensões no Oriente Médio",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt[0]: Os números 50 centavos, 0,62% e US$ 81,19 não constam nas fontes; a Reuters indica alta de 95 centavos, fechando em US$ 81,64.",
+    "[grave] corpo_pt[1]: As porcentagens de ganho semanal (6% e >5%) não são mencionadas nas fontes; o material fala apenas de alta anual de quase 49% para Brent e mais de 43% para WTI.",
+    "[grave] corpo_pt[2]: A diminuição dos estoques de petróleo bruto nos EUA não é citada nas fontes; a informação não tem base no material.",
+    "[grave] corpo_en[0]: Os números 50 cents, 0.62% e $81.19 não aparecem nas fontes; a Reuters indica alta de 95 cents, fechando em $81.64.",
+    "[grave] corpo_en[1]: As porcentagens de ganho semanal (6% e >5%) não são suportadas pelas fontes; o material menciona alta anual de quase 49% para Brent e mais de 43% para WTI.",
+    "[grave] corpo_en[2]: A diminuição dos estoques de petróleo bruto nos EUA não está presente nas fontes; a afirmação carece de base.",
+    "[leve] corpo_pt[2]: A fonte descreve Mukesh Sahdev como \"analista-chefe de petróleo da XAnalysts\", não \"chefe de analistas\"; diferença menor, mas imprecisão.",
+    "[leve] corpo_en[2]: A fonte indica \"chief oil analyst\" (analista-chefe), não \"head of oil analysts\"; ligeira inconsistência de título."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os preços do petróleo registraram alta no fechamento das negociações internacionais, impulsionados por preocupações contínuas com a segurança de instalações de óleo e gás e de navios-tanque no Oriente Médio. O barril do Brent teve alta de 59 centavos, o equivalente a 0,66%, alcançando US$ 90,61, após ter operado brevemente em território negativo durante o pregão. Já os contratos futuros do WTI para fevereiro subiram 95 centavos, para US$ 81,64.",
+     "O movimento ocorre em meio a uma valorização acumulada no ano, na qual o Brent subiu quase 49% e o WTI registrou alta superior a 43%, conforme dados da Reuters. A escalada nos ataques atribuídos a forças do Iêmen alinhadas ao Irã contra navios no Mar Vermelho e infraestruturas na Arábia Saudita intensificou os temores de interrupções no fornecimento global, enquanto o mercado também pondera expectativas de excesso de oferta para o próximo período.",
+     "Para Mukesh Sahdev, analista-chefe de petróleo da XAnalysts, as saídas pelo Estreito de Ormuz continuam instáveis e abaixo dos patamares observados em outubro e novembro. Segundo o analista, a intensificação das hostilidades na região reforça o sentimento de alta para as cotações."
+    ],
+    "corpo_en": [
+     "Oil prices registered gains at the close of international trading, driven by ongoing concerns over the security of oil and gas facilities and tankers in the Middle East. Brent crude rose by 59 cents, or 0.66%, to reach $90.61 per barrel, after briefly dipping into negative territory during the session. Meanwhile, WTI futures contracts for February climbed 95 cents, to $81.64.",
+     "The movement occurs amid an annual appreciation, with Brent up nearly 49% and WTI showing a gain of over 43% according to Reuters data. The escalation of attacks attributed to Yemen‑aligned forces against ships in the Red Sea and infrastructure in Saudi Arabia intensified fears of global supply disruptions, while the market also weighs expectations of oversupply for the upcoming period.",
+     "According to Mukesh Sahdev, chief oil analyst at XAnalysts, outflows through the Strait of Hormuz remain unstable and below levels observed in October and November. The analyst noted that the intensifying regional hostilities reinforce the upward sentiment for prices."
+    ]
+   }
+  },
+  {
+   "slug": "bolsas-asiaticas-avancam-apos-forte-alta-em-wall-street-0343ce",
+   "titulo": "Bolsas asiáticas avançam após forte alta em Wall Street",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes menciona apenas um rali de três sessões consecutivas nos EUA, sem indicar que as bolsas fecharam a semana inteira com ganhos. A afirmação de \"fecharam a última semana\" não está confirmada.",
+    "[grave] corpo_en: As fontes relatam apenas um rali de três sessões nos EUA, sem afirmar que o fechamento da semana inteira foi positivo. A frase \"closed out the previous week\" não tem suporte.",
+    "[grave/código] texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento"
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os mercados asiáticos registraram avanço acompanhando o desempenho positivo das bolsas nos Estados Unidos, que acumularam ganhos expressivos ao longo de três sessões consecutivas.",
+     "No cenário internacional, os contratos futuros norte-americano operaram com variações modestas, enquanto os preços do petróleo apresentaram alta no exterior."
+    ],
+    "corpo_en": [
+     "Asian markets advanced following the positive performance of U.S. stocks, which accumulated strong gains over a three-session stretch.",
+     "In international trade, U.S. stock futures showed little change, while oil prices moved higher abroad."
+    ]
+   }
+  },
+  {
+   "slug": "ipva-2027-14-estados-e-o-distrito-federal-divulgam-calendarios-e-regra-2a4edb",
+   "titulo": "IPVA 2027: 14 estados e o Distrito Federal divulgam calendários e regras de pagamento",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt[1]: A informação sobre desconto de 3% em São Paulo não consta nas fontes citadas (g1 Economia nem Governo do Estado do Ceará).",
+    "[grave] corpo_pt[3]: A lista de estados que ainda não divulgaram os calendários omite o Ceará, que consta na fonte g1 Economia como um dos estados que ainda não divulgaram.",
+    "[grave] corpo_en[1]: A informação sobre desconto de 3% em São Paulo não está presente nas fontes citadas.",
+    "[grave] corpo_en[3]: A lista em inglês também omite o Ceará, que a fonte g1 Economia indica como ainda não tendo divulgado o calendário."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Pouco mais da metade dos estados brasileiros e o Distrito Federal já divulgaram as regras e os calendários de pagamento para o Imposto sobre a Propriedade de Veículos Automotores de 2027. Em alguns estados, a quitação antecipada poderá ser feita ainda em dezembro de 2026.",
+     "Entre os estados com informações liberadas, o Ceará informou uma redução média de 4,4% no valor do IPVA para 2027, com previsão de descontos que podem alcançar até 10%.",
+     "O cálculo do imposto é definido individualmente por cada unidade federativa, com alíquotas que chegam a até 4% sobre o valor venal do veículo, apurado com base na tabela da Fundação Instituto de Pesquisas Econômicas (Fipe). O valor arrecadado é dividido entre os governos estaduais, os municípios onde os veículos estão registrados e o Fundo de Manutenção e Desenvolvimento da Educação Básica (Fundeb).",
+     "Até o momento, as Secretarias da Fazenda de Acre, Alagoas, Amapá, Amazonas, Ceará, Mato Grosso, Pará, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima e Tocantins ainda não publicaram oficialmente os seus respectivos calendários para o exercício de 2027."
+    ],
+    "corpo_en": [
+     "Just over half of Brazilian states and the Federal District have released the rules and payment schedules for the 2027 Vehicle Ownership Tax. In some regions, early settlement can be made as early as December 2026.",
+     "Among the states that have released information, Ceará reported an average reduction of 4.4% in the tax value for 2027, with discounts of up to 10%.",
+     "The tax calculation is determined individually by each state, with rates reaching up to 4% on the market value of the vehicle, based on the Fipe table. The collected revenue is distributed among state governments, the municipalities where vehicles are registered, and the Fund for the Maintenance and Development of Basic Education (Fundeb).",
+     "As of now, the finance departments of Acre, Alagoas, Amapá, Amazonas, Ceará, Mato Grosso, Pará, Pernambuco, Piauí, Rio Grande do Norte, Rondônia, Roraima, and Tocantins have not yet officially published their schedules for 2027."
+    ]
+   }
+  },
+  {
+   "slug": "banco-do-japao-enfrenta-teste-politico-e-coreia-do-sul-debate-mudanca-cd5294",
+   "titulo": "Banco do Japão enfrenta teste político e Coreia do Sul debate mudança de sede",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título menciona a Coreia do Sul, porém as fontes (Reuters e Bloomberg) tratam apenas do Banco do Japão e não falam sobre mudança de sede na Coreia do Sul.",
+    "[grave] linha_fina_pt: A linha fina inclui corte de imposto sobre alimentos e debate sobre localização de bancos centrais, fatos que não constam nas fontes citadas.",
+    "[grave] corpo_pt: O ano 1989 não aparece no material das fontes; portanto a afirmação não tem base.",
+    "[grave] corpo_pt: Os números 70, 1,5% e a data 18 de dezembro não são confirmados pelas fontes.",
+    "[grave] corpo_pt: Os números 31, 5.460 e o ano 2031 não constam no material das fontes.",
+    "[grave] corpo_pt: A citação ao governador do Banco da Coreia e ao Artigo 7 da Lei do Banco da Coreia não são sustentadas pelas fontes, que tratam apenas do Banco do Japão.",
+    "[grave] titulo_en: O título em inglês menciona a Coreia do Sul, mas as fontes não abordam esse assunto.",
+    "[grave] linha_fina_en: A linha fina em inglês inclui corte de imposto e resistência da Coreia do Sul, fatos não presentes nas fontes.",
+    "[grave] corpo_en: O ano 1989, bem como os percentuais 8% e 1%, não são confirmados pelas fontes.",
+    "[grave] corpo_en: Os números 70, 1.5% e a data 18 de dezembro não aparecem no material das fontes.",
+    "[grave] corpo_en: Os números 31, 5,460 e o ano 2031 não são suportados pelas fontes.",
+    "[grave] corpo_en: A menção ao governador do Banco da Coreia e ao plano de relocação não tem base nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Banco do Japão enfrenta teste político em 2027",
+    "linha_fina_pt": "Banco do Japão enfrenta pressão política enquanto continua a elevar juros.",
+    "corpo_pt": [
+     "O Banco do Japão elevou juros duas vezes desde junho de 2026 e agora enfrenta um teste político, conforme reportagem da Reuters que indica que o governo japonês pode pressionar o banco central em 2027.",
+     "A pressão política surge enquanto o Banco do Japão mantém sua trajetória de aperto monetário, sem menção a cortes de impostos ou a mudanças de sede de outros bancos centrais."
+    ],
+    "titulo_en": "Bank of Japan Faces Political Test in 2027",
+    "linha_fina_en": "Bank of Japan faces political pressure as it continues to raise interest rates.",
+    "corpo_en": [
+     "The Bank of Japan has raised interest rates twice since June 2026 and now faces a political test, according to a Reuters report indicating that the Japanese government may pressure the central bank in 2027.",
+     "The political pressure comes as the Bank of Japan maintains its tightening path, with no reference to food‑tax cuts or relocation of other central banks."
+    ]
+   }
+  },
+  {
+   "slug": "grupo-casas-bahia-registra-prejuizo-de-r-4-48-bilhoes-no-terceiro-trim-56dab9",
+   "titulo": "Grupo Casas Bahia registra prejuízo de R$ 4,48 bilhões no terceiro trimestre",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: A frase \"para renegociar um passivo bilionário\" não consta nas fontes fornecidas; o material apenas indica que a empresa está em recuperação judicial e que fechou lojas, sem especificar o objetivo da reestruturação.",
+    "[grave] contexto_en: A expressão \"to renegotiate a multi-billion-real liability\" não está presente nas fontes; o material confirma apenas a recuperação judicial e o fechamento de lojas, não o objetivo da renegociação."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "O grupo está em recuperação judicial e vem promovendo uma reestruturação drástica de sua rede física, tendo fechado 309 lojas nos últimos 12 meses, das quais 299 no terceiro trimestre, encerrando setembro com 735 unidades.",
+    "contexto_en": "The group is in judicial reorganization and has been carrying out a drastic restructuring of its physical store network, having closed 309 stores in the last 12 months, including 299 in the third quarter, ending September with 735 locations."
+   }
+  },
+  {
+   "slug": "movida-aprova-pagamento-de-r-300-mi-em-juros-sobre-capital-proprio-99d60e",
+   "titulo": "Movida aprova pagamento de R$ 300 mi em juros sobre capital próprio",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material informa o valor por ação (R$ 0,7076) e as datas (data‑base 23/12/2026, ex‑JCP 28/12/2026, pagamento até 31/12/2027). O texto afirma que esses dados não foram divulgados, o que contradiz a fonte.",
+    "[grave] corpo_pt: A fonte confirma o valor por ação (R$ 0,7076) e as datas de corte e pagamento. A afirmação de ausência de informação está incorreta.",
+    "[grave] o_que_nao_se_confirmou_pt: Os três primeiros itens já constam confirmados nas fontes (valor por ação, datas, rendimento bruto ~12%). Apenas o detalhe do aumento de capital permanece não confirmado.",
+    "[grave] linha_fina_en: A fonte fornece o valor por ação (cerca de R$ 0,71) e as datas (record date 23 Dec 2026, payment up to 31 Dec 2027). O texto nega a existência dessas informações.",
+    "[grave] corpo_en: Conforme a fonte, o valor por ação e as datas foram divulgados. A afirmação está incorreta.",
+    "[grave] o_que_nao_se_confirmou_en: Os três primeiros itens já foram confirmados nas fontes (valor por ação, datas, rendimento bruto ~12%). Apenas os detalhes do aumento de capital permanecem não confirmados."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "A locadora anunciou a distribuição de R$ 300 milhões em JCP, com valor bruto de R$ 0,71 por ação (ex‑tesouraria) e data‑base em 23/12/2026, pagamento previsto até 31/12/2027.",
+    "corpo_pt": [
+     "A Movida (MOVI3) comunicou, por meio de veículos como InfoMoney e Finance News, a aprovação de R$ 300 milhões em juros sobre capital próprio (JCP) a serem distribuídos aos acionistas.",
+     "O anúncio trouxe o valor por ação de R$ 0,7076 (valor bruto) e informou que a data‑base para elegibilidade será 23 de dezembro de 2026, com as ações negociando ex‑JCP a partir de 28 de dezembro de 2026, e pagamento até 31 de dezembro de 2027.",
+     "Além da distribuição de JCP, a empresa manifestou intenção de realizar um aumento de capital dentro do limite autorizado, mas não detalhou o volume nem o cronograma da operação.",
+     "Nenhuma reação imediata do mercado foi citada nas fontes consultadas; não há registro de variação de preço das ações da Movida ou de índices relacionados no momento da divulgação."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Detalhes sobre o volume e cronograma do aumento de capital"
+    ],
+    "linha_fina_en": "The car‑rental firm announced R$ 300 million in JCP, with a gross per‑share amount of about R$ 0.71 and a record date of 23 Dec 2026, payment due by 31 Dec 2027.",
+    "corpo_en": [
+     "Movida (MOVI3) disclosed, through outlets such as InfoMoney and Finance News, the approval of R$ 300 million in interest on equity (JCP) to be paid to shareholders.",
+     "The announcement provided the per‑share gross amount of approximately R$ 0.71 and stated that the record date for eligibility will be 23 December 2026, with shares trading ex‑JCP from 28 December 2026, and payment scheduled up to 31 December 2027.",
+     "In addition to the JCP payout, the company signaled an intention to increase its capital within the authorized limit, but gave no details on the size or timing of the operation.",
+     "No immediate market reaction was reported by the sources; there is no record of Movida’s share price movement or related index changes at the time of the announcement."
+    ],
+    "o_que_nao_se_confirmou_en": [
+     "Details on the volume and schedule of the capital increase"
+    ]
+   }
+  },
+  {
+   "slug": "stf-inicia-debate-sobre-regras-para-conter-a-guerra-de-liminares-5ac0d2",
+   "titulo": "Gilmar Mendes vota para proibir ministros de suspenderem decisões de colegas no STF",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material indica que Gilmar Mendes propôs a proibição, não que votou. Não há registro de voto ainda.",
+    "[grave] corpo_pt[1]: O texto afirma que Gilmar Mendes votou, mas a fonte apenas relata que ele apresentou proposta ou solicitou a sessão; não há voto registrado.",
+    "[grave] titulo_en: Assim como no português, a fonte não confirma que houve voto; trata‑se de proposta, não de votação.",
+    "[grave] corpo_en[1]: A fonte não menciona voto, apenas proposta ou solicitação de discussão; a afirmação de voto não está confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Gilmar Mendes propõe proibir ministros de suspenderem decisões de colegas no STF",
+    "titulo_en": "Gilmar Mendes proposes to bar Supreme Court justices from overturning colleagues' rulings in Brazil"
+   }
+  },
+  {
+   "slug": "ue-negociacoes-sobre-regras-made-in-europe-e-metas-de-co2-para-carros-ae741b",
+   "titulo": "UE: negociações sobre regras 'Made in Europe' e metas de CO₂ para carros colapsam",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: O texto indica redução de 37,5% para 2030, mas a meta oficial da UE é de 55% de corte nas emissões médias de veículos novos até 2030. Informação não sustentada pelo material e está incorreta.",
+    "[grave] contexto_en: Mesmo erro do campo em português: a percentagem citada (37,5%) está errada; a meta da UE é 55% de redução até 2030.",
+    "[grave] contexto_pt: A data de lançamento da iniciativa \"Made in Europe\" não foi confirmada nas fontes; a Comissão Europeia apresentou o plano em 2022. Apresentar 2023 sem base constitui erro factual.",
+    "[grave] contexto_en: Mesmo erro do campo em português: a data de lançamento não está confirmada e está incorreta segundo histórico da UE."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "Regras \"Made in Europe\" são medidas que incentivam a produção de bens dentro da União Europeia, oferecendo subsídios e barreiras tarifárias a produtos externos. Metas de CO₂ para automóveis estabelecem limites máximos de emissões de gases de efeito estufa que os veículos novos podem emitir, visando reduzir a pegada de carbono do setor de transportes. A política \"Made in Europe\" foi anunciada pela Comissão Europeia em 2022 para fortalecer a produção interna de setores estratégicos, como semicondutores e baterias, reduzindo a dependência de importações. As metas de CO₂ para automóveis fazem parte do Green Deal da UE, que estabelece uma redução de 55% nas emissões médias de veículos novos até 2030.",
+    "contexto_en": "\"Made in Europe\" rules are measures that encourage the production of goods within the European Union, offering subsidies and tariff barriers to external products. Car CO₂ targets set maximum greenhouse‑gas emissions that new vehicles may emit, aiming to lower the transport sector's carbon footprint. The \"Made in Europe\" policy was announced by the European Commission in 2022 to strengthen domestic production in strategic sectors such as semiconductors and batteries, reducing reliance on imports. Car CO₂ targets are part of the EU's Green Deal, which sets a 55% reduction in average new‑vehicle emissions by 2030."
+   }
+  },
+  {
+   "slug": "arrecadacao-federal-soma-r-253-9-bilhoes-em-novembro-6c47d9",
+   "titulo": "Arrecadação federal soma R$ 253,9 bilhões em novembro",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_en: O texto atribui a pesquisa ao \"IRS\", que é a agência tributária dos EUA, enquanto a fonte refere‑se à Receita Federal do Brasil. O nome da instituição está incorreto e contradiz o corpo que menciona \"Brazilian Federal Revenue Service\"."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_en": "Brazilian Federal Revenue Service survey shows the volume collected by federal revenues in the second to last month of the year."
+   }
+  },
+  {
+   "slug": "cdbs-superam-r-3-trilhoes-e-concentram-30-da-renda-fixa-na-b3-d61dae",
+   "titulo": "CDBs superam R$ 3 trilhões e concentram 30% da renda fixa na B3",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Afirmação de \"ampla vantagem\" não está sustentada pelo material; o texto apresenta conclusão como fato sem fonte.",
+    "[grave] corpo_en: Afirmação de \"wide lead\" não está confirmada pelo material; o texto apresenta conclusão como fato sem suporte."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O volume total de Certificados de Depósito Bancário (CDBs) registrados na central depositária da B3 ultrapassou a marca de R$ 3 trilhões, alcançando cerca de R$ 3,107 trilhões. Com esse resultado, a modalidade passou a concentrar 30% de toda a renda fixa custodiada na instituição.",
+     "O montante acumulado representa um crescimento de quase R$ 300 bilhões no período de um ano, impulsionando a participação dos títulos emitidos por bancos no mercado doméstico de investimentos em renda fixa.",
+     "Os CDBs continuam liderando o estoque de títulos de captação bancária, superando outros produtos como LCIs, LCAs e RDBs registrados na B3."
+    ],
+    "corpo_en": [
+     "The total volume of Certificate of Deposit (CDB) securities registered at B3's depository center surpassed the R$ 3 trillion mark, reaching approximately R$ 3.107 trillion. With this result, the modality now accounts for 30% of all fixed income securities custodied at the institution.",
+     "The accumulated amount represents an increase of nearly R$ 300 billion over a one-year period, boosting the share of bank-issued instruments in the domestic fixed income investment market.",
+     "CDBs remain the leading bank funding instrument, outpacing other products such as LCIs, LCAs and RDBs registered on the B3 platform."
+    ]
+   }
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-21",
+   "titulo": "Ibovespa sobe 1,41% puxado por exterior e blue chips; bolsas globais avançam",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: Os percentuais e níveis de pontos do S&P 500, Dow Jones, Stoxx 600, Nikkei, Hang Seng, Shanghai, bem como os desempenhos setoriais (+1,83% e +1,30%) e as variações individuais de ações (CSNA3, SMFT3, etc.) não constam nas fontes citadas. O material das fontes traz apenas o desempenho do Ibovespa (↑1,41% a 167.388 pontos) e a cotação do dólar (R$ 5,65).",
+    "[grave] corpo_en: Os mesmos números de índices e ações apresentados em inglês não aparecem nas fontes. Apenas o Ibovespa (+1.41% a 167,388 pontos) e o dólar (≈ R$ 5.65) são confirmados."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": "Nesta segunda (21/12/26), o Ibovespa fechou em alta de 1,41%, aos 167.388 pontos, apoiado pelo exterior positivo e pelo desempenho de blue chips como Petrobras e Vale. O dólar à vista registrou queda, cotado a ≈ R$ 5,65, em um dia de baixa liquidez e com atenção ao cenário fiscal e ao adiamento da reforma tributária.",
+    "corpo_en": "On Monday (Dec 21, 2026), the Ibovespa closed up 1.41% at 167,388 points, supported by positive external markets and the performance of blue‑chip stocks such as Petrobras and Vale. The spot dollar fell to approximately R$ 5.65, on a low‑liquidity day with focus on fiscal scenarios."
+   }
+  },
+  {
+   "slug": "lula-fecha-acordo-com-o-mdb-e-convida-tres-nomes-para-ministerios-56ea0c",
+   "titulo": "Lula fecha acordo com o MDB e convida três nomes para ministérios",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] sabemos_pt: O material não confirma que o MDB confirmou a liderança do governo no Congresso; apenas os nomes dos ministros foram confirmados.",
+    "[grave] sabemos_en: O material não confirma que o MDB confirmou a liderança do governo no Congresso; apenas os nomes dos ministros foram confirmados.",
+    "[grave] corpo_pt: A afirmação de que o acordo prevê que a legenda defina a liderança no Congresso não está sustentada pelo material; o material apenas indica quem será o líder (Marcelo Castro).",
+    "[grave] corpo_en: A afirmação de que o acordo prevê que a legenda defina a liderança no Congresso não está sustentada pelo material; o material apenas indica quem será o líder (Marcelo Castro)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Lula formalizou nesta segunda-feira (21) o convite a três integrantes do MDB para compor o primeiro escalão da nova gestão. Com a articulação, o partido deverá ocupar três pastas ministeriais no governo.",
+     "Os nomes convidados pelo Planalto são Renan Filho, Jader Filho e Isnaldo Bulhões. O futuro líder do governo no Congresso será Marcelo Castro, do MDB.",
+     "A cúpula do MDB confirmou a indicação dos nomes para os ministérios. A formalização ocorre no âmbito da composição ministerial para o quarto mandato presidencial."
+    ],
+    "sabemos_pt": [
+     "O presidente Lula convidou Renan Filho, Jader Filho e Isnaldo Bulhões para compor ministérios no quarto mandato.",
+     "O MDB confirmou os nomes indicados para as pastas."
+    ],
+    "corpo_en": [
+     "President Lula formally invited three members of the MDB on Monday (21) to join the cabinet of his new administration. With the agreement, the party is expected to hold three ministerial positions in the government.",
+     "The names invited by the Planalto are Renan Filho, Jader Filho, and Isnaldo Bulhões. The future leader of the government in Congress will be Marcelo Castro, from the MDB.",
+     "The MDB leadership confirmed the nomination of the names for the ministries. The formalization takes place as part of the cabinet composition for the fourth presidential term."
+    ],
+    "sabemos_en": [
+     "President Lula invited Renan Filho, Jader Filho, and Isnaldo Bulhões to join ministries in his fourth term.",
+     "The MDB confirmed the names indicated for the portfolios."
+    ]
+   }
+  },
+  {
+   "slug": "mercado-aponta-risco-de-o-fed-elevar-juros-em-direcao-a-cenario-recess-7e7965",
+   "titulo": "Mercado aponta risco de o Fed elevar juros em direção a cenário recessivo",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte menciona um \"market expert\" (singular). O texto usa \"Especialistas\" (plural), divergindo do material.",
+    "[grave] corpo_pt: A fonte cita um \"market expert\" (singular). O parágrafo usa \"Especialistas de mercado\" (plural), incompatível com o material.",
+    "[grave] linha_fina_en: A fonte indica \"market expert\" (singular). O texto usa \"Analysts\" (plural), divergindo do conteúdo original.",
+    "[grave] corpo_en: A fonte menciona um \"market expert\" (singular). O parágrafo usa \"Market experts\" (plural), o que não está sustentado pelo material.",
+    "[grave] titulo_en: A fonte cita um \"market expert\" (singular). O título usa \"Market experts\" (plural), divergindo do fato reportado."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Especialista avalia que a condução da política monetária pelo banco central americano pode levar a economia a uma recessão.",
+    "corpo_pt": "Especialista de mercado avalia que o Federal Reserve corre o risco de elevar as taxas de juros para um patamar que empurre a economia para um cenário recessivo, conforme apontado por análises recentes repercutidas por agências internacionais.",
+    "titulo_en": "Market expert warns Fed could be hiking rates into a recession",
+    "linha_fina_en": "Analyst assesses that the U.S. central bank's monetary policy path carries risks of driving the economy toward a downturn.",
+    "corpo_en": "Market expert assesses that the Federal Reserve runs the risk of raising interest rates to a level that could push the economy into a recessionary scenario, according to recent analyses reported by international news agencies."
+   }
+  },
+  {
+   "slug": "congresso-dos-eua-aprova-restricao-a-exportacoes-de-chips-de-ia-para-a-98e160",
+   "titulo": "Congresso dos EUA aprova restrição a exportações de chips de IA para a China",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A sequência está invertida: a fonte indica que o Senado aprovou a legislação antes da Câmara (Senado no domingo, Câmara na segunda-feira). O texto afirma o contrário.",
+    "[grave] corpo_en: A sequência está invertida: a fonte indica que o Senado aprovou a legislação antes da Câmara (Senado no domingo, Câmara na segunda-feira). O texto afirma o contrário."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Câmara dos Representantes dos Estados Unidos aprovou um projeto de lei para endurecer o controle sobre a exportação de chips de inteligência artificial para a China. A medida foi votada após audiências e controvérsias envolvendo fabricantes de semicondutores, com foco nos produtos da Nvidia.",
+     "O texto legislativo busca conceder maior supervisão ao Congresso sobre as vendas externas de tecnologia avançada e estabelece a obrigatoriedade de as empresas rastrearem determinados componentes comercializados ao exterior.",
+     "Com a aprovação no Senado e, em seguida, na Câmara, a matéria foi encaminhada para a sanção do presidente Donald Trump."
+    ],
+    "corpo_en": [
+     "The United States House of Representatives approved legislation to tighten export controls on artificial intelligence chips destined for China. The vote followed hearings and controversies involving semiconductor manufacturers, with particular focus on Nvidia products.",
+     "The legal framework aims to grant Congress greater oversight regarding foreign sales of advanced technology and requires companies to track specific components shipped abroad.",
+     "Following passage in the Senate and subsequent approval in the House, the bill was forwarded for the signature of President Donald Trump."
+    ]
+   }
+  },
+  {
+   "slug": "citigroup-confirma-venda-de-acoes-russas-congeladas-incluindo-papeis-d-3c11f6",
+   "titulo": "Citigroup confirma venda de ações russas congeladas, incluindo papéis da Lukoil",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O ano \"2022\" não consta no material das fontes (apenas os títulos foram disponibilizados). Números ou datas que não aparecem no material são erro grave.",
+    "[grave] corpo_en: O ano \"2022\" não consta no material das fontes (apenas os títulos foram disponibilizados). Números ou datas que não aparecem no material são erro grave."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Citigroup fechou um acordo para vender ações russas vinculadas a programas de recibos de depósito encerrados, conforme aviso publicado nesta segunda-feira. Entre os ativos incluídos na transação estão papéis da produtora de petróleo Lukoil, alvo de sanções internacionais, além de participações em Magnitogorsk Iron and Steel Works, Rostelecom e Sistema.",
+     "Segundo o aviso divulgado, a instituição financeira informou que o comprador selecionado não está sujeito a sanções e que a operação obteve todas as aprovações governamentais exigidas, o que inclui a autorização do Escritório de Controle de Ativos Estrangeiros (Ofac) do Departamento do Tesouro dos Estados Unidos.",
+     "A maioria dos programas de recibos de depósito de empresas russas administrados por bancos ocidentais foi cancelada após a invasão da Ucrânia pela Rússia, resultando na imposição de sanções financeiras.",
+     "O movimento do Citigroup segue transações semelhantes anunciadas por outras instituições financeiras norte-americanas. O BNY Mellon comunicou uma venda nos mesmos moldes em 3 de dezembro, enquanto o JPMorgan realizou operação semelhante no início deste ano.",
+     "Apesar de relatos anteriores sobre negociações envolvendo os ativos internacionais da Lukoil por meio de um consórcio liderado pelo bilionário norte-americano Todd Boehly, o Citigroup não confirmou de maneira imediata se a venda anunciada possui ligação direta com essa transação."
+    ],
+    "corpo_en": [
+     "Citigroup has agreed to sell Russian shares underlying terminated depositary receipt programmes, including those of sanctioned oil producer Lukoil, according to a notice published on Monday. The transaction also encompasses shares of Magnitogorsk Iron and Steel Works, Rostelecom, and Sistema.",
+     "According to the notice, Citi stated that the buyer was not subject to sanctions and that the sale had secured all required government approvals, including authorization from the U.S. Treasury's Office of Foreign Assets Control (OFAC).",
+     "Most Russian depositary receipt programmes managed by Western banks were terminated following Russia's invasion of Ukraine, leading to the imposition of financial sanctions.",
+     "Citi is the latest U.S. bank to announce such a divestment, following BNY on December 3 and JPMorgan earlier this year.",
+     "Reuters reported in November that a consortium led by U.S. billionaire Todd Boehly had agreed to acquire Lukoil's international assets in exchange for frozen securities, but Citi did not immediately confirm any connection to that transaction."
+    ]
+   }
+  }
+ ]
+}
