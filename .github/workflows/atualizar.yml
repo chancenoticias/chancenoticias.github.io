@@ -59,8 +59,6 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
           CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID || 'f62d6ae08b3772cfbc8d5406e0469c1d' }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
           IMPACTO_FORCAR: ${{ inputs.impacto }}
           JUNTAR: ${{ inputs.juntar }}
@@ -97,7 +95,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Publicar no canal do Telegram
-        if: needs.atualizar.outputs.canal != ''
+        if: false  # Telegram desativado em 22/12 (decisão do Glauco)
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
