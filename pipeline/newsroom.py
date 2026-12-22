@@ -854,10 +854,8 @@ Devolva SÓ um JSON:
 "contradita" só com evidência clara e atual; falta de informação é "nao_verificavel"."""
     try:
         r, fontes = ai.ask(prompt, system=SISTEMA, search=True)
-    except AIUnavailable:
-        raise
-    except Exception as e:
-        log("checagem de realidade falhou:", repr(e)[:120])
+    except Exception as e:  # inclui Gemini fora: a busca só existe no Gemini; não pode derrubar o ciclo
+        log("checagem de realidade indisponível:", repr(e)[:120])
         return [], [], []
     if not fontes or not isinstance(r, dict):
         log("checagem de realidade sem busca disponível; seguindo só com o revisor")
