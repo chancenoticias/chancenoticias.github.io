@@ -666,7 +666,17 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
         graves_cod += [f"contradito por fontes atuais (corrija ou retire o trecho): {x}" for x in a_real if not x.startswith("SEM CONF")]
         alertas += [x for x in a_real if x.startswith("SEM CONF")]
     nomes = {e["codigo"]: e["pregao"] for e in _b3()}
-    rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
+    if getattr(ai, "_compacto", False):
+        # IA de reserva com limite pequeno (Groq ~8k tokens/min): material e rascunho enxutos para caber
+        def _curto(m):
+            m = dict(m) if isinstance(m, dict) else {"texto": str(m)}
+            for k, v in list(m.items()):
+                if isinstance(v, str) and len(v) > 900:
+                    m[k] = v[:900] + "…"
+            return m
+        material = [_curto(m) for m in (material or [])[:4]]
+        checagem = {k: checagem.get(k) for k in ("veredito", "motivo")} if isinstance(checagem, dict) else {}
+    rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or (k.endswith("_en") and not getattr(ai, "_compacto", False))}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
 confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,
 não reescreva por estilo: procure o que está errado. Leia o material e o rascunho com atenção, campo por campo.
@@ -723,7 +733,11 @@ Devolva JSON:
   "motivo_se_nao": "se false: por que nem corrigindo dá para publicar (ex.: fato central não sustentado, datas impossíveis de confirmar)"}}
 Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "pode_publicar_apos_correcoes" true."""
     # revisor com modelo mais forte que o redator (se houver cota); senão, o padrão
-    r, _ = ai.ask(prompt, system=SISTEMA, modelo=os.environ.get("REVISOR_MODEL") or "gemini-flash-latest")
+    try:
+        r, _ = ai.ask(prompt, system=SISTEMA, modelo=os.environ.get("REVISOR_MODEL") or "gemini-flash-latest")
+    except AIUnavailable as e:
+        # sem revisor não se publica; a notícia fica de fora deste ciclo, sem derrubar as outras
+        return "barrar", [f"revisor indisponível: {str(e)[:120]}"], texto
     if not isinstance(r, dict):
         return "barrar", ["revisor sem resposta válida"], texto
     probs = [p for p in (r.get("problemas") or []) if isinstance(p, dict)]
@@ -749,6 +763,8 @@ def ampliar(ai, texto, rel):
     """Matéria curta com material farto: uma segunda passada para acrescentar o que agrega conhecimento (números,
     comparação, o que muda e para quem, próximo passo, contexto curto). Sem enchimento: se o material não tem mais nada
     relevante, fica como está."""
+    if getattr(ai, "_compacto", False):
+        return texto  # IA de reserva com limite pequeno: sem segunda passada
     corpo = texto.get("corpo_pt") or []
     palavras = len(" ".join(corpo).split())
     alvo = 250 if rel >= 8 else 160
