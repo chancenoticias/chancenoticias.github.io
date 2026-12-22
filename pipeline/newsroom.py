@@ -657,6 +657,13 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
     if graves_cod and any("cotação real" in g for g in graves_cod):
         # fora da realidade: não publica, nem tenta corrigir
         return "barrar", [f"[grave/realidade] {g}" for g in graves_cod], texto
+    if agora is None:
+        # checagem de realidade com busca: afirmação central contradita pela realidade não vai ao ar
+        g_real, a_real, _ = checar_realidade(ai, texto)
+        if g_real:
+            return "barrar", [f"[grave/realidade] {g}" for g in g_real], texto
+        # afirmação secundária contradita: o revisor precisa corrigir ou retirar o trecho; sem correção, não publica
+        graves_cod += [f"contradito por fontes atuais (corrija ou retire o trecho): {x}" for x in a_real]
     nomes = {e["codigo"]: e["pregao"] for e in _b3()}
     rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or k.endswith("_en")}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
@@ -816,3 +823,44 @@ def confronto_realidade(texto):
                           f"{'subiu' if pct > 0 else 'caiu'} {abs(pct):.2f}% no pregão de {dia}")
         break
     return graves, fatos
+
+
+# ---------------------------------------------------------------- checagem de realidade (busca na web)
+def checar_realidade(ai, texto):
+    """Confere o que a matéria afirma contra o mundo real, com busca no Google, além do material de origem.
+    Pega erros de contexto que o material não revela: fato relatado de forma equivocada, data ou desfecho trocado,
+    situação que já mudou, opinião/conclusão apoiada em dado errado. Devolve (graves, alertas, fontes)."""
+    rasc = {k: texto.get(k) for k in ("titulo_pt", "linha_fina_pt", "corpo_pt", "por_que_importa_pt", "contexto_pt")}
+    prompt = f"""Você é o checador de realidade do Chance. Hoje (Brasília): {_hoje_brasilia()}.
+Leia a matéria abaixo e identifique as afirmações centrais (o fato principal, números-chave, datas, quem fez o quê,
+desfechos) e também as premissas em que conclusões e explicações se apoiam. Use a busca para verificar se cada uma
+condiz com a realidade ATUAL: o fato aconteceu como descrito? na data descrita? a situação ainda é essa? o dado em que
+a explicação se apoia está certo? Considere o contexto inteiro, não só frases soltas: uma matéria pode ter cada frase
+"plausível" e ainda assim contar uma história que não aconteceu (ex.: dizer que um preço caiu quando subiu; tratar
+como novo um fato antigo; atribuir a alguém algo que outra pessoa disse; tirar conclusão de um número errado).
+
+Matéria:
+{json.dumps(rasc, ensure_ascii=False)}
+
+Devolva SÓ um JSON:
+{{"afirmacoes": [{{"afirmacao": "resumo curto", "central": true ou false,
+   "resultado": "confirmada" | "contradita" | "nao_verificavel",
+   "evidencia": "o que as fontes encontradas dizem, em uma frase (com data)"}}]}}
+"contradita" só com evidência clara e atual; falta de informação é "nao_verificavel"."""
+    try:
+        r, fontes = ai.ask(prompt, system=SISTEMA, search=True)
+    except AIUnavailable:
+        raise
+    except Exception as e:
+        log("checagem de realidade falhou:", repr(e)[:120])
+        return [], [], []
+    if not fontes or not isinstance(r, dict):
+        log("checagem de realidade sem busca disponível; seguindo só com o revisor")
+        return [], [], []
+    graves, alertas = [], []
+    for a in r.get("afirmacoes") or []:
+        if not isinstance(a, dict) or a.get("resultado") != "contradita":
+            continue
+        msg = f"{a.get('afirmacao')} — realidade: {a.get('evidencia')}"
+        (graves if a.get("central") else alertas).append(msg)
+    return graves, alertas, fontes
