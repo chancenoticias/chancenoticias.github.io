@@ -628,7 +628,9 @@ def checagens_automaticas(texto, material_txt, empresa=None, agora=None):
             alertas.append(f"anote_pt: data muito distante ({q})")
     # 2b. "fechou/encerrou" sem que a fonte fale em fechamento (cotação parcial vira fechamento)
     rasc = _sem_acento(_plano([texto.get("titulo_pt"), texto.get("linha_fina_pt"), texto.get("corpo_pt")]))
-    if re.search(r"\b(fech(ou|aram|a|am)|encerr(ou|aram)|terminou o dia)\b", rasc) and \
+    # só quando fala de mercado ("Ibovespa fechou", "petróleo encerrou"), não de reunião ou acordo encerrado
+    if re.search(r"\b(ibovespa|bolsas?|indices?|indice|acoes|petroleo|brent|wti|dolar|ouro|nasdaq|dow|s&p|contratos futuros|"
+                 r"cotac\w+|pregao|mercados?)\b[^.]{0,80}\b(fech(ou|aram|a|am)|encerr(ou|aram)|terminou o dia)\b", rasc) and \
             not re.search(r"settle|clos(e|ed|ing)|fech|encerr|end(ed)? the (day|session)", _sem_acento(material_txt)):
         graves.append("texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento")
     # 3. título com valor vago quando o corpo tem o número
