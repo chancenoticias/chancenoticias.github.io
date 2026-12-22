@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: chance
+  group: empresas
   cancel-in-progress: false
 jobs:
   empresas:

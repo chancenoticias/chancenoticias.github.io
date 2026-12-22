@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: chance
+  group: auditoria
   cancel-in-progress: false
 jobs:
   auditar:
