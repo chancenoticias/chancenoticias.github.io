@@ -1,0 +1,38 @@
+name: Instagram (coluna do dia)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 22 * * *"   # 19h40 em Brasília, depois da coluna das 18h30
+permissions:
+  contents: write
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml pillow
+      - name: Gerar imagem e legenda
+        id: gerar
+        run: |
+          out=$(python tools/instagram.py gerar); echo "$out"
+          case "$out" in *gerado:*) echo "novo=1" >> $GITHUB_OUTPUT;; esac
+      - name: Enviar imagem ao repositório
+        if: steps.gerar.outputs.novo == '1'
+        run: |
+          git config user.name "chance-bot"; git config user.email "chance-bot@users.noreply.github.com"
+          git add static/ig && git commit -m "instagram: imagem da coluna" && git pull --rebase -X theirs && git push
+      - name: Publicar
+        if: steps.gerar.outputs.novo == '1'
+        run: python tools/instagram.py publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Registrar
+        if: steps.gerar.outputs.novo == '1'
+        run: |
+          git add data/instagram.json && git commit -m "instagram: post registrado" && git pull --rebase -X theirs && git push
