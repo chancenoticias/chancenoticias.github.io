@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-23",
-  "chamadas": 117,
+  "chamadas": 135,
   "com_busca": 3
  },
  "editorial": {
@@ -63,9 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "38d494ff1bb09702": "2026-12-19T16:17:25Z",
-  "255c4355a6c55559": "2026-12-19T16:17:25Z",
-  "1fa823c7e39b5503": "2026-12-19T16:17:25Z",
   "8217ad6ec207c89e": "2026-12-19T16:17:35Z",
   "a6f97902e54bf8ea": "2026-12-19T16:17:35Z",
   "6dd9f9671369650f": "2026-12-19T16:17:35Z",
@@ -8512,7 +8509,13 @@
   "da3c8056a7cf3465": "2026-12-23T16:11:39Z",
   "246d810d92eb8d84": "2026-12-23T16:11:39Z",
   "a025a662466d9e2f": "2026-12-23T16:11:40Z",
-  "d16b82a08f4b84b2": "2026-12-23T16:11:40Z"
+  "d16b82a08f4b84b2": "2026-12-23T16:11:40Z",
+  "1302f20c2798c7e9": "2026-12-23T16:17:28Z",
+  "91a837d01d201558": "2026-12-23T16:17:28Z",
+  "ef40ee7aea424820": "2026-12-23T16:17:32Z",
+  "e57cbfcbe112afb8": "2026-12-23T16:17:32Z",
+  "5325e1bbe1623e8a": "2026-12-23T16:17:32Z",
+  "0118719942eeffcc": "2026-12-23T16:17:32Z"
  },
  "pool": [
   {
@@ -8624,35 +8627,11 @@
    "region": "mundo"
   },
   {
-   "id": "63cb0781947b7622",
-   "title": "Indonesia may need rice imports in 2027 as drought hits production",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaU44ZHVSQjUzY0dYV0I3QXo0OTB2TXhkc3lwMjlKQ25sX1B6SVVxc05scDJscUhraEVEZkRsT0lxMG5UU2o1VGNOaklDWFIzdXlHSXdJTUI1ajNGS0JqM2hnWmY0STZpbEp3X1dtRlZOLVNmc0NRNFhSX1BPUk45bE1EeXlPc0tHWFM4dlhibDdremQ3MU5VMW8wbGVLMzVzUHFaVTZYU2l2bmhIZnc?oc=5",
-   "summary": "Indonesia may need rice imports in 2027 as drought hits production Reuters",
-   "date": "2026-12-23T08:11:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "a0e890899e9c8662",
    "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
    "summary": "Asia fuel oil faces downside risk in early 2027 as supplies improve Reuters",
    "date": "2026-12-23T08:47:57Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fa55900363dc9dde",
-   "title": "As measles roars back in richer nations, Romania points to a grim future",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3RmZUOC12RmtoN3VfVUZtbE5mWVowUW8yM2RBaU9EQmxRSWxJSjI5TTAzX2JNa2pjRndZUHJRczhOdGFvdF9iNHhkQ09FRGhkdkIwQzJwZmpEeWNWbk1DR1lSWS01YlE?oc=5",
-   "summary": "As measles roars back in richer nations, Romania points to a grim future Reuters",
-   "date": "2026-12-23T08:14:49Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9584,18 +9563,6 @@
    "region": "mundo"
   },
   {
-   "id": "4e485b0f987e260a",
-   "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-   "summary": "US confirms death of missing Afghan-born American by DNA testing, family says Reuters",
-   "date": "2026-12-23T11:03:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "34450346a09489b8",
    "title": "Qatar's Nakilat assesses damage after an LNG tanker was hit in Gulf",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2hPVXpVV2Y3c2thYVBkelNHSU9KNFNWTWVKcGJ6bmJxSEFCbGVBRVdhU3RfdlE4RG5CTnlCZVV0eFBNSDN4b3p1c1ZmdXVMWW1lSWJCZ2M1YlpGaGI4UmltaEZnZF9PZmRpeG1odE5feXR0VzZIN3REYmdjSXVUSGhXUVJYTTVHdW9ySmZXeE9xcVRHSk15RzlvaEtUUGZQMjN3akJZVkZ3X1RUSGYzM1hLaGZfZVdm?oc=5",
@@ -9980,30 +9947,6 @@
    "region": "mundo"
   },
   {
-   "id": "b9b5e1074cb4462e",
-   "title": "IPCA-15 acelera em dezembro e fecha 2026 com alta de 5,08%, a maior desde 2022",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ipca-15-acelera-em-dezembro-e-fecha-2026-com-alta-de-508-a-maior-desde-2022.shtml",
-   "summary": "O IPCA-15 (Índice Nacional de Preços ao Consumidor Amplo-15) acelerou a 0,67% em dezembro, após subir 0,22% em novembro . Houve pressão de alimentos, passagem aérea e energia elétrica, segundo os dados divulgados nesta quarta-feira (23) pelo IBGE (Instituto Brasileiro de Geografia e Estatística). Leia mais (12/23/2026 - 09h01)",
-   "date": "2026-12-23T12:01:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7c1f29dd0ebc7088",
-   "title": "Polícia faz operação contra grupo suspeito de planejar ataques na posse de Lula",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml",
-   "summary": "Uma operação em conjunto de polícias civis, com apoio da Polícia Federal , cumpre mandados de busca e apreensão contra suspeitos de planejarem ataques ao Congresso Nacional e ao Palácio do Planalto em período próximo à posse do presidente Lula ( PT ), em 5 de janeiro. Leia mais (12/23/2026 - 09h01)",
-   "date": "2026-12-23T12:01:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d7bc841608baf159",
    "title": "Futuro ministro aposta em política externa 'ativa e altiva' com reformas no Itamaraty e soberania no cenário global",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/futuro-ministro-aposta-em-politica-externa-ativa-e-altiva-com-reformas-no-itamaraty-e-soberania-no-cenario-global.shtml",
@@ -10112,30 +10055,6 @@
    "region": "brasil"
   },
   {
-   "id": "9d326dda7b9e607c",
-   "title": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, informa FGV",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUhpOFVrVERaaG82VDBxdDZqcXE3c25FWTh2THNqRnVZbTVQVnlGWUs5c0FicVQtUVI4S3lHMkVlcDlwTlBlSEhxS28tMTNlWGRoRnB1bXdSdXVNNlZhQUR2QXd1UDBhUG1nRU84YkMzaEJFZjhZQVF2ejFaNXpZc2M4RkFzX0lGVk5IUnpoS2lZaDFRZ0ViRGJHNG9DSVdEcW03UnlETUtHeFM1NlI5eWRZSnlDVDJIcFd3MmFLQS1oeDl6M2Q3WTZFZWZ1QWZiNWNhU2J30gHkAUFVX3lxTFBvb2YtLTBZS1B3M0hqT2E4NVBlaWRKZFNiSnptV0trcXdUY2FpZ0dBN0s0U1ZZdWFuU3hPd1ZmeFEzdDktcV96VndkZnQ1Z3lraTFxa3o1MGdRTzUyd09yemx0OUlWM3B1bUYtUkFqVTlFejVjcGRLM0xuMzNfMDlzNTFwUUlLYmdxcDhLd1BDdDFXcXpqN2Q0OU9tN1NCekJtalJnNnlnUExhWlI1RkNMY21JcGNRU2syeVR1NFJNY2lWVURVZlpZRHpJMncwNkdUTks3OWhQb3dFT1hiZVVrbWFGYw?oc=5",
-   "summary": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, informa FGV Valor Econômico",
-   "date": "2026-12-23T11:52:13Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "49192d90d71d4d25",
-   "title": "INCC-M sobe 0,22% em dezembro, informa FGV",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0w2Y3pnUHNIVmZETmNGcEJRQWtzb1lad1M2aEw5YURJSEEyU0ZKUThWZzdydW94ZGNIUWFURHpGUmJnank1YTJqSGt2WWNKRjg3ZEZwYXFoQTVZUzVDZHA4VjRsMk5OWGRUbmVVQ0o4Rl9ydGtoSnAxc2lSZ2NVaDFpZWVrYjhrdHZ6bkw1OWE4U0JPRDg4bTdySDhPcmIzc29wb9IBswFBVV95cUxNdTlnekpDckRaNGV4QkppSGhtQ0NsMk1nS2tybzlHS0R4SlR4RUdsZ0QxVjQ5T29ra1ZnQVlFOVFDTGNlZ1FuWjZteFF4bGJnSFR1YjJ5Nk9EQktweU55Y2wxZmk2cHpZMzZmZElfdmZIWjBTS0hzSFJwNmRGaFFSMF8zTXFDakdSWUJxQWRvbTlSWi1FSHpPMjRubXVmOW9pV2pFa1E3M2dDaXA3dzkxTkJWMA?oc=5",
-   "summary": "INCC-M sobe 0,22% em dezembro, informa FGV Valor Econômico",
-   "date": "2026-12-23T11:55:34Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c0451c67ae12e1a7",
    "title": "Análise: Pesquisa mostra Lula sem bônus de popularidade para gastar",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZl92SDJQMVNzelpYcG53X29hYkFKdXVvem5MbGJaYkhDRUVhdkhZX3lVNDdSYVlYRjVjMUhPcUhpLXI1VkI3d3Zxb016THJIa0VnRV81Z05iZGwzTE5OTWdqTEl3MlRYcGQyNFBJOG4yRVRIYVpIbXhMTVZUU0lXc0wzZDk5Yi15OHM1dGpTLUVyQVBETV9xck5XR1FtY2U5c2VnRjJVbDJwQlR3TVdyRjRBWEdHbXJfcXVRQjBzcjkyQdIB0AFBVV95cUxNbmVkSldPX3ZTLTRzTmxBSURIZTRlU2lnaW9SM1hOaFBjT0ttUllxTzFsS0pqRWRlclZBRTB0WldMVkNxQTQxbHNJQldxT0NJbGV2bE85VjdVZmY4OXJsWGk1dlk2WW82M1BWeXBmY2JWU19LdEdWWDdIa2YxU0t6c2ZPd0VfYnlpV25IYlZuTFBySDEycjlnblZDRmtINDRvc0w3a2g0Sk14aUxOc0hDbUpTRlhpSU5KZFgzaEtWR1A3UzZud3k1eXFDWUg1T3Qx?oc=5",
@@ -10220,18 +10139,6 @@
    "region": "brasil"
   },
   {
-   "id": "a281514278ce9be5",
-   "title": "Axia Energia (AXIA3) aprova resgate de R$ 2,2 bilhões em ações preferenciais",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDRVU2tydWtBT0VKNnFJQnhBbFBlSzNnWUZfVEFTa2ktQXpsOW9HMUEwVjVwUzZfa05oY2xMeGxjclh0ZWZ5TVl5VWwxMnZCSmVnWXFrS3hJWnBFR0xYNjJDd01xMW8xWVZweVJfd1FRQ1BXazZ0UFFKbW5UVXZKdThpWllpU0kwZm1NRkw5VWd5bURmSEVPeVA1Qk56SG5LdFVXc05JU0RzanZ4aVhDTtIBtgFBVV95cUxQcWdFN0ppbW9ZaE9XZ2x1TE9WTG91bTlPX2JHVVB3dEdqdjdaYkRLbzJyZjJmbEEzaW5JRlpZR1ltdWtLQWc1VHpkWjJ0TVd5N1h5T1drSVpBcGRKbUlOWWN0eFMxOVhBeDJjbGdyV0UtQXl1NHIxcm9nNGR2VTR1Y3E4UVduci1FTDJZTmpmV2JZaDV1Q1FiYVRRMXN4di1LMjF1R3hPMUhBTlpuZnFEVmp5djU4Zw?oc=5",
-   "summary": "Axia Energia (AXIA3) aprova resgate de R$ 2,2 bilhões em ações preferenciais InfoMoney",
-   "date": "2026-12-23T11:22:42Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5657c9a86dc4635f",
    "title": "Sabesp (SBSP3) supera metas de expansão de água e esgoto previstas para 2026",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYlVKQ21hQk5lUERIMzdhWW5mWTBvZWRmblpnSG9zUnhqa0JOX1l0WUh6d1VweDRJLXdEc0hVOEQ3R0s3Q0I5LWwwVDh0QWhQZG5QcEVSYWFXR0tUODFzSzBwZVNVaDJlbE9sTUFjQXFXaXZSdjZoOW9DMVFVeEwzZzRZdGJ5S0hRREpaelJiRmZKc0kzVG56ODFsWndZQUw2YTJrS0pydDJqeWhoQmxFOWZoY9IBuAFBVV95cUxPLWVvdV84YnZJNHlXNGNESzZKV2tZaWdwa05vbUlweGZ2TFFPSHZmVnlPV3ZGWWxlUHAzLUUzVDhnUWZVcXRJMlRSbjVyM3Q4eUdpU3dVU0ZLOHVCcHhoM0V4TnZ3cWtqdWhHTmJtakdBaVVjOUZRMWFGajNDY1B1U2hEdVlwSDFmRndTbkx1dlBTTllYR3FNWkgxUWl1VUtLNFlTbnhuV09nelBkVTNhNmtBVHNGM1Fq?oc=5",
@@ -10263,18 +10170,6 @@
    "date": "2026-12-23T11:50:00Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "44ca65350db4ed94",
-   "title": "IPCA-15 sobe 0,67% em dezembro ante alta de 0,22% em novembro",
-   "link": "https://www.moneytimes.com.br/ipca-15-sobe-067-em-dezembro-ante-alta-de-022-em-novembro-lmrs/",
-   "summary": "A prévia da inflação, o Índice Nacional de Preços ao Consumidor Amplo (IPCA-15), subiu 0,67% em dezembro, segundo dado divulgado pelo IBGE nesta quarta-feira (23), e fechou o ano de 2026 com 5,08% de variação. O número cresceu na comparação mensal, após alta de 0,22% em novembro, e subiu no comparativo anual, após alta de [&#8230;]",
-   "date": "2026-12-23T12:08:02Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
@@ -10334,18 +10229,6 @@
    "summary": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar Bora Investir",
    "date": "2026-12-23T12:10:00Z",
    "publisher": "Bora Investir",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "df2c7134d1a841d8",
-   "title": "Inflação no Brasil e nos EUA pauta último pregão antes do Natal no Ibovespa",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFQ4cGI2X0NzVFdzbGlHc1NZQTJNbzVyeTZlcGtEeExDdHpkd3k2TUs0am8zaWxocF83YS1VTVhITGFYb082X3NHVGhyNDdiR0daTXJ0Szl3cW5hWGU5UUFUUFVlQXZwZk9SZDdZZ1Uwa01RQU85Q2hWbUJCb2ZxM1lrUmNsT0Z2MDFia290OV94akZKamo5NDVQVU9BblZsS3YxRzlWdVNkQnVLcTBhUnR3SDViMnhWeG9PdW5icGFISFdhb1J3?oc=5",
-   "summary": "Inflação no Brasil e nos EUA pauta último pregão antes do Natal no Ibovespa VEJA",
-   "date": "2026-12-23T11:37:18Z",
-   "publisher": "VEJA",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -11252,18 +11135,6 @@
    "region": "brasil"
   },
   {
-   "id": "03a3d1b26aaa39fc",
-   "title": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08%",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTlMOXNuM0xTUWJ5djN3V3hhYU44TEV5TlhzbHo4VGtmZERXeWl4VWpldm43bjFmYUhHVU11VXc2QzNMdTJiVHJLcU0yWUZmd3YzSUluNnI2X2RsNGp6RXRxa3k4TXlZb1FIUDcxbmZnMWpJMjhnTno3VEtybTl3RjM2dk5GTlFSTE9sM01BVUctN2tpMU43Z1BIb29NWEFXeU9hT1ctZUprZzB2RXd2RlZjODVPV1drYkxTckFyWFRQQTNqUGfSAdQBQVVfeXFMTjcyU1VxZ1c1TllPMWZQaXBibHRGRTU2TEEyeEpKTzFVTTZ1U2VZbVFrM1VkS2oyQVZHSnJOSEl1cUVBNFAyR3BKYW5TN2dsN19YMHRLeGJpNG01WTRuRWFsdVVBd3Y4Qkh2MzdvRGdKZVpmeFRSWG1XbG5sbGlOTVlUbl94Q3dnNV81akh3SDk3VldOUUFKUVZ5OWN3UWJWV2Y0a1lvUUlkb2NsUXZuYjNrVy1tRlZ0TlBCVERkSWpuaThRQ0QyVTQ3VW9fQl9GX0xoSHA?oc=5",
-   "summary": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 com alta de 5,08% Valor Econômico",
-   "date": "2026-12-23T12:28:19Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b0546b3bc9d23472",
    "title": "Dólar à vista inicia sessão estável, com investidor à espera de PCE",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQmNxaUJ6UnhnVVN5R2d2Tlg4VmNFQzVOLW5WQjRFY3NsVEJ4Q0V6VGo4REdqODg2a29YQU1EYVNMT0VRUHV2d1FLVnV1LWxiTUF6cHpuc3A5R1pPS3JqaDY4RDdxbGZSd3pnOW00MktUeFI5UVJYYWJQWEM1YXNsVjlxNkJsMmc4dlcyTlp1dWN0dmxQZUd4N2pQNHgxbjdhUFkwTXgzWU1sclNjVDdxLW9ZcWIzZVNwU1N1a3RHMWZwZ9IB0AFBVV95cUxOTFhTV2lCMm84Q3puTHJPTlpWQ0t3Q2NtUFhWT1E1MDRnREoxX1lSZW5XX1NjanB4ejBJbmdfbU9TZWpjakhCX0l4dFlqTjRCTUxpaUpNbkhmcEoyWTJpS2VGZWh0NXJuQ0RVM1VCWGdDdnJzRTdrWll2TElDZ3pNSERvNVkwTXVqNGE1RmhiTDhkc25qLWpXeUpJVDllRFFzWksyaDJuVkFZXzJUQUNjN3VaSGVXOEFucTN6dnh3ejJiN19tZTBsWUVicC03R2w0?oc=5",
@@ -11320,18 +11191,6 @@
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "673f584fdbea0967",
-   "title": "IPCA-15 e PCE guiam Ibovespa Futuro em alta",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXFid1lfbWc1cmM0QThPV2R4MHhkYU1ROHRubjM5Nl96R1NWRDg3SUwtZFVNaVBNOWhyaWJHSjBFOEtaaDU4aUcyQlZ2aVMzaGJPTXEtQ21oeTg5N0dUeERRdS1HczZQRE92WnlrUllYTVM4WXFqOG5valM0cmQxSnlFTjEzQjl4OXFxRk5GMjl5SllfZE9scDliVjBqN3dzR1EwdXV2YXBaZw?oc=5",
-   "summary": "IPCA-15 e PCE guiam Ibovespa Futuro em alta SpaceMoney",
-   "date": "2026-12-23T12:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -11564,18 +11423,6 @@
    "region": "mundo"
   },
   {
-   "id": "975dc7af83ecbbb1",
-   "title": "Operação busca prevenir ataques durante posse presidencial",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-prevenir-ataques-durante-posse-presidencial",
-   "summary": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contr",
-   "date": "2026-12-23T12:31:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3940123f9d323de5",
    "title": "Superlua na antevéspera de Natal será a maior desde fevereiro de 2019",
    "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/superlua-na-antevespera-de-natal-sera-maior-desde-fevereiro-de-2019",
@@ -11786,30 +11633,6 @@
    "summary": "Natal está chegando: confira os horários de funcionamento da B3 e dos bancos InvesTalk",
    "date": "2026-12-23T13:06:00Z",
    "publisher": "InvesTalk",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b5bc19823293bcc8",
-   "title": "Ibovespa Futuro sobe 0,27% após IPCA-15 e antes da divulgação do PCE",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zejhxV29oWTFZU2F1Y2FIaTdyNUQ4Q2xIMVRwdTZKU1hJSjZrZFFSb2EtcWxjd0xiZ1NXemM1Um5nRHFUamh1VWhXN3htbElDNmZva1g5MTZ2QXkyTjNER2VDcXVZbnBqQmxxN1dUS2Y2N09ELVE?oc=5",
-   "summary": "Ibovespa Futuro sobe 0,27% após IPCA-15 e antes da divulgação do PCE ISTOÉ DINHEIRO",
-   "date": "2026-12-23T12:50:16Z",
-   "publisher": "ISTOÉ DINHEIRO",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "86c821276d63c7ec",
-   "title": "Ibovespa abre em queda de 0,2% hoje; GFSA3 sobe 5,3% na B3",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWpMcE1kdFN0RV9zaURtMVdVQ0NiQmpPcVpIZ3J0OFRoVlFtX21lTHo1WEZqb2VRODhtYVRXaXljejlQQ2k4SFJzUlJtUFJvdXpkcXdRNFk5ZV9kQzYySnhVRHdOUF9wdmJJMFdBSjR2UjdtQnpsdXY4QXItYk1jeEZ6bFg2TXVWbEtPUzFhajlUYUY2R2c?oc=5",
-   "summary": "Ibovespa abre em queda de 0,2% hoje; GFSA3 sobe 5,3% na B3 Visno Invest",
-   "date": "2026-12-23T13:15:47Z",
-   "publisher": "Visno Invest",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -12104,18 +11927,6 @@
    "region": "brasil"
   },
   {
-   "id": "22165df5877c5544",
-   "title": "Número de pessoas que viajam de avião no Brasil é o maior dos últimos 26 anos",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/23/passageiros-transporte-aereo-anac-2026.ghtml",
-   "summary": "Movimento no Aeroporto de Guarulhos, em São Paulo Paulo Pinto/Agência Brasil O número de pessoas que viajaram de avião no Brasil aumentou do ano passado para este e atingiu o maior número entre janeiro e novembro dos últimos 26 anos. Os dados são de levantamento do g1 com base no mais recente Relatório de Demanda e Oferta da Agência Nacional de Aviação Civil (Anac). De janeiro a novembro de 2026, 121,9 milhões de passageiros viajaram pelos aeroportos brasileiros. No mesmo período de 2025, tinham sido 117,7 milhões de pessoas. O aumento foi de 3,6%. A maior alta, de 7%, se deu em voos internaci",
-   "date": "2026-12-23T13:22:04Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3f1ebf313dd66226",
    "title": "Austríaco é multado em 150 euros pelo volume excessivo de seu despertador",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/23/austriaco-e-multado-em-150-euros-pelo-volume-excessivo-de-seu-despertador.ghtml",
@@ -12138,18 +11949,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "78f2af1aa145f2c6",
-   "title": "Bauducco e Coca-Cola são as marcas mais lembradas no Natal, mostra Instituto Locomotiva",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/bauducco-e-coca-cola-sao-as-marcas-mais-lembradas-no-natal.shtml",
-   "summary": "A Bauducco e a Coca-Cola dividem a liderança entre as marcas que primeiro vêm à cabeça das pessoas quando pensam no Natal : cada uma foi citada por 19% dos entrevistados, o que equivale a 31 milhões de brasileiros, segundo pesquisa do Instituto Locomotiva. Leia mais (12/23/2026 - 10h32)",
-   "date": "2026-12-23T13:32:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "fe55d47f06c1955a",
@@ -12200,35 +11999,11 @@
    "region": "brasil"
   },
   {
-   "id": "95bd2f38b589dfef",
-   "title": "Inflação nos EUA: núcleo do PCE sobe 0,2% em novembro, em linha com o esperado",
-   "link": "https://www.infomoney.com.br/economia/inflacao-nos-eua-nucleo-pce-novembro-2026/",
-   "summary": "Para o núcleo da inflação, expectativa era de alta de 0,2% na comparação mensal The post Inflação nos EUA: núcleo do PCE sobe 0,2% em novembro, em linha com o esperado appeared first on InfoMoney .",
-   "date": "2026-12-23T13:32:17Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "e4baf1bb786a340c",
    "title": "Eneva (ENEV3) dá 1º passo na Venezuela e bancos veem nova avenida de crescimento",
    "link": "https://www.infomoney.com.br/mercados/eneva-enev3-da-1o-passo-na-venezuela-e-bancos-veem-nova-avenida-de-crescimento/",
    "summary": "Acordo para avaliar campos de petróleo pode abrir caminho para expansão em gás e energia elétrica; BBI estima investimento inicial de até US$ 300 milhões The post Eneva (ENEV3) dá 1º passo na Venezuela e bancos veem nova avenida de crescimento appeared first on InfoMoney .",
    "date": "2026-12-23T13:25:40Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "33679cc53e961f0f",
-   "title": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
-   "link": "https://www.infomoney.com.br/mercados/petrobras-prio-e-brava-acoes-caem-na-bolsa-seguindo-baixa-do-petroleo/",
-   "summary": "Os preços do petróleo caíam depois que o presidente Donald Trump sinalizou não ter planos a curto prazo para ataques ao Irã The post Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo appeared first on InfoMoney .",
-   "date": "2026-12-23T13:21:32Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -12260,30 +12035,6 @@
    "region": "brasil"
   },
   {
-   "id": "548c63b847eeaf9c",
-   "title": "Cinco das nove classes de despesas do IPCA-15 aceleraram em dezembro",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYVNxbm91aVRMWk4yR2hnOFdMQkljX3JIeVBTallnYkNSWEx4WFY5Y2VGd2FlR2RYaHpQcktrb0hWQmdodGpYYS10N0d5anBvMGFNSEJ1ZkxJTW12ZXFPSTg0SUVUbklGMjdEMGJkOEN5clFnMDNXWlR6VjFSdWR0d1daQndhbXdGb19Lam4zX1lwT09oZngyMkhFQkRvNW5HdDNzSmMwUTZkanZJcHFSUXZkUXFHQzl0Qk83cjlKdGVYQdIB0AFBVV95cUxOY3JOZDFlRHZGN1dHWFIxOFVMSnBmTTdTQ3JaZzRZbXBGNlU5TlhGdEcyS2poS2w3d21UV0xtWDc5Nmstbm5SbUw4MTRQN1pQTE5iWk5aUEx4c3g2M3AyekRIazNkVlJKVDdGNTR3djNObDRDNUFmOEF4eFhDMUZ6aU82TVgxSkJrRUtQaEZUOGJVMlA4SzhCcWxBLWxORVJJeExVb1lxLXNUcnA2SEZydXA4RkR2SHVCbWNDZUpuS2M0R2l4OUI3M3MzLTRnS2RL?oc=5",
-   "summary": "Cinco das nove classes de despesas do IPCA-15 aceleraram em dezembro Valor Econômico",
-   "date": "2026-12-23T13:30:21Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7e85534a6311ea74",
-   "title": "Ibovespa tem leve queda com Petrobras, de olho na equipe econômica de Trabuco",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObF9GUFd0STlQbW1WaU1ZSjRvenRLY3hRcGZqVUxIVEJlNXBvQVA1WDAyN0VvY1lhM0hySWVSMzFfQ0NOU2FUNDFhUEVvRnpfa29DS2JURVBVdEYxcTRoTXZiMlpfQ3JmWU9aV0tGeWtLYXZPSVZqSHJsa2RJaHk5STZTOVZZclZMbXpVWjFFU1F0WHcwbE44M1dHRFFPbjQ4UHJ3ei1xdE1xa05zNy0zSVU3eHpfa0U2a0xXSVRUMy1UazZkTFd3dWMwdXNlbVnSAd4BQVVfeXFMTXlPVzViSmxPVlNXbTQ0LXloa1R6NmxuTElFSmpEd0FmeFEtQ214MkM3V3Jjemt3blVYTC1tVjFLckVGdHR2TjRRRl9HLUU3WS1fOFdYc29wSVFnczlFS3ZDSDV0d0F4aDBwWGo2SXpwUlN5cFFBQjB6US1Ka251a3FXaWpkNGRraUVhLVZEVTIwMThnQ2U4MHFHTUtBTzNEbi1HeXc2Z3lReG5WemdvR3BGdkRHZC1Lb3BESG54NWpUYmQ1blpQd2dCNkx0NXltRlNHZF9TTmdVd1ZMSlFB?oc=5",
-   "summary": "Ibovespa tem leve queda com Petrobras, de olho na equipe econômica de Trabuco Valor Econômico",
-   "date": "2026-12-23T13:37:20Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c4c58c2ba976ae24",
    "title": "Impulsionada por IA, Akquinet Brasil cresce 33% em 2026",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGZDNGxZMXp0Y0JTUzBwRzZ1YWcwaWx5cGxscU5xTFBvMnZza2ZFZHp4OHU0T0pFaFlYWklqM01tekc5WldhUjBIVE0xUFQ5NGhISXJXaFJtdUlqRVZ2S202WEs2WEZtbjljelRWclhuTEJOSmJBN0xOZ1hXN3ZKUkpCUFc3WmN3R0tGblB0WjRWZE43UkZhMV95aXZzMGdxeVhzbEZIMEIwcW9kV2pkaGlpUUVVLVk0bU8wWi1R0gHMAUFVX3lxTE1Lb2NiaWRpY1lUeWFOTXVGQ1plWExKZkZqNUF1TXV4WU90ODdEb3BIeUp0V1BkVWVfU19xNUdTNXF5a0tOaHE2U0JoTnJ3cDZjVzNaWGM4bGNHeHRTRy1LQXZRWExJZlVzNkp2bGVjd3lxUk5kc3ZRdllUUFVzUldNSFJydlJkSFRJbFdCcC1KRmVyQUlHYWVPZDg1em9RaEJzeXFNZHNZaXlYeHlPOW9mbWJLd3dLUlliTHdBS1E3d2NmQUh2Uk50V1VCdg?oc=5",
@@ -12296,35 +12047,11 @@
    "region": "brasil"
   },
   {
-   "id": "8547420314a9af9d",
-   "title": "Alimentação e bebidas responde por quase metade do IPCA-15 de dezembro",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0hsQUVGZUp1aUpIMXZoNzRRZUY1UEdWemluZWdVU2U1RS1kbmd2NXFvSkQ0UXFuQ2FWWFNUUUJvMHR5ZF82clJldmdoYmN5SWJHeUdENWdlTFlOMGI2QTFXbEU4WG5LbDZkSHBCUExLY014S012T0tWUmZXLVZXa2Z4ZjZnMDFhNHI4TXhBNksxaG9ud0NURm9oZkVqaGN1WnlxdWxFVUx0b0E0WVFlWWRVMWNUT3ZTeXFyZTJXUlByY3d40gHTAUFVX3lxTE9jMG9lS09qcEtjNGJTR3pYbU9aa0wzMVpUVW5ubV9aQi1jS3lUQ3VlMWpUMUxuNHg3X1djLUNmNDBUdXhqRDhxc09tZ2F2N2hoVmpzaEUzQlMzSlJhU2Y4Z3M3ZG5BRWVsRy1yWmE3MW83dlh6bFlIa2gxT0NObDZydmt5Z1hIV2xHSkFUcnhkNTJsMnhzenRQLXBSRzNnTWQ5Q1F6cEp3d0lEZThfcTJ6Qkl3LTNiY0wtMURXZDBmQ1VRbWlqMDVVQ1RfazNnQy1QcW8?oc=5",
-   "summary": "Alimentação e bebidas responde por quase metade do IPCA-15 de dezembro Valor Econômico",
-   "date": "2026-12-23T13:37:50Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "80787c8b83fb05c3",
    "title": "Petrobras conclui compra de participações da Petronas na Bacia de Campos",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRFdOc0ZCd05YYmJFZlkxNmNDaVpvcWZ4NmxZMU5Sa3FmTjVUUWFLU3lfTGVNR2s4eWl1S2Z3OXIwNTBvRC1pXy05Qi1mWnJIYU00aHdvR3NmZFp3SU5DQ2gxNkZxZ2hQZTR2ZjNDYVFBWUNZcFlWazJ4UVFMUGQ4WEJwbTNJaG50LThtYTdycnE4ejlRX1BnMlV1ZDdSdmJsMjhGSE1OWnJmYi1MdEhfSXl5aWFYUVo4TURaZzZFdGtDdUE3V09vNGV30gHYAUFVX3lxTE5RTm90Tll5MFN2Ti1EUHBwQ2pQelZkNklUTzc4amw3VXFTUFlCWEJ5WnFvLUhNbnFJUi03eEo4QWJzYnE2X09obFdaWlRlYnY2R3Vmd2RQOGpOYlBsQ1VpazdNSG5aQXhDNVdfTjBIbXdNSDR0cXJlX2FxOFNQcDYyWWxZZVJWcHVCNzNmczkwczZyNkhQWTJrV3YweVI2SDVFanZDNWtpbTljRTdacDFDS3RkaWcwQWNNVkQ0eHFQVFFzUDlRYVIyU2NLOVZVMUxCUVFCeTgxWg?oc=5",
    "summary": "Petrobras conclui compra de participações da Petronas na Bacia de Campos Valor Econômico",
    "date": "2026-12-23T13:14:31Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2dd424339347468a",
-   "title": "Confiança no setor de construção cai para 85,4 pontos em dezembro, aponta FGV",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXdfd1paMTFmaVM5akN4T3dGaEI2MGV6T1hWaldfUnZOMWxwTGozaWlwRFJDTXFoNV9zQ2JUYW92R01pcVFhRm5KV2IxVWx1S1JFemZycHJBYXNRZzF3SEdwbFp1SndHYXZKWUllUm92aTJ3bm05c2hEeHNyU0JGTHRpMHllVkFzZjJLa2FUczBBeDNmOFhYb19wWWZzTGhUNXNWYW1NTU5sQm12S1FzTER5T3JrX0RISURqSzNON1kyVjlYa0V5VnliQdIB2gFBVV95cUxPWW5jTzZkU1ZWT1RSZ3J1dmg5NmFVQVZVQnBVakx0UFg4OVRHcXJFWkRjMHMzTjVCVUN6M3E1VDVRNGlwYjdiMGhYckdfQ1d3UTIxSDl6Y203bmZicmpEelRfOXk4ZmMwSUl6bjBkNUZkNkNjdVlmdWVia3dhdHdWc2JLaXNxNWluRmxOb1ZvTFlhTHpzX1gwVmctQnJ3X0w2OVZzdzNyY2EyQkpycnRPcW1XbUJiUW8wQ0lGN0RPSGw2NVc4TkJ1c1o2T2I3cTAxUWtKYkZzT1FIdw?oc=5",
-   "summary": "Confiança no setor de construção cai para 85,4 pontos em dezembro, aponta FGV Valor Econômico",
-   "date": "2026-12-23T13:32:44Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -12361,18 +12088,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlh4VlktZU9LZC1jaHR1V08zRnd5NzI5SzVvZTR0bHc4dlJPYUpDRmZDY1BOVnVhczdkRE15NWFOVkRGaTRtc1c5dHZaQWRoZ1R3Q3B1bjlQX0ZpZ3VBNXhqSTZDR0hTcS1vdTJ2TlljS1lUNDQ1QkVUNE1VbVptZkhsRHdVdWo2ajI1MlNFNW9hYS1Yd3pyeDA5RXRQU3NJVGFBZWE3SVIxeFlDZFp5dDcxTQ?oc=5",
    "summary": "Minério de ferro reduz ganhos após se recuperar das mínimas de quatro anos InfoMoney",
    "date": "2026-12-23T12:44:21Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "277b4cfcb5dd6cdd",
-   "title": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlURDBDclFaVVVMQlduRzY0QkRINFRER29qd2p2MFFJNmpiVWZWTk53WlpwNlhxLUxlRldDYzJ3c3dVSG9KRE5YQWdPaFcydzlOdGtxSnlUOFF3WVN4NjZKUE9HUHRxZWtRb2V4TDdtajg0YlJpbjVPYnhhRWpNc1E2TXFVSHF0MURzQkJOcEJnbUpwZXdQMmtTNHBYdHhwN3FSR25Udm11QzBi0gGyAUFVX3lxTFA2N29xWDN5ZFdzM0JMR2dOVUhkaG13UFpBQnNIZy00UWVDZWNJeFlLeGxuUTRqeHNUbHU4U2pxZV9PdC1saUVBdHNab3R1TDIyUzZwbFowUnpUN1RleHBnNU9LQkZPYVhMSEpXRUVpSmNKTmxsZVJrLVVSaTFPQkJtcDQ2ZFZwU2M2UmF4b2ZyeE5KVnBZd2NRcmczamhSa21hMHNXbFNWd05qRlh4bjg5MkE?oc=5",
-   "summary": "Petrobras, PRIO e Brava: ações caem na Bolsa seguindo baixa do petróleo InfoMoney",
-   "date": "2026-12-23T13:21:32Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney Mercados (via Google News)",
    "tier": "C",
@@ -12428,120 +12143,12 @@
    "region": "brasil"
   },
   {
-   "id": "309df5644c5ea239",
-   "title": "PCE: Inflação preferida do Fed tem leve alta em novembro e acumula alta de 3,8% no ano",
-   "link": "https://www.moneytimes.com.br/pce-inflacao-preferida-do-fed-tem-leve-alta-em-novembro-e-acumula-alta-de-38-no-ano/",
-   "summary": "O índice de preços de gastos com consumo pessoal (PCE, na sigla em inglês) dos Estados Unidos subiu 0,1% em novembro na comparação com o mês anterior, segundo dados divulgados nesta quarta-feira (23) pelo Departamento de Análise Econômica (BEA, na sigla em inglês). Na comparação anual, o indicador de inflação preferido do Federal Reserve (Fed) [&#8230;]",
-   "date": "2026-12-23T13:35:36Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "52d59e56703bcfdc",
-   "title": "Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões",
-   "link": "https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/",
-   "summary": "O conselho de administração da Axia Energia (AXIA3) aprovou o resgate de 44.526.144 ações preferenciais classe C (PNC), o equivalente a R$ 2,2 bilhões e a 100% das ações remanescentes dessa classe, mostra fato relevante divulgado na noite de terça-feira (22). Pelos termos divulgados pela companhia, o valor de resgate será de R$ 49,97 por [&#8230;]",
-   "date": "2026-12-23T13:29:16Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fe57b1d980ae47b4",
-   "title": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
-   "link": "https://www.moneytimes.com.br/ibovespa-5-coisas-23-12-26-lils/",
-   "summary": "O Ibovespa (IBOV) estende as perdas da véspera no último pregão da semana, que é mais curta devido ao Natal. Dados de inflação e movimentações para a formação da equipe econômica dividem as atenções dos investidores locais. Por volta de 10h10 (horário de Brasília), o principal índice da bolsa brasileira tinha queda de 0,21%, aos [&#8230;]",
-   "date": "2026-12-23T13:18:34Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3cc447b56df60441",
-   "title": "Ibovespa tem queda discreta na abertura pressionado por Petrobras",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckdhSUtfS1ZpekZycHZ4MHAxLTJaN3ZMX3N6QkN5bDh2c1NNQ2xhWTBtR2ExN3ZtcFZNejZjelJ2SV9vNTYyeVBHbzhnVGVwbVpTVnd6UktqRTFRaXVYbGl1Qy0xQlpiRmhUd1FxOXJXQU5zUWJheGl1TjFuQlVyRXp3dlE3c2xHemd0anU3b0VDOGxBdVJlall1Y2FieGFMaW1oN3N0dlpEUTBVTEhmVmFtcEVsVnNoOWItYTk0VHNXdnc?oc=5",
-   "summary": "Ibovespa tem queda discreta na abertura pressionado por Petrobras UOL Economia",
-   "date": "2026-12-23T13:20:14Z",
-   "publisher": "UOL Economia",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5474f8a295e6720e",
-   "title": "Ibovespa abre em queda com prévia da inflação e equipe de Trabuco em foco",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lQUlNZC1HbkR5U29BdzF2bVdwQWpxMlFhdU9rcmd5QU1LSnFpdXhCbkh2cDZRZU5la29PUWVBSERKZWprcWVKN0RpWGhlRkxhMk5IazR6QWY?oc=5",
-   "summary": "Ibovespa abre em queda com prévia da inflação e equipe de Trabuco em foco trademap.com.br",
-   "date": "2026-12-23T13:15:00Z",
-   "publisher": "trademap.com.br",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "31e8af6af839e757",
-   "title": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23)",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMbTFDYkg1akhXSjdtdzhQYlR0VkNPS1ZvTGMyR2lhZUJlWUwwYUV3dTBsTXBjOVFLc3FkbTl0aFFpelFwb3dyTVJyTk9JYldtZXJKemg1MDFUZFJKc0hCNUpJUHZfU1BQQ0paU25iMA?oc=5",
-   "summary": "Ibovespa cai com prévia de inflação e à espera de definição de equipe econômica; 5 coisas para saber antes de investir hoje (23) Money Times",
-   "date": "2026-12-23T13:18:00Z",
-   "publisher": "Money Times",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7e0d66e5d5d14cd3",
    "title": "Ibovespa abre em queda de 0,27%, aos 165.492 pontos, nesta quarta-feira (23/12)",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQVpHYkFRREFnQ1FUR3UwZFZnZDEzZjlKc1hnaWdnUVphREhkSHFLWEFkSWxsYV9LMWljVzNHMHNnOEVGNlZuUHhtYko3ZzNaU2FoVzdfZGNUYjhEOHQ3Nm83UmNiWXNCVEE?oc=5",
    "summary": "Ibovespa abre em queda de 0,27%, aos 165.492 pontos, nesta quarta-feira (23/12) Jovem Pan",
    "date": "2026-12-23T13:17:11Z",
    "publisher": "Jovem Pan",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0b79ae4439f81ed1",
-   "title": "Ibovespa tem queda discreta na abertura pressionado por Petrobras",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56VmFMRXZlY0JNR2ZxTlhNeFhFTDg3a212SWZSa3lPNEhUWmRobW52eUh2NnFOLVh6RHBfRHNCMUtSM0NpVnRPZHRRNHhFSThGLWk3TDZyYmRsSUxJd0xDTE50TXNwcUs1WkQ3WHF5eVI3cC04YWpj?oc=5",
-   "summary": "Ibovespa tem queda discreta na abertura pressionado por Petrobras TradingView",
-   "date": "2026-12-23T13:01:20Z",
-   "publisher": "TradingView",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "27c0be8fd3422a3b",
-   "title": "Ibovespa cai com Petrobras e IPCA-15 no radar; dólar oscila a R$ 5,64",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmlRNlVZS3JWVDhmaHJ0YlFDUENuLTZSd2lDQU5GYVRzXzdVUHlVZmRwaDZyRWxnRnVQdjI4MmNJSFZHYW5GTy16YlFtN2JBS1F5YVRVQ3NJTUU4TkNuSzFsWmlFeUhWNWI3RFptMmRmU1J1M1VYaUdxZEp3bzZmTU01WTJTYjNkS1lHUGR5ZUV6WjQxQnBQYjMyN2F2NFZy?oc=5",
-   "summary": "Ibovespa cai com Petrobras e IPCA-15 no radar; dólar oscila a R$ 5,64 BPMoney",
-   "date": "2026-12-23T13:20:59Z",
-   "publisher": "BPMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1e58270d4802e216",
-   "title": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPak1qQWxGOU1sMVhoVXMtNEs5bWc5emt6RVVJUWhyVVFvUEkxVGJrRlhnaE11UXluN2MtbUFJNFc1SWxidnFfU0hFY25fUTFKOTlXTFRFSmtTSUpzSkY3M1JjblcyaGNxWXB1cGgxc18xbFJwRWhVSDNSMmFvN0JFdDZkazJyNU51eWE5WHR2Tm40S1RPLXRzUE9nUFVNcWIwaDJSQnlXVFduQQ?oc=5",
-   "summary": "Ibovespa abre em queda após pessimismo do IPCA-15 sobre inflação de 2026 Metrópoles",
-   "date": "2026-12-23T13:32:00Z",
-   "publisher": "Metrópoles",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -12560,47 +12167,11 @@
    "region": "brasil"
   },
   {
-   "id": "044efcc929e7a8c7",
-   "title": "Ibovespa tem queda discreta na abertura pressionado por Petrobras Por Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMkNlVzZFSHlOejZjUnVTeTVZUzdVYkRaemRBSXc0a2ZNUnp3OEhpUGVvUEllX2pIZ2FSMkRULUFkTThxSnhjcUZvcUowMjlxd1ZMUkVEa3pWYUV4Xzd4YzRDUHVybnZoSEtyQXEwM2dGRXFfc0U1MU9zdVRpMXVIZVZKVVdrWHlGeFVQeFROMUUzS2xvdVlJVzI3OHBHSmhTenZNeE0ta2k1b28tQ2VoNU9qS3k?oc=5",
-   "summary": "Ibovespa tem queda discreta na abertura pressionado por Petrobras Por Reuters Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "date": "2026-12-23T13:20:00Z",
-   "publisher": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7d42bf82461e653a",
    "title": "Canada's economy posts modest 0.2% growth in October, matching expectations",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhkdzBWQlF6clpXZjdZM2xxWmg3Z2tNYlNXdXF0QnpPa1hXclEzbzNPRjdpdVBkaGUwSHZwMzk4aUlaSGwweGlVbEJHZmhXUXkxdTEwZGdZcmlOajE5ZWdxUTNfQ0F0VDFRczlCcGtSeE1yVkZGN1VMQVM3a1A0QlU4clp2UWtpd0ZNZ0hUYklZMllpamRjdjdWYlZ4VG1WcmFUTHhORDRyMEM5UzZhcWw4Um44N3dnS2Vn?oc=5",
    "summary": "Canada's economy posts modest 0.2% growth in October, matching expectations Reuters",
    "date": "2026-12-23T13:37:17Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "df5bba76311957b3",
-   "title": "Monthly US inflation slows as expected in November",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-   "summary": "Monthly US inflation slows as expected in November Reuters",
-   "date": "2026-12-23T13:43:27Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "66d72f4ef555e7fa",
-   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
-   "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
-   "date": "2026-12-23T13:42:47Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -12848,18 +12419,6 @@
    "region": "mundo"
   },
   {
-   "id": "0e5e899468c0e5fe",
-   "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-   "summary": "A prévia da inflação oficial em dezembro ficou em 0,67%, o que representa aceleração em relação ao mês anterior, quando marcou 0,22%. O resultado levou o Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) a fechar o ano em 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). Notícias relacionadas: Anac amplia presença de fiscais em 19 aeroportos do país. BC comunica exposição de dados de 471 mil chaves Pix. Celina envia à Câmara projeto para executar reestruturação do BRB. O resultado de dezembro veio abaixo da mediana da",
-   "date": "2026-12-23T13:36:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "e7c64e99a77a4789",
    "title": "Renault Boreal fabricado no Brasil recebe 5 estrelas em teste de segurança do Latin NCAP",
    "link": "https://g1.globo.com/carros/noticia/2026/12/23/renault-boreal-latin-ncap.ghtml",
@@ -12867,30 +12426,6 @@
    "date": "2026-12-23T14:03:02Z",
    "publisher": "g1 Economia",
    "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b8fd274c7ddf56df",
-   "title": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
-   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
-   "summary": "IPCA-15 sobe 0,67% em dezembro O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,67% na prévia de dezembro. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). ➡️ O IPCA-15 de dezembro considera os preços coletados entre 16 de novembro e 15 de dezembro de 2026. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 O maior impacto no indicador neste mês veio do grupo Alimentação e Bebidas, que registrou alta de 1,34%. A alimentação em casa foi a principal responsável pelo avanço do g",
-   "date": "2026-12-23T13:48:54Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "638659ffd261916c",
-   "title": "Trabuco se reúne com Lula nesta quarta para bater o martelo sobre equipe econômica",
-   "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/23/trabuco-se-reune-com-lula-nesta-quarta-para-definir-equipe-economica.ghtml",
-   "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, apresenta às 11 da manhã desta quarta (23) os nomes da futura econômica ao presidente Lula. Segundo interlocutores, Trabuco buscou \"fazer preço\" com algumas das indicações. A ideia foi agradar o mercado, mostrando o compromisso com uma política fiscal mais dura ao longo dos próximos anos. Entre as preocupações, estava também formar uma equipe com diversidade de ideias e trazer para dentro do Ministério o debate público sobre a área econômica. Atual ministro da Fazenda, Darío Durigan, e o futuro, Luiz Carlos Trabuco, passam o dia em reuniões Qu",
-   "date": "2026-12-23T14:03:19Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -12948,18 +12483,6 @@
    "title": "Brasil pode ganhar novas bolsas em 2027 e desafiar quase 30 anos de domínio da B3",
    "link": "https://www.infomoney.com.br/mercados/brasil-pode-ganhar-novas-bolsas-em-2027-e-desafiar-quase-30-anos-de-dominio-da-b3/",
    "summary": "As novas plataformas prometem reduzir custos, ampliar a oferta de produtos e modernizar a infraestrutura de negociação The post Brasil pode ganhar novas bolsas em 2027 e desafiar quase 30 anos de domínio da B3 appeared first on InfoMoney .",
-   "date": "2026-12-23T14:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6fe950693b85d2c7",
-   "title": "Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros",
-   "link": "https://www.infomoney.com.br/economia/projecoes-selic-2027-corte-juros/",
-   "summary": "Economia mais fraca abre espaço para reduções, mas salários, dólar e contas públicas pesam contra; Focus prevê taxa de 13% no fim do ano The post Selic vai cair em 2027? Veja o que pode antecipar ou adiar o corte de juros appeared first on InfoMoney .",
    "date": "2026-12-23T14:00:00Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
@@ -13052,18 +12575,6 @@
    "region": "brasil"
   },
   {
-   "id": "cbd5a5de26174a4e",
-   "title": "Gastos com consumo sobem 0,4% em novembro nos EUA e inflação fica acima do esperado",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRy1TWlg0dThFaXl0d1Y1aWk5OUFxWDRmVTZnMW1aWi1ad3VQekloNXRnZ1o0bDg4c3lwLVFENnhNb3JMR1d0cmxUaG5WXzNrZWNZRHFzcGRmbFRLbVQ2amZuelR5eVAwYXh2bE1uMjhUazNPSFZmR09CeXFSRXBuTzlkSHhuNWQ2cGRxZTFNOXdGQ1V4OTRfbzQ0TlZmNmRJM05DSjhwVG51SC1TQmpLQ3RETmtkbzJadThtNy1Qd2g1Z1M1QmxiWkVqTkx3djRLZzlSeE1VX2d4M3VHTkZz?oc=5",
-   "summary": "Gastos com consumo sobem 0,4% em novembro nos EUA e inflação fica acima do esperado Valor Econômico",
-   "date": "2026-12-23T13:47:16Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "1859b93d1ecd5a4b",
    "title": "PIB dos EUA do 3º trimestre cresce 4,3% em taxa anualizada, em linha com o esperado",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUFA5cUdhWEg1X2JiQ3RrTlBNblVDT19VdHNpN3ljYXp4VGRoN2hVU0V5bXV6WnJGUGFZNjdlZTdaQjEtbkpBcFozUFNVc1U3bkU1eFJXTTJSYXU0ak00eW9sd2tpQmdlWFN3Mmt0dm5ieXpKNkZJVXh2Z2k0dk5PV21HT2VNWFhBRnlheGtIaE4zX2hfV3dlTTMtaEhNYzZSSURJUWE0NFhtT3M1UElwOGZ6S3k4SzZGeTVhQ0h4MENPcTl0RFhBOVZmWGtqZWd3U2NwLTVKd0dTT0NscEVTUnoxYlUySTFfYXhuYdIB-wFBVV95cUxPVG0xRWlYdU42WmNmd2pQVFBQTUlaQkZhY3c1U1d3T214T3FMQUgxNGplam5FZjRocmlmdmRvWW5ZMDhncUY5cTlGVFh2b2c1aFJ4NHdlMlNRTEFnNGxFZ0cyTEFyLW1BTjF6bEZnM1M2enE1TXA5VExBWDByei1yTnpKdWl1bDFFSGtWMnVLS1BFTnNCVnNWdERodTNKU0pMZE9nQVBNc0xDRWJwellkaDhwem5OZEVHZExNT0ZBYTVoaFRBR2ZMYThLMDZkeFVOWkxIbXczYjdpR0t5cnhyMnlJb2lUZEpBVy1tckxtV0pNN3dvbXpQU0poQQ?oc=5",
@@ -13100,18 +12611,6 @@
    "region": "brasil"
   },
   {
-   "id": "e2de26f1fcc2393e",
-   "title": "Dólar hoje tem leve alta com dados de inflação no Brasil e EUA no foco",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHB5V1FUWmwyRm4yQTdzcXVCQ2toZWF3T3JGLU9FMFVfTTRJMXFjSXNPSjd5QkRNX0VFWm0zbkFwakNIT2R4R0NoZmhKT0ZIVHhEbnM3RmJ5aEZwZ0NHTjlSWXhaQTVta2ZGeHFKTDcwNExwTE9MTThtVUZWc1RSRFJvTDRZMDkwcnoySHc5SjRfdE9qVU1jX3ROZS3SAaIBQVVfeXFMTmZGaEtoMF9rbWM5blpiMlRkbGdhVlp6Ry1tc0RTSF9tWFBRUERvQS1HRGJuRjhTSHhFenBBTGU0OVBoQV9LMC15UTN2b1RFbGxVc2dsalFPUk9BZVFRMzVSZHFRRVdzZ2hDNnp3bVdkLW9hdkQ0bkNuRGJVMGZtV01MejdpUmRzMHNZU0wzdjFqMExkTklhXzRkVG5jSzRIMnhR?oc=5",
-   "summary": "Dólar hoje tem leve alta com dados de inflação no Brasil e EUA no foco InfoMoney",
-   "date": "2026-12-23T13:45:16Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "54ec1de4acd77218",
    "title": "Brasil pode ganhar novas bolsas em 2027 e desafiar quase 30 anos de domínio da B3",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR0dLOWhvUWpkbmVoVTFMclJzcHRMVjRIM2hYTWZRTklBRnRsTnBFU3otRC02ajJldkFJUzRvczRPRzlDY29mcXZzQ2xoZlRRS0lUdUJyaTNuMFpsRi1kZHBWcklxTGdnY1VNQWdVcU1GeUdkazJJc29uUzZ1Yms2ZTBTLS1raGVDMFJfWDEwSXI1WUpVYUw0UW5DQ2tQLW41ZDkwd1BXelRDSXVTMENfdkJoNDg4RllFWkJLYtIBwgFBVV95cUxPOVV1WDhrQlQ3MTJ4S0FsRGhENmtTR1BKSU45bGVIU0dhdnJyUHAwbHdRZV9ESVV0SlY3Nzd3elBsUzR3ajVsWExlUVlHZzVBVkdnMm5EaHhJRXRwei1tQmxJdnNFVzd1cnpUZFFXU2FMRnBsZDFkSFRLc1hLdUhBbG5na0x3UmNPM2UxcmFBMVBZTTZ2YXlIUzd3X0ZxandYRzFsaFJtVGcxVm10a2xmdUM2amJzYU5XV1pBNkJfTFJyZw?oc=5",
@@ -13122,78 +12621,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "425a8eebba257036",
-   "title": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rVk9KZlZJci1YbHJoX0VseWpSY2N5MTlkY3VGQldOZk1INXlzOUIxUlpMNnFMZUxENjYtYVFaXzBydFBJbGtsUk1femY4LTA4emI5d3E0c0pqVmJCUnFqSy0zM0JTSE9jRkxr?oc=5",
-   "summary": "Ibovespa recua no último pregão antes do Natal com Petrobras e petróleo em queda Exame",
-   "date": "2026-12-23T14:03:45Z",
-   "publisher": "Exame",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "315bbfabfe1dac46",
-   "title": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaWhzM3JWZ1hZVFQyVnM2Si1LSGFaX0VhM3BoUGkzclVreFdNaTdtMk0yb1dCbjg2R2EzVFRtYWlUYXMtcndSeHpQUGNCRkNnaUJfY0prLTFndy1QTXBtYUp4RVF2X2lnbFVPZV9wOU12bEp6WWI5RTNmRzVTcTA2RkRnRllpN0ZTZ2puVzMtWlU3OWVweTVMWjhEdjhaM3U1T2NpUkdqSE1ZOXp6dkMwMDMyYnQ5bldIaG90YTZkZGo5VGc1cVFFSktVandCM3dqV1ViQkJxNTdoc2k1NjJVSEpIZUgtSmdMZ2VIYlRSdHpmU1k?oc=5",
-   "summary": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa Portal do Agronegócio",
-   "date": "2026-12-23T14:00:00Z",
-   "publisher": "Portal do Agronegócio",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fbbbea87c7676f6a",
-   "title": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xN2FhUW1EUkx5RVRJMTNlTThsdVBtRTAtVmQySWZGeEROUVhzaW9sME9ZMDdWaXFTTVIyQnJiN0lTTFhYcnZOVlRpUHBZMHVIbmhoNUo1VU0zQWZ1VUQ4bmJ0blFwb1U2enFNTWI2RXU0M21PNURv?oc=5",
-   "summary": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar TradingView",
-   "date": "2026-12-23T14:12:14Z",
-   "publisher": "TradingView",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c6d61b45ea46c2db",
-   "title": "Dólar recua a R$ 5,64 após IPCA-15 acelerar a 0,67%, com equipe de Trabuco no radar",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeU5HRFhiVnM5T01hZHZPOGhuV2lKZXA1WktseFJwVWpkS0J5d2VwNGduREFhM1h6S0FPU08yMlhmSTVpVGNNV0YzdWhGZFdwdU1LWW5DMFZSMEFxd2hRX280dHdfUllTNUJlZFk0dmNENkRsUmlIZE8xTDVKT0hEbkNjQ3N2SkhHSVFFMFNwWmhTcG8zcmhya0dzRmg4WEtNLTUxM1RFalZYOHZDLTdIMDQyZVJyeUJ4MDZySVZpbEFBTDA4THp4WWRPa09qelhzc3gtMEpCX0NuUVlDY0VqV2ExZTV0OXlxTTNLZw?oc=5",
-   "summary": "Dólar recua a R$ 5,64 após IPCA-15 acelerar a 0,67%, com equipe de Trabuco no radar Portal do Agronegócio",
-   "date": "2026-12-23T14:10:00Z",
-   "publisher": "Portal do Agronegócio",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6e600d9ef9693f98",
-   "title": "Banco Central chega a 25 liquidações em 2026, o maior número em duas décadas",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzI4eG00Yk1ldkxUdURuVTRmRTZ0OVh5Y0xZdlliNm5rRlNtOG95WHVJdWhYNV9jM1hxZW9GMmRSU3VVSk9vUkxPaEV2cExWQzJtMHJZdk9TX0c3Y2hBWDlhTkhIX3hEdHBDZXUwUnh0N0ZCcC1yYW5MSGRENVBtY3NJNlVtQQ?oc=5",
-   "summary": "Banco Central chega a 25 liquidações em 2026, o maior número em duas décadas BPMoney",
-   "date": "2026-12-23T14:11:00Z",
-   "publisher": "BPMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ccef382b33bd6a04",
-   "title": "Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVEhNMWZQUzhuQmpDSHVlT0dPYXNWMW5maTJzRllDWjhIekw2SGdSTnJ0MElXVTZHZEFCaVFtRldRVDVLTUxtZkZiX0FvUlBYU1NESGFWQTdNcUVnS3dWVEJyeGtTNUZQbzlTSTJaaEhEOXl2UzZFWXgwUDBTQmlWRlBwNTZSYld6YnJFbzVGNUkwNjh2UXFablRmbF9RejBERWZuTDhhMXRNZHU5eDBOVGc4NWhvT3BqdnFldVdlZXU4VzQ?oc=5",
-   "summary": "Abu Dhabi's IRH Global Trading to invest $1.25 billion in energy unit of India's Essar Reuters",
-   "date": "2026-12-23T13:45:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "de1862abcbf86de5",
@@ -13213,30 +12640,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0xHTWVZeTg4alJIdU9oU1M3TnZyeGVlYXpTaHp5X1ZSbzR4NjN6bWsyNEllYzRlMXlNOWh4YjNtSmJvS3lodjBWTmxZWFBXR2hZMlFsTDNwbl9qLTMydDdUaDg2aWs0dG5vS3NMdnBaRnA4a2lCUHoxa1J2eVNzT3ZCSTJXNE95cTVyd1ZkTURqVlFjOFV2Wjl1Q21jX2tiQ3pRelh0Z2pUWUE?oc=5",
    "summary": "How to talk about family money without a holiday blowup Reuters",
    "date": "2026-12-23T13:40:57Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "60db2300e7e94aee",
-   "title": "Russian court sentences Norwegian citizen to four years in prison",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM3FzdUlJcXZOb2JSMGJNMUdoRjZUdHIxXzVkdFlpcTZfT3FQejNrVVktTFA2cEF2ZVdnUGxseEhDa2VBODFMOElFbVFGS3k4UGpqUVZiRkZlQ0h3UnZLcTM5NXp0UnlOZTRLX2ljOG9jaUVQM0dwV05DY1piRWEzNzZMdW9fLVhVS0F2NzFKcEpYRnNxeDFELURSVWphU1MtRjdB?oc=5",
-   "summary": "Russian court sentences Norwegian citizen to four years in prison Reuters",
-   "date": "2026-12-23T13:27:11Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "909ff0fd424ea442",
-   "title": "Christmas ballet goes ahead at war-scarred Kyiv opera house",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tTGg5anFQMGQ2MVRKMjZmcVNzVHlDaU1jVkRkcUo2M3FMMWVLNTN5LUcxbWVSMnN0QWd2YVRsQkNNcjQ4MUpMTVZlZXY2aTA4ZFJfM0RMbmdZYkthdm14LS1wYXZDaG8?oc=5",
-   "summary": "Christmas ballet goes ahead at war-scarred Kyiv opera house Reuters",
-   "date": "2026-12-23T13:03:17Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -13280,35 +12683,11 @@
    "region": "mundo"
   },
   {
-   "id": "96e937da16957239",
-   "title": "Smart glasses face growing global privacy pushback",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
-   "summary": "Smart glasses face growing global privacy pushback Reuters",
-   "date": "2026-12-23T14:00:48Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "3efc0c2b70588403",
    "title": "US drugmakers' trade group former CEO's pay nearly doubled to $15 million in 2025",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWW9FdDVOMHhFM3QyaG9oNzlQcjhuNGJtTVBVZVZiREMtYzZHTDlVUGgwUmN6M2puQmE2WW9sc1RfQjA3ZEkwVEhEM0xYUUxKeHZVWElKUkZyWHNPSV9OMFY2MWZ3QktFR25YcjhxQ0RpSTczZy1MbHZIVW0xZFhsRlNRUEdYUVJqb1F3QkRaRjFqUEFZVi1nak9adm9lOXVUSUdxX1l0bW13TDltMEtmeXNKVG1BQ1l3TTV0cDFxWl9oVzg?oc=5",
    "summary": "US drugmakers' trade group former CEO's pay nearly doubled to $15 million in 2025 Reuters",
    "date": "2026-12-23T13:45:53Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "54bf384c15043cbb",
-   "title": "Nigeria's Obi accuses Tinubu of tolerating violence ahead of key January vote",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRHZmRTV4eXZ5anlaaUNweGZScVlhUDdBOXpjcHZrVHdMU0xVS0ZqNFE4OWhPeDZJUFVhREFMV0tLMjFaLVVpd3dHQVhYU2VjRHpNOUFSMjJLWUJvQWxMc1lCUkNfZVY4ek5qRWtTYWFtVU9vVGJSUnpXeW53aW5PX2dncmtoeFpnQllvQjExNWFCQ3pWSW9WMzlRTE1LSktGeF9sWDFYOENaSzBITnhMWkJCb0paYkswVWlF?oc=5",
-   "summary": "Nigeria's Obi accuses Tinubu of tolerating violence ahead of key January vote Reuters",
-   "date": "2026-12-23T14:07:43Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -13328,35 +12707,11 @@
    "region": "mundo"
   },
   {
-   "id": "11cf663f3019d217",
-   "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
-   "summary": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target AP News",
-   "date": "2026-12-23T13:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "530fb8f60a144c1d",
    "title": "Lo que hay que saber sobre los derrames tóxicos en el río Mapocho de Chile",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMy1lRy1JQ3hGQjZrbkhrcFB3RVNzOE1ic1pOOWRLY2R1dXE4dVRPbzhoUHM5OElwSi05SXlFd0d0ZFRNM0tEOTZpTHYybHoxUnNsMkRiRlY1b196UDJuMS0yRk9sbGk1cWMxZl9fMTVGMEhpbEowa05wQmFRRkpYWHk2OFlaVmhlVkxaTm55MXE2UEJ5WXA5THF0WVJEX19hc3VmbDdEWnlUbFNwRFBqRHk0Y3Q4Z2NLdGRuaGRvODZUcjhNdEVXU3Bza1Q?oc=5",
    "summary": "Lo que hay que saber sobre los derrames tóxicos en el río Mapocho de Chile AP News",
    "date": "2026-12-23T13:43:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e345ec4401944527",
-   "title": "England cricketer Carse reprimanded over incident in early hours in August",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWNqYzZvM2NzWFEySmJSNnBlVXYwNGVZcHU5ckt3LWVEcWctTW1FQThJTWJUWDF1X0U0dGd4ZnJtUk1WR1hjNmhsejg4RGxGTDA2Szh0eDFjRndGVkNYd2NQTVdOQnJ6bXQwaV9yVWlLaEpMS3NLUk5tbmZXVjd1OEI2MzlyXy1GM3ZDUHVtc21rbWlsdUpndjU5bHBzVE43QlpseWFYNWZMNUU?oc=5",
-   "summary": "England cricketer Carse reprimanded over incident in early hours in August AP News",
-   "date": "2026-12-23T13:52:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -13472,18 +12827,6 @@
    "region": "mundo"
   },
   {
-   "id": "c6bfeb27b32d39d1",
-   "title": "A supermoon will light up the night sky on Christmas Eve – here’s the best time to view it in Australia",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth",
-   "summary": "The first supermoon since 1787 will be an early Christmas treat for budding stargazers, but timing is key Get our breaking news email , free app or daily news podcast Space lovers will get an early Christmas present on Thursday night: a supermoon. An astronomical occurrence that occurs when a full moon is near its closest point to Earth, a suprermoon sees the moon appear brighter and larger than normal. Continue reading...",
-   "date": "2026-12-23T14:00:37Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "bcea6c6252a7632c",
    "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
    "link": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
@@ -13513,18 +12856,6 @@
    "link": "https://www.aljazeera.com/sports/2026/12/23/man-citys-maresca-defends-under-fire-keeper-donnarumma-mistakes-happen?traffic_source=rss",
    "summary": "Italy&#039;s Gianluigi Donnarumma has made five errors ​leading directly to goals this season, threatening City&#039;s title tilt.",
    "date": "2026-12-23T14:03:45Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "42804f890fc75a66",
-   "title": "Maradona fans relive Argentina icon’s death as doctors sentenced to prison",
-   "link": "https://www.aljazeera.com/sports/2026/12/23/maradona-fans-relieve-argentina-icons-death-as-doctors-sentenced-to-prison?traffic_source=rss",
-   "summary": "Some fans wanted tougher sentences for members of Maradona&#039;s medical team convicted on charges related to his death.",
-   "date": "2026-12-23T14:03:25Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -13580,47 +12911,11 @@
    "region": "brasil"
   },
   {
-   "id": "86b05ee8049013b8",
-   "title": "Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-rodoviaria-federal-inicia-operacao-natal-nesta-quinta-feira",
-   "summary": "A Polícia Rodoviária Federal (PRF) inicia à zero hora desta quinta-feira (24) a Operação Natal, nas rodovias federais do país. Com reforço do efetivo de policiais e maior fiscalização, a ação vai até o dia 27 de dezembro. Durante o período, os policiais atuarão em pontos estratégicos das rodovias, equipados com viaturas, etilômetros para identificar o consumo de álcool pelos motoristas, além de radares portáteis. Notícias relacionadas: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ. Este ano, a operação tem como foco a segurança da viagem em família. Além de identificar ",
-   "date": "2026-12-23T13:42:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a7049f9d945b0f43",
-   "title": "Operação busca 15 suspeitos de planejar ataques em Brasília",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
-   "summary": "A Polícia Civil do Distrito Federal faz nesta quarta-feira (23) uma operação contra 15 suspeitos de se mobilizar e planejar ataques em período próximo à posse do presidente Luiz Inácio Lula da Silva, em janeiro de 2027. Os mandados da operação Anti Impetum estão sendo cumpridos em oito estados: Goiás, Rio de Janeiro, Santa Catarina, Pernambuco, São Paulo, Minas Gerais, Paraná e Mato Grosso. A Divisão de Prevenção e Combate ao Extremismo Violento (DPCEV) da Polícia Civil do DF investiga uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contr",
-   "date": "2026-12-23T12:31:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "f1c160b01f699d2b",
    "title": "Inflação nos EUA desacelera em novembro, mas sobe a 3,8% em 12 meses",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inflacao-nos-eua-desacelera-em-novembro-mas-sobe-a-38-em-12-meses.shtml",
    "summary": "A inflação nos EUA desacelerou em novembro em meio à queda nos custos de energia, mas as pressões subjacentes sobre os preços persistiram, reforçando as expectativas dos mercados financeiros de que o Fed (Federal Reserve, o BC dos EUA) elevará a taxa de juros novamente em janeiro. Leia mais (12/23/2026 - 11h34)",
    "date": "2026-12-23T14:34:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e3a44130edb8978c",
-   "title": "Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml",
-   "summary": "A Cooperativa Vinícola Aurora renovou a parceria com a Azul iniciada no ano passado para oferecer espumante a passageiros durante as festas de fim de ano. Desta vez, a operação é maior, porque inclui também a noite de Natal. No ano passado, a ação aconteceu apenas no Ano Novo . Leia mais (12/23/2026 - 11h29)",
-   "date": "2026-12-23T14:29:00Z",
    "publisher": "Folha Mercado",
    "feed": "Folha Mercado",
    "tier": "B",
@@ -13652,18 +12947,6 @@
    "region": "brasil"
   },
   {
-   "id": "524c5952bfdc6ac7",
-   "title": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-tem-queda-discreta-pressionado-por-petrobras-com-dados-de-inflacao-no-radar/",
-   "summary": "Não haverá negociação no mercado de renda variável na B3 nos dias 24 e 25, mas as bolsas norte-americanas ainda funcionam na quinta-feira, embora com fechamento antecipado The post Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar appeared first on InfoMoney .",
-   "date": "2026-12-23T14:40:22Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "752e5fc563922f6e",
    "title": "Brasil e EUA fecham acordo sobre embaixadores após meses de impasse diplomático",
    "link": "https://www.infomoney.com.br/politica/brasil-e-eua-fecham-acordo-sobre-embaixadores-apos-meses-de-impasse-diplomatico/",
@@ -13676,35 +12959,11 @@
    "region": "brasil"
   },
   {
-   "id": "e94c20a6dfd99b7f",
-   "title": "Como o conservador Clint Eastwood navegou em Hollywood por décadas",
-   "link": "https://www.infomoney.com.br/mundo/como-o-conservador-clint-eastwood-navegou-em-hollywood-por-decadas/",
-   "summary": "Ator e diretor sempre se identificou publicamente como libertário e republicano, mas seus filmes podiam tanto subverter quanto confirmar as expectativas baseadas em suas opiniões pessoais The post Como o conservador Clint Eastwood navegou em Hollywood por décadas appeared first on InfoMoney .",
-   "date": "2026-12-23T14:32:37Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "8ae7587774615202",
    "title": "Petrobras muda prazo da política de preços: por que bancos aprovam decisão?",
    "link": "https://www.infomoney.com.br/mercados/petrobras-muda-prazo-da-politica-de-precos-por-que-bancos-aprovam-decisao/",
    "summary": "Petrobras estende avaliação da política de preços dos combustíveis The post Petrobras muda prazo da política de preços: por que bancos aprovam decisão? appeared first on InfoMoney .",
    "date": "2026-12-23T14:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c6ad175adb09b721",
-   "title": "Paraguai planeja emissão global de US$ 2 bi em títulos e testa mercado após crise",
-   "link": "https://www.infomoney.com.br/mercados/paraguai-planeja-emissao-global-de-us-2-bi-em-titulos-e-testa-mercado-apos-crise/",
-   "summary": "O Ministro das Finanças, Oscar Lovera, está confiante de que o Paraguai pode manter seu status de grau de investimento, enquanto busca cobrir um déficit fiscal crescente com dívida internacional The post Paraguai planeja emissão global de US$ 2 bi em títulos e testa mercado após crise appeared first on InfoMoney .",
-   "date": "2026-12-23T14:25:43Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -13760,18 +13019,6 @@
    "region": "brasil"
   },
   {
-   "id": "b874e15d0abeaab8",
-   "title": "Gastos com consumo sobem 0,4% em novembro nos EUA e inflação fica acima do esperado",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRy1TWlg0dThFaXl0d1Y1aWk5OUFxWDRmVTZnMW1aWi1ad3VQekloNXRnZ1o0bDg4c3lwLVFENnhNb3JMR1d0cmxUaG5WXzNrZWNZRHFzcGRmbFRLbVQ2amZuelR5eVAwYXh2bE1uMjhUazNPSFZmR09CeXFSRXBuTzlkSHhuNWQ2cGRxZTFNOXdGQ1V4OTRfbzQ0TlZmNmRJM05DSjhwVG51SC1TQmpLQ3RETmtkbzJadThtNy1Qd2g1Z1M1QmxiWkVqTkx3djRLZzlSeE1VX2d4M3VHTkZz0gHuAUFVX3lxTFBuUG91SVJfdHMxc0l2aFJlRXhfRjBtQmU2Qk1VWkNEcUJmYWJITnozeDZHeldaR21mYmYwMHdJUEFxQklURFFqQ2lPbzRJVWhOc3B1d1I3ekNqUWVCS3UtLWI3Qms2WlpXRzlSVW5DaGZqUHZKZnB6ekFpb3dwUjZMNkJCRzh5Z1UyRDVUOTZMV2lxR2xKLUNnTXlKTU51ZjdueEd6eUZpT3NZeUx4VVNNSllqakV5SVU1WUVYV1Q0LUNuOXA0UGJNcXd5UXk1bFUzLVFFSkZMVG5KUHFEaElsaWZFQ3gtT1dSbEk1eXc?oc=5",
-   "summary": "Gastos com consumo sobem 0,4% em novembro nos EUA e inflação fica acima do esperado Valor Econômico",
-   "date": "2026-12-23T13:47:16Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "f00aa4411c0d4c03",
    "title": "Quênia declara fim do surto de ebola após contagem regressiva de 42 dias",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWVF3dmxhWDk1bUk0SHNxTEFRMGtlN2J3Y0VTR1NVc2c4dDhucXVuMjJhRlc3SWpwSloyOFpHd0NZdURUbFFSQk5ERk9VYnZ0TXVkMERvbGpoNmt1VHpndHVxSlpZQS1KaE1ON2dnNmNjLXNRV0lPMEsyYzU5bjVYb0dfNU42aS1DY0p5eEVOZkQtcGNrbnQ1ellucmtrenJsSnJ0VWlJOEtFem4xeTROZVBnNVdCVmc4SmRaclZ2SkRHdmvSAdIBQVVfeXFMUFh6N1FBVGFYTTFNUnlibTcwNE02eFhZMGdOeTc0UTZQQzVBa2dKX2lac2xJaDR4NHBVWEMxc1RlcXlBNWNvd01mamlILU1ZTUtyWkFkaHpEMVJ0bkk5eW1NWEprcFdua0RHb0xzcWZqN3FKYlBzbmlXQjg0a2NNa2pKN2o0NUJsLWtRam42WWZ3SFE0Z3RQa25GV0l3SWpSa1c2MWVuU2s0REE3UTVrZEhJUkpwaHdQeG5pdFlORmlDQm5QNWQyNmlDVWdsdU1NQXNR?oc=5",
@@ -13808,18 +13055,6 @@
    "region": "brasil"
   },
   {
-   "id": "d272345bd6a1d8a3",
-   "title": "Moody’s vê riscos de crédito para Caixa em operação de socorro ao BRB",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2trUDJxYTZhYy12MklER3htS0VoMHQxS3c1TWNwLTI4UWhZS055Nno4TWRPeHBqbGlMT3I0cEVtVEhyeUl3dUFBNDkydUdjQXRNbWZoc0twc0FpSTh2dnpFUkRkX281TWNVVU5NcVpNQVZMNkdDdGRYNUI2WGQ1MEswWGdOYXUtcDM5Z29Gd1BlQ2I3SjRvVVlLTWg1WXcxM0hydDhHcHd1QVB0bXRTUnZuV0tLM0lTRTJwa3hDVQ?oc=5",
-   "summary": "Moody’s vê riscos de crédito para Caixa em operação de socorro ao BRB Valor Econômico",
-   "date": "2026-12-23T14:19:39Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b4898502821335b2",
    "title": "Óculos inteligentes da Meta podem ser proibidos na Holanda por preocupações com a privacidade",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMV8zWHFsWC15MUZVMXBaVzJOZkhvTEFkQ1B6eWZ0azh2am1nakhkZkx6ZkRMaFV0c3ExNGhzZ2l2cEZNaWZEMmljdkJGUGlJTmdDTHU3bzhLdUpHdV9yNGtHSno5Y0UtT1lnMXNKZm1rdThUUC1BWGhZZk85RFA3WGQ5dm1LTkk1SUVxMHNyTVlNZ0Q2UXAwcUlXbm9mRGo1MlBqTHMzSzgtSHhlQVVJdk5VZ25RV2VET3JuUXVsdWltTEZvSWR2SWZwLWlXT3JvT1ZGS1hmUlhYRkoxQjkzRkhjR255QdIB9AFBVV95cUxQQVZqZGRiN1hmaUJfbk5wMUF6TjlrWndLQTZHVk5vY3BzbXl4SW9rbjJtUUFtWl9GWkFRQ2cyd2NSVGVqdmV1NnBqcUxyM2FJUFlOUk1NVEFqbFB3VXpVV192Qk9yWkI1XzNRenFMYUtDa2k0TWRucEtncC11dHFRUFd6bVdSNDRqR1hCbDVUd2FmTzZkR2R3aXVJRDdXNmtxV3V6UzdRU2dWYVlabHk1VmVDYmRmZFhUWWZuLXRPOWdzdlZELWFaZll1clY0YjQ2NTNRcE9tOVFZNFZaTElnQkJwSUZDc0F4RGIxWHV3UlRCb1Q5?oc=5",
@@ -13837,30 +13072,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGdlc3hjeGdibEpDaGV0OXFYdjA3V3g2TjRzdUpSVGNwa2dVd25TeEFlZGZQdThZUlFxbVoyakQzNTBmc0lhdkk2ZmZIVl9FZEhfa0REdXZYdkVvVXBoSk5fWU1DMG0zVG1SVEIxNjh4dEhKTzdselc4Ul9oNUNzOHVDQVlfcXV0RUQtblhJVngtdkRLTlV6N3ZDNktVdHRORFhCTlNjU01vZF9HdGNaajBB0gG3AUFVX3lxTE9Ma3VCdlVzQlNYVmxkWHZZYmh5RzYtOUx5dUZQNEJ6N19yNTF6d1hBSDktaFpaOVBkUjIyYzBLd203UjhXdlhPQ0Q4TWxHSlVNd1hkMU1Meno4U0JxNk9YcVZTbGlmNU5rLUFiMVhMRkRIMUVIMUNORlhWNjlFZHRjUERVNHV5TXo4MEJ3WU1JNVdsSXhwWnZURHhyTTJIQWJfMzgxbTByVUpqVEIwaHIySFNCbUFmNA?oc=5",
    "summary": "Petrobras muda prazo da política de preços: por que bancos aprovam decisão? InfoMoney",
    "date": "2026-12-23T14:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9cc56c80e240a8bc",
-   "title": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
-   "summary": "Ibovespa tem queda discreta pressionado por Petrobras, com dados de inflação no radar InfoMoney",
-   "date": "2026-12-23T14:40:22Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6ea74bbb4f150423",
-   "title": "Paraguai planeja emissão global de US$ 2 bi em títulos e testa mercado após crise",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlVmTUdkWDJfWHg4VWdvSWMwNXJ6eXptUm9WeUZLY3U0cjNUUVo4b0tmMmh6QkViZWJzYnJuWjcxcUplWHpCZUF1N3R3Ri16MTdMZy1vMHdWZFBFMVowc3Vka1JTTDZnR240c3JtZ0djcDFhbUdCSW81Yks0c0gxR2g3NG9vZzFiU0NfbmlOR1RnazFGSUx3WERzLXd2S0JSQV96YWJHVDI1ZngtWWMzb05sNllEckx1Ukhj0gHAAUFVX3lxTE9qdWZ2akN3YUswV2dzSDU4V3kzaThrNnFYMFFIR1RhS29VTEwtYW9xZ2NfM05DMXlJdi1JNzkwYnBIUjN6N2JwZldoZ0lhN1hsaGxienphXzBQWmxDSDgxMkhzQVQtOTRhNGVmb0xGTnFWT1NfQ19vTVhnXzVhbzliM3ZYS0d3Z0hGZm9GdzZxQWlBbVVjT3pISWdzRnpmWkJXYmlNRTdoRDBUbUFJelpWTGlpTGNITzZwbjhiLWt0TA?oc=5",
-   "summary": "Paraguai planeja emissão global de US$ 2 bi em títulos e testa mercado após crise InfoMoney",
-   "date": "2026-12-23T14:25:43Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney Mercados (via Google News)",
    "tier": "C",
@@ -13904,48 +13115,12 @@
    "region": "brasil"
   },
   {
-   "id": "03d8780fad89cb13",
-   "title": "Ibovespa recua com Petrobras e dólar sobe após dados de inflação no Brasil e nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3V6SGJKbkJ2VVFKVG9DZXJmdnpOQ2lnX21iV1p3Y21ZQzBYcHlWeFB4clFMUUdHZG9fanRwUGVpOGNSRUtmWTFRMTl0VXBOZHB3OVYyanZXY045SzUtZmY1cVNKSUtjaE5ZT3k4eVBUSEhTTTNVLWp5SHgtWWM0dFlZakQwZWpMZE83S3RCUEU?oc=5",
-   "summary": "Ibovespa recua com Petrobras e dólar sobe após dados de inflação no Brasil e nos EUA Times Brasil | CNBC",
-   "date": "2026-12-23T14:20:00Z",
-   "publisher": "Times Brasil | CNBC",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "1fde259cb387d887",
    "title": "Meio-Dia Mercado: O Ibovespa operava instável em semana de feriado de Natal e baixa liquidez",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVTQ4aHA3TlhQUkdNQWJ2ZFhJMkFWZTh3S2NQWVpIR1didV9Ecjl1VmtwamFmMlIzMG5LUXRMUUNFOVJkRkRqc2FZcFI1VjFDbllpY01DYjZ6OW94a0ZvQTJCV3F3U3hndlBndFRwam11ZjZXZElBRElCTV9EYVhNNjFJa200RGRHc0JFeW1wc01nRG5pNDlEVWV0NUk1UTBEQUJXLTFlOGZuVjh1UE9FUFl6ZmtMeXJkYzNfT3hBcGluNWMwN0E?oc=5",
    "summary": "Meio-Dia Mercado: O Ibovespa operava instável em semana de feriado de Natal e baixa liquidez ADVFN",
    "date": "2026-12-23T14:43:09Z",
    "publisher": "ADVFN",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d1b754bf2e45d554",
-   "title": "ETER3 sobe 3,2% e CSMG3 cai 3,6% na bolsa; Ibovespa recua 0,2% hoje",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVGhkX1NpSmdXVHFHdWJOemk1SUNqNlkxVzZ2cFNvZjhLbW5hcExXMGI1VG1DN05LV0c2TEFsdFRzZkZJdlNZSjFHSEhJbFNXYU5vMGZuYUNQb29QaWNwVm1vS3p2aDBjdkJUUnFWZHdGU0w5eTByWmhLZm5IU0pMSTB5N3JOa3FpS0hFSG5raU12UU84SGV3dEFiZUVHOVE?oc=5",
-   "summary": "ETER3 sobe 3,2% e CSMG3 cai 3,6% na bolsa; Ibovespa recua 0,2% hoje Visno Invest",
-   "date": "2026-12-23T14:20:46Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "923f0733b9eca071",
-   "title": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFVOM3hTQURpSEY0aUxpUFVuMXY5V0tUTWhOd1hySkt5TVRGemk4TEh2WUl3Q0VqV1lFOHJYV19WOEhQYjdzb0VRM3Z5YTFGUnF3T2taSHQzNnZ1eGJxSTlhM3R0S3Q3akRqd044MGxtSndEZGlJMVFFVHh5Njg4akZCM3h4QnhlbGs2aFpNSmdHWFlLUDN3TWtEWkYyaHRTQmpMQk1zcFhjY3BRU3pn?oc=5",
-   "summary": "Ibovespa monitora inflação e juros dos EUA após queda em Wall Street e alta na Europa LEIAGORA",
-   "date": "2026-12-23T13:39:00Z",
-   "publisher": "LEIAGORA",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -14005,18 +13180,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSFVvNkVUdDhLWlBFT2ZvaGV5OWdXdXREUTFtNTdSdWxQbGRxa2tPRGZzamlVZkJhcF9tZHFueHhXVjVVYk41ZkE5bHlodkhhd2pRYWZ6N1dZVU9IVUhGMWNONU1uM0Z3MXRydE9tU0hSd2xSS0JndDFnU0xSVHNRS3oyamRNTUtxVXVLbVpCRzhUdndYLUhwMGRfTV84UjJfa0FzS2FIM1JrZFFLWXdwcEI1d3NSNEREeDhMV2I3UXhiZDg?oc=5",
    "summary": "London court judge upholds asset freezing order against Radiant World Reuters",
    "date": "2026-12-23T14:18:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0eb264ecd1711f8b",
-   "title": "Robots deliver Christmas pizza to Ukrainian frontline troops",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Kb0pfSFJKSmVudi1saTZUNWxVZWFkbV93VmwzZUl6VmNVSi1mbXRQc0ZqcDZwdHBoS3VSZ2x5T0hOSU8yN0M5ajFhVlZLbHVLcnVkU0hkR2VReEltMXRuSGFrYjJnekU?oc=5",
-   "summary": "Robots deliver Christmas pizza to Ukrainian frontline troops Reuters",
-   "date": "2026-12-23T14:31:00Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -14151,18 +13314,6 @@
    "date": "2026-12-23T14:53:31Z",
    "publisher": "g1 Política",
    "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7b6708dd47820d0d",
-   "title": "Trabuco se reúne com Lula para fechar equipe da Fazenda; veja novos nomes",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml",
-   "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco , se reúne com o presidente Lula na manhã desta quarta-feira (23) para confirmar a montagem da equipe da pasta. Os dois estão no Palácio da Alvorada, onde fecharão o desenho das secretarias sob a gestão do novo chefe da equipe econômica. Leia mais (12/23/2026 - 11h58)",
-   "date": "2026-12-23T14:58:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -14312,18 +13463,6 @@
    "region": "brasil"
   },
   {
-   "id": "b316b3d0e6b7d1ec",
-   "title": "Atuação integrada das forças de segurança antecipa riscos e reforça segurança da posse presidencial",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeDNVbXBQenlZLXdESjlUbXZVaTRmWXJSTDlwTUpNV0plaExuV2oyUTJxWFBwaHVyTFMzb2pVUlR2MmxhRTFCYko5MTRseXNNd21tOHVfRmpQQ01UYnQzaTNiczVSZEpjUzJjTUlQdDQ5UTVlTl9EbUlpc3hSZzlmTGtROG12Q3hQVDBzNk1lT0EtTldNVVpITm1TWG44aHlhZ01xZEQzX18waEhGQVZTZWpuQTdaMF9uUHZaQ1FBTmtGN2hxMmFmV3RwY2dUek9sVnljUVJ0VGx4WFdBQXUyWl9HSFFxZGR5U1ZidGZleDZGVEJvVk1xekVxLWRkZTJi?oc=5",
-   "summary": "Atuação integrada das forças de segurança antecipa riscos e reforça segurança da posse presidencial www.gov.br",
-   "date": "2026-12-23T14:39:24Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6f2fe2fb428fa5ff",
    "title": "Informativo - Sondagem Construcao dez2026",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNUtZQjZVdTVPUFhQdWpXRkdqUjVqNktpLXNGQk9NMU5GaG5KbF9RX0dXend0VWk2UUZXd2dsTDhOcl9tVWx4UXZNVnk2dTNPYThzamJtWEUtSkJTaXBaSy1IOExNX3NXVUJsTHRZdDc3ZEprZnBVX2JlRnNRVVRsRG4zc2RHdnFTX3d0cHJFUXNnYzdTeC1WZTJmSEptb2lOSkVSODFVUHNGQUhDd2plZlRBNWpaRVNMSkk4VDR2TUNCZWFVMnlJRHVQdkE2dS1udlh5a2ZEV3FqUldfTk9XOTVLWFY3QmhNRXJN?oc=5",
@@ -14348,30 +13487,6 @@
    "region": "brasil"
   },
   {
-   "id": "126be11483e8d153",
-   "title": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS3B5bXl5WmFwSjVtV09XM0x1TUYwcmVwWFQ5Qy1xT0dBelVpVGIzOXNBUk85OENQWHNSZldUcVBud1NRVXdWWmFadHVDb3hYVUM1M2NsdTFsMlY5QXMxbXRsaE9JcEZKQm5EZWNEUmRmM0JTanNtRGQzVXZSX3lqSThUUmdZYlVFWW9XXzF4bENCRUEzY1BKVm1CR1RFc2EyR2xKeDNyTm1uTk0xRmJVWnpUZThOdV9LeVRObEcxdHd5NUxOWEdqSzdLeTdhaFZjenBQa09wVjV5cmN6Y3ZpUW9jRlkwNmZJbFZaOA?oc=5",
-   "summary": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação UOL Economia",
-   "date": "2026-12-23T14:53:00Z",
-   "publisher": "UOL Economia",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "19ac590a667b99dc",
-   "title": "Ibovespa cai após divulgação de dados de inflação no Brasil e nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTk5PSkVFWVVoZFhrR2tnY1ZWQy1iSXNkOGJRTkUwZnVEVkhoVzJvM1lHdDQxZ016dG53ZTcyU1g0Q2RnZkpMN0txS3BfWFR5Y29COUdSTGxjeExTdEpBbGF2TF85WUJoY18xUGtrZDlHTVRaaXlPWjdpeklvV3J3WE1fUV9NWGNWU3o4OVJDUld0Vi16RjR3Tm5vREZ3NnlheVNNOUZuTzY?oc=5",
-   "summary": "Ibovespa cai após divulgação de dados de inflação no Brasil e nos EUA VEJA",
-   "date": "2026-12-23T14:52:22Z",
-   "publisher": "VEJA",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d30c78dcf760c2df",
    "title": "Negociação de derivativos dispara quase 50% na B3; entenda os riscos desse mercado",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSjI4LVdjV3hJeWU0Tm5CTnUwbjAtSFZmUW1zOFJ3d2MzYkZIM0RsWnVCTURFQjl4a25pdXlCMXV3VEdRQXltcUpKa05NVzJWRURNck14bHpZRTZrSGxsblV2WWxGenJGWEZncVBWaThhc2JuNjk4d0ZBVTJmNjJ5c29JRi1QSGN4WldBa01pcmEtWkxwSVhPbUg0T25YTmMxNWpsT0RuRzZmSFVlZDhFT3FiS2JfLTE1VHdtYXZUX092NDA3NTJzZzE3LU5SeEVPTm9GVkh6WjJpSTkyVlhuVDk1T2NpSVlQenFJV2JUWnJIa21BVk5n0gGGAkFVX3lxTE1wN0l0dXhLZUw2WEUxbk1DNmpfSmV0Q0tGR1QwWmZ0MkpVSXU1NEdWMDloRFhyMXptbmh2SFpuYW9xYXFSR2diQnNsWEhULVVwRUVoNU1mOU5kR2NubDdqal9wSjFNeWN3MmFnY0kxZXVZYm1YZWp0WFp2alhEUV9Ub01sbFlfZm1BNDI3cjR2Znhpb2RiMl9wREpkSGVTbGc4Zi1CRHJQX3JCYTZKajU3eWtTTHFnVXhEUVFXQTZIaU5ITjFIMW16YmM1cEVtWmdFZGtleVBhWmFKWEZGZkdIOUdEblRHU2RwZ2NldjlSQkdnb1pnY1ZMTDlZOGxVRXVVa216SEE?oc=5",
@@ -14384,48 +13499,12 @@
    "region": "brasil"
   },
   {
-   "id": "b3f763feb9116ecc",
-   "title": "Ibovespa recua com com inflação nos EUA e no Brasil no radar; dólar oscila",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclN6RV9xMjQ2MXlnZ1Z5TzJKQllCY0JWRmVKTjN4ZGVnTDVfTExsMmJUNlJQaU5PNjRCekR3RkZBUTVaMHh0VVAwNUlpeGMwd2UzeVhlZzhvRWk2WG9jWlpkYXl2N3llUVZMbzNJZUJ3NjMtaGI0UzJfRXpCbFkxR2pfbWVvckx6bWxEaFNoZFVvMjdSTzZYbEhVaVZHdk1yMFVwOVRB?oc=5",
-   "summary": "Ibovespa recua com com inflação nos EUA e no Brasil no radar; dólar oscila CNN Brasil",
-   "date": "2026-12-23T14:00:08Z",
-   "publisher": "CNN Brasil",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "173db4d4623d7a02",
-   "title": "Ibovespa abre em queda após prévia da inflação subir 0,67%",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaVZDTHJtSlNUSERNTlhaWEwycEctVllQSFNod3BKYkhrcDdGTUhWTlF2QTFTemVjRm5uQnViWllVeFpOeTVERUt5bThMZTByVFNKSm1qTW0xd2VkbTh5bmxJZUdPMHBwQy1TUTR4V3psdGktanJNQVNRU05UYTkwUUpEOWY5S1VYUXJGODgwMXFNeXRjTHc?oc=5",
-   "summary": "Ibovespa abre em queda após prévia da inflação subir 0,67% Vero Notícias",
-   "date": "2026-12-23T14:55:05Z",
-   "publisher": "Vero Notícias",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "2c1493e9751e822d",
    "title": "Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quaarta-feira (23)",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNFE2RDI3VllTRTRVV2N3YjB2V1gyY19LWU1MXzBEdzZDNDVBT2V4YXI0aElCSWJ2QWNEQU1LbHVZTVYta3lFVVNqNWpCQ3FVT2xnWjl6aGszbWx2ZXJvblJFS1RUSDlzTHZfS0tVVm9zSFZkdV9sZHBTWWZqNnF3SzRfc2pDeVR2Q3dXMFVkU2RvUzBNR0VmTkY0aVRfVmQyWTR5WElpeFBxaFFsVlV3Y19nQ2ZheEF1YXlHQWhMa2xMRjVyOU5IZEN0RTI?oc=5",
    "summary": "Momento B3: Axia Energia, Petrobras, ABC Brasil, Wiz e os principais destaque desta quaarta-feira (23) ADVFN",
    "date": "2026-12-23T11:43:53Z",
    "publisher": "ADVFN",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7e45bd38d8a53e0f",
-   "title": "Ibovespa tem pouco fôlego na última sessão da semana antes do Natal",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnVMNmktRGtMNFlfUGxvMC1Mck9ySTJpZVRGb1lacjkyMzRycWhuTUlPaVgxS1F1SXltRnBsLUZWRzIta3NaLVV1UVA2WmczNnRLTF9zVWExaFhIaG5rUnAxLVBuYUdfTmNJOW43LVpRLWE3YWRCM1g0dFROU2tnQ1ZVcUdNb01naHI3VTJXTXp3eFAzaWduVDhSVkY1dHNyblJscVo2bXVNdEgxVXZrQlNPb0tJNEVnR1MzV3U5b3RnNmZVR2c?oc=5",
-   "summary": "Ibovespa tem pouco fôlego na última sessão da semana antes do Natal Tribuna do Sertão",
-   "date": "2026-12-23T14:53:00Z",
-   "publisher": "Tribuna do Sertão",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -14468,18 +13547,6 @@
    "region": "mundo"
   },
   {
-   "id": "7c17e7ac60929f0c",
-   "title": "Carse reprimanded over nightclub incident but avoids England ban",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnFGNHIzT2xDS0hIcUowdmFCcHlKdXczd3I2UDJmeE1pQnVoaVBHWnd2el83Q01YcnFUa25TSE9ZOXBmYmZZcHpVOXlfMnZkeTNvUGtPZTZHTU1ldFBmS1M1TzNyVEZSci1jTEd1V1hsaXcwNV9IS0J1ajFqTkVFWERsRXg0WmNXYzFkaXhINkNFOE9acldyY29adEd5Xzd3T1BfZTlqT0lCZGJTNm00ag?oc=5",
-   "summary": "Carse reprimanded over nightclub incident but avoids England ban Reuters",
-   "date": "2026-12-23T13:51:08Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "080838992e47336b",
    "title": "Quantum Systems co-founder Seibel to become chairman, steps down as CEO",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd0RHXzhFY3dORWkwaF9BZVFlbVFEN0M4M19URUNjV1A5OTN4SUJIZVBmUHVpay1lOVZCQUwxdkYwc3JvSEJ2X3NoT1NSRkllcEVPTFZJd0g4RGVrdlFpUmk0d2wzT01HdGRCbVRQYjd5Ylhwd25wMW5fQ0dmeV9Rd3N6YnZMZjRHNUpGa28tcmF6VmVVVGFCUFpXNWxmcXllU1JYWEFjWEtKY2JCUVFnQ0FhLWdfMDk0RTlVZXRjYW9ENGdlZkE?oc=5",
@@ -14499,66 +13566,6 @@
    "date": "2026-12-23T14:38:27Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "aaa3788ae965af13",
-   "title": "Grizzlies welcome Cameron Boozer's 'spark' ahead of game vs. Raptors",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmhWckxHa3NydlVCenBQY3BQZjFHdzYyOEFCeXJTWklua3hEVXZJb3BqLU15ZmI3b29UVzduRWJraDY4Tmh2TzAxQjB0VXV6UzhBejRYY0lzT0x5TEV2NHFjaXBFREVvMENncmx6NHBwYTV2QlRrQ0NDZEpTM1dWdl81TVhhWDdhU2NZTnRYUVpGZWtsQ2g2ZWtTQUY0NlQ3MVVOa21oMlJiamE1VXQxaDhXQ0RuRE9vZnJTVA?oc=5",
-   "summary": "Grizzlies welcome Cameron Boozer's 'spark' ahead of game vs. Raptors Reuters",
-   "date": "2026-12-23T14:36:54Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b213a6c198514ba5",
-   "title": "Paraguay deploys soldiers to tackle 'climate catastrophe' after deadly storms",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1FTWGxvVzFKWlRjcWFIYV9hWUlUYWsxUXRKclc3YXdTMVNSNTV6ZnZJVVFERTd0OFdVaUJpcHpEVzIxekUyX2p1SFpxV3BjemlLQml0SVNsdUdHdlViR3BWNGpRRW1EbWhyaHBxT24zaFdTbHgwNS1kd3VDdGxsMTF6RkZBTVFaYmFaY2RxNnVYLWYtNGFhaENzX0UxMW9GQ20wenEwMjlLNXJqSkQyTjJwcGVPLV83NjJfeDdENlJJaE1yMUtiMQ?oc=5",
-   "summary": "Paraguay deploys soldiers to tackle 'climate catastrophe' after deadly storms Reuters",
-   "date": "2026-12-23T14:58:04Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d9f293fcfea83c91",
-   "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
-   "summary": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96 AP News",
-   "date": "2026-12-23T14:58:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0d0415efd9260a92",
-   "title": "Kenya declared Ebola-free after 42 days with no new infections",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkFUQ2JrbjdPQ1h5WG1qTDJ3WWhiQ3ZVWUUtel9EaHlJUHpUU2NNeE14Nk5QRUo2T1V6a2YzTldPaEM2Wk5UZjhwM2NTZ0RYdEdVWHdqdS1RVDNrdk1FZy1IaGtwVl9kbkZDVURrMVAyVjVqUDREY3dNS1V1Q2xEWVNhcVpfdFBpRlV3YzVCOVEwczdld044MlpNMEhIQWJBdGpzZVZvbDlmQUNxMjN0TThaejMzQmdwTUhpSw?oc=5",
-   "summary": "Kenya declared Ebola-free after 42 days with no new infections AP News",
-   "date": "2026-12-23T15:14:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2d0cf5500c15028b",
-   "title": "Stars, title-contenders filling the NBA’s Christmas slate of games this year",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1haeVAzZkpGc3FKY3Z3S01fb04tbk9LUzJybFZtNFhtTDVDeXJXMW90bV9HaWQtRTk0czhJazk0MnBPVzlJZkZBWEpUc0JlRVhZUk1pV01XTXl0eVJBWUp6OFRlS2tXaGtfZEFrU0VvbmhIWkFjNGhyeEh3Vl95dzhuQm9oWjJQMVo4cg?oc=5",
-   "summary": "Stars, title-contenders filling the NBA’s Christmas slate of games this year AP News",
-   "date": "2026-12-23T15:08:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -14720,18 +13727,6 @@
    "region": "brasil"
   },
   {
-   "id": "c3588f8e87c563da",
-   "title": "Inmetro: um em cada 5 produtos de Natal fiscalizados estão irregulares",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmetro-um-em-cada-5-produtos-de-natal-fiscalizados-estao-irregulares",
-   "summary": "O Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro) fiscalizou 1.153.049 produtos durante a Operação Natal Seguro 2026. Ao todo, toram identificados 205.211 itens com irregularidade, o equivalente a 17,8% do que foi vistoriado em todo o país. Notícias relacionadas: Polícia Rodoviária Federal inicia Operação Natal nesta quinta-feira. Superlua na antevéspera de Natal será a maior desde fevereiro de 2019. A ação foi realizada durante o mês de novembro, em parceria com órgãos que integram a Rede Brasileira de Metrologia Legal e Qualidade do Inmetro. O objetivo é garantir que o con",
-   "date": "2026-12-23T15:09:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "aad16162ee1efb05",
    "title": "Paraguai declara catástrofe climática em todo o país",
    "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
@@ -14888,66 +13883,6 @@
    "region": "brasil"
   },
   {
-   "id": "272fc256ae32fd63",
-   "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
-   "link": "https://www.moneytimes.com.br/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027-lils/",
-   "summary": "O Federal Reserve (Banco Central dos Estados Unidos) deverá seguirá o aumento da taxa de juros deste mês com mais dois nos primeiros meses de 2027, segundo as apostas dos operadores nesta quarta-feira (23), depois que dados do governo mostraram que a inflação permaneceu alta no mês passado. O índice de preços de gastos com [&#8230;]",
-   "date": "2026-12-23T15:25:19Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fdeabd67aa147d89",
-   "title": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdnlXVmEzdmw4VDdxVDZUY3pPcnhSZEh1T2hzSHhjQzBVVzJQRmgtMGh4eUU0dzBBTF96S1VPN1hkYTJfNlNKUVZrQVoydFJ4cHpiZDNIc3QybU5tUlN4cFp2SHA1ZDVXbUwyZFVIVnpEb19fYWc0bjdtZ3o1UDdUa3VoMlNfZTFzWkhoZE1ONnEwUnFONEgzRHl3Z3BYTTRtOHB0QXVTVW9BaFZ4R20yaG5hX2NLWVhIYVF6aUVOWl9yeV84WEwweGxaS09ESzdGM0V0cFFPZWNuSUJndk4wOHRzVHM?oc=5",
-   "summary": "Ibovespa tem pouco fôlego na última sessão da semana, antes do Natal, de olho em inflação Jornal do Comércio",
-   "date": "2026-12-23T15:18:22Z",
-   "publisher": "Jornal do Comércio",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "78ff8ff6adb91118",
-   "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTFwVnRqNEhNamtOenF1ZXVBZFpacml2R3duR29vQi1XS3dwamhKM3MxRnN6cjUtYzl5WDdhMHlpNDlVVnNpNmVKREpSVERFQjlPWDJDdHhuellFeDhkcUZGZVZ0SUZONHBCbFI3SEF2RmxpWUtrUDdlV094OWxZU1hib25jV3FoYV9hWmhGTkw3MjhfbDBiLTU2U2trYW5VWl9ZNlp3?oc=5",
-   "summary": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08% Bora Investir",
-   "date": "2026-12-23T15:21:00Z",
-   "publisher": "Bora Investir",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "00e4f914c57ecc63",
-   "title": "Ibovespa cede 0,13% pressionado pela Petrobras",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDA1SUdJeG9idlIxSVM3YTlfRjZkNEhWQWktUE9xQm96ajdOSEc2V3E4am80cjZTRjk5YVVOZDNvY2V2Q0F1eFM0NzItaWxaOC1MbkNJZlcxZ05uNEZhZVktMnVNMm5WR25yR2RBbFgzUDhYak1qLUhkdkRXN3gtYjlQRG92aE5MQzlaOW5odjhBeVE0ZEE?oc=5",
-   "summary": "Ibovespa cede 0,13% pressionado pela Petrobras ativovirtual.com.br",
-   "date": "2026-12-23T14:46:17Z",
-   "publisher": "ativovirtual.com.br",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "dbfe0d86d2fce925",
-   "title": "GFSA3 sobe 5,3% e PDGR3 cai 7,7% na bolsa; Ibovespa recua 0,1% hoje",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHUtU250V0MxNUhjZUhfMTZ0Y19nNlNKdVhETFh2emJzb0dpVmpMU2dvT3UyRm51ajBOU1FveHRVMi1qcGpxRGRGRlA3M3YwaXJSdXhCclZiX3M4WGp6b0RyUGNZc2dkUGlxY2tRVGE4eTg0NjRfU3NibV91MUlWQjBuZFpnb3FjamdqTHB2MXdiSFVmOE9SdnYwMXFQRzQ?oc=5",
-   "summary": "GFSA3 sobe 5,3% e PDGR3 cai 7,7% na bolsa; Ibovespa recua 0,1% hoje Visno Invest",
-   "date": "2026-12-23T15:25:44Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "54764cb1fec2680c",
    "title": "IPCA-15 de dezembro sai nesta quarta; B3 e bancos mudam horário no Natal",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkZfU1h5cWtkLVVYdzd3eDlZTk1TcXFJMnVIQ2lxbjNlaHIyRXcxMHRzekxiM0Vtc2xERmJGNnJhOXBpQkJYVFctRFdkaDRkVkZ0bERkeE5yNlNwNHVrMERSXzlCczJNeVh5ZGFUTmZZWlRWejJLVXpxdlpVNjJiQVN2YW5hREdKc1BCeGtRYjJ6NjdGemwzOGI1V2RZeERvSjBUOEZ3?oc=5",
@@ -14984,30 +13919,6 @@
    "region": "mundo"
   },
   {
-   "id": "9aaf8049f2904e8a",
-   "title": "Christmas ballet goes ahead at war-scarred Kyiv opera house",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xQkJOblE4YmJBMVlOdGRZUUV3U3R2QU5qSGZiZWtlV2ZCTlFCaWJXSTZQT3Ntcnl3djNvdS0yaXg4bGJMU2F3Zk5Qa1NwdjZxRkdMSzVxSnAwNVdk?oc=5",
-   "summary": "Christmas ballet goes ahead at war-scarred Kyiv opera house Reuters",
-   "date": "2026-12-23T13:55:35Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9084002e80b03904",
-   "title": "Hezbollah supporters burn tires, block roads in Beirut",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzNk11ZHVGeUJoZ3ZJZkRlYWJUTlNQcUpOdkJEWWRWdVA0M2lkaDRRNFpxcWItaW5kVGs5U1RkY1RqVHBFMm5FY0tsZl8wY3psSDM3WldLWDg2amdWN3FGdC1MXzNDaE1GSkJadzR1dVlISzAwbUpkV2Z1VXA?oc=5",
-   "summary": "Hezbollah supporters burn tires, block roads in Beirut Reuters",
-   "date": "2026-12-23T14:08:15Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "ccec9102a1f75d73",
    "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkZneF9KaWFIeTB4ZGZSTFM3bVZfSU00b1NHWFVaTjIzY2lmdHY3bXcya1lWd281dEJneVdHdzR5UXI5R0ItUHJsRkpCaS1JTllGcm1zT0lkencxODdqeFRtSm1WSWFGYjVyWFItb0VNcGJCTGI4UjdFNE9jazJtc2JhZnVnZmdqLV9ILXhTYjNJQm5qVDEtbVR5QktacF9VRjZjemhHck9GQi0zdDVEeUoxaUFmZw?oc=5",
@@ -15025,18 +13936,6 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlhaWFRrZGczcXFYY1F2T0JOaWt4OUhUZHcxNzlYREg4QmJ0MHZXZzN4MncyazJKcmhpRkxIWGVvREx5b3RxQmFhb0xlSVlnbXM1dEtKLTY0YWV0YlkzTmNaMnNGZFhyWkVHa0pNdnpkNk1TOHJjMEZULUNEclI4aHBlQU0tWHo1N0FVSVVhb1BmcFZ2cThYa2lMNGNUS3RUSnI0LWZ4MVFhTEdSVjNBNGZXaw?oc=5",
    "summary": "US crude stocks, gasoline and distillate inventories rise, the EIA says Reuters",
    "date": "2026-12-23T15:38:45Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9044aa647ccf3dc6",
-   "title": "Deadly Bolivian floods trap 34 gold miners",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzlmdHdHa3cxQURuTXliZGF0VEsyNl9mU3dNczAxQ0tTSzEwV01Qd3ZIeHg3MnFpLUtfNGd1N0pqTWlvNlpXUnhsRmVnMlRaQktCZzN0ZXphVGJfelItUGF4TV9sUDRCSUtpUXROMkk5TWlCZVBzWUxBU3lwck93QjlNVVdFSE9CNl9FMURfWXluRjlJQWlXRG9fbm1SV0xD?oc=5",
-   "summary": "Deadly Bolivian floods trap 34 gold miners Reuters",
-   "date": "2026-12-23T15:28:40Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -15073,18 +13972,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5",
    "summary": "France moves presidential election rounds forward Reuters",
    "date": "2026-12-23T15:15:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4faa49dc77db4ad6",
-   "title": "Gobert says Timberwolves ready for Christmas spotlight as title ambitions rise",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORC16YTJoZmNEQ2ZucVRiVXgwREZpWWg2bV9RR2E1UTdvOTlVWDFrYUZYTEp0VWtTNzhtZnJzRkFHcl96Wjlzb2VMdU9QaE1jcnh3NllOSkZaMWhQQkN1TXlLUmZZUXRMNHV6cEh2YVVYRlY4LWJ5NU5jRnlsY2V6dGViaWpjbXFkVUhWQkQ0YTIyQTJDMlU4dlhLWXlzUVF3bTliRUVUS01jTzFKTXAwZVJSOVo?oc=5",
-   "summary": "Gobert says Timberwolves ready for Christmas spotlight as title ambitions rise Reuters",
-   "date": "2026-12-23T15:07:36Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -15145,18 +14032,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVR2dHZCSTlINEFTNG44UXczNm1TUHlqTm01RF9DdmNpTFdwWmpraTNJalIwNTliNVA3V1VVdnA0WTh3R251NUFDMnBySjRJQTNtVTh3Yl9pZmlWZ2UyYUJjVHlGekRSMEMxcWFDZjhzY25KdFJzNEw1b1ZDUzJYbTVUYk54ZG1CYWhWdHlLOXJUWEE?oc=5",
    "summary": "How to watch the last supermoon of the year AP News",
    "date": "2026-12-23T15:41:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6818dad1cb37909e",
-   "title": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWHVLVjFoeEJON21ZR1JVeFY3LVFtVktDNW5seWlwZFNnLTVtRld5WWdncXc5TTc0MWtOSVZFOEg1dDFDM0V4QjRwcXFPTDZwSU1mOWpnUHpMeHdRLXRac0JfTjJVZGN6c2FST1pIa3YwVzBab0dmcEF4SW40XzZ5SmdsZ0xSZUsyMmw0?oc=5",
-   "summary": "US confirms the death of a missing Afghan American businessman after Taliban provides DNA samples AP News",
-   "date": "2026-12-23T15:17:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -15248,30 +14123,6 @@
    "region": "mundo"
   },
   {
-   "id": "8449ea47910ca362",
-   "title": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-   "link": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-   "summary": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
-   "date": "2026-12-23T15:05:33Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "58a361f103096ac9",
-   "title": "Trabuco anuncia equipe econômica do próximo mandato de Lula",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-equipe-economica-do-proximo-mandato-de-lula.ghtml",
-   "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou, nesta quarta-feira (23) nomes que ocuparão postos estratégicos da pasta a partir de janeiro de 2027. George Santoro será o secretário-executivo, Felipe Salto comandará o Tesouro Nacional, Samuel Pessôa ficará à frente da Secretaria de Política Econômica e Laura Carvalho, na secretaria de Reformas Econômicas. As indicações receberam o aval do presidente Luiz Inácio Lula da Silva (PT). Trabuco desembarcou em Brasília nesta quarta para apresentar os nomes ao chefe do Executivo. Os nomes foram confirmados pelo ministro em conversa com jo",
-   "date": "2026-12-23T16:02:43Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "fb46367d43eb2354",
    "title": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml",
@@ -15313,18 +14164,6 @@
    "link": "https://www.infomoney.com.br/politica/brasil-e-o-maior-prejudicado-pela-crise-com-argentina-para-49-diz-datafolha/",
    "summary": "Apesar da preocupação com os desdobramentos do conflito diplomático, 45% dos entrevistados apoiam a decisão do governo Lula de rebaixar as relações bilaterais The post Brasil é o maior prejudicado pela crise com Argentina para 49%, diz Datafolha appeared first on InfoMoney .",
    "date": "2026-12-23T16:03:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "45aaea5b917af1be",
-   "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027",
-   "link": "https://www.infomoney.com.br/economia/inflacao-persistente-nos-eua-mantem-o-fed-no-caminho-para-aumentos-dos-juros-em-2027/",
-   "summary": "O índice de preços PCE subiu 3,8% nos 12 meses até novembro The post Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027 appeared first on InfoMoney .",
-   "date": "2026-12-23T16:01:16Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -15450,18 +14289,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "b619b10f9d8b90ee",
-   "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ?oc=5",
-   "summary": "Trump lauds Clint Eastwood's conservative politics after actor's death Reuters",
-   "date": "2026-12-23T16:05:37Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "4e08564576186eea",
@@ -15644,18 +14471,6 @@
    "region": "mundo"
   },
   {
-   "id": "a025a662466d9e2f",
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-   "date": "2026-12-23T13:25:05Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d16b82a08f4b84b2",
    "title": "Iran’s strategy for a wider war and building economic resilience",
    "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
@@ -15666,9 +14481,69 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "1302f20c2798c7e9",
+   "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais",
+   "link": "https://www.infomoney.com.br/mercados/ubs-ve-cenario-dificil-para-bolsa-brasileira-em-2027-e-prefere-ativos-globais/",
+   "summary": "Banco mantém posição neutra em ações brasileiras e renda fixa, diante de crescimento fraco, inflação persistente e incertezas fiscais; investimentos internacionais são os favoritos The post UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais appeared first on InfoMoney .",
+   "date": "2026-12-23T16:15:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "91a837d01d201558",
+   "title": "Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4",
+   "link": "https://www.infomoney.com.br/politica/ministros-chegam-ao-alvorada-na-expectativa-de-anuncio-da-composicao-do-lula-4/",
+   "summary": "Já estão com o presidente o futuro ministro da Fazenda, Luiz Carlos Trabuco, e o cotado para assumir a Casa Civil, Camilo Santana The post Ministros chegam ao Alvorada na expectativa de anúncio da composição do Lula 4 appeared first on InfoMoney .",
+   "date": "2026-12-23T16:12:15Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ef40ee7aea424820",
+   "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
+   "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+   "summary": "Andrés says new Israeli government has yet to ease the restrictions, and it’s making a desperate life even harder José Andrés, the chef whose World Central Kitchen is serving hundreds of thousands of meals a day in Gaza, is pressing Israel’s new government to loosen sweeping import restrictions that he says are making a desperate life there even harder. Andrés spoke to the Guardian after a visit last week, his third to Gaza since Israel’s war began. It also came as a new Israeli government under Gadi Eisenkot takes office, one that aid officials said had yet to ease the restrictions. Continue ",
+   "date": "2026-12-23T16:12:28Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e57cbfcbe112afb8",
+   "title": "Train prison officers in England and Wales to tag offenders on release, watchdog says",
+   "link": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
+   "summary": "Probation chief says public wants reassurance after victims complain about delays and mistakes in fitting tags Prison officers should be trained to activate and fit electronic tags before offenders are freed from jail on licence, the probation watchdog has said. Martin Jones, the HM chief inspector of probation, said the current system of waiting for a private contractor to fix electronic monitors was “missing opportunities to ensure the system is working as effectively as possible”. Continue reading...",
+   "date": "2026-12-23T16:06:33Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5325e1bbe1623e8a",
+   "title": "A snowy churchyard, yellow corduroys and an all-white cast – it can only be Reform UK’s Christmas advert",
+   "link": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
+   "summary": "The party’s ‘unapologetically Christian’ festive ad invites viewers to welcome strangers in need. We have questions … If you’re wondering where Reform UK’s crypto-millions went, look no further. After labouring for months under the weight of not one but two £36m donations from cryptocurrency billionaires , the party has at last found a way to unburden itself. This festive season, it has treated itself to a conspicuously slick Christmas advert , the first ever, it has proudly boasted, by a British political party. In the 97-second film, an older man called Arthur, whose wife appears to have die",
+   "date": "2026-12-23T16:04:24Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-23T16:15:59Z",
+ "ultimo_ciclo": "2026-12-23T16:27:17Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -17022,13 +15897,29 @@
    "problemas": [
     "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
    ]
+  },
+  {
+   "em": "2026-12-23T16:24:58Z",
+   "titulo": "Gastos com consumo sobem 0,4% em novembro nos EUA e inflação fica acima do esperado",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Valor Econômico"
+   ]
+  },
+  {
+   "em": "2026-12-23T16:27:17Z",
+   "titulo": "Banco Central chega a 25 liquidações em 2026, o maior número em duas décadas",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "BPMoney"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 563,
+  "total": 565,
   "dia": "2026-12-23",
-  "hoje": 19
+  "hoje": 21
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -18016,6 +16907,35 @@
    "decisao": "barrar",
    "problemas": [
     "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ]
+  },
+  {
+   "em": "2026-12-23T16:23:04Z",
+   "titulo": "Inflação PCE dos EUA sobe 0,1% em novembro e acumula 3,8% no ano",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] entenda_pt: A fonte descreve o PCE como \"preferido\" do Fed, não necessariamente \"principal referencial\". A formulação exagera a posição do índice sem respaldo direto.",
+    "[leve] contexto_pt: A conclusão de \"desaceleração mensal\" é uma interpretação implícita; as fontes apenas informam os números mensais (0,1% vs 0,3% em outubro) sem afirmar explicitamente que há desaceleração."
+   ]
+  },
+  {
+   "em": "2026-12-23T16:24:58Z",
+   "titulo": "EUA: Consumo cresce 0,4% em novembro e inflação PCE supera expectativas",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] contexto_pt: O valor de 0,3% para o crescimento do consumo em outubro de 2026 não consta nas fontes citadas.",
+    "[grave] contexto_pt: O número 3,5% para os últimos três meses não está presente nas fontes; não há confirmação desse dado.",
+    "[grave] contexto_en: O valor de 0,3% para o crescimento do consumo em outubro de 2026 não está presente nas fontes citadas.",
+    "[grave] contexto_en: O número 3.5% para os últimos três meses não consta nas fontes; não há evidência que sustente essa afirmação."
+   ]
+  },
+  {
+   "em": "2026-12-23T16:26:56Z",
+   "titulo": "Axia Energia aprova resgate de R$ 2,2 bi em ações preferenciais classe C",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: O número \"44,5 milhões\" não consta no material; o material indica o número exato de 44.526.144 ações.",
+    "[grave] linha_fina_en: O número \"44.5 million\" não consta no material; o material indica o número exato de 44,526,144 shares."
    ]
   }
  ]
