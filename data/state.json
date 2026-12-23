@@ -1,8 +1,8 @@
 {
  "uso_ia": {
-  "dia": "2026-12-22",
-  "chamadas": 296,
-  "com_busca": 16
+  "dia": "2026-12-23",
+  "chamadas": 19,
+  "com_busca": 1
  },
  "editorial": {
   "pendentes": {
@@ -8135,237 +8135,73 @@
   "8bd2c5ee52a88bd8": "2026-12-22T23:17:50Z",
   "f13728ee8e8f5ed5": "2026-12-22T23:17:52Z",
   "e4c1552b21ae8d2c": "2026-12-22T23:17:52Z",
-  "1007da4798cca7a3": "2026-12-22T23:17:52Z"
+  "1007da4798cca7a3": "2026-12-22T23:17:52Z",
+  "0f49cb59db2f1eec": "2026-12-23T00:17:24Z",
+  "d8787d008fca2bf2": "2026-12-23T00:17:24Z",
+  "0aba6fb8e769ec54": "2026-12-23T00:17:24Z",
+  "dfa3efbdf127454c": "2026-12-23T00:17:24Z",
+  "018c19ed35f8926f": "2026-12-23T00:17:30Z",
+  "dcd7bfa7b650a87a": "2026-12-23T00:17:30Z",
+  "36fe48ded3135714": "2026-12-23T00:17:31Z",
+  "e0b9b51c41df7af1": "2026-12-23T00:17:32Z",
+  "945e791302355e29": "2026-12-23T00:17:32Z",
+  "98571fb5478ef037": "2026-12-23T00:17:32Z",
+  "7b5c61370e6e5563": "2026-12-23T00:17:32Z",
+  "d57ee0c39ee4dc56": "2026-12-23T00:17:32Z",
+  "26f7928fc67c3018": "2026-12-23T00:17:32Z",
+  "f47386fc532d23ec": "2026-12-23T00:17:32Z",
+  "23e9fc6891e4c721": "2026-12-23T00:17:32Z",
+  "8e50d19b5ece7dfd": "2026-12-23T00:17:33Z",
+  "173048709cd4c481": "2026-12-23T00:17:33Z",
+  "54040a49f4b30a91": "2026-12-23T00:17:33Z",
+  "a4fd80e5cd69c96a": "2026-12-23T00:17:33Z",
+  "4a0bebbab0415535": "2026-12-23T00:17:33Z",
+  "8472eb358500de18": "2026-12-23T00:17:33Z",
+  "01dedf3486f3d132": "2026-12-23T00:17:33Z",
+  "bb3bd9bfbb245e22": "2026-12-23T00:17:33Z",
+  "cfbf20c6fb8fb02e": "2026-12-23T00:17:33Z",
+  "ad49b09147d2e02d": "2026-12-23T00:17:33Z",
+  "28d88e37a38704c4": "2026-12-23T00:17:33Z",
+  "c680ad8e68f35e3c": "2026-12-23T00:17:33Z",
+  "0cad477bc5768c1f": "2026-12-23T00:17:33Z",
+  "9bebb1058c07f953": "2026-12-23T00:17:33Z",
+  "f0665c93ce5b05f6": "2026-12-23T00:17:33Z",
+  "c26fa73e31e67155": "2026-12-23T00:17:33Z",
+  "23bd662d41100339": "2026-12-23T00:17:33Z",
+  "c50a2f0f9e6868af": "2026-12-23T00:17:33Z",
+  "4c49a23d55a7c983": "2026-12-23T00:17:33Z",
+  "bfc2eb7efe84ab85": "2026-12-23T00:17:33Z",
+  "ec27484b45730e1e": "2026-12-23T00:17:33Z",
+  "69c737069abd8466": "2026-12-23T00:17:33Z",
+  "a5d81d8ed670113e": "2026-12-23T00:17:34Z",
+  "ac354fe9fe8ed1fd": "2026-12-23T00:17:34Z",
+  "eda3579b6c3f61c3": "2026-12-23T00:17:34Z",
+  "8d81d039d2f33d98": "2026-12-23T00:17:34Z",
+  "389c01e798e7f40d": "2026-12-23T00:17:34Z",
+  "c2ce586ee76229d9": "2026-12-23T00:17:34Z",
+  "531b2b9cf12552a2": "2026-12-23T00:17:34Z",
+  "ca6fcc95d7e81b71": "2026-12-23T00:17:34Z",
+  "ac8a36ffd59e79b7": "2026-12-23T00:17:34Z",
+  "01238f4cc12262df": "2026-12-23T00:17:34Z",
+  "d5c2a77f913b93b3": "2026-12-23T00:17:34Z",
+  "91194a6375e17914": "2026-12-23T00:17:34Z",
+  "d9bdf56828587c95": "2026-12-23T00:17:34Z",
+  "57e9f0080e760b20": "2026-12-23T00:17:34Z",
+  "7a90846eadb63525": "2026-12-23T00:17:34Z",
+  "0bbd4d0786678a3b": "2026-12-23T00:17:34Z",
+  "751db1ab37d6c5bc": "2026-12-23T00:17:34Z",
+  "c56b0aea9c8fca33": "2026-12-23T00:17:34Z",
+  "5236da056e8966f6": "2026-12-23T00:17:34Z",
+  "818ef3ece23f7863": "2026-12-23T00:17:34Z",
+  "d9522bbad3ac7a2d": "2026-12-23T00:17:34Z",
+  "166939230789339e": "2026-12-23T00:17:34Z",
+  "bccd4990981767b7": "2026-12-23T00:17:36Z",
+  "410bbb0f78fe86e1": "2026-12-23T00:17:36Z",
+  "ddddabb491f66081": "2026-12-23T00:17:36Z",
+  "c0303a23c2779fdb": "2026-12-23T00:17:36Z",
+  "0a0abff074cea4d6": "2026-12-23T00:17:36Z"
  },
  "pool": [
-  {
-   "id": "08a746a6e1d03055",
-   "title": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
-   "summary": "A preocupação dos brasileiros com a inflação aumentou, segundo uma pesquisa Ipsos-Ipec divulgada nesta terça-feira (22). O tema foi citado por 32% dos entrevistados entre os três problemas que mais os preocupam no país — três pontos percentuais a mais que em novembro e oito a mais que em dezembro de 2025. Na avaliação de Diego Pagura, CEO da Ipsos no Brasil, os resultados da pesquisa dão sinais de que o otimismo pós-eleitoral começa a perder força. Apesar da queda de cinco pontos percentuais em relação ao mês anterior, crime e violência continuam no topo da lista de preocupações dos brasileiro",
-   "date": "2026-12-22T15:29:05Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "733adea0c2eb1198",
-   "title": "Governo Lula prepara revisão de regras para proteger indústria de importações",
-   "link": "https://www.infomoney.com.br/politica/governo-lula-prepara-revisao-de-regras-para-proteger-industria-de-importacoes/",
-   "summary": "Normas em vigor há 31 anos permitem elevar tarifas ou limitar a entrada de produtos estrangeiros diante de prejuízos à produção nacional The post Governo Lula prepara revisão de regras para proteger indústria de importações appeared first on InfoMoney .",
-   "date": "2026-12-22T15:18:27Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "aca145c136579976",
-   "title": "Sem regulação, EUA podem enfrentar \"11 de setembro da IA\" em até 18 meses, diz senadora",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRVFXR0U3ZDY3aTJjR2Y0dnVQdjMySXRNLVI1NGJjSkRlWHY2NW5KYzlIekdkZGszc1lmU013bVBiN3BhN0U2WXg0RS1BOGhnTGQ2NVZvMUFmNlMtSXVhNS1zY2dyTng2YUIxRUJodVlLam5FYUZ2b0x1eHBURTlEdy1GUkdiN3NzT2lrTnRtQWJBN1VCd1k5TWVXS3RXcm9SVFZhR3dTUkUzWHk0S0NQUTc4TTNTYWJuUnotREZpeExyZjljWlVhb3VsQXBsQ21SMjJjZHNNdmLSAecBQVVfeXFMTXBrMGtPRFJiNTdZWHZ1SDVSaE1iZXpUSzE0VDlzUEltWGZLQkR0QzQzQ1B0N0w5ZklVMklraE1Wbm1CWElOLXFfT0NIY1d6RzdrR0RMTE14TnNkbldOT2FWNDc3dFhndzFXUnlyVGkzRF9JMDJENnAxOUR6aG5nekZhYTJmcG9xZUMydkRDR1hObFUwck8yRU9EX25IT01kUVk2ZjJVTWZDQlhpV0FoaEd3QVVFSTlXNk5MWFVtVVlzUFlpVDZJbmFWcEwtNmQwUHlKNmE3S1JCTTl6a1JtbWlfZlAwYVZ3?oc=5",
-   "summary": "Sem regulação, EUA podem enfrentar \"11 de setembro da IA\" em até 18 meses, diz senadora Valor Econômico",
-   "date": "2026-12-22T15:19:30Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "51bb139a600efae3",
-   "title": "De drones barulhentos a clones humanos: seis inovações que decepcionaram em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdkxGV3FQdEhfOHJKRVpVNnFaUFFnNTBFZmFWZGplektRaDVoNUZpZFpmT0xfU3BIRjBWUkNvaGVhYl9NMzRpTm1UalBFTXVfRU9KYWg0SmN2VmhiN2ZCelRLTHhiZjJEVVItaXBUcTdnczFqdlo2akhKMkdodmJuT1ZTRWJBdkI4Z1RxdUt3R0hESngzdHhfVGRFMFNZUGZhSDZmUXlnSjYwY0I0MlpBSGVvYzQzSHBMOVRpNFVFLUVtR0J2RmRMVDFzcXgtVmt5SmVn0gHiAUFVX3lxTE9yamYzQVlvdGpoZzZjcXZ3MUxQaUNORFlOekFEa3Rld0xPbXhobnlvWFB2Y040U3dXX0RzWWE3cDFPYUtNVDYxaWVhMVRVOWZtTHptSW9zRmE2WXNWWnoxaFRRXzU5c3FiVFBZXzFELUNJdVBqRVR6SzI2cERSeGN2MDZQLWV2Q3F0WGpwTkZSUlo3eTJrb0ZPS3MwbjZMVS1MMm9aeHpIQVpPT21LYTRqWUJZSzlpQjZqY25jRFRrcHlXTjNJQVZtT2JJSE9Ca0RlOWUxT1VjME1zREZuTTdNenc?oc=5",
-   "summary": "De drones barulhentos a clones humanos: seis inovações que decepcionaram em 2026 Valor Econômico",
-   "date": "2026-12-22T15:30:31Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6ff91e1eba716585",
-   "title": "Embrapa e Fundecitrus lançam zoneamento para manejar transmissor do greening",
-   "link": "https://www.moneytimes.com.br/embrapa-e-fundecitrus-lancam-zoneamento-para-manejar-transmissor-do-greening/",
-   "summary": "Uma nova versão do zoneamento desenvolvida pela Empresa Brasileira de Pesquisa Agropecuária (Embrapa) e pelo Fundo de Defesa da Citricultura (Fundecitrus) indica o risco de ocorrência do psilídeo Diaphorina citri, inseto transmissor da bactéria associada ao greening, em 2.223 municípios brasileiros. O levantamento abrange todo o Cinturão Citrícola Expandido (CCE), composto por Goiás, Mato Grosso [&#8230;]",
-   "date": "2026-12-22T15:20:25Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c7036d359b54c850",
-   "title": "South Korean chipmakers ‘may have peaked’ | The Exchange",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zV3kxTVREc3NIejhCdXZqNWJDZHgwYTFIS1hNRU9XcTZVNnRfY2FFUDNQQXlkektCMlJ5Wm55cDBFV1h3SjhpZHhtUFMtczVFdk4yaHRtU3JxRmtE?oc=5",
-   "summary": "South Korean chipmakers ‘may have peaked’ | The Exchange Reuters",
-   "date": "2026-12-22T15:26:35Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f6a048111a7233e1",
-   "title": "US consumer confidence falls in December amid stock market selloff",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
-   "summary": "US consumer confidence falls in December amid stock market selloff Reuters",
-   "date": "2026-12-22T15:25:28Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "303ab31efa5ab2b4",
-   "title": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
-   "summary": "U.S. consumer confidence slumps this month as anxiety over inflation, job market persist AP News",
-   "date": "2026-12-22T15:29:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "eec545d8b845ed22",
-   "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "date": "2026-12-22T15:31:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "a4af57d84cdc3e62",
-   "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
-   "summary": "Senegal has secured a $2 billion IMF bailout as it grapples with a debt crisis sparked by billions",
-   "date": "2026-12-22T15:22:51Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7eee3315ec6c0d45",
-   "title": "'Por que escolhi passar o Natal sozinha'",
-   "link": "https://www.bbc.com/portuguese/articles/c6kggn12nr39o?at_medium=RSS&at_campaign=rss",
-   "summary": "Associado a celebrações em família, o Natal vem sendo encarado por alguns como uma oportunidade de ficar só.",
-   "date": "2026-12-22T15:59:42Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "205ac4dc183874cd",
-   "title": "Carpinejar: Estamos mais casados com o celular do que com o outro",
-   "link": "https://www.bbc.com/portuguese/watch/cwddd4e0151vo?at_medium=RSS&at_campaign=rss",
-   "summary": "A pandemia acabou, mas o confinamento continua, só que dentro do celular. É o que diz o escritor Fabrício Carpinejar.",
-   "date": "2026-12-22T16:06:29Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "044a3e0cfaab6270",
-   "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-   "link": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de 2026.",
-   "date": "2026-12-22T15:47:04Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "e7c0158d72cb723b",
-   "title": "Dona de creche é informada que seu guaxinim de estimação matou criança",
-   "link": "https://www.bbc.com/portuguese/watch/ckq66477r0v6o?at_medium=RSS&at_campaign=rss",
-   "summary": "Um guaxinim de estimação matou uma bebê de 4 meses em uma creche nos EUA",
-   "date": "2026-12-22T16:04:56Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "61619e417ce7f239",
-   "title": "Baixo engajamento desafia empresas a transformar estratégia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMnBsdG5WVkVBV0pYRmlSenpqMTlMLXZxR1pWYlM5ZE5WaGloczZWRTYzalk0RmlWOEk5RWlfYmRLNmFTOGlycDlsWTExaHc5dXJsaXF5Yi1qcG9kNWptb2t4Q0dySGNpdWxLSVJPM3hmeUdLaUt4NElPSkNBSW9vWlJsOFZWRTVaRXQydjVJWlRfalpVRDRMWWZxZUpZUVNubVpMRjB3Q2NBMnBMdUVnRnIwWnAzWlQ4RHlnMTZPN1FRdG5PSWfSAdQBQVVfeXFMUHhtaWNFQWNCdGVXZHB3VW1tMGY3LTNqdC1VZjJHU0dCS0lvbmw1YjE2b3lJV3A4TTlFWk5vSW1hcXRpanJ1eHRNWm5URmE1YzF5ZkVLYThtd0c0WFA1ZGlxZFFNTzhEMTloN0xDQjQ4SGZPYlFqajhFQmlhd0F4RmVUbW9mdHNrLVZqNkR6UEl5aWowdkxzcEF2VzBJaFIwSjRWaDZCUDdOcnpMNVl5ekd6RHNxY2xmVTZ1ckQ0UXNCbDg1TnNqbmZKcWlFUl9IM1lLRUU?oc=5",
-   "summary": "Baixo engajamento desafia empresas a transformar estratégia Valor Econômico",
-   "date": "2026-12-22T15:57:34Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "069b2ce6a031bac7",
-   "title": "ASML dará continuidade aos planos de expansão apesar de novo projeto de lei dos EUA",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHI1WDdOYnNxaDFwc01pZmY4UFVfTlV6ckF5WDZiV3hudXRZZ0VXcUx2ZGhKMkdrTEhjZmszbURzQkJFQVRtWmRYVkJ1azd4MXR5Uy1sYmE3dWF6aUVYd2tXcXQ2ZzVBVlpXOVJkUkxPWERyX053T01qNGZTd1JrVVNPR3MxZ21OcjdHaEFzUjI5ajVkc1NPaGI5VjJDaDltRHJTczlmMW03akJjRGNSM3BXTjRzeS02OXZQckVidm9WS2xHZ0NvT0VQSzI2WmxsRmN5QnJDZk_SAecBQVVfeXFMTVRKa3FzS3dzNHdsSWxUbDdHUGpzWUl2eXdCd3ZJRUI5a3dXTWxGWkR4ZV9UeXk3c2lidFY1eTRfMTFwMl9XMkVWeUh6Y0JDdkdGLWpqQXVTZmF1enFMbzIyTEkzaGEwRjJ2TGlrb2Y0V3JBZnhXaXVxZ3BGVGp4Y2RSSS1lY25VQ2R1NDhGSzdsZUN2S2NvLUFMSk5YOGtzWlhIdFBOS2E1TlcxZ2VVV1UyZWt2RUpqSFZCZHlGN2JiaHQyRERjdjE2T3VhbTV5dDYyZU42aWpHVGFfclhBckdndURRRUFR?oc=5",
-   "summary": "ASML dará continuidade aos planos de expansão apesar de novo projeto de lei dos EUA Valor Econômico",
-   "date": "2026-12-22T16:01:39Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "98b4af5e8ab3d5ba",
-   "title": "Israel needs tax hikes, budget cuts from 2027 to keep fiscal discipline, central bank chief says",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeExCaHoxLUtlNmY1d2duLVU3bGt2cF8xbjY1LWpWWGttcDRwbG43UFlNSlA4NXQ0eXQ5NXdvQ3FzQ2RkWURNZWZLRzV5SkhER2wtRnRKY1M0SEh1SUVkNlYxbGxmcG9WYzJDMGh2TzcxSEFIa0tpV0pXaXl0Zi1LODVabWRQa1FxRE5NeWVsOEwxZHg2Q0U5bTNNUUlFTTJQMFhkOC1kRXp6NFBVR0N3RlRDSTE2OEpGcG0wcjlwbUdTS0tKdl9Jbg?oc=5",
-   "summary": "Israel needs tax hikes, budget cuts from 2027 to keep fiscal discipline, central bank chief says Reuters",
-   "date": "2026-12-22T15:41:46Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e427e0c76cfdd64d",
-   "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-   "link": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-   "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesday. Bellingham, whose home town of Stourbridge is part of the West Midlands borough, attended the ceremony at the Black Country Living Museum with his parents, Mark and Denise. The 23-year-old also took his grandmother on a tour of the open-air museum in a vintage car. Continue reading...",
-   "date": "2026-12-22T15:49:52Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ce8d08ae8a135132",
-   "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
-   "link": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
-   "summary": "Friends and admirers have been sharing their memories of the Aliens actor after he died aged 86 Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86 Lance Henriksen: a life in pictures Actors, friends and fellow celebrities have been paying tribute to Lance Henriksen after the Aliens and Terminator star’s death aged 86. “Lance was a dear friend for over four decades who always inspired me with his absolute love of acting,” said director James Cameron in an email to the Guardian. “He played well over 200 characters in movies and TV, and his approach to every",
-   "date": "2026-12-22T15:49:56Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "5656a2fedb1fc673",
    "title": "Huang diz a funcionários que decepcionou eles e promete ser 'líder melhor'",
@@ -8396,18 +8232,6 @@
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSmdqWjZvWlM0dWxYYV8xRW93aGJSWnltUVZBMm9BTVFkRVdFMEFqV3Flak56cThabVl4dFZXbDNfUE9KSk1tb2dOTk5NWUI2SDRMQU51MDk0eU05ZVFISnAxSDE0ak5WY2tUVjNCeGc2ZGRhVEUwdENja1Z3NjI1TVIxZ0h5bWRsOTFrWU9xa2tkM0ZwcTZqcC0ycmdyZHpWeVlSWFk0OE9LUFpDUUM0bWh0a2ZIOWdrWHJnSFJLekVfUHR1Y2c4cmhMbENCbmtWU1ZELXh0MVJTazlzblNLb1NwT3VHMzR0RG9GUEZ3N0VYVGllSS1J0gGGAkFVX3lxTE82VDFtOUVpT2NjbFAxYmF6blIwd3pib2FFSGN5eVhJRFhpZ1lPdUc4QWI4VUxZMVF3NUg3ZVFHbTZ1TFZxQ0hNbEpOajFOWGd3eERTTzNoLVNOYVVJdHZjZWhBZFZHZ0lpbk1ReW9HMWdheWR4Wjljdk4tZFZSX1l3MURUbFJXNTQxcUQ0MDdzUEdDQnRWbTZRZG5CVHlmY29MZzd4TGFIM1FjalJyWDRRRFVLREZZdnJnVzU1S01DMVFGbzdsSVRBRTdzNGs3SHAzeVBGd0hUT2pVSkoyY1d6MGhZMGQteTl5WmljaDd3X0hJTEZCV2R3OUNLd3VLY2tDMnVMS2c?oc=5",
    "summary": "TraceZap lança ecossistema de rastreamento de leads no WhatsApp para agências de marketing Valor Econômico",
    "date": "2026-12-22T16:21:02Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "968eec8d63bdfe42",
-   "title": "Confiabilidade energética: por que o risco de parar merece mais atenção?",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeUNQR20yQnRNcUlsVVpKblVQY3VzWUJZc3pPUkFSYzR0VXl1bl9CMzFsaTNNR3A5SzNpOEJzN1NCS2cxQm5VR3c1SXIxZGl6eWhwMFVqMmU2ZlV3ZFFMcFFkX3I4QmQyQW93T2Fvdy15MkR5NVBwc2VrOHRZc3gwYlRLODVKUlo4b01hOG1hSlhnZXBOODViYUlpUjR3ZGhCcmtCczV4Z2NPNzJsX0Q3bGpDeW5NejhkUGpWNjFfQmtDemtBNkpOQWF4NEY2LWFYZE16TFkwdVA1OXdxeXfSAewBQVVfeXFMTkIzaFZpWWtVM3RaZ2NWZ2F3X1dYYjZtWWxFcWVOLVNRYWkxUlpCdnZESDJvbHp0ZVJ2Y2FnQTltajVIRWVrbGVLeGhhNFVuUXFDcmVHUkpzRzdxQzZ5TGFTZFBjNEtOYWtxbDVhTmJtWjBCRl93eUh4RDlLZDVLdXE5Umhpd1lMNURSYmtEbmYwTE9SNTc0TE00eDRfUXNUN0tsemVmV2hWZy1iWjhGSllZSXl4Z0FFTXp0SS1DZ3dlUXFkOXBYal8yNjJ4T2VVWWpuNHRXRVhtLXJIR0EzMk5Dd0xaaDd0cUM5MUs?oc=5",
-   "summary": "Confiabilidade energética: por que o risco de parar merece mais atenção? Valor Econômico",
-   "date": "2026-12-22T16:13:14Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -8451,18 +8275,6 @@
    "region": "brasil"
   },
   {
-   "id": "c0db8c0841e4231f",
-   "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1WdGw1bF9CTnE0YXJKaXVKVFNVbmJyVzFYUElkNmxMajlvYW9wRXZfT3dhSEVtWkZGMTJQdkJpc2hXYnhwSnh3QUNOMG9mbEtCaVFDekF0MGZXbjA5RC1NM0hTODBmeDdrRHBkZ0Rta1pVY042b0cwYzBWRGFEaHh4cTVkN3lqWHdRWnZSeEpYZi1iS09IZUFiTXFxUldyWDNFMkxtQjZ5aDY5YzdtVXFGN2FFOVIzRWYySXZHd0tiTGVPS2hacXhB?oc=5",
-   "summary": "FAA to convene meeting to cut flights at San Diego airport, citing congestion Reuters",
-   "date": "2026-12-22T15:38:30Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "43e6b0584f4776fc",
    "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFpKSHBOV3RBdV9TMG10dk5tR28weFphZllZTjNPWHlCS3VyU0lTSUdZbWswVXdLU1pYdHJJV19zeGZ5cnFLV3l6ZWl6RmtUdEpEdkVQdlozT3VtWkpqU2lNa2xHS1AyTmdyX0RIQ0owbjRTUV96bXgxNDFDOFJ4dlM0d0hIbmx2ZjBRNmstam1hdlRTOFNmdmc5Rm5qbXZKMnJqcQ?oc=5",
@@ -8492,30 +8304,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOC1BclBrM3JLSmktanp5ZWtJVFRzU3l1b05VNnVxZnJKaWlwOGR0ZW56VTZ1UkE0a2tEX183cDJNbThDQjVHdVN6X3pKdDIyM1dpY0NHdVB4Q29Balczd3c2YmFNZHM1ZGFaMllGci1rcnMxTXdtRkJkVFRyVnhBcnBGVWR2OUZUUk5TZ2t3WUtmZWJwY0ZUelJGeDRnTTFGN2lRVUd1YThFX0QwcVVfS2dWS09kbmlvOXNCakl1aFJPVGFY?oc=5",
    "summary": "Spain's top court orders Santander to pay Orcel $44 million for breaching contract Reuters",
    "date": "2026-12-22T17:04:27Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "105fe21f0d303cbd",
-   "title": "Real Madrid's Bellingham honoured with freedom of home borough",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFQzd1dPMjI1Z0pmazhoRC1BZHJEOHJMOGYxX2owQ2gyRG1Jbmh2WUVBU3lmcHMwZDZXbnpTbDNKc2RGOUZRTzFkZzNBWkxkdFFBTUF3VlFlNEdvOGEzdnp2LTBuTW1rckFZZmFjMFQzQzl6UjN6TmgtM1B2TVJLc2xIVTR1OXQwU1NvelRHbkUxcHZZeFRZMGxKanVpb3lLVmpJT2xIVUlCZ3px?oc=5",
-   "summary": "Real Madrid's Bellingham honoured with freedom of home borough Reuters",
-   "date": "2026-12-22T15:28:07Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3f23101195969c36",
-   "title": "FCC appeals ruling blocking early review of Disney-owned ABC stations",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXc4SFhucXdvQ25mSXpYZFRVaUVTNU5KcVFZajIxUkp2Y28tbnJJaG1HTzRscjVKZHJNU1ZjZDBiaUFfbEZZR29DdjJSM1VPY2kwcHBOb0tSMGZ3NVh1STBCVW5UYVFrNTFWREZmanN0X2lHZU5UZHU5MHE3aFNXYU5LelFYbkhDVWtPTjFlNk1hTFhyWWdwOWxGT2lQakVKOUhWZ3pBWU9KVC00?oc=5",
-   "summary": "FCC appeals ruling blocking early review of Disney-owned ABC stations Reuters",
-   "date": "2026-12-22T15:25:22Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9051,18 +8839,6 @@
    "region": "brasil"
   },
   {
-   "id": "a7957f71498106c0",
-   "title": "BDR da Moderna salta 758% em 2026 com vacina contra câncer",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd1RCVThoZktWU0JGYzFaOUxTM0RqdWFiXzQxekZSQTFpN3pPQ0FWT2sxN1gwX3MwWmNvbXFwYk5BM1h0SHZlTXJXTVJRdl9HOE15RGN6OXM1YnFPWHpMdTlVOGJkUUVjWllhLW5sbnd3TlNEYkE3N1ZJVTR4SGRPdEdDLTRoMmppZlZyQTgzcFRzMFIwcmFVRg?oc=5",
-   "summary": "BDR da Moderna salta 758% em 2026 com vacina contra câncer SpaceMoney",
-   "date": "2026-12-22T15:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b747173ef4c64a72",
    "title": "Dolan, Guyton deliver career highs and No. 19 Illinois rolls past Old Dominion 110-43",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnk1QzEzUUUyV09mVzlEMFRNWk9mNDRFX2VvS0dUQlJOZ1ljVERaQnJnSFRCSWlXa0J0dkFkMVA4b2YtTF9IeloyZU9ReXhqd284LWxqUkR1Qy1OdWRJeWQ1a3h0UGpMaFlueEszdkZhNTV4MGpFRmQ4RWhFWk9jQ2k4MWZsTW1aWERHWjIwd2c?oc=5",
@@ -9096,18 +8872,6 @@
    "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fce8431f967c4c58",
-   "title": "Starship, da Space X, pousa no Texas em 1ª recuperação completa de um foguete orbital",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/starship-space-x-texas-1a-recuperacao-completa-foguete-orbital.ghtml",
-   "summary": "Foguete da SpaceX é visto por moradores no céu do interior de Pernambuco O foguete gigante da SpaceX, Starship, retornou da órbita para sua torre de lançamento no Texas nesta terça-feira (22), marcando a primeira recuperação completa de um foguete orbital. Siga o canal do g1 no WhatsApp A espaçonave, que tem 17 andares de altura, atravessou a atmosfera da Terra ao final de uma viagem orbital de 22 horas, sobrevoou a costa sul do Golfo do estado norte-americano, endireitou-se no ar e desceu lentamente, impulsionada pelos propulsores dos motores, até ser acolhida pelos braços robóticos da plataf",
-   "date": "2026-12-22T19:51:31Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
    "region": "mundo"
   },
   {
@@ -9608,18 +9372,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXd3REo5bmJDLVJPWGdzREU3d1JWQl8wdmZGN2dUczhadDJwVFFmVVFCTER0R2xyVHRPSUNyd1gxNW80MWJYOEV0cktJRG0zeU5BSXNjRlFJOGJMNV9TSjVZUzk3SXo3TmwzQ2JYaVlaclpEUndjeFVaaWZUYmlCclFibHFBYWtCUjA0aFh5NDdLcndIX2lOZVhRcnA0RUJlMjVKcTZhcngwUVl2ck5qZVRsSVF5djVoeXpMNDhRNVMtZw?oc=5",
    "summary": "Petróleo sobe com aumento de ataques a navios no Estreito de Ormuz Valor Econômico",
    "date": "2026-12-22T20:37:55Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "81bc1baf3dd040ee",
-   "title": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjJSemVYX0dCU1dZbkJqUld5bDdsTTduWS1BMXRHSjF2VVNCcWV1dDNjcVFUWC15X3VLRHNJcVUyczZIRnhBaVRHYUxkdWlYVzV6Mmg0SXR1U3Riblg4V1BwZFdfSnlRaDBtSF9icVBoYzhZVFBVdWhfUllxc0djU1o2T25iVXF1NW5HclkxaDdDYjItcW8xTWxRVlc2LWxkOEN1VDZYa0RoYkFoUFA3WjdYQnhuVmpFSnNzWlhfMFdRc0s0OHUzS210RWJ5TUVrQy1oa193NXo3MjBVcUZ2Q2lJU3V1YWJKMmRzT1ZqSW9WbnEzaFF4UXlPUWlaSll0eXZGOWNlb9IBlgJBVV95cUxQeUhYVWJZbzQwa1daQ1BQQThibWpsZkNxblhNQTdMLVlnbnU2VWlrTVl6ZTJyRGpDQ01mb25kWVU0ZTdvLXYzT050STR2M1l4RTVRajBDRWJMdU9QRWJ1blpGd3l5VHJuZVZ5Q2p3Q1AxdTRmWGswOG1aSnZlS1ExM3o4U190bnlPSFg3WU41M2ZOLXM2U1o3UldZdVZpOFhsZG1zU0pKaTNIaWNfYlNvd0RBOWtTT3pxRE1GRkJXcUdCaFEzbzJjT1N4QllERzlsZkpZZm9FUVVsS3RwWlBrQUd4S3V0NWRURklUTHk5RENuNEtpRWt1RHRBWUp2UXJfRjF6V2dHTFVWZXJjbW9ETUFkeXA1dw?oc=5",
-   "summary": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes Valor Econômico",
-   "date": "2026-12-22T20:56:49Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -10371,18 +10123,6 @@
    "region": "mundo"
   },
   {
-   "id": "11c8aa83018143fa",
-   "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
-   "summary": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
-   "date": "2026-12-22T20:27:52Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "631bfc39abcf9a96",
    "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
@@ -10419,18 +10159,6 @@
    "region": "brasil"
   },
   {
-   "id": "fc43329ddb0d3de4",
-   "title": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml",
-   "summary": "O corregedor-geral da Justiça Eleitoral , ministro Ricardo Villas Bôas Cueva, concordou com a abertura de uma ação de investigação apresentada pelo candidato derrotado ao Planalto Flávio Bolsonaro (PL) ao TSE (Tribunal Superior Eleitoral) contra a chapa do presidente Lula (PT) e do vice Geraldo Alckmin ( PSB ) por abuso do poder político e do poder econômico. Leia mais (12/22/2026 - 19h22)",
-   "date": "2026-12-22T22:22:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7901a6c59824a444",
    "title": "Meio Ambiente é cogitado para o Podemos, mas chance é tida como remota",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/meio-ambiente-e-cogitado-para-o-podemos-mas-chance-e-tida-como-remota.shtml",
@@ -10439,18 +10167,6 @@
    "publisher": "Folha Poder",
    "feed": "Folha Poder",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c9722c5d7b8a2bd3",
-   "title": "TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder",
-   "link": "https://www.infomoney.com.br/politica/tse-aceita-acao-de-flavio-contra-lula-e-alckmin-por-suposto-abuso-de-poder/",
-   "summary": "Corregedor da Justiça Eleitoral determina apuração de benefícios concedidos pelo governo em ano eleitoral The post TSE aceita ação de Flávio contra Lula e Alckmin por suposto abuso de poder appeared first on InfoMoney .",
-   "date": "2026-12-22T22:20:09Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -10551,30 +10267,6 @@
    "region": "brasil"
   },
   {
-   "id": "f95469c866efe313",
-   "title": "Efetivação de temporários pode reduzir custos de recrutamento e treinamento em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUERaQk1DV3k2SVp3NFRENVdYZVlVZnBSWHFsSlRFYm1aY0pXamRwM1R1WXp3Mzd3ZjAwN3FfMktaUGw1N2tqeUhHRDd5QXZUQzRfWVFxdExIWDdiWVRLV0FReVRmMS11SFdwemlINXlVQ3ZtUFFXTU92QUtVQ2p1Qk5fRHBBdlhYY2xwTGpYczlVZUl3LVkzaEFkZE5nX3YxaW9uNnV5OEgyUHc2NXBuVGl3RVFseGtjTWhYaVZMX0NzeWtfSl9rc0IxMTU2RjZrckRtTk84THNGcWVkeGhFOEtydDl3WXU4QXYyZU1B0gH8AUFVX3lxTE9FaWZaYnYweHBqV2lwYlRJby1HMTNhN0Y0R3NCVzVrVkxGdS1HWkw4Tkw0T3BHdnFTU05HRDFoNThVRFkwXzlpcGxROW9peU5aN2lRZWhaTlBwSThydEVUVGIxODB3c3RlTDQyZWxueEVCeElISlRXQmNabkxtUmZvYkdrLThnMG42aVl4YXFRa2lxSjNXeHNuS0diWXU2SldPZDZYRGV1TFVic2ZidkJWMGt6MWhYbXpqVGZ1M3Z5dngtWjdfQTNJelg5ZjlyWlFwZWc3T2oydTU2d0pBbzVRRFo4Y0dDZUdVcjBQR0E0M2xVbnEzWXo0RWQzUA?oc=5",
-   "summary": "Efetivação de temporários pode reduzir custos de recrutamento e treinamento em 2027 Valor Econômico",
-   "date": "2026-12-22T22:10:05Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2a62b8da21b8ce0e",
-   "title": "Avanço do registro digital de imóveis pode reduzir barreiras para a compra da primeira casa própria",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUU4xOFR4N054NHg4MFVSSFl5Ym9vdG53Y1RIdzV3VDhXd1VzYTBrR1hneG9teEZha2ZlSWJSX3VKQmdndUFCbjEyaHhaUXZRZzZ2U3puOXZJdXd0MV9wb1ZpSnFjWTI3Yk1XNWlHbnFUMTl4c3FJVUlmMjBNN2gyZDV4dWxpY2QyR3VtLWhMV1VXTFIyeUUzcDVEeU5xSklybzdrLWZwRUlMVVVIUjM0bEpYMVlna2h6bkRTYkFVSlN4cy1VWW1LWVlWNXdBdTlrT2JhTWlVQzJJSmplbFh0ajBTSUlxdFRhQlY0V1FEcnV3TUw2NzlvZmd4OEFHRTZ5YTZV0gGSAkFVX3lxTFB5MkxaNTFYRmNuNmFPeG5UX1BnZkhxVVJoZHJWX2twR0lPYjFUQ3d3Y0x5V1QtdmxtUjk1YVAzODh6V3VRQUJGVDZOVlUybDRYQTZOaTdKRzk2c2V6Z2FBcFplbnlfaS1iam5lejNsV0pXdU40SFQzZ1Y5dnh4SkgyQnJ3TW04b0o2OE5RVzY3Y0Z6c2FlYjNJSlVWaDV4b3dQWWlSVUJTdVp4aFRXR3QxclhzRTdCQ3JMd21uMEY5aURYQ3BhSk5mRl9ZTnMyd0NPd0F0ZE5GTUJ2UHZLUlc2V0NTTU1jSjZUTUJWV0FzZ3FxcG9OQURHZ3lvdHhLbWpzbDl1MnFQVk50LWZqb0s0eFE?oc=5",
-   "summary": "Avanço do registro digital de imóveis pode reduzir barreiras para a compra da primeira casa própria Valor Econômico",
-   "date": "2026-12-22T21:29:05Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a992301950b3d692",
    "title": "O que acontece quando a inteligência artificial deixa de responder e começa a executar projetos?",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQU50SzdsNV9nVWtISC1jbUVWNk91T25kZ0tZME1DTERaZGYyWWItdmdiZnNDS2JhZFoyMEtfVGNkTi1WMVVncTRqWWtEN1EzQ3ZRS1I1amxpSGU5cFNGcEd4ODAwVFNKNTZtcHdlM1ROWGhWM0F6MnZhcUVqTXExakU1RUk1dV9DcFd0REVLdXl5OE0yWlZxNlJ4MzJqblpDUHVHSWZiOWh2bXFRaHM5SnRMcEJVaERSdnNOUmhEQnduc3pTWkg2cHliUkRQQktmR001ZFc4bDdiZGNndXk1VmtKSnBZcUJQU1FMak9rY1BGYk9PVzcwcEVrVjhtQdIBjAJBVV95cUxQUU14MzJVRkIxdVloUlpxYldpY0RpX2JHNERIUGE3VlktdEl6MFRuVTA5dVdPOGxPNUlGd1R0eGRxUlhPV0NSUF9raENkVG1fUTZlVEJHRF83d0stMEtObmZyWEw1R0JDSU1ZVHYzcFhYSG96Y19lWkRmcEpjZHFuaEN1UEhDbTA2OUR6ZzF6WUpzOHlxX1RWMUNodHdWSEtTUGdWM21obXotcl9vV0VwUUJMOGZwQ24yRjNuSmJjQWdaTVAxZ3Q1RjZuOGdWUXV4RHN0c0xxYjF2ZElLeGJCeFJ0Q0wxOXBubms4cDhPUnZCLTNyZWpDbTl6RHlRNkUtc2plemx2WVNWWTZW?oc=5",
@@ -10592,18 +10284,6 @@
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPV09ZbWxTcloxRmppWko4VWJ5MW51S2VoMzdXQ3RfdXNSdmZiem1yVDlMR0hRTGZ1MW04aTA5OGhoRUZWc3E5TWlEcDFOcnU2T3lYYjZFN2o0R2ZMVlBJSmV6OTdXQ0dVU1JyclRTWWp5a2ZvM1E5UUtORVVEM1ViR0ZVbk41SzVhbEJMTHhrdXJ2eVRtVGtiRk52S01TNS1QdklocDVKRGVuMmY0NzZ5elJJTTBaODFnMTdlTlpZdHZPZ3V1TEpJeWxDV3dBM082UTlwbk9sMUw3LUlieFE5ZkhOM3hyYTVQQ1pzb1FpdlpERnBtMXBBRlloeDJDTURnQVRGZzBnUnVBRXpmQm9tNDFIVXA3bUlMaHozZURNVjhrZ9IBsAJBVV95cUxOZ3hXUW1NSTJZdDNWRHNqWnBlTU52MnJBNDJ1Q2ZJQm5oTmdxWHdCcGxud2FhUFp2ZHYzdFl0ZzhJOUMxbUd1dnJsRUgtaEhEV29vbS1BcFJUMmh0N2swd2sxQU44S3hfd01sdjRIVDZSN203SlNaZWpoS3BfNFFJYmx5Ul9Nb3lxemhTbW9mSzd2VXZETzBVSFBqVHRvcl8tNzkyV2xwUnRscDh5WVNqZ3B4OUc0ZlFDaV9vMzdqaEFNeFp6bTYwMWxLcW9HQVVNUW92Q2RqY05VRUdaYXpmbk95NnZDWWM1bkpQeVc4NW4yNlBFY1JKdGgtSllQdzdwOHVjZFJ2bXhxaXJ6X3E1Mzhlbm5EQVZ1S2tsVW5uLVExTTFybkdDTlNLdlNETDJx?oc=5",
    "summary": "Inteligência artificial mudou a forma de procurar emprego; veja como utilizar a tecnologia para conquistar uma vaga em 2027 Valor Econômico",
    "date": "2026-12-22T22:08:27Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "56d45b9f24b818cd",
-   "title": "Com mais de R$ 400 milhões transacionados, Pedágio Eletrônico amplia atuação e passa a oferecer pagamento de IPVA, licenciamento e multas",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQaWMzTGo4dGxQN0lOYlY1dHRLVlpmUHJQSzNZZndqRVhaSHNqNnA2ZlJXbl9JVW9FVkhCbHdDcTAxMTlha1dpaVFpTFFpYmVQdlJ6c2JmbEdHZGc1bXlldVA2WDVKVGd4YTlNU0V5ZFE0UEE1SUNXRHM5TkQtdHR0dVI3cTN5MWtfbE9JQS10TmdtT1hCQ3dVMlVCYlZSMmZPVFlTOGFMdExLQWlYMkhYUHJXNU1pbDhvd0hCc3M4VktjSG84clZOUzMwMWhIcmFjV0RaTGNZX0hMcEpxQlJCWU9jM1VkSndnRFk2VzZ6eFotaHo1dENMeEZlOUJpaUJvNTEtRUdYMFlRNnl6dUhzbnBFWTRGQ0dRbjFYeXBVN1pMODJiQS1TNVRMZzhmclRLblHSAcACQVVfeXFMTUJmazhETEZ0ZmlabVU1aGc3UHJvdkh5Sm5PbnVTSXhBVmZSTmhjNG9EMnU3M0hxQjFUVnR4SDVZaDFBSnhna2dwalNNbzNIci1fUEgtZ0U5cm55Q1dlQ19JN0Q5YktxQTYzdjgta2tLQmNTTTNibHBRVFlNbzlCOGJHMXB6R0VNNHlEbHQySDd1akpRSm1IZ0JSXzZIMGxyZzdfTUYtUWo0TUwwOWMtdkNhM0pnQTVVVlVLZ2o5aWpMR1VBaW5hN3dNWEw2LWl4TEpzay1tZEdMbmV4bW9oVG4zUjNZaXRXcmdaSGVuRnNzcEFSTXluUkVKX25fZ3NCX3FjaWptbUtObDJlVXZWNndRYV9ubU9zQkxQYWhzek96dThaUDF6NE9JYmpkZ0NSQ28zQjB3YkV6ODBaTjNFUlQ?oc=5",
-   "summary": "Com mais de R$ 400 milhões transacionados, Pedágio Eletrônico amplia atuação e passa a oferecer pagamento de IPVA, licenciamento e multas Valor Econômico",
-   "date": "2026-12-22T21:35:06Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -10671,18 +10351,6 @@
    "region": "brasil"
   },
   {
-   "id": "d56f3cffc9d61178",
-   "title": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes | Brasil",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjJSemVYX0dCU1dZbkJqUld5bDdsTTduWS1BMXRHSjF2VVNCcWV1dDNjcVFUWC15X3VLRHNJcVUyczZIRnhBaVRHYUxkdWlYVzV6Mmg0SXR1U3Riblg4V1BwZFdfSnlRaDBtSF9icVBoYzhZVFBVdWhfUllxc0djU1o2T25iVXF1NW5HclkxaDdDYjItcW8xTWxRVlc2LWxkOEN1VDZYa0RoYkFoUFA3WjdYQnhuVmpFSnNzWlhfMFdRc0s0OHUzS210RWJ5TUVrQy1oa193NXo3MjBVcUZ2Q2lJU3V1YWJKMmRzT1ZqSW9WbnEzaFF4UXlPUWlaSll0eXZGOWNlbw?oc=5",
-   "summary": "Laura Carvalho deve comandar a Secretaria de Reformas, e Bráulio Borges deve ser adjunto de Política Econômica, dizem fontes | Brasil Valor Econômico",
-   "date": "2026-12-22T20:56:49Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "2fab0f0ff15c3c6e",
    "title": "TSE admite ação contra chapa de Lula por suposta exploração de programas sociais na campanha",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOejBuN2kzZkY2V1BfMjA4U01HbkJVZGt1SVVZWG9ZU2FBQ19JNjdUb2hzX25aWVREN0wxMTE0Z2hONHYzRkkzMlZPQm4zWXFoUkpfdDFBOFU1Z055Rzd2RGhkU1dGWkNIbDlrMXpFQnl5S0IwWGtVRGgwVVVDS1ZkaWVwWjNkV29MQy1QRGQ1ZFB4cGNxR1hxVW52a3dKbUVsVXVoekIwRDNoSzlWQ1NLZHNHMVBEY0kzUW1GbEtFOUIxa3o0ZUJkZXZyNjNnY0kzZ2liUXdJdjNYNV9YUWppRDBZaWXSAfMBQVVfeXFMUFZlQVBFREI4QmxLVjh3TzRWUThYb2pJZDJoRDZKdUxKaVdudVNZcU1GQnExb1hLX09PZ1NrZkJXdDV0VC1Fd29zU0NtV2ZDc0VCMExnWXRMQU1zS2M4OG01UnNrQ0oxZ0hZbkZyT1JzVy0zYjE4STNxQkcyaFBWbEl1M2phbnhjdVZEODFOZUJpczQyUFI3azE5LW5JV1gtdlRXbTJKdHpCa3ljTXp6bWZqNVlKckRWWTZXX0duMlB1djhSYjNXZ0ZxeFEwRDlXWGRTaHlLWDE2Y2EtVDVXZmNCTXNJNXYwY1kzSmxZSkt3ajVr?oc=5",
@@ -10703,18 +10371,6 @@
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e1e93eaac9ef7389",
-   "title": "Fechamento do mercado financeiro: Ibovespa cai 0,86%",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWZWSXhabDhVWTZZM0lhbFJ6RUtjckQzcFpMdG16QldweFN0a1NvbklIU3FMRVRzQlNERlRsaGZvWWZwWERnUmZIX1ZFbENMc1ZjUXVEVVVUbkFJbXpURXlqQXlrejczS3FiUnRtRmw5Wk54WmQ1RkRaRmxsZkZidkJZNVZUWk9kVm5fVkZjYWJyaTVmNEdaVHJ1WTV5UnNJWnF3SUVrbG9nUVJVNFE?oc=5",
-   "summary": "Fechamento do mercado financeiro: Ibovespa cai 0,86% Tribuna do Sertão",
-   "date": "2026-12-22T21:32:00Z",
-   "publisher": "Tribuna do Sertão",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -10791,18 +10447,6 @@
    "region": "mundo"
   },
   {
-   "id": "4fbfebd1275e277b",
-   "title": "US FDA approves Viatris' non-opioid pain treatment",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
-   "summary": "US FDA approves Viatris' non-opioid pain treatment Reuters",
-   "date": "2026-12-22T22:15:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4ab3245786e69be0",
    "title": "Britain's RAC to abandon near-term IPO plans as investors sell out, Sky News reports",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY3ZmMjNJVm9QclZmSzM3Q2p3VVJpeDBDVGpTMWJIM1JNX0wtaFU2UUNKS3ZTNUhHUHVJZjJieTVxV1Ayc0lyeWNMQmpsMEJja1ZkWTh1bWRkVllSSXpCQTE4anR1cld6aXlOYXNRZm5hLVVYWUhtbjdlOUx2ODFsWnV3UVQzM1dab29CY2pua2dQWTJZM1U4UzBJWURlSDRhOWpKRVpVYkhONjNpRDJvUVFUNjF3cEw5bXBjamI4N09FREN0R2xKbGFYY1k?oc=5",
@@ -10810,54 +10454,6 @@
    "date": "2026-12-22T22:11:13Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "29e255e7b8cdec9a",
-   "title": "Colorado rains down school-record 19 threes on North Dakota in rout",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMEtydEpVc3MtQnh4S1RoZTV5NUxHeWkwMVdobzUyYi1IZTRycFF1LUx0NlFZRmF6Y3d0Y1pxalB0am1hV2VDWk5DU01acWRycnZtdjhKbzNKQnNOSXZ6WkdvaUsza0lVY1pRQ1lEU3d5THpHdzhaR3JzMVJyZ0E5YktvQUZfRThzR1U0UGgwNkNsNWVINDlneUY0YXd5dklkck1KdVZXcFNnMDNyaEJqV1VhWnhGWjV4VzEwdQ?oc=5",
-   "summary": "Colorado rains down school-record 19 threes on North Dakota in rout Reuters",
-   "date": "2026-12-22T22:16:14Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3af4ebe579524f09",
-   "title": "Cornell, Georgetown, Notre Dame to settle financial aid antitrust claims for $113 million",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjFlUVRhNWFEUE9tM0lrek9rVlQ0cGk5RTNhd2dwRGhBNUZOSmJOVUNMRWtzbTBsSkRHa01zN0VpMGNzYUFhOHJFVW8ya0JVdWdDN1dlM21VTTNFcV9wSVJwd1pVdzFzTmJTSjJkZzRZa25OX2VCRGs2TG5nblFENzZaSTNLZ2tWdkRfWVVrSWVRYTJIY0F0eEMwbG9xS2RtYkpTSUFtdUIzd2IyUU42VEVGR2dOWnJLVlFacm16V0dnd1VpS18taFhuTHg?oc=5",
-   "summary": "Cornell, Georgetown, Notre Dame to settle financial aid antitrust claims for $113 million Reuters",
-   "date": "2026-12-22T22:08:12Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5907117869570aaa",
-   "title": "Streaking Victor Wembanyama leads Spurs into battle vs. improving Nets",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1ZpbkRaRm1oWGRsWXF5VDk5bGhOTzZDRmxfTDYwM24wMEJ3WV81cWpPYUlEakQwZXRUT3VSQVVhMEItUEpySW9Xc1BFU216d3d6WG1ON3RQZ0h1dndxUGRYMjZvajZFSUdGZGRnR0gxQnB6cDUtU3p2VlpLVElvdG9SQ1pndXc3ZHdYb0lMcWVkZVJ2bWZTSXBITDJZckhOaFdDX1AwbkJLWE8yTTYyb0FVMTJxRTg1VG9NZTNPaEpkVVV1YTcw?oc=5",
-   "summary": "Streaking Victor Wembanyama leads Spurs into battle vs. improving Nets Reuters",
-   "date": "2026-12-22T22:07:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b251cff2d4d1538a",
-   "title": "Texas’ Ryan Wingo, Wake Forest’s Carlos Hernandez headline Rose Bowl CFP quarterfinal",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTS1vd2hod2FPSzJ4ak84UnNUd3pZblRPWk5zNEwwNVN3dzcwam5YV3JBR2U0UWt5RlRSRnlHblJDa1NxRXpleEJNbG9ycWZZdnl2SENRNks5VnMzU0RNbjN0eVlDRVg3RmV1RWpBV3NnRExiWWdGWExjamctVFp2NTdSSmNYejA?oc=5",
-   "summary": "Texas’ Ryan Wingo, Wake Forest’s Carlos Hernandez headline Rose Bowl CFP quarterfinal AP News",
-   "date": "2026-12-22T22:13:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -10923,47 +10519,11 @@
    "region": "mundo"
   },
   {
-   "id": "63f6876a06429947",
-   "title": "‘Mr. Irrelevant’ review: David Corenswet displays his winning ways",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOE15bGhheFJvMHpRLUJrWENKcGI0WnhaZkxIcmloamxEUzNuSU1hVGFkalFwM2FNaUVUbWxZY3M3NkEwbExjTk5pTzFKd1JjYWlZakdoejFrTzZsWXI4STVRWWhJd1djSTlLczNLcFQ2N0JPQW1zLU1zTEt1dHk2YTk5eHEwbzU5MWlzbGlJdw?oc=5",
-   "summary": "‘Mr. Irrelevant’ review: David Corenswet displays his winning ways AP News",
-   "date": "2026-12-22T22:08:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4a124189ffe45dbf",
-   "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-   "summary": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season AP News",
-   "date": "2026-12-22T22:08:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "772b2d888e03610e",
    "title": "Georgia's Stockton and BYU's Bachmeier bring similar rugged, cerebral games to the Peach Bowl",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlpBSHZnYWQ1aEZzdXNtMnp5OTN6eC1tVU1NVmFQT3RQclZ0S2htZG9WOGpMSTA4UWROYlE3U0ZidjFieWloYjY2NXpQcGZtSWNlbS1FWllSbGNtOHVhQkNDbzM0NnFObHNEcmlHNzVuVFNLZm94Vk5PSU84S1FjRDR6YU1Db0VySU85MEJ4VHJFSk02aE5uazI4aVNfLXUtZ2FXdU1ZUUxtd01EX19jbV9QQQ?oc=5",
    "summary": "Georgia's Stockton and BYU's Bachmeier bring similar rugged, cerebral games to the Peach Bowl AP News",
    "date": "2026-12-22T21:23:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "30f9e7923e50a8f7",
-   "title": "Titans induct Chris Johnson into Ring of Honor during private ceremony in Florida",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU0pRT0pJV2hFYVdEOHhwOVJEdkM0RHRMeS1aOFY0bkozLVNtWWxMa2NPTE41SmM0ZEk5Sk1Zc042YmgwR0kwQ09ZOGkwZkVJZGJaUTlrbnU1V2d5V28tYmlNOVg5amoxZGY4STdrNEtacm9vUHhOWDIyTXlieHk2ZHcyWkRnRFhkZUE4Ymx6djluR3VI?oc=5",
-   "summary": "Titans induct Chris Johnson into Ring of Honor during private ceremony in Florida AP News",
-   "date": "2026-12-22T21:57:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -11007,18 +10567,6 @@
    "region": "mundo"
   },
   {
-   "id": "87642be129a25fa2",
-   "title": "SpaceX’s Starship fully caught upon Earth re-entry for first time: ‘It could not have been more perfect’",
-   "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
-   "summary": "Historic capture marks breakthrough in Elon Musk’s drive to make space launches cheaper via reusable spacecraft SpaceX ’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously, for the first time. As it was grabbed by the tower in Texas, it marked a breakthrough in owner Elon Musk ’s drive to make space launches cheaper through ⁠fully reusable spacecraft. Continue reading...",
-   "date": "2026-12-22T21:31:11Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "7257cffe4654b95e",
    "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
    "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
@@ -11036,18 +10584,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
    "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
    "date": "2026-12-22T22:17:06Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6198be67f685cc52",
-   "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-   "date": "2026-12-22T22:13:39Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -11127,18 +10663,6 @@
    "region": "mundo"
   },
   {
-   "id": "15839a10380868bf",
-   "title": "Governo não encontra novas manchas de óleo no mar do Nordeste",
-   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-nao-encontra-novas-manchas-de-oleo-no-mar-do-nordeste",
-   "summary": "As equipes federais não identificaram novas manchas de óleo no mar nas áreas monitoradas do litoral da Paraíba, de Pernambuco e do Rio Grande do Norte. Apesar da ausência de novos registros na água, equipes ainda encontraram pequenos fragmentos do material espalhados pela areia. Nas vistorias realizadas na segunda-feira (21), os resíduos ocupavam menos de 1% da faixa de areia nos trechos atingidos. Notícias relacionadas: Novas manchas de óleo devem chegar ao litoral da Paraíba. Satélites indicam mais duas manchas de óleo no litoral do Nordeste. As informações constam no relatório diário encami",
-   "date": "2026-12-22T21:58:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d227aebc3f854917",
    "title": "Rio espera receber 1,1 milhão de turistas nas próximas duas semanas",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rio-espera-receber-11-milhao-de-turistas-nas-proximas-duas-semanas",
@@ -11161,18 +10685,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "183d0e5aa8689aba",
-   "title": "Trump recebe novo premiê de Israel nos EUA: 'Me parece simpático, mas ouvi dizer que é bastante durão'",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml",
-   "summary": "Trump recebe novo premiê de Israel nos EUA O presidente dos Estados Unidos, Donald Trump, recebeu o novo primeiro-ministro de Israel, Gadi Eisenkot, em Mar-a-Lago, seu resort de luxo na Flórida, nesta terça-feira (22). Eisenkot, que assumiu o cargo este mês após destituir Benjamin Netanyahu nas eleições de outubro, foi recebido, na entrada da propriedade, por Trump, que falou aos repórteres sobre sua expectativa para o encontro: \"Me parece um homem simpático. Ouvi dizer que ele também é bastante durão\". Donald Trump recebendo Gadi Eisenkot em Mar-a-Lago Nathan Howard / REUTERS Para Trump, a mu",
-   "date": "2026-12-22T22:20:09Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "29a1bf713081b0ad",
@@ -11355,60 +10867,12 @@
    "region": "brasil"
   },
   {
-   "id": "ba5bd9e20a32eac7",
-   "title": "Dólar fecha estável ante o real com exterior e inflação no foco Por Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWpQbTBaTWFlS2g5ZlFlV1RoQkpaMjMyeFk5RWhZY1lyU1E0eWFTSk91dVFOaF9VYlhySzV5SHlLbkxrWjhWcmpmVzY2dlZleTV2bUxtVExhUzZYSTVHb3Y0NG85NG5BbzZ0TThteDNoZU9sYkdHTU9mNmFRX2FLdlFzZEd2X3pZTTdfQVZLVWFYWW9QamNLbk4xa2VyLTlSZjdiV2dBUlpyWDR4cXZ6SEh3?oc=5",
-   "summary": "Dólar fecha estável ante o real com exterior e inflação no foco Por Reuters Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "date": "2026-12-22T20:53:00Z",
-   "publisher": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fbb6a17c9623b83e",
-   "title": "Dólar fecha a R$ 5,65 com mercado à espera de dados de inflação no Brasil e nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUNBZHVEVEhjbGkwUVduRi03WW5mUDFNaHNnU3hFVVVBZTRvdDhnemNGSGV1YTctX2I5N2cwWXMzT2drd1pZSjJjbFdpd2RYdmhaWWo1ZXNwMGs1bURsLXZhR1ZJSmVRU1l2YlVnSS1KbWdneHRCdHBHTjhabWVGb055QVV0R1lrNHlzcDMyZkxER1p5ODlxdjhxNEJlTi1hU0dTZHRNcnZVY2U5Y2ZFakVkNG8yZDBNNXc?oc=5",
-   "summary": "Dólar fecha a R$ 5,65 com mercado à espera de dados de inflação no Brasil e nos EUA Canal MyNews",
-   "date": "2026-12-22T23:00:00Z",
-   "publisher": "Canal MyNews",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "701d10363484ee74",
-   "title": "Dólar fecha estável e Bolsa recua com incertezas fiscais e pressão externa",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcXg2ZHUwMnR0UEtvbWo4bGd5bVJrVnc5eFdRTHpBVU04MXg2RDI1YTVDVzB5c3pWS0M0WXU4Sm1xanljUnVNYnBNXy1wR3IxcjNmb3ljVXBaeGpRUzEydlZJb1VXVVZvV2JXUTlYS2RKdUNPU05qbGEzWElLOVd6MFJva21iRGpCUk1nYnM1bU5KS1ZtYUoxaHM4TlNhd0xxNGt5UVpNaExFdw?oc=5",
-   "summary": "Dólar fecha estável e Bolsa recua com incertezas fiscais e pressão externa Paraíba Business",
-   "date": "2026-12-22T23:00:00Z",
-   "publisher": "Paraíba Business",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "46b2197f37144b85",
    "title": "Financiamento de veículos no Ceará cresce 10,3%",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaXVkMnAwT1pvUEdzdjZEeVYweEtSdmRfTzJUZ25jZVFOMUdKQ0tLcUhjYVF4UXJyb3ZFVkVoOHhnemJadkR4Ni1rNzBJZXpzb3ZiVmVJQVFyNjVmMkVpMFhSbkZFRDAwSmM2MmxjdGpHZE5KRHNTdHVnUG1PU3hHNnQwRGdOSW9CemJGbm9SZVRENjQyajlXVVdSQXMxTmVyWXBCNzV2Z0hYVnhOSnJfY2NYc0s?oc=5",
    "summary": "Financiamento de veículos no Ceará cresce 10,3% Portal IN - Pompeu Vasconcelos",
    "date": "2026-12-22T21:47:00Z",
    "publisher": "Portal IN - Pompeu Vasconcelos",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d001fecca3fdbbca",
-   "title": "Ibovespa fecha em queda de 0,86% em pregão de baixo volume",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWljUE9CcEpxNkhqZ0J4MUQwRG03WGsyY1E0c3pHX2I5dEdJTTU4X1lIbk5EQi1VTXhhU1QtYV9nODN4ajNXY0NWUHB5R0djVTJ5dU9pV1VUdEhfcVBtTWhqbXQtdlVvZm1nZjlSRzVXOFc0ZmZ4LW9ZSDlpcEVNRGFlVm42aExPVUVrNmZucWFZTDhRUGkwc1gyVWVwX1BqXzk1dU1iMzI0MU9hU3A0T1o1WWQxOWNN?oc=5",
-   "summary": "Ibovespa fecha em queda de 0,86% em pregão de baixo volume Tribuna do Agreste",
-   "date": "2026-12-22T21:46:00Z",
-   "publisher": "Tribuna do Agreste",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -11511,30 +10975,6 @@
    "region": "mundo"
   },
   {
-   "id": "e6d2c9a6d660077b",
-   "title": "Trump administration backs antitrust challenge to Bayer's corn seed practices",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU1AxQXViMmJKSHFGQnlpak5jWmdOcDNOUWloY3AyampEYzZvZDRWOWVodllldkZnS0JUaDlsd2MwamxIaURESFNmY3ZoSzg3bkJsRHdwdTVpVnRBaEtIX2JYdGN4VWtDazYwZWJ1NlNpclRaSDJnLU0wZGpYdEdLLTRsLW15T1BUdEd4aHpZVzJrQXFUQmc4YlM1N004Y0ZQM1drMHhla1hTS3MxaUItZzdIR3RLZkxxVUQ2SklsYnpYdi1h?oc=5",
-   "summary": "Trump administration backs antitrust challenge to Bayer's corn seed practices Reuters",
-   "date": "2026-12-22T22:36:35Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2f38dcd4796e3468",
-   "title": "Transfer roundup: Texas A&M WR Mario Craver hitting portal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMzQ2MF81VW96VkdFa1d6Ry0tNEFQMGF3RHF3NlRUTHY0MW5BUEJkcjd3MW0tbXpEdXB6QmNTeE14di0wRndJY2FtVHBkMHZCMmMtOW5qcXBneGdLRDQ0YjdZYUZMTjBENWxXX1owam1hTTJfNWZiZ2hEaUt5aG1JWDQ0NWNOQUljeHd3TzZMUzV2elpxWTFfVkIzQVlLYkU0dTAxWEtaYw?oc=5",
-   "summary": "Transfer roundup: Texas A&M WR Mario Craver hitting portal Reuters",
-   "date": "2026-12-22T22:45:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "57f4ce97a7ec0d93",
    "title": "US judge blocks New York City delivery driver protection law in win for Amazon, Uber",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOW1RTkdULWRwTXl4YVdJemcwQkEtZ3BoS1NRcUR4RjZEZVVteDZudzJfamtTX0x2Y21VM3BmMS1keERTS2ZlbVlnN1NiY2VGbjVDcmRBWENxYVZCb2hvNTN1WTVZT2JSLThHempuNGIxdHdGbWxkTWptRXYwTE5icmdWcm1mcnBlSmxpS1R6bzdDRWVQSk5Xa3pGYjUxRlFXejAtcU15bTlxNktnN1RoWjRjNmpJS1dIZVJpSTFJYXdxaWNDUzAwOQ?oc=5",
@@ -11607,18 +11047,6 @@
    "region": "mundo"
   },
   {
-   "id": "40aed50f3bfb23f4",
-   "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVdrbU0xbHNMWTFWRDc1c2tfRmwwSmdVZS1vM3VXcGgzT25EbjFYYXo5ZHMyNWdxTFVYSXFkTGNuT2tpX1N2dlNnYTNPcFlnX3gxRHZod2lvS1pRZE1wbHBqclVQdG1pZDJvSWs2Qi0yc2JFbm9sTzZ4cEp5ZGlYNlowMzFyakpWU0FUTVpNSzZPWmxFdmd3RENOcllZN3VS?oc=5",
-   "summary": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98 AP News",
-   "date": "2026-12-22T22:45:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "72a2175238a1e3b0",
    "title": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNktxVUtNdVVqQ2hjUmNJelFYRFBkVlRYOUx4a19zVGpkRHVxVy1UdEh3d1R2THExNHBIMXVFaDV3dkctTkhWZm1qWFhjelEwRTM1Y3ZBalVFRzJwOERGY25CMVM3U1ZZZV82SnFmQ1V1YXdCQWhXUm8tZDB5cUJ5N1JncS1ka1BMdW5hQ2xkTlBxRHhGcDgzWUR5TEUtTGhnazRiYUpMTFU?oc=5",
@@ -11655,30 +11083,6 @@
    "region": "mundo"
   },
   {
-   "id": "f13728ee8e8f5ed5",
-   "title": "Donald Trump greets Israeli prime minister Gadi Eisenkot with warm words",
-   "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-   "summary": "US president welcomes new leader to Mar-a-Lago, with private discussions likely to include ensuring Iran does not acquire nuclear weapon US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot, to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza, and violence in the West Bank. Trump has spoken positively about Eisenkot and indicated he is not ready to back Netanyahu’s protest campaign meant to weaken the new government, while looking to maintai",
-   "date": "2026-12-22T22:55:51Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e4c1552b21ae8d2c",
-   "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-   "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-   "date": "2026-12-22T22:55:17Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "1007da4798cca7a3",
    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
@@ -11689,9 +11093,429 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "0f49cb59db2f1eec",
+   "title": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+   "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/zanin-antecipa-voto-e-stf-tem-2-1-para-limitar-decisoes-individuais",
+   "summary": "O ministro Cristiano Zanin antecipou voto nesta terça-feira (22) e acompanhou o entendimento de Gilmar Mendes a favor de limitar decisões monocráticas (decisões individuais de ministros) no Supremo Tribunal Federal (STF). Com a manifestação, o placar passou a ser de 2 a 1 pela proposta que busca impedir que um ministro suspenda ou derrube, individualmente, decisões de outro integrante da Corte em processos diferentes. Notícias relacionadas: Gilmar Mendes vota contra guerra de decisões monocráticas no STF. André Mendonça suspende julgamento de decisões monocráticas. O julgamento está suspenso a",
+   "date": "2026-12-22T23:39:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0aba6fb8e769ec54",
+   "title": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+   "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/prefeitura-do-rio-preve-calor-de-40oc-por-ao-menos-tres-dias-seguidos",
+   "summary": "Os termômetros podem superar os 40 graus Celsius (ºC) na cidade do Rio de Janeiro nos próximos três dias. A capital fluminense entrou nesta terça-feira (22) no nível de Calor 4, acionado pela prefeitura quando há previsão de permanência ou aumento de temperatura já muito alta, entre 40ºC e 44ºC, por ao menos três dias consecutivos. Por volta das 13h30, a Defesa Civil municipal enviou um alerta severo aos celulares da cidade para recomendar que a população se hidrate, evite exercícios nos horários de pico de temperatura, das 10h às 16h, e use roupas leves . Notícias relacionadas: Com 34,9°C, Sã",
+   "date": "2026-12-22T23:11:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dfa3efbdf127454c",
+   "title": "BC comunica exposição de dados de 471 mil chaves Pix",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "summary": "Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: nome do usuário; CPF; instituição de relacionamento; número da agência; número e tipo da conta; estatísticas de fraude do usuário; chave Pix. Notícias relacionadas: Celina envia à Câmara projeto para executar reestrutur",
+   "date": "2026-12-22T22:49:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "018c19ed35f8926f",
+   "title": "Por que mulheres no comando do Banco Central Europeu são uma raridade",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-que-mulheres-no-comando-do-banco-central-europeu-sao-uma-raridade.shtml",
+   "summary": "Christine Lagarde passou boa parte de sua longa carreira promovendo a igualdade de gênero. Mas, quando seu mandato como presidente do Banco Central Europeu terminar, em fevereiro, restará apenas uma mulher no Conselho do BCE, composto por 27 integrantes. Leia mais (12/22/2026 - 20h53)",
+   "date": "2026-12-22T23:53:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dcd7bfa7b650a87a",
+   "title": "Gilmar Mendes critica Dellagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml",
+   "summary": "O ministro do STF (Supremo Tribunal Federal) Gilmar Mendes publicou em seu perfil na rede social X críticas ao senador eleito Deltan Dallagnol (Novo-PR). Leia mais (12/22/2026 - 20h32)",
+   "date": "2026-12-22T23:32:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "36fe48ded3135714",
+   "title": "Governo Lula encerra impasse e aceita indicação de embaixador de Trump",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-lula-encerra-impasse-e-aceita-indicacao-de-embaixador-de-trump.shtml",
+   "summary": "O Ministério das Relações Exteriores brasileiro informou nesta terça-feira (22) que o governo do presidente Lula (PT) concedeu o agrément (aval) a Daniel Perez , indicado pelo governo Donald Trump para assumir como embaixador do país no Brasil. Leia mais (12/22/2026 - 20h24)",
+   "date": "2026-12-22T23:24:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "e0b9b51c41df7af1",
+   "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+   "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Daniel Perez, deputado na Flórida, recebeu autorização para ser o embaixador dos EUA em Brasília; já a embaixadora brasileira em Washington, Maria Luisa Viotti, terá seu visto restabelecido",
+   "date": "2026-12-22T23:52:20Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "945e791302355e29",
+   "title": "Quina hoje, concurso 7193: confira o resultado sorteado nesta 3ª feira (22)",
+   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7193-confira-o-resultado-sorteado-nesta-3a-feira-22/",
+   "summary": "Os números sorteados nesta segunda-feira foram: 55-57-79-78-21 The post Quina hoje, concurso 7193: confira o resultado sorteado nesta 3ª feira (22) appeared first on InfoMoney .",
+   "date": "2026-12-23T00:12:44Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "98571fb5478ef037",
+   "title": "Lotofácil hoje, concurso 3861: confira o resultado sorteado nesta 3ª feira (22)",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3861-confira-o-resultado-sorteado-nesta-3a-feira-22/",
+   "summary": "As 15 dezenas sorteadas nesta terça-feira foram: 15-18-20-11-03-17-08-12-04-10-05-16-02-19-09 The post Lotofácil hoje, concurso 3861: confira o resultado sorteado nesta 3ª feira (22) appeared first on InfoMoney .",
+   "date": "2026-12-23T00:07:50Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d57ee0c39ee4dc56",
+   "title": "BC e CVM vão coordenar ações de regulação e supervisão de ativos tokenizados e cripto",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQemtLMmVsbVp1aXJkVXpEVFk0c1VsSS1IRHJESWJHX3V2eHVkQVM0c0QtTEVjb3RpQ3padmY3SGozT1JRMGhyQm5TUjZ3U1E2U2dDQVQ4MHBUbE5aNk5PTHVERFVVT0dER0pVOGw2QmFVaS1POVpxR2tVRnN4SHBOMEZaZVZCb1Z5Sk5Ccy1yMHhJZU9LNW5LM2xlV2ZIeWNzeHRES2dBdDAxT0RNTXNqMXFKR3Uwa01sSktDNlRNVU1OYzNIZXExanZ6NmdGY0NWV2tlUGQtYjNEUXZaaHU4NlpMWHnSAfMBQVVfeXFMT3c3THJPeGlXc2RLNzJYa0ZMVE14OGtQWHFqaDN0NFR4QWtlbXotVVdnZDYzMk1iNGR4YkIzWG1YejhURHhDZm1LNGpHOGJZekZmYk1scDZzOE03RXJ6MFYzS3hVSkZHSHBkNnl2aGk2SG1jU01MS2MxTGZ3eFVFZ05HUkczdms2OWtwbk95RWJpZWNQbGVJbVZGYTQxNHRrZ3NLQnZWbEo1OG5yZWpjYnc4UHoxcmtuYm1HUzdWakxLcFVjZEpMYVdZZXN3cFNOWnlDeWVJQi1Cb3A3TkhYUkE4NjhwUWVwb0c4UXBNSGhWYXZv?oc=5",
+   "summary": "BC e CVM vão coordenar ações de regulação e supervisão de ativos tokenizados e cripto Valor Econômico",
+   "date": "2026-12-22T23:42:17Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "26f7928fc67c3018",
+   "title": "Shell obtém licença para explorar campo de gás offshore na Venezuela, diz agência",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPai1NOUtIRVQtOGdVc2tmYjJnM0luOHdFZ2VuaW95M2ZfQXNtbmxJNktMamxyT3JJemJlNlFHQUlGQjR4dzJ5VzVkTnQ5cGxzQWF4MGNPNjEwVm1SXzBjaU84YzdUdlFjbzRSYko4TF9Kdzg2MTJrT3JlT09xc2hjMWRoMll3Sm1uN1RvQmZMcUpIQmlzSmVfTDYxZTFSTGFqLUhsb0o1TFBvQWM2Rm5hUGtpMHlSVFRoTEg5QVB4Ml8yVUYtVWZzeDFzTHJpT3fSAd4BQVVfeXFMUF9HT202V1B1RUpSY1A1UlBNZl9WWEM0SncyVkVPQjF1UTFRUEZTWWIwQWhNWWtXVHZFaXpjd0lqN0ZjN2ZndnJSRHp5cEI0RnlJMlRYT01mTWFmb2JjY3IxOFdOc1BaOURJVm5iMUdjaWpRdVJsZ1RDRU81c3JmdHJiNGV3Wk9palhzc1ZzYW51V0hybDBxdEpkVTZyYzFwMDNrZlJ4d045bTExT200cGNEa0VFT2JESU5MT3E1VE1fYWZURzhBeVVVVVNIZzUybVNITk02eXZ3NHVteWln?oc=5",
+   "summary": "Shell obtém licença para explorar campo de gás offshore na Venezuela, diz agência Valor Econômico",
+   "date": "2026-12-22T23:28:42Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4a0bebbab0415535",
+   "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+   "summary": "New US chip bill threatens to widen tech war pain to suppliers, allies Reuters",
+   "date": "2026-12-22T23:04:20Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8472eb358500de18",
+   "title": "519A.JSFc - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RjZ0dXhWSDBnS1VUQUhtOHpOVG9fb3FxYVpiaS1pSzk5X0pJdk9Jb3NaQTVMTlg0WGU4VzlxUXBmaEhKd2tEaDZkYUxWbDRhbFNtY2U0elc0NFk2ZXZnZngyUmc1cmVKYVEyWVgtSFN6bnoxeHk5bENHWQ?oc=5",
+   "summary": "519A.JSFc - | Stock Price & Latest News Reuters",
+   "date": "2026-12-22T22:30:44Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "01dedf3486f3d132",
+   "title": "UK business confidence strengthens ahead of 2027, survey shows",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjF6S3lBNVpnVG0zcUJ2cUdKdGlRcFdHSEljRms3cjlBZWdIYnNQaE5seUEzNHVPVk5rVWw1SXJzQmVrZlZaM3dvYkxpRFRwaWNWWmU1Zy11TzcyTnVKSGhyQ3pMUjV4Nng3MDBrdGh6U0tKQUhITXFnODQydF92UmM5cFFXaWFJRlZqY0R2VDNQUndCUzE0elBoc2Z4ZGtTNHd4MHZB?oc=5",
+   "summary": "UK business confidence strengthens ahead of 2027, survey shows Reuters",
+   "date": "2026-12-23T00:03:57Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ad49b09147d2e02d",
+   "title": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPangybVRjM2FxcnZHazVxT2VMN3M5ZlZma2hEY0lqZzBSTW15TFV4bWlnYmtvQUZjaTJXdEZRN0FrcE5tZFF0bXd3eUo5RFQ1eF9UTVMxOWV6cTQ1empsdWhTeUI4QTZsMXNQaXd4TmtJYm54amtYWlhNOXFESmoweFJiYWdtbGNCWE9qQzR1UmR1Q2JlTlNSUw?oc=5",
+   "summary": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say Reuters",
+   "date": "2026-12-22T23:45:45Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "28d88e37a38704c4",
+   "title": "Astronauts prep for spacewalks to fix International Space Station's broken AC unit",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblFxVnBEU2Fzb0p2RkhUdGpudFpZY1lwUWxhOHVzRExXcTNaajNSN0ZKLWV0SW4tYnJJSVA3VEhPaV9QZzdQSXM4bV9sM3NvQ3RRRmw5M0ZaWTcwY2h3S1NCdzdHT0l2X2xPaGJKMHU5b1Uwa1ZQYVNOMUs0b3VjV01nSGpEUkYzNkN2SHdlRXkzSUI1X1JDR1pwaWhzZXlJSUhqSGZzNnZKV3pXckJkdU93YmtvUVgwYUE?oc=5",
+   "summary": "Astronauts prep for spacewalks to fix International Space Station's broken AC unit Reuters",
+   "date": "2026-12-22T23:46:54Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f0665c93ce5b05f6",
+   "title": "76ers stars LeBron James (back), Joel Embiid (ankle) to sit vs. Rockets",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX3NYbnM3OElja0l1NjVqNkI2bVJVb05acjhZN21CZElZUzljQ09uTXBkS1QwM1lsckxaZ3dmc2lKS2dKajdXUmV1YTBHeTh2YUZsOFBROVIxa1BIQlVITk1SZ1hXNXVsM1RBaEpZd0k1c1lZUmlrY3h0UDNXSGgtcmhVdmkwbnpvUF92cld1X1VrWEJyUWNVdVh4ZjEzcE5tSGVpeUpIMmJaS2V4enRj?oc=5",
+   "summary": "76ers stars LeBron James (back), Joel Embiid (ankle) to sit vs. Rockets Reuters",
+   "date": "2026-12-22T23:26:34Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c26fa73e31e67155",
+   "title": "Wake Forest ends nonconference slate with win over Presbyterian",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON193dWtwMVFjN3ZtWkZScGNnOHJEeHp5QWNDMW5WNzNiYWdpWXp6Y1dyNlRUeEFrb1gzTW5Jd3c5WkZxOWZTaFQ3MW5aTjJBemw5LXIyMGJGeDY5djNjQmc1STBfR3FURi1OQUUyNEhyZVhGQUc3UFJmeGltTkpNbXJPWkJzNnl4NmdQN2Jyc2pncVB2MGNjNGEwRnlQb29RZ3c1N2x2eFlhZ1plQlI2al9QS29LSXAyel9RZ2FLcw?oc=5",
+   "summary": "Wake Forest ends nonconference slate with win over Presbyterian Reuters",
+   "date": "2026-12-22T23:45:08Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c50a2f0f9e6868af",
+   "title": "Nikola Kusturica's all-around play helps No. 10 UCLA crush UC Riverside",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc054NjNjOWRlb0c5bU5RUWItdUQ2cGltMkhQR3RMZm1FcXhHTDZEckd6NENmUUJ3Tm1EWGlaYmxwNDZyRWhmWTFXT3Q3bzBGQ25yYlAxTkNqVU1CNkZXNlpUVUVCRlNFNUpVbW9KNUhVSmZ0UzBuemdmUlpyWmM2MFNyZEhDYXliRlJsRmNiR2dTbGJlUFl3b2FITmVCdHR2NUpLczZWYWtXR2ZnMFZ3d3NNMkdrNFEySVZidHI2YWRTOVg5bE80?oc=5",
+   "summary": "Nikola Kusturica's all-around play helps No. 10 UCLA crush UC Riverside Reuters",
+   "date": "2026-12-22T23:44:22Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4c49a23d55a7c983",
+   "title": "US Homeland Security gives Somali refugees two months to leave",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlBjMnR5WWJmWmtvUlFJemVhLUgxbEFUemVPdThHOEFZLVBJSmN0eGh6Z18tbTRMTjZfUzk2dmJfUlJTbllmTGlPa2w5Z3c2VWZqa3RyVTZPbTlOWGdidHY5MXdHX1duWlhuRjNUbFRCaXJGbW9SMEtlUWNUanc0Vi1pdHY5VURkWkg3Uy1pT3hIU0V3ZXpVaHZvSDBtcmVpOVVzMFNVeG1tY0RoaXFoNzd3?oc=5",
+   "summary": "US Homeland Security gives Somali refugees two months to leave Reuters",
+   "date": "2026-12-23T00:03:50Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ec27484b45730e1e",
+   "title": "Ryan Moesch posts 30 points, 11 assists in Syracuse’s ninth straight win",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZWFPY1FleTNzcHVzT0MxVDE3MWVvV2x6ZkdRUmJpR1NERUxxZXZjcHlpU1Z4Sm81SWNqM1BaTnUtVS0taDlMd2d5ZHVNazk5LS1hWWJUaDZIQU1kQ2xaUlV5TGRrdHlFX0YxQkJfXzBYR29jY3Jxb3JXNWpaUHBUN0pVMVZvcHRwQ1VDaFdaUm52OVlkYm1JUVIwNGg4cVNPeWxtQVhvMlBtc1o5R1NCX1I5N281cm01cEhKNGRtLWctV3NS?oc=5",
+   "summary": "Ryan Moesch posts 30 points, 11 assists in Syracuse’s ninth straight win Reuters",
+   "date": "2026-12-22T23:53:24Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ac354fe9fe8ed1fd",
+   "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlBKUG51Wm9Uc3JEWnVuUVJXZmstTk1kOXVjdnpyeEFwWk1rMTN6cnZRb1Z0Z1RoNGJVZGN4c3J6aUU3TTlUWmdxR09oZzk2MEtjMUQzaFlRV1RiX0NodG5ucThxaGQ2UFE5TkdQT0tvVlFfRUlfUHFhVzQxYWtCdkUzWkVHcEQ5ajBtVk1ITQ?oc=5",
+   "summary": "US and Brazil recognize each other’s ambassadors, easing recent tensions AP News",
+   "date": "2026-12-22T23:38:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "531b2b9cf12552a2",
+   "title": "Jayden Daniels says 'no excuse' for his play this year as Commanders' offense runs out of time",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHlpOXh4ZWpQblEwR1pvb3hkeEprVUxuMFhYbG1pWlhEZEU0VUNIYmhsby02cjkxREJ5ZlY5OUhHNEx6WXpJMURtVFJnS2xHMVFBb0x2YzQyM0k0aXBMMC0tTmV2X05wTXRUUnBPeHN6OWhQdzF2TzN5U2J3dnJ1bUJuUDFyQ3JzS3JqQS13?oc=5",
+   "summary": "Jayden Daniels says 'no excuse' for his play this year as Commanders' offense runs out of time AP News",
+   "date": "2026-12-22T23:31:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "01238f4cc12262df",
+   "title": "Eaton’s 25 lead Saint Peter’s past Kean 94-59",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1FqLXVQeTFEa0RFcXd0Yk41MlFodE1uckM4VWUzNHlMcW5mVnNkWG1JTXdWUlJWaFd0TDAwWkJ0OEZFc2ZNTUJVZGtFanpIQUFKYUljNS1fSmFfWVBCUDBiMnZXZkVxR1NnU1YwSGozS1c3OHVYY1Y5VHFab3RNU2swMmpkTVlsRUhiSEJySkROdFBZYjN6ZXNSbG9rbjhHRnpJRlM2SWVpZnZZUUhQOUZPWE93bm9iV3I4bFdUR0s2Zm9Ra2ZoUnNyTkNsY0c3RXQ1ekhyVDVuUQ?oc=5",
+   "summary": "Eaton’s 25 lead Saint Peter’s past Kean 94-59 AP News",
+   "date": "2026-12-22T23:27:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "91194a6375e17914",
+   "title": "Eastern Illinois earns 112-42 win over East-West",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbWNDTjhxSFhqTkpzTEE3c1BpTEg4aUZiNnNDV0VRNkFWZ2VGaUtnaEd1dkxiaVlGTGxlUlB0V09ZTTd4TkR5NTUyLU5lNEVDT2lhY1dPa0lwZjZvc3ZUMFktT015T2tqVUczRjZ1RXhTaTNBb1hqeldLcm9uVnBBR1YweU9qcW43X1BXcWRqVUM3c2ZvUGNtdmJfcFc0Z2xMMHA5c19ITUcxVVJtU2pkVjNxLTBOOEd6V3FSUlNxUVJiQ2dGSkd0OFliQnhVZHJLS3c?oc=5",
+   "summary": "Eastern Illinois earns 112-42 win over East-West AP News",
+   "date": "2026-12-22T23:03:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d9bdf56828587c95",
+   "title": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzFzaHg4SzdxdkNRY0taaFc0NkU0SzB2c0hYSHU2Uk1VamtOTkZhN3NZTDRIbUxKRWp0Y2hOY1VkXzNxb1BoSnJGM2hWVzJZWnJmWUZzVTdmRXZ0UTZjc0ZBQ19LU1ZrMWw2VEpGdXRBYnlkNVJ0UHRPTWVOTEVCYQ?oc=5",
+   "summary": "Bucks fire GM Jon Horst, days after NBA penalized the team for salary cap circumvention scheme AP News",
+   "date": "2026-12-22T23:14:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "57e9f0080e760b20",
+   "title": "The 49ers bring in 3 kickers for tryouts with Eddy Pineiro struggling",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0Q5ZWJ1LUVwOWk2LWVZVDJhOFhGMWtlSHFDQThmVjBPNW4xMTM2bHRkRmZEdzZ6Vjl0elhTMEpGVDNEOHM2LXdkN1JDVDgyRld5eDNacUlyZWE5SGlrdGFCQVhDWnJLRjBrc2ZNU2M3LTh1WjlQUUNNa055U1hlLWRVVHU4cGZXa0g1cmpmRQ?oc=5",
+   "summary": "The 49ers bring in 3 kickers for tryouts with Eddy Pineiro struggling AP News",
+   "date": "2026-12-22T23:14:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7a90846eadb63525",
+   "title": "NCAA says new law clears way for disputed athletes to play a fifth year",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcVk4X3owcllKbWRCMlBGQWlCZElLYldFQ3RqbEc2OU9tNU5kZFVGQjh3TS1sY1o1NkhZV1p4NlZNZ2Q5dTVza0NUY05RWjFtejJHcXhRMzlPekdHbGwzNHpROVJPMF96LTR3RXIwVF9uZU1HUnBncGtVZjFJOFpjZmc5WnYwQ2prLTJDNWxLQXA?oc=5",
+   "summary": "NCAA says new law clears way for disputed athletes to play a fifth year AP News",
+   "date": "2026-12-22T23:14:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "751db1ab37d6c5bc",
+   "title": "Quarterback CJ Carr has No. 3 Notre Dame positioned for a run at national title",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHJTSDBjU3BKUjgwZEpYeURYM0J0SW1uQjBNaks2OGpsd2h0ZS1XSS11QmJhM1pyRE8tbl9pSDBvd0c4THFpVTdfOFhVTHNreXZBM195SmthR1l6RUp2QWpmeGVuUFNIaU0tMF84YWthekZ0OEEzZkdDZ2I4U09Ha2hnY0JZVzZkSUxWVEJGb3A?oc=5",
+   "summary": "Quarterback CJ Carr has No. 3 Notre Dame positioned for a run at national title AP News",
+   "date": "2026-12-22T23:26:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c56b0aea9c8fca33",
+   "title": "Notre Dame, Iowa possess similar defenses putting up similar numbers ahead of CFP clash",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLS1mWmluYlNUVk1UU2tPYkR2RHFlUFVUTWtJX3ZZejFzSXFtUzMtTW4yTTRWN2hFdG9qbHN4SkZ6Y0J1SEl6cnM5Q1Fmc1RLRjNIT2tmSmJDN0UyaDRoSXJGTVI1QTVualQ3aWQ3WjAxUHhUV3dTbHBkd3ZVdUVOWVo3Q2c3d1FQOWF2WlJEOTg?oc=5",
+   "summary": "Notre Dame, Iowa possess similar defenses putting up similar numbers ahead of CFP clash AP News",
+   "date": "2026-12-23T00:02:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5236da056e8966f6",
+   "title": "Benjamin’s 22 lead Old Dominion over Newport News 78-66",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONEFjQjlQRXpuTnBXbno3QndkM0VZM3BGMHU5aGJUYW9TNG5oM3ZkWjR4YzRlcV9OdTUwdlFGSzQxLW5aeG9NNWk3SVlzaVdhSGZpQnpTbUltMDUtYkVHNURjU1pQWHJPZFVUZ3VaeldPSUs5UEpoYjFUN3c4VFkzWi1vWG1YWVoyY2dOY1E1RmRXNkJoNmtSSXdxZzVja29YQk5BUkV3RzlGbXJWM01fRkpUZnhScVZ6VWFyRWVEaXFaZzdyOVNwQ1dSbUFObWxXSXJUUk5ZSWEyQVE?oc=5",
+   "summary": "Benjamin’s 22 lead Old Dominion over Newport News 78-66 AP News",
+   "date": "2026-12-22T23:03:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "bccd4990981767b7",
+   "title": "Why TV prices are beating inflation",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "date": "2026-12-23T00:01:37Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "410bbb0f78fe86e1",
+   "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+   "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessing cheaper medication to manage a type of pregnancy loss known as a missed miscarriage. The Pharmaceutical Benefits Advisory Committee recommended at its November meeting that MS-2 Step, a combination of mifepristone and misoprostol, be subsidised under the PBS. Continue reading...",
+   "date": "2026-12-22T23:00:15Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ddddabb491f66081",
+   "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+   "summary": "Ruling says law requiring companies to have just cause for firings would interfere with constitutionality of contracts A federal judge has blocked a New York City law requiring app-based ⁠delivery services to have ⁠just cause to deactivate ​drivers, siding with Amazon, Uber Technologies and Instacart in a joint lawsuit. The US district judge Valerie Caproni in Manhattan said in an order issued on Monday that the ⁠law, which also requires advance notice before drivers are deactivated in some cases, would interfere with the companies’ existing contracts with drivers in violation of the US consti",
+   "date": "2026-12-22T23:42:52Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0a0abff074cea4d6",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "summary": "Iran&#039;s IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a &#039;harsh response&#039;.",
+   "date": "2026-12-23T00:00:00Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-22T23:24:01Z",
+ "ultimo_ciclo": "2026-12-23T00:23:28Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -12983,13 +12807,24 @@
    "problemas": [
     "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
    ]
+  },
+  {
+   "em": "2026-12-23T00:18:52Z",
+   "titulo": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade",
+   "veredito": "revisor",
+   "fontes": [
+    "Reuters"
+   ],
+   "problemas": [
+    "[grave/realidade] a matéria diz que S&P 500 caiu, mas a cotação real subiu 0.66% no pregão de 2026-12-21"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 544,
-  "dia": "2026-12-22",
-  "hoje": 48
+  "total": 548,
+  "dia": "2026-12-23",
+  "hoje": 4
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -13050,9 +12885,7 @@
   "dia": "2026-12-22",
   "n": 2
  },
- "incompletos": {
-  "08a746a6e1d03055": 1
- },
+ "incompletos": {},
  "revisoes": [
   {
    "em": "2026-12-19T15:35:50Z",
@@ -13892,6 +13725,30 @@
   {
    "em": "2026-12-22T23:24:01Z",
    "titulo": "FMI aprova US$ 1,6 bilhão para apoiar a Ucrânia",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-23T00:18:52Z",
+   "titulo": "Bolsas de Nova York fecham em baixa pressionadas por restrições a chips",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave/realidade] a matéria diz que S&P 500 caiu, mas a cotação real subiu 0.66% no pregão de 2026-12-21"
+   ]
+  },
+  {
+   "em": "2026-12-23T00:22:56Z",
+   "titulo": "Economia: Fontes apontam Laura Carvalho e Bráulio Borges para a Fazenda",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: Erro de calendário: a data atual é terça-feira, 22/12/2026. Portanto, amanhã é quarta-feira, 23/12/2026, e não terça-feira.",
+    "[grave] corpo_en: Calendar error: today is Tuesday, Dec 22, 2026, meaning tomorrow is Wednesday, Dec 23, not Tuesday.",
+    "[leve] anote_pt: Apresenta como evento confirmado o que as fontes descrevem apenas como expectativa/prazo estimado de anúncio (até amanhã ou segunda-feira)."
+   ]
+  },
+  {
+   "em": "2026-12-23T00:23:12Z",
+   "titulo": "Trump recebe novo premiê de Israel em Mar-a-Lago para discutir Gaza e Irã",
    "decisao": "publicar",
    "problemas": []
   }
