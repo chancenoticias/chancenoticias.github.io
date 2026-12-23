@@ -1,0 +1,10 @@
+name: Teste do Instagram
+on: workflow_dispatch
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python tools/teste_ig.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
