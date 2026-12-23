@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-23",
-  "chamadas": 187,
-  "com_busca": 5
+  "chamadas": 199,
+  "com_busca": 6
  },
  "editorial": {
   "pendentes": {
@@ -63,10 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "b117f0a8e69f5e3f": "2026-12-19T18:17:34Z",
-  "a37bd512ee04e07c": "2026-12-19T18:17:34Z",
-  "82eec8b8e6621f92": "2026-12-19T18:17:34Z",
-  "2e60650162eb86ee": "2026-12-19T18:17:34Z",
   "60c5903a77ca146d": "2026-12-19T19:17:22Z",
   "d8c7ff2655102075": "2026-12-19T19:17:22Z",
   "06fb3438719ee787": "2026-12-19T19:17:25Z",
@@ -8571,21 +8567,43 @@
   "94ebd293e9a51fcb": "2026-12-23T18:17:31Z",
   "c19159f931786af3": "2026-12-23T18:17:32Z",
   "56cc57101dcda3e3": "2026-12-23T18:17:33Z",
-  "36b035c2513f0357": "2026-12-23T18:17:33Z"
+  "36b035c2513f0357": "2026-12-23T18:17:33Z",
+  "54c6cdb0d9b96597": "2026-12-23T18:47:21Z",
+  "a8ddbd15eadb835f": "2026-12-23T18:47:22Z",
+  "67174666147a91d8": "2026-12-23T18:47:25Z",
+  "6a60ebaa05418d7b": "2026-12-23T18:47:25Z",
+  "a242a055ba9376fb": "2026-12-23T18:47:26Z",
+  "e9bea25d58b16fc3": "2026-12-23T18:47:26Z",
+  "495cf3013a7cbe85": "2026-12-23T18:47:27Z",
+  "de708e491da6e995": "2026-12-23T18:47:27Z",
+  "6d3538c03e193ccc": "2026-12-23T18:47:27Z",
+  "de53f2bfe211f34c": "2026-12-23T18:47:27Z",
+  "4af617b941b1a3cb": "2026-12-23T18:47:27Z",
+  "9376ad973671a44a": "2026-12-23T18:47:27Z",
+  "18121bb4e23c5b5e": "2026-12-23T18:47:27Z",
+  "1dc1b043a1d453b9": "2026-12-23T18:47:27Z",
+  "6ef6be7f53e60d1e": "2026-12-23T18:47:28Z",
+  "4d65eb661dd9280b": "2026-12-23T18:47:28Z",
+  "bcef5134a372e1b2": "2026-12-23T18:47:28Z",
+  "02b2992f63d1b3fe": "2026-12-23T18:47:28Z",
+  "a93f21c0bc61a04d": "2026-12-23T18:47:28Z",
+  "2cee5cc217bf6716": "2026-12-23T18:47:28Z",
+  "edee2565667abaec": "2026-12-23T18:47:28Z",
+  "0b1a412a07178a2d": "2026-12-23T18:47:29Z",
+  "ac95d6ba691d42be": "2026-12-23T18:47:29Z",
+  "a925a47d76288f29": "2026-12-23T18:47:29Z",
+  "b3c5eff4f20696ff": "2026-12-23T18:47:29Z",
+  "e5c187f40d0abbe8": "2026-12-23T18:47:29Z",
+  "e47101f23ea5c60f": "2026-12-23T18:47:29Z",
+  "0131f13776e051ac": "2026-12-23T18:47:29Z",
+  "74dc09d83ba45742": "2026-12-23T18:47:29Z",
+  "0cc2a7c9cbe29fe9": "2026-12-23T18:47:29Z",
+  "2cfa03f213d778d6": "2026-12-23T18:47:29Z",
+  "08d0f51f93174c22": "2026-12-23T18:47:29Z",
+  "e43678c3f3ce7c67": "2026-12-23T18:47:29Z",
+  "fa2687e806689534": "2026-12-23T18:47:30Z"
  },
  "pool": [
-  {
-   "id": "fcc6bb004662b739",
-   "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
-   "summary": "Considerado o segundo terminal da América Latina em movimentação de passageiros, a Rodoviária do Rio prevê receber mais de 865 mil viajantes até o dia 4 de janeiro de 2027. Estão previstos 433.580 desembarques e 431.882 embarques, o que indica que o Rio segue como um dos destinos preferidos para as festas . Para atender à demanda, estão programados 27.390 ônibus, entre partidas e chegadas, incluindo 7.919 extras. Natal Para o Natal, o maior pico é previsto para esta quarta-feira (23), quando os cariocas viajam para as festas: 35.921 pessoas devem embarcar pela rodoviária nesse dia, e 37.513 de",
-   "date": "2026-12-23T10:27:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "5710e7f59de5169f",
    "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa",
@@ -8597,18 +8615,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "890a8a255b363bd7",
-   "title": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
-   "link": "https://www.bbc.com/portuguese/articles/ck200643g6y7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Eastwood liderou o renascimento do gênero de Velho Oeste — conhecido como western ou faroeste — e provou ser igualmente bem-sucedido atrás das câmeras.",
-   "date": "2026-12-23T10:43:01Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "fd44ebec0148cf88",
@@ -8667,30 +8673,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5e9675908bc441ee",
-   "title": "Quaest: Governo Lula tem aprovação de 47% e desaprovação de 45%",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGFFYWJoVGx4akEybkJNOVJzeFBETzI3S21fa0lBRFhVRDF1dlJ6cWEyVkZQSDB4cWxsbWlLZl9CQklwTnp1M2VPYjZtX3ZaYVlEeExqTVhLZGdIMHY2OERqdlRwVlRiVnVBaVZadG1uWFlIYTcxRlRTX2NoX1E4S1hKNDA0M3VtZEwwTWhhUmJQd3BzeVhEdkR2b3F0RzlITDZjNVZqV2VSaGVlM1dySzRfWC1kQU00VTZVdmozVVdwMlBOa2ZNUUE4SzZzUdIB3AFBVV95cUxNV215Z3Y2Q2Q1MW1rOUZJYmt5RkNPcDdOWlJ2QnVjN0RoMXQwanF3cDZwMlF6Q2xheTFtTXlhS0x5VHl5eUY5QnhSVVBaREZzdHp6bHlLd0xuTFQ3cm9wQVJFb1J4MTQ3S1EwejlMTWY4eThyWHpOUTZETDlFRHlmX25QZWtWbGRPc1J0VFhDM0swUWxSMi1mSnNmTXMwdHd2S1k2MjhmMG9TQ21Gamt5TDdwdXRDU09CVk11Z2lZWEhqTnBxUHB2bjVhZTRydmhBR0tJNVAzWS1jWXlG?oc=5",
-   "summary": "Quaest: Governo Lula tem aprovação de 47% e desaprovação de 45% Valor Econômico",
-   "date": "2026-12-23T10:18:14Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2eaaa4c658efae90",
-   "title": "Deslizamento de terra atinge imóvel e deixa pessoas soterradas em Franco da Rocha (SP), diz TV",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYmdPVGsyeUw1dzhOREpDVW1wb3ZsblhtTzhvSWhFTklMNjFMb25odEN5UTZmcDd5RjdHejEzM3ZNY2wxZW1mcGQ4U3JoYU5lQnNZZXEyUmxDakVyeFVITDhfaVU2UVdJTGgxWmZoUnVjWmQxd3E2Vmp1TkRhM2hXVnhzVWMxd1FmcURKcjgtOUo5N2dIanpCSzNNOUFvOU02UkJKTEJxdDYwWEEtanBEQWI4czA5ckVjY2ZhMmo1WlZmZGdyb29EUEExNlZHS2pwWnl0WDA5VmQwSFVaSmV30gHuAUFVX3lxTE5jLVZ0RXJEYThFS3hWUVc3MF9BTzNTZmRYNzR2cU5kLWt5NzVVR3JIbF9JYkQ5Tnd6OWlSZHFHRndyS1hjY0tRQ0RUWGoxOFRhSTFzdDFaRUF6T0FTUEM2UEhHN0tPQ0xtRlJkaThtazFDaHQ5QWhvZV8wYXQwUEIxSFllaUYtZlJ0MzF6SGItc2pxSS00V2xid1pfMERaNUpVUWhDZ1JHcHhlUHVhWlRoel9ldVN0OUJJdWZ6TkJxb2JoMlM5UlZpSE9XM0NHNmphZE5adnNLTnFIVkxleFhZbUtVMWh3c0NtRDdXM2c?oc=5",
-   "summary": "Deslizamento de terra atinge imóvel e deixa pessoas soterradas em Franco da Rocha (SP), diz TV Valor Econômico",
-   "date": "2026-12-23T10:26:13Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -8755,59 +8737,11 @@
    "region": "brasil"
   },
   {
-   "id": "2aa0dbd8e28b52ec",
-   "title": "Fundo imobiliário desembolsa R$ 317 milhões por imóveis locados ao Assaí e à Cobasi; IFIX sobe",
-   "link": "https://www.moneytimes.com.br/fundo-imobiliario-desembolsa-r-317-milhoes-por-imoveis-locados-ao-assai-e-a-cobasi-ifix-sobe-igdl/",
-   "summary": "O fundo imobiliário Guardian Real Estate (GARE11) concluiu a aquisição de quatro imóveis de renda urbana por R$ 317,1 milhões, mostra fato relevante divulgado ao mercado. Segundo o documento, o portfólio inclui três lojas já alugadas ao Assaí Atacadista, localizadas em Porto Velho (RO), Macaé (RJ) e Araçatuba (SP), além de um ativo na Rodovia [&#8230;]",
-   "date": "2026-12-23T10:38:54Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2cb1596a57ec18fd",
-   "title": "FTSE 100 rises as banks rally; losses in energy cap gains",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
-   "summary": "FTSE 100 rises as banks rally; losses in energy cap gains Reuters",
-   "date": "2026-12-23T10:37:13Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "50e00e8cd8137814",
-   "title": "Sterling holds at multi-month lows against dollar ahead of US inflation data",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2NvSXdGbzVJMTUyVElmLUlZVnJKdklCMVlKQjY1cmZjTnptTHNEOHBnRmhPUkRvT2dudUVqaVlveHNWMDlZM1ZBdjNnNVhXOFRZYk1hTEtTMm02TWg3RFJzU3JHZnhnemlRSV82ekt0dEh2UGFmYkxBaU14ZXJDQ2hBTXlEdXo5ZVJiTFJxeHB4YmxvQlNEVVBiSlI3R1VkRGpSY0ctNDA2QUlFRVozX1MySExKUQ?oc=5",
-   "summary": "Sterling holds at multi-month lows against dollar ahead of US inflation data Reuters",
-   "date": "2026-12-23T10:42:12Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "3f2451efca72f7e0",
    "title": "US stock futures steady before inflation data; AI worries in focus",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
    "summary": "US stock futures steady before inflation data; AI worries in focus Reuters",
    "date": "2026-12-23T10:55:21Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "753b16ba2a6a2372",
-   "title": "Indonesian regulator penalises more firms, individuals over DSSA trades",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVnV6U0JQelJJWFVkcUx2MWRnRk1ZcVN1Y1UtamoyN0FZSEg3Z0h3MUszMm1RWHFrbzY4Vi01c3RUSFcwYUhRSVlKZDNwb1ZaZjVBMm0tUy1hWXRteTBZQUJCNDZMTTdKYkdSMVFkNDJpcjVnZjNnbWVYcVZ1aFZJVnNWaXNEUXhDMjZ5WkxMbUNtWEVYX09fV0NNYXI5eW5VcTJaUkcyZE5oeTdEa28zVDBCSHJjYWl1bHRnelJJUGs?oc=5",
-   "summary": "Indonesian regulator penalises more firms, individuals over DSSA trades Reuters",
-   "date": "2026-12-23T10:35:11Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -8839,47 +8773,11 @@
    "region": "mundo"
   },
   {
-   "id": "35873beea881d718",
-   "title": "South African police say nine bodies found in suspected mass shooting",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbndzU2ZpVGo3cVNuWUtxNmRsV3ctWEFiVVp0S3JyeEI4Z2JVTkQ3Q192clhvLXBYbjI1NHpwMGdhbFotUE1maExHVXhyandNcjZIWXRqcEJvbEFneHctQkwyVG9tdXRnc0c0ejBpUXQtVWVfMkpGWldqN2NNUDJxWkpOaFBWYW1EeURtZXhRc2RWZkJlU2NCYWpLUjd6NF9GS2dMLWlZSk9RbjkxVTB0ZTJzS01RZw?oc=5",
-   "summary": "South African police say nine bodies found in suspected mass shooting Reuters",
-   "date": "2026-12-23T10:34:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "902163e857114846",
-   "title": "Switzerland's Basel quarantines dozens after measles outbreak",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJSX3Z1b3hKWnhTYlNBVkpUMnJpb0w1a3YtR2xyWS0tTmlrWlp1dlBYSHpuMjVJdndLVUY4eEVXVmpZcW9GQzVkSmpyYzRoLTRfLXlsYlA0b2FzTWZ6bzV2THZpZGNnaVNOUE5jYTFsMnpTLVljek9QdlE3WkxrVHhVTEoxcktDQ25jSUNZNU1LbzhLcF94a1c5R2hyZU03WFhzeGNGRVlMVFVvWU11XzdfdzFTYWVGWTNkVDFqdEgtYjc4LThWdTdRY0w?oc=5",
-   "summary": "Switzerland's Basel quarantines dozens after measles outbreak Reuters",
-   "date": "2026-12-23T10:37:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "40f5398941d6874d",
    "title": "AI copyright battles head into 2027 with key court rulings looming",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
    "summary": "AI copyright battles head into 2027 with key court rulings looming Reuters",
    "date": "2026-12-23T11:06:22Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3f2cb6e61f95d8ea",
-   "title": "Ugandan ruling party leadership endorses Museveni's son to succeed him",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUZVSnVFcGhUYm92aThxbGVrV0RvNGxWeFVLeWhzbUpKQ3gtZVhZcWlzUkdYT3NtZUptdWdGdDJoU2lZZjBqbjlPRTNMNF9FWVNGdUZEYUNXRi11WlFzcnJGLXhsdkRCQ2JkaldoSm9jbmhpVGIxdEVmbFFOeDlROTNMV3JRajB1N21ZaVMtX0hxRFhmalp3VFBweWV1cm56RGtXV3ppYnpLOUlja2EyZzhyckh6QQ?oc=5",
-   "summary": "Ugandan ruling party leadership endorses Museveni's son to succeed him Reuters",
-   "date": "2026-12-23T10:41:44Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -8894,18 +8792,6 @@
    "date": "2026-12-23T11:03:00Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3be779f1455bc073",
-   "title": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis lead tributes to Clint Eastwood",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmFBcmc0Y2M4UVd4cWdxM0gtZVhNV3FhYng0UWI1R2pfdTRKTXZDZU9rOHVrcGE3ZG45S1pPX0FadlBnS2x0R21LZ3pmVFo3MkxwUVAzenVDYnpGVnlpUUFscHY1bHdJcTV0Mm1Za3FCVzZuVVk1NVl5VU9KYXBxTEhYS3NYZFBDeVdRcm5yLVlQdUQyeHNBSWZIYWtxT0dfeU9hX3JVMU5xY1VR?oc=5",
-   "summary": "Arnold Schwarzenegger, Steven Spielberg, Viola Davis lead tributes to Clint Eastwood AP News",
-   "date": "2026-12-23T10:32:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -8935,18 +8821,6 @@
    "region": "mundo"
   },
   {
-   "id": "39179f90fdc89f75",
-   "title": "Bodies of Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb2pEOVh2Ykc0ZzFrYmNLSkRBRVVlZU9BU1BuaFRTWEUzdU4tdzlPLUVkaFhBWFEyR1BDbkJwcW5rTW5fMXZMNDJOdmxvYXR4X0FqTmlpM0NHZGN0eDBoM3dqZVFRQXJ5TXlJdzg0Y2xYeTN5QXRmZW1TaUlxNlpxb2pSY1BXMWZia2RBaHBsWlJTU25MUGM5QjdqVXhna2F0U0pDejNoaU1aLUJxRDlxNkh2NV90RWJkdHFnenlhMldlYndSa0x5QlZVTVRiRUgtdWc?oc=5",
-   "summary": "Bodies of Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal AP News",
-   "date": "2026-12-23T10:45:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "cbc9e8380ceb5d28",
    "title": "4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXl4VjlrMnFrd2NTMGFFMnZ4WkI0Vi10YzFQNy1Ub2FXSnd5M1Vyb2hLX3pjd1pnQ04tdGVad25XSS11dS1tM0xnU2VQQVdnRWJTMlNveHlkLTMtaWdtdXlpeDJ3ZEU2T0xnYnNDY3g0WXN4ZF9sTGtyenVlNjFHTmh3?oc=5",
@@ -8967,54 +8841,6 @@
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cad3b1300310ece5",
-   "title": "2026 U.S. House Election Results",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUM0VmeFZ2SjF1RGJlVENLazFvbHZxWjRIYUlNMFlKal9sRW1ySS1UQWo4djh3cWpLcXJLWWFuWXBmdkllMTd2aVRhWF9YZFM5ZGRmN3pxZW5nWERXMjREbTVDeGF2RXRfM3ZTUw?oc=5",
-   "summary": "2026 U.S. House Election Results AP News",
-   "date": "2026-12-23T10:24:47Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ffc880ae83ad13df",
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-   "date": "2026-12-23T10:39:00Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cb8529f90c9aa61a",
-   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-   "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-   "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips. China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US. Rare earths are used in technology for a range of industries including carmaking, electro",
-   "date": "2026-12-23T10:23:24Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3664c5095d12e83c",
-   "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-   "link": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-   "summary": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’ UK politics live – latest updates Nigel Farage has become embroiled in a row with the prime minister of Albania, who accused him of trying to revive his political fortunes by “demonising” Albanians. The two began trading barbs on X on Tuesday after the Reform UK leader said any government led by his party would create a “red list” banning nationals from countries that he said had the highest crime crimes, including Albania, Somalia, Iraq, Iran and Afghanistan. Continue reading...",
-   "date": "2026-12-23T10:47:26Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
    "lang": "en",
    "region": "mundo"
   },
@@ -9050,30 +8876,6 @@
    "date": "2026-12-23T10:58:00Z",
    "publisher": "MarketWatch",
    "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8063f6c120fcb2f8",
-   "title": "Israeli attacks kill at least four people in Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-   "summary": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
-   "date": "2026-12-23T10:39:05Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "524f57ac58f669d1",
-   "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
-   "summary": "A Pakistani attack in Afghanistan has killed 12 people, mostly women and children, according to the Taliban government.",
-   "date": "2026-12-23T10:27:45Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -9475,18 +9277,6 @@
    "region": "mundo"
   },
   {
-   "id": "f8ae1ef79e1c07c0",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQT1RRQmp3eTVLYkhyMkRRTFpPVXRzWmUxSElkalVJa3ZPbGN0R0wxZkhtWHAyazlvZXU3eHFNR1ZsMjNobmNZZThmNndYeWw2XzZ5RWlEdGVUXzFMMEdKWjhMMkpHSGNNeEVKUE9WbEhCVHlueWNXN3lfM0RQWGRwaHJVRFBYS1lLekZPcmNFaGk4c0FBTU5PcnZlUXdYVDU0NDdyQ3Y0alBtR3EzSE92a0lxLXF6WDJweG40V1hqcmIzOGVOS3RmVVM0NDd0V3IxMENaVVpNVXlVbURNZEdiQTAyaE1kZUFUNHJMNE1uM2I0VmhOYWJnbG1iZ3VQNFNpb0Z3NDFlelNjMkZ3Wmo3WWRaYVJ6eGNKbGZwS29GTlJwOUxHTnNEclJ5LUoxZzNTT3U3UUV5ZjAxMnpFRXd6Sg?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-23T10:30:10Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "8d5ac5196c494859",
    "title": "How we estimated Europe’s death toll from heat waves",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEUzSElhd3haZXdLYXB2NU1SVnRmTVNvdjB4Z2g0QkFVOUJEZWtiaFhhLURVZDAxOFhmaUNxYlRCWWZDcTRSeWFEQ2tUMGxXbUxjWkRldHVNQ1ZjT3ZDVGhGU2V2RG9TYmhkWWpCaVBxb3kydDVIbzJnV0JCZVNmWEY3NmxRZzBYXzFJdnFLT0prSWh2?oc=5",
@@ -9552,18 +9342,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWRia3B1eWpROElEMU9MWDNNd1RaOGdlU1YxVnM1WDV1N21WSEE1TGcyRms5M3IwVVR5VEJycjZucEJfZUEzcnJ3U251ZnFqR1pSaGU5U09Jc0UyUFFTWWVsbkVxeEFqVlhfU3V0RjFBQzZ1NldONDdSVGxpTmpWXzNTeHU?oc=5",
    "summary": "Sister, father, brother, friend: Heat waves are killing Europeans by the thousands Reuters",
    "date": "2026-12-23T11:00:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "19d77c876eb2d900",
-   "title": "ICE fires agent who fatally shot motorist in Maine traffic stop",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORjZydHJBYWVNOWxUeU9ncUkyWlllODBiYWVESVBELTc1WHNQbGhJaFItblN2b1JYdUNqYnhwN3NfV2V6RE8wS1RVeFRacVUzdzg0MHlFbW12LXJMbHhrcG03ZTFPLUZXc3hGRGJ4RW5obUVmZmpSVUVFQkJUM3JGQ3Nad3BQWTlWVFJ6b0ZkLTBXWGJ1eUhmT04yNENkcTlJMlFGbGxHRklnRVM2bGVJZkZwUQ?oc=5",
-   "summary": "ICE fires agent who fatally shot motorist in Maine traffic stop Reuters",
-   "date": "2026-12-23T10:44:51Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9655,18 +9433,6 @@
    "region": "mundo"
   },
   {
-   "id": "285fc822cc68824e",
-   "title": "Dozens killed in second deadly mudslide in Peru in a week",
-   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-   "date": "2026-12-23T10:18:51Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "76e40d0daaba085d",
    "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
    "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
@@ -9751,18 +9517,6 @@
    "region": "brasil"
   },
   {
-   "id": "fde3e1f50491b86e",
-   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5",
-   "summary": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions Reuters",
-   "date": "2026-12-23T12:16:56Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0556ba6b4c218972",
    "title": "Hezbollah steps up anti-government protests in Lebanon",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
@@ -9780,18 +9534,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZJZllvSEt6Q3VxMFZiam5BWFgxUTdUU1R5dWxzUExDRmUtdW9VMU9Ec3BiajZ0VHhMOHBPNDYtZC1jT2QyWFpSdEc4VUtSVmY3Q0FIVFcwZ2JSWUp6MDZmOGJ6aTdPc21mSi1sM1VMcmpLU3c4NTNlbS1UMW5yblF0OW15TW1qcUxvLXc5U1RPTWIwYjhEdy1MWmRfd0dhUHIwS3VtX1lNY2JIQXNOVGFRc3NVM0E?oc=5",
    "summary": "Flooded tunnels prolong agony for families after deadly India mine blast Reuters",
    "date": "2026-12-23T11:13:32Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9c3ff56b7dc85715",
-   "title": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUzJKakhyUTlTZW01amtjb3UySTlwVG1ZRkdFV3lRVFBnV3hkYUs0Q0hJMU1vWjdZQjNta0RteVJqR1NuWkVxbGl3ei1MZHJGRUV2MzB5ZEJZWDYxZHhFOFBmVThqSG9mTlRVVXRKanV5b2Zqa29hN1otOTVBdDlkSTE0U0YycVo3WDVta3Y2UUxWemRCSThXVVFXQy1RTTNLVXlrVVJYcVc2YjJwREdnZmFPVlpkMnFHNTlFVGhYOHd2Znc?oc=5",
-   "summary": "Australia's Perpetual faces KKR lawsuit over scrapped A$2.2 billion deal Reuters",
-   "date": "2026-12-23T10:46:26Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10207,18 +9949,6 @@
    "region": "brasil"
   },
   {
-   "id": "db3bcf2d8e685bd3",
-   "title": "Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24",
-   "link": "https://www.infomoney.com.br/brasil/24-dezembro-e-feriado/",
-   "summary": "Data não é feriado, e a folga depende da empresa ou da convenção coletiva; o dia 25 é feriado nacional, e a nova escala 5x2 não muda isso The post Véspera de Natal é feriado? Veja o que diz a lei sobre a folga no dia 24 appeared first on InfoMoney .",
-   "date": "2026-12-23T13:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "244ce73a3c5efa74",
    "title": "Academias lotam em janeiro; laboratório recomenda avaliação",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU3ctQlFQSmxLazhLUnRKOWlBNWZOanNZNi1pa3hnMHJvNWptUzhQcElubURiV0VOakVMZExmb3VMbnVDZXlRSjdVd3NFczU5clVndFBsSTNfSkFWYmw3LTduZVJESFFUMFZCUmNCZTZBYWJqWDJzdVhqeDMzTmNzdTl6OEd2RXdreDBmUWx5LUc3OW1LVGhpV2R0ZVJoOWhFTVBXSDZFM19CU2lSYkNkVmtJVldjTWlKZ0wwSjlVWjl6aUJL0gHTAUFVX3lxTFBzdVluczN6TUVjZnZjWVREeWw5Rk5PU1BFVVU1d1NIUVE5UmlQNVNaOFhacFlLWWtSb3lmSWVfLWNBTUw1NWE3MHFfQko3eUV1cWExRUVvZm83VjEtSThQQ0IyaERwcTNqLV9IczRqaVRsaXhweFg5ODAwQVRNZkpoQVVwTzVELTVXWUtjWkdpY2JLRVd3TU5XM2RodkVpWTZxenl0ZUFDenRTZXBaLUl0RmtTbUI0c1hOREJ5b1d3MW5vbHlzaC1xNUZqVktlRTBpZXc?oc=5",
@@ -10323,18 +10053,6 @@
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e4067f8f1acafe78",
-   "title": "Natal está chegando: confira os horários de funcionamento da B3 e dos bancos",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVVwM1VlcVF0YWloSkd1Yll3S3VKLUxNUkp0dGJLaFpNWHR1TDhDYTBLUXNGRWtocktwdmtmTnFEcHd5NEdRbTlBT1lOZm5kaGJkN3RFbUd5Q3ZhUjZIWnAzeHctX1ZVejVPWkRRcHN2WVZQNU96NmQxS1kyZ1FydVpJVVpEYnNxZHpvT2lmMUFxNTVrSy1Sd2tldm5VNjNaZnZkNWhlbDFkblpfWUZOUDFvTTdUQlh6Y2ZRZg?oc=5",
-   "summary": "Natal está chegando: confira os horários de funcionamento da B3 e dos bancos InvesTalk",
-   "date": "2026-12-23T13:06:00Z",
-   "publisher": "InvesTalk",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -10927,18 +10645,6 @@
    "region": "mundo"
   },
   {
-   "id": "651bed5b91fed12c",
-   "title": "El Niño na América do Sul: Paraguai declara catástrofe climática, e 34 morrem em deslizamentos de terra no Peru",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/el-nino-na-america-do-sul-paraguai-declara-catastrofe-climatica-e-deslizamentos-de-terra-no-peru-deixa-mortos.ghtml",
-   "summary": "Um deslizamento de terra devastador no sul do Peru matou pelo menos 34 pessoas, informaram as autoridades regionais nesta quarta-feira, enquanto o país sul-americano enfrenta os efeitos das chuvas intensas causadas pelo fenômeno climático El Niño mais forte já registrado. O novo número, divulgado pelo chefe do Centro Regional de Operações de Emergência de Puno, surge depois que as autoridades haviam confirmado, na terça-feira, 23 mortes. No entanto, vários veículos — incluindo ônibus de passageiros — continuavam presos sob o deslizamento. O deslizamento de terra ocorrido na noite de segunda-fe",
-   "date": "2026-12-23T13:59:44Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "c72d33d5e7268039",
    "title": "INSS ganha poder de suspender sua dívida",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/inss-ganha-poder-de-suspender-sua-divida.shtml",
@@ -11455,18 +11161,6 @@
    "region": "mundo"
   },
   {
-   "id": "75e52802ab73d617",
-   "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-   "summary": "Os visitantes que forem ao Rio de Janeiro na Semana Santa deverão pagar a cobrança diária de turismo da cidade, de até R$ 20. O prefeito do Rio, Eduardo Cavaliere, sancionou, sem vetos, a lei que institui a Taxa de Promoção e Fomento ao Turismo (TPFT). Publicada no Diário Oficial do Município nesta quarta-feira (23), a lei tem prazo mínimo de 90 dias para entrar em vigor. Notícias relacionadas: Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano. Câmara do Rio aprova taxa para turistas que se hospedarem na cidade. “Esta lei entra em vigor na data de sua publicação, produzindo ",
-   "date": "2026-12-23T14:34:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "778cad66104c2bac",
    "title": "Corrida por minerais estratégicos acirra disputas na América Latina",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/corrida-por-minerais-estrategicos-acirra-disputas-na-america-latina.shtml",
@@ -11863,18 +11557,6 @@
    "region": "mundo"
   },
   {
-   "id": "9cc26a19cf261b55",
-   "title": "Justicia argentina da entre 3 y 10 años de cárcel a profesionales de la salud por muerte de Maradona",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdUtGLV92LWFwYVlpTzNjZWE0cmN0UDdKbmp1aUQxUGFfajdpYmJFUHZUSEpRTGdSNnRPQXdNTjlyYl9YV0hpbE43UUs5cEx0V2hLQXl2OTA5Tm1QNkN0M182Wk5KeTBBRFJxLXI3QW1scGdtOE9fVEFkaFdnZ2FtcFMxamxzRjFJb1JSbXNXaGYxdGRPbzBFUlAzX0kyQWVyMC1IZFk2WVNWeTAyTWhsa3pfOTI3bnJ5a2U5amFzaEtnMnFjSGhJZk15bVpITVFrc29Sbk5YN0M1eF8wVWNCbDVtM3VsNGdYRjRJUkZfRQ?oc=5",
-   "summary": "Justicia argentina da entre 3 y 10 años de cárcel a profesionales de la salud por muerte de Maradona AP News",
-   "date": "2026-12-23T14:08:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "88f7a2f71870e798",
    "title": "How to watch the last supermoon of the year",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVR2dHZCSTlINEFTNG44UXczNm1TUHlqTm01RF9DdmNpTFdwWmpraTNJalIwNTliNVA3V1VVdnA0WTh3R251NUFDMnBySjRJQTNtVTh3Yl9pZmlWZ2UyYUJjVHlGekRSMEMxcWFDZjhzY25KdFJzNEw1b1ZDUzJYbTVUYk54ZG1CYWhWdHlLOXJUWEE?oc=5",
@@ -12072,18 +11754,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXlRc3hwMF9tYVI0U1dEYjdtVXI1MkwzWnZtY2Uta3hzUmtjX3RWTVkwTVRuemtxUTNWcTRSMzR2VGU2UnhyRlc0dlhaU0tPYldKREh4OFBOOGg0eWlKSEhzMUdTTjRuN2JKTDlLd1lFV2pTZUI4NFNrSEZObXdEWTZ6NjZxNU5jVTRfelRWTFRYRTU4?oc=5",
    "summary": "Pope stays behind to bolster England squad Reuters",
    "date": "2026-12-23T15:24:48Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "83c9e103704a4c99",
-   "title": "England's Robinson says rise to top of test bowling ranking is surreal",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQam5GY1RLVlp3WGJJSmNJVERUakd0d1RTaTdfeG96cy1wM1dGMFdJZFdIWjYwMHRhS0ZHSVRsQXVsNVdKT0xyQ3NnOFV5bkVlR0pRcXNGay03NWI5Yjg5dkRfOHA0bDZXdWJiTERnMnBTdjNmUjdBTHAwcmhEdzh5dUsxV1kzTEZUNkVURGJMZFk4RG43LWtJOERVcnU3NXc5SDJqYy1fSTNSMk5WUVVEdjFRSk0?oc=5",
-   "summary": "England's Robinson says rise to top of test bowling ranking is surreal Reuters",
-   "date": "2026-12-23T15:50:34Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -12343,18 +12013,6 @@
    "region": "mundo"
   },
   {
-   "id": "59141e6db0644826",
-   "title": "Poland's Nitro-Chem cannot boost TNT output, CEO says after blast in Serbia",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcFU4RGVIanI3VHlSVEUzbFdySjM0LUFzUmUyc29OYURFU19ITTlGTXJXeU93NlRSR1JZMV91SzJ6NG9EU3R6Mjc5ZFNSLXR4NG92MzEtaV9obUdWaVNiMG1NSHdQRUtHX013THJ0NEpvTVUzY1RQRkdTblFmTlIxWUtxNnlmdnF2Mnc0NWVQUnVCZE5iSHZKYXZ3ck16dnZjTUY2a0lsNU9PNmpjV3pLS0wwdUdMTWl4Q0luaWNULXdxZThDM1QtZDcwYWlfQQ?oc=5",
-   "summary": "Poland's Nitro-Chem cannot boost TNT output, CEO says after blast in Serbia Reuters",
-   "date": "2026-12-23T16:39:01Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "5ae76a4a0bb638c1",
    "title": "Rome's historic tunnels reveal 'bowels' of the Eternal City",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm9sdXpfSF95a3Y2dlVWTEpYcWRCRFljOXl5MWk1Y1gzNXllNUloZ0xQRkFpRnM5dUFOS1pULU9EcFJrZG40WDlFVE5FUVJkdWhxR0FxVGNDV0NSdGNmV21LQkdjLWZsTlFrTUJsNkg3LWVITmNYS1pzWTh4WHRPbUp6N2d1VmRoM19ianNkWE1GQnd4b000N1l1SQ?oc=5",
@@ -12487,30 +12145,6 @@
    "region": "brasil"
   },
   {
-   "id": "2a226e045262d5e4",
-   "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-   "link": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
-   "summary": "Grande parte das notícias negativas já estão incorporadas nos preços, apontam analistas, o que pode trazer algum alívio The post Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? appeared first on InfoMoney .",
-   "date": "2026-12-23T17:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "30f10a0568009cd2",
-   "title": "O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4",
-   "link": "https://www.infomoney.com.br/politica/o-que-as-escolhas-de-trabuco-mostram-sobre-a-equipe-economica-do-lula-4/",
-   "summary": "Futuro ministro reúne economistas de diferentes correntes, especialistas em contas públicas e nomes da atual gestão The post O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4 appeared first on InfoMoney .",
-   "date": "2026-12-23T16:57:29Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "46d8a50e2e8764ee",
    "title": "Curso gratuito ensina cuidados jurídicos no uso da IA",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2d2WVpYYkozR3NiaDctQ3AzenBVdmxRUm1VeDJDREtPcmtVVFdUZHZwVDlZMU1oRDFfZlRoT0NwcC1qeWMwYTNVWWpmaGZWM2RDaEJOaWpvTjBXQkZaUEk3ZndnbDJwb3I4TFZDX2xnTzc1Tm42ck92Rm1rc0x3OW1oQlpJUEhFR2lDWGdqclFVM3d3S0RQWnJleGRGZGZYbHdGS3htYWd5Unk5ZjJ1TUJmMmJ2X3lNRmpnNE13UUtGRHVyeUhN0gHWAUFVX3lxTFBGRHJMNGg0Rzlfck5IRFBFZkJIdm52MlBwVWJyQnFfbVl3Y3FQTnA0ZjFNcHVqOHZ5aWI3Uk5Kb2lfeTdZRVR1OTh5X3VpYWpNQUozZ2NaZmUySUFlTFZ1U3BBYlJPNkRZV1haRHkzeWR2MURMQ2Q2RnJNdVhZM2lfYVdzVUpnc2k1SU9kdFIyWHlaNXU2WVNjcm03ZGNhN05BVGFnMlJ6VTBqTFEyNzNxRlBMVDEzTFU4Vkc2MFZMU2c1cWYxZHo1TkpiNjUzcWtydlNxT1E?oc=5",
@@ -12528,18 +12162,6 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVEpBZ01ZUjBqWnV2aEdJdnRraVpfSDEwQlJuUHA1TVltZDAxN1ZuOWZaR0VpYmM2NFRiaGNYRC1HS2R0U1VnQy02ekpXT3g2d2ZNLTFLZEVDdUxFTEdyQ0tRcmVSNGxDWU1sUTNoeGpsaWttU01PNXFZVVM4bXlJeTAyQ1lvOHNUbnZnYXVVS3htWm1VdlU3QUtpb3FQUWNUa2RwS1luVUNpSnlBdk01eGNpU1Vva29mSVBiTVdrNERiWkUzMnU2UmllM2LSAdsBQVVfeXFMTXgtSHNBMmFLbzdEdnZfWGoyYVRWd1pMaEZwaG9xWUJHV0JCZDlyZDdMSHJ0OGZzajB1VExfNDM5c3pTWHBIWHZtNXdTNnRwYkR3SnVGRlBCemc3YmZFNU9qYTZ4RlZLZXlCbi1DVE1GT3RUaVBPTTRqTWRFOENVcWxmaGJhdk9DMkRoNEpmaEF4NDNrdVoxUmlRQm1wZzZWelpkQ1FzZk00YzZWdU42ZHJUQnJiZWducUVxa2xONXlHQkJuNWEyUVFDVFk5cjdNZFBKaEcyU3hnMk5F?oc=5",
    "summary": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária Valor Econômico",
    "date": "2026-12-23T17:06:41Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e5af1e242343bbd4",
-   "title": "Prefeito sanciona taxa de turismo de até R$ 20 no Rio",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHNYNl9OdU1VZFpqbE5EQ2tjb2ZnRVA3Nmk2UEtWSHozYVdqanE3RURwNnVWZVhnMnItWTZ5RnhPckpoTEQtaEI4anBsUGFOVXFvUTd0aG1mSHYzY2pCQ1BtaV9URWNuWEJsaDJ2YTFvdlZCZW1ZdHJUa2R6TU5haUpYUVl1c0FKU1VuQnhiaVE3QzdiYURYcHNlSUxDM1dXRzdJNGhWdzBSS01k0gG7AUFVX3lxTE5UNndldHJJQXBNTDlmTXpNVjFhZHpWS2NsdzV3MjREOW41LWFhWlJZS3YwS3dRbXRYTmlXU09BVlhCTm5CNEl1VVQ3X2hsUU43VDBWa1VEVFFmRFRfaUVTMVAzM21PZEd1V1N5TU14WWpzSWVaMUVSOURPaVNkSzVYX2pZM3hwa01WMUs4d1o2RHhMaTJMcEd2YkJKbXpTTUtoOWtza1dFX3c0WXZoOGhsVEpPV0MyZ1FlVE0?oc=5",
-   "summary": "Prefeito sanciona taxa de turismo de até R$ 20 no Rio Valor Econômico",
-   "date": "2026-12-23T17:01:09Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -12571,18 +12193,6 @@
    "region": "brasil"
   },
   {
-   "id": "a84b2923e281de56",
-   "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFc5elAzQ1hyRk1KZXkwMVk3VVRxMEdTZkhSSHRKeGFpX0UwUVo3ZW5BODJZU3QydTl0bnMwcXl1Z1NuSXZLVXNiNjJTSDlmZm5ROWlHU2c3TTZNOGRhejV3Z3B0YUpIUDNjcDB3clRjWEt2WDZXTkZBOU9WdV9hcWp4UThaZURLeWdxd29QZk5rQl9qQ21KdGZMeVYtbWItTkFN0gGoAUFVX3lxTE9wZnN4SU1WZ2lSTy1Ya3dCQjBfSE54V0V6RUpUazZNb0prX2JiUGtKRVc4Wk9UZ25NelJJWWd1dkFTaEhLQ0FPYmJXMkF1WFFXN3huSUV6cFFvcUl5NU9sT1RSV2xxMFJROG1qRjFqSkpqYVFZTGdUOF9IeFhtd05wYkpaT3pRSDY1SUxMMzRBMWg0VHc5TDluZFR4U0hvdk9XR3ZjaWhBeg?oc=5",
-   "summary": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? InfoMoney",
-   "date": "2026-12-23T17:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "01a22081750a494a",
    "title": "Ibovespa cai 0,86% com pressão da Vale e dos bancos; dólar fecha estável",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW16cUlkS2hjZXY3Qmw4RWxabk5RUnVWeXBCTEcxQUVSb3RKaW9zTk1FUkZUcUV2aXFYSWIwb0dUa1hSVWdkcGc2Y3NrekRqUlJsUkR4MU5fWXMtaW9DS1R2YkNBWkZyRHl5ZTZWWjBsQm1vT1d4ZXc4aVYteE0tYlJGMXZCQTJhNlJob0pxd2ZHaGgtam1OaHhCV0xiRjN0TXdv?oc=5",
@@ -12607,35 +12217,11 @@
    "region": "mundo"
   },
   {
-   "id": "84f8fdf8853198d9",
-   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
-   "summary": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports Reuters",
-   "date": "2026-12-23T16:43:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "8d17832e3ddbe954",
    "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3?oc=5",
    "summary": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv Reuters",
    "date": "2026-12-23T17:08:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "bbd3fe5064945101",
-   "title": "US excludes Canadian military from two exercises, general tells CBC News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjhxTW9WSE5VY0hCMnY0Z09LcTVwSjdWdVE2WXJyTjNoWE5MRXhUSk1JdHBHb1ktUTM5MXZtTFNpc3c1Y0Z1enpiWmdyTVc3bFJNdnVSTkRjMHhldVplbi1hTXJjWDd0MnpkZER3bXdZMGdJN3NmMjRfN0c3NzJfV0RZQV9vT0p1b3AtVk9kemg0S3lHNWtQeGdUZENKbkEtX2h6RXEydGVucHBlX2l5NDlGRmJ0TXhj?oc=5",
-   "summary": "US excludes Canadian military from two exercises, general tells CBC News Reuters",
-   "date": "2026-12-23T17:04:39Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -12698,18 +12284,6 @@
    "date": "2026-12-23T17:15:48Z",
    "publisher": "BBC Business",
    "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ac10cc2686df5a2c",
-   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-   "date": "2026-12-23T16:54:36Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -12859,18 +12433,6 @@
    "region": "brasil"
   },
   {
-   "id": "e702e1e16f3b05da",
-   "title": "Paraguai declara 'catástrofe climática' e mobiliza militares após tempestades fatais",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVXNhSWY1bGZLbHhaT1M5ZzE3Ti1nTHJoaUk1ZFNNUlJnM0xzTE5hUmFxcDJZbkU0ZUM0LWJCYk1mLU01bDNCWGFYcnRBRTZvdWthT1dka01qWFdPdHk4a3RGcEJTTjMwNXM2ejk4SVdEOVQxLThrU1ZwZEpuaHpqS2NWYnJ2cGlTRXJtaDJSSlhMbUVFSXZnVXNZeHJYZzFaVExkQ1JseUpkNFY5VHRDdnZvMUNNQ1hNeXhfMTJENlBfZXRMeTllSy1kclAxdHPSAd4BQVVfeXFMUHFwaGFYUjh3WkxrSmU4Y2t0ZjBBcGNHTjdiWG5FUEVacnZRUjlXZ0NxWmoyWk1kcHkxajc4eFp5YTZTZk5zR3Y1b3hVS3VRd0xqM0VDRnJnYXZFay13RWh0QzZ2blFxN19pbVBzNHltYTktNWllMG5FWS1wSTcyeHBqRWYzRm44N0twRTBLN0E2R2doT1RFdHdxc1dONTFoa0tURDVKemlxNTNWWmJuajlkTC1fSlh1eWlTU05ISEJVbklxZHhIY0E1Ynh3bkxZUnQwNV9GbE0yWW51ZmN3?oc=5",
-   "summary": "Paraguai declara 'catástrofe climática' e mobiliza militares após tempestades fatais Valor Econômico",
-   "date": "2026-12-23T17:18:27Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "33de489e871fc987",
    "title": "Santander lança oferta de permuta por ações do Santander Brasil",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkpMY2g3YXNnV2JjYzE0aTRBcUlpcnVwZFc1aXVaYkJCZFBIUTFBS2hGcVY2NFA1MjlGTEtpR0QwUUU3S21QXzd1V3QzVnNDd1R1TXZmNE9vejNtanZEeDNDMjNxdEQ0NmdmdWduZ3Z1SnQ5WEt2YnB6NWFXa1hmc2w5eTY1SEVYRXpROWtaRXpNZGxIdWFmX1ZGWjZqN0FXYmRfZzlZWmJ0bHZXeTN6U0VlZkMtdXZuemfSAcgBQVVfeXFMT3lkUmtyUGNlNjJBZjlWaFlER0tZV3FxQWc3S0pYWnZNVDg1NlhxQVA0dm5qWHc0ckgwSjFoS1Q0S3ZWS1ZFQzBfYUdNX3ZvVGdGY0ZWRnZVQ0c1Zm5TMDZQOVRTYWp6eWhWTkEyLWVwV2MwbGNiQnhXd0RDTjY2NXJKcHN5MjFKYVVCLTZEYnI1eDY0U01vendjUkttS1FoVGRwbGtEcTE5SlhnajkyMUIwNVNjV29kaVFoWWRBT0QxV0FlSHkxRGc?oc=5",
@@ -12891,18 +12453,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "929395f4becd82ea",
-   "title": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnJTVXZOT2FCc2JRdjJ6R21lcjlla3dMVDFIS2xpYzlMOVBqc2p2T29UYU0tMUZ0ZUllaXF1ek1WTnJHYVRkZ2owTDI5V056ZC1KTXdLUTlPX04yZFNSdHF3ZFN5bTZsUW5IaEM1TmhiSU1KTmh2QlNkZVFzMG9QdUhWbHptdjNXZW5YTFNZRWJjejVVZTl4bkYycDRycDdEdVZNU29WVE5odFFmS2k5MFFGSnhmZi16NTFXNDBmQdIBxAFBVV95cUxQeGtZYl9mWU1ZV04xem9DX2MyamdqRGlDd2VWaHFfTmVRNU1rVGhMVlctUHZXTktYQ0tKRDlwQldxNVlWZUlHMnhaTzVzSlRtXzdudjlMZ0NuNlU2MGVYVlQyV2s5d3I2NEtGQTJMZjZHNXZLdnJSOHBKRW5pUnpHcURkNXRZanBZZVM1RV9EUDRLZUVIc0Z4aHV3OGdnbFBpanNZUDVDbS1Kc3BMYjRwV1NMdUROYjd1Tm5sWFhKNllvbWRY?oc=5",
-   "summary": "Estoque de petróleo dos EUA sobe 828 mil de barris na semana, ante projeção de queda InfoMoney",
-   "date": "2026-12-23T17:16:48Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -12943,18 +12493,6 @@
    "region": "mundo"
   },
   {
-   "id": "2868f11c76848a0e",
-   "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGNJNl84TTZLVXZGVnFDQkF6NXVWa3RWTnhRNm5iSnNHLWRCRi1zVll2SDJOakNockpHWFRaZkRyRnNuU3BjWXJUSTZUZGg0cjFORjY0WkdpNzNRbno1dE50ZGZzVS1faFl2WkJtQmFFZWlLckdwQ01XdG1jUDNIVUs2a1ZSWndtaS1OMkM3ZUNvVnBoc0d1MkEwUVhRcXM?oc=5",
-   "summary": "IBU ban on Russian athletes remains in place after CAS ruling Reuters",
-   "date": "2026-12-23T17:18:52Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "b68c6c8c236bdf7a",
    "title": "Musk's X sues over law firm's plans to use Twitter's bird logo",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLW0tRS1WSXJUd1ZLTHNfZWJzMm5aNGxUdXZ5aFNMY1J2WkRXUUZ5QWlsWFJNemR4WDdIRjNyZzlXX09WT2tLUnhkVnFqOEhDak13VzEteF9ZNnRrSnZRWGlUTVRrdHphT3V5ajNmdUpNbFY0QUljT25UeURweHRPT3k2ZkowbFA2X3U3a3Y0WU01T3l1bWp6aWVJRTNONjk2WlVFdGU5cXo5MWYwdXpkY1B3?oc=5",
@@ -12972,30 +12510,6 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM1IwX2tnZWtKTEhGRHVROFFUbFNLV2RMeFBiSEVSc1Nua1c3bmJ6eFlmNVhSS1pKRlZ1ZUczS2wyQVFLeEJTb3hDcDJ4OVNfRU13dmdBWGRmU1FwbnZmYUNsM0RYXzl3SS1fNkV3WldUSHJrWU5ZS1hWaw?oc=5",
    "summary": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push AP News",
    "date": "2026-12-23T17:13:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "052bcea60be800b9",
-   "title": "Mississippi AG has cleared nearly every officer who shot a civilian. The public rarely learns why",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWU9qazdGREw3SzZpVDh0bklxeW1GM1h0Q182dUY0ajVnejQzQlYwY3l2OVFwRHlGSHpUWDFtcmE5VXBZcDdKSnRPSHhEbWUwbUpnWnZyYjQwdjNoaW5fM0cwR2VOTXVveGwwUmJCak93RzFBc3ZRS0RMSkZrWHVuc0JGMEotWGhoU1pheUxrTC1XXzMtcG1PQXlnZjR1QkhOd2l2LXlTNFo?oc=5",
-   "summary": "Mississippi AG has cleared nearly every officer who shot a civilian. The public rarely learns why AP News",
-   "date": "2026-12-23T17:21:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3051a871df2fcca6",
-   "title": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVRpUzFFd1I0cDh2QjFpOGVHWFgtTkdPalRUekl5YmdDQnduZE5VdEU4YnQ5SXZaUTZaWUR2OUdGQTQxMW1jUXctZC1xOWVjWmFnaGlnaTJFaDAtbGlBcmlHMnpaTFNHdUxkTDkxLUNpZDVYQkc3R21ZTWpLeGl1Vk9qWTFBNmxNWG5Xc2tfUk5GTzkz?oc=5",
-   "summary": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine AP News",
-   "date": "2026-12-23T17:35:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -13037,18 +12551,6 @@
    "tier": "A",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "12b7f340779efd46",
-   "title": "Deslizamento de terra no Peru: número de mortos sobe para 54; 60 seguem desaparecidos",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/deslizamento-de-terra-peru-mortos-sobe-desaparecidos.ghtml",
-   "summary": "El Niño na América do Sul: Paraguai declara catástrofe climática, e 34 morrem no Peru O número de mortos no deslizamento de terra que aconteceu no Peru na noite de segunda-feira (21) subiu para 54, segundo balanço divulgado pelas autoridades locais nesta quarta-feira (23). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp A tragédia é a segunda do tipo em duas semanas e 60 pessoas seguem desaparecidas, apesar dos esforços de resgate no departamento de Puno, no sul do Peru. Autoridades e moradores procuram corpos no local de um deslizamento de terra que matou várias pessoas em Huancav",
-   "date": "2026-12-23T18:10:33Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "483398c255b386e8",
@@ -13183,18 +12685,6 @@
    "region": "brasil"
   },
   {
-   "id": "72cd581e95f0f263",
-   "title": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdG1iZG9ZRDViZU41OVRCYllZSG8wWDhhUDR1d3ZFMmxIWHFha2RzX0dGMWctX3lSOEFDM3J3MzBlajJjTkxDRFVrNE5XeF9HMk5WWnU3dk5kNnBYcnF4Mm5iYVhRYnZxWlBBai1HWEp4TXlzbXRGMmV4ZmFCU2pwWDFlOHY4RzJnbk9XOXBUOWJ4WHlQVllMYnVjQ0E2cTg5UWNfU1Izem1WU0VObXc?oc=5",
-   "summary": "Canadian dollar weakens as GDP data supports bets on rate-hike pause Reuters",
-   "date": "2026-12-23T17:12:02Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "09354b3b1879f343",
    "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbGxqSXhIWUZ6eGJwRzgzY1JIUy1EQ1VzXzVLNmhGR08xYnFEM1QzRlM4bjcwaW8tNzJZM1l3a3phdVk1d2lpNmNtcHo0OWJVN040V2o1SS1fWDdQU1J5QWhCd0ZnSmQ4bkZfckE0ckFRWm9kMTdyZU5LaWZaNVpsa1lZZEl2Wlh4aEN6NEY2NjA4Um5Mdk0zOS1mMUYxMWJDS0oyVW8wYzVjc0tLS3hPcGkzb244b3ExOXU5Q19IWHBMUFV3N0tYeA?oc=5",
@@ -13202,18 +12692,6 @@
    "date": "2026-12-23T18:11:14Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b5c9e1f4a9085954",
-   "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNc1FlOG56OEtJV0RqMmxGSmg4WUtGSlUtZjhaTDhRQWV6T1VwdWlNTlMtcTZtNEdKUEcxR2swTENEUjdJR19XOXBEd2hQUzJwd19SNEx6NkxQdXdZVjFvSER6dnlMNHdvdWxtWnhIamUxdmIydUNDQlA1bDB5dG1kaXMzVkRmSU83N3Zid0pWS3U2N1NwQ2d5VkFlTDBPbGJTeHBvVDBNelRmZ2VnWS13SWVjTTNuWUVoZXdNck1LU0lFdlhsM3A0ZWw1QkhjY0MyeDBpYmV4MA?oc=5",
-   "summary": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties. AP News",
-   "date": "2026-12-23T17:52:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -13241,9 +12719,237 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "54c6cdb0d9b96597",
+   "title": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
+   "summary": "Um integrante do grupo investigado por planejar ataques violentos contra autoridades e prédios públicos em Brasília (DF) foi detido em flagrante, em Diadema, na Grande São Paulo, nesta quarta-feira (23). Segundo a Polícia Civil do Distrito Federal (PCDF), com o homem - cujo nome não foi divulgado - foram encontrados um fuzil e artefatos explosivos que poderiam ser empregados em eventual atentado político no dia da posse presidencial. Notícias relacionadas: Operação busca 15 suspeitos de planejar ataques em Brasília. Planalto afirma que segurança para a posse de Lula está garantida. Polícia Rod",
+   "date": "2026-12-23T18:10:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a8ddbd15eadb835f",
+   "title": "Projeto de lei quer proibir carros chineses na Argentina",
+   "link": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
+   "summary": "Desembarque no porto de Santos (SP) de modelos da Leapmotor. Divulgação / Leapmotor Um projeto de lei apresentado no Congresso argentino quer proibir, por 10 anos, a importação de carros elétricos e híbridos fabricados na China. A proposta é do deputado Miguel Ángel Pichetto, do Encuentro Republicano Federal (ERF), e inclui modelos novos e usados, além de motos elétricas e híbridas. Segundo o texto, a medida tem como objetivo proteger a indústria nacional de veículos, de motos e de autopeças, além dos empregos gerados por esses setores. O texto ainda precisa ser analisado e só vai valer se for",
+   "date": "2026-12-23T18:17:19Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "67174666147a91d8",
+   "title": "Quando os chefes que exigem o retorno ao escritório não querem voltar",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/quando-os-chefes-que-exigem-o-retorno-ao-escritorio-nao-querem-voltar.shtml",
+   "summary": "Quando uma gestora de private equity assumiu o controle da grande empresa listada na Bolsa de Londres em que Sarah trabalhava como executiva, os novos proprietários passaram a exigir sua presença no escritório quatro dias por semana, ante um ou dois dias a que estava acostumada. Leia mais (12/23/2026 - 15h30)",
+   "date": "2026-12-23T18:30:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6a60ebaa05418d7b",
+   "title": "PF investiga conversas de aliado de Hugo Motta com ex-presidente do INSS acusado de desvios",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pf-investiga-conversas-de-aliado-de-hugo-motta-com-ex-presidente-do-inss-acusado-de-desvios.shtml",
+   "summary": "A Polícia Federal investiga, em um inquérito sobre supostas irregularidades relacionadas ao ex-presidente do INSS (Instituto Nacional do Seguro Social) Alessandro Stefanutto, mensagens trocadas por ele com um ex-assessor e aliado do presidente da Câmara dos Deputados , Hugo Motta ( Republicanos -PB). Leia mais (12/23/2026 - 15h22)",
+   "date": "2026-12-23T18:22:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a242a055ba9376fb",
+   "title": "PT resgata figuras históricas do partido e chama para posse de Lula em clipe de fim de ano",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-resgata-figuras-historicas-do-partido-e-chama-para-posse-de-lula-em-clipe-de-fim-de-ano.shtml",
+   "summary": "O PT lança nesta quarta-feira (23) uma campanha de fim de ano chamando para a posse do presidente Luiz Inácio Lula da Silva, marcada para 5 de janeiro. Leia mais (12/23/2026 - 15h33)",
+   "date": "2026-12-23T18:33:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e9bea25d58b16fc3",
+   "title": "Governo Lula publica indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-publica-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
+   "summary": "O governo Lula (PT) publicou nesta quarta-feira (23) um indulto de Natal que repete o de 2025 e exclui os condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista de 2022, como o ex-presidente Jair Bolsonaro (PL). Leia mais (12/23/2026 - 15h22)",
+   "date": "2026-12-23T18:22:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "de708e491da6e995",
+   "title": "Brasil tem fluxo cambial negativo de US$2,634 bi em dezembro até dia 18, diz BC",
+   "link": "https://www.infomoney.com.br/economia/brasil-tem-fluxo-cambial-negativo-de-us2634-bi-em-dezembro-ate-dia-18-diz-bc/",
+   "summary": "Pelo canal comercial, que leva em conta exportações e importações, entraram US$1,682 ‌bilhões The post Brasil tem fluxo cambial negativo de US$2,634 bi em dezembro até dia 18, diz BC appeared first on InfoMoney .",
+   "date": "2026-12-23T18:33:02Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6d3538c03e193ccc",
+   "title": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+   "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-pela-5a-sessao-consecutiva-com-alivio-do-petroleo/",
+   "summary": "Os investidores, no entanto, seguem monitorando a guerra entre a Rússia e a Ucrânia, bem como as notícias relacionadas à inteligência artificial (IA) The post Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo appeared first on InfoMoney .",
+   "date": "2026-12-23T18:32:16Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "de53f2bfe211f34c",
+   "title": "Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora",
+   "link": "https://www.infomoney.com.br/onde-investir/premio-outliers-infomoney-2027-gestoras-indicadas-votacao/",
+   "summary": "Votação do “Oscar das Assets” começa nesta quarta-feira (23), com 11 gestoras na disputa pela preferência dos investidores; veja todas as indicadas The post Itaú, BTG, Kinea e XP lideram indicações ao Prêmio Outliers; vote agora appeared first on InfoMoney .",
+   "date": "2026-12-23T18:29:38Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4af617b941b1a3cb",
+   "title": "Startups: Rank muda estratégia e mira R$ 100M em receita até 2029",
+   "link": "https://www.infomoney.com.br/business/startups-rank-muda-estrategia-e-mira-r-100m-em-receita-ate-2029/",
+   "summary": "Originalmente focada em otimização de aplicativos, Rank troca de nome e amplia portfófilo com solução de GEO The post Startups: Rank muda estratégia e mira R$ 100M em receita até 2029 appeared first on InfoMoney .",
+   "date": "2026-12-23T18:21:22Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1dc1b043a1d453b9",
+   "title": "Tesla é processada por acidente fatal em 2025 envolvendo tecnologia de assistência ao motorista",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSHF2MUhwelU1b01kek50UlZ3RWExTmVxTXg2V1VqTU9HeWhMSVRGQkQxQ0REWjU1bndwYVhZbnNSSmw5UndWRE91TGJjTXdDOEUzeGJLblc2akhHQ2hiODhXLVd5UlpyYjN6M1c5S2RFR0o5MEJ3WTdjbkNSVWl5M2RsN0E0TUdaeTVaU2RjYkVYYWw5S2JFT296YWJvb3pram1KcWRjLS00Z1EyOXNIblNfcEtfSzFYWmN1RUVmdnRlbGF2RDNUc0ZfZU5ZelJWU2lxNEhzbWhvZUhMSVdOWVdHX3DSAfMBQVVfeXFMTW5qdXQ3czVWOW9UYkNyV1VmRnFuUHIzalN4YVNEN1dFbDg2bEF2SU9UeF84Q09Da2Nra1BtRHhlT1lJZThCckIzYWVyc2NTMjlmZFAzdG1TeEEwSmVEWUxxY1I5bHFlTU52NWxoV1Q1RjJBZXRERjFsWlByZDZnNmFWVmFtYkdFVG1oUGRTQjIwcERCTWZxa2czcFF5OU9lNlF0cDNrcEliMDJfTU1KQVBtajQyZEFhUGZTdld6MlpMWjhTQTZsM0YyVENtXzhONTQtT0Y5OVpFRC1KQnlvX2tRbjBfNUZZdVpWWmJIdkFLcjln?oc=5",
+   "summary": "Tesla é processada por acidente fatal em 2025 envolvendo tecnologia de assistência ao motorista Valor Econômico",
+   "date": "2026-12-23T18:17:39Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6ef6be7f53e60d1e",
+   "title": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOHpDMmNPbEpLTy1VOW84dXdyZGZiV1g3N2M3cTlrUnkzUWtVU3cxZi1hT0tLZl9tOHNlc2xxYU9XQUFNbDhVQ2RaRk02Z1lUcFd6M1hZMS16SEtfVGZGTHI5dEVFMFd4WGlCSXVOLVoyOUo5QVZTaVBFZ1NQZERkbXk1S0xVaTMwZjlTSElUVFZzS0pSV3h4V0JMMXhuQlZIemlVRm1LNEZpU0dudzVBNDM0VHY0NjlnSnV4ZtIBwgFBVV95cUxOZVBRNklWNGUxZ1RyUEdqcWt6Z1licVdWVjVIUEliTUpJamlsZzdUVmZibUsxX0hOOGNXVWxyMlUwQWZlVmM0NUpyb2JRUk5ENXEtQ1JqUzJsMm9BbVU2dHp6Z2JnMDR1Rzl3WUs3MGNHYjhDSXNCVFNhMjAyNWI3dDlyb0dPVU16TFdURm9ZTWxXOXB0OUxVeFNESzg1OXQ1OEJhQjVjal9MUmRmU3dUVm1RSnVuQS1iZ2Q0UDlTTzBIUQ?oc=5",
+   "summary": "Bolsas da Europa fecham em alta pela 5ª sessão consecutiva com alívio do petróleo InfoMoney",
+   "date": "2026-12-23T18:32:16Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "bcef5134a372e1b2",
+   "title": "Inpasa liga motores de usina de R$ 2,4 bilhões em Goiás e amplia capacidade de produção de etanol",
+   "link": "https://www.moneytimes.com.br/inpasa-liga-motores-de-usina-de-r-24-bilhoes-em-goias-e-amplia-capacidade-de-producao-de-etanol/",
+   "summary": "A Inpasa iniciou nesta quarta-feira (23) as operações de sua nova biorrefinaria de etanol de milho e sorgo em Rio Verde (GO). A unidade tem capacidade para processar até 2 milhões de toneladas de grãos por ano e produzir 1 bilhão de litros de etanol, informou a empresa em nota. O empreendimento recebeu investimentos de [&#8230;]",
+   "date": "2026-12-23T18:19:19Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "02b2992f63d1b3fe",
+   "title": "Ibovespa cai 0,86% e dólar fecha a R$ 5,65",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVU1NY2FtSzNPdUdScmdwWW5rZlZmSTMxXy1IODFSZlI2b0lyaklWVTBEZUJUWF9lNWh5NTVMODYyUlMzUktRejhjSXRWSnJ0N29Za1F5NV8ybTEtN0RPM1hSelJLdG5pQWhLMl94dC12Yk5fSkFScmpxLXhHN2tENkhHSzJVWWViaXpQZHUyTGdSZFdudy1XU1FCOHI2Y3c?oc=5",
+   "summary": "Ibovespa cai 0,86% e dólar fecha a R$ 5,65 Portal Terra da Luz",
+   "date": "2026-12-23T12:53:33Z",
+   "publisher": "Portal Terra da Luz",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ac95d6ba691d42be",
+   "title": "Brazil police raid group suspected of planning Lula inauguration attacks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWl9GV00zUUhIeGN6VUIyT0U5VXhKTEdnTkVpdV82NFRuQ1B4S0FURUEybmdHVW1FbjBBcXZGS1pLNTZxX3JJZlpldkpPdkVkYS1zd2I3U0dEbHlaMEF4SDJIODVVTFU?oc=5",
+   "summary": "Brazil police raid group suspected of planning Lula inauguration attacks Reuters",
+   "date": "2026-12-23T18:22:30Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "a925a47d76288f29",
+   "title": "UN chief urges lasting Ukraine ceasefire",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UYm4td19RYlZfWDRRdFNjYXZPTGZTYkdKVHVwSU0zdzBkSGd5eDhEQ0hrMkl6cmRpWk8xR0t1OFExMERydUVzekdZN3QwalgwcUlITWttSUxQN255NTZKLVZmTVZrdGc?oc=5",
+   "summary": "UN chief urges lasting Ukraine ceasefire Reuters",
+   "date": "2026-12-23T18:18:40Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b3c5eff4f20696ff",
+   "title": "Australia's Smith retained by PSL franchise Multan Sultans",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDI1NTlPRDJYMGY5Tk5GSllqRzZZSUhIVUlrUV9ycWxtOFFNLXZ6YjB0em94Qy0zS0lubzczbEg4blJnNFJHUDg3YkVDd1kyVDZDT2t4Y0dQakZfbkV0RzRDQk1yTllUQld4VS1MT2lCOGZESVdnMmMxZ2I3N05XOV9NcDN3Rm5xcUFSeHhVdV9zYmZfaWlwU1VLaVlLQUNpZXVRQ0FOZ1JYQVB5?oc=5",
+   "summary": "Australia's Smith retained by PSL franchise Multan Sultans Reuters",
+   "date": "2026-12-23T18:00:38Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e43678c3f3ce7c67",
+   "title": "4679.JAX - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qSVJtekpRYWhCTXhvanpoSmNQcGI1YS04cktUR0F1S2t5UU50am9COU9URXBJd0NLSEx3MmNHSnZFYy05Qk41QlZuSjFBUVoxbzd3UVJhSXB6VnppZ2dOZHNId0hwX0l6Y1Z0WTUyeUhLcVBqV0ZFdVh3?oc=5",
+   "summary": "4679.JAX - | Stock Price & Latest News Reuters",
+   "date": "2026-12-23T13:03:53Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "fa2687e806689534",
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "summary": "Anthropic’s fiery rally puts a $2 trillion market cap back into view.",
+   "date": "2026-12-23T18:16:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-23T18:21:05Z",
+ "ultimo_ciclo": "2026-12-23T18:53:08Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -14675,9 +14381,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 574,
+  "total": 575,
   "dia": "2026-12-23",
-  "hoje": 30
+  "hoje": 31
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -15760,6 +15466,15 @@
     "[grave] corpo_pt: O material não fornece dados sobre a composição do Senado (número de cadeiras da oposição ou do PT). Essa informação é inventada.",
     "[grave] contexto_pt: Mesmo erro do corpo: os valores de dívida e percentual do PIB não estão no material das fontes.",
     "motivo: O rascunho contém uma série de fatos centrais (nomes dos secretários, valores de dívida, taxa Selic, déficit primário, composição do Senado, detalhes da reforma tributária) que não estão presentes no material das fontes fornecido. Como o princípio inegociável é 'Nunca invente fatos', e a maior parte do conteúdo do rascunho é invenção não sustentada pela fonte, não é possível corrigir apenas os erros mantendo a estrutura do texto. O fato central do rascunho (anúncio de nomes específicos) não é sustentado pelo material, que apenas fala dos desafios gerais da equipe."
+   ]
+  },
+  {
+   "em": "2026-12-23T18:53:06Z",
+   "titulo": "Dólar opera em alta moderada e mercado monitora equipe de Luiz Carlos Trabuco",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] corpo_pt: O material indica que o Ibovespa 'abre para negociação às 10h' e que 'na véspera, a bolsa recuou 0,86%'. O rascunho afirma que 'encerrou a última sessão', o que é tecnicamente correto para a sessão anterior (22/12), mas o contexto da matéria é a abertura do dia 23/12. A fonte diz 'Na véspera, a bolsa recuou... e fechou...'. O rascunho usa 'encerrou a última sessão', o que é aceitável, mas a fonte diz 'abre para negociação às 10h', sugerindo que a matéria foi escrita antes das 10h. A frase 'encerrou a última sessão' é factualmente correta em relação ao dia anterior. Não há erro grave aqui, apenas uma questão de precisão temporal se a matéria for publicada após o fechamento do dia 23. Como a data é 23/12 15:51, a sessão do dia 23 já encerrou (bolsa fecha às 17h, mas a matéria fala de abertura). A fonte diz 'abre para negociação às 10h'. Se a matéria é de 15:51, a bolsa já está aberta ou fechou? A fonte diz 'abre para negociação às 10h'. O rascunho diz 'encerrou a última sessão'. Isso se refere à sessão de 22/12. Está correto.",
+    "[leve] corpo_pt: A fonte Metrópoles diz 'deve ser indicado' (futuro/expectativa), não 'indicados' (feito consumado). O rascunho usa 'indicados', o que pode ser interpretado como fato consumado, enquanto a fonte usa linguagem de expectativa ('deve ser indicado'). No entanto, a fonte 180graus diz 'anúncio oficial da equipe'. A fonte Metrópoles é mais detalhada e usa 'deve ser indicado'. O rascunho afirma 'Entre os nomes indicados estão...', o que é uma afirmação de fato. A fonte diz 'deve ser indicado'. Isso é uma diferença de tom: expectativa vs. fato. Dado que a fonte 180graus menciona 'anúncio oficial', é plausível que tenha sido anunciado. Mas a fonte Metrópoles (mais detalhada) usa 'deve ser indicado'. Para ser fiel, deveria ser 'devem ser indicados' ou 'são apontados como indicados'. Vou classificar como leve por ser uma nuance de tempo verbal que pode implicar certeza onde há expectativa na fonte principal."
    ]
   }
  ]
