@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-23",
-  "chamadas": 153,
-  "com_busca": 3
+  "chamadas": 174,
+  "com_busca": 5
  },
  "editorial": {
   "pendentes": {
@@ -63,37 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "aeb2a82e70dc7892": "2026-12-19T17:17:22Z",
-  "eef9d63afc394f0e": "2026-12-19T17:17:22Z",
-  "fc53f48a8663ee2b": "2026-12-19T17:17:27Z",
-  "1a652404eee5fc33": "2026-12-19T17:17:27Z",
-  "04bfc826219a5a2e": "2026-12-19T17:17:27Z",
-  "c64f03767da3a938": "2026-12-19T17:17:27Z",
-  "766884a6c5265e32": "2026-12-19T17:17:27Z",
-  "a4c0e24f3bc8fb38": "2026-12-19T17:17:27Z",
-  "b8a39fd8e54f32a9": "2026-12-19T17:17:27Z",
-  "3ba544140f441000": "2026-12-19T17:17:27Z",
-  "729161db8e29b992": "2026-12-19T17:17:28Z",
-  "73e4095f85e13ba2": "2026-12-19T17:17:28Z",
-  "59954cd37b093cda": "2026-12-19T17:17:28Z",
-  "41b7b5b210b99588": "2026-12-19T17:17:28Z",
-  "c37439c0f1474a44": "2026-12-19T17:17:28Z",
-  "fd99b08b9bc7ac7c": "2026-12-19T17:17:28Z",
-  "99a8a7eb075d0dad": "2026-12-19T17:17:28Z",
-  "20e78e9824e4ac95": "2026-12-19T17:17:29Z",
-  "a0ca35b33bd7b215": "2026-12-19T17:17:29Z",
-  "9a4e031d3b23f7a0": "2026-12-19T17:17:29Z",
-  "4b72d868946fdaf3": "2026-12-19T17:17:29Z",
-  "af2c3c1e407cec10": "2026-12-19T17:17:29Z",
-  "ea505a0eeff49c33": "2026-12-19T17:17:29Z",
-  "b7c71f6e5b8442a6": "2026-12-19T17:17:29Z",
-  "48c6e3c97d36571b": "2026-12-19T17:17:29Z",
-  "a380985431aea37e": "2026-12-19T17:17:29Z",
-  "787fb98457a0cb72": "2026-12-19T17:17:29Z",
-  "52026687d5779748": "2026-12-19T17:17:29Z",
-  "62c48dd28384e282": "2026-12-19T17:17:29Z",
-  "0a5d666f9e613012": "2026-12-19T17:17:31Z",
-  "7ce84222f08c4125": "2026-12-19T17:17:31Z",
   "9cb70a2d27cea6be": "2026-12-19T18:17:22Z",
   "ccbed1b451d6ffc7": "2026-12-19T18:17:28Z",
   "90f622e36283aab7": "2026-12-19T18:17:30Z",
@@ -8505,165 +8474,56 @@
   "cd576ba723ac5d67": "2026-12-23T16:47:40Z",
   "420bc7e9aff40f4e": "2026-12-23T16:47:40Z",
   "3a0a8f3f7a49f21c": "2026-12-23T16:47:40Z",
-  "a81c93f7cf18c8ac": "2026-12-23T16:47:40Z"
+  "a81c93f7cf18c8ac": "2026-12-23T16:47:40Z",
+  "671ff43285771b18": "2026-12-23T17:17:43Z",
+  "d0e45795fb88f962": "2026-12-23T17:17:43Z",
+  "86380ed6ce2b87b6": "2026-12-23T17:17:43Z",
+  "c4285012a60a118c": "2026-12-23T17:17:44Z",
+  "1de0068ef88395fc": "2026-12-23T17:17:45Z",
+  "2a226e045262d5e4": "2026-12-23T17:17:45Z",
+  "30f10a0568009cd2": "2026-12-23T17:17:45Z",
+  "7727c8afd94ebbe5": "2026-12-23T17:17:46Z",
+  "46d8a50e2e8764ee": "2026-12-23T17:17:46Z",
+  "4288e26a288d29fa": "2026-12-23T17:17:46Z",
+  "fe1c0caf7cb515ab": "2026-12-23T17:17:46Z",
+  "e5af1e242343bbd4": "2026-12-23T17:17:46Z",
+  "7f8036a8be418127": "2026-12-23T17:17:46Z",
+  "5aa43495780dc98a": "2026-12-23T17:17:46Z",
+  "e514812b24cf46c5": "2026-12-23T17:17:46Z",
+  "a84b2923e281de56": "2026-12-23T17:17:46Z",
+  "1b7b5462c91ec585": "2026-12-23T17:17:47Z",
+  "01a22081750a494a": "2026-12-23T17:17:47Z",
+  "7c87e1d5b70108ac": "2026-12-23T17:17:47Z",
+  "44fab8b7728ff6e0": "2026-12-23T17:17:47Z",
+  "b65cc627b8e474be": "2026-12-23T17:17:47Z",
+  "5f6f1993759e0550": "2026-12-23T17:17:47Z",
+  "42b6e5b9fff09a20": "2026-12-23T17:17:47Z",
+  "39c9e7a67214dcfd": "2026-12-23T17:17:47Z",
+  "d2cf3dfdf6cd3e54": "2026-12-23T17:17:47Z",
+  "84f8fdf8853198d9": "2026-12-23T17:17:47Z",
+  "8d17832e3ddbe954": "2026-12-23T17:17:47Z",
+  "bbd3fe5064945101": "2026-12-23T17:17:47Z",
+  "9c022d118beee0d5": "2026-12-23T17:17:47Z",
+  "ffb623caec23a786": "2026-12-23T17:17:47Z",
+  "513bdd1a327e012e": "2026-12-23T17:17:47Z",
+  "aeaf6246c92eba29": "2026-12-23T17:17:47Z",
+  "0b71f8f68061b08a": "2026-12-23T17:17:47Z",
+  "774a1d8f9aeee0c9": "2026-12-23T17:17:47Z",
+  "8bf2c6e8d14ecfd1": "2026-12-23T17:17:47Z",
+  "067898bbb4dfa58c": "2026-12-23T17:17:47Z",
+  "f07875a34a1475cd": "2026-12-23T17:17:48Z",
+  "ac10cc2686df5a2c": "2026-12-23T17:17:48Z",
+  "001497b69a25324c": "2026-12-23T17:17:48Z",
+  "ad3e408bc6016954": "2026-12-23T17:17:48Z",
+  "e40a8b173930ddb6": "2026-12-23T17:17:48Z",
+  "a30c76d420c729de": "2026-12-23T17:17:48Z",
+  "a0be0a94dd94f508": "2026-12-23T17:17:48Z",
+  "6d45c5caf303e049": "2026-12-23T17:17:48Z",
+  "13ac37f5a9158b67": "2026-12-23T17:17:48Z",
+  "9e0f807bdf7c4b2b": "2026-12-23T17:17:48Z",
+  "7d7aef8b871a4a8b": "2026-12-23T17:17:48Z"
  },
  "pool": [
-  {
-   "id": "d44d9b3ba4a3a5df",
-   "title": "Pequenos países aceleram eletrificação da frota de carros na América Latina",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/pequenos-paises-aceleram-eletrificacao-da-frota-de-carros-na-america-latina.shtml",
-   "summary": "Vendedor em uma concessionária da BYD na avenida Córdoba, em Buenos Aires, Ismael Pereyra relata um movimento que o surpreendeu ao longo deste ano. Leia mais (12/23/2026 - 06h00)",
-   "date": "2026-12-23T09:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "319bf6f3656c11b0",
-   "title": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/tributacao-sobre-dividendos-nao-deve-alcancar-nem-30-da-estimativa-inicial-mostra-levantamento.shtml",
-   "summary": "A arrecadação com a tributação de lucros e dividendos não deve alcançar nem 30% da estimativa original do governo para 2026, segundo estudo elaborado pelo economista José Roberto Afonso e outros pesquisadores da Finance Consultoria com base em dados da Receita Federal . Leia mais (12/23/2026 - 06h00)",
-   "date": "2026-12-23T09:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ee963f1e2f255dc6",
-   "title": "Ataques a escolas têm autores cada vez mais jovens, aponta pesquisa do Ministério da Justiça",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ataques-a-escolas-tem-autores-cada-vez-mais-jovens-aponta-pesquisa-do-ministerio-da-justica.shtml",
-   "summary": "O Brasil registrou 52 ataques de violência extrema a escolas entre janeiro de 2001 e maio de 2026, com 71 mortos. É o que mostra estudo do Ministério da Justiça e Segurança Pública, da Universidade Federal de Pernambuco e da Flacso. Leia mais (12/23/2026 - 06h00)",
-   "date": "2026-12-23T09:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7d3d8cb0711146f8",
-   "title": "'A onça virou instrumento de ascensão social no Pantanal', diz diretor de filme da Netflix narrado por Fernanda Torres",
-   "link": "https://www.bbc.com/portuguese/articles/cqdeenzgrk8wo?at_medium=RSS&at_campaign=rss",
-   "summary": "Em entrevista à BBC News Brasil, Lawrence Wahba, diretor do filme ‘Marcha das Onças', conta os bastidores da produção, os limites entre realidade e ficção e a transformação positiva que o ecoturismo tem gerado na região.",
-   "date": "2026-12-23T09:07:01Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "f8182defa7bb6f56",
-   "title": "Envelhecimento da população exige novas formas de moradia e cuidado",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRGdGWFZleXRBYUtULXNkdVFYN0ZIZ2g0MmgwbFNwSjhPN2FsWjRIdVUzaThkc3YyalZSSjFBSzVOQTdZeXBYMnl1MnhFeXlPZnFqb0c3d29HWGVMaVM4Z3k5ZVRvbTRCZUpMN3NRSEpZd0NHUktiM0dNSUM3MHZwRS14OTRvdnF0LU04RlRLdldLa0hnbE9JSF85TmRKQnoyU2VJM0xScFRPMnl3U0JodUJ4VkNnTDdCSG5ZMGVVUW9wN1lHUkh1StIB1wFBVV95cUxONE5TSkgzdHkyRFRRQmlqcVI3eTRlX3hvb1duOS1yYUpSUnhYbkF4UktCR2FSTWZIaklnSDViSWRaUTNIcWZfWHo2UGgtMkt2THhab3IySHM2QU0wVkU1VnJUV3cxOTVOTWFjMzNqZGtldUN6WVAxbXZ1b2tZelotenNoWkRKcWlOYWdIczh1MHJ3ZFdTek5hUDQ2eVVFWUFWcU05YTdmdTJuMmlnN25HVDNYZEdCcWNFRlpHT3hNZWJQT2xUb1NyaDdGcWJudUtoRmppVmlkQQ?oc=5",
-   "summary": "Envelhecimento da população exige novas formas de moradia e cuidado Valor Econômico",
-   "date": "2026-12-23T09:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5b53ac54262687c4",
-   "title": "Corregedor do TSE aceita ação de Flávio contra chapa Lula-Alckmin por suposto abuso de poder político e econômico",
-   "link": "https://www.moneytimes.com.br/corregedor-do-tse-aceita-acao-de-flavio-contra-chapa-lula-alckmin-por-suposto-abuso-de-poder-politico-e-economico-fets/",
-   "summary": "O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, admitiu no Tribunal Superior Eleitoral (TSE) uma ação do senador Flávio Bolsonaro (PL-RJ) contra o presidente reeleito, Luiz Inácio Lula da Silva, e o vice-presidente, Geraldo Alckmin, por suposto abuso de poder político e econômico e prática de condutas vedadas nas eleições 2026. De acordo [&#8230;]",
-   "date": "2026-12-23T09:12:28Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "294ff0610542631c",
-   "title": "Carlos Bolsonaro defende fuga de Flávio aos EUA após operação da PF",
-   "link": "https://www.moneytimes.com.br/carlos-bolsonaro-defende-fuga-de-flavio-aos-eua-apos-operacao-da-pf-fets/",
-   "summary": "O senador eleito Carlos Bolsonaro (PL-SC) defendeu a ida do irmão Flávio Bolsonaro (PL-RJ) para os Estados Unidos (EUA) ao comentar a Operação Aposta Fugaz, da Polícia Federal (PF). Nesta terça-feira (22), a ação cumpriu mandados de busca e apreensão em endereços ligados ao candidato derrotado à Presidência e ao advogado Willer Tomaz, próximo a [&#8230;]",
-   "date": "2026-12-23T08:58:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a0e890899e9c8662",
-   "title": "Asia fuel oil faces downside risk in early 2027 as supplies improve",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdEQwNlRYbDZkUzd0VWwxNFhZT3UzUF9TdG4yREFSQ2dNVzdwcWwwUkZkRDk2YTBua1R1cGI4SUNqVUR6Rm5aNmtScVQ3cnJFd2FvTS1jZFNqR08xQnROb3g0b25hak1Zb21uelprOTNfQUlQYzBIenYwU3M3dVVmcGx6bEhhLXoyS29VeVg4U01qa0QzMExUcFpnYlluei1YdGg3Z2tWRGFxX3I1LWpVTmtnWQ?oc=5",
-   "summary": "Asia fuel oil faces downside risk in early 2027 as supplies improve Reuters",
-   "date": "2026-12-23T08:47:57Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f3abf46f2aed41f1",
-   "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTGFDS2kwdm5YRHZRWVVXWi1LaFllUWVOaWN1b1dvbWsyRGJVZmpOeElnTEloX2IzTFdaUFR0NHRKUjVaMUFadE9wM2lVSThnU2NpU291eWk1dzBuaUFYSE95MTFvSUZGbFYyYlQ1MWItdm9LbTFCYXYzZm9LWU9FQnpUUFJjY0NsWTVQaUxPa0tIdTY3TnBkdkdYa2hTMVNjZWNqNHdrYWxvZGJiTlBiNklKeGVhWlk?oc=5",
-   "summary": "Portugal puts cyber crisis office on alert as AI-driven attacks surge Reuters",
-   "date": "2026-12-23T09:09:01Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "44dbb726395b23c6",
-   "title": "Hong Kong democracy activist Jimmy Lai hospitalised, FT says",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2xraC0zNWtnSGdNaC1XTE9LUWhZRHBjbTJKbkFTWksyWFh4bzl5bkVNOERWdnNJOWdjSkZsenRVWGdSMUppNDNwY2xRZXNnMnpYY2RMOExycEcta1V3MUs5V3VNcVJoNmJtSGhRcHNTVUt3SjBFdHd4cU50U1BvYmhweHVBNnRMdlVwN3U4REJWcnlrQ2xJWnJNaFNTYTRoMnp5Q3dCZ1M5TTFaZHhvU1hvamNFVFpaTkVlbkdhVE9xMVZSMm5pdHNn?oc=5",
-   "summary": "Hong Kong democracy activist Jimmy Lai hospitalised, FT says Reuters",
-   "date": "2026-12-23T09:02:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "abfcb60344568444",
-   "title": "China fines Japanese companies over exports of critical mineral for military technology",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr?oc=5",
-   "summary": "China fines Japanese companies over exports of critical mineral for military technology AP News",
-   "date": "2026-12-23T08:50:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "54a224d02f134571",
-   "title": "Plan to close a women’s prison in England shelved as recalls surge",
-   "link": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
-   "summary": "Projections show number of female prisoners exceeding capacity next year, sources say A Labour ambition to close one of the 12 female prisons in England has stalled amid a large increase in the number of women offending, and the “astonishing” number being recalled to jail. Catherine McKinnell, the prisons minister, told the Guardian she was not aware of any proposal to close a women’s jail. Continue reading...",
-   "date": "2026-12-23T09:00:30Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dc18221d83999836",
-   "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
-   "link": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
-   "summary": "The leader of the Green party in England and Wales also says he is likely to sit out any upcoming byelections in order to ‘platform other people’ Zack Polanski has said he is likely to sit out any upcoming parliamentary byelections as a way to “platform other people” in the Greens, saying he also needs a break after a particularly hectic campaigning period as party leader. Speaking to the Guardian at the end of a year that has brought major successes but also turmoil for the Greens, Polanski pushed back strongly against the idea he could have shown more leadership over the contentious “Zionism",
-   "date": "2026-12-23T09:00:29Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "4dc3dc5ccc107e3b",
    "title": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja resultados por estado",
@@ -8733,18 +8593,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b5cc8b745cd2126c",
-   "title": "Diamantes do Brasil: a pedra roubada que sumiu e o gigante de 3.167 quilates",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEpsaGZHRW8tcUtNUVA3aG5HVGIyS2N3ZkYtbXJqY19yd2Y1TWdXdXZuazBqMmpveElvUzdrdDB1MHljYTZsamF4Z01GQ1ZHLTh1VkFYeHpzektZeTY2X3U2czJQQXpzaWMzMVlpTFlVOFJHTTJSdjN3RDl1aGdyTDVPVnEwT1NMWW50aWtCVXE3MFRMOHZQZ2syQVJjT1NUdktWWA?oc=5",
-   "summary": "Diamantes do Brasil: a pedra roubada que sumiu e o gigante de 3.167 quilates InfoMoney",
-   "date": "2026-12-23T09:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -8857,18 +8705,6 @@
    "region": "mundo"
   },
   {
-   "id": "f76935ac103ad1c4",
-   "title": "NHL roundup: Adrian Kempe's hat trick propels Kings past Wild",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajQ4Z1ZQa21ldktYby1tbEdwZTVmSzR3TTFZd0UzRWctemhzOTZsQUxhZVE5dU5ZSDFjRVNUQjEzbjJ3Wld2NzNVWnFZRmxBWW55R0JacGZYRTJXajd2Tzc5UTBWTVNDaGRTWHYydlFjNklMU2FOck5OVkppUTRCZlBTM09JT0FRS0xtck9LXzhoYWlYT3prcnRNV0p0cUNPelNGLWtnX2haeDQ?oc=5",
-   "summary": "NHL roundup: Adrian Kempe's hat trick propels Kings past Wild Reuters",
-   "date": "2026-12-23T08:59:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "bae7dfd5933d58ac",
    "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
@@ -8924,18 +8760,6 @@
    "date": "2026-12-23T09:57:01Z",
    "publisher": "BBC Business",
    "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "078a77279f9b04e4",
-   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
-   "link": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
-   "summary": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a landslide victory in the election, capping nearly two years of anti-corruption rallies and overhauling a political system dominated for more than a decade by the former president Aleksandar Vučić. Continue reading...",
-   "date": "2026-12-23T09:41:01Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -9013,18 +8837,6 @@
    "region": "mundo"
   },
   {
-   "id": "0df600a2ba66f2f6",
-   "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-   "link": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss",
-   "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
-   "date": "2026-12-23T09:11:30Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fcc6bb004662b739",
    "title": "Rodoviária do Rio prevê mais de 860 mil passageiros neste fim de ano",
    "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/rodoviaria-do-rio-preve-mais-de-860-mil-passageiros-neste-fim-de-ano",
@@ -9047,18 +8859,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "aadb7448ab9fb057",
-   "title": "Trump acena com ruptura histórica na ajuda financeira a Israel e critica Netanyahu",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml",
-   "summary": "Trump se reúne com novo primeiro-ministro de Israel O presidente dos Estados Unidos, Donald Trump, sinalizou uma mudança histórica nas relações entre Washington e Israel ao afirmar que o Estado israelense não precisa mais da assistência financeira americana. A declaração foi feita durante uma coletiva de imprensa em Mar-a-Lago, na Flórida, onde Trump recebeu pela primeira vez o novo primeiro-ministro israelense, Gadi Eisenkot, que assumiu o cargo há 12 dias. “Há muitos anos, os Estados Unidos dão muito dinheiro a Israel. Conversei sobre isso com Bibi e também com o primeiro-ministro. Eles não ",
-   "date": "2026-12-23T11:15:17Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "890a8a255b363bd7",
@@ -10093,18 +9893,6 @@
    "region": "brasil"
   },
   {
-   "id": "b0096b601dea11b3",
-   "title": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSG5jVUtjYk5Ibm1QNDJoYkpMZndwcGdiVW43WGJISWVwVjQ1NEN3VTZkNnJYckFMc3ZTS2pkWjJ6Vk1VRm5yS3ZTYUlLNzhTNHpJcHFUZ2RjZk5KMHJXR3pIVUl6ZlJyakZGenI5bjNqaXd0X185UVRpbFFsZkd3WGI3LWJGUnJ0OVJ3Qks3WkZBck5iSnBwNGMxSWdzNFp5aEowMHk5b0o3UkhyM1lweTNlT3k?oc=5",
-   "summary": "Mercados hoje: IPCA-15 no Brasil e inflação nos EUA estão no radar Bora Investir",
-   "date": "2026-12-23T12:10:00Z",
-   "publisher": "Bora Investir",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "8cdd107d3fdf861e",
    "title": "Nomad aponta cautela no mercado com recuo do Ibovespa e pressão fiscal antes do Natal",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRGZmZTRGSFh3MXF2N2FaSW9MZnhQcmkxV0NTaXdDTlNVTkhEdEpWMUhqNjNsZTh6bU83Y2NkR0k4UXNGcDc3bmxiVTBxaXFFaVpYYWp1MkFyX2JmM25vMkl0QmNseUtFbEpxRTU0RWZsbkJFckI3cjZQbTVtSEI4SnhIek44QkNjR1liY3JtQXZKOV9SSlRCcHZleTRTNnBnOTJ2VDB0UlpNY1NRZWdYd3RMelNRc0U?oc=5",
@@ -10290,18 +10078,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQRGxQMDhMMnV4ZkR3Nm4xUVR0VjRvdmFZVFBlTi0yeUtYRUx5ZElSY25TcXo4NDZKY2VtN01jdGhfM0p2RDJwSkUyUkNXN1NDNUpoVkJUakQzSUtnRzlMOFh0Tm9XWGVGWVdNWWhmYXppYjBOc3Zz?oc=5",
    "summary": "Kenya calls for lifting of Ebola-related travel restrictions Reuters",
    "date": "2026-12-23T12:12:37Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ed33534268cb2421",
-   "title": "Kremlin says Russia will stick to holiday ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5",
-   "summary": "Kremlin says Russia will stick to holiday ceasefire Reuters",
-   "date": "2026-12-23T11:40:09Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -10537,18 +10313,6 @@
    "region": "mundo"
   },
   {
-   "id": "98a82d9b50f20520",
-   "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-   "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
-   "summary": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency. The great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond. Continue reading...",
-   "date": "2026-12-23T11:55:29Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "76e40d0daaba085d",
    "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
    "link": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
@@ -10592,18 +10356,6 @@
    "date": "2026-12-23T11:52:00Z",
    "publisher": "MarketWatch",
    "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2f19cfb944307300",
-   "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-   "link": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-   "summary": "The government says the $25m deal is a cost-saving measure but critics question the sale to a private foundation.",
-   "date": "2026-12-23T11:45:11Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -11161,18 +10913,6 @@
    "region": "mundo"
   },
   {
-   "id": "dd1ef56d36de4ee6",
-   "title": "China expels ex-Chongqing mayor, cites corruption, 'political' books",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdk5mZVljU1dnMFBMSlhGMWhlWXp3Z1NxeHp3TEtwUXlGNF9Tay1IN0daVG5CZWVUS0RXTDJCalZQT2RKNWpBZWJBU2duZXZCN1BqR1VvdlF2TEZNVlFjeVlQc05fbVFFelpTZVdYeG5LbHpXUllrTFEzWGtjZV8zMUxadFV1QlYwWVp4M2t6a2o2RHFtbXdjZzZzSC1BS3kyNE5CNzlIRmtGeElPSzhCYkt4eDJEU1BWOVNWcGZkbUY?oc=5",
-   "summary": "China expels ex-Chongqing mayor, cites corruption, 'political' books Reuters",
-   "date": "2026-12-23T12:29:20Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "2ddce3aa3e42304f",
    "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLS01VS04THdFZEduYzJsRVM3RkYzRFlaT2VEelNqNjk5UW5fa3BaeF80RWVqY0F0VV9VZVlfT0dzTGllODlKX1N0QkU5MHhVWHl3ZUYzb3BqZjZvOHo2VjNHcjVrWFhjdkVJbHlzd3I5LVVQalVpaXFPX3I2MnhXRFBTWTJfWG5LLUlpbXg2V1BBU3hjU09VdUdYMlRxWWVnWUNqVVpB?oc=5",
@@ -11218,18 +10958,6 @@
    "feed": "The Guardian Business",
    "tier": "B",
    "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "88e118976317733a",
-   "title": "Trump tenta incorporar complexo da Cruz Vermelha em Washington à sua biblioteca presidencial",
-   "link": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/23/trump-tenta-incorporar-complexo-da-cruz-vermelha-em-washington-a-sua-biblioteca-presidencial.ghtml",
-   "summary": "O presidente Donald Trump nunca escondeu a ambição de remodelar a capital americana à sua própria imagem. A operação mais recente disseminou indignação em Washington: o governo anunciou um acordo para vender o complexo histórico da Cruz Vermelha, que ocupa um quarteirão ao lado da Casa Branca, à fundação da biblioteca presidencial que leva o seu nome. A transação de US$ 25 milhões equivale a um quarto do valor de avaliação do imóvel. A palavra “corrupção” circulou livremente no campo democrata para definir a aquisição, antecipada pelo jornal “The Washington Post” e qualificada por David Urban,",
-   "date": "2026-12-23T13:05:19Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
    "region": "mundo"
   },
   {
@@ -11533,18 +11261,6 @@
    "region": "mundo"
   },
   {
-   "id": "a1c6f0c724d1f601",
-   "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
-   "summary": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war AP News",
-   "date": "2026-12-23T12:49:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "25e79f8421319148",
    "title": "Former Dutch international Promes loses appeal against conviction for cocaine smuggling and stabbing",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmNxeUM3VHdUTjNaTGlvMWd4QXZrczV3V29JMmVySU9BcEc3VF85Mm5DTEUzbFhBZ0kybnRhOVpxOGI5dVZ3NkNZV05RWDJnQW5JcF9tSnQyUmRhdnFvQ19aaWliU0RnbS1hcDFrV0NRN2cycE1nS2JONGhLSXh6RFpEQlVVOUxlTzRma3oxdHd4MzVY?oc=5",
@@ -11646,18 +11362,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
    "summary": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
    "date": "2026-12-23T12:58:12Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f84607fd4e72e668",
-   "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-   "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-   "summary": "Analysts say new Israeli prime minister set for predecessor&#039;s policy continuity, with likely exception of Syria.",
-   "date": "2026-12-23T12:55:20Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -11797,18 +11501,6 @@
    "region": "brasil"
   },
   {
-   "id": "c4c58c2ba976ae24",
-   "title": "Impulsionada por IA, Akquinet Brasil cresce 33% em 2026",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGZDNGxZMXp0Y0JTUzBwRzZ1YWcwaWx5cGxscU5xTFBvMnZza2ZFZHp4OHU0T0pFaFlYWklqM01tekc5WldhUjBIVE0xUFQ5NGhISXJXaFJtdUlqRVZ2S202WEs2WEZtbjljelRWclhuTEJOSmJBN0xOZ1hXN3ZKUkpCUFc3WmN3R0tGblB0WjRWZE43UkZhMV95aXZzMGdxeVhzbEZIMEIwcW9kV2pkaGlpUUVVLVk0bU8wWi1R0gHMAUFVX3lxTE1Lb2NiaWRpY1lUeWFOTXVGQ1plWExKZkZqNUF1TXV4WU90ODdEb3BIeUp0V1BkVWVfU19xNUdTNXF5a0tOaHE2U0JoTnJ3cDZjVzNaWGM4bGNHeHRTRy1LQXZRWExJZlVzNkp2bGVjd3lxUk5kc3ZRdllUUFVzUldNSFJydlJkSFRJbFdCcC1KRmVyQUlHYWVPZDg1em9RaEJzeXFNZHNZaXlYeHlPOW9mbWJLd3dLUlliTHdBS1E3d2NmQUh2Uk50V1VCdg?oc=5",
-   "summary": "Impulsionada por IA, Akquinet Brasil cresce 33% em 2026 Valor Econômico",
-   "date": "2026-12-23T13:24:31Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "80787c8b83fb05c3",
    "title": "Petrobras conclui compra de participações da Petronas na Bacia de Campos",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRFdOc0ZCd05YYmJFZlkxNmNDaVpvcWZ4NmxZMU5Sa3FmTjVUUWFLU3lfTGVNR2s4eWl1S2Z3OXIwNTBvRC1pXy05Qi1mWnJIYU00aHdvR3NmZFp3SU5DQ2gxNkZxZ2hQZTR2ZjNDYVFBWUNZcFlWazJ4UVFMUGQ4WEJwbTNJaG50LThtYTdycnE4ejlRX1BnMlV1ZDdSdmJsMjhGSE1OWnJmYi1MdEhfSXl5aWFYUVo4TURaZzZFdGtDdUE3V09vNGV30gHYAUFVX3lxTE5RTm90Tll5MFN2Ti1EUHBwQ2pQelZkNklUTzc4amw3VXFTUFlCWEJ5WnFvLUhNbnFJUi03eEo4QWJzYnE2X09obFdaWlRlYnY2R3Vmd2RQOGpOYlBsQ1VpazdNSG5aQXhDNVdfTjBIbXdNSDR0cXJlX2FxOFNQcDYyWWxZZVJWcHVCNzNmczkwczZyNkhQWTJrV3YweVI2SDVFanZDNWtpbTljRTdacDFDS3RkaWcwQWNNVkQ0eHFQVFFzUDlRYVIyU2NLOVZVMUxCUVFCeTgxWg?oc=5",
@@ -11826,18 +11518,6 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeTdHRHdtZDkwLXo0MTlGdTRhd3FMaHR2ekM4LTQ3ZlRwV3NWSmY0aHE3ZjN2NDR4bERpN2dOM1lKdnNSS1VXY0lpZFdfM3gtTFQ5VDF6UUotRTNuRWxFZWg2ZFBYV2JvT3FvcXdvTzZmWFk3dEJCUkRxNm9BMVNxbTYxTmp1M2UxbmlCY05zQ09YbTBIV1N0WVRsV3hjaHBFV0ZpNEp0SlRZdVB3YWY5MkF5T1NGZGtBSDVETTU0NVkyTjNNRXppN3BwOGcwVlRzTjhwRmc5cTVLQkNOSTN6Nk5ZSmlDSHZ6OXhF0gH6AUFVX3lxTE91bHAwY1hLalE3Q1lyTWNjMXVjd2diamk0Qk5VZHdGVWFSYmRDcWJvaFRFanNZLTJKel9OblpGcE5mV0tBVy1HNVg5NC03Y19IYmoyY193OTNRUWxOVkpCNWhpWjNobmxKZURyTnZWekhrUkNjRWgxNXpWOFBSdVJzUnItd2IxaTRqdW5ncnhXTGNocTAxZ1ZQbHpwYWdJN2xQNENnc3pPS1Bva0tHR2lXSnEwS2puM3hhYm9rUWd3NDNyUC04X2hWbWdJTzB0S1RpQ3FtTGhRWjFKWC1tM016czRCaXZ0Vmt2ckJhTFpmaVlDRHpUYUZRblE?oc=5",
    "summary": "Aura Minerals firma acordo com a Ligga que assegura direitos sobre cobre, ouro e metais em Carajás Valor Econômico",
    "date": "2026-12-23T13:23:38Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0a144e2be025c3e1",
-   "title": "Hezbollah intensifica protestos contra o governo do Líbano",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU5tWUVENnRZWGRVbndHZVRJV0JyX1FYQXdTTEtncjUxVUpNQV9YdVRfRThmZTByekJrRFpiVTBxcHRpTzRNeVpjYl93UHFBZENGc3NoR05HeGJMTjJCaDJndWdfazk4TlFwM1Q2Nk1EeXhwMUZOSVQ1Z1JMSUpmWWotRExPcHZfZ2ttOVdyZE8zUUtPWkZpZmtXLUExNVdHMGZMRVFsSUg1cEc2eFFOdWJn0gHAAUFVX3lxTE00X1ItQ09vYWh1OTNQUUZpMVJibGw2dkVybUQ4Mi1XeEFnaExJd1JYckRvUGRCc2hRQVh6N3ZJMjNRMkszOXF2Yy1MeHR6OXN0elRWWWRPYXdXeGdGS1JQYVU0dHVzb2s5cHppaW9FcFhmLXAzVUotRlVHZVFxQnZaeXpmVmwyZFFHeFNlWmxTN0JfYlhUQmljM2w3MVpTTVlCU3FoWTdBM3UxSk96SHd3VE53WjdGN1BOVlh4UTNtVg?oc=5",
-   "summary": "Hezbollah intensifica protestos contra o governo do Líbano Valor Econômico",
-   "date": "2026-12-23T13:37:30Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -11905,18 +11585,6 @@
    "region": "brasil"
   },
   {
-   "id": "7e0d66e5d5d14cd3",
-   "title": "Ibovespa abre em queda de 0,27%, aos 165.492 pontos, nesta quarta-feira (23/12)",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jQVpHYkFRREFnQ1FUR3UwZFZnZDEzZjlKc1hnaWdnUVphREhkSHFLWEFkSWxsYV9LMWljVzNHMHNnOEVGNlZuUHhtYko3ZzNaU2FoVzdfZGNUYjhEOHQ3Nm83UmNiWXNCVEE?oc=5",
-   "summary": "Ibovespa abre em queda de 0,27%, aos 165.492 pontos, nesta quarta-feira (23/12) Jovem Pan",
-   "date": "2026-12-23T13:17:11Z",
-   "publisher": "Jovem Pan",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "8d95f3c85afaf31c",
    "title": "B3 aponta alta de 49% no volume diário de derivativos e recorde histórico no Tesouro Direto",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlBsU0Z6blo5cU9RV3NLaXhLTWFIRnpjejI1RUQtWVpRTE43Sml0QXJ5cVpHVHFwaVY5OTlDbmVJdE5xNUVHUFNGRUFDNjRnMkZreGx3TVM2ZHZBM3c5UGQ5OWNXeVNkUEEzbTlZTVdoQnlWaTlyUWVNalhoVlY1QURQbXdEZ20wbG44OXVxeUVWSEtEd2lsdkJWUTZCZ0dPRmpDeWE0cUhmb2w1VTBORHI2aFF6ejlwVDZ5OGJB?oc=5",
@@ -11941,35 +11609,11 @@
    "region": "mundo"
   },
   {
-   "id": "afb3720df042170b",
-   "title": "Russia's oil and gas revenue seen at six-year low despite price surge",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5",
-   "summary": "Russia's oil and gas revenue seen at six-year low despite price surge Reuters",
-   "date": "2026-12-23T13:29:24Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "5ee5468de21150f5",
    "title": "Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
    "summary": "Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms Reuters",
    "date": "2026-12-23T13:31:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c91041a6f8a039a6",
-   "title": "Brazil's Petrobras signs contract with Yinson to build P-88 FPSO",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODl4TlF1WlN4TDh5MFVKSVprcEZfSTJTVU1RQXpsQV9hdVRJX1lJWDROU3d4ZWd4Y1BsSEJZSUQ4amZEWkNtWmM1dE9lWjNaUVpnekxWQkt1RzJtZHotSy1WV2lrazJKUXRUZ1hNTVRIb0VGSXk0T2huMURnV1M2X0RIYV9vekNSTkJZc0NveVdRcTNmeEdYNUpJd21jbFNqNWZsVzVQNU15a3c4bU1FTXVB?oc=5",
-   "summary": "Brazil's Petrobras signs contract with Yinson to build P-88 FPSO Reuters",
-   "date": "2026-12-23T13:13:08Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -12090,18 +11734,6 @@
    "link": "https://www.theguardian.com/news/2026/dec/23/mackenzie-scott-gullah-geechee-south-carolina",
    "summary": "Billionaire and ex-partner of Amazon’s Jeff Bezos gifts $10m total to support culture, education and food security in area Organizations across the South Carolina Lowcountry, including the Penn Center, a historic Gullah Geechee cultural and educational non-profit, have received a total of nearly $10m from the philanthropist MacKenzie Scott. The donations mark the second time Scott has gifted funds to the Penn Center, one of the first schools established for formerly enslaved people in the US south, and the largest gift in Feeding America’s history. The Gullah Geechee are the descendants of peo",
    "date": "2026-12-23T13:00:34Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f855f21ff1ec89a7",
-   "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
-   "summary": "Don Jr and Eric Trump have been warned that they face congressional investigations over their booming wealth Top Democrats readying new investigations in Congress have Donald Trump’s sons Don Jr and Eric in their crosshairs as they look at conflict of interest and influence peddling concerns involving some cryptocurrency, defense and other firms to which the sons have lucrative links and where they may have helped land federal business, say Democrats and ethics experts. Senior House Democrats Jamie Raskin of Maryland and Robert Garcia of California who will lead key panels in 2027 have indicat",
-   "date": "2026-12-23T13:00:32Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
@@ -12249,30 +11881,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c7139ee61e07572e",
-   "title": "Hezbollah intensifica protestos contra o governo do Líbano",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZU5tWUVENnRZWGRVbndHZVRJV0JyX1FYQXdTTEtncjUxVUpNQV9YdVRfRThmZTByekJrRFpiVTBxcHRpTzRNeVpjYl93UHFBZENGc3NoR05HeGJMTjJCaDJndWdfazk4TlFwM1Q2Nk1EeXhwMUZOSVQ1Z1JMSUpmWWotRExPcHZfZ2ttOVdyZE8zUUtPWkZpZmtXLUExNVdHMGZMRVFsSUg1cEc2eFFOdWJn?oc=5",
-   "summary": "Hezbollah intensifica protestos contra o governo do Líbano Valor Econômico",
-   "date": "2026-12-23T13:37:30Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d5f4deccaf2ee63d",
-   "title": "Envelhecimento populacional no Brasil impulsiona a busca por cuidadores de idosos",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUVE3RmNjQmMzUGdBR0dpZXF2RUV4Uy1JQXFOZHNzaEF3cXRTTmhfZk42ekQ0eDJmbDhmRXltNHgwZDNnbmh6MDREQ2hVMkdiSTNYNE9TWUhoS2JKWXY0V2ktclVEM1IxM2plZkc4elJuQUM2VjdVeDMxd1lUNnZyaW9QTHhZWWxJazlYR1dSN1JPUVdzRnhiRGU5QjhIZXF1MjgzODhGeF8xRnFZbWVzNjh1b0g4Y2dRMlZZSU5GdGtaMXdHRWhPZlZ5S1ZKZ2RGZ2d2TjBiNEh0VmJ4bDF5cmNfV09rczNvU1dj0gH6AUFVX3lxTFBBSFZ6MG9oMVJ6cTNKZDN6dHp2REkwTk9QMEhmQ1h2ZGxLYjVCWENhM0ZIZmxVaTFVRkFvdUZmSDAzNEdYUmswNllUZ2hpdFM0anZaa0VGYlVtMkxxOGljSlFROFlDTW9jYUJRWDJWUUtfWkJTRFR3ZWE2TUdRTlI4WGc0WHl1RGJrVkwyOWZVNTB0U0xkU0Fpbmc3Z3pqQVVubF9aRFotX0VZT2FaalJJWVVLNkVLZE93dldjdktfRWhhWWRGbHZJWExIZDI3QmtXUGl1dW5WZ3FwZnp3OHZzbmJ3YTlFWFMtUXhlcEdlM0E4LWNVZENxZHc?oc=5",
-   "summary": "Envelhecimento populacional no Brasil impulsiona a busca por cuidadores de idosos Valor Econômico",
-   "date": "2026-12-23T13:38:41Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -12433,30 +12041,6 @@
    "region": "mundo"
   },
   {
-   "id": "c730f6eff99dde5a",
-   "title": "Bleichroeder Acquisition Corp III (BCCQ.O) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SQmJsU05hVV96b3ZuUUx6elluWFFpNGdJRGJycUlhS25ISVVzQV8wS3JXN1llM2I1a1JCMFZYcjZ5ZFVhRUk1S0RmT0hISURmWkpYRjNGRHYtWnFnS3FWR2c2eG13LUp3YTBB?oc=5",
-   "summary": "Bleichroeder Acquisition Corp III (BCCQ.O) | Stock Price & Latest News Reuters",
-   "date": "2026-12-23T09:07:14Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dd617733b64864ef",
-   "title": "BOA Acquisition Corp. II (THEO.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TnVURkVGR1Y1RDRjMDdIc1RodFE4N3ZET29GSDJEekROM2E1eWpXN1JGSmIzdmp3NDJVMl9iVXdTWEI5MmhRdk9HdVc3UExhb1d2TnEtcS0yMTVzbEtJWEpWU1NBYjJrRE5uNw?oc=5",
-   "summary": "BOA Acquisition Corp. II (THEO.OQ) | Stock Price & Latest News Reuters",
-   "date": "2026-12-23T09:14:54Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "eda383bf27ce7ea9",
    "title": "Forstrong Global Growth ETF (FGRW.TO) | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSG9fXzJSZDRrSGlkTGxVSVJKbUJwUjV5SDhKelpDWWlHMGNLUGs1WkRWTE90b3g4dm5WNnJHaWhxOW9FRDlPWkpoc2U3NWFFakVIN2V2bmVnUVhlbVpLVkx1YzVuN0lhQ3ZlNQ?oc=5",
@@ -12474,30 +12058,6 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ubTlISTBPeG8wZ0N5RDRIOVdZUTEtYXN1RTRpSnNKa0FneXY3dWJrTTA5ZG1Zcjl2RnFDRVhYWGlYWVhnb1ZrN1diSW1VTkFEdF9kU0Z3dWw0Y1FsaXcyQlBnOTA4ZHBLZXRr?oc=5",
    "summary": "Bitwise Hyperliquid ETF (BHYP.N) | Stock Price & Latest News Reuters",
    "date": "2026-12-23T09:36:58Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d7bd58e129050148",
-   "title": "Angi Inc (ANGI.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMNUUzZVVFVW8wNk1aY2R6LVAtbG1wTWpjaHFJLVVEUUZyZFVpajFnQm9ra2hHYVB4UWtkbnVpWUE4TlYwWm41M1hjMUxVeTlCbmFJZU50V2NJek1qdTNJSEZLbHBVcmNHRFNNZVhhbw?oc=5",
-   "summary": "Angi Inc (ANGI.OQ) | Stock Price & Latest News Reuters",
-   "date": "2026-12-23T09:15:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ae28c1dec14ad388",
-   "title": "CLYD.OQ Stock Analysis: Prediction, Earnings, Dividend",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xdmNxWkZWZkV2YmhtbzdST0NOTHMxU3BhdGwxbTU5R0NreWRaOVRiLU0tS3lSejBTRk9YWTJRRkh2Zm5rUFpQZWNwOUNGckpKSG1QQTZOdTVsSE92bEozcjJlYzNHTm9IMC0wMUFvaw?oc=5",
-   "summary": "CLYD.OQ Stock Analysis: Prediction, Earnings, Dividend Reuters",
-   "date": "2026-12-23T08:58:04Z",
    "publisher": "Reuters",
    "feed": "Reuters Markets (via Google News)",
    "tier": "A",
@@ -12937,18 +12497,6 @@
    "region": "brasil"
   },
   {
-   "id": "9fe005b28f46c8b0",
-   "title": "Bitcoin recupera terreno após pesquisa da Anthropic minimizar ameaça quântica",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ0NBTjN1eWhPeTFrbnRvcXVqeXRqLTBrbkx5TnFnd09BZ05fRlpLX0tTaGJHd1N2ZUJPeFExa29NVS1mbUxZb1JMOHhJbEo3RUZrVWpYMXdKMlU0LXNRemJVdDZPWXpqOTJRV1dfMlNSTmM3QjRqbVIzZm5LNGlpNXFvckN1Umg2cVg5T2xZaGNrWkpIN1VKRjdPd3RSWWRYRmw1RkZkZU5WVDJEdUMyZmRoUTZDNU50d1lJQ1lFdDd3WlNYOTE5NE5Va0R1ZFM3aUNMTFJ0eFZIc0k4dHAyMTh30gHwAUFVX3lxTE95QWVxVVBpQ3UzRXR2YUwyWWhCLUZzTTR6SE5WZDJJLS05aF8tM1B2UEZWUi05WFVfMWJCU1ZGd0tHdFlTQ055YTlRc2hSc1h4REhJYU9XVm9NZC1qb0xxX3dncmR1OTBmOWtvMWNmU0xkZVZVMDIwWnJQbHdFU2FLR3l2RVExZXFDLTZ2bVNkVDdpMldld0JQbjJpM0UyNlExNTk1S3RvSFRGM3BON3lZZGl2S2xFaEFBNzd0RE9aalRsTzJLd2xxSEs1aHliRGdzNlFUUEptd0RHcjhoNkJ5WlREQzcyUGRRLXp2d1F6TQ?oc=5",
-   "summary": "Bitcoin recupera terreno após pesquisa da Anthropic minimizar ameaça quântica Valor Econômico",
-   "date": "2026-12-23T14:45:04Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "65630a4a7948c246",
    "title": "Japão eleva previsão de crescimento para ano fiscal de 2027",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTRtMERkc1N1clFNSnAyMnhNXzhPa0pQSWtkaHFwX2tTWGs4MlVsUEpaNlVpNm1EazZZRXZfQmdLM3gyaGtiWGFueVpVOE5nMWdKYm1uemxkRVhTX0xLbmtJTnU1aHd1X2h3aUJiLWstQjFyU25tZC1LbWhHekpFYno1QzEyRE54aTdUQ1dlZlV5Z2MwMEhaeVhOaHloYy1FbGItUnJ5aU5hQTMtbk9nQmdB0gHAAUFVX3lxTE1ESmp1ekEzZHJvS3p1WUc0TzRyUTlmTWE4UW9ITDB4Q3BqQjBxdGlsTmVlUm5DNEdnRFIyZVB0VWJsM2s2bkV3d1F1a0lmdUU3QUlpa3c4YUU1Z283WTF4MmEzcHZYZlI3MFhCTkxlRXU2Smt5c0MxNTRHZ3psbEJMODRjOHJvWW5tODBJRlRvSVFtTkd6bkdaM0cxLWc4MGV6dl9NWUFzb2hNSVJid2FfOUpHcFBfOVB2bEZfWGZxVA?oc=5",
@@ -13062,18 +12610,6 @@
    "link": "https://www.theguardian.com/uk-news/2026/dec/23/mark-tyrrell-police-jailed-raping-vulnerable-woman",
    "summary": "Mark Tyrrell, 58, sentenced to 11 years and three months after raping vulnerable woman he met on duty A former Metropolitan police officer who served in the same unit as Sarah Everard’s killer, Wayne Couzens, has been jailed for raping a vulnerable woman he met through his police work. Mark Tyrrell, 58, was sentenced to 11 years and three months’ imprisonment on Wednesday after he was found guilty in October of one count of rape, three of sexual assault and one of perverting the course of justice. Continue reading...",
    "date": "2026-12-23T14:55:15Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "af6a37b8e25c39c6",
-   "title": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
-   "link": "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
-   "summary": "Communication failings after vulnerable man’s discharge from Oldham hospital meant he was not given insulin A coroner has raised concerns about an NHS trust after a vulnerable 70-year-old diabetic man died at home without the help he needed days after he was discharged. Henryk Ostrowski, who lived alone with no close relatives in the UK, lacked the mental capacity to administer his insulin by himself. Continue reading...",
-   "date": "2026-12-23T14:42:48Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
@@ -13381,35 +12917,11 @@
    "region": "mundo"
   },
   {
-   "id": "04dcd7db1225f6cf",
-   "title": "Mavericks aim for pre-holiday win against woeful Kings",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWZfVzVlMEh2NkFYcFl5THJSUWFCcmtpOTVFSlByQ1JwZWtzbFRnb1dkTkR2RkJxRlNpRmFnbVRFRlc3TkR6V2thTXNBTEhrOG05ZmlfbDFJQkxLSWZ2M3MwOTNfUXdDVlRHZ2t0T003bkNhLVJaODQ3TmtkS0RFbTNwM2RpNG5xV2htbzYxV3ZwejdzV2VYUHA1TElfTEJtaEh3SjRPTU5DdFRJZlE?oc=5",
-   "summary": "Mavericks aim for pre-holiday win against woeful Kings Reuters",
-   "date": "2026-12-23T14:59:34Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "9cc26a19cf261b55",
    "title": "Justicia argentina da entre 3 y 10 años de cárcel a profesionales de la salud por muerte de Maradona",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdUtGLV92LWFwYVlpTzNjZWE0cmN0UDdKbmp1aUQxUGFfajdpYmJFUHZUSEpRTGdSNnRPQXdNTjlyYl9YV0hpbE43UUs5cEx0V2hLQXl2OTA5Tm1QNkN0M182Wk5KeTBBRFJxLXI3QW1scGdtOE9fVEFkaFdnZ2FtcFMxamxzRjFJb1JSbXNXaGYxdGRPbzBFUlAzX0kyQWVyMC1IZFk2WVNWeTAyTWhsa3pfOTI3bnJ5a2U5amFzaEtnMnFjSGhJZk15bVpITVFrc29Sbk5YN0M1eF8wVWNCbDVtM3VsNGdYRjRJUkZfRQ?oc=5",
    "summary": "Justicia argentina da entre 3 y 10 años de cárcel a profesionales de la salud por muerte de Maradona AP News",
    "date": "2026-12-23T14:08:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3c683fa465862a6a",
-   "title": "Worried about an AI cyberattack? Build yourself an emergency kit",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLW5MemFKSS1aTjFZcF9XOWxzNnU0YkhZWURaNENGSVRXS0dqbjA5TXBINFpscVdpcGdGN1JSUXp3SVk1a1hkVmhUaGlKTXRTcThWSi1OYklGYlBvSUExVVF5VmprX0x4em9ZTlozd3A1aDZCUmJRMzFVMVdTM1NidEtCbjBwaFN2amVYdE9oOGlqX3dRQl9TaGNkSWFxUk16blRVTTN6SHU0NW1rTjhNLThuOS1SQWkycDA2TldB?oc=5",
-   "summary": "Worried about an AI cyberattack? Build yourself an emergency kit AP News",
-   "date": "2026-12-23T14:20:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -13472,18 +12984,6 @@
    "date": "2026-12-23T12:30:29Z",
    "publisher": "BBC World",
    "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "04763d5502e5f314",
-   "title": "Private equity sweeps up US fertility clinics – and may push unproven tests for profit",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
-   "summary": "Seven out of 10 top fertility networks backed by private equity as patients see some unnecessary tests, report finds Alease Daniel Barnes was excited when she first learned the fertility clinic where she had worked since 2022 was being acquired by private equity. The physician who had nurtured relationships in the rural southern town for decades would eventually be able to retire without having to close the facility, and the new backers really seemed to understand reproductive health. But she left the clinic this summer after coming to believe private equity backing of fertility clinics has cr",
-   "date": "2026-12-23T15:27:40Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -14053,18 +13553,6 @@
    "region": "mundo"
   },
   {
-   "id": "10d58b161d771b47",
-   "title": "Factory explosion occurs in China's Shanxi, Xinhua reports",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHBJNDlyV2w0U0hLYnBoVU5ZU0Zmd3FDT0FzZUctbVZidm9hT2dZeG93NC1kYzY0d0FoZW1nQmpMRUlDcHROTWwtM0xUSjZ2WGFYUFp6cUhydzA4MWtlRWF2bThlSzZLVmtKQmw0U3llMmJ0T29OTFhJN1huU0YxZGozd0NFOXlTTkpJSEFseGswR1NVOGpqd3RHWEhOcW1JQVZOVlNRMl9uN3ZL?oc=5",
-   "summary": "Factory explosion occurs in China's Shanxi, Xinhua reports Reuters",
-   "date": "2026-12-23T16:11:20Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "a46638761a4f9f92",
    "title": "HCM Hedged Equity ETF (HAWG.N) | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGR0NTV09qRWI5bVJQOFpBUzJSc3RzR2lNMWkzN3VOSDlQekJtNG50dS0yeHpxVE11RmhsU1lCQ2NDVlVWTXAwREFDZzZXU1BhZDdfcHZsaTI?oc=5",
@@ -14255,9 +13743,441 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "d0e45795fb88f962",
+   "title": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
+   "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml",
+   "summary": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula O ministro do Desenvolvimento e Assistência Social, Família e Combate à Fome, Wellington Dias (PT), aceitou o convite do presidente Luiz Inácio Lula da Silva (PT) para assumir a liderança do governo no Senado Federal em 2027. Segundo o ministro, o convite foi feito durante uma reunião em Brasília e tem como objetivo fortalecer a articulação política do governo no Congresso Nacional. Wellington Dias falou sobre a nova função nesta quarta-feira (23), durante uma visita a Teresina. O ministro participou de uma solenidade",
+   "date": "2026-12-23T16:53:44Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "86380ed6ce2b87b6",
+   "title": "Dosimetria: Moraes já recalculou pena de 280 condenados por atos golpistas",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/23/dosimetria-moraes-ja-recalculou-pena-de-280-condenados-por-atos-golpistas.ghtml",
+   "summary": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes assinou nesta quarta-feira (23) a redução das penas de mais 60 condenados pelos atos golpistas de 8 de janeiro. Até o momento, o ministro, relator das execuções penais, já recalculou a pena de 280 condenados pelo episódio. A redução das penas tem como base a lei da Dosimetria, aprovada pelo Congresso e validada pelo STF. A norma flexibilizou o cálculo e o cumprimento das penas para crimes contra o Estado Democrático de Direito. Segundo o STF, Moraes priorizou a análise de pessoas que estão presas e condenadas a penas menores. Apó",
+   "date": "2026-12-23T16:50:42Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "2a226e045262d5e4",
+   "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
+   "link": "https://www.infomoney.com.br/mercados/construtoras-o-setor-mais-sensivel-aos-juros-voltara-a-brilhar/",
+   "summary": "Grande parte das notícias negativas já estão incorporadas nos preços, apontam analistas, o que pode trazer algum alívio The post Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? appeared first on InfoMoney .",
+   "date": "2026-12-23T17:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "30f10a0568009cd2",
+   "title": "O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4",
+   "link": "https://www.infomoney.com.br/politica/o-que-as-escolhas-de-trabuco-mostram-sobre-a-equipe-economica-do-lula-4/",
+   "summary": "Futuro ministro reúne economistas de diferentes correntes, especialistas em contas públicas e nomes da atual gestão The post O que as escolhas de Trabuco mostram sobre a equipe econômica do Lula 4 appeared first on InfoMoney .",
+   "date": "2026-12-23T16:57:29Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "46d8a50e2e8764ee",
+   "title": "Curso gratuito ensina cuidados jurídicos no uso da IA",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2d2WVpYYkozR3NiaDctQ3AzenBVdmxRUm1VeDJDREtPcmtVVFdUZHZwVDlZMU1oRDFfZlRoT0NwcC1qeWMwYTNVWWpmaGZWM2RDaEJOaWpvTjBXQkZaUEk3ZndnbDJwb3I4TFZDX2xnTzc1Tm42ck92Rm1rc0x3OW1oQlpJUEhFR2lDWGdqclFVM3d3S0RQWnJleGRGZGZYbHdGS3htYWd5Unk5ZjJ1TUJmMmJ2X3lNRmpnNE13UUtGRHVyeUhN0gHWAUFVX3lxTFBGRHJMNGg0Rzlfck5IRFBFZkJIdm52MlBwVWJyQnFfbVl3Y3FQTnA0ZjFNcHVqOHZ5aWI3Uk5Kb2lfeTdZRVR1OTh5X3VpYWpNQUozZ2NaZmUySUFlTFZ1U3BBYlJPNkRZV1haRHkzeWR2MURMQ2Q2RnJNdVhZM2lfYVdzVUpnc2k1SU9kdFIyWHlaNXU2WVNjcm03ZGNhN05BVGFnMlJ6VTBqTFEyNzNxRlBMVDEzTFU4Vkc2MFZMU2c1cWYxZHo1TkpiNjUzcWtydlNxT1E?oc=5",
+   "summary": "Curso gratuito ensina cuidados jurídicos no uso da IA Valor Econômico",
+   "date": "2026-12-23T17:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4288e26a288d29fa",
+   "title": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVEpBZ01ZUjBqWnV2aEdJdnRraVpfSDEwQlJuUHA1TVltZDAxN1ZuOWZaR0VpYmM2NFRiaGNYRC1HS2R0U1VnQy02ekpXT3g2d2ZNLTFLZEVDdUxFTEdyQ0tRcmVSNGxDWU1sUTNoeGpsaWttU01PNXFZVVM4bXlJeTAyQ1lvOHNUbnZnYXVVS3htWm1VdlU3QUtpb3FQUWNUa2RwS1luVUNpSnlBdk01eGNpU1Vva29mSVBiTVdrNERiWkUzMnU2UmllM2LSAdsBQVVfeXFMTXgtSHNBMmFLbzdEdnZfWGoyYVRWd1pMaEZwaG9xWUJHV0JCZDlyZDdMSHJ0OGZzajB1VExfNDM5c3pTWHBIWHZtNXdTNnRwYkR3SnVGRlBCemc3YmZFNU9qYTZ4RlZLZXlCbi1DVE1GT3RUaVBPTTRqTWRFOENVcWxmaGJhdk9DMkRoNEpmaEF4NDNrdVoxUmlRQm1wZzZWelpkQ1FzZk00YzZWdU42ZHJUQnJiZWducUVxa2xONXlHQkJuNWEyUVFDVFk5cjdNZFBKaEcyU3hnMk5F?oc=5",
+   "summary": "Resolução traz regras de adaptação das empresas no Simples à reforma tributária Valor Econômico",
+   "date": "2026-12-23T17:06:41Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "fe1c0caf7cb515ab",
+   "title": "Bolsas sobem na Europa com impulso de bancos e indústria",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3FlZ1oyX3lHN3NlMDhpaktDV3hmUWdHMWRVNHZ3NF8zZkRRUUx0NUZvc0VmWXUzSi1KR2hIZVp3aTI4NWs4MXVpZk4zSUJ0bkhxcVIxVVhaQ3kzd2ZQSVg2M2tkUy1fbm5tQnhxMjA0WVFxOW42dEwycm13Vjk1aHUzYjh1dFpHN05rcV9uX0h6NGVUdHBhTnV3a21zM2dUMk5fSk14c1YzUVlpcm9xWXlLb1DSAcMBQVVfeXFMT2xvNmJONmQtWkFuUFZ0STluZ2I0ekYwYm1na1BGbWxlTWI5WFdib1h4YlNrc05xZ0gwZGZfNTBDeGc4eTFIRUZfMWY4cVNWSlB0TllxaUVqMlc3THlDZmxld3N2Y0c2Vnc4YkdJUFkta1NxN1BWYVp3aTk0d0t1VVBvS2hTSm4xNUtTV0VYdHphcDlfQ2tBY3pOV21POEdVSi1jM0JWbXRfbjNTYlFBOEt1QXVXUG5YVHcyQjdzSWdOcXEw?oc=5",
+   "summary": "Bolsas sobem na Europa com impulso de bancos e indústria Valor Econômico",
+   "date": "2026-12-23T17:00:10Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e5af1e242343bbd4",
+   "title": "Prefeito sanciona taxa de turismo de até R$ 20 no Rio",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHNYNl9OdU1VZFpqbE5EQ2tjb2ZnRVA3Nmk2UEtWSHozYVdqanE3RURwNnVWZVhnMnItWTZ5RnhPckpoTEQtaEI4anBsUGFOVXFvUTd0aG1mSHYzY2pCQ1BtaV9URWNuWEJsaDJ2YTFvdlZCZW1ZdHJUa2R6TU5haUpYUVl1c0FKU1VuQnhiaVE3QzdiYURYcHNlSUxDM1dXRzdJNGhWdzBSS01k0gG7AUFVX3lxTE5UNndldHJJQXBNTDlmTXpNVjFhZHpWS2NsdzV3MjREOW41LWFhWlJZS3YwS3dRbXRYTmlXU09BVlhCTm5CNEl1VVQ3X2hsUU43VDBWa1VEVFFmRFRfaUVTMVAzM21PZEd1V1N5TU14WWpzSWVaMUVSOURPaVNkSzVYX2pZM3hwa01WMUs4d1o2RHhMaTJMcEd2YkJKbXpTTUtoOWtza1dFX3c0WXZoOGhsVEpPV0MyZ1FlVE0?oc=5",
+   "summary": "Prefeito sanciona taxa de turismo de até R$ 20 no Rio Valor Econômico",
+   "date": "2026-12-23T17:01:09Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7f8036a8be418127",
+   "title": "Cotas do FIP de infraestrutura de energia do Patria disparam na B3 após anúncio de venda de debêntures",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMjY1SndvSFJNS0ZBMFBPZnlVb1NaS21nWmJsVDhWZzFCeEczRlV4WDQ5NTRHZU9ZTW90OXhNci1xOEg1cXl2VUNUYjZaMy1VUTByZnppamFHa1hFazctVmlITHRTRWhJaGF4RTBOTFpoLWNPaTdXaDBieFk5SEJ1dFhXREI5R1pHOWNaanE2OVZ0NUJZWXZ6TXgwaEdBMEQwZHBiMFNsejE5Z2FleGdsREJtbjVnUHNwUUVhWVB2Q1NCWXE3cVlZUDZkaXhORkpZVklDdlBjX0FaRGpPeEQ5UXM4WXg1bVluVWVuYWtB0gH8AUFVX3lxTFB3REJRSmVfVHBnSU9qWXR4S3dvV2ViVU8ydm1HU1ZWQ1dfWlpyV3pfYjBsMVJPNFZlMHQ2aXV1MTJVNzc1UDN1N241RU55enkyN0FENzd4c3Z5cU5JVzRmY3ptaDBQYTVqVTdnNGVHNFo2ZWY1MlZCOEVDNVJJemNPMWw2RmxJOHFwcmNzMUxpMmtaSW94a1VFTHdnNHRKbndob1dCclp5bHA4WkRuTTJkMENHbExlNDNUOUpxV2hBVkhkZ2hfX2JuVXMtX0pnYTdqRVRzXy1SM1dITGh6c0FGeThSZHg2c3FmTk9fdE9SVDRNaHVEOGcxUFZFOQ?oc=5",
+   "summary": "Cotas do FIP de infraestrutura de energia do Patria disparam na B3 após anúncio de venda de debêntures Valor Econômico",
+   "date": "2026-12-23T16:42:55Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5aa43495780dc98a",
+   "title": "Ciberestresse: medo de ataques cibernéticos com IA alimenta ansiedade coletiva",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVDcxMFUtZzQxQVJRU3o1S3diWF85WmRwX3IxdmZINDZtaTdyOGdQaVg4TWtTSUQyUWUxUUtYQlZiQy04TkM1emk4Sy1KOGtfV3Q0YWszZmtiN0Q0Ui0ySWlrdE00TXRwU21uMFBfcWpqaXVpLTRWTWk1OEFHa0hHN2VFUko0eVJxSGpHX3d3RzlwWmxHNWYtcng0SnhjRldaODQtaDBnenNzUzhqSURZUW1NdVJ3eDJXZTk1WklINE1CZVBCMnhVeW1laUZHNkdN0gHfAUFVX3lxTE5aZ21KTXVITEtFOFhmTnNrUXM0emgwSEtfcFRUV3lheEV5WVA3LVZaSjVkSHhPZUpxTGJOLVFyVG1ISHp3djhOUlNfZEEyS1pna3BJLWUyLW84dVZxZEFENTNtZ0tJVUYxWDlndHh2TE56aVZNX3ZfdUJ0aV9zcGhaTGUxRjZQbGpQTjlsUFNjM3BZUnJQdjdlNHYyQ0xvVjUzWmI2bzlkV3RhLXJCeklyUW95Qy1URGZ4ZU93SWRhbTc5WTBuQi0xX21xZmNkVHBIcnlYT2E0dmdGWWs2QXc?oc=5",
+   "summary": "Ciberestresse: medo de ataques cibernéticos com IA alimenta ansiedade coletiva Valor Econômico",
+   "date": "2026-12-23T16:43:03Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e514812b24cf46c5",
+   "title": "Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVBvR0hFSWdCQ01TZ0l5ZHA2QWhjOW5FbHk5dXppMkRMYW9pZHNKb01NUUVIN0QycXE2X1dIN3d3QXJlSjhJazh0STRHa1RGV1VLTDFIN0tRcmtoc3l0c1pENXFfcHg1dFh4ZTUyQ1RHbXhhcjl1dzQ4clBwY1ZhLWJCWmpjOFp0TTQ4UVVEbnFLcVY5cUFjMHcyc1FHRXNOVXVYaXhPMkJmMWcxNkt6XzluLTBCZ9IBuwFBVV95cUxQTGZFUGZqRlpFNEhDQXRYREJtQ2ZCMzhjaElWaHlWUklKS0ZUVkpvdUlMaWNUZGZKTjl2dWQzRDRZMmw5Z29qV1JkWWwxUlV0THcyRnplaUJRZXRDei1VVTg3a3Y5bFE1aEZ2ZjE4ZHBaM21Sb2R4LTB3ZEhReS11Rmsxc0xkRjJha0JDMEg1WU9JWWFGU194TTFaNG5jeHBfbEFxSkg5cGtQTWRuUTA3WndlWlBSaWxxcmxJ?oc=5",
+   "summary": "Mercado Livre (MELI34) corta comissão de afiliados e pode economizar US$ 113 mi InfoMoney",
+   "date": "2026-12-23T16:45:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a84b2923e281de56",
+   "title": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONFc5elAzQ1hyRk1KZXkwMVk3VVRxMEdTZkhSSHRKeGFpX0UwUVo3ZW5BODJZU3QydTl0bnMwcXl1Z1NuSXZLVXNiNjJTSDlmZm5ROWlHU2c3TTZNOGRhejV3Z3B0YUpIUDNjcDB3clRjWEt2WDZXTkZBOU9WdV9hcWp4UThaZURLeWdxd29QZk5rQl9qQ21KdGZMeVYtbWItTkFN0gGoAUFVX3lxTE9wZnN4SU1WZ2lSTy1Ya3dCQjBfSE54V0V6RUpUazZNb0prX2JiUGtKRVc4Wk9UZ25NelJJWWd1dkFTaEhLQ0FPYmJXMkF1WFFXN3huSUV6cFFvcUl5NU9sT1RSV2xxMFJROG1qRjFqSkpqYVFZTGdUOF9IeFhtd05wYkpaT3pRSDY1SUxMMzRBMWg0VHc5TDluZFR4U0hvdk9XR3ZjaWhBeg?oc=5",
+   "summary": "Construtoras: o setor mais sensível aos juros voltará a brilhar na Bolsa? InfoMoney",
+   "date": "2026-12-23T17:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "01a22081750a494a",
+   "title": "Ibovespa cai 0,86% com pressão da Vale e dos bancos; dólar fecha estável",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLW16cUlkS2hjZXY3Qmw4RWxabk5RUnVWeXBCTEcxQUVSb3RKaW9zTk1FUkZUcUV2aXFYSWIwb0dUa1hSVWdkcGc2Y3NrekRqUlJsUkR4MU5fWXMtaW9DS1R2YkNBWkZyRHl5ZTZWWjBsQm1vT1d4ZXc4aVYteE0tYlJGMXZCQTJhNlJob0pxd2ZHaGgtam1OaHhCV0xiRjN0TXdv?oc=5",
+   "summary": "Ibovespa cai 0,86% com pressão da Vale e dos bancos; dólar fecha estável Paraíba Business",
+   "date": "2026-12-23T16:30:00Z",
+   "publisher": "Paraíba Business",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "44fab8b7728ff6e0",
+   "title": "O ‘annus horribilis’ da CSN, ação que mais derreteu em 2026 no Ibovespa",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTlDeUtHcG9jUVdLX290amxrWTItdTczc3FvM0RIR01iWEMtSHIyVFZfNzF2YmJxS0JGS0ZfSkRhdzR0c2JwSW1OYjV5Q2ZtM0lRVXVGZXNfeXhFazBqRnplX3dwRC1CZlhqMTFia2xTbnhuYWlXdHF6OHgzbVBoUzd2dUZkbTc1QkxwNUtyTjVSckt2Q0VXbUFXRWhTcWxQU1dUM2duYjY3U0xlTGxJc2dOaUpXWnE3cDBOWDJjWGdhMDRC0gHTAUFVX3lxTFBCLVpGOFlNTV9Pamx5M2w2NlBjN0VwTzh2N0RRbktoV0xVVnF3clRkM29JcHhqMVdMcnZTX3g5VDVvMDI5SHlqX2d6VTVUNGxrUWh6T192UkJ3ei1kNU5ObHFzTzlKdWdrRkVqWVNLUnVNMWlLcHVvUm94NmRLSEhDbGp6RUo5Q0ZPZEo3aUpldTYwM3FtSFVDMWpnZXF2Q1VGV2dVSUp2UDZRdDNGY1FXNjl0Ul9WRV9ycG1WM1pGVkFKUGQwcVk2ZmJvVndoU3lLeG8?oc=5",
+   "summary": "O ‘annus horribilis’ da CSN, ação que mais derreteu em 2026 no Ibovespa O GLOBO",
+   "date": "2026-12-23T16:48:49Z",
+   "publisher": "O GLOBO",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b65cc627b8e474be",
+   "title": "A UN succession crisis reflects our uncertain times. Now what happens?",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EbEYxYzhOTUE3bXBoVFIxSWkwRlJBd2VFTVVFVU1WVFZVN3lwanBTcjREMGpYd3pROVU5NmdYb3F4Z0lNdXB1SFJXZ3BvVUc3ZW14Mzl0SVVvMWFWX2tEYlJIdHFLb1U?oc=5",
+   "summary": "A UN succession crisis reflects our uncertain times. Now what happens? Reuters",
+   "date": "2026-12-23T15:33:39Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5f6f1993759e0550",
+   "title": "Europe tries to carve out AI robot edge between US and China",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDRGaGVqVGQxbmxIMDFZaHRuS3A1WTNvTmNtT08tRWNJWlJXS05fdmVoVG0wYU1IV0k3d05ZdDFONDhXWk90Vjh4cDdrUWU1R0pOdGRlWUFmWUR2TnJYNS1NUWxLY0lySDZsaTVkV1lQVU1CZV96SVg5LThENy1SNjdmUnVZRzhPbERMRXM2QjRYb25yQnc?oc=5",
+   "summary": "Europe tries to carve out AI robot edge between US and China Reuters",
+   "date": "2026-12-23T16:17:13Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "39c9e7a67214dcfd",
+   "title": "Our top Emotional Currency picks of 2026",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWThwdVBMdHVpVi1FTEh3OUhzTlNRV2dzek9KN1kwWGxsUVVJNG1tbVlkQW52VHpHY2s4SGt4RXI5d3hnLUpVc21lRzNubl9mdVZGOGZ6eXlQMlpSNFQtdlRjc3MxamI4ZXhlVjJIVWJqTVhhcXNLQWhwV1NiUHl2T19rbzdJUFhWMUVIdkZ5czFUNWJMUkE1MVV3?oc=5",
+   "summary": "Our top Emotional Currency picks of 2026 Reuters",
+   "date": "2026-12-23T16:20:31Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "84f8fdf8853198d9",
+   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw?oc=5",
+   "summary": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports Reuters",
+   "date": "2026-12-23T16:43:51Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8d17832e3ddbe954",
+   "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3?oc=5",
+   "summary": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv Reuters",
+   "date": "2026-12-23T17:08:31Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "bbd3fe5064945101",
+   "title": "US excludes Canadian military from two exercises, general tells CBC News",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjhxTW9WSE5VY0hCMnY0Z09LcTVwSjdWdVE2WXJyTjNoWE5MRXhUSk1JdHBHb1ktUTM5MXZtTFNpc3c1Y0Z1enpiWmdyTVc3bFJNdnVSTkRjMHhldVplbi1hTXJjWDd0MnpkZER3bXdZMGdJN3NmMjRfN0c3NzJfV0RZQV9vT0p1b3AtVk9kemg0S3lHNWtQeGdUZENKbkEtX2h6RXEydGVucHBlX2l5NDlGRmJ0TXhj?oc=5",
+   "summary": "US excludes Canadian military from two exercises, general tells CBC News Reuters",
+   "date": "2026-12-23T17:04:39Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9c022d118beee0d5",
+   "title": "'Timberlake' revelations: Britney Spears, Janet Jackson and more",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2ZqaEZDRkdVLVhEZF9waktZdnVnR211ZG1uNWg2T2paQXR5bjRJZHFJWUd6cEpXYncwOHJEVzBabXprd2R4ZlpCTkZYQlE5X0dNeXVBT19ma0NOTVZUM05lU01lOUhXTzUwcFJXMXQ2Mll1UjRKb2RySVdfZFFEZ0FPMjhaV3BoandKQ1hvSzkxSTVXRXhobXVDU1ZTc25DRVFB?oc=5",
+   "summary": "'Timberlake' revelations: Britney Spears, Janet Jackson and more AP News",
+   "date": "2026-12-23T17:10:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "513bdd1a327e012e",
+   "title": "The dreamcatcher that hangs in homes across the US has deep roots in Ojibwe communities",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2FQYVRiZVk1ME80YTMwUk5EbDVYY2w2YWMtSmNBdUNHVDJHY3hKcWRuZUc4UlE0Smt0OGZPSGxYOHRxOEpaM2lwV3lHS3d0S25HTG1QeG1wM0NSczJsZWhGbXdyUk1KRFpqYUpWRGtCbTc3UnBuX1I2bTFCMEVTeGpWbnJOSjdRMWthVWZsUWlkeldURFYyOGdoNTB6c21k?oc=5",
+   "summary": "The dreamcatcher that hangs in homes across the US has deep roots in Ojibwe communities AP News",
+   "date": "2026-12-23T17:08:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "aeaf6246c92eba29",
+   "title": "Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVTU2akJKTXJoOTU1b0JLMmo3TnFkekx0Y1RvNWM1QnFrS0tKNmdpUlNTT2l5aC10d3ZqbWdWaEV2WlN5VGM0X3QzMW50ZFFZekNoNXotYWlCOTVoYkt6eFlhQkphbVlGMVdSSnNtd3RMTjNwNUFUMk4yWXdoLWcyZWEwWmZBa28xckczTENLRzlNcHVNeFVCalFxeFJ2bWx2WHl4NWlaTU16Zw?oc=5",
+   "summary": "Sahel junta leaders vow to fight attempts to ‘destabilize’ their alliance as security worsens AP News",
+   "date": "2026-12-23T17:04:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "774a1d8f9aeee0c9",
+   "title": "No. 4 Wake Forest prepares for a pair of unexpected developments: the Rose Bowl and no Jake Dickert",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdlBiQ0EzalJxb0VPNVFWbldwS3R0MjVkVkpqV2dKNzg0M3Q1RFhaVFV6N1dld0tCclpKd0xrcGc0UEVmWTVHRm9pSnVWU0VTZWZvbTZwUkxJVTlLUmRwLWlhbUVicU5UcXlJWDJlZmpwMVpyX3FOVmM0UUNxQ1RmRXR3ZXI2cTZUT0RjaTVhVU1kczkxY01N?oc=5",
+   "summary": "No. 4 Wake Forest prepares for a pair of unexpected developments: the Rose Bowl and no Jake Dickert AP News",
+   "date": "2026-12-23T16:59:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8bf2c6e8d14ecfd1",
+   "title": "39090.KS%5EJ97 - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52N09ZeW14cC1uNHFjNE9UMmJVWHlGWGxIMm10eW9hSWRMa1FOSGxWY2xaR0F0NG5Ka2VzeWJyYUJtUFlkV2I2cmFhdElMOHBhOGxrdTF6cWFCTWRVSllxRUxYbWVaTVV3SWN2S2hvVTYzbTZLOGtfTA?oc=5",
+   "summary": "39090.KS%5EJ97 - | Stock Price & Latest News Reuters",
+   "date": "2026-12-23T13:10:40Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "067898bbb4dfa58c",
+   "title": "BYSI.ARC - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaHZQdVFVcmxPV0NkanNaWDVTd0RpdE1GbjRUTXh6UDBlcGRFbV9kNGRLXzlTOWpRdzN0aG5QU3pFSzJ3RmhTc2ptM2lwRTBvSnNOXzU1LVVVVlQzNnkxdlI1TlA3V09xSUJYUUFBSFFxdEFEai1ZeVY1akV2VExlaVVpSnBvRmc?oc=5",
+   "summary": "BYSI.ARC - | Stock Price & Latest News Reuters",
+   "date": "2026-12-23T13:08:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f07875a34a1475cd",
+   "title": "Christmas hamper scheme marks 15th anniversary",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+   "date": "2026-12-23T17:15:48Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ac10cc2686df5a2c",
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "date": "2026-12-23T16:54:36Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "001497b69a25324c",
+   "title": "More than 80 peers attended under 10% of Lords sittings this year and eight none at all",
+   "link": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+   "summary": "Low attendance by some members may bolster Andy Burnham’s plans to replace the upper chamber with an elected senate More than 80 members of the House of Lords attended fewer than 10% of possible sittings in 2026, and eight did not even turn up once, official statistics from the upper house have shown. While the Lords operates in a different way from the House of Commons, with whipping less stringent and many peers having outside interests, the patchy attendance is notable in the light of Andy Burnham’s pledge to replace the chamber with an elected senate. Continue reading...",
+   "date": "2026-12-23T17:11:47Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ad3e408bc6016954",
+   "title": "Michael Holroyd, ‘wise and witty godfather of modern literary biography’, dies aged 91",
+   "link": "https://www.theguardian.com/books/2026/dec/23/michael-holroyd-literary-biography-dies-aged-91",
+   "summary": "Author, known for works on Lytton Strachey, Augustus John and George Bernard Shaw, showed biography ‘could be alive, funny, penetrating’ The influential biographer Michael Holroyd, best known for his portraits of Lytton Strachey, Augustus John and George Bernard Shaw, has died aged 91, his agent has confirmed. One of the major biographers of the 20th century, Holroyd was described as the “wise and witty godfather of modern literary biography” by his fellow biographer Richard Holmes. Continue reading...",
+   "date": "2026-12-23T16:49:11Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e40a8b173930ddb6",
+   "title": "US contractor missing for more than four years is dead according to DNA provided by Taliban",
+   "link": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+   "summary": "Mahmood Habibi was detained in 2022 but Taliban had previously refused to acknowledge they were holding him captive An Afghan American contractor who was missing for more than four years is dead, the US government said Wednesday, after the Taliban provided genetic material that was confirmed to match the man’s DNA, the New York Times reported. Mahmood Habibi, who worked as a contractor for a Kabul-based telecommunications company responsible for operating the infrastructure of Afghanistan’s civilian airports, was detained by the Taliban in August 2022 after the Taliban made an assumption that ",
+   "date": "2026-12-23T17:07:29Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "a30c76d420c729de",
+   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "summary": "Some software engineers dread babysitting AI agents all day. Others like the challenge of delving deeper into product design.",
+   "date": "2026-12-23T17:12:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6d45c5caf303e049",
+   "title": "AI is hungry for energy and debt — and individual investors could help feed it in 2027",
+   "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+   "summary": "“Prepay” energy municipal bonds are a new frontier for AI funding.",
+   "date": "2026-12-23T16:55:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "13ac37f5a9158b67",
+   "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+   "summary": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
+   "date": "2026-12-23T17:00:00Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9e0f807bdf7c4b2b",
+   "title": "People in Lebanon adapt to protests and road closures",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+   "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
+   "date": "2026-12-23T16:38:11Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7d7aef8b871a4a8b",
+   "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+   "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+   "summary": "Masked settler attacks, home demolitions and &#039;Greater Jerusalem&#039; settlement plans squeeze West Bank Palestinians.",
+   "date": "2026-12-23T16:34:23Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-23T16:57:57Z",
+ "ultimo_ciclo": "2026-12-23T17:28:50Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -15655,9 +15575,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 567,
+  "total": 570,
   "dia": "2026-12-23",
-  "hoje": 23
+  "hoje": 26
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -15716,9 +15636,12 @@
  },
  "impacto_dia": {
   "dia": "2026-12-23",
-  "n": 0
+  "n": 1
  },
- "incompletos": {},
+ "incompletos": {
+  "33e3eebc69ef22a1": 1,
+  "5f6f1993759e0550": 1
+ },
  "revisoes": [
   {
    "em": "2026-12-19T15:35:50Z",
@@ -16703,6 +16626,24 @@
     "[grave] corpo_pt: Afirmação sobre a estratégia da Petrobras não está presente no material de origem e não possui fonte atribuída.",
     "[grave] corpo_pt: Opinião de analistas apresentada sem identificação de fonte no material.",
     "[grave] corpo_en: Afirmações sobre estratégia e opinião de analistas não têm suporte no material e carecem de atribuição."
+   ]
+  },
+  {
+   "em": "2026-12-23T17:22:03Z",
+   "titulo": "Governo anuncia Rui Costa para o Ministério de Minas e Energia",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-23T17:27:34Z",
+   "titulo": "Petrobras assina contrato com Yinson para construção do FPSO P-88",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] titulo_pt: O material fonte não indica que o FPSO P-88 será destinado ao campo de Albacora; o campo não está mencionado nas fontes.",
+    "[grave] linha_fina_pt: Nenhuma fonte confirma que o contrato é voltado a um campo na Bacia de Campos; o campo específico não foi mencionado.",
+    "[grave] corpo_pt[0]: A designação do FPSO para o campo de Albacora não consta nas fontes citadas.",
+    "[grave] corpo_pt[2]: A data exata de formalização do contrato não foi confirmada nas fontes; apenas a data da publicação da notícia (23/12/2026) está disponível.",
+    "[grave] contexto_pt[0]: Nenhuma das fontes fornece informação sobre revitalização do campo de Albacora; o trecho apresenta fato não confirmado."
    ]
   }
  ]
