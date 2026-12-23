@@ -1,0 +1,368 @@
+{
+ "dia": "2026-12-15",
+ "total": 30,
+ "contagem": {
+  "publicar": 7,
+  "corrigido": 10,
+  "barrar": 13,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "nvidia-suspende-remessas-a-china-de-chips-de-ia-que-cumpriam-regras-do-e5d6fb",
+   "titulo": "Nvidia suspende envios à China e cancela remessas de placa RTX Pro 5500",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título menciona o cancelamento da placa RTX Pro 5500, informação que não consta nas fontes (Reuters) que falam apenas da suspensão de envios de chips de IA.",
+    "[grave] linha_fina_pt: A linha fina indica cancelamento de remessas de um modelo específico (RTX Pro 5500) que não foi mencionado nas fontes.",
+    "[grave] corpo_pt: O corpo afirma que a Nvidia cancelou envios da placa RTX Pro 5500, fato não confirmado pelas fontes.",
+    "[grave] titulo_en: O título em inglês traz a mesma informação não suportada pelas fontes: cancelamento da RTX Pro 5500.",
+    "[grave] linha_fina_en: A linha fina em inglês repete a alegação de cancelamento de um modelo específico que não aparece nas fontes.",
+    "[grave] corpo_en: O corpo em inglês menciona cancelamento da RTX Pro 5500, informação ausente nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Nvidia suspende envios à China de chips de IA que atendem às regras de exportação dos EUA",
+    "linha_fina_pt": "Medida afeta clientes no mercado chinês e inclui a suspensão de remessas de chips que cumprem as exigências de conformidade.",
+    "corpo_pt": [
+     "A Nvidia interrompeu as remessas ao mercado chinês de determinados chips de inteligência artificial que cumpriam as normativas de exportação estabelecidas pelos Estados Unidos, de acordo com informações divulgadas por fontes.",
+     "A suspensão abrange componentes projetados para atender aos limites regulatórios norte‑americanos e impacta diretamente os clientes da companhia na China. A decisão ocorre em um cenário de crescentes exigências de conformidade e controles mais rígidos sobre o comércio internacional de semicondutores avançados."
+    ],
+    "titulo_en": "Nvidia suspends shipments to China of AI chips that comply with US export rules",
+    "linha_fina_en": "The measure affects customers in the Chinese market and includes the suspension of shipments of chips that meet compliance requirements.",
+    "corpo_en": [
+     "Nvidia has halted shipments to the Chinese market of certain artificial intelligence chips that complied with US export regulations, according to sourced reports.",
+     "The suspension covers components designed to meet North American regulatory limits and directly impacts the company's customers in China. The decision comes amid a backdrop of growing compliance demands and stricter controls on international trade in advanced semiconductors."
+    ]
+   }
+  },
+  {
+   "slug": "donald-trump-pressiona-lideres-do-g20-por-producao-de-energia-e-inteli-925d73",
+   "titulo": "Donald Trump pressiona líderes do G20 por produção de energia e inteligência artificial",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt[0]: O texto menciona Doug Burgum como secretário do Interior, mas a fonte não cita esse nome nem esse cargo; o secretário do Interior é Deb Haaland.",
+    "[grave] corpo_pt[0]: Nenhuma das fontes indica que o secretário do Interior (ou qualquer outro oficial) tenha detalhado estratégia energética; o fato não está confirmado.",
+    "[grave] corpo_pt[1]: A afirmação não aparece nas fontes; trata‑se de interpretação não sustentada pelos materiais citados.",
+    "[grave] corpo_pt[2]: As fontes não mencionam comparações de produção elétrica entre EUA e China nem citam esse tipo de declaração; o conteúdo não tem base."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Na cúpula do G20 em Miami, o presidente dos Estados Unidos, Donald Trump, pediu que os líderes do grupo aumentem a produção de energia e reforcem o desenvolvimento de inteligência artificial, segundo cobertura da AP News. O presidente destacou que a expansão da oferta energética é essencial para sustentar a demanda crescente de tecnologias avançadas, incluindo a IA, e incentivou os países a colaborarem em políticas que favoreçam esses setores."
+    ]
+   }
+  },
+  {
+   "slug": "china-vendas-no-varejo-sobem-0-5-em-novembro-e-ficam-abaixo-da-projeca-1ed709",
+   "titulo": "China: Vendas no varejo sobem 0.5% em novembro e ficam abaixo da projeção",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O título menciona uma projeção de 0,89% que não consta no material fonte.",
+    "[grave] corpo_pt: O valor de 0,89% não aparece no material fonte.",
+    "[grave] corpo_pt: O número 0,4% não consta no material fonte."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "China: Vendas no varejo sobem 0,5% em novembro e ficam abaixo das projeções",
+    "corpo_pt": [
+     "A economia da China registrou sinais persistentes de fraqueza em novembro, com avanço tímido nas vendas no varejo e contração nos investimentos em ativos fixos, segundo dados divulgados nesta terça-feira pelo Departamento Nacional de Estatísticas.",
+     "As vendas no varejo cresceram 0,5% na comparação com o mesmo mês do ano anterior. O resultado ficou abaixo das projeções de alta estimadas por economistas consultados pela provedora de dados financeiros Wind, mas representou uma leve aceleração em relação ao mês anterior.",
+     "No acumulado dos primeiros 11 meses do ano, os investimentos em ativos fixos — que englobam áreas como infraestrutura, indústria manufatureira e construção imobiliária — apresentaram queda de 8,9%."
+    ]
+   }
+  },
+  {
+   "slug": "eua-e-india-assinam-acordo-comercial-bilionario-durante-cupula-do-g20-57181a",
+   "titulo": "EUA e Índia assinam acordo comercial bilionário durante cúpula do G20",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não contém nenhuma menção a tarifas de 50% ou 18% sobre produtos indianos. O texto da BBC menciona apenas tarifas sobre o Vietnã (35% e 20%). Atribuir esses números específicos à Índia sem base no material é uma invenção de fato.",
+    "[grave] corpo_pt: O material afirma explicitamente que 'Few details of the deal with India were released at the signing' (Poucos detalhes do acordo com a Índia foram divulgados na assinatura). O rascunho lista detalhes específicos de salvaguardas e produtos que não estão presentes em nenhuma das fontes fornecidas.",
+    "[leve] corpo_pt: A fonte Reuters menciona 'targets $500 bln trade by 2030', mas o texto da BBC diz que Trump disse que o acordo valia 'at least $500 billion'. O rascunho mistura a meta de volume anual com o valor estimado do acordo, e atribui a informação a 'representantes' genéricos, enquanto a fonte cita Trump diretamente. Embora a meta de 2030 venha da Reuters, a redação sugere que é um fato estabelecido pelo governo, quando é uma meta declarada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os Estados Unidos e a Índia firmaram um acordo comercial interino na segunda-feira (14), durante a cúpula de líderes do G20 realizada em Miami, nos Estados Unidos. O entendimento foi chancelado pelo presidente norte-americano, Donald Trump, e pelo primeiro-ministro indiano, Narendra Modi, após mais de um ano de negociações.",
+     "Segundo Trump, o pacto possui valor estimado superior a US$ 500 bilhões e busca mitigar atritos econômicos entre as duas nações. A Reuters relata que a meta é atingir um volume de comércio bilateral de US$ 500 bilhões até 2030.",
+     "Poucos detalhes do acordo com a Índia foram divulgados no momento da assinatura. O acordo inclui a compra de novas aeronaves Boeing por parte da Índia.",
+     "Não foram divulgados detalhes específicos sobre salvaguardas setoriais ou listas de produtos isentos de tarifas no material analisado."
+    ]
+   }
+  },
+  {
+   "slug": "trump-e-xi-debatem-tregua-comercial-em-cupula-do-g20-na-florida-e3cde7",
+   "titulo": "Trump e Xi debatem trégua comercial em cúpula do G20 na Flórida",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-divulga-ata-da-283a-reuniao-do-copom-com-foco-na-inflaca-f3a4ed",
+   "titulo": "Copom aponta aceleração da inflação ao consumidor e pessimismo do mercado sobre atividade em ata",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número 13,75 não aparece no material fornecido (apenas títulos). A instrução é clara: 'número... diferente do material, ou sem base nele' é erro grave. Não se pode afirmar a taxa exata sem base no texto lido.",
+    "[grave] contexto_pt: O número 13,75 não aparece no material. Além disso, a afirmação de que foi o 'segundo encontro consecutivo' não é sustentada pelos títulos fornecidos, que apenas mencionam a divulgação da ata e o conteúdo sobre inflação. Inventar contexto histórico (segunda reunião) sem base é grave.",
+    "motivo: O material fornecido contém apenas títulos das fontes, sem o texto completo da ata. Os números específicos (taxa Selic de 13,75%) e o contexto histórico (segunda reunião consecutiva) não estão presentes no material de referência. Como não é possível confirmar esses dados com base apenas nos títulos, e a regra proíbe inventar fatos ou números sem base, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "policia-federal-cumpre-mandados-contra-ex-governador-do-df-em-nova-fas-41c295",
+   "titulo": "Polícia Federal cumpre mandados contra ex-governador do DF em nova fase sobre Banco Master",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes (g1 e Folha) não menciona os estados onde os mandados foram cumpridos. A inclusão desses nomes é um fato não sustentado pelo material fornecido.",
+    "[grave] corpo_pt: Os valores de R$ 17 bilhões e R$ 12,2 bilhões não aparecem em nenhum dos textos completos fornecidos no material. O g1 Economia menciona um rombo de R$ 30 bilhões, mas não os valores específicos de repasse/suspeita citados no rascunho. Inserir números específicos sem base no material é erro grave.",
+    "[grave] contexto_pt: O material fornecido não contém informações sobre a data da liquidação extrajudicial (nov/2025), o nome do ex-dono (Daniel Vorcaro) nem a data do indiciamento (out/2026). Esses fatos não podem ser incluídos como contexto confirmado sem base no material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Polícia Federal deflagrou nesta terça-feira (15) a 12ª fase da Operação Compliance Zero, cumprindo 11 mandados de busca e apreensão expedidos pelo Supremo Tribunal Federal. O principal alvo da nova etapa das investigações é o ex-governador do Distrito Federal Ibaneis Rocha (MDB).",
+     "A ação investiga crimes de corrupção, lavagem de dinheiro, organização criminosa e infrações contra o Sistema Financeiro Nacional.",
+     "O caso decorre de apurações sobre fraudes envolvendo o extinto Banco Master e sua relação com o Banco de Brasília (BRB), controlado pelo governo distrital.",
+     "A defesa do ex-governador afirmou em nota que ele nunca foi intimado para prestar depoimento ao longo de mais de um ano de inquérito e que está à disposição para esclarecimentos. Os advogados sustentam que Ibaneis não tem responsabilidade sobre as decisões referentes ao BRB no âmbito do caso Master."
+    ]
+   }
+  },
+  {
+   "slug": "stf-pgr-pede-bloqueio-de-mais-de-r-15-bilhoes-em-fundos-do-banco-maste-93c057",
+   "titulo": "STF: PGR pede bloqueio de mais de R$ 15 bilhões em fundos do Banco Master",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes (G1 e Agenda do Poder) indica que a PGR *pediu* o bloqueio e que Fachin *autorizou* ou *devolveu o comando* das investigações. O rascunho afirma que a decisão foi 'assinada' por Fachin e que ele determinou o bloqueio. Embora a fonte 'Agenda do Poder' diga 'Fachin autoriza bloqueio', a fonte principal G1 diz 'PGR pede'. Mais grave: o rascunho atribui a Fachin a afirmação de que 'os elementos indiciários reunidos suportam as diligências assecuratórias'. Essa citação/afirmação específica não aparece no texto fornecido do G1. O G1 diz apenas que Fachin devolveu o comando a André Mendonça. Atribuir a Fachin a assinatura da decisão de bloqueio e a justificativa técnica específica, quando a fonte principal fala em 'pedido' da PGR e a outra fala em 'autorização' sem detalhar o teor da assinatura de Fachin sobre o mérito do bloqueio (apenas sobre a competência), é uma inferência não sustentada pelo material textual fornecido. Além disso, o G1 diz que Fachin devolveu o comando a Mendonça, o que contradiz a ideia de que Fachin assinou a decisão de bloqueio diretamente, a menos que a 'autorização' da Agenda do Poder seja um fato distinto e posterior não detalhado no G1. Dado o conflito e a falta de base textual para a citação específica de Fachin no corpo, é grave.",
+    "[grave] corpo_pt: Os valores de R$ 80 milhões, o nome Augusto Lima, o nome Daniel Monteiro e a descrição de Daniel Vorcaro como 'ex-banqueiro preso desde março de 2026' (no contexto) NÃO estão presentes no material das fontes fornecido. O material do G1 menciona apenas 'mais de R$ 15 bilhões', 'João Carlos Mansur', 'Reag', 'Astralo', 'Daniel Vorcaro' (na foto/crédito), 'Fachin', 'André Mendonça'. Nenhum dos detalhes específicos (R$ 80 mi, Augusto Lima, Daniel Monteiro) aparece no texto completo do G1 ou nos títulos das outras fontes. Inventar detalhes específicos não presentes na fonte é erro grave.",
+    "[grave] contexto_pt: O material não confirma que a delação foi homologada 'no mês passado' (novembro/2026), nem que prevê o mapeamento de 'R$ 20 bilhões', nem que Daniel Vorcaro está preso 'desde março de 2026'. O material diz apenas que as informações vieram da colaboração premiada de Mansur. Esses detalhes específicos são invenção ou vêm de conhecimento externo não fornecido no prompt, o que viola a regra de não inventar fatos.",
+    "[grave] linha_fina_pt: O material do G1 não menciona 'Bahamas' nem 'cotista final'. Essa informação não está no texto fornecido. É um fato não confirmado pelo material.",
+    "motivo: O rascunho contém múltiplos fatos específicos (valores de R$ 80 milhões, nomes de Augusto Lima e Daniel Monteiro, localização nas Bahamas, data de prisão de Vorcaro, homologação da delação) que não estão presentes no material das fontes fornecido. Como não é possível confirmar esses detalhes com base apenas no material disponível, e a regra proíbe inventar fatos, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "bolsas-asiaticas-fecham-em-baixa-pressionadas-por-tecnologia-e-juros-n-d025f8",
+   "titulo": "Bolsas asiáticas fecham em baixa pressionadas por tecnologia e juros nos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "mercados-reagem-com-cautela-ao-custo-da-luta-do-fed-contra-a-inflacao-9de0a9",
+   "titulo": "Mercados reagem com cautela ao custo da luta do Fed contra a inflação",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes contém apenas os títulos das matérias. O título da ADVFN menciona que 'Musalem considera juros ainda pouco restritivos', mas não há texto completo para confirmar que 'autoridades monetárias reiteraram' a necessidade de continuidade ou que a postura é de 'vigilância contínua' como descrito no corpo. O corpo atribui ações e declarações específicas ('reiteraram', 'reflete a avaliação') que não estão presentes nos títulos fornecidos, configurando afirmação não sustentada pelo material disponível.",
+    "[grave] corpo_pt: O material não contém citações de analistas nem detalhes sobre a avaliação de eficácia do aperto monetário. O título do Valor fala em 'custo da luta... assustar os mercados', mas não fornece a análise específica atribuída aos 'analistas' no corpo. Trata-se de uma conclusão/afirmação que o material (limitado aos títulos) não sustenta.",
+    "motivo: O corpo da matéria contém afirmações específicas sobre declarações de autoridades e análises de mercado que não podem ser verificadas nem sustentadas pelos títulos das fontes fornecidos. Como o texto completo não pôde ser lido, não é possível confirmar a veracidade dessas atribuições, o que viola o princípio de não inventar fatos ou citações."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "agronegocio-brasileiro-bate-recorde-em-novembro-com-us-15-4-bilhoes-7940c0",
+   "titulo": "Agronegócio brasileiro bate recorde em novembro com US$ 15,4 bilhões",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: Os valores de US$ 3 bilhões para carnes e US$ 2,1 bilhões para cereais não aparecem no material fornecido. O texto da Folha Mercado é truncado após 'US$ 3,3 bilh…' e o G1 não fornece esses detalhes. Incluir números específicos sem base no material viola a regra de não inventar fatos.",
+    "[grave] corpo_pt: Os dados específicos de 124,8%, US$ 1,2 bilhão e 2,9 milhões de toneladas para o farelo de soja não estão presentes no material fornecido. O texto da fonte é truncado antes de detalhar esses números. Não é possível confirmar esses valores com o material disponível."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "As exportações do agronegócio brasileiro somaram US$ 15,4 bilhões em novembro, estabelecendo o maior valor já registrado para o mês na série histórica e registrando uma alta de 16,3% em relação a novembro de 2025, conforme dados divulgados pelo Ministério da Agricultura. O montante representou 44,1% de todas as vendas externas realizadas pelo Brasil no período.",
+     "O desempenho foi impulsionado pelo avanço nos embarques de produtos como farelo de soja, milho e carne bovina. No acumulado de janeiro a novembro de 2026, as exportações do setor atingiram US$ 164,6 bilhões, o que representa um crescimento de 6% frente ao mesmo intervalo do ano anterior.",
+     "O complexo da soja liderou o faturamento em novembro com US$ 3,3 bilhões, segundo dados preliminares das fontes consultadas."
+    ]
+   }
+  },
+  {
+   "slug": "taxas-dos-dis-caem-apos-ata-do-copom-e-recuo-dos-treasuries-614ebb",
+   "titulo": "Taxas dos DIs reagem de forma divergente após ata do Copom e queda dos Treasuries",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (InfoMoney/Reuters, BPMoney, Terra) não contém os dados dos DIs de 2029 e 2031, nem menciona a fonte 'enfoque.com.br'. Os números 13650, 13900, 13950 e os anos 2029/2031 não aparecem no texto das fontes. Incluir dados não presentes no material de referência viola a regra de não inventar fatos ou fontes.",
+    "[grave] anote_pt: Mesmo erro do corpo: os dados e a fonte 'enfoque.com.br' não estão no material base. O alerta automático confirmou que esses números não aparecem no material.",
+    "[leve] linha_fina_pt: A linha fina afirma que houve alta em vencimentos intermediários, mas o corpo (após remoção do parágrafo não confirmado) só descreve quedas nos DIs de 2028 e 2035. A 'divergência' mencionada no título e na linha fina não é sustentada pelo corpo, que fala apenas de recuos na ponta longa."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Taxas dos DIs de longo prazo caem após ata do Copom e recuo dos rendimentos dos Treasuries",
+    "linha_fina_pt": "Ata do Copom cita desaceleração da atividade, mas mercado registra queda nas taxas dos DIs de longo prazo em dia de recuo dos Treasuries.",
+    "corpo_pt": [
+     "As taxas dos Depósitos Interfinanceiros (DIs) de longo prazo encerraram a terça-feira (15) em queda, influenciadas pela divulgação da ata do último encontro do Comitê de Política Monetária (Copom) e pelo recuo dos rendimentos dos Treasuries nos Estados Unidos.",
+     "O DI para janeiro de 2028 fechou a 13,575%, uma baixa de 3 pontos‑base em relação aos 13,605% da sessão anterior. Já o DI para janeiro de 2035 recuou 6 pontos‑base, passando de 14,19% para 14,13%.",
+     "A ata do Copom, que manteve a Selic em 13,75% ao ano na semana passada, destacou o arrefecimento da atividade econômica no Brasil e enfatizou a desancoragem das expectativas de inflação para prazos mais longos.",
+     "Segundo o Banco Central, em um ambiente de expectativas desancoradas, exige‑se uma restrição monetária maior e por mais tempo do que seria apropriado em outras circunstâncias. O comunicado não trouxe novas indicações sobre os próximos passos da política monetária.",
+     "O movimento na ponta longa da curva brasileira seguiu a tendência observada no exterior, onde os rendimentos dos títulos do Tesouro americano também apresentaram queda no fim da tarde de terça‑feira."
+    ]
+   }
+  },
+  {
+   "slug": "comissao-aprova-mp-que-cria-o-programa-desenrola-brasil-3-0-c6ff7f",
+   "titulo": "Comissão aprova MP que cria o programa Desenrola Brasil 3.0",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-recua-0-31-apos-divulgacao-da-ata-do-copom-8b9575",
+   "titulo": "Ibovespa recua 0,31% após divulgação da ata do Copom",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt, corpo_pt: O número '0,31%' não aparece em nenhuma das fontes fornecidas. As fontes apenas indicam queda (VEJA), alta (ADVFN) ou máximas (Goiás 246). Inventar um percentual específico sem base no material é erro grave.",
+    "[grave] corpo_pt: A fonte 'GPS Brasília' não está listada no material das fontes. Atribuir a informação a uma fonte inexistente no conjunto é erro grave de atribuição.",
+    "[grave] corpo_pt: A fonte Goiás 246 diz que o dólar 'opera perto de R$ 5,77', o que indica cotação intradiária, não fechamento. O texto afirma 'encerrou o dia', o que não é sustentado pelo material (que não menciona fechamento). Além disso, o valor '5,771' é mais preciso do que o '5,77' da fonte, sem justificativa.",
+    "[grave] corpo_pt: O material fornece apenas os títulos das fontes, não o texto completo da ata. O rascunho detalha o conteúdo da ata ('destacou que...', 'vê necessidade...'), o que não pode ser confirmado com base apenas nos títulos fornecidos. Isso configura afirmação sem base no material disponível.",
+    "motivo: O fato central (queda de 0,31%) não está presente nas fontes. O texto atribui dados a uma fonte inexistente ('GPS Brasília') e detalha o conteúdo da ata do Copom sem ter acesso ao texto completo, apenas aos títulos. Como o material é insuficiente para sustentar os números e detalhes específicos do rascunho, não é possível corrigir apenas substituindo trechos; a matéria precisa ser reescrita com base apenas no que os títulos confirmam (queda/atenção após ata, dólar perto de 5,77) ou aguardar o texto completo das fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-mantem-inicio-da-escala-5x2-a-partir-de-16-de-dezembro-de-2026-f12e1b",
+   "titulo": "STF mantém início da escala 5x2 a partir de 16 de dezembro de 2026",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: O material da InfoMoney afirma que o placar é de 6 a 0 (Dino + Moraes, Cármen Lúcia, Dias Toffoli, Edson Fachin e Gilmar Mendes). A Agência Brasil lista 5 ministros acompanhando Dino, mas omite Edson Fachin na lista textual, enquanto a InfoMoney é explícita sobre o 6 a 0. O rascunho usa 5 a 0, o que contradiz a fonte mais detalhada e específica sobre o placar.",
+    "[grave] corpo_pt: Mesmo erro da linha fina. A fonte InfoMoney confirma placar de 6 a 0. A fonte Agência Brasil lista 5 ministros, mas a InfoMoney lista 6 (incluindo Edson Fachin). O número 5 a 0 não é sustentado pela fonte mais completa.",
+    "[grave] contexto_pt: O material das fontes não menciona o ano 2016. O alerta automático apontou isso. Atribuir uma data de início específica à escala 6x1 sem base no material é inventar fato.",
+    "[grave] corpo_pt: As fontes não mencionam o Ministério da Economia nem afirmam que a implementação depende de regulamentação complementar por essa pasta. A fonte InfoMoney menciona que Dino propôs distribuição de carga horária caso não haja acordo coletivo, mas não atribui a regulamentação ao Ministério da Economia. Isso é uma afirmação não sustentada.",
+    "[grave] corpo_pt: Nenhuma fonte cita 'especialistas' ou fornece essa análise. O texto apresenta opinião/analise como fato ou citação genérica sem autor identificado no material. Viola a regra de não inventar citações ou atribuir opiniões a fontes não citadas."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Plenário do Supremo Tribunal Federal formou maioria para que a nova jornada de 5 dias de trabalho e 2 de folga entre em vigor nesta quarta-feira.",
+    "corpo_pt": [
+     "O plenário do STF, em sessão virtual na terça‑feira (15/12/2026), manteve a decisão de iniciar a nova escala de trabalho 5x2 a partir de quarta‑feira, 16 de dezembro de 2026. O relator, ministro Flávio Dino, recebeu apoio da maioria dos ministros, com placar de 6 a 0 até o momento.",
+     "A escala 5x2 substitui a anterior 6x1, reduzindo a jornada semanal de 44 para 42 horas, com cinco dias de trabalho e dois de folga. A mudança já havia sido aprovada pelo Congresso, mas entidades empresariais pediram adiamento, pedido rejeitado pelo STF.",
+     "A decisão foi tomada em sessão virtual do plenário. As fontes não mencionam reação imediata nos mercados financeiros; índices, moedas ou ações não foram citadas.",
+     "O início da nova escala está programado para 16/12/2026. As fontes não detalham os próximos passos regulatórios específicos além da vigência da lei aprovada pelo Congresso.",
+     "As fontes não citam especialistas ou análises sobre impactos econômicos específicos como elevação de custos ou aumento de consumo."
+    ],
+    "contexto_pt": [
+     "A escala 6x1, vigente anteriormente, estabelecia seis dias de trabalho e um dia de folga, com jornada de 44 horas semanais. A nova escala 5x2 reduz a carga horária para 42 horas, alinhando‑se a propostas de flexibilização do mercado de trabalho aprovadas pelo Congresso.",
+     "A redução da jornada tem sido debatida como forma de melhorar a qualidade de vida dos trabalhadores, mas também gera preocupação entre empresários sobre aumento de custos e necessidade de ajustes operacionais."
+    ]
+   }
+  },
+  {
+   "slug": "brasil-nao-assina-declaracao-final-do-g20-divulgada-em-15-12-2026-9a76df",
+   "titulo": "Itamaraty diz não reconhecer declaração final do G20 divulgada pela Casa Branca sem o Brasil",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "senado-deve-votar-esta-semana-pec-que-elimina-a-reeleicao-para-cargos-821580",
+   "titulo": "Senado deve votar esta semana PEC que elimina a reeleição para cargos do Executivo a partir de 2028",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material de fontes não contém nenhuma menção a discussões, projetos ou votações ocorridas em 2022. O alerta automático identificou corretamente que o número '2022' não aparece no material. Inserir esse contexto sem base nas fontes fornecidas viola a regra de não inventar fatos.",
+    "[leve] corpo_pt: O material afirma que a PEC 'foi aprovada pela CCJ (Comissão de Constituição e Justiça) do Senado em maio de 2025 e está pronta para deliberação no plenário'. Dizer que 'será analisada nas comissões' (futuro) contradiz o fato de que a análise na comissão principal já ocorreu (passado)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Davi Alcolumbre, presidente do Senado Federal (União Brasil‑AP), afirmou que a Casa deve votar ainda nesta semana a Proposta de Emenda à Constituição (PEC) que elimina a possibilidade de reeleição para cargos do Executivo a partir de 2028.",
+     "A medida pretende impedir que presidentes, governadores e prefeitos concorram a um segundo mandato consecutivo a partir da eleição de 2028. Embora algumas versões da proposta mencionem a unificação das eleições municipais e nacionais a partir de 2034, essa informação não foi confirmada pelos documentos disponíveis.",
+     "A PEC foi aprovada pela Comissão de Constituição e Justiça (CCJ) do Senado em maio de 2025 e está pronta para deliberação no plenário. Até o momento, não há registro de reação dos mercados financeiros ou de declarações de outros atores políticos sobre o impacto imediato da proposta."
+    ],
+    "contexto_pt": [
+     "Atualmente, a Constituição permite a reeleição de presidentes, governadores e prefeitos. A proposta de 2026 surge em um contexto de debate sobre renovação política e a busca por maior alternância no poder."
+    ]
+   }
+  },
+  {
+   "slug": "camara-pauta-ampliacao-do-simples-e-fazenda-ve-risco-fiscal-8fcdaa",
+   "titulo": "Câmara pauta ampliação do Simples, e Fazenda vê risco fiscal",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave/código] anote_pt: evento com data já passada (2026-12-15T00:00:00-03:00) apresentado como próximo passo",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-de-sp-decreta-intervencao-em-linhas-de-trens-da-motiva-f37d6e",
+   "titulo": "Governo de SP decreta intervenção em linhas de trens da Motiva",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-15",
+   "titulo": "Bolsas globais fecham em baixa e Ibovespa recua a 162.466 pontos",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes ('Cotações de fechamento', 'Ibovespa fecha em queda...', 'Dólar hoje fecha...'). Não há nenhum número específico para S&P 500, Dow Jones, Stoxx 600, DAX, FTSE 100, CAC 40, Nikkei, Hang Seng ou Xangai no material. O rascunho inventa valores e percentuais específicos que não podem ser verificados com base no material disponível. A instrução é 'Nunca invente fatos, números... Na dúvida, declare que não foi confirmado' e 'aponte erro grave SÓ com evidência clara'. Como o material não sustenta esses números, eles são considerados não confirmados/inventados neste contexto de revisão estrita ao material fornecido.",
+    "[grave] corpo_pt: Mesmo problema anterior: números específicos de mercados europeus não estão presentes no material das fontes (apenas títulos genéricos ou sobre o Brasil). Não há base no material para esses valores.",
+    "[grave] corpo_pt: Mesmo problema anterior: números específicos de mercados asiáticos não estão presentes no material das fontes. Não há base no material para esses valores.",
+    "[grave] corpo_pt: Os percentuais setoriais e de ações específicas (MGLU3, CSNA3) não aparecem nos títulos das fontes fornecidos. O material só menciona 'Petrobras e bancos' e 'abaixo dos 163 mil'. Os detalhes setoriais e de tickers específicos são invenções ou dados não confirmados pelo material disponível.",
+    "[leve] corpo_pt: A fonte InfoMoney diz 'R$ 5,77'. O rascunho diz '≈ R$ 5,78'. Embora a diferença seja mínima, a fidelidade aos detalhes exige usar o número da fonte ou indicar a variação. 'Estável' bate com a fonte, mas o valor exato da fonte é 5,77.",
+    "motivo: O rascunho contém uma grande quantidade de dados numéricos específicos (cotações de índices globais, percentuais setoriais, movimentos de ações individuais) que não estão presentes no material das fontes fornecido (que contém apenas títulos genéricos ou sobre o Ibovespa/Dólar). Sem o texto completo das fontes ou dados adicionais, é impossível confirmar a veracidade desses números. Publicar números não confirmados viola o princípio de 'Nunca invente fatos, números'. Como não há como corrigir com o material disponível (os números simplesmente não estão lá), a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "senado-amplia-lei-da-reciprocidade-economica-para-barrar-barreiras-com-1a6930",
+   "titulo": "Senado amplia Lei da Reciprocidade Econômica para barrar barreiras comerciais",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (G1, Caderno Mercado, SpaceMoney, Valor) não contém nenhuma menção aos senadores Hamilton Mourão ou Flávio Arns, nem a emendas específicas, rejeições ou ajustes de redação feitos por eles. O rascunho inventa detalhes de tramitação que não estão nas fontes.",
+    "[grave] corpo_pt: Atribuição de opinião/avaliação a um 'relator' que não é identificado nem citado no material. O texto original não traz essa avaliação específica.",
+    "[grave] corpo_pt: O material fornecido não contém informações sobre 'margem de preferência', percentuais de 20% ou 30%, nem sobre a eliminação de regras de tratamento diferenciado em compras públicas. Esses detalhes específicos não estão no texto da fonte G1 nem nas outras fontes listadas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Senado Federal aprovou nesta terça-feira (15) um projeto que amplia a Lei da Reciprocidade Econômica, permitindo que o governo brasileiro responda a barreiras comerciais e tarifaços com restrições a fluxos de capitais, contratos públicos, concessões e benefícios de políticas públicas direcionadas a empresas do país ou bloco responsável pelas medidas restritivas.",
+     "A proposta estabelece o marco legal da política industrial, tecnológica, de inovação e de comércio exterior. Como a Câmara dos Deputados já havia aprovado a matéria em junho, o texto segue agora para a sanção da Presidência da República.",
+     "Com a mudança, as contramedidas poderão ser também regulatórias, financeiras, tributárias e patrimoniais. Elas poderão alcançar o acesso ao mercado, o fluxo de capitais e outros instrumentos."
+    ]
+   }
+  },
+  {
+   "slug": "ibovespa-o-que-explica-a-queda-de-22-desde-o-recorde-de-outubro-e15d26",
+   "titulo": "Ibovespa: o que explica a queda de 22% desde o recorde de outubro",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fmi-aprova-liberacao-de-us-900-milhoes-para-a-argentina-b7cf90",
+   "titulo": "FMI aprova liberação de US$ 900 milhões para a Argentina",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material de fonte (título da Reuters) menciona apenas a liberação de US$ 900 milhões. Os valores de US$ 20 bilhões e a duração de 48 meses não aparecem no material fornecido. Além disso, o alerta automático apontou o número '48' como não presente no material. Como o texto completo não pôde ser lido e o material disponível é apenas o título, esses detalhes específicos não estão sustentados pela evidência fornecida para a revisão.",
+    "[grave] corpo_pt: O título da fonte diz 'IMF clears $900 million for Argentina' (FMI libera US$ 900 milhões). A liberação de recursos pelo FMI ocorre *após* a aprovação formal da revisão pelo Conselho Executivo, não após uma 'conclusão preliminar'. A linha fina diz que o conselho 'deve se reunir na próxima semana para concluir', o que contradiz o título que afirma que o FMI já 'aprovou/liberou' (clears). Se o conselho ainda vai se reunir, a liberação não foi finalizada/aprovada no sentido definitivo, ou o título da fonte está se referindo a uma etapa anterior (como a aprovação do staff) que o rascunho confunde com a aprovação final do conselho. Há contradição entre a linha fina (reunião futura para concluir) e o título/corpo (aprovação/liberação já feita). Dado que o material é apenas o título 'clears', e a linha fina introduz uma reunião futura para 'concluir', há incoerência temporal e factual grave sobre o status da aprovação.",
+    "motivo: O material de fonte é insuficiente (apenas título) para sustentar os detalhes específicos do corpo (US$ 20 bilhões, 48 meses, metas específicas) e há contradição lógica entre a linha fina (reunião futura para concluir) e o título/corpo (liberação já aprovada). Sem o texto completo, não é possível confirmar se a 'clears' do título se refere à aprovação final ou a uma etapa intermediária, tornando o rascunho factualmente instável e potencialmente enganoso sobre o status da revisão."
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
