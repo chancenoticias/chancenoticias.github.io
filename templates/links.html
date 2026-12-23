@@ -7,5 +7,6 @@
   <p class="dek">Toque no post que você viu para ler a matéria completa.</p>
   <ul class="latest-list">{% for c in colunas[:20] %}<li><time class="hm">{{ c.data[8:10] }}/{{ c.data[5:7] }}</time><div><a href="{{ root }}{{ c.url.pt }}">{{ c.pt.titulo }}</a><p class="small">♟️ Tabuleiro geopolítico</p></div></li>{% endfor %}</ul>
   <p><a class="btn-wa" href="{{ root }}index.html">Todas as notícias do Chance</a></p>
+  <p class="small"><a href="{{ root }}comentarios.html">Política de comentários</a> · <a href="{{ root }}sobre.html#expediente">Expediente</a></p>
 </article>
 {% endblock %}

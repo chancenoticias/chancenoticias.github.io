@@ -368,6 +368,7 @@ def build(artigos, max_home=80):
     render("opinioes.html", "opiniao/index.html", "pt", "../", colunas=publicadas)
     render("opinioes.html", "en/opinion/index.html", "en", "../../", colunas=publicadas)
     render("links.html", "links.html", "pt", "", colunas=publicadas)  # link da bio do Instagram
+    render("comentarios.html", "comentarios.html", "pt", "", contato=CONTATO)  # política de comentários das redes
     comum["coluna"] = publicadas[0] if publicadas else None
 
     # resumo para o canal do WhatsApp: as mais relevantes das últimas 12 h, pronto para copiar (whatsapp.html, noindex)

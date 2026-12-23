@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Política de comentários — {{ t.site }}{% endblock %}
+{% block main %}
+<article class="story">
+  <h1>Política de comentários</h1>
+  <p class="dek">Nas redes do Chance, críticas e opiniões diferentes são bem-vindas, inclusive críticas ao próprio Chance. Removemos apenas o que impede uma conversa respeitosa ou coloca pessoas em risco.</p>
+  <h3>O que é removido</h3>
+  <ul>
+    <li><strong>Ofensa pessoal</strong>: xingamentos ou ataques a pessoas, inclusive a outros leitores, autoridades ou jornalistas.</li>
+    <li><strong>Discurso de ódio</strong>: ataques por raça, etnia, religião, origem, gênero, orientação sexual, deficiência ou outra característica pessoal.</li>
+    <li><strong>Ameaça ou incitação à violência</strong>.</li>
+    <li><strong>Golpe e promessa de ganho fácil</strong>: ofertas de investimento milagroso, "sinais", pirâmides, pedidos de dinheiro.</li>
+    <li><strong>Spam e links suspeitos</strong>: propaganda, correntes, links para sites desconhecidos.</li>
+    <li><strong>Dados pessoais</strong>: telefone, endereço, documentos ou informações privadas de qualquer pessoa.</li>
+    <li><strong>Conteúdo sexual ou ilegal</strong>.</li>
+  </ul>
+  <h3>O que não é removido</h3>
+  <p>Discordância, crítica (ao governo, à oposição, a empresas ou ao Chance), ironia sem ofensa e correções. Se você acha que erramos numa notícia, diga: corrigimos o que estiver errado e registramos a correção.</p>
+  <h3>Como funciona</h3>
+  <p>A moderação é feita com apoio de inteligência artificial, sob supervisão do editor responsável. Quando um comentário é removido, avisamos no próprio post com um link para esta página. Se você acha que seu comentário foi removido por engano, escreva para <a href="mailto:{{ contato }}">{{ contato }}</a>.</p>
+</article>
+{% endblock %}
