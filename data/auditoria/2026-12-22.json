@@ -1,0 +1,262 @@
+{
+ "dia": "2026-12-22",
+ "total": 29,
+ "contagem": {
+  "publicar": 10,
+  "corrigido": 5,
+  "barrar": 14,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "casas-bahia-detalha-plano-de-recuperacao-com-desconto-de-ate-80-em-div-73ac51",
+   "titulo": "Casas Bahia detalha plano de recuperação com desconto de até 80% em dívidas",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "liquidacao-de-acoes-de-semicondutores-interrompe-rali-de-fim-de-ano-no-a74ca0",
+   "titulo": "Liquidação de ações de semicondutores interrompe rali de fim de ano nos mercados globais",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes (InfoMoney/Bloomberg) atribui a queda à 'perspectiva de restrições mais rígidas' e não menciona aprovação pelo Congresso. Afirmar que houve aprovação é um fato não sustentado pelo material fornecido.",
+    "[grave] corpo_pt: O material das fontes não contém nenhuma informação sobre o preço do petróleo Brent, nem sobre ataques no Oriente Médio. Este parágrafo inteiro é inventado ou trazido de outra fonte não listada, violando a regra de não inventar fatos.",
+    "[grave] corpo_pt: O nome 'Wolf von Rotberg' e a instituição 'Bank J. Safra Sarasin' não aparecem no material das fontes fornecido. É uma citação sem base no material.",
+    "[grave] corpo_pt: O material das fontes não menciona os rendimentos dos títulos do Tesouro (Treasury) nem a cotação do dólar. Fatos não sustentados.",
+    "[grave] corpo_pt: O material das fontes não menciona a agenda econômica futura, nem o PCE, nem o Conference Board. Além disso, 23/12/2026 é uma quarta-feira, mas a informação não está no material.",
+    "[grave] corpo_pt: O material das fontes não menciona o pricing de juros futuros do Fed. Fato não sustentado.",
+    "[grave] contexto_pt: Repete o erro de atribuir a ação ao 'Congresso' e especificar 'chips de inteligência artificial', detalhes que não estão no material fornecido (que fala genericamente de 'chips' e 'restrições às exportações').",
+    "[grave] contexto_pt: Repete o fato não sustentado sobre o pricing de juros do Fed.",
+    "[grave] anote_pt: A data e o evento não estão no material das fontes. Não se pode agendar algo que não foi confirmado nas fontes primárias fornecidas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Uma onda global de vendas de ações de semicondutores interrompeu a recuperação de fim de ano nos mercados financeiros em 22 de dezembro de 2026. Os contratos futuros dos índices americanos operavam em baixa, com recuo de 1,2% nos contratos do Nasdaq 100 e de 0,4% no S&P 500. As ações da Nvidia despencaram 5,2% no início do pregão.",
+     "O movimento foi impulsionado pela perspectiva de restrições mais rígidas às exportações de chips para a China. Na Ásia, um índice focado no setor de semicondutores recuou 3,2%, enquanto na Europa os papéis da ASML Holding caíram mais de 3%.",
+     "Com a aversão ao risco, investidores migraram para ativos defensivos e sensíveis à economia. Os setores de serviços públicos e saúde destacaram-se positivamente na Ásia, e o setor automotivo registrou ganhos na Europa."
+    ],
+    "contexto_pt": [
+     "A perspectiva de novas restrições às exportações de chips para a China reacendeu as preocupações com a guerra comercial, pressionando as ações do setor de tecnologia."
+    ]
+   }
+  },
+  {
+   "slug": "ipca-15-de-dezembro-deve-mostrar-aceleracao-e-inflacao-acima-de-5-em-1-717f17",
+   "titulo": "IPCA-15 de dezembro deve mostrar aceleração e inflação acima de 5% em 12 meses",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (trechos das fontes InfoMoney e SpaceMoney) não contém as estimativas de Leonardo Costa (ASA) nem do Bradesco. O texto da fonte InfoMoney é truncado após mencionar a XP e os preços administrados. Incluir dados específicos de outras instituições sem base no material viola a regra de não inventar fatos/números.",
+    "[grave] corpo_pt: O material não menciona o Boletim Focus nem a previsão de 5,20% para o IPCA de 2026. A fonte InfoMoney menciona apenas uma leitura do BC sobre o IPCA bater em 6,05% em fevereiro, mas não fornece o número do Focus para o ano fechado. Este dado é uma invenção ou veio de fonte não listada.",
+    "[grave] contexto_pt: O material afirma que o IPCA-15 de novembro acumulou 4,64% em 12 meses. O valor de 4,82% não aparece no material. Além disso, o material não especifica que a alta de 1,7% foi do grupo de alimentação e bebidas no mês de novembro (o texto fala de alta de preços administrados e menciona alimentos, mas não dá esse percentual específico para o grupo). O alerta automático confirmou que 4.82 e 1.7 não estão no material.",
+    "[grave] contexto_pt: O valor de 0,03% não aparece no material. Embora seja um cálculo matemático derivado dos dados (se a meta é 4,5% e o acumulado é X, o necessário é Y), o material não fornece o acumulado exato do IPCA cheio de 2026 até novembro para fazer esse cálculo com precisão (o material dá o IPCA-15 de 4,38% no ano, mas o IPCA cheio pode ser diferente). Mais importante, o material não sustenta essa afirmação específica de cálculo. Além disso, o alerta automático flagrou 0.03 como número não presente."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga nesta quarta-feira a prévia da inflação oficial do país, o IPCA-15 de dezembro. A expectativa dos analistas é de aceleração do indicador em relação a novembro, quando a alta mensal foi de 0,22%, com acúmulo de 4,38% no ano e de 4,64% em 12 meses. As projeções apontam que a inflação anualizada deve romper a barreira de 5%, patamar não visto desde setembro de 2025.",
+     "Para a XP, o índice cheio do IPCA-15 de dezembro deve acelerar para 0,72% na base mensal e para 5,13% na anual, projeção acima do consenso. O relatório assinado pelos economistas Basiliki Litvac e Alexandre Maluf aponta que a alta decorre dos preços administrados, com eletricidade e gasolina passando a subir, além de serviços e bens industriais.",
+     "A instituição destaca que os serviços serão o principal vetor de pressão, liderados pelas passagens aéreas, enquanto a alimentação no domicílio continua influenciada por produtos frescos, carnes, óleos e gorduras."
+    ],
+    "contexto_pt": [
+     "A inflação acumulada em 12 meses pelo IPCA-15 estava em 4,64% em novembro, segundo dados citados no material. As projeções indicam que o indicador deve ultrapassar os 5% em dezembro."
+    ]
+   }
+  },
+  {
+   "slug": "fmi-alerta-que-crescimento-da-divida-publica-pressiona-juros-globais-d-3a1ced",
+   "titulo": "FMI alerta que crescimento da dívida pública pressiona juros globais de longo prazo",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O material fornecido (InfoMoney e Ahram Online) não contém essa informação específica sobre o título de 10 anos dos EUA nem a comparação com 2008. O alerta automático confirmou que '2008' não aparece no material. Trata-se de uma afirmação factual não sustentada pelas fontes apresentadas.",
+    "[leve] corpo_pt: O material diz apenas 'Em artigo' e 'No texto', sem especificar que foi publicado no 'blog'. Embora provável, a fonte não confirma o veículo específico (blog vs. site principal vs. relatório), o que torna o detalhe impreciso, mas não altera o fato central."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "china-associacao-de-semicondutores-pede-contramedidas-a-restricoes-dos-6ac81e",
+   "titulo": "China: associação de semicondutores pede contramedidas a restrições dos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes ('Chinese semiconductor body calls for countermeasures against US action', 'China: exportações no lugar de imóveis', 'China considera adotar contramedidas'). Não há menção a nomes específicos de projetos de lei (CHIP Security Act, AI Overwatch Act, MATCH Act), nem a detalhes sobre suas cláusulas (verificação de localização, relatórios de desvios, supervisão do Congresso). Inventar nomes de leis e detalhes específicos sem base no material é um erro grave de fabricação de fatos.",
+    "[grave] corpo_pt: As citações atribuídas ao Ministério do Comércio chinês não aparecem nos títulos das fontes fornecidos. O material não sustenta essas declarações específicas. Atribuir citações literais ou paráfrases detalhadas a fontes que não as contêm é grave.",
+    "[grave] corpo_pt: O nome do especialista 'Chong Ja Ian' e sua afiliação à 'Universidade Nacional de Cingapura' não constam no material das fontes. Atribuir opinião a uma pessoa específica não citada na fonte é fabricação de fato.",
+    "[grave] corpo_pt: Os nomes 'Brian Mast', 'Chuck Schumer', 'Ursula von der Leyen' e a menção à 'ASML' não aparecem no material das fontes. O rascunho introduz atores e declarações que não estão presentes nos títulos fornecidos, violando a regra de não inventar fatos ou fontes.",
+    "[grave] corpo_pt: A menção a 'Donald Trump' e a previsão de entrada em vigor 'ainda em 2026' não estão no material. O material apenas fala de contramedidas chinesas. Adicionar contexto político específico dos EUA que não está na fonte é grave.",
+    "[grave] contexto_pt: A data '21 de dezembro' e a afirmação de que o Congresso 'aprovou' um pacote específico não estão nos títulos das fontes. O material não fornece datas de aprovação nem detalhes do pacote legislativo americano, apenas a reação chinesa.",
+    "motivo: O rascunho contém uma grande quantidade de fatos, nomes, citações e detalhes (nomes de leis, nomes de políticos, especialistas, datas específicas de aprovação) que não estão presentes no material das fontes fornecido (que contém apenas títulos genéricos). Como o texto completo das fontes não pôde ser lido, não é possível confirmar nenhum desses detalhes específicos. Publicar com fatos não confirmados e potencialmente inventados viola os princípios inegociáveis do Chance."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "distrito-federal-envia-a-camara-projeto-para-executar-acordo-do-brb-no-46e53d",
+   "titulo": "Distrito Federal envia à Câmara projeto para executar acordo do BRB no STF",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "intel-assegura-contratos-de-chips-de-ia-na-china-enquanto-nvidia-enfre-3c0312",
+   "titulo": "Intel assegura contratos de chips de IA na China enquanto Nvidia enfrenta dificuldades",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "policia-federal-cumpre-mandados-em-enderecos-ligados-a-flavio-bolsonar-3ce5ca",
+   "titulo": "Polícia Federal cumpre mandados em endereços ligados a Flávio Bolsonaro e Willer Tomaz",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: A fonte 'Agência Brasil' afirma que a operação ocorreu na terça-feira (21). O rascunho data o fato para 22 de dezembro (quarta-feira), o que é uma data incorreta para o início da operação descrita. Além disso, a fonte 'g1' menciona 'nesta terça-feira (22)', o que sugere uma inconsistência nas fontes ou um erro de digitação na fonte g1, mas a fonte primária (Agência Brasil) e a lógica do dia da semana (21/12/2026 é terça-feira) indicam que a data correta é 21. O rascunho usa a data errada.",
+    "[grave] o_que_nao_se_confirmou_pt: A fonte 'Agência Brasil' afirma explicitamente: 'A operação Aposta Fugaz cumpre 16 mandados de busca e apreensão e cinco de busca pessoal'. Portanto, o número de 16 mandados de busca e apreensão está confirmado no material. Listá-lo como não confirmado é um erro factual.",
+    "[leve] corpo_pt: O material não menciona uma 'série de ações' ou histórico anterior da PF nesse setor específico. É uma generalização não sustentada pelas fontes fornecidas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Polícia Federal cumpriu mandados de busca e apreensão na terça‑feira, 21 de dezembro de 2026, em endereços ligados ao senador Flávio Bolsonaro (PL‑RJ) e ao advogado Willer Tomaz. A operação, denominada \"Aposta Fugaz\", foi realizada no âmbito de investigação de suposto esquema de lavagem de dinheiro envolvendo apostas esportivas.",
+     "O esquema investigado teria utilizado empresas, contas de terceiros e plataformas de apostas para ocultar recursos de origem ilícita. A PF busca identificar como os valores foram movimentados e quem teria se beneficiado das transações.",
+     "Segundo a Agência Brasil, a operação cumpre 16 mandados de busca e apreensão e cinco de busca pessoal, expedidos pelo STF, no Distrito Federal e nos estados do Rio de Janeiro, São Paulo e Paraná.",
+     "A investigação continua em andamento e não há previsão de impacto imediato nos mercados financeiros ou na economia doméstica.",
+     ""
+    ]
+   }
+  },
+  {
+   "slug": "nvidia-detalha-reformulacao-de-conformidade-apos-retorno-de-jensen-hua-1bb074",
+   "titulo": "Nvidia detalha reformulação de conformidade após retorno de Jensen Huang",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes (Reuters, CNBC TV18, Money Times), que falam sobre a reformulação de compliance. Não há nenhum texto completo, tabela ou menção a números de fortuna pessoal (US$ 84 bi, US$ 207 bi, US$ 123 bi) ou cotações de ações (US$ 240, US$ 141) no material. O alerta automático confirmou que esses números não aparecem no material. Incluir dados financeiros específicos sem base no material é uma violação grave da regra de não inventar fatos.",
+    "[grave] corpo_pt: O material (títulos) não menciona parceria com a SpaceX nem computação espacial. Os títulos focam em compliance, confiança e controle de exportações. Atribuir essa informação específica sem base no material é grave.",
+    "[grave] corpo_pt: O material não confirma 'escândalos pessoais', 'investigações da SEC', 'Departamento de Justiça' ou 'Departamento de Comércio'. Os títulos falam em 'rebuild trust' e 'curb export leaks', o que pode implicar problemas, mas os detalhes específicos de agências e natureza dos escândalos não estão no material fornecido. Apresentar como fato confirmado algo que não está no material é grave.",
+    "motivo: O rascunho contém múltiplos fatos específicos (números de fortuna, cotações, parcerias com SpaceX, agências investigadoras específicas) que não estão presentes no material fornecido (apenas títulos). Como o texto completo das fontes não pôde ser lido, não é possível confirmar a veracidade desses detalhes. Publicar informações não confirmadas pelo material disponível viola os princípios de checagem do Chance."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "itau-bba-projeta-safra-de-milho-de-147-milhoes-de-toneladas-no-brasil-a627ac",
+   "titulo": "Itaú BBA projeta safra de milho de 147 milhões de toneladas no Brasil",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material fornecido (trecho da InfoMoney) termina com a frase 'Clima exige atenção na segunda safra…' e não contém a menção específica a 'chuvas irregulares' nem às datas 'março e abril de 2027'. O rascunho atribui ao relatório um detalhe específico que não está presente no texto-fonte disponível. Embora o título sugira atenção ao clima, a especificação de 'chuvas irregulares' é uma inferência não confirmada pelo material.",
+    "[grave] corpo_pt: O material não cita 'chuvas irregulares' nem o período específico de 'março e abril de 2027'. O texto-base apenas menciona que o clima exige atenção e que a segunda safra começa após a colheita da soja (geralmente em janeiro). Inserir datas e tipos de precipitação específicos que não estão na fonte constitui invenção de fato.",
+    "[grave] contexto_pt: Repetição do erro do corpo: o material não contém a informação sobre o período específico de março/abril de 2027 nem sobre 'precipitações irregulares'. O material apenas indica que o clima exige atenção na segunda safra."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Estimativa superaria as projeções oficiais dos Estados Unidos, embora o relatório aponte que o clima exige atenção na segunda safra.",
+    "corpo_pt": [
+     "O Itaú BBA estimou que a produção brasileira de milho na safra 2026/2027 poderá atingir 147 milhões de toneladas. O volume projetado pela instituição financeira supera a estimativa oficial divulgada pelos Estados Unidos para o setor agrícola do país sul-americano.",
+     "O relatório aponta que o desenvolvimento das lavouras conta com condições favoráveis no período, destacando a antecipação do plantio da soja em Mato Grosso como fator positivo. No entanto, a instituição financeira alerta que o clima exige atenção na segunda safra, fator que pode influenciar o desfecho da colheita esperada."
+    ],
+    "contexto_pt": [
+     "O relatório do Itaú BBA destaca condições climáticas favoráveis para o desenvolvimento das lavouras, embora aponte que o clima exige atenção na segunda safra."
+    ]
+   }
+  },
+  {
+   "slug": "moraes-reduz-penas-de-dezenas-de-condenados-pelos-atos-de-8-de-janeiro-c25c15",
+   "titulo": "Moraes reduz penas de dezenas de condenados pelos atos de 8 de janeiro",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "s-p-global-rebaixa-nota-de-credito-da-nvidia-para-aa-1ae04b",
+   "titulo": "S&P Global rebaixa nota de crédito da Nvidia para 'AA-'",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trabuco-escolhe-samuel-pessoa-para-a-secretaria-de-politica-economica-3a2126",
+   "titulo": "Trabuco define nomes da equipe econômica, aguardando aval de Lula, com reação positiva do mercado",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trabuco-deve-anunciar-nomes-da-nova-equipe-economica-da-fazenda-nesta-c6bd41",
+   "titulo": "Trabuco deve anunciar nomes da nova equipe econômica da Fazenda nesta semana",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-e-cvm-fecham-parceria-para-regulacao-de-ativos-tokenizad-c5b8e0",
+   "titulo": "Banco Central e CVM fecham parceria para regulação de ativos tokenizados",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-vazamento-atinge-471-8-mil-chaves-pix-na-neon-pagamentos-d121c4",
+   "titulo": "Banco Central: Vazamento atinge 471,8 mil chaves Pix na Neon Pagamentos",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petrobras-estende-prazo-para-apurar-politica-de-precos-de-combustiveis-976df0",
+   "titulo": "Petrobras estende prazo para política de preços de combustíveis até junho de 2027",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "economia-fontes-apontam-laura-carvalho-e-braulio-borges-para-a-fazenda-81bc1b",
+   "titulo": "Economia: Fontes apontam Laura Carvalho e Bráulio Borges para a Fazenda",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trump-recebe-novo-premie-de-israel-em-mar-a-lago-para-discutir-gaza-e-183d0e",
+   "titulo": "Trump recebe novo premiê de Israel em Mar-a-Lago e acusa Netanyahu de sabotagem",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
