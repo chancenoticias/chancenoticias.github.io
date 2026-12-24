@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T10:25:20Z",
+ "atualizado_em": "2026-12-24T11:24:39Z",
  "ibovespa": [
   "ITUB4",
   "VALE3",
@@ -8,8 +8,8 @@
   "PETR3",
   "SBSP3",
   "EMBJ3",
-  "B3SA3",
   "ITSA4",
+  "B3SA3",
   "BBDC4",
   "WEGE3",
   "BPAC11",
@@ -17,8 +17,8 @@
   "ENEV3",
   "CPLE3",
   "EQTL3",
-  "BBAS3",
   "PRIO3",
+  "BBAS3",
   "VBBR3",
   "RDOR3",
   "UGPA3",
@@ -26,10 +26,10 @@
   "SUZB3",
   "RENT3",
   "VIVT3",
-  "CSMG3",
-  "RADL3",
   "BBSE3",
   "RAIL3",
+  "CSMG3",
+  "RADL3",
   "CMIG4",
   "BBDC3",
   "ENGI11",
@@ -46,37 +46,37 @@
   "KLBN11",
   "FLRY3",
   "SANB11",
-  "MULT3",
   "GOAU4",
-  "LREN3",
+  "MULT3",
   "TAEE11",
+  "LREN3",
   "CPFE3",
   "CMIN3",
-  "CSAN3",
   "PSSA3",
+  "CSAN3",
   "HYPE3",
   "CYRE3",
   "IGTI11",
   "CURY3",
   "AURE3",
   "BRAP4",
-  "COGN3",
-  "NATU3",
   "MGLU3",
+  "NATU3",
+  "COGN3",
   "DIRR3",
   "BRAV3",
   "YDUQ3",
   "USIM5",
   "POMO4",
-  "TEND3",
-  "MRVE3",
   "CSNA3",
+  "TEND3",
   "AZZA3",
+  "MRVE3",
   "VIVA3",
   "BEEF3",
+  "VAMO3",
   "CEAB3",
-  "HAPV3",
-  "VAMO3"
+  "HAPV3"
  ],
  "nomes": {
   "ITUB4": "ITAUUNIBANCO",
@@ -86,8 +86,8 @@
   "PETR3": "PETROBRAS",
   "SBSP3": "SABESP",
   "EMBJ3": "EMBRAER",
-  "B3SA3": "B3",
   "ITSA4": "ITAUSA",
+  "B3SA3": "B3",
   "BBDC4": "BRADESCO",
   "WEGE3": "WEG",
   "BPAC11": "BTGP BANCO",
@@ -95,8 +95,8 @@
   "ENEV3": "ENEVA",
   "CPLE3": "COPEL",
   "EQTL3": "EQUATORIAL",
-  "BBAS3": "BRASIL",
   "PRIO3": "PRIO",
+  "BBAS3": "BRASIL",
   "VBBR3": "VIBRA",
   "RDOR3": "REDE D OR",
   "UGPA3": "ULTRAPAR",
@@ -104,10 +104,10 @@
   "SUZB3": "SUZANO S.A.",
   "RENT3": "LOCALIZA",
   "VIVT3": "TELEF BRASIL",
-  "CSMG3": "COPASA",
-  "RADL3": "RAIADROGASIL",
   "BBSE3": "BBSEGURIDADE",
   "RAIL3": "RUMO S.A.",
+  "CSMG3": "COPASA",
+  "RADL3": "RAIADROGASIL",
   "CMIG4": "CEMIG",
   "BBDC3": "BRADESCO",
   "ENGI11": "ENERGISA",
@@ -124,37 +124,37 @@
   "KLBN11": "KLABIN S/A",
   "FLRY3": "FLEURY",
   "SANB11": "SANTANDER BR",
-  "MULT3": "MULTIPLAN",
   "GOAU4": "GERDAU MET",
-  "LREN3": "LOJAS RENNER",
+  "MULT3": "MULTIPLAN",
   "TAEE11": "TAESA",
+  "LREN3": "LOJAS RENNER",
   "CPFE3": "CPFL ENERGIA",
   "CMIN3": "CSNMINERACAO",
-  "CSAN3": "COSAN",
   "PSSA3": "PORTO SEGURO",
+  "CSAN3": "COSAN",
   "HYPE3": "HYPERA",
   "CYRE3": "CYRELA REALT",
   "IGTI11": "IGUATEMI S.A",
   "CURY3": "CURY S/A",
   "AURE3": "AUREN",
   "BRAP4": "BRADESPAR",
-  "COGN3": "COGNA ON",
-  "NATU3": "NATURA",
   "MGLU3": "MAGAZ LUIZA",
+  "NATU3": "NATURA",
+  "COGN3": "COGNA ON",
   "DIRR3": "DIRECIONAL",
   "BRAV3": "BRAVA",
   "YDUQ3": "YDUQS PART",
   "USIM5": "USIMINAS",
   "POMO4": "MARCOPOLO",
-  "TEND3": "TENDA",
-  "MRVE3": "MRV",
   "CSNA3": "SID NACIONAL",
+  "TEND3": "TENDA",
   "AZZA3": "AZZAS 2154",
+  "MRVE3": "MRV",
   "VIVA3": "VIVARA S.A.",
   "BEEF3": "MINERVA",
+  "VAMO3": "VAMOS",
   "CEAB3": "CEA MODAS",
-  "HAPV3": "HAPVIDA",
-  "VAMO3": "VAMOS"
+  "HAPV3": "HAPVIDA"
  },
  "ibov_por_setor": {
   "Financ e Outros / Interms Financs": [
@@ -200,11 +200,11 @@
    "EMBJ3",
    "POMO4"
   ],
-  "Financeiro e Outros/Serviços Financeiros Diversos": [
-   "B3SA3"
-  ],
   "Financ e Outros / Holdings Divers": [
    "ITSA4"
+  ],
+  "Financeiro e Outros/Serviços Financeiros Diversos": [
+   "B3SA3"
   ],
   "Bens Indls / Máqs e Equips": [
    "WEGE3"
@@ -237,10 +237,6 @@
    "VIVT3",
    "TIMS3"
   ],
-  "Saúde/Comércio Distr.": [
-   "RADL3",
-   "HYPE3"
-  ],
   "Financ e Outros / Previd  Seguros": [
    "BBSE3",
    "CXSE3",
@@ -249,6 +245,10 @@
   "Bens Indls/Transporte": [
    "RAIL3",
    "MOTV3"
+  ],
+  "Saúde/Comércio Distr.": [
+   "RADL3",
+   "HYPE3"
   ],
   "Tec.Informação/Programas Servs": [
    "TOTS3"
@@ -330,8 +330,8 @@
    "GOAU4"
   ],
   "Energia elétrica (IEEX)": [
-   "ENEV3",
    "CPLE3",
+   "ENEV3",
    "EQTL3",
    "AXIA3",
    "CMIG4",
