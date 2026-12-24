@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 114,
+  "chamadas": 120,
   "com_busca": 7
  },
  "editorial": {
@@ -63,13 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "03e2d0a149790fa2": "2026-12-20T13:17:55Z",
-  "42911cac4fd0335c": "2026-12-20T13:17:55Z",
-  "2c509c3c376a79a5": "2026-12-20T13:17:55Z",
-  "176334225e81e7ee": "2026-12-20T13:17:55Z",
-  "656ded0cc4746a14": "2026-12-20T13:17:55Z",
-  "cdb5d805f339c8dc": "2026-12-20T13:17:55Z",
-  "7b6112781c22678f": "2026-12-20T13:17:55Z",
   "23c7a0fe253ecd5a": "2026-12-20T14:17:22Z",
   "5f2f89df0f4f324e": "2026-12-20T14:17:24Z",
   "c8aba76e8c514a63": "2026-12-20T14:17:26Z",
@@ -8292,7 +8285,57 @@
   "d19130667d36a75e": "2026-12-24T13:17:54Z",
   "d7fd03b18ee583df": "2026-12-24T13:17:54Z",
   "fa4845bbad8e1dd8": "2026-12-24T13:17:54Z",
-  "4523d3dcba3976c1": "2026-12-24T13:17:54Z"
+  "4523d3dcba3976c1": "2026-12-24T13:17:54Z",
+  "e11cde9652da5c65": "2026-12-24T13:47:27Z",
+  "e03f1e44cbb37973": "2026-12-24T13:47:27Z",
+  "70ee438d092d9083": "2026-12-24T13:47:30Z",
+  "5cf6751625e22c72": "2026-12-24T13:47:30Z",
+  "0587cc3bbac955b0": "2026-12-24T13:47:30Z",
+  "9f4f255c2b5986f2": "2026-12-24T13:47:30Z",
+  "5b3df189ac0ba766": "2026-12-24T13:47:31Z",
+  "0942645863241516": "2026-12-24T13:47:31Z",
+  "d99fbeb5854fb4a3": "2026-12-24T13:47:31Z",
+  "135a74426c32ee77": "2026-12-24T13:47:31Z",
+  "d2a95cca08b75acb": "2026-12-24T13:47:31Z",
+  "15fbfc32a3e6dde1": "2026-12-24T13:47:32Z",
+  "fc4eac16c29c4f28": "2026-12-24T13:47:32Z",
+  "21974aa693a56c85": "2026-12-24T13:47:32Z",
+  "e43bdd533a236289": "2026-12-24T13:47:32Z",
+  "ec5c4e35b3d4deb2": "2026-12-24T13:47:32Z",
+  "589d97977d751614": "2026-12-24T13:47:32Z",
+  "b57576ec2abf7833": "2026-12-24T13:47:32Z",
+  "055490b113ac508a": "2026-12-24T13:47:32Z",
+  "9c21220733e31982": "2026-12-24T13:47:32Z",
+  "db6fd92e497b5a81": "2026-12-24T13:47:32Z",
+  "0f841da40b793cfb": "2026-12-24T13:47:32Z",
+  "0a809406f57351c0": "2026-12-24T13:47:32Z",
+  "6d78c40ed03553ce": "2026-12-24T13:47:32Z",
+  "4c9368d6998d901e": "2026-12-24T13:47:32Z",
+  "e81206d6fe015afe": "2026-12-24T13:47:32Z",
+  "e31dc34e93664713": "2026-12-24T13:47:32Z",
+  "52af001e13357e3f": "2026-12-24T13:47:32Z",
+  "22796bd5bc2b8071": "2026-12-24T13:47:32Z",
+  "8e895d0ed5aef8fd": "2026-12-24T13:47:32Z",
+  "15729c5aff24fa29": "2026-12-24T13:47:32Z",
+  "e49bb4a346f1cb99": "2026-12-24T13:47:32Z",
+  "1e9db6e6b047fabc": "2026-12-24T13:47:32Z",
+  "40c8d302efe26a90": "2026-12-24T13:47:32Z",
+  "3661e04ead8d6896": "2026-12-24T13:47:32Z",
+  "985a1edf610b7f92": "2026-12-24T13:47:32Z",
+  "a0bfdc54f32221c2": "2026-12-24T13:47:32Z",
+  "456ed1fa627f100c": "2026-12-24T13:47:32Z",
+  "39b68f421868af5e": "2026-12-24T13:47:32Z",
+  "86e75df1b9294052": "2026-12-24T13:47:32Z",
+  "38b50153f076015b": "2026-12-24T13:47:32Z",
+  "20ca46c6e8ff631b": "2026-12-24T13:47:32Z",
+  "7da4cab98f49fed4": "2026-12-24T13:47:32Z",
+  "8017b1d6586c80b8": "2026-12-24T13:47:34Z",
+  "10655720cdb548a2": "2026-12-24T13:47:34Z",
+  "b597b1bed16bfd03": "2026-12-24T13:47:34Z",
+  "3e190cd2b6f4d3a1": "2026-12-24T13:47:34Z",
+  "9ea395d485af39be": "2026-12-24T13:47:34Z",
+  "a7ee5db21bd84903": "2026-12-24T13:47:34Z",
+  "a889c68538189a26": "2026-12-24T13:47:34Z"
  },
  "pool": [
   {
@@ -8308,42 +8351,6 @@
    "region": "brasil"
   },
   {
-   "id": "f8157aadabb821e2",
-   "title": "Presidente do Banco do Japão vê IA como fator-chave na formulação de políticas",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRjJxTExrd0psZUNrdlp3bTVvSkxja1FubkhwY0pxMzRlU0pvUWVXVjlzOXpGNUZGcHRIWVBDREQ5RS00dlZfaFhDcTVxX1NpU3QtNW5FclEzMkJOR2VVRW53V1VzMUw4aWo4N2drTmtyU3cyZ05QRWtNMjBYNVlyZnF3UEpTekpEak9EOVJQVUcwS294dDNOZGlLOVZGaUMyNDNSUU1ranBJVEY3VzU2UXZQU0tBUldHak05LVRhX2JWdG9FVWxwYk1jMNIB2gFBVV95cUxNU1I4RXo4cVo0cmhEcjhWaXVkSklwUnVhd3BPMHJ0cUtRb3JGRFppS24tdjNGM005Y1RxRkhTWmFydmVaWjdVcmlfS1dxcV9ZdnlZbDJ2UmZGZFRMeVB5UWZKUkJuRTFtUmxWNUt4QXhHcG1NaVZHSG1ZN1RyNGh2eWxoLUNHbDVkTDJEM3NrbnI4Q2tUdEJkai13TDBfTTUtSGw0dXY3Rmw4b05tdW93MkFpMWZOZ25aaXhEQTgwSnpPN3lScEJpQ2VsckdkVldCdjVvODBIWFZnZw?oc=5",
-   "summary": "Presidente do Banco do Japão vê IA como fator-chave na formulação de políticas Valor Econômico",
-   "date": "2026-12-24T05:30:36Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1bdeea70b7ab0700",
-   "title": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVWlEN2RyeDk5Z1RsNzN5aURpb2gtamJkaWNINzlUdHU2WjhFLVlpaG1mUjdvYnBMcEdfR09DLWN5ckNuOVZBaGhsbS1IQUc4VFR5THRkbWpUSEtBVENsTmtzMEpvTTdpYTdwNUJ3d01NSGJTR0F3em5hNXVoYzdVRnB0V3pET0VBZE8tYU1QUjhEMTBscjVJMGZ0MXVTdTlVdVBmbDZQTnZjMi1SQWpCYXpPYnlRRlJuaWlDZHhxVzlrd3N1WkpWcFpRRVVxVEtlX29FUmpmWTZPYldsSU4zU25ualBSUGNndnfSAfgBQVVfeXFMUFdvejczWnJ0SW1VWF9XOXUycTVPc3Y4bk5rSVp2eThvMk83c2ZITEN5Z1JGYmdJaUVuRGx2dUtoMks0ODd5MW5QeDNWQXRhemY4T1gtSnBLRW5Ia3hHb09WTDBsMTdzX3dzdUZJSkY1aTZ4anIxbDFDU2tnTEp0T3hIODBZa1FDaXdvdzZhREJrY1JKd3djcmlSQ2c0YXBOdnR5eENIUnh2QXBIUFBTQW8yUGd0MktCRnZaWWJmd2kzLXg2ODV2STlhNVgwTlRVbExtMkRyaVc0R0hVd0c2WGdtcVFZbF9mSnRpaUtmVEdPcHRYaEpremw?oc=5",
-   "summary": "Orçamento do Japão para ano fiscal 2027 deve saltar 25%, ao recorde de US$ 938 bilhões Valor Econômico",
-   "date": "2026-12-24T05:31:24Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e5cc8ff61e3c239e",
-   "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
-   "summary": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site AP News",
-   "date": "2026-12-24T05:43:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "6d53a7f2796f65ff",
    "title": "Festive party offers relief to struggling families",
    "link": "https://www.bbc.co.uk/news/articles/cmn002nqve5po?at_medium=RSS&at_campaign=rss",
@@ -8354,30 +8361,6 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "59e2b95bc84cf8c5",
-   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-   "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
-   "summary": "Student movement that won October&#039;s election names Soskic its prime minister designate.",
-   "date": "2026-12-24T05:21:14Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "bbbfae4a5b0684cb",
-   "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
-   "summary": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na Índia. Ao longo desse período, milhões de recém-formados, principalmente em engenharia e ciência da computação, conquistaram suas primeiras oportunidades no setor. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 Essas vagas abriram caminho para carreiras bem remuneradas e ajudaram a formar uma nova classe média no país mais populoso",
-   "date": "2026-12-24T08:00:00Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "60a684129dec6934",
@@ -8402,18 +8385,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "835dd02f6bdeffb9",
-   "title": "Atentado a bomba deixa ao menos 13 mortos no Paquistão, diz polícia",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/24/atentado-a-bomba-no-paquistao.ghtml",
-   "summary": "Pessoas carregam o corpo de uma vítima fatal de uma explosão durante as orações fúnebres em um hospital na área de Bara, distrito de Khyber, província de Khyber Pakhtunkhwa, em 24 de dezembro de 2026. ABDUL MAJEED / AFP Pelo menos 13 pessoas morreram em um suposto atentado suicida no noroeste do Paquistão nesta quinta-feira (24), informou a polícia. A explosão ocorreu durante o funeral de dois moradores no distrito de Khyber, na província de Khyber Pakhtunkhwa, disse o policial local Shabir Ahmad. \"Isso causou enormes prejuízos\", disse Ahmad. Samar Bilour, ministra da informação do governo pro",
-   "date": "2026-12-24T08:02:38Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "4cd50ac463fa6f29",
@@ -8488,18 +8459,6 @@
    "region": "mundo"
   },
   {
-   "id": "594cbe4d35353abf",
-   "title": "Empresas gastam mais para evitar erros na folha de pagamento, diz pesquisa",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNU1XWURMaU9aSVNER1phNTZsUElReHU4Q3RmUEJRd2xRQ21vc3BXN2pNaVA0UXJZRm11U09SaFdSNVlwQV8yOVlQa1VQWjJYSWkxU1VFeG9aTi1iSEE4NHhicVpsMHJzcERGVlg5TF96WlBkcVZhZks4UDVaMUZ0ODFyMnZ6WDdfOTFQWGdPQlYtZ2RRWXhZZG0zZnlRZGtIWVN0M3c3cDBqaU8wb2ExNmYyQlo4czhKYWQ5M3UzeDhSR0JiRDllZW9QONIB2gFBVV95cUxOX1NpTEFCU18ySEFmZWlpYXZvTHlhWENGc2pKMzdtanFEZlNvX1VkbktjTmJmd2Q0UnBRbjVKN0sxcVBwaWx6WnJVN2l0QWdUMGNNc0dQc05YR0ZnM05GMUx1R2RpZnZlOWtodkZhZXAtUDZLbDByX29sLWZCSmhGZnFMR3VpLXlZQ2dySDcxVWxXRWozQjBIaEJ5a2dCSTBCbUtQY2Vjb2hQVTVmaHp4ZWJDT0gwSE1KS01RMzUzLXdFTTY4a3hYdDU0bEQ2VHNubHJOZVotSFlqZw?oc=5",
-   "summary": "Empresas gastam mais para evitar erros na folha de pagamento, diz pesquisa Valor Econômico",
-   "date": "2026-12-24T09:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "479b73d9adfccede",
    "title": "IA evita 250 horas de paradas não planejadas em fábrica da Novelis no Brasil -- e modelo se torna referência global",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU3I0aEJsS2ZfNWNSZTVvM3czV1JzZXlMRzdkeVVfMjQ4V2V5SGhhMkFtbmIxQm1BQ3RRQWQzMUJJb3hRY1lBNURJQ3R4RGc4SkljcF8xSVhjRzBsSGtmV1ZsdUpsUFg2ZTNuRHNTcnBLVkRYOTZCNm1lR0FvWW52TEN1MmtidUR0RmRoTzV6SzFYNWtCTmNveUtMUGZrX2tOZWlhTzhab1NlRF9wN0tCOWFRaTdZVi10cFdhSmlNZDZVNzhBX3FwVWhlMkFub21YaWJnSklVVC1oaVcyNlktS2F5Zy1lRDBrV2hrVVBKX3EwbW9Ud1ZXcG45ODQ5dU3SAY4CQVVfeXFMUFMxN1lXVkZzWUgwd0pyYzFKUmh4Xy1PQmtQZHJtRkZvYjZ3U0k0X2w4WVYzakVUNzQ5NG94T1FCX0UyaVdpNXR3ZDB4bkxTSXliSGlyTWVyUEdELXhBekYxTG1sNGx6U1NoUDUzVkhLT1Jjelc0azNFU00wek1PUm4wVnRLZHp6bmdweXdHRGFaSFl5QU9uME9kZ2RLaGREVmxhQTJrcFg1b0lydUROVlVLWVEyd3Q4ajljeTcwV09fZHNGUWdEUTY1Nm5JQ0g2NzhYbm8xWkpZbUFDRndUVDc3cEFOOFpIV2xFR2JRY2E2cGxWcVh1a0NJeVlJZk5yMzNOSFdSLWk2eUZIU1FB?oc=5",
@@ -8572,47 +8531,11 @@
    "region": "mundo"
   },
   {
-   "id": "0a3b4d5672bfdb9e",
-   "title": "Race-fixers give greyhounds cocaine or tight jackets, documentary claims",
-   "link": "https://www.theguardian.com/news/2026/dec/24/race-fixers-give-greyhounds-cocaine-or-tight-jackets-documentary-claims",
-   "summary": "MPs call for Gambling Commission inquiry after undercover footage obtained by animal rights charity Greyhounds have been given cocaine to make them run faster, or put in undersized jackets and forced to run on treadmills before races to slow them down as part of race-fixing, a new documentary claims. MPs have called for a Gambling Commission inquiry after undercover footage obtained by Animal Aid, an animal rights charity which campaigns against animal abuse, appeared to show a dog handler at Towcester racecourse describing the conditions the dogs are forced to race under. Continue reading...",
-   "date": "2026-12-24T09:00:02Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "69b5930c730009c6",
-   "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
-   "summary": "Callum Oakes, from Darlington, describes ‘relief’ after 20-day detention but now faces 10-year ban from US A British table football champion who was detained in the US for 20 days under Donald Trump’s immigration crackdown said “a weight has lifted” after he was deported to the UK. Callum Oakes, from Darlington in County Durham, was held by six enforcement officers at Louis Armstrong New Orleans international airport on 2 December. Continue reading...",
-   "date": "2026-12-24T08:00:57Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "dc2a27544de2a8ca",
    "title": "South Korean students protest against chief justice’s impeachment",
    "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
    "summary": "The South Korean president&#039;s popularity ratings have fallen in the wake of the impeachment.",
    "date": "2026-12-24T08:07:24Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "42a053e5a868e619",
-   "title": "The Arab world must tame the panther of identity",
-   "link": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-   "summary": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
-   "date": "2026-12-24T08:04:35Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -8872,30 +8795,6 @@
    "region": "brasil"
   },
   {
-   "id": "abdeb353c35037aa",
-   "title": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cmZvZFlPOWduV3dSR3d0OTA1WnFvZlo5cERXMTFXelY4a1I0bmpKVGd3Q3dDSVVjYThXdTZWVEpNbUQ5aGNIQnhseGU5SWg0QVRZWFRaZjdHQlhtQk00RmVhcWdDU0E?oc=5",
-   "summary": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval Reuters",
-   "date": "2026-12-24T11:48:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "56d78f6d271d3a80",
-   "title": "Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdmg4VlVScGZrX3c3UGRSTG54aW1kaWlyaGQtTEF4c081U0xWSVZYbFpScFo4TzNGeXVMQXNyTWt5S29KYUJiSGZ4Ql9tSTNwOTZ5dGN6emowdF9ucVE0a3FSTWhxa0RYMjN4Q0ExMk93QlcxS1FuNm1lcjlqOW9rVGhfUldPZ05aMS04?oc=5",
-   "summary": "Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire Reuters",
-   "date": "2026-12-24T10:55:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "943e1c41dd7a76cd",
    "title": "Turkiye begins transfer of Russian S-400 missile systems",
    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
@@ -8956,30 +8855,6 @@
    "region": "brasil"
   },
   {
-   "id": "e03b347c1837b678",
-   "title": "MME prorroga consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSk1xaU5kX0pkNGx3d2ViU1ItMGFleDdaREs1XzlJVVNiamU0TmtiS2ttOERSc1pxZmliWVYzYnU4RF9pZTBMQlZXcWI5cGxleEpObFR1eVJZTEVMUXd3akEtRXZkcW9aUXE4OEkzNUk0THBPcUVzWjNBdEdyVDgzMjhiSHpEX3RSWjA0N2hnXzR6Z3UwMnJDaHlQSTMwNnpTNWlUak5IQXN2MFNIMTBkbXBYN05uSUwwTE5BU0JfelNBY09OcGNEcG1BUkNFMjBkckYxSTh5UHV5T21TX0tHVTdWYkY?oc=5",
-   "summary": "MME prorroga consulta pública sobre flexibilidade operativa do Sistema Interligado Nacional www.gov.br",
-   "date": "2026-12-24T11:54:42Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c5cde1d4c815c232",
-   "title": "MME prorroga consulta pública sobre fatores de emissão de CO2 do setor elétrico — Ministério de Minas e Energia",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONHJZOUdRRG50RHhTcXYzNGd3elNEb3dRU0txU0RNWU82QXZnNVFJZFhBMXJQdDE0LVEyYjBxbkVWM0lUNkYxVVBkVHZydVVnQlU4U0VuMXBMVmg3eEQ1cWNaOUtqMXpPNEZwcE5RalZsRXBqcU5kOFh4czZrbnZoOFlFR3Atb2MteVNrWGlQMFUyTGNENWlKdUtwdy1COFF5aFpVVkdrcXpGbVJfSjJvOGV6a0lVWXVYaUxybkFaencxNkN4YXh2RjBydWRhNjBoZGFaaA?oc=5",
-   "summary": "MME prorroga consulta pública sobre fatores de emissão de CO2 do setor elétrico — Ministério de Minas e Energia www.gov.br",
-   "date": "2026-12-24T11:53:08Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b44db660a3470b8f",
    "title": "Dólar fecha em leve baixa e cai para R$ 5,64 após confirmação de equipe econômica",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMWpsaDRaNGRpV1hEQ1JlXzl2cktJM1J0MW1xRUpjenBsNGc2elhLQ2duZE10eU9RS08wcDF3b0Z3ZlZvc29xOHBUMmJCa0VVRHhCRVh6WU9GeGd6UlE1Y081WXpIMzM1cDNsY2laS0EwSzZjblo1WG40VU1QU0E5REQxNXdhQXRNdkxaWld5dmFiZHJXWHRCbXJKcmlFQzE1eHZDeEU1dTlHdUM1c0M2ZlJWb1hxckwwUzFyNVJqM2ZIXzdTZUhlSllTNkhRX29jUXc?oc=5",
@@ -9028,42 +8903,6 @@
    "region": "brasil"
   },
   {
-   "id": "28684358fb05bb66",
-   "title": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXRZX1RseG1yb1h0OHZLREVpbHk1LURlLXdYZG5TaVFmMElqNW5CQWJrTTRWR3RVME9SMnN6d2NqUXp2dVRJZGRQc3JLR3Y4VzNmNDBqTmFvRTFoTHhsdWNYX3ZqcVpOOENINXV0T0RVS1NwdURwSW9BY0pYNzJ0dnE4NDVVbmpjYjNuTmhUSnNBeGxvOXpEVTE3WjNBWW1QcjFsU25XS3BTUzNpVWhZVExWdXlUVnBUVkszckltVElPVGF2cl9ob1FFS2RnV1lv?oc=5",
-   "summary": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say Reuters",
-   "date": "2026-12-24T12:12:33Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "11fead9b26460e3e",
-   "title": "Apple diz ter corrigido falha de segurança no iOS que poderia causar 'ataque sofisticado'",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/apple-diz-ter-corrigido-falha-de-seguranca-no-ios-que-poderia-causar-ataque-sofisticado.shtml",
-   "summary": "A Apple informou na segunda-feira (22) que corrigiu uma falha de segurança no sistema operacional iOS que poderia gerar um \"ataque extremamente sofisticado\". Leia mais (12/24/2026 - 10h12)",
-   "date": "2026-12-24T13:12:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3e97d0eb3ac5482e",
-   "title": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXY2R3hjQ2UyUUt0VEVQcVlmdU1kZkMyQWhlN09qWnVTQTVjNVY1U2Q3dUhLTWJYSDhMbzhpbDlnRzJCMzRFY2hwTDdYZEI3bHFqTEhwMThOaXoyZDV0YkhVSzc5MV92WDQ1R0VveGVpaUxLSUZ6cUlDRzRqeU53OEZ5cGVQZ2FodTlPb2tzbkZPdTI2a0cyLXlvUXA5cFlYdXUteTdPdWRGeHBwNGRubGNDemZabDQ4SEkteVJEZl9uc0w4VnNFaFZiSlVqUW5hR3l1UtIB4wFBVV95cUxQS1hGM2xkMTRUZzJtdmxVX2ZlbTk1STBiUmRBcDJoSExyUXUteTg3X2xzNzFqUHVzSHhYRFJpN3BOUjc4MlR1NXdSTzBPalpGUTBpX0x1UHk2ZW0ydzdCaDFVWGc5YUZhcV91UmJOYmdycmFyNFUzUV9IUWQ5N0VBWnZZU2pjRHdRVURyaXhjbGhBVUt5UjgwVkVjQm9QMnlMaGY0Zk1jYW93SjJiMDdZTjlmUzg4M1BGUFBSdW5qNWNGeDZ2VDZ6bFNXeVk4OWxNbHlTdmlXQS1xUWFOOGdLb1VrNA?oc=5",
-   "summary": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento Valor Econômico",
-   "date": "2026-12-24T13:04:13Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "ad2accd4fbd588ec",
    "title": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
    "link": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
@@ -9088,30 +8927,6 @@
    "region": "brasil"
   },
   {
-   "id": "ac639a677dac80b0",
-   "title": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmFwdGtfQ08tbE9MMU85enEtbnpXZkoyeGpPeEU0QXMxUTMxUnEtd2FPM0xlOVo4RXZRQTBuSnBTV1hHT0tDSG1JRFMxbWRoNFFJZ3lSVWhDNzFUeEYwdnppcmhGVkREeTNtN1FJeVVGR203Qy14VmpwTXVjd1FhVlNEVkpNVklzNWtKd2dkMWZ0cFVuRVo0?oc=5",
-   "summary": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval Reuters",
-   "date": "2026-12-24T11:48:45Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "4eaeca9ef3c10b6f",
-   "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOemhSWDVyRU5uMU81MG1GWTRNZ0tpaXZRallWcnJHVmphSG5xVEZaN0liTGpHTVBZb19hRGVxU3FjektzMTFCNlBYOWtMMm9Pc19WdHNCZEtad1owS0NRWFd0bDA2M2cwZ0Jwc3A1YjZHVURKamZJNXBrS2VuejBseTFGTnFMMXRjQkdUUm44WHJ0N1JHQnRaSTJua0RHVy1zTnpBOEk5cG5MeUkwckJwWnYxdHFDTlRGcHJwZWphMnlqOHNaZlJPdGs5X21rV0RTbzA0WlNRdw?oc=5",
-   "summary": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand Reuters",
-   "date": "2026-12-24T12:52:30Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "50cd663625a2eab5",
    "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
@@ -9134,9 +8949,81 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "0587cc3bbac955b0",
+   "title": "Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS",
+   "link": "https://www.infomoney.com.br/brasil/consumo-de-energia-deve-crescer-81-em-todo-pais-na-proxima-semana-preve-ons/",
+   "summary": "O crescimento da carga está diretamente associado à elevação das temperaturas, com a chegada do verão e do calor The post Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS appeared first on InfoMoney .",
+   "date": "2026-12-24T13:37:30Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9f4f255c2b5986f2",
+   "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
+   "link": "https://www.infomoney.com.br/mercados/petrobras-plataforma-p-79-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses/",
+   "summary": "Topo de produção foi alcançado com a entrada em operação do 4º poço produtor, pouco mais de sete meses após a produção do primeiro óleo The post Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses appeared first on InfoMoney .",
+   "date": "2026-12-24T13:32:48Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5b3df189ac0ba766",
+   "title": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa3lDMjV0YVFuVC1MUXBOaHlfbDVmaTdOeUhlWnFub2x6WlpqUzkzdDVJMl9VMWlnMEtHMU5mLW4xeDhERjBsUEcydFZReDE0WC1ESVFOM1Ftcm5pUHF2WW44RHZCMk1LeVYyYW1icUk0a1NQRzVnMGFPeHd5TWtjSkpBaElQOHMtSWF5eTVFMkdzWEJQR09VSHIySmhYTm9vX2Z3R3pJMWJIWjhUNmNPMG9NMTI1OXdmUGQ4REpvUXFKRURQdGlOWHZ5djU1NTlKc0HSAeABQVVfeXFMUFljTnpic0ZyNU9LRGt0cXJ2czBocmQzdGtVYTFMeVJ6cjIyWVJyMjh1RnZlWC1OZ3NWdUpFM29tcXc0UTdRTXA4Z0NDbFdjOVVkODhlYnA0R216Rk85Y09UbmtCLUppRHJHOENmRGl6UnhWZlFSSmN2SDRNTnMzMldlUU9FSzZDMUNjWkdDc2NNZ0lrbDlEc0pNbUd3RGVGWTA5dXptX09fdzEwakdTS3pXZzhWdzJZdXdLMFJlcXU5YWoyT1FrcDAwbFNaTzk4TUc1eEQwZGJzaGpHblRfeFY?oc=5",
+   "summary": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais Valor Econômico",
+   "date": "2026-12-24T13:33:34Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0942645863241516",
+   "title": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTE3d3FNM3ExYzNhei1jYTE5c3JUeVBYd29iWUFaOEJpOGRHMlF2THhtRWJyRzVBbi1XcWxMMm5MdldSNW95TUctYkZkX2JrNjRIQy1qTWVWMTR0dzZVT3EyZk5BRUtMSG5jLU5Uem1kQzR4akRWa2NjMk5HeDlwZTFrR0o0Z196SjZaYU50VHRHUTA0enhOWDdIaGVSbDdoR19GcWNZYnRfZnVfWU1mUGtBS1Y3QzQ2RmY5SklVU21tQThYXzhsWkxxak8?oc=5",
+   "summary": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional Valor Econômico",
+   "date": "2026-12-24T13:19:09Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d99fbeb5854fb4a3",
+   "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2I3a3JGY0NJQ2w3RG1QaU9FbEtGbkZxcTdCUk85QjE0bmF1VGlFTlE5RGhuSlVpVjdZcXVoWnpIM2UxOEY5Tmtmdm8yOE5DVDlQcjNXT3o5bDEwQzRzLWIxUFFWN1dVX0l4eUgxcEppZXJ4V2lIRHF0TV84TmJnS3BmbUxNWU1vaGFhZnhvQXYtbnEwMFpVLVdhWkV0R0hJYXFsc2VrSGo3M1p1WTZ5RmE1QWdTaDFXRzBHUU4wMNIBxAFBVV95cUxQb3QzbGNfX1daS1FIcGYxRXNLNEMxSzF3dXlwTnZXb01EcDU0TVZvNFY1YW02VnluX2dmU2JLRlJDVDVfNVlIVDlBN0NLaWNZdzhSdnA2MVc4Ym51dnpYTXBlOWQ5RGI0ckVOMmhWRHQtMldQU2xWdDMzRVBkT2JwcUlicnIxMEpYVHY5bUhWRTRiWG1NejN1c0ZOUWZQMWw4am8zZ0U4d2RVTDQ1c0Z5R0JLOEY4MVhzeGhOd1ptXy1kSnNI?oc=5",
+   "summary": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses InfoMoney",
+   "date": "2026-12-24T13:32:48Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a7ee5db21bd84903",
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+   "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+   "date": "2026-12-24T13:00:19Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-24T13:26:26Z",
+ "ultimo_ciclo": "2026-12-24T13:52:48Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10674,9 +10561,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 612,
+  "total": 613,
   "dia": "2026-12-24",
-  "hoje": 28
+  "hoje": 29
  },
  "tavily_validado": true,
  "chat_id_avisado": [
