@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 136,
-  "com_busca": 8
+  "chamadas": 155,
+  "com_busca": 10
  },
  "editorial": {
   "pendentes": {
@@ -8239,21 +8239,51 @@
   "3fbbd38dc8bec871": "2026-12-24T14:17:35Z",
   "ea15278299d8cd6c": "2026-12-24T14:17:35Z",
   "5934d3c30e043bd9": "2026-12-24T14:17:35Z",
-  "10d1437a764a46c1": "2026-12-24T14:17:35Z"
+  "10d1437a764a46c1": "2026-12-24T14:17:35Z",
+  "efb4a9e87d7983ee": "2026-12-24T14:47:23Z",
+  "f55f8c9b213f318a": "2026-12-24T14:47:28Z",
+  "9e7dceec8492940a": "2026-12-24T14:47:28Z",
+  "98a3b461a2521641": "2026-12-24T14:47:30Z",
+  "c79f6a1e358a5952": "2026-12-24T14:47:30Z",
+  "4d1279334fe15d09": "2026-12-24T14:47:30Z",
+  "56be27c143df7966": "2026-12-24T14:47:30Z",
+  "265402dab83dda34": "2026-12-24T14:47:30Z",
+  "e97f03b12b665cfe": "2026-12-24T14:47:30Z",
+  "14334f000bd1a4b4": "2026-12-24T14:47:31Z",
+  "4384ad53246d2b95": "2026-12-24T14:47:31Z",
+  "8d52c346f14edf64": "2026-12-24T14:47:31Z",
+  "eb040a292a4143ca": "2026-12-24T14:47:32Z",
+  "36fca817c1820337": "2026-12-24T14:47:32Z",
+  "5914b55114ad4514": "2026-12-24T14:47:32Z",
+  "91e543e6b265735f": "2026-12-24T14:47:32Z",
+  "2d99421d11b658bd": "2026-12-24T14:47:32Z",
+  "2ddc4c73722339fd": "2026-12-24T14:47:32Z",
+  "d35733723cbfcd7a": "2026-12-24T14:47:32Z",
+  "e7006bd760b7af82": "2026-12-24T14:47:32Z",
+  "f28e39b965c068c7": "2026-12-24T14:47:32Z",
+  "c6d69dbf9187df6c": "2026-12-24T14:47:32Z",
+  "1928abed9e1a3c73": "2026-12-24T14:47:32Z",
+  "9d75a6dcd50e987d": "2026-12-24T14:47:32Z",
+  "3e98daa6a64c2b1e": "2026-12-24T14:47:32Z",
+  "a66adac355544a58": "2026-12-24T14:47:32Z",
+  "cd8cd995a75ffd66": "2026-12-24T14:47:32Z",
+  "d3c1877dc36ded9d": "2026-12-24T14:47:32Z",
+  "aa441798dc1e34ed": "2026-12-24T14:47:32Z",
+  "8fd471f4879a5a6b": "2026-12-24T14:47:32Z",
+  "c9bb6d521e7c5341": "2026-12-24T14:47:32Z",
+  "ab4ff9eac92b54b8": "2026-12-24T14:47:32Z",
+  "d92416fb04cc23a9": "2026-12-24T14:47:32Z",
+  "5e77a7c5fd903ca0": "2026-12-24T14:47:32Z",
+  "44ae9fcb4ea794fa": "2026-12-24T14:47:32Z",
+  "09374b716c416195": "2026-12-24T14:47:32Z",
+  "2030dee91e21d6d7": "2026-12-24T14:47:32Z",
+  "c07596cdf908a6ab": "2026-12-24T14:47:32Z",
+  "b1f7504df537a9fc": "2026-12-24T14:47:34Z",
+  "3ad1057cf2f7baa8": "2026-12-24T14:47:34Z",
+  "f387889ea2b72228": "2026-12-24T14:47:34Z",
+  "5fac697e0fca71f3": "2026-12-24T14:47:34Z"
  },
  "pool": [
-  {
-   "id": "2f5895d904a226a8",
-   "title": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
-   "summary": "Quase 240 mil abonos salariais do PIS/Pasep ainda não foram sacados, segundo o MTE (Ministério do Trabalho e Emprego). O valor disponível soma cerca de R$ 263,3 milhões, e o prazo para retirar o dinheiro termina na quarta-feira (30). Leia mais (12/24/2026 - 04h00)",
-   "date": "2026-12-24T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "32b04506d550d4c8",
    "title": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
@@ -8265,114 +8295,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "6fb7c320ed6da2cd",
-   "title": "O que a reforma em casas de Kim Jong-un revela sobre a Coreia do Norte",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/o-que-a-reforma-em-casas-de-kim-jong-un-revela-sobre-a-coreia-do-norte.shtml",
-   "summary": "Ocorreu recentemente algo de incomum nas diversas mansões de Kim Jong-un . Pelo menos sete dos cerca de 25 complexos pertencentes ao reservado líder norte-coreano foram reformados entre maio e junho deste ano, segundo uma análise da BBC. Leia mais (12/24/2026 - 04h00)",
-   "date": "2026-12-24T07:00:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "dd4f647b69ce6cee",
-   "title": "Almost four out of 10 pints are short measures",
-   "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
-   "date": "2026-12-24T06:25:07Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e7c51aa69d7cceb2",
-   "title": "Record numbers juggling two jobs, university says",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-   "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-   "date": "2026-12-24T06:22:37Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dc2a27544de2a8ca",
-   "title": "South Korean students protest against chief justice’s impeachment",
-   "link": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
-   "summary": "The South Korean president&#039;s popularity ratings have fallen in the wake of the impeachment.",
-   "date": "2026-12-24T08:07:24Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e4479bc28faf11ba",
-   "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-   "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-   "summary": "Refugees collected testimonies of Myanmar&#039;s atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
-   "date": "2026-12-24T07:33:27Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7dca5b5cf195047b",
-   "title": "Malaysia king orders ministers who resigned to stay on amid political row",
-   "link": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
-   "summary": "The Barisian Nasional faction&#039;s exit is PM Anwar’s greatest test of power since he took office in 2022.",
-   "date": "2026-12-24T07:13:41Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c2d1bac3842d783a",
-   "title": "Chilean police clash with protestors over copper mine spill",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-   "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-   "date": "2026-12-24T06:55:16Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c0a2d4aeab5b3120",
-   "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-   "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-   "summary": "Gaza reading campaign gives children space to express themselves, reconnect with learning and find moments of joy.",
-   "date": "2026-12-24T06:29:52Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "471c2543f331ed9d",
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-   "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
-   "date": "2026-12-24T10:03:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "b6736e1f2cdc0988",
@@ -8387,35 +8309,11 @@
    "region": "brasil"
   },
   {
-   "id": "1e5fb2c78821c5d7",
-   "title": "International Stabilisation Force to deploy in Gaza by February",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-   "summary": "International Stabilisation Force to deploy in Gaza by February",
-   "date": "2026-12-24T10:44:22Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "231ce36d2ff994d8",
    "title": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
    "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
    "summary": "Os Estados Unidos e a China também concordaram com uma prorrogação de seis meses de sua trégua comercial, estendendo-a até julho The post Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips appeared first on InfoMoney .",
    "date": "2026-12-24T11:59:13Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9ab48c057e698b7e",
-   "title": "DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo",
-   "link": "https://www.infomoney.com.br/mercados/dou-oficializa-prorrogacao-por-mais-60-dias-imposto-de-12-de-exportacoes-de-petroleo/",
-   "summary": "O imposto foi instituído em março de 2026, em meio à escalada do conflito no Oriente Médio The post DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo appeared first on InfoMoney .",
-   "date": "2026-12-24T11:43:05Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -8447,18 +8345,6 @@
    "region": "brasil"
   },
   {
-   "id": "f5b222aeb240abe0",
-   "title": "DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM1VRbzFuN1FjeEQ4T3I4RmFwRThXd25FVzFkT2ZMbTBxV01zVzloMllrZTJTckkyVFlLSmxONFRtSTlBQ0djdnltbnRHcDVkbGdRNUNSNmlkZkYzMkVtWW1LU2Z6M2JXYU9SN3Q3UXdnZnctNTMzMWhRdkx6UnB1Nk8wbFc1UVJDWm15MERXRUNHUGhYakZCTjdjUXAzWmJ1d19QQ2QxcXVuX2pWUUR3b190a29JLWg1NUdlaEJUVHfSAcYBQVVfeXFMTWJtZERPSmVBSlpjMHVZZm1uaFhpbUtyVXlwVk9FSmtDLW5jWXJHRnZqSk5BSk1rQmVhUENRYkVZSzdXaGtHUlFKb0ZaczN2d21mSEVhSHlOb010eWxvVWFaSTdScnRqRzNZQjdQT216ZDltS0lLUl9OdTRHV2NCZjlNb3lseVo0eUxSLWxRUTl1ZWhRSGgtUGtoTVNZc3oycGE1WFBsRzhjd3FzcjNKcE10YkxqMF9YUjJYYlpwOGg3WlZnT1JB?oc=5",
-   "summary": "DOU oficializa prorrogação por mais 60 dias imposto de 12% de exportações de petróleo InfoMoney",
-   "date": "2026-12-24T11:43:05Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b12ee199a71c3639",
    "title": "Bolsas da Ásia fecham em alta com expectativa de veto de Trump a projeto de chips",
    "link": "https://www.moneytimes.com.br/bolsas-da-asia-fecham-em-alta-com-expectativa-de-veto-de-trump-a-projeto-de-chips/",
@@ -8469,18 +8355,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "943e1c41dd7a76cd",
-   "title": "Turkiye begins transfer of Russian S-400 missile systems",
-   "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-   "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-   "date": "2026-12-24T11:43:44Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "a45b1f5fda058280",
@@ -8615,18 +8489,6 @@
    "region": "brasil"
   },
   {
-   "id": "9f4f255c2b5986f2",
-   "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
-   "link": "https://www.infomoney.com.br/mercados/petrobras-plataforma-p-79-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-2-meses/",
-   "summary": "Topo de produção foi alcançado com a entrada em operação do 4º poço produtor, pouco mais de sete meses após a produção do primeiro óleo The post Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses appeared first on InfoMoney .",
-   "date": "2026-12-24T13:32:48Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5b3df189ac0ba766",
    "title": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa3lDMjV0YVFuVC1MUXBOaHlfbDVmaTdOeUhlWnFub2x6WlpqUzkzdDVJMl9VMWlnMEtHMU5mLW4xeDhERjBsUEcydFZReDE0WC1ESVFOM1Ftcm5pUHF2WW44RHZCMk1LeVYyYW1icUk0a1NQRzVnMGFPeHd5TWtjSkpBaElQOHMtSWF5eTVFMkdzWEJQR09VSHIySmhYTm9vX2Z3R3pJMWJIWjhUNmNPMG9NMTI1OXdmUGQ4REpvUXFKRURQdGlOWHZ5djU1NTlKc0HSAeABQVVfeXFMUFljTnpic0ZyNU9LRGt0cXJ2czBocmQzdGtVYTFMeVJ6cjIyWVJyMjh1RnZlWC1OZ3NWdUpFM29tcXc0UTdRTXA4Z0NDbFdjOVVkODhlYnA0R216Rk85Y09UbmtCLUppRHJHOENmRGl6UnhWZlFSSmN2SDRNTnMzMldlUU9FSzZDMUNjWkdDc2NNZ0lrbDlEc0pNbUd3RGVGWTA5dXptX09fdzEwakdTS3pXZzhWdzJZdXdLMFJlcXU5YWoyT1FrcDAwbFNaTzk4TUc1eEQwZGJzaGpHblRfeFY?oc=5",
@@ -8647,18 +8509,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d99fbeb5854fb4a3",
-   "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2I3a3JGY0NJQ2w3RG1QaU9FbEtGbkZxcTdCUk85QjE0bmF1VGlFTlE5RGhuSlVpVjdZcXVoWnpIM2UxOEY5Tmtmdm8yOE5DVDlQcjNXT3o5bDEwQzRzLWIxUFFWN1dVX0l4eUgxcEppZXJ4V2lIRHF0TV84TmJnS3BmbUxNWU1vaGFhZnhvQXYtbnEwMFpVLVdhWkV0R0hJYXFsc2VrSGo3M1p1WTZ5RmE1QWdTaDFXRzBHUU4wMNIBxAFBVV95cUxQb3QzbGNfX1daS1FIcGYxRXNLNEMxSzF3dXlwTnZXb01EcDU0TVZvNFY1YW02VnluX2dmU2JLRlJDVDVfNVlIVDlBN0NLaWNZdzhSdnA2MVc4Ym51dnpYTXBlOWQ5RGI0ckVOMmhWRHQtMldQU2xWdDMzRVBkT2JwcUlicnIxMEpYVHY5bUhWRTRiWG1NejN1c0ZOUWZQMWw4am8zZ0U4d2RVTDQ1c0Z5R0JLOEY4MVhzeGhOd1ptXy1kSnNI?oc=5",
-   "summary": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses InfoMoney",
-   "date": "2026-12-24T13:32:48Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -8711,18 +8561,6 @@
    "region": "brasil"
   },
   {
-   "id": "463fc451bed77fa4",
-   "title": "Petrobras (PETR4): Plataforma P-79, do pré-sal, atinge topo de produção dois meses antes do esperado",
-   "link": "https://www.moneytimes.com.br/plataforma-p-79-da-petrobras-atinge-180-mil-bpd-e-antecipa-topo-de-producao-em-dois-meses/",
-   "summary": "A Petrobras (PETR4) informou nesta quinta-feira que a plataforma P-79, instalada no campo de Búzios, no pré-sal da Bacia de Santos, atingiu na véspera a marca de 180 mil barris de petróleo por dia, correspondente à capacidade nominal da unidade. De acordo com o comunicado da estatal, o topo de produção foi alcançado com a [&#8230;]",
-   "date": "2026-12-24T14:06:53Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "f822e0c52402d49f",
    "title": "Europa: bolsas fecham em alta com bancos e tech em sessão de baixa liquidez na véspera de Natal",
    "link": "https://www.moneytimes.com.br/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal/",
@@ -8733,18 +8571,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "426bca2a5f92ebc1",
-   "title": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTFtYWlsaVlSR2xuMm55NmRmRkxrUDhoRjU0czV3ODIzM25IVVNxZU1HUDhxOXJYQmRtdV96QUE3WDU1ODVSSDFiU3VwN0J1c1JtWTNjV2FlZGN6WjZwb3V4dko0eF9nTWE0QWpUQmIzWGlLWS00WUtRTXJBOE01dFcwWHp6MGRqS0tNQXBOdS1fLTJ6aVV5UUNCZTk1TjFNVXp4TElrRWJnZGFHdUc5aTVKQm1rc2VGNlE?oc=5",
-   "summary": "Ares to acquire XPLR Infrastructure's public units for about $1 billion Reuters",
-   "date": "2026-12-24T14:07:54Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "64c32360edb9f9c7",
@@ -8759,18 +8585,6 @@
    "region": "mundo"
   },
   {
-   "id": "f6ef7a89ad7c0db1",
-   "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-   "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-   "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-   "date": "2026-12-24T13:22:27Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "ea15278299d8cd6c",
    "title": "Look through the boardroom fug: Imperial Brands has capitulated too cheaply",
    "link": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/24/imperial-brands-capitulated-too-cheaply-altria-japan-tobacco",
@@ -8781,9 +8595,93 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "9e7dceec8492940a",
+   "title": "GCB estrutura CRI de até R$ 33,5 mi para empreendimento em polo do agro em MT",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/gcb-estrutura-cri-de-ate-r-335-mi-para-empreendimento-em-polo-do-agro-em-mt.shtml",
+   "summary": "A GCB Investimentos , empresa especializada na estruturação, securitização e distribuição de ativos de crédito privado, montou uma operação de até R$ 33,5 milhões em CRIs (Certificados de Recebíveis Imobiliários) para financiar a conclusão das obras do primeiro módulo do Laguna Terivá Residence, condomínio residencial no bairro Colina Verde, em Rondonópolis (MT) -um polo do agronegócio . Leia mais (12/24/2026 - 11h23)",
+   "date": "2026-12-24T14:23:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4d1279334fe15d09",
+   "title": "Quem é Jack Rocha, futura ministra da Igualdade Racial?",
+   "link": "https://www.infomoney.com.br/politica/quem-e-jack-rocha-futura-ministra-da-igualdade-racial/",
+   "summary": "Filha de mãe doméstica e pai caminhoneiro, nascida em Colatina (ES), é a terceira escolhida para a pasta, que já foi ocupada por Anielle Franco (PT-RJ) e pela socióloga Rachel Barros The post Quem é Jack Rocha, futura ministra da Igualdade Racial? appeared first on InfoMoney .",
+   "date": "2026-12-24T14:19:59Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "265402dab83dda34",
+   "title": "Bolsas da Europa fecham em alta na véspera de Natal",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3hWZDRxWTJ6NGRKTlVZODMwaWVwcWNYLV9qX0x5ZDJqdEVPVWMwMVVndXVkOVh5OEFtTDRmUnNWWDE4SmNoNXhseGVYM1pIbWl4WjhWX2tFZXBXRW5vSWRsazFDVGxmbHI3cTJxZ0J4WkJVR1ZYNzNZdlpKUS1EazZwbk5CWUZLc0tzN29EcHFVc29nVlZ4NU9YakZ2V21lc1ItalNSYjgtUG1WMHfSAbwBQVVfeXFMTWRUUkpXdml5RTVDTHlZUmlORy1icWlOZnY1Y25sdVBZVnBmSlY2c3RHWFBBQjBBbmk3TF9lSnpFZVlKLW96aV9wX1UwVDc2dFNHU1d0aVJDcGtBS2JLX3FWWk5BaVFNOG13OWpLSC1SX0R4cm5LYUxhOUhBWHF6aFhLenFxbGg2NEVZRnY0Ukhxb1JBRjF3ZVdobEJyRi1wUHJOSU5PSEY3cUw3OUwtVHdGaVVCbkFHdFpybFo?oc=5",
+   "summary": "Bolsas da Europa fecham em alta na véspera de Natal Valor Econômico",
+   "date": "2026-12-24T14:17:23Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e97f03b12b665cfe",
+   "title": "CVM amplia lista de certificações para atividade de consultoria de investimentos",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMml0T01kaGhKZFpQVzY2MGdLMk1QSTRtMFZIcDJIX0FrYzNiRHBZUi0zMC02ZmthUk1DUnBkV2tIVXF4aU11T3V3ZTlRenNkeGxfVTFCLXJHMF9WdXdWWGpIUmFMUzF3UmdmbGZjRXZfTkhkZ0N6RlhrSG5hbGRKSi1tWTBUMTRvRmdfSHpzS2U3OVQ2N2pTX0FWeEdaR1k3cllDc21QRTQ2T0FCYjgxRWk2T1U3ZndQT2xQejJlQ2NTRnljYS1raXRJZkp6N2MtYnfSAeABQVVfeXFMUHBmWmc3UXpfZnN1TFBCVVVaV1ZHR0QxRmNiRHhMRTkwdHhVVDRsc2tHMm9nMXBfRFFuNW4yMUVZaThFNERvZGxrb3BnNzU1dXVhUUxDZmhkOVlQY2N3aWpYY2ppcEdibzF0Q0hrMy1Ed0hqSkRKQVc0N3NMbWRJZTljcWU0TGpMU2NCRFFqaEgzSnhheWk3Yy13NHRhS2RBWVllNGtWOE5CeVc1LVJoSUNBZWFOb3doLUJPZzhnbXoxaV9nZllsbHdKRlpibld5UVByZlJ3UHZHNUtvVUxyX2s?oc=5",
+   "summary": "CVM amplia lista de certificações para atividade de consultoria de investimentos Valor Econômico",
+   "date": "2026-12-24T14:36:05Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4384ad53246d2b95",
+   "title": "Dólar cai para R$ 5,64 e Ibovespa sobe 0,63% antes do Natal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Kdmd3aDdlblJVay16b1lxU0JlX1RDTVo2SmcxejZrV0tkVmZ1ejhUS2pLc1ZRV1ZZY0NwZzJhVWZnWVZCLWNVUDRkeFZ4c1drdThVeklrX1Jfc2l3cHYza2M3LVhmOWpWSXhHbHNoUnVuSklmYkE?oc=5",
+   "summary": "Dólar cai para R$ 5,64 e Ibovespa sobe 0,63% antes do Natal ISTOÉ Independente",
+   "date": "2026-12-24T14:09:00Z",
+   "publisher": "ISTOÉ Independente",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8d52c346f14edf64",
+   "title": "Ibovespa sobe 1,17% na semana de Natal e dólar recua a R$ 5,65",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5TE1CZEMteUZ0WldPYXJaREVtdW5VOUt3dUtYek9pYXdtV0xSOWlTaWRuYi12LUVPZTBpWU1lMGI3SVdJcndkdHdCNGtCMkx1SkFIRDBRX0VKWWJLWFlONnRIb0J2SlQ0OHVaVkl3?oc=5",
+   "summary": "Ibovespa sobe 1,17% na semana de Natal e dólar recua a R$ 5,65 Paranashop",
+   "date": "2026-12-24T14:39:31Z",
+   "publisher": "Paranashop",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f387889ea2b72228",
+   "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+   "summary": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
+   "date": "2026-12-24T14:32:05Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-24T14:26:59Z",
+ "ultimo_ciclo": "2026-12-24T14:57:16Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10333,13 +10231,24 @@
    "fontes": [
     "The Guardian World"
    ]
+  },
+  {
+   "em": "2026-12-24T14:56:37Z",
+   "titulo": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+   "veredito": "revisor",
+   "fontes": [
+    "BBC World"
+   ],
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 615,
+  "total": 618,
   "dia": "2026-12-24",
-  "hoje": 31
+  "hoje": 34
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -11649,6 +11558,32 @@
     "[grave] contexto_pt: A participação de menos de 10 % da mistura de gasolina não foi confirmada pelas fontes.",
     "[grave] contexto_en: Os números $862 billion e 62 % não constam nas fontes em inglês.",
     "[grave] contexto_en: A participação de menos de 10 % da mistura de gasolina não foi confirmada nas fontes."
+   ]
+  },
+  {
+   "em": "2026-12-24T14:51:21Z",
+   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T14:56:37Z",
+   "titulo": "Kremlin descarta prorrogar cessar-fogo na Ucrânia após apelo de Zelensky",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
+  },
+  {
+   "em": "2026-12-24T14:57:16Z",
+   "titulo": "Ares Management anuncia aquisição da XPLR Infrastructure por US$ 1 bilhão",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: O material da fonte (Reuters) não menciona o preço unitário de US$ 11,00. O rascunho atribui um valor específico que não está presente no resumo fornecido, violando a regra de não inventar números.",
+    "[grave] corpo_pt: O material não confirma o preço de US$ 11,00 nem o método de pagamento (dinheiro). O resumo apenas diz 'about $1 billion'. Adicionar detalhes não presentes na fonte é erro grave.",
+    "[grave] sabemos_pt: O item lista como fato confirmado ('sabemos') um número que não consta no material das fontes.",
+    "[grave] corpo_pt: O material não fornece contexto sobre o portfólio da Ares nem sobre tendências de mercado. Esta é uma análise/opinião não sustentada pelas fontes fornecidas.",
+    "[grave] contexto_pt: O material não contém informações sobre a história ou o portfólio da Ares. Este contexto é externo ao material fornecido e não pode ser incluído como fato confirmado sem nova fonte."
    ]
   }
  ]
