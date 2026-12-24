@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 304,
-  "com_busca": 14
+  "chamadas": 313,
+  "com_busca": 15
  },
  "editorial": {
   "pendentes": {
@@ -63,60 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "89b33800955c1f01": "2026-12-20T20:17:23Z",
-  "577158d247702dd0": "2026-12-20T20:17:23Z",
-  "ff919aeafd19ac4b": "2026-12-20T20:17:29Z",
-  "93cee239ffb83bdb": "2026-12-20T20:17:31Z",
-  "3893f10681ba67d4": "2026-12-20T20:17:31Z",
-  "49f2ba1a88077978": "2026-12-20T20:17:31Z",
-  "1131329022f35861": "2026-12-20T20:17:31Z",
-  "fc3f324c2f10ab1d": "2026-12-20T20:17:31Z",
-  "5645251c69d44eaf": "2026-12-20T20:17:31Z",
-  "b2e78f3e01fb9f58": "2026-12-20T20:17:31Z",
-  "f6b67edb2f860761": "2026-12-20T20:17:31Z",
-  "a75433b0fae5c91e": "2026-12-20T20:17:31Z",
-  "ea77af3eb84ed7dc": "2026-12-20T20:17:31Z",
-  "5e9c295f72f92f55": "2026-12-20T20:17:31Z",
-  "cb4dd45bc8653079": "2026-12-20T20:17:31Z",
-  "77f20cff3093fd09": "2026-12-20T20:17:31Z",
-  "b3de03499ea9516c": "2026-12-20T20:17:31Z",
-  "88a985835ec60cd5": "2026-12-20T20:17:32Z",
-  "fb3da1181fc3afb1": "2026-12-20T20:17:33Z",
-  "9a3dcabf29b4cc40": "2026-12-20T20:17:33Z",
-  "8459d21f7106c738": "2026-12-20T20:17:33Z",
-  "e559b4e18265b2c1": "2026-12-20T20:17:33Z",
-  "aa134a579b17d002": "2026-12-20T20:17:33Z",
-  "8d31215741db7e36": "2026-12-20T20:17:33Z",
-  "ed9d04893711b424": "2026-12-20T20:17:33Z",
-  "e5438a0293408a9b": "2026-12-20T20:17:33Z",
-  "83016b0ae3b6774b": "2026-12-20T20:17:33Z",
-  "d2ab04a3ef01bb34": "2026-12-20T20:17:33Z",
-  "cba8b304c576a03d": "2026-12-20T20:17:33Z",
-  "672d957f3707765b": "2026-12-20T20:17:33Z",
-  "f09ccff9630ec8ce": "2026-12-20T20:17:33Z",
-  "75579ae97c0980a5": "2026-12-20T20:17:33Z",
-  "d7defedc4f3ecfc5": "2026-12-20T20:17:33Z",
-  "00afa8cdda726934": "2026-12-20T20:17:33Z",
-  "8ac367ba38792cbc": "2026-12-20T20:17:33Z",
-  "667bc6ad2f8eec1e": "2026-12-20T20:17:33Z",
-  "8845675e5bc64590": "2026-12-20T20:17:33Z",
-  "b3635143bd552016": "2026-12-20T20:17:33Z",
-  "6eafec3a44ab69aa": "2026-12-20T20:17:33Z",
-  "2a82b2114feb2621": "2026-12-20T20:17:33Z",
-  "1e2fbf6edec0706a": "2026-12-20T20:17:33Z",
-  "2e3bb0b2977dcf34": "2026-12-20T20:17:33Z",
-  "a625047974e66e86": "2026-12-20T20:17:33Z",
-  "5e44d2bec8fd6553": "2026-12-20T20:17:33Z",
-  "97eb52f6ab8974aa": "2026-12-20T20:17:33Z",
-  "783252eabe8007f5": "2026-12-20T20:17:33Z",
-  "1e83936cf7b77140": "2026-12-20T20:17:33Z",
-  "350493f9d5bac67f": "2026-12-20T20:17:33Z",
-  "c375d3ce943ded32": "2026-12-20T20:17:33Z",
-  "43369b77a640c62a": "2026-12-20T20:17:33Z",
-  "e5fa48a5c22ae49b": "2026-12-20T20:17:33Z",
-  "08eec2af02bfada1": "2026-12-20T20:17:33Z",
-  "ff9cf5378509b751": "2026-12-20T20:17:33Z",
-  "1136d2a5d46316b5": "2026-12-20T20:17:33Z",
   "880204e6a9b09638": "2026-12-20T20:17:35Z",
   "2196ada781470711": "2026-12-20T20:17:35Z",
   "231408f13d508e11": "2026-12-20T20:17:35Z",
@@ -8590,21 +8536,33 @@
   "0906188ab5b1745d": "2026-12-24T19:47:35Z",
   "21948a84fcfb49f4": "2026-12-24T19:47:37Z",
   "308684d3e53eb793": "2026-12-24T19:47:37Z",
-  "f5b614c7bc8bbfa8": "2026-12-24T19:47:37Z"
+  "f5b614c7bc8bbfa8": "2026-12-24T19:47:37Z",
+  "533e8c26e0b2c613": "2026-12-24T20:17:20Z",
+  "9a55bb0370999e49": "2026-12-24T20:17:28Z",
+  "292fff4606509608": "2026-12-24T20:17:28Z",
+  "cb5614a5a1857048": "2026-12-24T20:17:28Z",
+  "43cb43c86eae83dc": "2026-12-24T20:17:29Z",
+  "dd7d7173384c9d90": "2026-12-24T20:17:31Z",
+  "45a5928e360f089e": "2026-12-24T20:17:31Z",
+  "c03cb934147140e8": "2026-12-24T20:17:31Z",
+  "b6eda297b9cc81cc": "2026-12-24T20:17:31Z",
+  "1dadb3fb6ee911b0": "2026-12-24T20:17:31Z",
+  "22d73610af5723b0": "2026-12-24T20:17:32Z",
+  "4cc3dcae486e5e13": "2026-12-24T20:17:32Z",
+  "b5b3d16d3db1ac11": "2026-12-24T20:17:32Z",
+  "15a865873d5898f4": "2026-12-24T20:17:32Z",
+  "5ff08aadf11987a7": "2026-12-24T20:17:32Z",
+  "24a1f710eb44c58a": "2026-12-24T20:17:32Z",
+  "0c08f24dc5bb0f5e": "2026-12-24T20:17:32Z",
+  "6b3559c898f65740": "2026-12-24T20:17:32Z",
+  "0ae9648ce7acd3e3": "2026-12-24T20:17:32Z",
+  "543d8569cb8999de": "2026-12-24T20:17:32Z",
+  "cbb1d3e5a285be95": "2026-12-24T20:17:32Z",
+  "16d1bb3b9c1a3ec9": "2026-12-24T20:17:32Z",
+  "59e4073adf8fced8": "2026-12-24T20:17:32Z",
+  "c306bbc5b727bfd0": "2026-12-24T20:17:32Z"
  },
  "pool": [
-  {
-   "id": "9518ce87e8b43c2b",
-   "title": "B3 e Tesouro Direto param em 24, 25 e 31/12 e 1º/01",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcmZOb2F0aHI1Wmd3T1lEZ2EyYUNLV1lwdy1PWWhWNHB0MFNGanBkN21OTTNsRnlFZ2Y5QUdlUmtQZjVYQ08tUnpqREVIY3lFcFFkZDJhR3A4dURGbTJaRFZrQTQxNFlsamZLREdDWkxpbVVQWHBRUVpxbHJ2eG1VS2l3OGNMWFNN?oc=5",
-   "summary": "B3 e Tesouro Direto param em 24, 25 e 31/12 e 1º/01 SpaceMoney",
-   "date": "2026-12-24T14:34:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "b142a44003fd0f3c",
    "title": "SpaceX confirma que reduziu a velocidade de sistema de comunicação via satélite na Ucrânia",
@@ -8618,30 +8576,6 @@
    "region": "mundo"
   },
   {
-   "id": "aec1fdc33c02d7bc",
-   "title": "França reforça segurança durante festas de fim de ano com temor de atos terroristas",
-   "link": "https://www.infomoney.com.br/mundo/franca-reforca-seguranca-durante-festas-de-fim-de-ano-com-temor-de-atos-terroristas/",
-   "summary": "A decisão foi informada nesta quinta-feira, 24, pelo ministro delegado junto ao Ministério do Interior da França, Jean-Didier Berger The post França reforça segurança durante festas de fim de ano com temor de atos terroristas appeared first on InfoMoney .",
-   "date": "2026-12-24T19:28:31Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7fcfab07cdd1cd1f",
-   "title": "Lei do carbono completa dois anos com regras pendentes",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcW9NaXptNnZ3WEl6Z0RVdnF6bURWQzJJMTU4bFZQSTZZTGc0enMwamVVajRYbHBHSFpLYWdLbXRtNVF3dUVhemktWHZ0M0k1VUdPQlVTNkZGSUNFVk5LTWhpVDNMRTZNNXBnU1VEdVpocldSVWVfY3lsQ2o0SHEzT0NYSXRaMXdSVnlWZkJLaU44Nmxkdk9ydWtEQmppTjdJLTlqakYzZnFNTGNKSEx0dkYtSVhES0tTd252ZTBCQdIBzgFBVV95cUxNNEpRWG1ibjN3dnJIdVVzTGNmRHlicjQ4TjVac01CNThxaF9TZzVZNlIzVnRqV0ljWnNmXzZ2cmRCTl9OeVZENE5fRUhxRnM1WVV3dVROVmNOV0JZQV9yY3JsQkMxNHlFNDdpZHhyVXdrTVV1MGpfWW4xb1lxSXYyR0s3Sm81cXB6YzhwdUxlTkszb1hQc2E3LVU4a1p0REVDNmxLb0RKd1VCUnZnMC1HaXdKWHkyMXFVSjJaa0xrVTBHUVYtRjJHWGsyb2xVUQ?oc=5",
-   "summary": "Lei do carbono completa dois anos com regras pendentes Valor Econômico",
-   "date": "2026-12-24T19:20:51Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "21948a84fcfb49f4",
    "title": "Drone strikes hit vehicles in former Kataib Hezbollah stronghold in Iraq",
    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
@@ -8652,9 +8586,21 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "0c08f24dc5bb0f5e",
+   "title": "EXCLUSIVE: Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
+   "summary": "EXCLUSIVE: Turkey set to transfer Russian S-400 missile systems to Indonesia, sources say Reuters",
+   "date": "2026-12-24T20:08:34Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-24T19:49:14Z",
+ "ultimo_ciclo": "2026-12-24T20:20:50Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10272,13 +10218,21 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2026-12-24T20:20:50Z",
+   "titulo": "Alívio nos DTAs: O que muda com a nova regra de ativos diferidos dos bancos",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Valor Econômico"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 628,
+  "total": 630,
   "dia": "2026-12-24",
-  "hoje": 44
+  "hoje": 46
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -11785,6 +11739,12 @@
   {
    "em": "2026-12-24T19:49:14Z",
    "titulo": "Polícia Federal indicia ex-ministro Paulo Guedes em investigação da OnilX",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T20:20:43Z",
+   "titulo": "Treasuries fecham mistos com foco em liquidez reduzida e perspectiva de juros",
    "decisao": "publicar",
    "problemas": []
   }

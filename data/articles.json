@@ -88527,5 +88527,115 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "treasuries-fecham-mistos-com-foco-em-liq-45a592",
+  "slug": "treasuries-fecham-mistos-com-foco-em-liquidez-reduzida-e-perspectiva-d-45a592",
+  "publicado_em": "2026-12-24T20:20:43Z",
+  "atualizado_em": "2026-12-24T20:20:43Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "juros",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney e agências internacionais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Treasuries fecham mistos com foco em liquidez reduzida e perspectiva de juros",
+   "linha_fina": "Rendimentos dos títulos do Tesouro americano operaram sem direção única em sessão pré-feriado, com apostas em aperto monetário.",
+   "corpo": [
+    "Os rendimentos dos Treasuries operaram sem direção única nesta quinta-feira, 24 de dezembro de 2026, com os mercados registrando liquidez reduzida devido ao feriado de Natal. Por volta das 16h (de Brasília), o juro da T-note de 2 anos caía a 4,853%, enquanto o rendimento da T-note de 10 anos avançava a 5,026% e o do T-bond de 30 anos subia a 5,433%.",
+    "O movimento foi impulsionado pelo forte crescimento econômico e pelos gastos robustos dos consumidores dos Estados Unidos, fatores que alimentavam apostas de que o Federal Reserve voltará a elevar as taxas de juros na primeira reunião do ano do Comitê Federal de Mercado Aberto. A ferramenta de monitoramento do CME Group indicava uma probabilidade de 85% de que o banco central promova um novo aperto no próximo mês.",
+    "Em análise, Marcela Rocha, diretora de investimentos da Avenue, afirmou à Broadcast que os juros em alta pelo Fed e o enfraquecimento da economia devem representar percalços para o governo de Donald Trump nos próximos meses. Já o Deutsche Bank destacou que a diferença entre os rendimentos de curto e longo prazo pode aumentar no segundo semestre de 2027, com a elevação dos chamados prêmios por prazo em meio à absorção de crescente oferta de dívida soberana."
+   ],
+   "por_que_importa": "O comportamento dos Treasuries serve como referência global para a precificação de risco e custo de crédito, influenciando diretamente os fluxos de capital entre mercados emergentes e desenvolvidos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Treasuries são títulos da dívida pública emitidos pelo governo dos Estados Unidos, considerados os ativos mais seguros do mundo e usados como referência para juros globais."
+   ],
+   "contexto": [
+    "A alta dos rendimentos reflete a resiliência da economia norte-americana e a expectativa de continuidade da política monetária restritiva, o que pode atrair capital para o mercado americano e pressionar ativos de risco globalmente."
+   ]
+  },
+  "en": {
+   "titulo": "Treasuries Mixed on Reduced Liquidity and Fed Rate Expectations",
+   "linha_fina": "U.S. Treasury yields traded without a single direction in a pre-holiday session as markets weighed monetary tightening bets.",
+   "corpo": [
+    "U.S. Treasury yields traded mixed on Thursday, December 24, 2026, as trading liquidity thinned ahead of the Christmas holiday. Around 16:00 Brasília time, the 2-year T-note yield fell to 4.853%, the 10-year T-note yield rose to 5.026%, and the 30-year T-bond yield climbed to 5.433%.",
+    "Strong economic growth and robust consumer spending in the U.S. fueled expectations that the Federal Reserve will raise interest rates at the first FOMC meeting of the year. CME Group monitoring tools indicated an 85% probability of a rate hike next month.",
+    "Marcela Rocha, chief investment officer at Avenue, told Broadcast that rising Fed rates and a softening economy are expected to challenge Donald Trump's administration in the coming months. Meanwhile, Deutsche Bank projected that the yield spread between short and long-term Treasuries could widen in the second half of 2027 due to rising term premia amid the absorption of a growing sovereign debt supply."
+   ],
+   "por_que_importa": "U.S. Treasury yields serve as a global benchmark for borrowing costs and risk pricing, directly influencing capital flows between emerging and developed markets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Treasuries are debt securities issued by the U.S. government, viewed as the world's safest assets and used as a benchmark for global interest rates."
+   ],
+   "contexto": [
+    "Higher yields reflect U.S. economic resilience and expectations of prolonged monetary tightening, which can attract capital to American markets and pressure risk assets globally."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "treasuries",
+   "fed",
+   "juros",
+   "eua",
+   "mercados"
+  ],
+  "entidades": [
+   "Federal Reserve",
+   "CME Group",
+   "Marcela Rocha",
+   "Avenue",
+   "Deutsche Bank",
+   "Donald Trump"
+  ],
+  "foto": {
+   "id": "federal-reserve",
+   "arquivo": "federal-reserve.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Sede do Federal Reserve, em Washington (fachada)",
+   "credito": "Foto: Federal Reserve / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+    "url": "https://www.infomoney.com.br/mercados/treasuries-yields-ficam-mistos-com-expectativas-de-aperto-monetario-pelo-fed-em-2027/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmY4T0JOb05sd0pBUE9QbnJqRE5RTGgwM3lqN1FuVEZXRG9wNTNSQ1V1bTB3VE9RQjFuR2h0bEQxMXdISE1QTFFscnNxQUd5a2VudFZVNlU3Umk0NHRVV1U0ZDBESTVOTndYbjB0QmFZUmxrSHhqYVo5UDhCUVA0aDFFdEZMTmVvZEZpR2lkZ2diLUxXMFNKcmlJLWY4OXh5Um5YbGxTQUNMR09qNjdpZHdjZlpyVGc0dXlZME15d2HSAcYBQVVfeXFMTTVvQjcxdnZTc05fSGItM1M1M1pzeFNsZC1Tc3hLN1Ryck9FdnJIQWRuWlhjaElzUGNHM3FzUkV1Q2IwV3BrV2x0dkdJdlZoY2RPYldELV9lbUNJMW9RMFpSSUdmMTZlRUtDc2NFR3VKY0lpcDhodjcyb2Z5cldIdi1FV19DWExXazh3azgyY0NpRWdxMjd4NjIxWi1hN21fUU5rLWowSHRfZ2h6TjlxZUV2Tl9NVjBwUUlBb0ZkcjRtWHctSjh3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Kitco",
+    "titulo": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTTdrV2Rmd2ZROXhWQTVWQkZ5WUNmVmVidVRmVWpMY3J1UnNqWVNEcXBsSlBWRXZna20yaUg0VmpySzkzX2IzeGlmdkZoTjdsWlgwSkdIZ183TXFBejVPaXQxX1Z3UzVQRnkwcmRPTWdRb2htS3VKb3hwN01nbmt2MjBoMkRMVG1MMXlTZUJjZGVHQUNpSm03ZnZOOTlFRkRpSzE2QzFmTUk5dkpHZUIyb3FERDdjS29pblZrSg?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
