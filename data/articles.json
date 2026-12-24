@@ -78465,6 +78465,12 @@
     "titulo": "Câmara do DF aprova projeto que cria empresa estatal para socorrer BRB",
     "url": "https://www.moneytimes.com.br/cldf-aprova-em-2o-turno-projeto-que-cria-empresa-para-socorrer-brb-com-17-votos-favoraveis/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Celina diz que BRB vai encolher R$ 20 bi após operação para salvar banco de rombo do Master",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/celina-diz-que-brb-vai-encolher-r-20-bi-apos-operacao-para-salvar-banco-de-rombo-do-master.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -85377,7 +85383,7 @@
   "id": "csn-assina-venda-de-subsidiaria-na-alema-9c9547",
   "slug": "csn-assina-venda-de-subsidiaria-na-alemanha-por-550-milhoes-de-euros-9c9547",
   "publicado_em": "2026-12-24T12:32:03Z",
-  "atualizado_em": "2026-12-24T12:32:03Z",
+  "atualizado_em": "2026-12-24T15:48:32Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 7,
@@ -85390,13 +85396,14 @@
   "origem": null,
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "CSN assina venda de subsidiária na Alemanha por 550 milhões de euros",
-   "linha_fina": "Acordo firmado pela companhia e sua subsidiária envolve a totalidade das ações da Stahlwerk Thüringen com o grupo espanhol Megasa.",
+   "titulo": "Ações da CSN sobem forte em Nova York após anúncio de venda de siderúrgica na Alemanha",
+   "linha_fina": "Papéis da companhia brasileira registraram forte alta no mercado norte-americano após acordo de 550 milhões de euros com o grupo espanhol Megasa.",
    "corpo": [
     "A Companhia Siderúrgica Nacional (CSN) informou que assinou um contrato para a venda da totalidade das ações de sua subsidiária Stahlwerk Thüringen GmbH (SWT). O acordo foi formalizado pela empresa junto com sua subsidiária CSN Steel S.L. com a Bipadosa S.L., controladora do grupo espanhol Megasa.",
-    "A operação foi pactuada no valor de 550 milhões de euros, quantia que equivale a cerca de R$ 3,3 bilhões conforme estimativas de mercado. A transação integra a estratégia da companhia brasileira voltada para a gestão de seu portfólio e a redução de seu endividamento."
+    "A operação foi pactuada no valor de 550 milhões de euros, quantia que equivale a cerca de R$ 3,3 bilhões conforme estimativas de mercado. A transação integra a estratégia da companhia brasileira voltada para a gestão de seu portfólio e a redução de seu endividamento.",
+    "Após o anúncio do negócio, as ações da companhia brasileira registraram forte valorização nas negociações em Nova York."
    ],
-   "por_que_importa": "A venda de ativos relevantes por grandes empresas brasileiras impacta a estrutura de capital e a alavancagem corporativa, influenciando a percepção de risco de crédito e a capacidade de investimento no setor industrial.",
+   "por_que_importa": "A venda de ativos relevantes por grandes empresas brasileiras impacta a estrutura de capital e a alavancagem corporativa, influenciando a percepção de risco de crédito e a reação imediata dos investidores nos mercados internacionais.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -85411,24 +85418,25 @@
    ]
   },
   "en": {
-   "titulo": "CSN signs agreement to sell German subsidiary for 550 million euros",
-   "linha_fina": "Transaction involving Stahlwerk Thüringen shares was signed with Spain's Megasa group.",
+   "titulo": "CSN shares rise sharply in New York following agreement to sell German steelmaker",
+   "linha_fina": "Brazilian company's stocks recorded strong gains in the US market following a 550 million euro deal with Spanish group Megasa.",
    "corpo": [
-    "Companhia Siderúrgica Nacional (CSN) announced that it signed a contract to sell all shares of its subsidiary Stahlwerk Thüringen GmbH (SWT). The agreement was established by the company and its subsidiary CSN Steel S.L. with Bipadosa S.L., the controlling company of the Spanish group Megasa.",
-    "The transaction was valued at 550 million euros, an amount equivalent to approximately R$ 3.3 billion based on market estimates. The operation is part of the Brazilian company's strategy to manage its portfolio and reduce its leverage."
+    "Companhia Siderúrgica Nacional (CSN) reported signing a contract to sell all shares of its subsidiary Stahlwerk Thüringen GmbH (SWT). The agreement was formalized by the company alongside its subsidiary CSN Steel S.L. with Bipadosa S.L., the parent company of the Spanish group Megasa.",
+    "The transaction was agreed at 550 million euros, an amount equivalent to approximately R$ 3.3 billion based on market estimates. The deal is part of the Brazilian company's strategy focused on portfolio management and debt reduction.",
+    "Following the announcement of the deal, the Brazilian company's shares registered a strong appreciation in trading sessions in New York."
    ],
-   "por_que_importa": "Asset sales by major corporations affect capital structures and debt levels, shifting market perspectives on corporate credit risk and balance sheet resilience.",
+   "por_que_importa": "The sale of relevant assets by large Brazilian companies impacts capital structure and corporate leverage, influencing credit risk perception and the immediate reaction of investors in international markets.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "The final closing and financial settlement of the transaction, which remain subject to customary regulatory approvals."
+    "The effective completion and financial settlement of the transaction, which is subject to customary regulatory approvals."
    ],
    "anote": [],
    "entenda": [
-    "A subsidiary is a company controlled by a larger corporation that holds the majority or totality of its voting shares."
+    "A subsidiary is a company controlled by a larger corporation that holds the majority or totality of its shares."
    ],
    "contexto": [
-    "Asset divestments are frequent strategic moves in the steel industry aimed at optimizing capital allocation and reducing debt burdens."
+    "Divestment operations are part of frequent corporate movements in the steel sector to streamline capital structures and focus on core markets."
    ]
   },
   "chapeu": {
@@ -85486,6 +85494,18 @@
     "nome": "Folha Mercado",
     "titulo": "CSN fecha acordo para vender siderúrgica alemã ao grupo espanhol Megasa",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/csn-fecha-acordo-para-vender-siderurgica-alema-ao-grupo-espanhol-megasa.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
+    "url": "https://www.infomoney.com.br/mercados/csna3-acoes-da-csn-sobem-forte-em-nova-york-apos-anunciar-acordo-para-vender-ativo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Ações da CSN sobem forte em Nova York após anúncio de acordo para vender ativo",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0hXbUlTd2pqVzJKdXNCY0xlWVM3SWVuYVVVbXNNYjA5N0FQWHUyN1ozeUsycHJqVjV4UFZTV3d6eGdHTllnNkZmZzdkVUxKNWNWb05VNER4RXUwZ3VjaXVoVUYzcVRzLUlGWHV5NzAxam5iTDl5X0o2ZmNQTS15QnZsQk1WejRwTW13VGpTeG9hUEowRHRaSG82ZW1YR1RIVGVzeTNVWFhya1J6cWtmT09rMnpBNDNpZC1iOXhB0gHDAUFVX3lxTE1nanJBWjVWdTAxdWlUY0pVTXI4ZVpVN24waFFyM0VrZXJLX2w5OU5kTUwzWlhieXAxV195QnJYalRUY0x2Q0JYSjF2RVpDSDVFVS1NUnVtSU1ZRnlqNS1ld0ZBYkpRaHdoLVo4aEU4MWkwc2VKMEhlTk12YkxSb2VYMHF1TmNuSnpYbnpyWmRZQ1ZjT2dKNGo3MEJxcnc3b3hOWGNXQnZrblJEZXFHMDI4Undfay10Z3pSYUhSX0Y0NUwtTQ?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -85618,6 +85638,12 @@
     "nome": "Agência Brasil",
     "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado-0",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
     "tipo": "noticia"
    }
   ],
@@ -86377,6 +86403,312 @@
     "nome": "Times Brasil | CNBC",
     "titulo": "Braskem obtém tarifa antidumping integral sobre polietileno dos Estados Unidos e do Canadá com vigência até 2031",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRjVwcW91bHBrR3h6QUs0blNYQk05NE9lMjVMMDM5NklCN25OelR3bFhkYURzTS1RWVVHeDctclQyMUxCVElSaTV2S3VjdERNWkdTdDdkWVpTOXJjNk11V29fVENibjROeTdrOE5VSl9GZW9MLWxGS1dTRFJpVml4akx1d2t0dWQtSVNGMF96U3V6ZWFrbHhfUEpJYkRodi13N2wyNEUxQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "datafolha-35-esperam-governo-lula-4-ruim-ad6c4d",
+  "slug": "datafolha-35-esperam-governo-lula-4-ruim-ou-pessimo-recorde-negativo-ad6c4d",
+  "publicado_em": "2026-12-24T15:48:56Z",
+  "atualizado_em": "2026-12-24T15:48:56Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Datafolha",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Datafolha: 35% esperam governo Lula 4 ruim ou péssimo, recorde negativo",
+   "linha_fina": "Pesquisa aponta aumento da desconfiança da população para o início da nova gestão presidencial em janeiro de 2027.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva iniciará seu quarto mandato sob um cenário de maior desconfiança da população brasileira, segundo levantamento divulgado nesta quarta-feira, 23, pelo instituto Datafolha.",
+    "O estudo aponta que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027, patamar apontado como recorde negativo de expectativa negativa para o início de um mandato na série histórica.",
+    "Apesar do índice elevado de avaliação desfavorável, a pesquisa indica que o otimismo ainda prevalece entre a maioria dos consultados, com 43% esperando um governo regular, bom ou ótimo — embora o levantamento também revele uma divisão sobre a capacidade de Lula de melhorar o desempenho administrativo."
+   ],
+   "por_que_importa": "O nível de confiança e popularidade no início de mandatos presidenciais costuma influenciar a capacidade de articulação política do Executivo com o Congresso e a previsibilidade na condução da agenda econômica e fiscal.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "O levantamento mede a percepção pública antecipada sobre o próximo período presidencial, que começa em janeiro de 2027, refletindo o clima político e as expectativas econômicas da sociedade."
+   ]
+  },
+  "en": {
+   "titulo": "Datafolha: 35% expect Lula's 4th term to be bad or terrible, a negative record",
+   "linha_fina": "Poll shows increased public distrust regarding the beginning of the upcoming presidential administration in January 2027.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva will begin his fourth term under a scenario of greater public distrust, according to a Datafolha survey released on Wednesday, 23.",
+    "The poll indicates that 35% of respondents project a bad or terrible administration starting in January 2027, a level pointed out as a negative record for the start of a presidential term in the historical series.",
+    "Despite the high unfavorable rating, the survey shows that optimism still prevails among the majority of respondents, with 43% expecting a fair, good, or excellent government — although the poll also reveals a division over Lula's ability to improve administrative performance."
+   ],
+   "por_que_importa": "Public confidence and popularity levels at the beginning of presidential terms generally influence the executive branch's political leverage with Congress and predictability in fiscal and economic agenda management.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The survey measures anticipated public perception regarding the upcoming presidential period starting in January 2027, reflecting the political climate and society's economic expectations."
+   ]
+  },
+  "chapeu": {
+   "pt": "Política",
+   "en": "Politics"
+  },
+  "empresa": null,
+  "tags": [
+   "pesquisa",
+   "datafolha",
+   "lula",
+   "governo",
+   "politica"
+  ],
+  "entidades": [
+   "Datafolha",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": {
+   "id": "palacio-planalto",
+   "arquivo": "palacio-planalto.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Palácio do Planalto, sede do governo federal, à noite",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:PalaciodoplanaltoFR.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Datafolha: 35% dos brasileiros esperam governo Lula 4 ruim/péssimo, recorde negativo",
+    "url": "https://www.infomoney.com.br/politica/datafolha-35-dos-brasileiros-esperam-governo-lula-4-ruim-pessimo-recorde-negativo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+    "url": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Datafolha: 35% dos brasileiros esperam governo Lula 4 ruim/péssimo, recorde negativo",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVRBTlQwZzVqVmtnVzctc3BVM25wT29qQ09wTzEtYngxa2tZZkduRHJhcUNzRm5ENmlVSkZNSUtWRTVwcWNObHJ3YVZCa0s5bGdQVllIRDFhV3pmdGxFdzllanQ0UXpQME1XRU5JLXF3Z2tHQVB0MWlVYWs2OE1HeDR4b1Q3VTgya1RGeXFGTjMtenRGNjJlYU9nSVg3cTdEOTN6VWtSZy1tSzBiYnE5YTZxamNJMC1oeDFCaNIBwgFBVV95cUxOSXJqMHpDa0pSZVluNHMyV0pTaFktUmItOE83eHJvZnVBN1NkSlJzM0pzTFJBbEU1STNQM29WVURRV1duRTRuZ2ttbmdjYnVhLWRkV1p6WEdJaVJXeGNhNlNka2R2enh1ZDhnTllBcGlzOFg4aUtQT0lHWUdQQWtrOHZkb3ZxSG1EUXREd3NSOUlVbmFSRXAtRElEY1lKbVpoMFVMQnJZTERiZlRQQlBDekpGandFNFVTWFVwSUQ0eXA1QQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXFYVktZMVhMVjgxOHdPMEtXdXlYMWdhampEc0ZyMThHMGtiOU9DOVJGYi1venFCQzhGZVExNUYzdHdsb2pENGhRYWtrVmFMRklEdzhDLWE4WEN4SjJvNV96bU9FWERjaUdoQ2RmR2ZOaEVYSVgwa3ExdWZaenBlRW01MEw4cVh0UFNaY1ZkU1l4cUszSmdGbklqajB6c09UalJCZ0NxMGFHQUthT0t0MWV3?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "energia-ons-projeta-alta-de-8-1-no-consu-0587cc",
+  "slug": "energia-ons-projeta-alta-de-8-1-no-consumo-nacional-0587cc",
+  "publicado_em": "2026-12-24T15:49:54Z",
+  "atualizado_em": "2026-12-24T15:49:54Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "commodities",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "ONS",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Energia: ONS projeta alta de 8,1% no consumo nacional",
+   "linha_fina": "Aumento da carga no sistema elétrico está associado às altas temperaturas e à chegada do verão.",
+   "corpo": [
+    "O Operador Nacional do Sistema Elétrico prevê um crescimento de 8,1% no consumo de energia em todo o país. A alta na carga elétrica está diretamente relacionada à elevação das temperaturas e ao início da estação mais quente do ano."
+   ],
+   "por_que_importa": "Variações expressivas na demanda por energia podem exigir maior acionamento de usinas térmicas, mais caras e poluentes, influenciando os custos operacionais do setor elétrico.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O Operador Nacional do Sistema Elétrico é o órgão responsável pela coordenação e controle da operação das instalações de geração e transmissão de energia elétrica no Sistema Interligado Nacional."
+   ],
+   "contexto": [
+    "O ONS monitora continuamente a carga do Sistema Interligado Nacional para garantir o equilíbrio entre oferta e demanda de eletricidade."
+   ]
+  },
+  "en": {
+   "titulo": "Energy: ONS projects 8.1% increase in national consumption",
+   "linha_fina": "The rise in electrical system load is associated with high temperatures and the arrival of summer.",
+   "corpo": [
+    "The National Electric System Operator forecasts an 8.1% growth in energy consumption across the country. The increase in electrical load is directly related to rising temperatures and the beginning of the warmer season."
+   ],
+   "por_que_importa": "Significant variations in energy demand may require the activation of more expensive and polluting thermal power plants, influencing the operational costs of the electricity sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The ONS continuously monitors the load of the National Interconnected System to ensure the balance between electricity supply and demand."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "energia",
+   "ons",
+   "verao",
+   "consumo"
+  ],
+  "entidades": [
+   "Operador Nacional do Sistema Elétrico"
+  ],
+  "foto": {
+   "id": "usina-itaipu",
+   "arquivo": "usina-itaipu.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Usina hidrelétrica de Itaipu vista do alto (energia)",
+   "credito": "Foto: Jonas de Carvalho / Wikimedia Commons (CC BY-SA 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Itaipu_geral.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS",
+    "url": "https://www.infomoney.com.br/brasil/consumo-de-energia-deve-crescer-81-em-todo-pais-na-proxima-semana-preve-ons/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Tribuna do Sertão",
+    "titulo": "Carga de energia deve crescer 8,1% no país em janeiro, prevê ONS",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSzlKRGd5MF9qdEVVdzJxNVZnc2lqS3pGWjhncTJ4UkNIZkpxTE1rS2c4Rnh5WTRIei1va2Z2RUNlMWcwczNpczk0SDhjMnI2aXVvaVhjNFVzREtXRmFMaUZubGxGUDZ6Mnh1d01rWlJ2bTgtVzFiTUktUldnQkNfUHdoNUVQMjdUcmpOTElXNWtFaVJjSTJyZnhvUmxWQ0ZqNUU0U2JXX3RnR1RHU1VBTi1TQjFITjJpXzMyQjlR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-solicita-ao-congresso-retirada-d-094264",
+  "slug": "governo-solicita-ao-congresso-retirada-de-11-projetos-de-lei-094264",
+  "publicado_em": "2026-12-24T15:50:59Z",
+  "atualizado_em": "2026-12-24T15:50:59Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo solicita ao Congresso retirada de 11 projetos de lei",
+   "linha_fina": "Pedido formalizado pelo Poder Executivo remove propostas da pauta de tramitação legislativa.",
+   "corpo": [
+    "O Poder Executivo formalizou junto ao Congresso Nacional um pedido para a retirada de 11 projetos de lei que estavam em tramitação nas casas legislativas.",
+    "A solicitação foi encaminhada para interromper o andamento das propostas, sem detalhamento público imediato sobre o teor técnico de cada uma das iniciativas ou as justificativas específicas para a medida."
+   ],
+   "por_que_importa": "A retirada de projetos de lei pelo Executivo altera a dinâmica da agenda legislativa, limpando espaço na pauta de votações e indicando mudanças de prioridade na articulação política do governo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O teor específico e as justificativas detalhadas de cada um dos 11 projetos de lei retirados.",
+    "Os próximos passos da articulação do governo junto ao Congresso."
+   ],
+   "anote": [],
+   "entenda": [
+    "Tramitação legislativa é o conjunto de etapas que um projeto de lei percorre nas Casas do Congresso, desde a apresentação até a eventual sanção ou veto presidencial."
+   ],
+   "contexto": [
+    "O envio de solicitações de retirada de propostas é um instrumento regimental disponível ao Poder Executivo para reavaliar a prioridade de matérias em discussão no Congresso Nacional."
+   ]
+  },
+  "en": {
+   "titulo": "Government requests withdrawal of 11 bills from Congress",
+   "linha_fina": "Request formalized by the Executive Branch removes proposals from the legislative pipeline.",
+   "corpo": [
+    "The Executive Branch formally requested the National Congress to withdraw 11 bills that were currently under review in the legislative houses.",
+    "The request was submitted to halt the progress of the proposals, with no immediate public detailing regarding the technical content of each initiative or specific justifications for the measure."
+   ],
+   "por_que_importa": "The withdrawal of bills by the Executive alters the dynamics of the legislative agenda, clearing space on the voting schedule and signaling shifts in the government's political priorities.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The specific content and detailed justifications for each of the 11 withdrawn bills.",
+    "The next steps in the government's political coordination with Congress."
+   ],
+   "anote": [],
+   "entenda": [
+    "Legislative pipeline refers to the series of steps a bill goes through in Congress from introduction to potential presidential sanction or veto."
+   ],
+   "contexto": [
+    "The submission of requests to withdraw proposals is a regimental instrument available to the Executive Branch to reassess the priority of matters under discussion in the National Congress."
+   ]
+  },
+  "chapeu": {
+   "pt": "Congresso",
+   "en": "Congress"
+  },
+  "empresa": null,
+  "tags": [
+   "congresso",
+   "governo",
+   "projetos-de-lei",
+   "brasilia"
+  ],
+  "entidades": [
+   "Congresso Nacional",
+   "Poder Executivo"
+  ],
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTE3d3FNM3ExYzNhei1jYTE5c3JUeVBYd29iWUFaOEJpOGRHMlF2THhtRWJyRzVBbi1XcWxMMm5MdldSNW95TUctYkZkX2JrNjRIQy1qTWVWMTR0dzZVT3EyZk5BRUtMSG5jLU5Uem1kQzR4akRWa2NjMk5HeDlwZTFrR0o0Z196SjZaYU50VHRHUTA0enhOWDdIaGVSbDdoR19GcWNZYnRfZnVfWU1mUGtBS1Y3QzQ2RmY5SklVU21tQThYXzhsWkxxak8?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTE3d3FNM3ExYzNhei1jYTE5c3JUeVBYd29iWUFaOEJpOGRHMlF2THhtRWJyRzVBbi1XcWxMMm5MdldSNW95TUctYkZkX2JrNjRIQy1qTWVWMTR0dzZVT3EyZk5BRUtMSG5jLU5Uem1kQzR4akRWa2NjMk5HeDlwZTFrR0o0Z196SjZaYU50VHRHUTA0enhOWDdIaGVSbDdoR19GcWNZYnRfZnVfWU1mUGtBS1Y3QzQ2RmY5SklVU21tQThYXzhsWkxxak_SAdsBQVVfeXFMUEkxWjkzdFNIWnM2MnpiR2lTUUI2ajZYcWcwaWM1c1hYeHhaR0FKdjFmQUdtRTI0REttSzAwNk96VWVNckduMVJxRWU2SzkyTGpQWTVtbGN0dk9NOHBmVUhRd0gyX1I4SW5lRkZaOWNfV0trZE5hMUJZa1pNNTU3ZmNDNkFGTVo5S0JLT0FpazR4NzR5akR3YTQ1bDNrOVNfREEtRmJhTUxMNzduY2dxOGFBdTBHVGZRTnhyS19udkdWOGtKbU1zRkRTQ20yNk9Ya0pvaGpsaFVwdFYw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Brasil 247",
+    "titulo": "Lula solicita ao Congresso a retirada de 11 projetos de lei de tramitação",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSE9sOVpFUl9meERFT1ZVVmRZc1NEZzcyeGVkSTBWb3JKc2FKTXdwMkd2UjA5U3dRSENEN0xwUWVGaHRsaldEVHVEQWZCd0dHcFdxRm8tcjlNR3VVRXh3QUlBRWg1V3dCTWVCNHR6dDRKYUhZbnJLdjJHRW53WXNQQk1BY19CNjN2bzFmWUJEazJmSjV2MnBMOHQ3aWsxbUpReHNGRzJmZWJUTFk?oc=5",
     "tipo": "checagem"
    }
   ],

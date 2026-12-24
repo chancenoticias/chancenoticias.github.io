@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 174,
+  "chamadas": 195,
   "com_busca": 11
  },
  "editorial": {
@@ -63,7 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "c6550a3729ec0bd6": "2026-12-20T15:17:39Z",
   "b98f2adebcf4be34": "2026-12-20T16:17:23Z",
   "d4479fd1b1753b81": "2026-12-20T16:17:23Z",
   "f66c7032e4570726": "2026-12-20T16:17:23Z",
@@ -8261,7 +8260,90 @@
   "b92c09010f66efa2": "2026-12-24T15:17:34Z",
   "d6bf5235fefa2273": "2026-12-24T15:17:34Z",
   "8d012382775ba66d": "2026-12-24T15:17:34Z",
-  "e55946b94876e858": "2026-12-24T15:17:38Z"
+  "e55946b94876e858": "2026-12-24T15:17:38Z",
+  "694dbc9e04c9fe3d": "2026-12-24T15:47:25Z",
+  "5e6fe5dc8fc7d09a": "2026-12-24T15:47:31Z",
+  "a02a685b2ff90c6f": "2026-12-24T15:47:32Z",
+  "45c6ac1d471d93e3": "2026-12-24T15:47:32Z",
+  "002756efc63fc9f3": "2026-12-24T15:47:33Z",
+  "b8cfcf3bb147548e": "2026-12-24T15:47:34Z",
+  "6b6307fdf419c574": "2026-12-24T15:47:34Z",
+  "81ed0912cdcd812d": "2026-12-24T15:47:34Z",
+  "1ba3931423d142d8": "2026-12-24T15:47:34Z",
+  "12a74709f6729ca1": "2026-12-24T15:47:34Z",
+  "d65d83f37cbfd04c": "2026-12-24T15:47:34Z",
+  "4bee589a2358811f": "2026-12-24T15:47:34Z",
+  "9d6fd8587bc9839c": "2026-12-24T15:47:35Z",
+  "8be27c1b545675c5": "2026-12-24T15:47:35Z",
+  "80f027db2391bb13": "2026-12-24T15:47:35Z",
+  "431a418ac34029f4": "2026-12-24T15:47:35Z",
+  "8d2e1595e0e64831": "2026-12-24T15:47:35Z",
+  "3e699d8b8d262057": "2026-12-24T15:47:36Z",
+  "5f9058b7e0db7d50": "2026-12-24T15:47:36Z",
+  "ef7db6c45e7f5446": "2026-12-24T15:47:36Z",
+  "03c531590123db4d": "2026-12-24T15:47:36Z",
+  "1ab79dd7cde59147": "2026-12-24T15:47:36Z",
+  "8c472a8fe32aab44": "2026-12-24T15:47:36Z",
+  "976fa6f1d3bb6224": "2026-12-24T15:47:36Z",
+  "784f16d2dfcd4f66": "2026-12-24T15:47:36Z",
+  "57f9585be662683e": "2026-12-24T15:47:36Z",
+  "586c63906a61b815": "2026-12-24T15:47:36Z",
+  "60d5652257f02558": "2026-12-24T15:47:36Z",
+  "686bdd80d651fc9c": "2026-12-24T15:47:36Z",
+  "72d3c6412c2a29ae": "2026-12-24T15:47:36Z",
+  "769646101ff9a7d2": "2026-12-24T15:47:36Z",
+  "5dcd89e737638a5d": "2026-12-24T15:47:36Z",
+  "fd29f1edf78a10ff": "2026-12-24T15:47:36Z",
+  "ea96273ea1550c86": "2026-12-24T15:47:36Z",
+  "84c9cfadd2bd624a": "2026-12-24T15:47:36Z",
+  "b1d821d2f913894a": "2026-12-24T15:47:36Z",
+  "8eef3d8952a9f011": "2026-12-24T15:47:36Z",
+  "91ad91bc976257bf": "2026-12-24T15:47:36Z",
+  "e362f0da4bbf2084": "2026-12-24T15:47:36Z",
+  "79e25431fda45484": "2026-12-24T15:47:36Z",
+  "1bd278e296af9862": "2026-12-24T15:47:36Z",
+  "a591dd43f43afd83": "2026-12-24T15:47:36Z",
+  "b42e41ab416464d1": "2026-12-24T15:47:36Z",
+  "1f0374262d911acd": "2026-12-24T15:47:36Z",
+  "f28084641fe7760c": "2026-12-24T15:47:36Z",
+  "c118f847498ff04c": "2026-12-24T15:47:36Z",
+  "af1c21d1d7c9a82d": "2026-12-24T15:47:36Z",
+  "ee959cf0d642fc8c": "2026-12-24T15:47:36Z",
+  "72574b84f4e848c5": "2026-12-24T15:47:36Z",
+  "20f356aafe2481b7": "2026-12-24T15:47:36Z",
+  "e2b93ced6df193fe": "2026-12-24T15:47:36Z",
+  "2c7572cb57504ca7": "2026-12-24T15:47:36Z",
+  "1a98c5c2f8794ba7": "2026-12-24T15:47:36Z",
+  "59dbe209958bcee6": "2026-12-24T15:47:36Z",
+  "97d104393ff1c415": "2026-12-24T15:47:36Z",
+  "533cfc7cb2ba9246": "2026-12-24T15:47:36Z",
+  "95758873e38c8d64": "2026-12-24T15:47:36Z",
+  "7f3481bc42dbb327": "2026-12-24T15:47:36Z",
+  "78fcb63a8f0c60a3": "2026-12-24T15:47:36Z",
+  "f03b6274b9c399ce": "2026-12-24T15:47:37Z",
+  "8c48a919f275a5b3": "2026-12-24T15:47:37Z",
+  "6f1a7865e2067504": "2026-12-24T15:47:37Z",
+  "c616f4e74c76eb93": "2026-12-24T15:47:37Z",
+  "45c874ef0f724aed": "2026-12-24T15:47:37Z",
+  "7d397fb39034d220": "2026-12-24T15:47:37Z",
+  "2ac3b4b619738e48": "2026-12-24T15:47:37Z",
+  "cfd80f608274558a": "2026-12-24T15:47:37Z",
+  "fe2f145ecd55780b": "2026-12-24T15:47:37Z",
+  "26094a1578d2cd47": "2026-12-24T15:47:37Z",
+  "6bc177f6ce898ee4": "2026-12-24T15:47:37Z",
+  "63847a0a5555e6a8": "2026-12-24T15:47:37Z",
+  "add2855b16e412ba": "2026-12-24T15:47:37Z",
+  "1fa7b1dad223d191": "2026-12-24T15:47:37Z",
+  "22079141cace10b1": "2026-12-24T15:47:37Z",
+  "bd9c99ebb816a65a": "2026-12-24T15:47:37Z",
+  "6c49e900731499f4": "2026-12-24T15:47:37Z",
+  "e30d629cc566e2e3": "2026-12-24T15:47:37Z",
+  "ae2bd891630d3844": "2026-12-24T15:47:37Z",
+  "7fd5d702206776fb": "2026-12-24T15:47:37Z",
+  "2e34a01de7b0c841": "2026-12-24T15:47:38Z",
+  "931b582cb4d3b61f": "2026-12-24T15:47:38Z",
+  "4ab96203b07ed4b6": "2026-12-24T15:47:39Z",
+  "ed2545e5d76db199": "2026-12-24T15:47:39Z"
  },
  "pool": [
   {
@@ -8308,18 +8390,6 @@
    "date": "2026-12-24T11:55:22Z",
    "publisher": "Money Times",
    "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ad6c4dd962bc0470",
-   "title": "Datafolha: 35% dos brasileiros esperam governo Lula 4 ruim/péssimo, recorde negativo",
-   "link": "https://www.infomoney.com.br/politica/datafolha-35-dos-brasileiros-esperam-governo-lula-4-ruim-pessimo-recorde-negativo/",
-   "summary": "O levantamento também revela uma divisão entre os brasileiros sobre a capacidade de Lula de melhorar o desempenho de seu governo The post Datafolha: 35% dos brasileiros esperam governo Lula 4 ruim/péssimo, recorde negativo appeared first on InfoMoney .",
-   "date": "2026-12-24T12:39:19Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
@@ -8373,18 +8443,6 @@
    "region": "brasil"
   },
   {
-   "id": "ad2accd4fbd588ec",
-   "title": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
-   "link": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
-   "summary": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população. Pesquisa Datafolha divulgada nesta quarta-feira, 23, mostra que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027. Apesar de o otimismo ainda prevalecer, com 43% dos brasileiros esperando um [&#8230;]",
-   "date": "2026-12-24T13:00:34Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "91690914cd0b52d7",
    "title": "Ibovespa avança 0,63% e dólar fecha a R$ 5,64",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTV6MVI2bkdiU1lWbmpaWGFuSWVoUVUxVi12MW8zcElpV1Y2Q0ZtOHlaUmJ6UFFLVTdtbExGRE9vaHhHY3doVmFxRUo5cXJsUWxzTzhlXzU5SVBHRzVrSU1mczZBUDFzR0lqWkZnRmd6SlpIMmJTd282QzVHdWlZQzV3?oc=5",
@@ -8392,42 +8450,6 @@
    "date": "2026-12-24T10:54:49Z",
    "publisher": "Guia do Investidor",
    "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0587cc3bbac955b0",
-   "title": "Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS",
-   "link": "https://www.infomoney.com.br/brasil/consumo-de-energia-deve-crescer-81-em-todo-pais-na-proxima-semana-preve-ons/",
-   "summary": "O crescimento da carga está diretamente associado à elevação das temperaturas, com a chegada do verão e do calor The post Consumo de energia deve crescer 8,1% em todo País na próxima semana, prevê ONS appeared first on InfoMoney .",
-   "date": "2026-12-24T13:37:30Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5b3df189ac0ba766",
-   "title": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa3lDMjV0YVFuVC1MUXBOaHlfbDVmaTdOeUhlWnFub2x6WlpqUzkzdDVJMl9VMWlnMEtHMU5mLW4xeDhERjBsUEcydFZReDE0WC1ESVFOM1Ftcm5pUHF2WW44RHZCMk1LeVYyYW1icUk0a1NQRzVnMGFPeHd5TWtjSkpBaElQOHMtSWF5eTVFMkdzWEJQR09VSHIySmhYTm9vX2Z3R3pJMWJIWjhUNmNPMG9NMTI1OXdmUGQ4REpvUXFKRURQdGlOWHZ5djU1NTlKc0HSAeABQVVfeXFMUFljTnpic0ZyNU9LRGt0cXJ2czBocmQzdGtVYTFMeVJ6cjIyWVJyMjh1RnZlWC1OZ3NWdUpFM29tcXc0UTdRTXA4Z0NDbFdjOVVkODhlYnA0R216Rk85Y09UbmtCLUppRHJHOENmRGl6UnhWZlFSSmN2SDRNTnMzMldlUU9FSzZDMUNjWkdDc2NNZ0lrbDlEc0pNbUd3RGVGWTA5dXptX09fdzEwakdTS3pXZzhWdzJZdXdLMFJlcXU5YWoyT1FrcDAwbFNaTzk4TUc1eEQwZGJzaGpHblRfeFY?oc=5",
-   "summary": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais Valor Econômico",
-   "date": "2026-12-24T13:33:34Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0942645863241516",
-   "title": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTE3d3FNM3ExYzNhei1jYTE5c3JUeVBYd29iWUFaOEJpOGRHMlF2THhtRWJyRzVBbi1XcWxMMm5MdldSNW95TUctYkZkX2JrNjRIQy1qTWVWMTR0dzZVT3EyZk5BRUtMSG5jLU5Uem1kQzR4akRWa2NjMk5HeDlwZTFrR0o0Z196SjZaYU50VHRHUTA0enhOWDdIaGVSbDdoR19GcWNZYnRfZnVfWU1mUGtBS1Y3QzQ2RmY5SklVU21tQThYXzhsWkxxak8?oc=5",
-   "summary": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional Valor Econômico",
-   "date": "2026-12-24T13:19:09Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -8453,18 +8475,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f9399e9d850a4aaf",
-   "title": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTE3d3FNM3ExYzNhei1jYTE5c3JUeVBYd29iWUFaOEJpOGRHMlF2THhtRWJyRzVBbi1XcWxMMm5MdldSNW95TUctYkZkX2JrNjRIQy1qTWVWMTR0dzZVT3EyZk5BRUtMSG5jLU5Uem1kQzR4akRWa2NjMk5HeDlwZTFrR0o0Z196SjZaYU50VHRHUTA0enhOWDdIaGVSbDdoR19GcWNZYnRfZnVfWU1mUGtBS1Y3QzQ2RmY5SklVU21tQThYXzhsWkxxak_SAdsBQVVfeXFMUEkxWjkzdFNIWnM2MnpiR2lTUUI2ajZYcWcwaWM1c1hYeHhaR0FKdjFmQUdtRTI0REttSzAwNk96VWVNckduMVJxRWU2SzkyTGpQWTVtbGN0dk9NOHBmVUhRd0gyX1I4SW5lRkZaOWNfV0trZE5hMUJZa1pNNTU3ZmNDNkFGTVo5S0JLT0FpazR4NzR5akR3YTQ1bDNrOVNfREEtRmJhTUxMNzduY2dxOGFBdTBHVGZRTnhyS19udkdWOGtKbU1zRkRTQ20yNk9Ya0pvaGpsaFVwdFYw?oc=5",
-   "summary": "Lula pede retirada de 11 projetos de lei de tramitação ao Congresso Nacional Valor Econômico",
-   "date": "2026-12-24T13:19:09Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -8613,18 +8623,6 @@
    "region": "brasil"
   },
   {
-   "id": "086077f65df2c7ec",
-   "title": "FT: Empreendimentos cripto da família Trump derretem com desvalorização de ativos digitais",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNlZtcmpBRFZDdE1HSFQycklWdDlTWHVMazZ4MXo0TVZQcXhqbm9aVjdwOEhJUXk3c1Q3cmpZLXUwem51bGZmVWMyXzR5ZkEtUF8xWmtyeHlWaEozRWl1cGNvMXlGUkVocThPaldTY3dZRkx6Y2VfUE1LTVVmY1VZUnhZVEhNY1M5eW1GOG12akdmb2dFSjhXSVRFSnhWMnBSUXhVRDNucTJzUzRkTU4xa3hteS1CYWlHUjBUbjE1Q0FNd3ZIMVRfckpaSnBTMVNmMG1FckhfTGFKMEZZ0gHrAUFVX3lxTFBRNWQ4azdkX2NSdU1PYlNCenVNdmFNWXd6dlMzWGFpZTkwbkxQQXpIWWhTRVRsM2U5bERzaU11U2l6NDdWU1U2eXRySTFiMkdjcG9VNmFGSURfLWptSHZOUmZJQ0ZEU3JZWm5UV21maVZWQ0JxTkJIOFJaa0lXbGM4cjZSamRiMXo4bXVvQXpvemg5MDkyQ1hVaUFJYWd2RkhsWGlGc1cyVEdKZTVLNkVfZnFsbEpXVzg2ZjE2ZG9EaDJzWmhvMHBwZG5GRVRIWmt1dnNoZDd3aFA4T1hPeWlNckwyNXBGMkxibUk?oc=5",
-   "summary": "FT: Empreendimentos cripto da família Trump derretem com desvalorização de ativos digitais Valor Econômico",
-   "date": "2026-12-24T14:52:56Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "27a8a43bd4d0f0c0",
    "title": "B3 fecha no Natal e retoma negociações na segunda-feira (28) - Times Brasil | CNBC",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTkZncndEU250ZzdvT1J6SllCVTJvSmtoS1E5c3RuQXc3aG5sSm9Kb0lrWG1YWll2ckNaQTZ5X1VuNWtaQm9jRFdCMDlZQkRLclJ6X0t2NlFUMUdIMlVtYnhVSmlrTFJ6eHI5eUg2TUZ4S181aVFjdlRZcEZmbmZLMkF3TVZpbTMydmczLWhNLTlfLTdhSkxMZHF2TVllNTVX?oc=5",
@@ -8635,9 +8633,45 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "1ba3931423d142d8",
+   "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
+   "link": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/",
+   "summary": "Nelson Souza explicou que o atraso na prestação de contas de 2025 ocorreu pelo cumprimento das exigências de resolução do Banco Central The post Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro appeared first on InfoMoney .",
+   "date": "2026-12-24T15:41:52Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d65d83f37cbfd04c",
+   "title": "Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União",
+   "link": "https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/",
+   "summary": "Portaria estabelece que os saldos devedores das dívidas refinanciadas serão atualizados mensalmente pelo IPCA e mantém as garantias previstas nos contratos originais The post Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União appeared first on InfoMoney .",
+   "date": "2026-12-24T15:20:46Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8d2e1595e0e64831",
+   "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSlVJUzkxR0x5eUcwTmR1R2F2dHFwelFocnVqcGdqRG1mWU44MzhFbTU5bHR0LUxNQVZuUDF6WEhSNGV1cEdCaldpZm1kenBWaTh6d1lWZEt3dGl0dWgzR25PQmV0bEdvM193R2p1MGlwRDRIdXBNazd0cHpIeGJUbFctNUtfZUJDX291WkJxSTl2NWRRcUs1X3NMdi1kcXpOQ1l3bDVqeTFVWWJuM3R5cnlPOUdnWmFVSFNiMWw0OG3SAcYBQVVfeXFMTkxrRnJvMDRYUjBBM2FLOUQ5UmNLY2IzdmQ1bkVWei1waTZ1Yy1WdlRwT3lkaElQYTZMYUkwaEdOUVlvX2V1ZlNqeFdPNVZXd1B2UXJIdEV3TkJrUDM4aE4yS1FBMDZ4VEEzWmRzWnAxS3NEc3BsWjBtek5fUldUMmluRFZ3RTJ6UHM0M3hFWDdwc2Qta3N1bzJ4Nm9MblVqSzVQM1lKa2l0cHlIQUV3Vk1ITHFwd29heFY1aHFMLWp0elZ1SU9n?oc=5",
+   "summary": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro InfoMoney",
+   "date": "2026-12-24T15:41:52Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-24T15:28:34Z",
+ "ultimo_ciclo": "2026-12-24T15:50:59Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10215,6 +10249,14 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2026-12-24T15:50:18Z",
+   "titulo": "Lula assina decreto que altera atribuições de Conselho de Riscos Fiscais Judiciais",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Valor Econômico"
+   ]
   }
  ],
  "uso_busca": {
@@ -10284,9 +10326,7 @@
   "dia": "2026-12-24",
   "n": 2
  },
- "incompletos": {
-  "5b3df189ac0ba766": 1
- },
+ "incompletos": {},
  "revisoes": [
   {
    "em": "2026-12-19T15:35:50Z",
@@ -11577,6 +11617,30 @@
     "[grave] corpo_pt: A afirmação de que não houve reação dos mercados não está confirmada pelas fontes; o material não menciona mercados, portanto a frase apresenta um fato não sustentado.",
     "[grave] corpo_en: A afirmação de que não houve reação dos mercados não está confirmada pelas fontes; o material não menciona mercados, portanto a frase apresenta um fato não sustentado."
    ]
+  },
+  {
+   "em": "2026-12-24T15:48:56Z",
+   "titulo": "Datafolha: 35% esperam governo Lula 4 ruim ou péssimo, recorde negativo",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T15:49:54Z",
+   "titulo": "Energia: ONS projeta alta de 8,1% no consumo nacional",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T15:50:18Z",
+   "titulo": "Lula assina decreto que muda atribuições de Conselho de Riscos Fiscais",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T15:50:59Z",
+   "titulo": "Governo solicita ao Congresso retirada de 11 projetos de lei",
+   "decisao": "publicar",
+   "problemas": []
   }
  ]
 }
