@@ -67,6 +67,13 @@ def main():
         print("Nada pendente.")
         return
     do_dia = [a for a in artigos if dia_brt(a["publicado_em"]) == dia]
+    so_pendentes = len(sys.argv) > 2 and sys.argv[2] == "pendentes"
+    anterior = None
+    if so_pendentes:  # refaz só as que o revisor não conseguiu avaliar (IA fora) e junta ao relatório existente
+        anterior = json.load(open(f"{PASTA}/{dia}.json", encoding="utf-8"))
+        pend = {i["slug"] for i in anterior["itens"] if i["decisao"] == "pendente"
+                or any("revisor indispon" in str(p) for p in i["problemas"])}
+        do_dia = [a for a in do_dia if a["slug"] in pend]
     print(f"Auditoria de {dia}: {len(do_dia)} matérias")
     ai = Gemini({})
     itens, cont = [], {"publicar": 0, "corrigido": 0, "barrar": 0, "erro": 0}
@@ -87,7 +94,9 @@ def main():
             cont["erro"] += 1
             print("  erro:", a["slug"][-6:], repr(e)[:120])
             continue
-        cont[dec] += 1
+        if dec == "barrar" and any("revisor indispon" in p for p in probs):
+            dec = "pendente"
+        cont[dec] = cont.get(dec, 0) + 1
         graves = [p for p in probs if p.startswith("[grave")]
         print(f"  {dec:9} textos={n} {a['pt']['titulo'][:80]}")
         for p in graves:
@@ -99,6 +108,14 @@ def main():
         time.sleep(2)
     if sum(cont.values()) == 0:
         return
+    if anterior:
+        feitos = {i["slug"] for i in itens} | {a["slug"] for a in do_dia[:sum(cont.values())]}
+        itens = [i for i in anterior["itens"] if i["slug"] not in feitos] + itens
+        c = {}
+        for i in itens:
+            c[i["decisao"]] = c.get(i["decisao"], 0) + 1
+        cont = {**c, "publicar": anterior["total"] - len(itens)}
+        do_dia = [None] * anterior["total"]
     os.makedirs(PASTA, exist_ok=True)
     with open(f"{PASTA}/{dia}.json", "w", encoding="utf-8") as f:
         json.dump({"dia": dia, "total": len(do_dia), "contagem": cont, "itens": itens}, f, ensure_ascii=False, indent=1)

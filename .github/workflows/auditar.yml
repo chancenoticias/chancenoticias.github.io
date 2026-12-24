@@ -5,6 +5,9 @@ on:
       dia:
         description: "Dia a auditar (AAAA-MM-DD); vazio = o mais recente ainda não auditado"
         default: ""
+      modo:
+        description: "pendentes = refaz só as que o revisor não avaliou"
+        default: ""
   schedule:
     - cron: "40 5 * * *"   # 2h40 em Brasília, um dia por noite
 permissions:
@@ -22,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt trafilatura googlenewsdecoder
-      - run: python tools/auditar_dia.py "${{ inputs.dia }}"
+      - run: python tools/auditar_dia.py "${{ inputs.dia }}" "${{ inputs.modo }}"
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
