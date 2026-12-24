@@ -1,0 +1,270 @@
+{
+ "dia": "2026-12-23",
+ "total": 28,
+ "contagem": {
+  "publicar": 4,
+  "corrigido": 2,
+  "barrar": 22,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "mercado-energetico-guerra-entre-estados-unidos-e-ira-causara-impacto-d-19fc7c",
+   "titulo": "Mercado energético: Guerra entre Estados Unidos e Irã causará impacto duradouro, aponta IEA",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "uniao-europeia-aposta-em-know-how-industrial-na-disputa-de-robos-com-i-9e19bf",
+   "titulo": "União Europeia aposta em know-how industrial na disputa de robôs com IA",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O percentual 73% não consta nas fontes listadas (títulos apenas) e não pode ser confirmado.",
+    "[grave] corpo_pt: A fração \"um em cada cinco\" não está presente nas fontes e não pode ser confirmada.",
+    "[grave] corpo_pt: O percentual 59% não consta nas fontes listadas e não pode ser confirmado."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A União Europeia aposta em seu conhecimento industrial para avançar na corrida global de robôs integrados com inteligência artificial, segundo levantamento divulgado pelo EU Science Hub. A tecnologia, voltada para máquinas que operam no mundo físico, é vista como o próximo passo para o setor manufatureiro avançado.",
+     "Dados do mapeamento indicam que China, Estados Unidos e União Europeia concentram a maior parte das empresas globais do setor. Entre os principais investidores em pesquisa e desenvolvimento, há participação significativa de empresas que integram o segmento de manufatura avançada com atuação em robótica ou inteligência artificial.",
+     "Enquanto o bloco europeu demonstra força tecnológica em áreas como automotivo, saúde, aeroespacial e defesa, os Estados Unidos lideram em volume de investimentos empresariais. A China, por sua vez, destaca-se na implementação prática, possuindo uma parcela relevante das instalações mundiais de robôs."
+    ]
+   }
+  },
+  {
+   "slug": "alemanha-prende-dois-letoes-suspeitos-de-plano-de-incendio-contra-fabr-410ad6",
+   "titulo": "Alemanha prende dois letões suspeitos de plano de incêndio contra fabricante de peças para drones da Ucrânia",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "china-avalia-restricoes-a-terras-raras-em-disputa-com-os-eua-1d4b1c",
+   "titulo": "China avalia restrições a terras raras em disputa com os EUA",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: Os números 91% e 94% não aparecem no material fornecido (apenas os títulos das fontes). O alerta automático confirmou que esses números não estão no material. Incluir dados estatísticos específicos que não constam nas fontes citadas viola a regra de não inventar fatos/números.",
+    "[grave] sabemos_pt: O número 91% não está presente no material das fontes. Não pode ser listado como fato sabido/confirmado sem base no material."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A China está considerando implementar restrições mais amplas à exportação de terras raras, segundo informações divulgadas pela agência Reuters com base em fontes ligadas ao assunto. A medida é analisada como uma resposta direta a um projeto de lei de chips proposto pelos Estados Unidos.",
+     "Até o momento, não foram divulgados detalhes específicos sobre quais materiais exatos sofrerão as proibições ou qual será o cronograma de implementação das possíveis restrições pelo governo chinês."
+    ],
+    "sabemos_pt": [
+     "A Reuters informou, citando fontes, que a China está avaliando restrições mais amplas à exportação de terras raras.",
+     "A discussão ocorre no contexto de um impasse sobre o projeto de lei de chips dos Estados Unidos."
+    ]
+   }
+  },
+  {
+   "slug": "russia-atinge-kiev-e-zaporizhzhia-horas-antes-de-tregua-de-natal-9b16d9",
+   "titulo": "Cessar-fogo entre Rússia e Ucrânia tem início e Trump pede cumprimento da trégua",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "inflacao-pce-dos-eua-sobe-0-1-em-novembro-e-acumula-3-8-no-ano-309df5",
+   "titulo": "Inflação PCE dos EUA sobe 0,1% em novembro e acumula 3,8% no ano",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "axia-energia-aprova-resgate-de-r-2-2-bi-em-acoes-preferenciais-classe-a28151",
+   "titulo": "Axia Energia aprova resgate de R$ 2,2 bi em ações preferenciais classe C",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "brasil-e-eua-chegam-a-acordo-para-normalizar-embaixadores-apos-meses-d-752e5f",
+   "titulo": "Brasil e EUA chegam a acordo para normalizar embaixadores após meses de impasse",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-anuncia-rui-costa-para-o-ministerio-de-minas-e-energia-671ff4",
+   "titulo": "Governo anuncia Rui Costa para o Ministério de Minas e Energia",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petrobras-assina-contrato-com-yinson-para-construcao-do-fpso-p-88-c91041",
+   "titulo": "Petrobras assina contrato com Yinson para construção do FPSO P-88",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "dolar-opera-em-alta-moderada-e-mercado-monitora-equipe-de-luiz-carlos-2cee5c",
+   "titulo": "Dólar opera em alta moderada e mercado monitora equipe de Luiz Carlos Trabuco",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-fluxo-cambial-brasileiro-fica-negativo-em-us-2-634-bi-at-de708e",
+   "titulo": "Banco Central: Fluxo cambial brasileiro fica negativo em US$ 2,634 bi até 18 de dezembro",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "lula-anuncia-camilo-santana-para-a-casa-civil-e-mais-oito-ministros-pa-2d0e7c",
+   "titulo": "Lula anuncia Camilo Santana para a Casa Civil e mais oito ministros para 2027",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "cvm-amplia-limite-de-rlp-para-20-em-minicontratos-do-ibovespa-33e3ee",
+   "titulo": "CVM amplia limite de RLP para 20% em minicontratos do Ibovespa",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "credito-imobiliario-com-poupanca-cresce-27-em-novembro-19a04a",
+   "titulo": "Crédito imobiliário com poupança cresce 27% em novembro",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petroleo-ataques-de-drones-atingem-petroleiros-perto-do-iraque-846c8d",
+   "titulo": "Petróleo: Ataques de drones atingem petroleiros perto do Iraque",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "lula-assina-decreto-de-indulto-de-natal-com-exclusao-de-condenados-por-bb929c",
+   "titulo": "Indulto de Natal de 2026 contempla mulheres, pessoas com deficiência e portadores de HIV",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ucrania-sinaliza-disposicao-para-prorrogar-cessar-fogo-alem-do-periodo-3558d3",
+   "titulo": "Ucrânia sinaliza disposição para prorrogar cessar-fogo além do período festivo",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "afeganistao-e-paquistao-relatam-ataques-aereos-cruzados-em-fronteira-cf7d05",
+   "titulo": "Afeganistão e Paquistão relatam ataques aéreos cruzados em fronteira",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-e-china-prorrogam-tregua-comercial-por-seis-meses-ae3ef3",
+   "titulo": "EUA e China prorrogam trégua comercial por seis meses",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "cury-aprova-distribuicao-de-r-120-milhoes-em-dividendos-intercalares-72f6d4",
+   "titulo": "Cury aprova distribuição de R$ 120 milhões em dividendos intercalares",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-23",
+   "titulo": "Ibovespa sobe a 166.987 pontos com foco na equipe econômica",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-regulamenta-licenca-paternidade-estendida-e-salario-paternidad-4228a8",
+   "titulo": "Governo regulamenta licença-paternidade estendida e salário-paternidade",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fortescue-conclui-negociacoes-de-minerio-com-a-china-e-mantem-projecao-a9b1f3",
+   "titulo": "Fortescue conclui negociações de minério com a China e mantém projeção para 2027",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
