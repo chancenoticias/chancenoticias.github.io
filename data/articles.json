@@ -80566,6 +80566,12 @@
     "titulo": "BC e CVM vão coordenar ações de regulação e supervisão de ativos tokenizados e cripto",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQemtLMmVsbVp1aXJkVXpEVFk0c1VsSS1IRHJESWJHX3V2eHVkQVM0c0QtTEVjb3RpQ3padmY3SGozT1JRMGhyQm5TUjZ3U1E2U2dDQVQ4MHBUbE5aNk5PTHVERFVVT0dER0pVOGw2QmFVaS1POVpxR2tVRnN4SHBOMEZaZVZCb1Z5Sk5Ccy1yMHhJZU9LNW5LM2xlV2ZIeWNzeHRES2dBdDAxT0RNTXNqMXFKR3Uwa01sSktDNlRNVU1OYzNIZXExanZ6NmdGY0NWV2tlUGQtYjNEUXZaaHU4NlpMWHnSAfMBQVVfeXFMT3c3THJPeGlXc2RLNzJYa0ZMVE14OGtQWHFqaDN0NFR4QWtlbXotVVdnZDYzMk1iNGR4YkIzWG1YejhURHhDZm1LNGpHOGJZekZmYk1scDZzOE03RXJ6MFYzS3hVSkZHSHBkNnl2aGk2SG1jU01MS2MxTGZ3eFVFZ05HUkczdms2OWtwbk95RWJpZWNQbGVJbVZGYTQxNHRrZ3NLQnZWbEo1OG5yZWpjYnc4UHoxcmtuYm1HUzdWakxLcFVjZEpMYVdZZXN3cFNOWnlDeWVJQi1Cb3A3TkhYUkE4NjhwUWVwb0c4UXBNSGhWYXZv?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "BC será observador em piloto de tokens da CVM",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQakRvMF9JRFEyczZqa0ZNWDFlNFVZQkIyQmZQbFhOVjl5REd1STJIV0JwY0cwcGhBaEk5cUFDdzF0Q3pfa1I5Y3VTQi0yMW43dDJNMjNLSEM2ZmtqQ2FUVUM3QjFlSndRZG82dmgzbEg4OFBKSUtLQVN5SUF1d1hwN2xPN0tIVnFXM0NsQQ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -82274,6 +82280,12 @@
     "nome": "Money Times",
     "titulo": "Axia Energia (AXIA3) aprova resgate de 100% das ações PNC em operação de R$ 2,2 bilhões",
     "url": "https://www.moneytimes.com.br/axia-energia-axia3-aprova-resgate-de-100-das-acoes-pnc-em-operacao-de-r-22-bilhoes-lmrs/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "AXIA3: PNC saem da B3 em 29 de dezembro por R$ 49,97",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BVkN6RkgzanJ3NDJUbnNOS0xFZk9pODlCcHdVeVhoLVVaWW96LXlFY3pfOWUzM0Q1Q1BzU0tuYXNoVDFianNnQzlyaVY2Vmc1RnhfQzZYRGxnS296eFNRS1Qwb2VGUGp5Sm1udjdvUnBMREV3TklB?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -86075,6 +86087,12 @@
     "titulo": "Trump assina nova Farm Bill e associações de milho e soja dos EUA comemoram a medida",
     "url": "https://www.infomoney.com.br/mundo/trump-assina-nova-farm-bill-e-associacoes-de-milho-e-soja-dos-eua-comemoram-a-medida/",
     "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Lei agrícola dos EUA libera E15 o ano inteiro",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU2t1NzZudXY1ZS1QczdPcktVc3dSUVdJSFRGRER4TloxTzVTbzlTRmc0d2EyTTBkQTFaUXFURmhzSHVDUHJXbU50MUpNUlNOclN5ZUNkSTBYVHNTUGVSZFJBaUw2RnBia2xlVEFBUDlOZzg4R1JUclJuajZoYVg3QUhtQUNxajg?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -87269,7 +87287,7 @@
   "id": "pgr-pede-que-ministro-edson-fachin-retom-4d2228",
   "slug": "pgr-pede-que-ministro-edson-fachin-retome-relatoria-do-caso-master-no-4d2228",
   "publicado_em": "2026-12-24T17:52:57Z",
-  "atualizado_em": "2026-12-24T18:17:49Z",
+  "atualizado_em": "2026-12-24T22:18:13Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -87282,12 +87300,13 @@
   "origem": "G1",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "PGR pede que Fachin assuma relatoria do caso Master ou que Mendonça deixe o processo",
-   "linha_fina": "Procuradoria-Geral da República apresentou solicitação cautelar para evitar riscos às investigações e sugeriu novo sorteio caso o presidente do STF recuse a condução.",
+   "titulo": "PGR pede que Fachin reassuma relatoria do caso Master para evitar riscos no recesso",
+   "linha_fina": "Procuradoria-Geral da República apresentou solicitação cautelar para que o presidente do STF conduza os processos e afaste riscos de decisões monocráticas durante o período sem atividades regulares.",
    "corpo": [
-    "O procurador-geral da República, Paulo Gonet, apresentou um pedido formal nesta quinta-feira (24) para que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, assuma a relatoria de todos os processos relacionados ao caso do Banco Master na Corte.",
+    "O procurador-geral da República, Paulo Gonet, apresentou um pedido formal nesta quinta-feira (24) para que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria de todos os processos relacionados ao caso do Banco Master na Corte.",
     "A solicitação foi protocolada em caráter cautelar para definir a condução dos processos antes da conclusão de uma questão de ordem. Caso o ministro Edson Fachin recuse o encargo, a Procuradoria-Geral da República requer que o ministro André Mendonça deixe a supervisão e que um novo sorteio seja realizado para definir o comando da apuração.",
-    "A manifestação pontua que a medida é necessária para afastar eventuais riscos às apurações enquanto a discussão principal ainda estiver pendente de desfecho no plenário do Supremo."
+    "A manifestação pontua que a medida é necessária para afastar eventuais riscos às apurações enquanto a discussão principal estiver pendente de desfecho no plenário do Supremo.",
+    "Gonet argumenta que o pedido busca evitar que decisões individuais expedidas durante o recesso do Poder Judiciário, que se estende até fevereiro de 2027, comprometam a validade de toda a investigação."
    ],
    "por_que_importa": "A definição sobre a relatoria de investigações de grande repercussão no STF orienta o ritmo e a segurança jurídica de desdobramentos judiciais sensíveis, repercutindo na previsibilidade institucional e na governança regulatória.",
    "o_que_nao_se_confirmou": [
@@ -87311,32 +87330,33 @@
    ]
   },
   "en": {
-   "titulo": "Brazilian Attorney General Office asks STF President Fachin to take over Master case",
-   "linha_fina": "Prosecution filed a precautionary request to protect investigations and suggested a new random draw if the court president declines.",
+   "titulo": "Brazilian Prosecutor General Asks Supreme Court President to Take Over Master Case Relatorship",
+   "linha_fina": "PGR files a precautionary request aiming to prevent potential risks to ongoing investigations during the judiciary recess.",
    "corpo": [
-    "The Prosecutor-General of the Republic, Paulo Gonet, filed a formal request on Thursday (24) asking STF President Edson Fachin to take over the reporting duties for all processes related to the Master case.",
-    "The request was filed as a precautionary measure to define the handling of the proceedings before a procedural question is fully judged. Should Fachin decline, the prosecution asks that Justice André Mendonça step down from the case and a new random draw be held to determine leadership.",
-    "The filing states the measure is necessary to ward off potential risks to the inquiries while the main discussion remains pending before the full court."
+    "Brazil's Prosecutor-General, Paulo Gonet, formally requested on Thursday (24) that Supreme Federal Court (STF) President Edson Fachin assume the relatorship of all proceedings related to the Banco Master case.",
+    "The precautionary filing aims to establish the supervision of the cases prior to a final ruling on a procedural question. If Fachin declines, the Prosecutor-General's Office requests that Justice André Mendonça step down from supervision and a new random draw be conducted.",
+    "The filing states the measure is necessary to avert potential risks to the investigations while the primary debate remains pending before the full court.",
+    "Gonet argues the request seeks to prevent individual monocratic decisions issued during the judiciary recess, which lasts until February 2027, from compromising the validity of the entire investigation."
    ],
-   "por_que_importa": "The definition regarding the reporting justice of high-profile investigations guides the pace and legal certainty of sensitive judicial developments, impacting institutional predictability.",
+   "por_que_importa": "The definition of case supervision for high-profile investigations at the Supreme Court shapes the pace and legal certainty of sensitive judicial developments, impacting institutional predictability.",
    "o_que_nao_se_confirmou": [
     "There is still no decision from the STF or Justice Edson Fachin regarding the request filed by the PGR."
    ],
    "sabemos": [],
    "em_aberto": [
-    "Official decision by the STF on whether Fachin will take over the case or if a new draw will occur."
+    "Official STF decision regarding Fachin taking over the relatorship or holding a new random draw."
    ],
    "anote": [
     {
      "quando": "2026-12-24T14:55:00-03:00",
-     "texto": "Filing of the prosecution's request at the Supreme Federal Court."
+     "texto": "Filing of the Prosecutor-General's request at the Supreme Federal Court."
     }
    ],
    "entenda": [
-    "A precautionary measure is an urgent request made to judicial authorities to safeguard a situation before a final ruling is delivered."
+    "A precautionary measure is an urgent request made to judicial authorities to safeguard a situation or prevent irreparable harm before a definitive ruling."
    ],
    "contexto": [
-    "The reporting justice in Supreme Court proceedings concentrates the handling of investigative steps and supervision of sensitive inquiries."
+    "Case relators at the Supreme Federal Court concentrate the direction of investigative procedures, precautionary requests, and the oversight of sensitive inquiries within the court."
    ]
   },
   "chapeu": {
@@ -87408,6 +87428,12 @@
     "nome": "InfoMoney",
     "titulo": "Gonet pede que Fachin reassuma relatoria de todos os processos do caso Master no STF",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUNqRTVTbTh5NmtkQV8xMUp2Vk9mTWhKVmFUTEl5OW1CQlZMVk5oaXQtbkxMeXBLRUU2M01INVQ0OTZPU0RYV1hvcU1IRkwtV085ODYwT2EtZjJEMzB4alA0dDNWSVFPRUcyOWFER3I2NHk2MkNSMEFSUS04UTZaMXRfZXFiRmRZZm52UXhzS3M3VkdwZkVWb2NsYjBHd29ZU0FLdTR0WW1UckFsc0lRdTViUWY4MFhwdVFwclNVMTPSAcYBQVVfeXFMTWRxQWhlWGN1cG1DUGFfZG1UUE15LWlKVWtySEFCbmZYUEhtX2prYTliTEVESU9HZ1hxOURRdWx3UTFyWXJEMGpyeDFUbW0xeXhxZnZkeDZVYUhGamd0Yk9adDN6NG5uTnVrVTVUX3hsSDlJWHNJOFhBRGRfSS1KVGM3ZmJwSkxHUkZ2YmRTRzVYTFNVSWlVZnZPWktFaGRVWmlWU2ZuWGllN2hBS3h4UUFWdm5YNllpd0ZmMUVtM1dmREVYcnln?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
+    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
     "tipo": "noticia"
    }
   ],
@@ -88984,6 +89010,407 @@
     "nome": "Reuters",
     "titulo": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "snam-acerta-venda-de-unidade-de-biometan-66f8ed",
+  "slug": "snam-acerta-venda-de-unidade-de-biometano-agricola-por-us-458-milhoes-66f8ed",
+  "publicado_em": "2026-12-24T22:18:35Z",
+  "atualizado_em": "2026-12-24T22:18:35Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Reuters",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Snam acerta venda de unidade de biometano agrícola por US$ 458 milhões",
+   "linha_fina": "A empresa italiana fechou acordo para transferir o negócio para o fundo F2i e a Femo Gas.",
+   "corpo": [
+    "A Snam, da Itália, firmou um acordo para vender sua unidade de biometano agrícola, conhecida como Agri Biomethane. O valor estipulado para a transação é de 458 milhões de dólares.",
+    "Os compradores envolvidos na operação são a gestora F2i e a Femo Gas. A transação abrange os ativos e operações voltados à produção de biometano na agricultura mantidos pela companhia italiana."
+   ],
+   "por_que_importa": "Negócios no setor de biometano refletem a reconfiguração de portfólios de grandes empresas de energia em direção a fontes renováveis, alterando a dinâmica de investimentos na transição energética europeia.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A conclusão regulatória e a data efetiva do fechamento do negócio."
+   ],
+   "anote": [],
+   "entenda": [
+    "O biometano é um gás renovável purificado a partir do biogás gerado por resíduos agrícolas, animais ou orgânicos, com características semelhantes às do gás fóssil."
+   ],
+   "contexto": [
+    "A Snam atua predominantemente na infraestrutura e transporte de gás natural, expandindo sua presença para o setor de gases renováveis nos últimos anos."
+   ]
+  },
+  "en": {
+   "titulo": "Snam agrees to sell Agri Biomethane unit for $458 million",
+   "linha_fina": "The Italian company signed a deal to transfer the business to fund F2i and Femo Gas.",
+   "corpo": [
+    "Italy's Snam has signed an agreement to sell its agricultural biomethane business unit, Agri Biomethane. The transaction value is set at 458 million dollars.",
+    "The buyers involved in the operation are the fund manager F2i and Femo Gas. The deal encompasses the assets and operations focused on agricultural biomethane production held by the Italian company."
+   ],
+   "por_que_importa": "Deals in the biomethane sector reflect portfolio reshuffling by major energy companies toward renewable sources, altering investment dynamics in the European energy transition.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Regulatory approval and the definitive closing date of the transaction."
+   ],
+   "anote": [],
+   "entenda": [
+    "Biomethane is a renewable gas purified from biogas generated by agricultural, animal, or organic waste, sharing similar characteristics with fossil gas."
+   ],
+   "contexto": [
+    "Snam operates predominantly in natural gas infrastructure and transmission, expanding its presence into renewable gases in recent years."
+   ]
+  },
+  "chapeu": {
+   "pt": "Energia",
+   "en": "Energy"
+  },
+  "empresa": null,
+  "tags": [
+   "energia",
+   "fusoes-e-aquisicoes",
+   "italia",
+   "renovaveis"
+  ],
+  "entidades": [
+   "Snam",
+   "F2i",
+   "Femo Gas"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Reuters",
+    "titulo": "Italy's Snam to sell Agri Biomethane business to F2i, Femo Gas for $458 million",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjFiTmJVd3FrZDc0bzJBdDFTczNYVXRLaDByWnVickxyY2NYQ2hZbWtQQW9kbXNNeWFUZGJtTkoyNFhfWUwxUE9JY1dKYlIyMnVTOGcxRkIwTWhmZDcycG5uam1QZXlSRVZFRzlSQXdqSUhuSk5SX0dBTUFnaEt6RHpqR0hBQ0IxdURyV18zQlpsZW9hcS1LYWkzOTVRTEpWbWZDemt2SWM3RW5USFBPanpPRkk4OWExbmc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "marketscreener.com",
+    "titulo": "Italy's Snam to sell its Agri Biomethane business to F2i-Femo Gas for $458 million",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXFqS3FlRTc5WTZHNEpkYmxtN3JabkNibmotTGgway1WbzVyOXF0NmFoNW0zOUk3WWFseV9iZWlnX0RVQmJTRVh2NjJONWJrM0xGbzdXajZFd1l6V0U2TlZoQWVHQk1ZUkR5dm9DYVRYaDJWMXppZUtmQXFqR2RmVDJENEQxNHB3VFdUdktYU2VtRlVlTG9sYjNxdW4xb2Qxc3JuSVRSWC12dVh0VXVtdU9SQ1MzT1BDMWVob0hBbUwyaXhsMXV3TVlqV3hxOHM?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-trump-assina-memorando-para-barrar-e-fee7a1",
+  "slug": "eua-trump-assina-memorando-para-barrar-envio-de-empregos-qualificados-fee7a1",
+  "publicado_em": "2026-12-24T22:19:00Z",
+  "atualizado_em": "2026-12-24T22:19:00Z",
+  "tema": "economia",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA: Trump assina memorando para barrar envio de empregos qualificados ao exterior",
+   "linha_fina": "Medida busca adotar barreiras contra a transferência de postos de trabalho de nível superior para fora do país.",
+   "corpo": [
+    "O presidente dos EUA, Donald Trump, assinou um memorando com o objetivo de buscar mecanismos para impedir a transferência para o exterior de empregos qualificados, conhecidos como postos de nível superior ou administrativo.",
+    "A iniciativa oficializa diretrizes voltadas para a análise de práticas de empresas e prestadores de serviços que optam por deslocar essas funções para outros países."
+   ],
+   "por_que_importa": "Medidas protecionistas e de restrição à exportação de serviços e postos de trabalho nos Estados Unidos podem alterar custos operacionais de corporações globais e influenciar fluxos de investimento internacional e cadeias de suprimento.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A eficácia, o impacto econômico exato e o formato da implementação prática das medidas anunciadas no memorando ainda dependem de desdobramentos futuros."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "A discussão sobre a relocalização de empregos e a proteção da mão de obra doméstica é um tema recorrente na pauta econômica e comercial norte-americana, com foco em incentivar a retenção de atividades produtivas e de serviços dentro do território nacional."
+   ]
+  },
+  "en": {
+   "titulo": "US: Trump signs memo to curb offshoring of skilled jobs",
+   "linha_fina": "The measure aims to explore ways to prevent the transfer of white-collar positions abroad.",
+   "corpo": [
+    "US President Donald Trump signed a memorandum aimed at finding ways to prevent the transfer of skilled, white-collar jobs to foreign countries.",
+    "The initiative establishes guidelines directed at reviewing practices by companies and service providers that choose to relocate these positions overseas."
+   ],
+   "por_que_importa": "Protectionist measures and restrictions on the export of services and jobs in the United States can alter operating costs for global corporations and influence international investment flows and supply chains.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The effectiveness, exact economic impact, and practical implementation format of the measures announced in the memorandum still depend on future developments."
+   ],
+   "anote": [],
+   "entenda": [],
+   "contexto": [
+    "The debate over job offshoring and domestic labor protection is a recurring theme in the US economic and trade agenda, focused on encouraging the retention of productive and service activities within the national territory."
+   ]
+  },
+  "chapeu": {
+   "pt": "Empregos",
+   "en": "Jobs"
+  },
+  "empresa": null,
+  "tags": [
+   "empregos",
+   "eua",
+   "trabalho",
+   "comercio",
+   "donald-trump"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Estados Unidos"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+    "url": "https://www.infomoney.com.br/mundo/trump-assina-memorando-para-impedir-a-transferencia-de-empregos-qualificados/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Trump assina memorando para impedir a transferência de empregos qualificados",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdFpWcWlqZkhZUVMtVDdTYmZzUU04TVBhS2hDYVJrYUZncXdKeXRxTm5EVjFjbXZ5Q1IyQllaTUJLbUZoNmdsVFZQQ3MxTjZBQkxZbWViUUhoSHZndHNLcE1JOFQyS1Nza3hoM0x3dnpxMXhucURMVFd5TklSZGFnSWR4TGxiY0JGSDNOamZiSm41REg0bHM2dHZtWnVpTFVWQW1oUUJHVkx2UDdWNmdNd2VR0gG3AUFVX3lxTE95bnhIaGp2UTBLVHRac243MVhJczNxMkhCanJJeDE1R0JHa25GNjJreG53aGFrb3QtMFRTeXk0bGF2b0xsM0RISnpqSUlNdzdnalpwYlVRYkJ0dVNDVGVyOWh2dTNCeXJILTRpN3pheWd1TVF0RE5MRDFqd2dJdzZGcUNCYnVkeW1JWnBKUFAtZkVaS3VNaVhiRS15ZDNYaUdvMjJtWmJBeDVjbV9QU3I3VlZpcXNMQQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Trump assina memorando para buscar formas de impedir a transferência para o exterior de empregos qualificados",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQU81emVVTlBpZ2NBWVZFbXVvc3l4ZUhhcWgxRlgxOWJCVmFSX0s1dDk4c3lRM3V1WHUybmFYTV9zZGxaYnFhSVUwZTdYSmZ0V3FSbjNyVFBSd2N5bFpJdnplQ3ctVEVxTTBkckoyQ3ZRNTZnZUdWcGNiU19hbXJGRmxMbEFXXzV6MFBDWFo0a1BZUlBYWEwzNWkyTTAxSjJhbGJ2YUx4NTJMX2szc3ZJdHJCTnc4QkhBWGQ2Z1pRczBBdXZKelNkdC1JLUxUcmQ4STZMTHYwaEdGWXd2UWpYU3FXS29jOHZsc0VRaWx0ZU5pVlQ3QTdpUnJiTVdmTUpXY25zNEI0Xzk?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-trump-diz-que-vai-aprovar-restricoes-a6231a",
+  "slug": "eua-trump-diz-que-vai-aprovar-restricoes-a-chips-de-ia-para-a-china-a6231a",
+  "publicado_em": "2026-12-24T22:19:19Z",
+  "atualizado_em": "2026-12-24T22:19:19Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "NBC News",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA: Trump diz que vai aprovar restrições a chips de IA para a China",
+   "linha_fina": "Presidente afirmou que assinará o projeto de lei aprovado por unanimidade pelo Congresso.",
+   "corpo": [
+    "O presidente Donald Trump declarou que irá sancionar a nova legislação aprovada pelo Congresso que restringe o acesso da China a tecnologias avançadas de chips de inteligência artificial e a equipamentos para a fabricação desses semicondutores.",
+    "A medida restritiva foi aprovada de forma unânime pelos parlamentares norte-americanos. A iniciativa ganhou forte impulso após um escândalo envolvendo Jensen Huang, diretor-executivo da Nvidia, líder no setor de chips voltados para inteligência artificial."
+   ],
+   "por_que_importa": "O endurecimento das restrições tecnológicas entre as duas maiores economias globais afeta a cadeia global de suprimentos de semicondutores, podendo alterar custos e fluxos de investimento em tecnologia.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A data exata da sanção presidencial do projeto de lei."
+   ],
+   "anote": [],
+   "entenda": [
+    "Chips de inteligência artificial são processadores de alto desempenho essenciais para treinar e rodar modelos avançados de tecnologia, dependendo de cadeias globais de suprimento altamente especializadas."
+   ],
+   "contexto": [
+    "O controle de exportações de semicondutores tem sido utilizado por Washington como ferramenta de segurança nacional para limitar o desenvolvimento tecnológico de concorrentes estratégicos como a China."
+   ]
+  },
+  "en": {
+   "titulo": "US: Trump says he will approve AI chip restrictions for China",
+   "linha_fina": "President stated he will sign the bill unanimously passed by Congress.",
+   "corpo": [
+    "President Donald Trump stated that he will sign the new legislation passed by Congress restricting China's access to advanced artificial intelligence chip technologies and semiconductor manufacturing equipment.",
+    "The restrictive measure was unanimously approved by US lawmakers. The initiative gained strong momentum following a scandal involving Jensen Huang, CEO of Nvidia, a leader in AI chips."
+   ],
+   "por_que_importa": "The tightening of technological restrictions between the world's two largest economies impacts the global semiconductor supply chain, potentially altering technology costs and investment flows.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact date for the presidential signing of the bill."
+   ],
+   "anote": [],
+   "entenda": [
+    "AI chips are high-performance processors essential for training and running advanced technology models, relying on highly specialized global supply chains."
+   ],
+   "contexto": [
+    "Semiconductor export controls have been used by Washington as a national security tool to limit the technological development of strategic competitors like China."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "eua",
+   "china",
+   "chips",
+   "tecnologia",
+   "inteligencia-artificial"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Congresso dos EUA",
+   "Jensen Huang",
+   "Nvidia",
+   "China"
+  ],
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "The Guardian World",
+    "titulo": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "VOA - Voice of America English News",
+    "titulo": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcE1YekcyZjdmT1JCX0FWZm5pYjFGcWxiYTctLXpvUGhRU09peDJkUE1JZHJYYXRrNHhYUGt6MTYtdFg1amdRSzlWTVJZMk8yaGsyWWVZRjZNUG5oSmloY2hzQkFGQkNjN3c4cHFFMVJvV0VkY0hsNGRwcnRkX3lSVTBlWnlnRWVxd20tYWZ4S0J4bEVkR1lja3JOZnRLYmVGZG1GR2VzUEQyTkFOQkRVc1hMNUFPdzFvcUlZbUw3MGxkUmJMajlGcU1rc0ZDQXV1alFSOEVBUElBeFhhcGVUYW1BenZSVzJCSlpxM3NR0gHwAUFVX3lxTFBFV2JrUmt0cXNNU2Q5ZURDY2hnUWlLSWVtZmhueWlWa1ZqdmVGTnpnYlF3UzlwdzJ3VVo5MVloRXdyWjN0UjVDaDlpSU9RZkFKREVXNTZUZkkwSHY0eldNeU5LM3ZXQkV3NmVJLVkwSHpscFNRSml0S2JZRThQdXZTaW4xWHY0T1lHckJvb1haVWs5NHphVmh3cW1DS3B5eWp3V3BYV2dMcE5uU09QOFkxbVVjTTdjM1VLbjA1cld4OFRuQlpOQUM0WlpDR0V3VmNDc1dqOHU0S0pCbDZVNHM2T0FfQUVZRHEzLVdrVkZHZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "petrobras-investe-em-parceria-com-edf-pa-bc0bd2",
+  "slug": "petrobras-investe-em-parceria-com-edf-para-parque-eolico-na-bahia-bc0bd2",
+  "publicado_em": "2026-12-24T22:19:44Z",
+  "atualizado_em": "2026-12-24T22:19:44Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petrobras investe em parceria com EDF para parque eólico na Bahia",
+   "linha_fina": "Acordo prevê participação de 50% da estatal brasileira em projeto de energia renovável com aporte total de R$ 1,2 bilhão.",
+   "corpo": [
+    "A Petrobras firmou um acordo com a empresa francesa EDF para a construção de um parque eólico no estado da Bahia. O projeto conjunto prevê investimentos totais da ordem de R$ 1,2 bilhão.",
+    "Pela estrutura do acordo, a estatal brasileira terá participação de 50% no empreendimento voltado à geração de energia renovável."
+   ],
+   "por_que_importa": "A iniciativa amplia a presença da estatal no setor de energias renováveis, diversificando o portfólio de geração e alinhando-se a diretrizes globais de transição energética.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Cronograma detalhado de conclusão e operação comercial da usina eólica."
+   ],
+   "anote": [],
+   "entenda": [
+    "Parque eólico é uma instalação com múltiplas turbinas movidas pela força do vento para gerar eletricidade limpa."
+   ],
+   "contexto": [
+    "O investimento de R$ 1,2 bilhão integra os esforços recentes de grandes petroleiras na diversificação de matrizes energéticas limpas."
+   ]
+  },
+  "en": {
+   "titulo": "Petrobras invests in EDF partnership for Bahia wind farm",
+   "linha_fina": "Agreement establishes a 50% stake for the Brazilian state-run oil company in a renewable energy project totaling R$ 1.2 billion.",
+   "corpo": [
+    "Petrobras has signed an agreement with French company EDF to build a wind farm in the state of Bahia. The joint project involves total investments estimated at R$ 1.2 billion.",
+    "Under the terms of the agreement, the Brazilian state-run company will hold a 50% stake in the renewable energy generation venture."
+   ],
+   "por_que_importa": "The initiative expands the state-owned company's presence in the renewable energy sector, diversifying its generation portfolio and aligning with global energy transition guidelines.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Detailed schedule for completion and commercial operation of the wind plant."
+   ],
+   "anote": [],
+   "entenda": [
+    "A wind farm is a facility with multiple turbines powered by wind to generate clean electricity."
+   ],
+   "contexto": [
+    "The R$ 1.2 billion investment is part of recent efforts by major oil companies to diversify into clean energy matrices."
+   ]
+  },
+  "chapeu": {
+   "pt": "PETR4 · Parceria estratégica",
+   "en": "PETR4 · Strategic partnership"
+  },
+  "empresa": "PETR4",
+  "tags": [
+   "petrobras",
+   "energia",
+   "bahia",
+   "edf"
+  ],
+  "entidades": [
+   "Petrobras",
+   "EDF"
+  ],
+  "foto": {
+   "id": "energia-eolica",
+   "arquivo": "energia-eolica.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Turbinas eólicas (energia renovável)",
+   "credito": "Foto: Crisco 1492 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Wind_turbines_along_North_Middle_Road,_Essex_County,_Ontario,_2025-06-29.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Petrobras (PETR4) entra com 50% em parque eólico na Bahia",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzB1czlLN2tKdVBIR0FNTzNMb1dyTzE3MEhYQ1ZMcFJuQzN1eXpudThmWVduQVBRZTdjQnBFdURfY3FhU0VydGZGblQzOHJPU21jZXU5QU1XYTJrNE5KTXlYaXZfTjRFR2pEY0VSX0lSRnZubXJJN3FwUE5BSUwzRlhqdU4?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "Petrobras acerta volta ao setor eólico com EDF em usina de R$ 1,2 bilhão na Bahia",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOejE2anNiYWhZZllrQzhyMWQ1UFZEUDVXYXBVNkNGR09sUVJCY0lha0ZQa1ZQUm13UFlpUWxNQS1NUjM3THVtWkF6OHNpLVZaVEplX3J6U0VmS1N6Y2w1Um92VUg2cGxSX2R4WWNZZzlRUWRzVDRieWs0OGFxN3VxUE4wbjhEV3ROME45NG5iWktiVzBtZTNvcGNUcDNQaDZXM1BieWt1bGxjbnVpUmVqbWhtWi1jQQ?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Guia do Investidor",
+    "titulo": "Petrobras (PETR4) investe R$ 1,2 bi em parque eólico na Bahia",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWViWnUxOU4wbm1Lc0p5UERLbFFiZUlVcWpOZ0p4eDE1SHM1aG1HVjdKTkJmVXg5Ym9NbkVnWUhrdGtvU1VlQlg2Z1lMb3A5a0ZuSzhkQ3pmbXhpbEhLYk9rZVdpeGloaTdRcGxkb2JHQTBocFBfUUkxMmFJSWoyZ01qSFo0dUVLeGYxZ19XUGo0WVE?oc=5",
     "tipo": "checagem"
    }
   ],
