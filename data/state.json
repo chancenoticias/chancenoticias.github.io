@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 200,
-  "com_busca": 11
+  "chamadas": 218,
+  "com_busca": 13
  },
  "editorial": {
   "pendentes": {
@@ -8283,7 +8283,63 @@
   "a8ef5890386c6ce4": "2026-12-24T16:17:50Z",
   "c5f8f3a069613de0": "2026-12-24T16:17:50Z",
   "1d21dfdbfde2c3c2": "2026-12-24T16:17:51Z",
-  "1c0242ce1bcdb1cb": "2026-12-24T16:17:51Z"
+  "1c0242ce1bcdb1cb": "2026-12-24T16:17:51Z",
+  "774e9dae8e69fc14": "2026-12-24T16:47:22Z",
+  "3f5b9e423e8cf57d": "2026-12-24T16:47:22Z",
+  "21cd4833108cfbc7": "2026-12-24T16:47:28Z",
+  "b18840efcb72468c": "2026-12-24T16:47:29Z",
+  "780bbcbd347f1b11": "2026-12-24T16:47:30Z",
+  "855bd064aaf8d54c": "2026-12-24T16:47:30Z",
+  "1a07b351a5777aea": "2026-12-24T16:47:31Z",
+  "17ba1bfde9f623cc": "2026-12-24T16:47:31Z",
+  "0565e71d51f4e58a": "2026-12-24T16:47:31Z",
+  "d0d11c347f80e8de": "2026-12-24T16:47:31Z",
+  "8de3bfac3a4a03bc": "2026-12-24T16:47:31Z",
+  "a936caf0ad929678": "2026-12-24T16:47:31Z",
+  "5a6efab40ef79c17": "2026-12-24T16:47:32Z",
+  "f8a2e9bd7902cef6": "2026-12-24T16:47:32Z",
+  "9ca099673d25fa16": "2026-12-24T16:47:32Z",
+  "a9008798b4514e6f": "2026-12-24T16:47:32Z",
+  "fbb6c1cee930b597": "2026-12-24T16:47:32Z",
+  "57b6b966331fb4fd": "2026-12-24T16:47:32Z",
+  "a644ba9a681bd4b2": "2026-12-24T16:47:32Z",
+  "b8e90cc821f2a1e2": "2026-12-24T16:47:32Z",
+  "81df619ec3ba32c4": "2026-12-24T16:47:32Z",
+  "46fe92eaa72d40e7": "2026-12-24T16:47:32Z",
+  "10240f7caf4ad122": "2026-12-24T16:47:32Z",
+  "03db1fe9c200db9f": "2026-12-24T16:47:32Z",
+  "a27407200031effb": "2026-12-24T16:47:32Z",
+  "72bc87651d5ba9dd": "2026-12-24T16:47:32Z",
+  "d36c9c633ebfc470": "2026-12-24T16:47:32Z",
+  "52aa14d5373f32cd": "2026-12-24T16:47:32Z",
+  "37d6a788b37f0dbd": "2026-12-24T16:47:32Z",
+  "ff12d5f13718dd4b": "2026-12-24T16:47:32Z",
+  "2ebc32a23aac41e6": "2026-12-24T16:47:32Z",
+  "bbb0eaaf2244a516": "2026-12-24T16:47:32Z",
+  "9e1432e13732c01c": "2026-12-24T16:47:32Z",
+  "f436e24f547ed4e8": "2026-12-24T16:47:32Z",
+  "44fb2ecedec57149": "2026-12-24T16:47:32Z",
+  "7c38e8c529c39b08": "2026-12-24T16:47:32Z",
+  "49405a5c451ea9bf": "2026-12-24T16:47:32Z",
+  "9e2f4e100eb7a9ce": "2026-12-24T16:47:32Z",
+  "c1a39be2c6ff9f0e": "2026-12-24T16:47:32Z",
+  "f1f949dcf7c019fb": "2026-12-24T16:47:32Z",
+  "c94ddc06cae24ef8": "2026-12-24T16:47:32Z",
+  "e776e4ba5e8e67d3": "2026-12-24T16:47:32Z",
+  "7b3734ebf958ae5f": "2026-12-24T16:47:32Z",
+  "d7127095adb06e51": "2026-12-24T16:47:32Z",
+  "493c4ba9842f21d5": "2026-12-24T16:47:32Z",
+  "4f5fba7797b9c8f3": "2026-12-24T16:47:32Z",
+  "8dcfd4a59e63f630": "2026-12-24T16:47:32Z",
+  "65ade64814802539": "2026-12-24T16:47:32Z",
+  "53497f74573fdb26": "2026-12-24T16:47:32Z",
+  "332bac0213265f22": "2026-12-24T16:47:33Z",
+  "e95e4cb9f8eb680b": "2026-12-24T16:47:33Z",
+  "649b25d295bd1ba7": "2026-12-24T16:47:33Z",
+  "c5400f589b490ab8": "2026-12-24T16:47:34Z",
+  "8979acfd90450575": "2026-12-24T16:47:34Z",
+  "6d9ff1e839c1cacd": "2026-12-24T16:47:34Z",
+  "4209e07a807102e2": "2026-12-24T16:47:34Z"
  },
  "pool": [
   {
@@ -8515,18 +8571,6 @@
    "region": "brasil"
   },
   {
-   "id": "a4adbeef62115e76",
-   "title": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
-   "summary": "Celina Leão faz pronunciamento em 24 de dezembro, junto ao presidente do BRB, Nelson Souza TV Globo O presidente do Banco de Brasília (BRB), Nelson Souza, disse na manhã desta quinta-feira (24) que a previsão é que o balanço do banco, pendente desde 2025, seja publicado até o final de janeiro de 2027. O pronunciamento aconteceu em entrevista coletiva junto a governadora do DF, Celina Leão. \"Nós estamos com a meta publicar [o balanço] ainda em janeiro, agora no início do ano, no final de janeiro\", disse. A governadora ainda disse que, com a aprovação do projeto que cria uma empresa pública para",
-   "date": "2026-12-24T14:05:11Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "332843c1518c4a14",
    "title": "Custo de vida sobe 5,11% na Grande SP em 12 meses, diz FecomercioSP",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/custo-de-vida-sobe-511-na-grande-sp-em-12-meses-diz-fecomerciosp.shtml",
@@ -8575,54 +8619,6 @@
    "region": "brasil"
   },
   {
-   "id": "1ba3931423d142d8",
-   "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
-   "link": "https://www.infomoney.com.br/mercados/presidente-do-brb-diz-que-balanco-atrasado-de-2025-sera-divulgado-ate-fim-de-janeiro/",
-   "summary": "Nelson Souza explicou que o atraso na prestação de contas de 2025 ocorreu pelo cumprimento das exigências de resolução do Banco Central The post Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro appeared first on InfoMoney .",
-   "date": "2026-12-24T15:41:52Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d65d83f37cbfd04c",
-   "title": "Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União",
-   "link": "https://www.infomoney.com.br/economia/fazenda-consolida-regras-e-detalha-normas-para-estados-abaterem-dividas-com-uniao/",
-   "summary": "Portaria estabelece que os saldos devedores das dívidas refinanciadas serão atualizados mensalmente pelo IPCA e mantém as garantias previstas nos contratos originais The post Fazenda consolida regras e detalha normas para Estados abaterem dívidas com União appeared first on InfoMoney .",
-   "date": "2026-12-24T15:20:46Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "8d2e1595e0e64831",
-   "title": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSlVJUzkxR0x5eUcwTmR1R2F2dHFwelFocnVqcGdqRG1mWU44MzhFbTU5bHR0LUxNQVZuUDF6WEhSNGV1cEdCaldpZm1kenBWaTh6d1lWZEt3dGl0dWgzR25PQmV0bEdvM193R2p1MGlwRDRIdXBNazd0cHpIeGJUbFctNUtfZUJDX291WkJxSTl2NWRRcUs1X3NMdi1kcXpOQ1l3bDVqeTFVWWJuM3R5cnlPOUdnWmFVSFNiMWw0OG3SAcYBQVVfeXFMTkxrRnJvMDRYUjBBM2FLOUQ5UmNLY2IzdmQ1bkVWei1waTZ1Yy1WdlRwT3lkaElQYTZMYUkwaEdOUVlvX2V1ZlNqeFdPNVZXd1B2UXJIdEV3TkJrUDM4aE4yS1FBMDZ4VEEzWmRzWnAxS3NEc3BsWjBtek5fUldUMmluRFZ3RTJ6UHM0M3hFWDdwc2Qta3N1bzJ4Nm9MblVqSzVQM1lKa2l0cHlIQUV3Vk1ITHFwd29heFY1aHFMLWp0elZ1SU9n?oc=5",
-   "summary": "Presidente do BRB diz que balanço atrasado de 2025 será divulgado até fim de janeiro InfoMoney",
-   "date": "2026-12-24T15:41:52Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "71029f1006d80d9b",
-   "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-   "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-   "summary": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano. “O governo brasileiro, tendo em vista os princípios constitucionais da não intervenção e da autodeterminação, repudia as recentes declarações de autoridades estadunidenses alusivas ao uso da força contra Cuba”, afirma o Palácio do Planalto. Para o governo federal, os exercícios militares estadunidenses se somam ao bloqueio econômico “imposto",
-   "date": "2026-12-24T15:17:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "dad0dfc0b0f060d3",
    "title": "Governo divulga novo calendário de pagamento do Bolsa Família; veja datas",
    "link": "https://g1.globo.com/economia/noticia/2026/12/24/governo-divulga-novo-calendario-de-pagamento-do-bolsa-familia-veja-datas.ghtml",
@@ -8647,18 +8643,6 @@
    "region": "brasil"
   },
   {
-   "id": "93f53e089ae38e10",
-   "title": "Ajuste fiscal que faz o PIB crescer não é mito",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/ajuste-fiscal-que-faz-o-pib-crescer-nao-e-mito.shtml",
-   "summary": "Um ajuste fiscal pode elevar o PIB (Produto Interno Bruto), em vez de reduzi-lo? A pergunta voltou ao debate com a Carta do Ibre de dezembro , baseada em um exercício que preparei a partir da trajetória sinalizada no Orçamento de 2027: levar o resultado primário de um déficit de cerca de 0,5% do PIB em 2026 para um superávit de 1,5% em 2030, um esforço de ajuste fiscal de 2 pontos percentuais em quatro anos. Leia mais (12/24/2026 - 12h46)",
-   "date": "2026-12-24T15:46:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "32bff76c726eb60e",
    "title": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
@@ -8667,18 +8651,6 @@
    "publisher": "Folha Poder",
    "feed": "Folha Poder",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6a49eaa0e4006825",
-   "title": "Sensação térmica no Rio pode chegar a 44°C e SP deve registrar novo recorde de calor",
-   "link": "https://www.infomoney.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-e-sp-deve-registrar-novo-recorde-de-calor/",
-   "summary": "Na quarta, o Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de grande perigo por conta do calor extremo que atinge diversas regiões do Brasil The post Sensação térmica no Rio pode chegar a 44°C e SP deve registrar novo recorde de calor appeared first on InfoMoney .",
-   "date": "2026-12-24T16:17:26Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -8707,18 +8679,6 @@
    "region": "brasil"
   },
   {
-   "id": "e5b064b2640a18b4",
-   "title": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
-   "link": "https://www.infomoney.com.br/mercados/prio-anuncia-r-115-bilhao-em-dividendos-e-bancos-veem-retorno-de-ate-20-em-2027/",
-   "summary": "Goldman Sachs, Morgan Stanley e Bradesco BBI avaliam positivamente distribuição de proventos e novo programa de recompra; petroleira está entre as preferidas para 2027 The post PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027 appeared first on InfoMoney .",
-   "date": "2026-12-24T16:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a6231b92bd42628e",
    "title": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHVLSWlKR0pxdk9lX1pJQm5YdGNyUkd4S3hsX3lMUGM2aG85cVp4ekJacVB5X0Fuc2dXa2w0dndzakIzTUhfVVdRaHFBWVlvcmJMZ0I0Q3A4SjVUR0Q3NTMxRklPRElXa2oxQ243ZFBNNFJCUzQ2NTZReHJOMTgyTTRMTmUzczdMTUVKczFRYW5kdENqdm9YN1M5TkdueVZJeXQ5WlVwUjlBamhhOV9SSjAxVEpPQjhlQzBhMNIBwgFBVV95cUxPdGhkRF9ocE5vVW16dUxNdlFjcWwyb0QyU0FRTnFqaXF5clVzRjVHX3Vvd3Mzb0o1cnlMeHpDNGZNSDE5S1NKMzBpRlVTWm1abWg2X1ZpdmhLcWtHcVBTVV9vRVZ2TEVWRmwycUJMZmFpWGI1c0pZQ2Jtc1REM2F1YWdfbEJqTUIzSnVDTkJPTEtEeVh2NmRQNkhVV01xWjFvckhTOEJBOXlYOE9lQ3d2VDlBVDZsVXpsV1RBWlFlZzNqUQ?oc=5",
@@ -8731,30 +8691,6 @@
    "region": "brasil"
   },
   {
-   "id": "bab81e8fd323b016",
-   "title": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmJMWHQyT2drRHQzQ25SS3hoYzBBRlpLYm1aclJUVzlsYXRlUnlhejNPRDgwbTQ3R0JpM1NteEVwMDJ3a2kwaU5PaXQzVFI4VW9nSHpXblBIS2lRdXlsQ09CTHlFbFZWN1dIektfZWhWUnhoa29GY2JJdGNzNTlPbGFvZUVLaWhjYmZYYmlUekZ5cXQ5MnVDeXZEOF8xdkc1QUZtQlNLWFFPZGVGb1ZTZG9ablB6VXBBQXfSAb8BQVVfeXFMTk9EQUpaMFU0M1RsQlNzOXAxUWVVR0ZIYksySmxwSmZMUk9HclowUlFEenBNREZJUlNZSnhhRkltRkdwVkxNcThYYWVXNVF3QV9YU0l3elk0aWVmVWRCRkFvYzBDdVhjdXB2Q0FMVWRLRGIybzR3SlRUYlF1VjhXN19lZjBxaGx1NURSYW0zWTZSX1NEbTZBMnVKZ0JPVUI4RDhGRklNSWttdlYxdFZScFUxeC1rVGpYck9yQ1U2RTg?oc=5",
-   "summary": "PRIO anuncia R$ 1,15 bilhão em dividendos e bancos veem retorno de até 20% em 2027 InfoMoney",
-   "date": "2026-12-24T16:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "30721d1d77ffe3e8",
-   "title": "LME further cuts aluminium backwardation cap in response to squeeze",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX0Jta0VCcVpEV203V1Jsd2t0djBJV2JhbVJZMlNUM0Q3QUtYRF82VUNWWnctb3RqWHl6cXZnN2RFZWJ0TUJrWjJjWVdNb0xibWd3d2tVdExMZ1dDMVM3bTNwZmxkTWlGTmU5Zy1MOFJUVF8tc2o0N0ZSR1VVLTFGclp0Y01JZ29RbTRsemVJcDVFM2Q0U213aGE5djN4a1gydTFrVlF2ZzhKQUduUlBVYmpDVUN6anQz?oc=5",
-   "summary": "LME further cuts aluminium backwardation cap in response to squeeze Reuters",
-   "date": "2026-12-24T16:11:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "1d21dfdbfde2c3c2",
    "title": "Why talk of US military action against Cuba is growing",
    "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
@@ -8765,9 +8701,153 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "21cd4833108cfbc7",
+   "title": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
+   "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
+   "summary": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundup, herbicida à base de glifosato, o agrotóxico mais usado no mundo. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Os pacientes afirmam que desenvolveram câncer após serem expostos ao produto. A empresa alemã, por sua vez, sustenta que tanto o herbicida quanto seu princípio ativo, o glifosato, são seguros e não causam a doença. O ac",
+   "date": "2026-12-24T16:45:19Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "b18840efcb72468c",
+   "title": "Conselho da Equatorial aprova investimento de R$ 3,2 bi do Itaú em subsidiária",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/conselho-da-equatorial-aprova-investimento-de-r-32-bi-do-itau-em-subsidiaria.shtml",
+   "summary": "O conselho de administração da Equatorial aprovou nesta quarta-feira (23) um acordo que prevê investimento de R$ 3,2 bilhões do Itaú Unibanco na Equatorial Distribuição . Leia mais (12/24/2026 - 13h06)",
+   "date": "2026-12-24T16:06:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "780bbcbd347f1b11",
+   "title": "Aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aristocrata-conservadora-assume-congresso-da-espanha-e-quer-restringir-uso-de-linguas-regionais.shtml",
+   "summary": "Aristocrata, ex-jornalista e uma das vozes mais combativas da direita da Espanha, Cayetana Álvarez de Toledo foi eleita na quarta-feira (23) presidente do Congresso dos Deputados da Espanha . A parlamentar do Partido Popular (PP) recebeu 186 votos, com o apoio da legenda de ultradireita Vox e da Unión del Pueblo Navarro (UPN). Sua adversária, a socialista Francina Armengol, que ocupava o cargo anteriormente, obteve 157 votos. Leia mais (12/24/2026 - 13h42)",
+   "date": "2026-12-24T16:42:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "1a07b351a5777aea",
+   "title": "Singapura apresentará acusações contra Megaspeed, empresa no centro do escândalo da Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMk5LU2xvdEFoTFRsVEpIWTRIdXJoU0FnUjFvaEY4NWZuZUdWNW8zVmtWOFpsZFdlV1NXaFAzV1dfMHduNHFwTDg3eENHVTEwZllLOUdpUVM0RlpzUjYwTHgxVkVaSTNvZDVJOHEtWW1OdXd5WDR0azRzS3NDMGxYNzN6aVoyNDFuMV9mM1FET1gzRFhVSzZkcW1JcUtkMWoySWZNZ2hKZ1BYaGd2Ulo1TjBRQTM0aTFMLWFqNU1rdGd3UjY4OXpWYkIySzFRX3dXdU1jaWpQajMycE5DZDA1R9IB7wFBVV95cUxPSHVNRFp4OUJkRi1YNUFxUjJsUWJZREV1MkZmLUhYS2NrMWFxQ2VUWlRtdTVEVkNId2ptYWpMRXVoR1F1WnJHX1lNUy1lWWhTY2lveEcwRkxnN3hvSEhqMlNMakdYeVczci03QXlqV2V2OVQ1LVMwTjBLUUxBUzBYeVdXd2VYYlpkN05YSm9hZDBkaE94VjJpREZVVDNkRVNEODMwZDZZZlVWUGlIWHJ2dFFjLVlUZjc5RDlxZG5WYUN0cnh4ZGF3SkI4OVZ4ZnRLSFZVY3psQXlMR1ZNcHgwcTY1WW8tbUxGdXdLaTRMNA?oc=5",
+   "summary": "Singapura apresentará acusações contra Megaspeed, empresa no centro do escândalo da Nvidia Valor Econômico",
+   "date": "2026-12-24T16:27:35Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "17ba1bfde9f623cc",
+   "title": "Rio aciona nível máximo de calor pela primeira vez; máxima pode chegar a 42°C nesta quinta",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbFNPd1lub21Nc2NUNmlQRWl1RmxaeG91eWRIdXhKRldjZWg0T2NWMEtDMDU2X0VGVjdETGxGQ29laXFWcXNNSVFlUHFoVGVXM3lfdmZsM240ZFpoc01VUjNQSXhHRGpNVWFqWmVjVzhIb1Z5ZG1LcmpLNlVFVzlrdjkzc2g3MWJDNldNckN5bjM5QXJYSGtUNUhtQVdUSWFtTzNYQUdCVmk4TmxQN215RkJHZHlkdXo4VENodFZxOGR4QUI1UlQ4azVNWTFxTTdSQ2J6bVVpQ3LSAecBQVVfeXFMTXhHV2pScUlMdFRLWmFJanQ5U2o2Qlc3QUd1NlBHbGVGcWNhd004LTFwaFA1aWNmWXF4WFhjS3J3cUo1bVZIaVlUUllNRmdtNk1OU18zYnJ2anRpYjFBRGEtR3pYWWVmWm56MWNVZFo2ZDNmVGVKakVfOG1QQkNlZ3RxU0g0YjRYWXlBc2RZOXJZVFhMWEJUcVRHcWdKV2o2TVMzZzNYUW01WGZjQzg3a1BnV0dHUVVXWXhyRnlpNE9lbEU0ZjNsVUlIWGlWb0NMWG1ITWRqUzZKVkhSb3EtN2wzNmRQRlow?oc=5",
+   "summary": "Rio aciona nível máximo de calor pela primeira vez; máxima pode chegar a 42°C nesta quinta Valor Econômico",
+   "date": "2026-12-24T16:32:50Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0565e71d51f4e58a",
+   "title": "Escala 5x2: feriado conta como folga?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlRCa291NEJoNlVLeWs2a0JPSDFqOWJHMlVSQTFBTGpVekIyQktNSnlXM1pmdU95YUFUQ1VySEdIUXh2dGx5TzM3TzlPNTFPVXVRc1g2S3VIdklGS1lJQ3hWbUI2LWU1cEcwTTUzZDFDWnlsNzh5ZFFYT0ozTFBGY0xpY2JwRGtOQ3phcl9JTlNndHFvdTBuNFBFRdIBqgFBVV95cUxQYVhfajdQNzJtZTM3WGhJeC1WT1ZQTXJpNm5pNVNnZkRaV05GUEZpMzJ0LXB6eWEtZUpGRTBEMnJHaE4wcWxDQjRXSmMxWjl6OW9BNjdXUHRuYVhoT19TM0xteTAyVU1Pc3NaNEF2eXpsZDNHdmM3OEFwa01xd0VTdDRKZkU5dlc2ek4wbURpN255d3FpYjBSY2hGTjAxNGFtU3hzRnRaU0ZPdw?oc=5",
+   "summary": "Escala 5x2: feriado conta como folga? Valor Econômico",
+   "date": "2026-12-24T16:31:06Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8de3bfac3a4a03bc",
+   "title": "Explosão durante funeral no Paquistão deixa ao menos 19 mortos",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNEtteUdsMEVqNDQzNDdESHZoeERkRXdwQUl0WVZwQkVOc2F1SHdKWWYxQ3ZIZ0pXRy1LWGNhOUpVdjUyeW91RWNya1VyYUtZSkRqRWI2YjJmSC1oTmxRY0liVkI5LVJkVjVrLTZaZ3FUYkhiYmxKbUlGdU93WWFlWDhuQzBsUi0yMWtDT2p4WU1ocGd1Qk1GVDlWUWFETVdEaGR1VEgyWW1tZzZsZ1dxbEtFWGFMQdIBxAFBVV95cUxQVWFQbWtLeW9ELU9JV2ZNSEY5VWpZcFhPbkdEaTFtSVlaX3JWOS1wamh6YjhVN29uOTBMcXNJZTZOTGVyY3FYMkVHREJ1MTJkN0tseEFtMWxDNWZNV29UbGFLZ294QlJEODF1OXZGbVpMLUlfUmF1RFN4WVNTOFVXOEdmM2xHTW14NWVVeXB1UzBSSll4aWpER1VfdnRyQnhPUjIycGNPLS1hSGw5QTNvT3E2SFdKdVVBSWl2Y2dQb0VLalNE?oc=5",
+   "summary": "Explosão durante funeral no Paquistão deixa ao menos 19 mortos Valor Econômico",
+   "date": "2026-12-24T16:21:45Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "649b25d295bd1ba7",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "date": "2026-12-24T16:34:28Z",
+   "publisher": "CNBC Markets",
+   "feed": "CNBC Markets",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c5400f589b490ab8",
+   "title": "Cyberattacks are driving the next big AI trade",
+   "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+   "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+   "date": "2026-12-24T16:45:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8979acfd90450575",
+   "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+   "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine.",
+   "date": "2026-12-24T16:36:17Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6d9ff1e839c1cacd",
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+   "summary": "Iran&#039;s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+   "date": "2026-12-24T16:04:11Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4209e07a807102e2",
+   "title": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+   "summary": "Jerusalem&#039;s Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+   "date": "2026-12-24T15:55:10Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-24T16:20:35Z",
+ "ultimo_ciclo": "2026-12-24T16:54:34Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10357,9 +10437,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 622,
+  "total": 626,
   "dia": "2026-12-24",
-  "hoje": 38
+  "hoje": 42
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -11735,6 +11815,24 @@
   {
    "em": "2026-12-24T15:50:59Z",
    "titulo": "Governo solicita ao Congresso retirada de 11 projetos de lei",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T16:51:08Z",
+   "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e programa de recompra de ações",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T16:54:09Z",
+   "titulo": "Ministério da Fazenda consolida regras para abatimento de dívidas estaduais",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T16:54:34Z",
+   "titulo": "Governo brasileiro repudia ameaças dos Estados Unidos contra Cuba",
    "decisao": "publicar",
    "problemas": []
   }
