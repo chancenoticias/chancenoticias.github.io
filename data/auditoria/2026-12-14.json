@@ -2,10 +2,10 @@
  "dia": "2026-12-14",
  "total": 58,
  "contagem": {
-  "publicar": 24,
-  "corrigido": 14,
-  "barrar": 20,
-  "erro": 0
+  "corrigido": 15,
+  "barrar": 7,
+  "pendente": 5,
+  "publicar": 31
  },
  "itens": [
   {
@@ -174,16 +174,6 @@
    }
   },
   {
-   "slug": "mercado-eleva-projecao-de-inflacao-para-2026-pela-quarta-semana-seguid-7830fb",
-   "titulo": "Mercado eleva projeção de inflação para 2026 pela quarta semana seguida",
-   "decisao": "barrar",
-   "textos_lidos": 2,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
    "slug": "dolar-atinge-maxima-e-reflete-expectativa-de-novas-altas-de-juros-pelo-194803",
    "titulo": "Dólar fecha a R$ 5,77 com foco fiscal e externo; Ibovespa recua ao menor nível desde janeiro",
    "decisao": "corrigido",
@@ -228,16 +218,6 @@
    "correcoes_sugeridas": {}
   },
   {
-   "slug": "ibovespa-futuro-recua-com-foco-no-g20-e-agenda-de-tecnologia-f4e088",
-   "titulo": "Ibovespa cai quase 1% e perde os 164 mil pontos com pressão de Vale e Nova York",
-   "decisao": "barrar",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
    "slug": "congresso-pauta-derrubada-de-vetos-a-reajustes-de-servidores-76bf41",
    "titulo": "Congresso pauta derrubada de vetos a reajustes de servidores",
    "decisao": "corrigido",
@@ -254,16 +234,6 @@
      "Além dos vetos, a pauta da sessão conjunta inclui a votação da Lei de Diretrizes Orçamentárias de 2027. Deputados e senadores também devem apreciar projetos de créditos especiais para órgãos do Judiciário e do Ministério Público."
     ]
    }
-  },
-  {
-   "slug": "china-credito-em-iuanes-reage-e-supera-projecoes-em-novembro-d68016",
-   "titulo": "China: Crédito em iuanes reage e supera projeções em novembro",
-   "decisao": "barrar",
-   "textos_lidos": 0,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
   },
   {
    "slug": "governo-preve-enviar-projeto-sobre-supersalarios-ao-congresso-nesta-se-56bc23",
@@ -301,16 +271,6 @@
     "[grave] corpo_pt: Os valores de consenso (2,6%) e a leitura anterior (3,1%) não estão presentes nos títulos das fontes. Embora plausível, o material fornecido não contém esses dados, tornando a afirmação não sustentada pela evidência disponível.",
     "[grave] contexto_pt: O valor de 3,1% para setembro/outubro não consta nos títulos das fontes. O material não confirma essa série histórica.",
     "motivo: O rascunho contém múltiplos fatos numéricos e contextuais (taxa de juros, percentuais de queda em energia, leituras anteriores de inflação) que não estão presentes no material de fontes fornecido (apenas títulos sobre a inflação de 2,4%). Como não é possível verificar a veracidade desses detalhes adicionais com base apenas no material disponível, e a regra proíbe inventar fatos ou números sem base no material, a matéria não pode ser publicada."
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "terras-raras-restricoes-chinesas-elevam-tensao-para-encontro-entre-xi-7f3f44",
-   "titulo": "Terras raras: Restrições chinesas elevam tensão para encontro entre Xi e Trump no G20",
-   "decisao": "barrar",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
    ],
    "correcoes_sugeridas": {}
   },
@@ -412,12 +372,30 @@
    }
   },
   {
+   "slug": "ibovespa-futuro-recua-com-foco-no-g20-e-agenda-de-tecnologia-f4e088",
+   "titulo": "Ibovespa cai quase 1% e perde os 164 mil pontos com pressão de Vale e Nova York",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material informa que o Ibovespa Futuro caía 0,38%, aos 164.965 pontos às 9h05, tratando-se de negociação em andamento (abertura), e não de fechamento ou queda de quase 1%. Além disso, a menção à Vale e Nova York no título não consta na matéria principal da InfoMoney como causa principal do índice futuro naquele momento específico.",
+    "[grave] linha_fina_pt: Trata o pregão como encerrado às 9h19 de uma segunda-feira, atribuindo uma baixa de 0,87% (número inexistente no material) e afirmando fechamento de sessão inexistente.",
+    "[grave] corpo_pt: Afirma o encerramento do pregão e valores percentuais que não constam no material de referência, que indica apenas variação de 0,38% aos 164.965 pontos nos primeiros negócios das 9h05.",
+    "[grave] titulo_en: Espelha o erro grave do título em português, tratando negociação matinal como fechamento e inventando valores.",
+    "[grave] linha_fina_en: Espelha o erro grave da linha fina em português.",
+    "[grave] corpo_en: Espelha o erro grave do corpo em português.",
+    "motivo: A matéria inteira foi redigida tratando um relatório de abertura de mercado (às 9h05) como se fosse o fechamento consolidado do dia, inventando dados de fechamento, porcentagens e o comportamento do índice, o que distorce completamente os fatos apresentados pelas fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
    "slug": "comissao-do-orcamento-aprova-relatorio-que-eleva-arrecadacao-para-2027-31fd89",
    "titulo": "Comissão do Orçamento eleva arrecadação para 2027 em R$ 15,1 bi após pacote fiscal",
    "decisao": "barrar",
    "textos_lidos": 0,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "[grave] corpo_pt: O número 52,2 não aparece no material das fontes e não tem base nelas.",
+    "[grave] corpo_en: O número 52.2 não aparece no material das fontes e não tem base nelas.",
+    "motivo: O rascunho inclui dados (R$ 52,2 bilhões) que não constam no material fornecido pelas fontes, violando a regra de que tudo deve ter base estrita no material."
    ],
    "correcoes_sugeridas": {}
   },
@@ -427,27 +405,9 @@
    "decisao": "barrar",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "btg-pactual-integra-contas-de-clientes-a-inteligencias-artificiais-4ddf2a",
-   "titulo": "BTG Pactual integra contas de clientes a inteligências artificiais",
-   "decisao": "barrar",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "stellantis-planeja-reduzir-producao-em-nove-fabricas-na-america-do-nor-5b9bf9",
-   "titulo": "Stellantis planeja reduzir produção em nove fábricas na América do Norte em 2027",
-   "decisao": "barrar",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "[grave] corpo_pt: O material base não menciona agências internacionais de monitoramento energético, apenas o relatório mensal da Opep.",
+    "[grave] corpo_en: O material base não menciona agências internacionais de monitoramento energético, apenas o relatório mensal da Opep.",
+    "revisor apontou erro grave sem trazer correção"
    ],
    "correcoes_sugeridas": {}
   },
@@ -457,87 +417,92 @@
    "decisao": "barrar",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "putin-sinaliza-disposicao-para-negociar-paz-na-ucrania-no-g20-48387a",
-   "titulo": "Putin sinaliza disposição para negociar paz na Ucrânia no G20",
-   "decisao": "barrar",
-   "textos_lidos": 2,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "circle-pede-licenca-ao-banco-central-e-prepara-escritorio-no-brasil-54f18f",
-   "titulo": "Circle pede licença ao Banco Central e prepara escritório no Brasil",
-   "decisao": "barrar",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "[grave] titulo_pt: O material fornecido não contém nenhuma menção a decreto de luto oficial por parte do presidente Lula nem a declaração de que Raoni 'foi um gigante'.",
+    "[grave] corpo_pt: Afirmação de decreto de luto e citação/aspas atribuídas a Lula que não constam no material de referência.",
+    "[grave] por_que_importa_pt: Menciona reações do alto escalão do governo federal sem que o material sustente além da nota do Ministério dos Povos Indígenas e menções a atos passados.",
+    "[grave] anote_pt: Informação sobre decreto de luto oficial ausente no material de referência.",
+    "[grave] titulo_en: Versão em inglês reproduz a informação não confirmada/ausente no material sobre o decreto de luto e a declaração.",
+    "[grave] corpo_en: Afirmações sem base no material fornecido.",
+    "[grave] anote_en: Informação não constante no material.",
+    "motivo: O rascunho inclui informações centrais (decreto de luto oficial e declarações do presidente Lula) que não estão presentes no material fornecido pelas fontes."
    ],
    "correcoes_sugeridas": {}
   },
   {
    "slug": "argentina-classifica-pcc-e-comando-vermelho-como-terroristas-ff504b",
    "titulo": "Argentina classifica PCC e Comando Vermelho como terroristas",
-   "decisao": "barrar",
+   "decisao": "corrigido",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "[grave] titulo_pt: O título afirma como fato consumado ('classifica') que a Argentina classificou as facções, mas o material diz claramente que o governo anunciou que 'vai classificar' e que 'A medida ainda não foi publicada no diário oficial argentino'.",
+    "[grave] corpo_pt: O texto afirma que o governo publicou a inclusão na lista, contradizendo a informação do material de que a medida ainda não foi publicada no diário oficial.",
+    "[grave] titulo_en: O título em inglês trata a classificação como fato consumado ('classifies'), divergindo do material que aponta que o governo anunciou que vai classificar e que a medida ainda não foi publicada.",
+    "[grave] corpo_en: Afirma a inclusão na lista de organizações, o que contraria a informação do material de que a medida ainda não foi oficializada/publicada no diário oficial."
    ],
-   "correcoes_sugeridas": {}
+   "correcoes_sugeridas": {
+    "titulo_pt": "Governo da Argentina diz que vai classificar PCC e Comando Vermelho como terroristas",
+    "linha_fina_pt": "Anúncio foi feito em comunicado oficial, incluindo também grupos criminosos de outros países latino-americanos; medida ainda não foi publicada.",
+    "corpo_pt": [
+     "O governo da Argentina anunciou nesta segunda-feira (14) que vai classificar o Primeiro Comando da Capital (PCC) e o Comando Vermelho (CV) como organizações terroristas.",
+     "A decisão do executivo argentino também abrange grupos criminosos operando no México, na Colômbia e em El Salvador, além de uma organização ligada à Irmandade Muçulmana no Sudão.",
+     "A medida ainda não foi publicada no diário oficial do país."
+    ],
+    "titulo_en": "Argentina says it will classify PCC and Comando Vermelho as terrorist groups",
+    "linha_fina_en": "Announcement was made in an official statement, also including criminal groups from other Latin American nations; measure has not yet been published.",
+    "corpo_en": [
+     "The government of Argentina announced on Monday (14) that it will classify Primeiro Comando da Capital (PCC) and Comando Vermelho (CV) as terrorist organizations.",
+     "The Argentine executive's decision also encompasses criminal groups operating in Mexico, Colombia, and El Salvador, alongside an organization linked to the Muslim Brotherhood in Sudan.",
+     "The measure has not yet been published in the country's official gazette."
+    ]
+   }
   },
   {
    "slug": "oracle-supera-projecao-de-receita-e-registra-alta-apos-balanco-1ae42c",
    "titulo": "Oracle supera projeção de receita e registra alta após balanço",
-   "decisao": "barrar",
+   "decisao": "pendente",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ],
    "correcoes_sugeridas": {}
   },
   {
    "slug": "testamento-de-warren-buffett-destina-milhoes-a-funcionarios-da-berkshi-529ae8",
    "titulo": "Testamento de Warren Buffett destina milhões a funcionários da Berkshire Hathaway",
-   "decisao": "barrar",
+   "decisao": "pendente",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ],
    "correcoes_sugeridas": {}
   },
   {
    "slug": "eua-e-china-divergem-sobre-tarifas-na-vespera-de-encontro-no-g20-06fa7b",
    "titulo": "EUA e China divergem sobre tarifas na véspera de encontro no G20",
-   "decisao": "barrar",
+   "decisao": "pendente",
    "textos_lidos": 0,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ],
    "correcoes_sugeridas": {}
   },
   {
    "slug": "tim-aprova-distribuicao-de-r-435-milhoes-em-juros-sobre-capital-propri-3d73a6",
    "titulo": "TIM aprova distribuição de R$ 435 milhões em juros sobre capital próprio",
-   "decisao": "barrar",
-   "textos_lidos": 1,
+   "decisao": "pendente",
+   "textos_lidos": 0,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ],
    "correcoes_sugeridas": {}
   },
   {
    "slug": "morte-de-raoni-metuktire-gera-ampla-cobertura-internacional-1b98df",
    "titulo": "Morte de Raoni Metuktire gera ampla cobertura internacional",
-   "decisao": "barrar",
+   "decisao": "pendente",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ],
    "correcoes_sugeridas": {}
   }
