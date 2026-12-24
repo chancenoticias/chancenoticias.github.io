@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 97,
-  "com_busca": 5
+  "chamadas": 114,
+  "com_busca": 7
  },
  "editorial": {
   "pendentes": {
@@ -63,63 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "177572b85a4c8dc3": "2026-12-20T13:17:48Z",
-  "ba6b64a22cee459b": "2026-12-20T13:17:48Z",
-  "d1f07ae878456f45": "2026-12-20T13:17:48Z",
-  "553ae14f4695b1ae": "2026-12-20T13:17:48Z",
-  "d8b7484138ef0bb5": "2026-12-20T13:17:49Z",
-  "5ee8edacc74870d0": "2026-12-20T13:17:49Z",
-  "a67fbfd3f6740c37": "2026-12-20T13:17:51Z",
-  "d8fdb60de92158c4": "2026-12-20T13:17:51Z",
-  "574bf20214e32cd3": "2026-12-20T13:17:52Z",
-  "584c7793ece54673": "2026-12-20T13:17:52Z",
-  "a61a3a2e7cf21b43": "2026-12-20T13:17:52Z",
-  "46ca4e31766a6ebd": "2026-12-20T13:17:52Z",
-  "6a62e4217c8a5956": "2026-12-20T13:17:52Z",
-  "291d0dd87607a5e4": "2026-12-20T13:17:52Z",
-  "6e5268c64ab19f60": "2026-12-20T13:17:52Z",
-  "ee46810608c31eb2": "2026-12-20T13:17:52Z",
-  "763bc88c9a7dcd17": "2026-12-20T13:17:52Z",
-  "c4b2b2765e976a38": "2026-12-20T13:17:52Z",
-  "f44a9b1e874c22a0": "2026-12-20T13:17:52Z",
-  "c7a9ec54a305d6ee": "2026-12-20T13:17:53Z",
-  "e05a8e0a4611d8ea": "2026-12-20T13:17:53Z",
-  "3f97df387f5754d3": "2026-12-20T13:17:53Z",
-  "431f56bfe4470158": "2026-12-20T13:17:53Z",
-  "56a677e463098fea": "2026-12-20T13:17:53Z",
-  "92e7febb9c9d5f7f": "2026-12-20T13:17:53Z",
-  "bb2c6af07e87c2d5": "2026-12-20T13:17:53Z",
-  "df0167efcbdffb3c": "2026-12-20T13:17:53Z",
-  "bb45a8bda95554fa": "2026-12-20T13:17:53Z",
-  "6bff5891c4aa5f8e": "2026-12-20T13:17:53Z",
-  "93af546b603b0344": "2026-12-20T13:17:53Z",
-  "137185c3111d587b": "2026-12-20T13:17:53Z",
-  "41649debf28447ab": "2026-12-20T13:17:53Z",
-  "259f131ae48e6a3c": "2026-12-20T13:17:53Z",
-  "28119c2205e3b060": "2026-12-20T13:17:53Z",
-  "eb04e4c1e443a349": "2026-12-20T13:17:53Z",
-  "e41e830bd9bc8fe5": "2026-12-20T13:17:53Z",
-  "7c6d99b4fa51efc5": "2026-12-20T13:17:53Z",
-  "c57e60b3ad8cef4d": "2026-12-20T13:17:53Z",
-  "59d4e4c2775ea2fe": "2026-12-20T13:17:53Z",
-  "d73ddd1f9975a909": "2026-12-20T13:17:53Z",
-  "1effc01e8e219cd1": "2026-12-20T13:17:53Z",
-  "021b1d6ae9ec5a36": "2026-12-20T13:17:53Z",
-  "11ed21541b19e537": "2026-12-20T13:17:53Z",
-  "801fd0e4e737f9d0": "2026-12-20T13:17:53Z",
-  "ac3666ab94ac2407": "2026-12-20T13:17:53Z",
-  "fca3d9a081fddbb2": "2026-12-20T13:17:53Z",
-  "7ecacff7e8c24cd8": "2026-12-20T13:17:53Z",
-  "aa59da7ddf707217": "2026-12-20T13:17:53Z",
-  "fe9357a5dcf2db7c": "2026-12-20T13:17:53Z",
-  "8b3abd3f39d7fe81": "2026-12-20T13:17:53Z",
-  "78070ed90d6d0f83": "2026-12-20T13:17:53Z",
-  "1920d61b70e3cd86": "2026-12-20T13:17:54Z",
-  "82f315e97df226ba": "2026-12-20T13:17:54Z",
-  "589dc3e9b97034e5": "2026-12-20T13:17:54Z",
-  "7f161a28e17189de": "2026-12-20T13:17:54Z",
-  "bc60099d7ea567dd": "2026-12-20T13:17:54Z",
-  "dbb4e9d89354be9d": "2026-12-20T13:17:54Z",
   "03e2d0a149790fa2": "2026-12-20T13:17:55Z",
   "42911cac4fd0335c": "2026-12-20T13:17:55Z",
   "2c509c3c376a79a5": "2026-12-20T13:17:55Z",
@@ -8292,7 +8235,64 @@
   "d915091996cb2516": "2026-12-24T13:00:14Z",
   "92acdd42c6045f86": "2026-12-24T13:00:14Z",
   "17b61290fdd94fe9": "2026-12-24T13:00:14Z",
-  "154e42258c3215e2": "2026-12-24T13:00:14Z"
+  "154e42258c3215e2": "2026-12-24T13:00:14Z",
+  "a4db5e1542b6a8f9": "2026-12-24T13:17:43Z",
+  "11fead9b26460e3e": "2026-12-24T13:17:49Z",
+  "a7007fff83ccf569": "2026-12-24T13:17:50Z",
+  "274aada87bd4dda6": "2026-12-24T13:17:52Z",
+  "709a5646d2f0cd47": "2026-12-24T13:17:52Z",
+  "bae86ba09f67716d": "2026-12-24T13:17:52Z",
+  "52685d8173a33764": "2026-12-24T13:17:52Z",
+  "600d21aba6d98d79": "2026-12-24T13:17:52Z",
+  "3e97d0eb3ac5482e": "2026-12-24T13:17:52Z",
+  "0c8fc641a96bd2d3": "2026-12-24T13:17:52Z",
+  "ad2accd4fbd588ec": "2026-12-24T13:17:52Z",
+  "91690914cd0b52d7": "2026-12-24T13:17:53Z",
+  "ac639a677dac80b0": "2026-12-24T13:17:53Z",
+  "956f846dd1de93dc": "2026-12-24T13:17:53Z",
+  "4345728d63f0d8d6": "2026-12-24T13:17:53Z",
+  "d95e178404fcf32a": "2026-12-24T13:17:53Z",
+  "a5752bfcd0fa71ef": "2026-12-24T13:17:53Z",
+  "65fdeb153552669b": "2026-12-24T13:17:53Z",
+  "2ff4885b32df8d7c": "2026-12-24T13:17:53Z",
+  "126ec667ed8cec0e": "2026-12-24T13:17:53Z",
+  "47ec4a95e2e0c39f": "2026-12-24T13:17:53Z",
+  "0fffbb778da2a90e": "2026-12-24T13:17:53Z",
+  "5626584bcad8f155": "2026-12-24T13:17:53Z",
+  "750f99411b244f1b": "2026-12-24T13:17:53Z",
+  "1645d0ae673d839b": "2026-12-24T13:17:53Z",
+  "6578d3b3211168d9": "2026-12-24T13:17:53Z",
+  "d2bd6832b30082ba": "2026-12-24T13:17:53Z",
+  "4eaeca9ef3c10b6f": "2026-12-24T13:17:53Z",
+  "50cd663625a2eab5": "2026-12-24T13:17:53Z",
+  "70508d0bf90f26ad": "2026-12-24T13:17:53Z",
+  "8636ea169a8d5cf1": "2026-12-24T13:17:53Z",
+  "9a2ee102f18e0b68": "2026-12-24T13:17:54Z",
+  "5b17a9f42c198a87": "2026-12-24T13:17:54Z",
+  "265ea5078a7656ce": "2026-12-24T13:17:54Z",
+  "fa0f21ca4104e910": "2026-12-24T13:17:54Z",
+  "780bb26ae0b814ab": "2026-12-24T13:17:54Z",
+  "ef1ca58a152f87d9": "2026-12-24T13:17:54Z",
+  "cec93f29c27b30f2": "2026-12-24T13:17:54Z",
+  "0b8564258cf3e351": "2026-12-24T13:17:54Z",
+  "0f094f4dc17bb750": "2026-12-24T13:17:54Z",
+  "cb3dff8d5b5da3f2": "2026-12-24T13:17:54Z",
+  "421ef064836c915b": "2026-12-24T13:17:54Z",
+  "94ca232d1e5f70ba": "2026-12-24T13:17:54Z",
+  "138e266d0f53b29f": "2026-12-24T13:17:54Z",
+  "c19ced0dbd0e4a84": "2026-12-24T13:17:54Z",
+  "eb25195efba1ae6c": "2026-12-24T13:17:54Z",
+  "67cad42be5f0802d": "2026-12-24T13:17:54Z",
+  "9caefdc9f04864d4": "2026-12-24T13:17:54Z",
+  "3d97c5c3e70dccd8": "2026-12-24T13:17:54Z",
+  "355c821fbe35ef1f": "2026-12-24T13:17:54Z",
+  "9d6fc5dfd835155b": "2026-12-24T13:17:54Z",
+  "f1b62c0b20b32be2": "2026-12-24T13:17:54Z",
+  "ed0ea1f837f2ecc9": "2026-12-24T13:17:54Z",
+  "d19130667d36a75e": "2026-12-24T13:17:54Z",
+  "d7fd03b18ee583df": "2026-12-24T13:17:54Z",
+  "fa4845bbad8e1dd8": "2026-12-24T13:17:54Z",
+  "4523d3dcba3976c1": "2026-12-24T13:17:54Z"
  },
  "pool": [
   {
@@ -8332,35 +8332,11 @@
    "region": "brasil"
   },
   {
-   "id": "ba696d9883e0d194",
-   "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT reports",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZDFObHpGTUt3ZmhNQ0RILUlfNWhnQ1duSzBWekNYVnBmVVZkajdUbHl6c29IS1gyeUFOZE92b1J4TlhKclBlZ0x6a3l4bWJKVHpESVB3N2lCT3lueS1pMG5mWXdSMkRQcUR0OGVWdS1nYTVVQXpFTUVDUXZHakdSZS1MRTVneTEyeThuMF9kR2h4c212TnViTzBTWENnS2lDcHBNOWE3b0dzSGtfU2NYWlhIQVoxeUNOdEE?oc=5",
-   "summary": "US plans $45 billion in LNG sales to Europe over next 13 years, FT reports Reuters",
-   "date": "2026-12-24T05:16:36Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "e5cc8ff61e3c239e",
    "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
    "summary": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site AP News",
    "date": "2026-12-24T05:43:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "738f22782651702c",
-   "title": "Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQnoyWkdGelp4RU9hQ1lHYlI4Wk41blQxZHI3R3hsVUl2OGxLUFFmQWVWeHVSMU14T0RHX1VjTHRhMndmelRUSGJ6bTVzRzVvR1dkT29BV0JKNG1kVVBqdG1SZFF5d0FqMlluTU1aTllZOFI2NEN0UWt2RFY0eHEybjRwcVlFWUtrM3NJRFg3WFBQYkh2eElWRmM5VVk?oc=5",
-   "summary": "Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid AP News",
-   "date": "2026-12-24T05:02:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -8512,18 +8488,6 @@
    "region": "mundo"
   },
   {
-   "id": "dc7cebb696c35a33",
-   "title": "Governo Espriella deixa de financiar espaço de memória do conflito com FARC",
-   "link": "https://www.infomoney.com.br/business/global/governo-espriella-deixa-de-financiar-espaco-de-memoria-do-conflito-com-farc/",
-   "summary": "\"Contramonumento\" com piso de metal feito com armas das FARC entregues parou de receber recursos do governo, que tem retórica contrária à assinatura do acordo de paz The post Governo Espriella deixa de financiar espaço de memória do conflito com FARC appeared first on InfoMoney .",
-   "date": "2026-12-24T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "594cbe4d35353abf",
    "title": "Empresas gastam mais para evitar erros na folha de pagamento, diz pesquisa",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNU1XWURMaU9aSVNER1phNTZsUElReHU4Q3RmUEJRd2xRQ21vc3BXN2pNaVA0UXJZRm11U09SaFdSNVlwQV8yOVlQa1VQWjJYSWkxU1VFeG9aTi1iSEE4NHhicVpsMHJzcERGVlg5TF96WlBkcVZhZks4UDVaMUZ0ODFyMnZ6WDdfOTFQWGdPQlYtZ2RRWXhZZG0zZnlRZGtIWVN0M3c3cDBqaU8wb2ExNmYyQlo4czhKYWQ5M3UzeDhSR0JiRDllZW9QONIB2gFBVV95cUxOX1NpTEFCU18ySEFmZWlpYXZvTHlhWENGc2pKMzdtanFEZlNvX1VkbktjTmJmd2Q0UnBRbjVKN0sxcVBwaWx6WnJVN2l0QWdUMGNNc0dQc05YR0ZnM05GMUx1R2RpZnZlOWtodkZhZXAtUDZLbDByX29sLWZCSmhGZnFMR3VpLXlZQ2dySDcxVWxXRWozQjBIaEJ5a2dCSTBCbUtQY2Vjb2hQVTVmaHp4ZWJDT0gwSE1KS01RMzUzLXdFTTY4a3hYdDU0bEQ2VHNubHJOZVotSFlqZw?oc=5",
@@ -8548,18 +8512,6 @@
    "region": "brasil"
   },
   {
-   "id": "314d909e8dbffda4",
-   "title": "Anglo American extends Los Bronces copper mine suspension for 15 days",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlBqY0VWeVB2R05mbUxNX1IzQTRITHlKenZwOEo5eGlYUGxlU1h5bFIwYTB1SWtva0FYdzFwQkw3cHV1Wm1HVEkzY0ZmdGhlUVA0bjN3N1VBcjE2MDlWenMwWUJ1a2QxY1J5Y25DWWlRYmNFRkViTkIwVTFULWRaNmlfSkpPUXFlRU1wclpxVHJNNDZjbHVBSlZfQVFxa0FQQkxiSTJ6dlhQVDJCQTg2TU5ZVG0tNjE4ZDFzbDNR?oc=5",
-   "summary": "Anglo American extends Los Bronces copper mine suspension for 15 days Reuters",
-   "date": "2026-12-24T08:11:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4bd236add1759aaa",
    "title": "France free of bird flu, says minister",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXE2cGxnNnJvYWVleDlQc0prUDRyNnNQRF9ZT0d2YWRtRTZBaDQ2dkJZNGZtM2J2YVpMNjQwSW9ZdEdmb1N2VlVCSkVxVDlxdFJCUDNLNjJDN2Vrc284LU9xQkdUdEVsUTU1ZnZVdFY0bFotdG5uOXV0a1JwTUl6VFBkWEdnQW82Q2ZpcGczd3dqb0lxc3JyTzFmV3hiYzk1N3I2aUUwSXFfdw?oc=5",
@@ -8567,18 +8519,6 @@
    "date": "2026-12-24T08:04:02Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d780752e84c47f1a",
-   "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBnb19VMUlxcW9KQXBvQl9sMWNobjdxVVJBeFh0dEx6Tm9qWFFaZTQtTkQxSzhlOC1BZ3Y5SDhSeWRhNHhLMlZlbTFlR0NvMHFlQ2xSb2I5TVJpeTNndmtBVmNET2hrbk9tTDFsNF9uaXJIZGlURnBWVWxxS0lGVmNuQTRTNmJ1SXViZWtDbklUV2Q5aENnMEZLU2Y?oc=5",
-   "summary": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger AP News",
-   "date": "2026-12-24T07:30:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -8788,30 +8728,6 @@
    "region": "brasil"
   },
   {
-   "id": "69aa8f91e1516469",
-   "title": "O ano em que tudo deu certo para Petrobras (PETR4): o que explica o salto de 40% das ações em 2026?",
-   "link": "https://www.moneytimes.com.br/o-ano-em-que-tudo-deu-certo-para-petrobras-petr4-por-que-as-acoes-da-petroleira-saltaram-cerca-de-40-em-2026-bdap/",
-   "summary": "Tudo que poderia dar certo, deu. Assim pode ser resumido o ano de 2026 da Petrobras (PETR4). Foram recordes de todo lado: tanto na produção própria, quanto nos preços internacionais do petróleo — já que a cotação do barril saiu da casa dos US$ 60 para mais de US$ 100 no auge da guerra dos [&#8230;]",
-   "date": "2026-12-24T11:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7a3de913560f9294",
-   "title": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObkxtU3VhOVZLek5fWFc0NTBCMzM2dV9CYklQX1JRajZSOUVsbjBzVGJaeHV2RGFFeGtmRW0waFNLNGZtdzRybzNwTlpGdXZhdk5YcFJ6TDVEb2c5cC1lNnpfblQ0aXNuZkpZNVBtbGFoNHZyakNueWQwMDdDRnR3eW1vM3FyWExtY2dNdUd0ejFjWGVwRXM2S0Via2NYRzNSMDA0cVIwYnA3THZOWm5Qbk1Edl9oVS1JWFpGTUFNN0E4TWZNbG1QTm9kalRmNlRuSnIyTHRrazZMakdEakVsazkycUthZHpoVkhjZjNtUjJkZkpSWGxUYUZ2ZVB4WFk?oc=5",
-   "summary": "Petrobras foi a maior pagadora de dividendos de 2026, e distribuiu 5 vezes o valor da 2ª colocada; veja o ranking do Ibovespa Seu Dinheiro",
-   "date": "2026-12-24T11:00:00Z",
-   "publisher": "Seu Dinheiro",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "1e5fb2c78821c5d7",
    "title": "International Stabilisation Force to deploy in Gaza by February",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
@@ -8980,30 +8896,6 @@
    "region": "mundo"
   },
   {
-   "id": "acb23f855a4374da",
-   "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-   "date": "2026-12-24T11:59:46Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "a9c4b7dcb0c19234",
-   "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
-   "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-   "summary": "Davidoff maker Imperial Brands said it would be “minded to recommend” a takeover offer from Altria and Japan Tobacco.",
-   "date": "2026-12-24T11:42:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "943e1c41dd7a76cd",
    "title": "Turkiye begins transfer of Russian S-400 missile systems",
    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
@@ -9040,30 +8932,6 @@
    "region": "brasil"
   },
   {
-   "id": "22d1ef8407162b55",
-   "title": "Arsenal deve fazer investida por Vini Jr. e Real Madrid considera empréstimo, diz TV",
-   "link": "https://www.infomoney.com.br/esportes/arsenal-deve-fazer-investida-por-vini-jr-e-real-madrid-considera-emprestimo-diz-tv/",
-   "summary": "A possibilidade de uma negociação ganhou força diante de uma mudança no cenário do jogador no clube espanhol The post Arsenal deve fazer investida por Vini Jr. e Real Madrid considera empréstimo, diz TV appeared first on InfoMoney .",
-   "date": "2026-12-24T12:34:55Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "54a74741d7407f01",
-   "title": "Anglo American confirma prolongamento da suspensão de mina de cobre no Chile",
-   "link": "https://www.infomoney.com.br/mercados/anglo-american-confirma-prolongamento-da-suspensao-de-mina-de-cobre-no-chile/",
-   "summary": "A prorrogação do prazo busca evitar o agravamento de uma crise ambiental após um vazamento ter contaminado o sistema fluvial que abastece a cidade de Santiago The post Anglo American confirma prolongamento da suspensão de mina de cobre no Chile appeared first on InfoMoney .",
-   "date": "2026-12-24T12:31:39Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4fe054bf24c0ca24",
    "title": "BoJ: avanço da IA será decisivo para definir momento e ritmo da política monetária",
    "link": "https://www.infomoney.com.br/economia/boj-avanco-da-ia-sera-decisivo-para-definir-momento-e-ritmo-da-politica-monetaria/",
@@ -9072,42 +8940,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1396b1fedfca779d",
-   "title": "Houthis pleiteiam 3 ataques contra Arábia Saudita, incluindo contra refinaria em Riad",
-   "link": "https://www.infomoney.com.br/mundo/houthis-pleiteiam-3-ataques-contra-arabia-saudita-incluindo-contra-refinaria-em-riad/",
-   "summary": "A coalizão liderada pela Arábia Saudita, que combate os Houthis, informou ter interceptado drones sobre Riad na noite de quarta-feira The post Houthis pleiteiam 3 ataques contra Arábia Saudita, incluindo contra refinaria em Riad appeared first on InfoMoney .",
-   "date": "2026-12-24T12:25:44Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ab06d5ed45c70e43",
-   "title": "Marcas ampliam apoio financeiro a blocos independentes no Carnaval de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ1VOVWVmOVNfc1kwWnlPc3NpSGRnYi1ZeTl4ZmRTU2laTUJHcWlQckJRYm1EYjRfT1FET1VUMTdyUU44RW5sZktZT3c3WFUwUTlUZ3FlUnhxN21qX1Q4MGZNVmxUOGpKakczbFE0dEI2ZW1CanYtTGtjbjFFM25XSmhJRnJpY1dES3dQSzNuaDlHVXU1aV9hRWVxb1c2elhTaS1fWndZQy1KbExYa0pBc0Zyak9JalVlX3BmSHl4Sno2VndoSDhpcHV4a1pjYjhueXVIMHNvc2Vpd9IB6AFBVV95cUxQMHNFa1gwOU1Ic3lTVERtb3VubGo1RkRTQzhKUnFGLVBJSXlvUzRuU0FBbmVLbHlUSVMxRElEb0lISnFVN0ZFZkxIYUxqbmotVHlqa0psQWNwUHg5T2ppeVVsaFFYUW14bWNNY2tERmxGOWRFMTBoTTlMcWRpTllybkRZZnotVkFyOGVHWmlhNTZ3OWtIMzBDSmZOUkF1TVdLZno1Ui0tUThDTkllM1RnOHBMRmNYYmctVVdHZUdmMGVxTXZ6cFlGYzFWUW1xR2FxamFlRHJ4cTJscW1wNjNhYTU1aTJrbFRi?oc=5",
-   "summary": "Marcas ampliam apoio financeiro a blocos independentes no Carnaval de 2027 Valor Econômico",
-   "date": "2026-12-24T12:36:53Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "79c57aea833a2f9c",
-   "title": "Inteligência artificial avança na cobrança de condomínios",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUG9OTnFwTDlJczBmSmZpOWE2RFZqWnh2UjJrMVNkeURLbXdkR0wxWFBRZFZaWjNpU2FMVjFWNWQtT1d0aFBnczlMUlFIS1dWSms4cWVuWk5sUkNrR0FrNlFPa3VuOUVzVkdlR0VOa0xhalNsWVBockR1V1N6T3A4U1Q3S05PWE5TaGlJb1dEUXROcEVPWVB2VEF5UUhQbVNOeGx4MVI0U19HOU9RUlBsb1FKZGZUdHczV1JuUklVRHVpMHfSAdIBQVVfeXFMT3l0N2VhQVROOEI2OEVOOGc1OThic19kb0tCLVpUQ2xrZUVWX1pGNzI5YUVEUWlpZmxiQjd1ZTNFNzhtUnZvTk5hdHlqak5wT0wyRWk0eTktdGIxWTN2Z1p4dlpLbkoxc0cyWlpqdzFWY05fbl83TlFDaUx2S0VfOUVCV0J4eTlNMVdsQURTbXh5XzFqOTgzQmoxNFV2UlhUQ2FrMUdueFJaSlk5NnJRQlhKNFZMb25tWmRvTTI4SHdNUTAwOG54SWJ2cndCdUdUQkNR?oc=5",
-   "summary": "Inteligência artificial avança na cobrança de condomínios Valor Econômico",
-   "date": "2026-12-24T12:50:54Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -9144,30 +8976,6 @@
    "publisher": "www.gov.br",
    "feed": "Governo federal/BC/IBGE (via Google News)",
    "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "02a8ef33cca01064",
-   "title": "Anglo American confirma prolongamento da suspensão de mina de cobre no Chile",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEk0MWdlYmt3cVZ4Q194Z1dqNEVEODBNc0NXT2swNzFuV2dTRWJtYW4weTQzRzhxWGJMRDhiOWlKUjFSSmY1eFlPOHFsOU1rQmNUb0FXYjhaWjF2azVSaE5yTnBjY29NQ1VwR3BoMEV0eEFyWEtCemg2aWF6cnZvRFBIb3F0RVZ0T1dqSnNxX0ZZOWk2eGhWNUVsNVl4VXZnUDFBQkk3cGZ0dTlfREdaSDNiWFFXQdIBuwFBVV95cUxOU3VqU3FNMjNhelNqd3k0SEY2TDh5bDlRRFYtamJ5WlJxdUFFU21VUkV6TDhheUtHUlZDYzNEUnJnbnM1bTU4cjBJTkZBc2JlYXZBUDVMY1p6ejl5T080Ri16TVA5d3FCVEpjLTNjYTl6R2ZUbFZUbnNydUJmVmRuS1Zvbi1iUEVkdnRscUcyWVhtTlNEY2ZOcmZtbDRXX1JGZmJxMWxfbHNvcXZYa1VYbHJRUHpiQmxPRC1v?oc=5",
-   "summary": "Anglo American confirma prolongamento da suspensão de mina de cobre no Chile InfoMoney",
-   "date": "2026-12-24T12:31:39Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9365e0387140f8fb",
-   "title": "Bolsa de Valores não abre hoje (24); veja quando a B3 volta a funcionar",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TTlExMFU1WXhTY0pJZktwcTBzYUtRUVpOUVp0WEYxNmFuMHV4RF9OTXFaYUlLNlZOTGhzV1p3cS1YUnNjOVpQZGtNU3J3ZmNWdzFqVFRYYzlJY2R5NW1ESVRWTklFaWc1c0pNaktLOExud3k2bjNac1VB0gF_QVVfeXFMUC1YMEdXcm1vNXNMYmpXc3JEbEZJUXhOTi1uZTN4ODhQVkdMSG5iTmdEOTFXT0lNcWU0VjQxQ0R2Vm9rSzNMSDFpdkVmTjVselZ3YWtvbF9WR09FcWdJelg0ZU54aXpGYjRRbjN2QUNvMVNxaFA2amUwT05jbnktOA?oc=5",
-   "summary": "Bolsa de Valores não abre hoje (24); veja quando a B3 volta a funcionar Suno - Investimentos Inteligentes",
-   "date": "2026-12-24T12:15:13Z",
-   "publisher": "Suno - Investimentos Inteligentes",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -9232,55 +9040,103 @@
    "region": "mundo"
   },
   {
-   "id": "d915091996cb2516",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "date": "2026-12-24T12:32:00Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
+   "id": "11fead9b26460e3e",
+   "title": "Apple diz ter corrigido falha de segurança no iOS que poderia causar 'ataque sofisticado'",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/apple-diz-ter-corrigido-falha-de-seguranca-no-ios-que-poderia-causar-ataque-sofisticado.shtml",
+   "summary": "A Apple informou na segunda-feira (22) que corrigiu uma falha de segurança no sistema operacional iOS que poderia gerar um \"ataque extremamente sofisticado\". Leia mais (12/24/2026 - 10h12)",
+   "date": "2026-12-24T13:12:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
    "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3e97d0eb3ac5482e",
+   "title": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXY2R3hjQ2UyUUt0VEVQcVlmdU1kZkMyQWhlN09qWnVTQTVjNVY1U2Q3dUhLTWJYSDhMbzhpbDlnRzJCMzRFY2hwTDdYZEI3bHFqTEhwMThOaXoyZDV0YkhVSzc5MV92WDQ1R0VveGVpaUxLSUZ6cUlDRzRqeU53OEZ5cGVQZ2FodTlPb2tzbkZPdTI2a0cyLXlvUXA5cFlYdXUteTdPdWRGeHBwNGRubGNDemZabDQ4SEkteVJEZl9uc0w4VnNFaFZiSlVqUW5hR3l1UtIB4wFBVV95cUxQS1hGM2xkMTRUZzJtdmxVX2ZlbTk1STBiUmRBcDJoSExyUXUteTg3X2xzNzFqUHVzSHhYRFJpN3BOUjc4MlR1NXdSTzBPalpGUTBpX0x1UHk2ZW0ydzdCaDFVWGc5YUZhcV91UmJOYmdycmFyNFUzUV9IUWQ5N0VBWnZZU2pjRHdRVURyaXhjbGhBVUt5UjgwVkVjQm9QMnlMaGY0Zk1jYW93SjJiMDdZTjlmUzg4M1BGUFBSdW5qNWNGeDZ2VDZ6bFNXeVk4OWxNbHlTdmlXQS1xUWFOOGdLb1VrNA?oc=5",
+   "summary": "Reforma tributária tem 96 tópicos pendentes de regulamentação, diz levantamento Valor Econômico",
+   "date": "2026-12-24T13:04:13Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ad2accd4fbd588ec",
+   "title": "35% dos brasileiros esperam governo Lula 4 ruim ou péssimo, diz Datafolha, um recorde negativo",
+   "link": "https://www.moneytimes.com.br/35-dos-brasileiros-esperam-governo-lula-4-ruim-ou-pessimo-diz-datafolha-um-recorde-negativo/",
+   "summary": "O presidente Luiz Inácio Lula da Silva (PT) iniciará seu quarto mandato sob um cenário de maior desconfiança da população. Pesquisa Datafolha divulgada nesta quarta-feira, 23, mostra que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027. Apesar de o otimismo ainda prevalecer, com 43% dos brasileiros esperando um [&#8230;]",
+   "date": "2026-12-24T13:00:34Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "91690914cd0b52d7",
+   "title": "Ibovespa avança 0,63% e dólar fecha a R$ 5,64",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTV6MVI2bkdiU1lWbmpaWGFuSWVoUVUxVi12MW8zcElpV1Y2Q0ZtOHlaUmJ6UFFLVTdtbExGRE9vaHhHY3doVmFxRUo5cXJsUWxzTzhlXzU5SVBHRzVrSU1mczZBUDFzR0lqWkZnRmd6SlpIMmJTd282QzVHdWlZQzV3?oc=5",
+   "summary": "Ibovespa avança 0,63% e dólar fecha a R$ 5,64 Guia do Investidor",
+   "date": "2026-12-24T10:54:49Z",
+   "publisher": "Guia do Investidor",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ac639a677dac80b0",
+   "title": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRmFwdGtfQ08tbE9MMU85enEtbnpXZkoyeGpPeEU0QXMxUTMxUnEtd2FPM0xlOVo4RXZRQTBuSnBTV1hHT0tDSG1JRFMxbWRoNFFJZ3lSVWhDNzFUeEYwdnppcmhGVkREeTNtN1FJeVVGR203Qy14VmpwTXVjd1FhVlNEVkpNVklzNWtKd2dkMWZ0cFVuRVo0?oc=5",
+   "summary": "China urges US to stop 'weaponizing' trade as Trump mulls chip bill approval Reuters",
+   "date": "2026-12-24T11:48:45Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   },
   {
-   "id": "92acdd42c6045f86",
-   "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
-   "date": "2026-12-24T12:22:55Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
+   "id": "4eaeca9ef3c10b6f",
+   "title": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOemhSWDVyRU5uMU81MG1GWTRNZ0tpaXZRallWcnJHVmphSG5xVEZaN0liTGpHTVBZb19hRGVxU3FjektzMTFCNlBYOWtMMm9Pc19WdHNCZEtad1owS0NRWFd0bDA2M2cwZ0Jwc3A1YjZHVURKamZJNXBrS2VuejBseTFGTnFMMXRjQkdUUm44WHJ0N1JHQnRaSTJua0RHVy1zTnpBOEk5cG5MeUkwckJwWnYxdHFDTlRGcHJwZWphMnlqOHNaZlJPdGs5X21rV0RTbzA0WlNRdw?oc=5",
+   "summary": "India's sovereign green bond market tops $10 bln, steady 'greenium' underscores investor demand Reuters",
+   "date": "2026-12-24T12:52:30Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   },
   {
-   "id": "17b61290fdd94fe9",
-   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-   "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-   "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
-   "date": "2026-12-24T12:13:31Z",
+   "id": "50cd663625a2eab5",
+   "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
+   "summary": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises Reuters",
+   "date": "2026-12-24T12:53:44Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d7fd03b18ee583df",
+   "title": "Trump administration to scrap rules around preventing methane emissions",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+   "summary": "EPA proposes abolishing methane super emitter program, which was put in place under Biden’s administration The Trump administration is set to eliminate rules for industry to detect and prevent the emission of methane, a powerful planet-heating gas that is overwhelmingly spewing from just a small number of oil and gas operators. Trump’s Environmental Protection Agency (EPA) has proposed abolishing the methane super emitter program , put in place under Joe Biden’s administration as a way for third parties to identify methane leaks and for oil and gas companies to investigate these leaks within f",
+   "date": "2026-12-24T13:00:25Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "154e42258c3215e2",
-   "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
-   "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
-   "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
-   "date": "2026-12-24T12:55:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-24T13:06:12Z",
+ "ultimo_ciclo": "2026-12-24T13:26:26Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10806,13 +10662,21 @@
    "problemas": [
     "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ]
+  },
+  {
+   "em": "2026-12-24T13:26:26Z",
+   "titulo": "Real entra em 2027 mais dependente dos juros elevados, avalia GMO",
+   "veredito": "assunto_trocado",
+   "fontes": [
+    "Valor Econômico"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 608,
+  "total": 612,
   "dia": "2026-12-24",
-  "hoje": 24
+  "hoje": 28
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -12089,6 +11953,18 @@
    "problemas": [
     "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
    ]
+  },
+  {
+   "em": "2026-12-24T13:22:52Z",
+   "titulo": "Governo fixa salário mínimo em R$ 1.743 para o ano de 2027",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-24T13:26:03Z",
+   "titulo": "Houthis reivindicam ataques na Arábia Saudita e elevam tensão regional",
+   "decisao": "publicar",
+   "problemas": []
   }
  ]
 }

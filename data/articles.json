@@ -85454,5 +85454,220 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "governo-fixa-salario-minimo-em-r-1-743-p-52685d",
+  "slug": "governo-fixa-salario-minimo-em-r-1-743-para-o-ano-de-2027-52685d",
+  "publicado_em": "2026-12-24T13:22:52Z",
+  "atualizado_em": "2026-12-24T13:22:52Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 9,
+  "canal_impacto": "fiscal",
+  "seu_bolso": true,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Valor Econômico / Folha de S.Paulo / Diversos",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo fixa salário mínimo em R$ 1.743 para o ano de 2027",
+   "linha_fina": "O reajuste de 7,5% combina a inflação medida pelo INPC e a variação real do PIB, conforme política de valorização do piso nacional.",
+   "corpo": [
+    "O governo federal fixou em R$ 1.743 o valor do salário mínimo para o ano de 2027, por meio de decreto presidencial assinado pelo presidente Luiz Inácio Lula da Silva. O novo piso representa um aumento nominal de R$ 122, ou cerca de 7,5%, em relação aos R$ 1.621 em vigor desde janeiro de 2026. A previsão é que a medida passe a valer em 1º de janeiro de 2027, refletindo nos pagamentos efetuados em fevereiro.",
+    "A definição do montante segue a fórmula estabelecida pela Lei nº 14.663/2023, que rege a política de valorização do piso nacional. O cálculo integra a reposição da inflação acumulada e o crescimento real da economia brasileira. Para o reajuste de 2027, o índice inflacionário considerado foi o Índice Nacional de Preços ao Consumidor (INPC) acumulado em 12 meses até novembro de 2026, que encerrou o período em 4,89%, somado ao avanço real de 2,5% do Produto Interno Bruto (PIB) de 2025.",
+    "Na prática, o reajuste eleva em R$ 1.464 o montante anual recebido por quem ganha exatamente o piso nacional, sem contar o décimo terceiro salário. O valor também serve de referência para aposentadorias e pensões do INSS de um salário mínimo, além do Benefício de Prestação Continuada (BPC) e da parcela mínima do seguro-desemprego."
+   ],
+   "por_que_importa": "O reajuste do salário mínimo funciona como âncora para a renda de milhões de trabalhadores e serve de piso para benefícios previdenciários e assistenciais, influenciando diretamente as despesas obrigatórias do governo e o consumo das famílias.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O Índice Nacional de Preços ao Consumidor (INPC) mede a variação de preços de uma cesta de produtos e serviços para famílias com rendas mais baixas, servindo de base para a correção salarial.",
+    "O Benefício de Prestação Continuada (BPC) garante um salário mínimo mensal a idosos e pessoas com deficiência que comprovem baixa renda."
+   ],
+   "contexto": [
+    "O valor fixado por decreto oficializa a projeção que já havia sido incorporada pelo Congresso Nacional na aprovação do Orçamento federal para 2027."
+   ]
+  },
+  "en": {
+   "titulo": "Government sets minimum wage at R$ 1,743 for 2027",
+   "linha_fina": "The 7.5% adjustment combines inflation measured by the INPC and real GDP growth under the national floor valorization policy.",
+   "corpo": [
+    "The federal government has set the minimum wage at R$ 1,743 for 2027 through a presidential decree signed by President Luiz Inácio Lula da Silva. The new floor represents a nominal increase of R$ 122, or approximately 7.5%, compared to the R$ 1,621 in effect since January 2026. The measure is scheduled to take effect on January 1, 2027, impacting payments made in February.",
+    "The determination follows the formula established by Law No. 14,663/2023, which governs the national wage floor valorization policy. The calculation integrates accumulated inflation replacement and real economic growth. For the 2027 adjustment, the inflation index used was the National Consumer Price Index (INPC) accumulated over the 12 months through November 2026, which closed at 4.89%, combined with the 2.5% real growth of the 2025 Gross Domestic Product (GDP).",
+    "In practice, the adjustment increases the annual amount received by those earning exactly the national floor by R$ 1,464, excluding the 13th-salary payment. The amount also serves as a reference for INSS retirement and pension benefits equivalent to one minimum wage, as well as the Continuous Cash Benefit (BPC) and the minimum tier of unemployment insurance."
+   ],
+   "por_que_importa": "The minimum wage adjustment serves as an anchor for millions of workers' incomes and acts as a floor for social security and assistance benefits, directly influencing mandatory government expenditures and household consumption.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "The National Consumer Price Index (INPC) measures price variations for a basket of goods and services for lower-income families, serving as the basis for wage adjustments.",
+    "The Continuous Cash Benefit (BPC) guarantees a monthly minimum wage to low-income elderly individuals and people with disabilities."
+   ],
+   "contexto": [
+    "The decreed value formalizes the projection that had already been incorporated by the National Congress in the approval of the federal budget for 2027."
+   ]
+  },
+  "chapeu": {
+   "pt": "Economia",
+   "en": "Economy"
+  },
+  "empresa": null,
+  "tags": [
+   "salario-minimo",
+   "governo",
+   "inflacao",
+   "inpc",
+   "pib",
+   "orcamento"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Ministério do Planejamento e Orçamento",
+   "IBGE"
+  ],
+  "foto": {
+   "id": "moeda-1-real",
+   "arquivo": "moeda-1-real.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Moeda de 1 real (dinheiro, inflação, salário)",
+   "credito": "Foto: Avelludo / Wikimedia Commons (domínio público)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:1-real-1998-direitos-humanos.png"
+  },
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Lula assina decreto que fixa novo salário mínimo; veja valor",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM1lCLUN2TTN5SVhINFlFRHJnRW1pZWtkY2FOYXprVjUzVXg0U2ZIMUpxRVFEbU9SMGpWRnowUFBGY054V3hYNjJteHVVUHQtY2QtRXVMOERlaXEyTkxRT0YybWluRHowbDRMT2RzdHRsUmRSOGtDbF9qTEdHZGNrZlNMeXRHRk9zcloxV1VZVHNBX0R1R0czOXcwWkktU1lST2hyMDF5NWtyZS1VUlRHTnI5WWE1UdIBxAFBVV95cUxObDM0SlVseWhUeWdOWWhvUEgyRXpzS185ZlltZlFHdFhFMFdKRFZVdXFJQTA5a1dsNmtjTDFVWE9FZlJaSU04NjlfOXZMczdRNGJFMGtTRVRMNFpOd3UtaDBseHJnZE5yamY3bllORGt0WEpCSXZKeUJqU0VVVzhLYmxYQzVXTGJQZ0F4Zk1aUEZfbG5lX2x6UUxhMjhJLTNCTGMxT2hYZ3dTLTdoVm90UVR4d3VMZ3RKV1FkamNxeXdUMF8y?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Lula publica decreto com novo valor do salário mínimo, de R$ 1.743 em 2027; veja o que muda",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnNwOHRRRzBZbVpCai1tdmt1QlVsNmJkcEJZeGZlMGNTR1pKUjM3VDhjOHQwdTRiZzNwVjlGZkR1N3ZKZG1Qc3Zwc21aSTJieHp2aGxhR3JqaEVjLU1xbmlfbUk3aDNLWHFCSmM4VU9QSjVkX2tVdVZZZVhtazZtdUExWWxQbkNUOFRKMFZXdngxRTc0Q3ZOdTBwTFFDa2tzUTZQeW5UZ0xCZnE3RFc5Qw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "houthis-reivindicam-ataques-na-arabia-sa-1396b1",
+  "slug": "houthis-reivindicam-ataques-na-arabia-saudita-e-elevam-tensao-regional-1396b1",
+  "publicado_em": "2026-12-24T13:26:03Z",
+  "atualizado_em": "2026-12-24T13:26:03Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "commodities",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agências internacionais e veículos locais",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Houthis reivindicam ataques na Arábia Saudita e elevam tensão regional",
+   "linha_fina": "Rebeldes iemenitas afirmam ter atingido instalações de energia e refinarias, enquanto a coalizão liderada por Riad relata interceptações de drones.",
+   "corpo": [
+    "Os rebeldes houthis do Iêmen afirmaram nesta quinta-feira (24) ter realizado três novos ataques contra a Arábia Saudita. O porta-voz militar do grupo, Yahya Saree, declarou que as ações tiveram como alvo uma refinaria na capital, Riad, uma estação de energia na mesma cidade e uma torre de destilação na refinaria de Yanbu.",
+    "Segundo os insurgentes, os ataques funcionam como uma resposta a ofensivas da coalizão liderada pela Arábia Saudita contra áreas civis no Iêmen. A coalizão confirmou ter interceptado drones lançados sobre Riad na noite anterior, sem registro de vítimas até o momento.",
+    "A escalada de confrontos ocorre após o término, em julho de 2026, de uma trégua de quatro anos na guerra civil iemenita. Desde então, os Houthis intensificaram investidas contra a infraestrutura crítica e os centros urbanos sauditas, incluindo refinarias da Saudi Aramco e aeroportos internacionais.",
+    "O Alto Comissariado das Nações Unidas para Refugiados (Acnur) alertou que mais de 400 mil pessoas foram deslocadas dentro do Iêmen desde agosto de 2026, com projeção de que o total ultrapasse 800 mil até maio de 2027. A agência informou em dezembro que necessita urgentemente de US$ 61,5 milhões para assistência humanitária.",
+    "A persistência dos ataques no Oriente Médio mantém o mercado global de energia em alerta devido aos riscos de interrupção no escoamento e refino de petróleo na região, fator que tem pressionado as cotações internacionais do barril de Brent, que acumulou alta de cerca de 10% na segunda quinzena de dezembro."
+   ],
+   "por_que_importa": "Conflitos na Arábia Saudita afetam diretamente a produção e o escoamento global de petróleo, gerando volatilidade nos preços internacionais da commodity e impactando os custos de energia e derivados em todo o mundo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A extensão exata dos danos materiais nas instalações atingidas e a confirmação oficial detalhada por parte das autoridades sauditas."
+   ],
+   "anote": [],
+   "entenda": [
+    "A Saudi Aramco é a maior empresa petrolífera estatal da Arábia Saudita e responde por grande parte da extração e refino de petróleo do país."
+   ],
+   "contexto": [
+    "A trégua mediada pela ONU em 2022 ruiu em julho de 2026, com o retorno de confrontos terrestres no Iêmen e o lançamento sistemático de mísseis e drones contra o território saudita.",
+    "A Arábia Saudita tem desviado parte expressiva de sua produção de petróleo para terminais no Mar Vermelho, como Yanbu, tornando essa infraestrutura um dos principais alvos estratégicos do grupo iemenita."
+   ]
+  },
+  "en": {
+   "titulo": "Houthis Claim Attacks in Saudi Arabia Amid Regional Tensions",
+   "linha_fina": "Yemeni rebels state they targeted energy facilities and refineries, while the Saudi-led coalition reports intercepting drones.",
+   "corpo": [
+    "Yemeni Houthi rebels claimed on Thursday (24) to have carried out three new attacks against Saudi Arabia. The group's military spokesperson, Yahya Saree, stated that the actions targeted a refinery in the capital, Riyadh, a power station in the city, and a distillation tower at the Yanbu refinery.",
+    "According to the insurgents, the strikes were a response to Saudi-led coalition offensives against civilian areas in Yemen. The coalition confirmed intercepting drones over Riyadh the previous night, with no casualties reported.",
+    "This escalation follows the collapse in July 2026 of a four-year truce in the Yemeni civil war. Since then, the Houthis have stepped up attacks on Saudi critical infrastructure and urban centers, including Saudi Aramco facilities and international airports.",
+    "The United Nations High Commissioner for Refugees (UNHCR) warned that more than 400,000 people have been displaced within Yemen since August 2026, with projections that the total could exceed 800,000 by May 2027. The agency reported in December that it urgently needs $61.5 million for humanitarian assistance.",
+    "Ongoing hostilities in the Middle East keep global energy markets on edge regarding potential disruptions to oil production and refining, which has driven volatility in international Brent crude prices, accumulating an increase of about 10% in the second half of December."
+   ],
+   "por_que_importa": "Conflicts in Saudi Arabia directly affect global oil production and logistics, driving volatility in international commodity prices and influencing energy costs worldwide.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact extent of material damage to the targeted facilities and detailed official confirmation by Saudi authorities."
+   ],
+   "anote": [],
+   "entenda": [
+    "Saudi Aramco is Saudi Arabia's state-owned oil giant, responsible for a vast share of the nation's oil extraction and refining operations."
+   ],
+   "contexto": [
+    "The UN-brokered 2022 truce collapsed in July 2026, leading to renewed fighting in Yemen and continuous missile and drone launches targeting Saudi territory.",
+    "Saudi Arabia has rerouted much of its oil output toward Red Sea terminals like Yanbu, turning this infrastructure into a primary strategic target for the Yemeni group."
+   ]
+  },
+  "chapeu": {
+   "pt": "Geopolítica",
+   "en": "Geopolitics"
+  },
+  "empresa": null,
+  "tags": [
+   "petroleo",
+   "oriente-medio",
+   "arabia-saudita",
+   "iemen",
+   "conflito"
+  ],
+  "entidades": [
+   "Houthis",
+   "Arábia Saudita",
+   "Yahya Saree",
+   "Saudi Aramco"
+  ],
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Houthis pleiteiam 3 ataques contra Arábia Saudita, incluindo contra refinaria em Riad",
+    "url": "https://www.infomoney.com.br/mundo/houthis-pleiteiam-3-ataques-contra-arabia-saudita-incluindo-contra-refinaria-em-riad/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O Liberal",
+    "titulo": "Houthis reivindicam três ataques contra a Arábia Saudita, incluindo um contra refinaria em Riad",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFpXdFk0Sl9kd1o0TjZDbFdyZUMzUnRlWGl4U1Z3Nzd6WmM1VkdhbUlOcUtjRG4wNldtOU52dlU3T01nNHRNQVI2NWJWbjFZT2J2LWwzN3BUZDdSZ2l0cU40cDc0UnVPZzR3TzFSUTNqVU5RNTRjR3kyR2JIUFFmUUJ6Z2Vua0JZNUNqbnhHVWJBTFlYRjN3dENkdlRvWGh4NERJR28yS1VleS1zYkdDOWZjTGlMZy1xVjNIdDlCa1o5STVYNEdmMXQ1MHhZNHJR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
