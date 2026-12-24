@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-24",
-  "chamadas": 324,
-  "com_busca": 16
+  "chamadas": 333,
+  "com_busca": 17
  },
  "editorial": {
   "pendentes": {
@@ -63,7 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "af9ad7e4ba20b130": "2026-12-20T21:17:23Z",
   "bcfb453bceaccabc": "2026-12-20T21:17:32Z",
   "e8a2146dae54c407": "2026-12-20T21:17:34Z",
   "2172e77861da3d7e": "2026-12-20T21:17:34Z",
@@ -8602,10 +8601,38 @@
   "c93fd5c502892252": "2026-12-24T21:08:48Z",
   "7c5c310af27f6dab": "2026-12-24T21:08:48Z",
   "90d8eab990836157": "2026-12-24T21:08:48Z",
-  "7f4ac67810c8c1bb": "2026-12-24T21:08:49Z"
+  "7f4ac67810c8c1bb": "2026-12-24T21:08:49Z",
+  "fd53ad31ac249809": "2026-12-24T21:17:20Z",
+  "2463605b8b18da30": "2026-12-24T21:17:27Z",
+  "d2b12a1cf28c31ac": "2026-12-24T21:17:28Z",
+  "23ee4847cab0247a": "2026-12-24T21:17:28Z",
+  "ad946a35799858fe": "2026-12-24T21:17:28Z",
+  "9d4cb17f0deaa2ef": "2026-12-24T21:17:28Z",
+  "ea0df8cf7d5e3d31": "2026-12-24T21:17:28Z",
+  "f0079e253d1de10e": "2026-12-24T21:17:28Z",
+  "1aaf30df6e3b8a74": "2026-12-24T21:17:28Z",
+  "6e2f26836d3f8e4c": "2026-12-24T21:17:28Z",
+  "c9485f2236d31850": "2026-12-24T21:17:28Z",
+  "44752df81fc5f6f8": "2026-12-24T21:17:29Z",
+  "dc4dab18d768ca3b": "2026-12-24T21:17:29Z",
+  "8617277c61e1f444": "2026-12-24T21:17:29Z",
+  "e15eb266ac82b1e1": "2026-12-24T21:17:29Z",
+  "25f09a4630685985": "2026-12-24T21:17:29Z",
+  "13890f67084726b4": "2026-12-24T21:17:29Z",
+  "94b53c7542cbd12c": "2026-12-24T21:17:29Z",
+  "37d716c0d86dd014": "2026-12-24T21:17:29Z",
+  "5c41db51cdf00794": "2026-12-24T21:17:29Z",
+  "faf471e6fa8f1668": "2026-12-24T21:17:29Z",
+  "5bf24be8aaacc6fa": "2026-12-24T21:17:29Z",
+  "37bd133d13d580b4": "2026-12-24T21:17:29Z",
+  "a66f242be32d13c4": "2026-12-24T21:17:29Z",
+  "978ea7e832d763b8": "2026-12-24T21:17:29Z",
+  "c771c65449f93ca7": "2026-12-24T21:17:29Z",
+  "cfc142b275dd13bd": "2026-12-24T21:17:29Z",
+  "9a885e511d608342": "2026-12-24T21:17:29Z"
  },
  "pool": [],
- "ultimo_ciclo": "2026-12-24T21:08:57Z",
+ "ultimo_ciclo": "2026-12-24T21:20:46Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
@@ -10235,9 +10262,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 632,
+  "total": 633,
   "dia": "2026-12-24",
-  "hoje": 48
+  "hoje": 49
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -11764,6 +11791,16 @@
    "titulo": "Turquia inicia transferência de sistemas russos S-400 para a Indonésia",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2026-12-24T21:20:26Z",
+   "titulo": "EUA: Trump diz que \"veremos\" sobre assinatura de projeto que restringe chips à China",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] titulo_pt: O título afirma como fato consumado que Trump assinará o projeto, mas o material e a apuração mostram que ele disse apenas \"we'll see\" e que está avaliando (\"I'm looking at it now\"). O princípio do Chance determina que declaração ou intenção deve ser atribuída e nunca transformada em fato consumado.",
+    "[grave] corpo_pt: O primeiro parágrafo contradiz a manchete e o título em inglês, atenuando a afirmação da manchete, criando divergência interna. Além disso, o corpo precisa refletir com precisão a declaração exata sem transformar intenção em fato.",
+    "[grave] titulo_en: Assim como o título em português, afirma como fato que Trump vai assinar o projeto de lei, contrariando o fato de que ele respondeu \"we'll see\" e está apenas revisando a matéria."
+   ]
   }
  ]
 }
