@@ -78706,6 +78706,18 @@
     "titulo": "Câmara do DF aprova em 1º turno projeto que viabiliza acordo para socorrer BRB",
     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/camara-do-df-aprova-projeto-que-viabiliza-acordo-para-socorrer-brb-em-primeiro-turno.shtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Governo do DF vê incoerência do PT ao votar contra acordo do BRB na Câmara Distrital",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-do-df-ve-incoerencia-do-pt-ao-votar-contra-acordo-do-brb-na-camara-distrital.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -81996,7 +82008,7 @@
   "id": "russia-atinge-kiev-e-zaporizhzhia-horas--9b16d9",
   "slug": "russia-atinge-kiev-e-zaporizhzhia-horas-antes-de-tregua-de-natal-9b16d9",
   "publicado_em": "2026-12-23T09:30:53Z",
-  "atualizado_em": "2026-12-23T17:18:52Z",
+  "atualizado_em": "2026-12-24T01:18:26Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 8,
@@ -82009,16 +82021,17 @@
   "origem": "Reuters",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Rússia atinge Kiev e Zaporizhzhia antes de trégua e Kremlin confirma adesão",
-   "linha_fina": "Ataques com mísseis e drones mataram ao menos sete pessoas, enquanto o Kremlin afirmou que cumprirá o cessar-fogo de Natal.",
+   "titulo": "Cessar-fogo entre Rússia e Ucrânia tem início e Trump pede cumprimento da trégua",
+   "linha_fina": "Após ataques intensos contra Kiev e Zaporizhzhia, o primeiro período de trégua de 48 horas entrou em vigor, com expectativa manifestada por Washington.",
    "corpo": [
     "Autoridades ucranianas informaram que ao menos sete pessoas morreram e mais de uma dúzia ficaram feridas em ataques aéreos russos contra Kiev e Zaporizhzhia, ocorridos poucas horas antes do início do primeiro cessar-fogo.",
     "O Kremlin declarou que a Rússia respeitará o cessar-fogo de feriado acordado, segundo informou a agência Reuters.",
     "Em Kiev, o prefeito Vitali Klitschko relatou que mísseis balísticos atingiram prédios residenciais, uma escola e infraestruturas, causando interrupções no fornecimento de eletricidade, aquecimento e água. Oito feridos foram hospitalizados.",
     "Em Zaporizhzhia, seis pessoas morreram e pelo menos cinco ficaram feridas em um ataque que durou quase três horas, de acordo com o serviço de resgate estatal. Dois óbitos ocorreram após a destruição de um supermercado, e residências ficaram sem energia, segundo Mykhailo Semikin, chefe interino da administração militar local.",
-    "Vladimir Saldo, governador nomeado por Moscou, confirmou que dez drones atingiram uma ponte que conecta a Ucrânia ocupada à Crimeia, suspendendo o tráfego."
+    "Vladimir Saldo, governador nomeado por Moscou, confirmou que dez drones atingiram uma ponte que conecta a Ucrânia ocupada à Crimeia, suspendendo o tráfego.",
+    "O presidente dos Estados Unidos, Donald Trump, declarou em rede social que a pausa nos combates representa um importante passo rumo à paz e pediu que ambos os países honrem o acordo."
    ],
-   "por_que_importa": "A manutenção da promessa de cessar-fogo pelo Kremlin, combinada com a escalada militar prévia, pode influenciar a estabilidade regional e os mercados de energia e commodities.",
+   "por_que_importa": "A manutenção da promessa de cessar-fogo pelo Kremlin, combinada com a escalada militar prévia e a repercussão internacional, pode influenciar a estabilidade regional e os mercados de energia e commodities.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
@@ -82038,20 +82051,21 @@
    ]
   },
   "en": {
-   "titulo": "Russia hits Kiev and Zaporizhzhia before truce, Kremlin confirms adherence",
-   "linha_fina": "Airstrikes killed at least seven people as the Kremlin stated it will stick to the holiday ceasefire.",
+   "titulo": "Russia-Ukraine ceasefire begins as Trump calls for adherence to truce",
+   "linha_fina": "Following intense strikes on Kyiv and Zaporizhzhia, the first 48-hour truce period took effect, with Washington expressing hope for compliance.",
    "corpo": [
-    "Ukrainian authorities reported that at least seven people died and over a dozen were injured in Russian airstrikes on Kiev and Zaporizhzhia hours before the start of the ceasefire.",
-    "The Kremlin stated that Russia will adhere to the agreed holiday ceasefire, according to Reuters.",
-    "In Kiev, Mayor Vitali Klitschko reported that ballistic missiles hit residential buildings, a school, and infrastructure, disrupting power, heating, and water supplies.",
-    "In Zaporizhzhia, six people died and at least five were injured in a three-hour attack, according to the state rescue service, with two deaths following the destruction of a supermarket.",
-    "Vladimir Saldo, a Moscow-appointed governor, confirmed that ten drones struck a bridge connecting occupied Ukraine to Crimea, halting traffic."
+    "Ukrainian authorities reported that at least seven people died and more than a dozen were injured in Russian airstrikes on Kyiv and Zaporizhzhia hours before the first ceasefire began.",
+    "The Kremlin stated that Russia will respect the agreed holiday ceasefire, according to Reuters.",
+    "In Kyiv, Mayor Vitali Klitschko reported that ballistic missiles hit residential buildings, a school, and infrastructure, causing power, heating, and water outages. Eight injured individuals were hospitalized.",
+    "In Zaporizhzhia, six people died and at least five were injured in an attack lasting nearly three hours, according to the state rescue service. Two deaths occurred after a supermarket was destroyed, and homes lost power, according to Mykhailo Semikin, acting head of the local military administration.",
+    "Vladimir Saldo, Moscow-appointed governor, confirmed that ten drones struck a bridge connecting Russian-occupied Ukraine to Crimea, suspending traffic.",
+    "United States President Donald Trump stated on social media that the pause in fighting represents an important step toward peace and urged both countries to honor the agreement."
    ],
-   "por_que_importa": "The Kremlin's commitment to the truce, alongside recent military escalations, may impact regional stability and commodity markets.",
+   "por_que_importa": "The Kremlin's adherence to the ceasefire promise, combined with prior military escalation and international reactions, could influence regional stability and energy and commodity markets.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Total material damage and final casualty figures remain under official review."
+    "The full extent of material damage and the final casualty toll are still undergoing official verification."
    ],
    "anote": [
     {
@@ -82060,10 +82074,10 @@
     }
    ],
    "entenda": [
-    "The holiday ceasefire consists of three separate 48-hour pauses in hostilities."
+    "The Christmas ceasefire was structured into three 48-hour periods of halted hostilities."
    ],
    "contexto": [
-    "The Kerch Strait bridge linking Crimea to mainland Russia had been partially damaged in prior incidents."
+    "The Kerch Strait bridge, connecting Crimea to the Russian mainland, had previously suffered partial damage in prior incidents."
    ]
   },
   "chapeu": {
@@ -83831,7 +83845,7 @@
   "id": "lula-assina-decreto-de-indulto-de-natal--bb929c",
   "slug": "lula-assina-decreto-de-indulto-de-natal-com-exclusao-de-condenados-por-bb929c",
   "publicado_em": "2026-12-23T21:22:37Z",
-  "atualizado_em": "2026-12-23T22:21:11Z",
+  "atualizado_em": "2026-12-24T01:18:38Z",
   "tema": "politica",
   "regiao": "brasil",
   "relevancia": 7,
@@ -83844,14 +83858,14 @@
   "origem": "Agência Brasil / G1 / Folha de S.Paulo",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Lula assina decreto de indulto de Natal de 2026 com exclusão de crimes contra a democracia e facções",
-   "linha_fina": "Norma publicada pelo presidente no Diário Oficial da União estabelece regras para perdão de pena, vedando o benefício para condenados por atos golpistas, crimes financeiros, hediondos e ligação com o crime organizado.",
+   "titulo": "Indulto de Natal de 2026 contempla mulheres, pessoas com deficiência e portadores de HIV",
+   "linha_fina": "Decreto assinado por Lula e publicado no Diário Oficial da União especifica grupos beneficiados pelo perdão de pena, mantendo restrições para crimes hediondos e contra a democracia.",
    "corpo": [
-    "O presidente Luiz Inácio Lula da Silva assinou o decreto que estabelece o indulto de Natal de 2026, com publicação no Diário Oficial da União. O texto define os critérios e as regras para a concessão do perdão ou da redução de penas referentes às festividades de fim de ano.",
-    "A diretriz do documento veda expressamente a aplicação do benefício a indivíduos condenados por atentados ao Estado Democrático de Direito e atos golpistas. A medida também afeta detentos sentenciados por crimes financeiros, ligações com facções criminosas, crimes hediondos, estupro, feminicídio e violência contra a mulher.",
-    "Entre as situações previstas para quem não está nas vedações, o texto contempla condenados a penas de até oito anos por crimes sem violência ou grave ameaça, que podem receber a benesse após o cumprimento de um quinto da pena, no caso de primários, ou de um terço, para reincidentes. A concessão depende do preenchimento de requisitos específicos e não ocorre de forma automática."
+    "O presidente Luiz Inácio Lula da Silva assinou o decreto de indulto de Natal de 2026, publicado no Diário Oficial da União, estabelecendo os critérios para a concessão do perdão ou da redução de penas.",
+    "O texto contempla especificamente mulheres, pessoas com deficiência e portadores de HIV, desde que atendidos os requisitos temporais e de comportamento exigidos pela norma.",
+    "A diretriz mantém a proibição da aplicação do benefício a condenados por atentados ao Estado Democrático de Direito, crimes financeiros, ligações com facções criminosas, crimes hediondos, estupro, feminicídio e violência contra a mulher."
    ],
-   "por_que_importa": "O indulto natalino é um ato privativo do chefe do Executivo que extingue ou abranda punições de detentos que cumprem parâmetros temporais e de comportamento. A exclusão explícita de grupos ligados a crimes graves, organização criminosa e ataques institucionais delineia o escopo de segurança jurídica da medida.",
+   "por_que_importa": "O indulto natalino é um ato privativo do chefe do Executivo que extingue ou abranda punições de detentos que cumprem parâmetros específicos, definindo os grupos prioritários e as vedações legais da medida.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
@@ -83869,14 +83883,14 @@
    ]
   },
   "en": {
-   "titulo": "Lula signs 2026 Christmas pardon decree excluding democratic attacks and organized crime",
-   "linha_fina": "Norm published by the president sets rules for sentence pardons, barring the benefit for those convicted of coup attempts, financial crimes, heinous offenses, and organized crime ties.",
+   "titulo": "2026 Christmas pardon decree grants relief to women, disabled individuals, and HIV carriers",
+   "linha_fina": "Decree signed by Lula and published in the Official Gazette specifies groups eligible for sentence relief, while upholding restrictions for serious crimes and anti-democratic acts.",
    "corpo": [
-    "President Luiz Inácio Lula da Silva signed the decree establishing the 2026 Christmas pardon, published in the Official Gazette. The text defines criteria and rules for granting sentence pardons or reductions for the end-of-year festivities.",
-    "The guideline explicitly bars the application of the benefit to individuals convicted of attacks against the Democratic Rule of Law and coup actions. The measure also affects inmates sentenced for financial crimes, ties to criminal factions, heinous offenses, rape, feminicide, and violence against women.",
-    "Among the provisions for those outside the barred categories, the text covers individuals sentenced to up to eight years for non-violent crimes, who may receive the benefit after serving one-fifth of their sentence if primary offenders, or one-third if recidivist. Granting the measure depends on specific requirements and is not automatic."
+    "President Luiz Inácio Lula da Silva signed the 2026 Christmas pardon decree, published in the Official Gazette, establishing criteria for granting sentence relief or reduction.",
+    "The text specifically covers women, individuals with disabilities, and HIV carriers, provided they meet the time and behavior requirements set by the rule.",
+    "The guideline maintains the prohibition of the benefit for individuals convicted of attacks on the Democratic Rule of Law, financial crimes, ties to criminal factions, heinous crimes, rape, femicide, and violence against women."
    ],
-   "por_que_importa": "The Christmas pardon is a prerogative act of the executive branch that extinguises or mitigates punishments for inmates meeting temporal and behavioral parameters. The explicit exclusion of groups linked to severe crimes, criminal organizations, and institutional attacks outlines the legal security scope of the measure.",
+   "por_que_importa": "The Christmas pardon is a prerogative act of the Executive branch that extinguishes or eases punishments for inmates meeting specific parameters, defining priority groups and legal restrictions of the measure.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
@@ -83887,10 +83901,10 @@
     }
    ],
    "entenda": [
-    "The Christmas pardon extinguishes the punizability of convicts who meet the criteria established in the presidential decree, differing from amnesty and sentence commutation."
+    "The Christmas pardon extinguishes the punishability of convicts who meet the requirements established in the presidential decree, differing from amnesty and sentence commutation."
    ],
    "contexto": [
-    "The Christmas pardon is a presidential decree issued annually in late December, granting total or partial sentence pardons to inmates who meet specific temporal and good behavior criteria."
+    "The Christmas pardon is a presidential decree issued annually at the end of December, granting total or partial sentence relief to inmates meeting certain temporal and good behavior criteria."
    ]
   },
   "chapeu": {
@@ -83949,6 +83963,12 @@
     "nome": "g1 Política",
     "titulo": "Lula assina decreto de indulto e deixa de fora condenados por crimes organizado e financeiro e por atos golpistas",
     "url": "https://g1.globo.com/politica/noticia/2026/12/23/lula-concede-indulto-e-deixa-de-fora-lideres-de-faccoes-e-condenados-por-atos-golpistas.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Governo Federal",
+    "titulo": "Indulto natalino é concedido a mulheres, pessoas com deficiência e portadores de HIV — Planalto",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVjBUMUVVU1FKS3ZBUWxGZkFVYTlYRi1qSWpUaTBsZ0NRUnVZanpMdU1NNFpXblFZOHRGUEdCRmh2LXRtQ0doVk01SVZGdjdENlEwTG5CRHF1QmJnMWpwV0pNSUtua3d4YUR1Ym95Y3R6bWowOW81VDNKU3lCbVRoTjFYYWFLcjZERm5nSTlwLVBna1hHdFdrMTNMZDcyZGlVMDQ3c05ocWoxQXlYT0NCZ005TzZRWHVVeUgxR0lTdmVRTzlLNVRmZWIxenhud25hWEJWV2JqZU9IdGI4TjR2ZEJkdzZvNzNkbWFz?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -84288,6 +84308,12 @@
     "nome": "BBC Business",
     "titulo": "US-China trade truce extended by six months, Bessent says",
     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "US and China extend trade truce by 6 months, Trump administration says",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
     "tipo": "noticia"
    }
   ],
