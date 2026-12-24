@@ -1,0 +1,545 @@
+{
+ "dia": "2026-12-14",
+ "total": 58,
+ "contagem": {
+  "publicar": 24,
+  "corrigido": 14,
+  "barrar": 20,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "petroleo-sobe-e-recupera-minimas-com-temores-de-ataques-houthis-dfdad7",
+   "titulo": "Petróleo sobe e recupera mínimas com temores de ataques houthis",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material cita ataques dos houthis à Arábia Saudita (contra instalações de óleo e gás do reino saudita), sem especificar que ocorreram na região da capital Riad.",
+    "[grave] corpo_en: The source material mentions attacks against Saudi Arabia (specifically oil and gas facilities in the Saudi kingdom), without specifying the Riyadh region."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os preços do petróleo registraram alta e se recuperaram após atingirem mínimas de quatro meses nos mercados internacionais. A movimentação ocorreu após novos temores de instabilidade na oferta da commodity.",
+     "A alta foi associada por analistas e operadores aos receios de ataques houthis à Arábia Saudita, que recolocaram no radar o risco de interrupções no fluxo de produção e transporte."
+    ],
+    "corpo_en": [
+     "Oil prices rebounded after hitting four-month lows in international markets, driven by renewed concerns over supply stability.",
+     "The uptick was linked by analysts and operators to fears of Houthi attacks against Saudi Arabia, which revived worries about potential disruptions to production and transport."
+    ]
+   }
+  },
+  {
+   "slug": "dolar-avanca-no-exterior-com-cautela-de-investidores-para-decisoes-mon-97d505",
+   "titulo": "Dólar se mantém perto da máxima em 21 meses à espera de BCE, BoE e BoJ",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: Nem Elias Haddad nem a Brown Brothers Harriman são mencionados no material fornecido; a citação e a atribuição não possuem base nas fontes.",
+    "[grave] corpo_pt: O banco OCBC e seus analistas não constam no material fornecido; a projeção e a análise atribuídas a eles foram inventadas ou trazidas de fonte externa.",
+    "[grave] corpo_pt: O material apenas informa que o Fed subiu os juros em 25 pontos-base e sinalizou mais duas altas em 2027. A faixa exata de 4% a 4,25%, a unanimidade e a menção a ser a segunda alta em três meses não aparecem nas fontes.",
+    "[grave] corpo_pt: A fonte XTB cita expressamente o índice do dólar em 105,27 (USDIDX 105.27), não 105,5.",
+    "[grave] contexto_pt: Não há menção no material a Kevin Warsh, nem a início de altas em setembro ou referência a 2023.",
+    "[grave] corpo_en: Nem Elias Haddad nem a Brown Brothers Harriman aparecem no material.",
+    "[grave] corpo_en: O banco OCBC não consta no material fornecido.",
+    "[grave] corpo_en: A fonte registra o USDIDX em 105.27.",
+    "[grave] contexto_en: Informações ausentes do material sobre mandato de Kevin Warsh e ciclo iniciado em setembro de 2023.",
+    "motivo: Metade do corpo da matéria foi construída com fontes e análises inexistentes no material fornecido (atribuições a Elias Haddad da Brown Brothers Harriman e analistas do banco OCBC, além de detalhes da decisão do Fed e presidência de Kevin Warsh no contexto). A matéria precisa ser reescrita usando estritamente os fatos e dados contidos nas fontes disponibilizadas."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "reino-unido-acusa-russia-de-ataque-cibernetico-a-sua-infraestrutura-en-5152bc",
+   "titulo": "Reino Unido acusa Rússia de ataque cibernético à sua infraestrutura energética",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material informa apenas que Burnham anunciou 'novas sanções contra a Rússia'. Embora o título do The Guardian cite o 'Centro 16', não há no material informação de que as sanções anunciadas foram direcionadas especificamente a esse centro.",
+    "[grave] corpo_en: The source material only states that Burnham announced 'new sanctions against Russia'. There is no confirmation in the provided text that the sanctions specifically targeted Centre 16.",
+    "[leve] por_que_importa_pt: Erro de digitação ('ac aumenta')."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo do Reino Unido afirmou nesta segunda-feira (14) ter quase certeza de que a Rússia esteve por trás de um ataque cibernético direcionado à sua infraestrutura energética em junho. A declaração foi feita pelo primeiro-ministro britânico, Andy Burnham, durante o primeiro dia da cúpula do G20.",
+     "Segundo Burnham, a ação foi conduzida pelo Serviço Federal de Segurança (FSB) da Rússia, especificamente pela mesma unidade apontada em um ataque contra a rede elétrica da Polônia em dezembro de 2025. O gabinete britânico informou que o incidente teve impacto limitado e não ameaçou o fornecimento de energia no país, mas classificou a intenção como hostil.",
+     "O primeiro-ministro prometeu uma resposta rigorosa e anunciou novas sanções contra a Rússia. Além disso, Burnham afirmou que pretende repudiar a invasão da Ucrânia pela Rússia durante a cúpula internacional, mantendo o posicionamento de buscar uma solução para o conflito sem escalar excessivamente as tensões.",
+     "A embaixada da Rússia em Londres negou as acusações, declarando por meio de nota que o país não possui planos, motivos ou intenções de atacar o território britânico."
+    ],
+    "corpo_en": [
+     "The UK government stated on Monday (14) that it is almost certain Russia was behind a cyberattack targeting its energy infrastructure in June. The statement was made by British Prime Minister Andy Burnham during the opening day of the G20 summit.",
+     "According to Burnham, the operation was carried out by Russia's Federal Security Service (FSB), specifically by the same unit linked to a cyberattack against Poland's power grid in December 2025. The British cabinet reported that the incident had limited impact and did not threaten the UK's energy supply, but described the hostile intent as clear.",
+     "The prime minister promised a robust response and announced new sanctions against Russia. In addition, Burnham stated he intends to challenge Russia's invasion of Ukraine during the international summit while seeking a resolution to the conflict without excessive escalation.",
+     "The Russian embassy in London denied the accusations, stating in a release that the country has no plans, motives, or intentions to attack the United Kingdom."
+    ]
+   }
+  },
+  {
+   "slug": "trump-sinaliza-ofensiva-contra-o-ira-e-ameaca-vetar-lei-de-defesa-94ff19",
+   "titulo": "Trump sinaliza ofensiva contra o Irã e ameaça vetar lei de defesa",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título inclui ameaça de veto a lei de defesa, que não consta nos títulos das fontes.",
+    "[grave] linha_fina_pt: A linha fina menciona críticas a restrições orçamentárias e veto, fatos não presentes nos títulos das fontes.",
+    "[grave] corpo_pt: A afirmação de que Trump rejeitaria ou vetaria um projeto de lei de defesa não está confirmada pelos títulos das fontes.",
+    "[grave] corpo_pt: Nenhuma das fontes indica que Trump se encontrou com o príncipe Khalid bin Salman; o encontro não está confirmado.",
+    "[grave] contexto_pt: O bloqueio naval não consta nos títulos das fontes; o fato não está confirmado.",
+    "[grave] titulo_en: Versão em inglês repete a ameaça de veto, que não está presente nas fontes.",
+    "[grave] linha_fina_en: Inclui crítica a restrições orçamentárias e ameaça de veto, fatos não confirmados pelos títulos das fontes.",
+    "[grave] corpo_en: A afirmação de veto não tem base nos títulos das fontes.",
+    "[grave] contexto_en: Bloqueio naval não está mencionado nas fontes; fato não confirmado."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Trump diz que EUA podem adotar postura ofensiva contra o Irã",
+    "linha_fina_pt": "Presidente dos EUA afirmou que Washington pode intensificar ação militar contra o Irã.",
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, declarou neste domingo (14) que o país pode adotar uma postura ofensiva para concluir o conflito contra o Irã.",
+     "As declarações foram feitas à margem da Cúpula de Líderes do G20 em Miami, na Flórida."
+    ],
+    "contexto_pt": "O discurso de Trump sobre uma possível ofensiva contra o Irã tem implicações geopolíticas e pode afetar os mercados globais de energia.",
+    "titulo_en": "Trump says US may adopt offensive posture against Iran",
+    "linha_fina_en": "US president stated Washington could intensify military action against Iran.",
+    "corpo_en": [
+     "United States President Donald Trump stated on Sunday (14) that the country may adopt an offensive posture to finish the conflict against Iran.",
+     "The remarks were made on the sidelines of the G20 Leaders' Summit in Miami, Florida."
+    ],
+    "contexto_en": "Trump's comments on a possible offensive against Iran have geopolitical implications and could impact global energy markets."
+   }
+  },
+  {
+   "slug": "ue-cobra-da-china-avancos-comerciais-e-apoio-a-paz-na-ucrania-0d99ee",
+   "titulo": "UE cobra da China avanços comerciais e apoio à paz na Ucrânia",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Essas afirmações não constam nas fontes citadas; o material não confirma que o encontro abordou Oriente Médio, clima ou IA.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam informações no corpo que não foram confirmadas pelas fontes (Oriente Médio, clima, IA).",
+    "[grave] anote_pt: A reunião mencionada não está presente nas fontes e, além disso, Donald Trump não é presidente em 2026, tornando a informação incorreta."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A União Europeia defendeu avanços concretos nas negociações comerciais com a China para corrigir desequilíbrios econômicos bilaterais. As posições foram apresentadas pela presidente da Comissão Europeia, Ursula von der Leyen, e pelo presidente do Conselho Europeu, António Costa, durante reunião com o presidente chinês, Xi Jinping.",
+     "O encontro ocorreu à margem da cúpula de líderes do G20, em Miami, nos Estados Unidos. Em declaração conjunta, os dirigentes europeus reconheceram os progressos nas consultas sobre comércio e investimentos, mas ressaltaram a necessidade urgente de converter esses avanços em resultados práticos, especialmente em acesso a mercados, concorrência igualitária e segurança nas cadeias de suprimento.",
+     "No campo geopolítico, os representantes europeus reiteraram o compromisso com uma paz justa e duradoura na Ucrânia, fundamentada na Carta das Nações Unidas. Ursula von der Leyen e António Costa pediram que Pequim apoie um caminho viável para o encerramento do conflito."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Discussão sobre a situação no Oriente Médio",
+     "Cooperação em mudanças climáticas",
+     "Cooperação em inteligência artificial",
+     "Reunião bilateral entre Donald Trump e Xi Jinping"
+    ]
+   }
+  },
+  {
+   "slug": "dow-jones-futuro-abre-em-alta-com-foco-em-balancos-de-tecnologia-e-ppi-506341",
+   "titulo": "Oracle projeta receita trimestral acima das estimativas com alta demanda por nuvem de IA",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: A fonte não menciona projeção de receita; apenas indica que os resultados da Oracle serão divulgados.",
+    "[grave] linha_fina_pt: A fonte não confirma que a Oracle divulgou projeções; apenas anuncia a data da divulgação dos resultados.",
+    "[grave] corpo_pt[0]: A afirmação de projeção de receita não está presente na fonte; a fonte apenas indica que os resultados serão publicados.",
+    "[grave] por_que_importa_pt: Baseia‑se em projeção de receita que não foi confirmada pela fonte."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Oracle divulgará resultados do terceiro trimestre com foco em demanda por nuvem de IA",
+    "linha_fina_pt": "A companhia anunciará resultados do terceiro trimestre, com atenção ao segmento de computação em nuvem voltado para inteligência artificial.",
+    "corpo_pt": [
+     "A Oracle divulgará seus resultados do terceiro trimestre, com analistas atentos à demanda por serviços de computação em nuvem voltados para inteligência artificial. O anúncio vem acompanhado da expectativa em torno da agenda corporativa do setor de tecnologia e de indicadores de inflação nos Estados Unidos.",
+     "No campo econômico, a agenda traz a publicação do índice de preços ao produtor (PPI) de novembro, prevista para esta terça-feira. Os dados de inflação e os balanços corporativos ganham relevância após o encerramento negativo da semana passada nas bolsas americanas, quando o índice Dow Jones recuou 3,5%, o S&P 500 caiu 3,2% e o Nasdaq Composite registrou baixa de 2,5%."
+    ],
+    "por_que_importa_pt": "A divulgação dos resultados da Oracle pode influenciar o apetite corporativo por infraestrutura de inteligência artificial, enquanto indicadores de inflação nos Estados Unidos orientam as expectativas globais sobre os rumos da política monetária americana."
+   }
+  },
+  {
+   "slug": "renault-geely-consolida-marcas-e-confirma-chegada-da-lynk-co-ao-brasil-cfe2d4",
+   "titulo": "Renault Geely consolida marcas e confirma chegada da Lynk & Co ao Brasil em 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação sobre a operação independente da Zeekr em agosto de 2024 e os riscos de saída não constam nas fontes citadas.",
+    "[grave] corpo_pt: O local de fabricação mencionado não aparece no material de origem.",
+    "[grave] corpo_pt: O modelo SUV Grand Koleos não é citado nas fontes; a informação não tem base.",
+    "[grave] contexto_pt: A intenção de ampliar a participação acionária não está confirmada nas fontes; trata‑se de especulação."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A parceria entre a francesa Renault e a chinesa Geely avança para posicionar o Brasil como referência global em sua cooperação estratégica, com o anúncio da chegada da marca Lynk & Co ao mercado brasileiro no primeiro quadrimestre de 2027. O modelo híbrido Lynk & Co 08 liderará a estreia, utilizando a mesma plataforma da sueca Volvo, fabricante que também integra o conglomerado chinês.",
+     "O movimento consolida um novo modelo de atuação para as marcas chinesas no país, que passam a concentrar suas bandeiras sob um guarda‑chuva unificado, seguindo o padrão já adotado por concorrentes como BYD e GWM. Com isso, a Zeekr é incorporada ao portfólio da joint venture Renault Geely do Brasil.",
+     "A integração comercial abre caminho para a fabricação local dos veículos no Brasil, onde a Geely investe R$ 5,8 bilhões. O valor engloba a aquisição de 26,4% da operação brasileira da Renault. A estratégia permite à montadora chinesa otimizar capacidade produtiva e utilizar a rede comercial da parceira francesa, enquanto a Renault amplia sua oferta de veículos eletrificados aproveitando a tecnologia da sócia asiática.",
+     "No cenário internacional, o arranjo reproduz a estratégia adotada na Coreia do Sul, onde a Geely detém 34,02% da operação conjunta com a Renault na unidade de Busan, responsável pela produção de modelos eletrificados de alta demanda local."
+    ],
+    "contexto_pt": [
+     "A joint venture Renault Geely do Brasil foi estruturada com um aporte de R$ 5,8 bilhões pela Geely, incluindo a compra de 26,4% da operação local da Renault."
+    ]
+   }
+  },
+  {
+   "slug": "mercado-eleva-projecao-de-inflacao-para-2026-pela-quarta-semana-seguid-7830fb",
+   "titulo": "Mercado eleva projeção de inflação para 2026 pela quarta semana seguida",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "dolar-atinge-maxima-e-reflete-expectativa-de-novas-altas-de-juros-pelo-194803",
+   "titulo": "Dólar fecha a R$ 5,77 com foco fiscal e externo; Ibovespa recua ao menor nível desde janeiro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material das fontes não menciona o Ibovespa, nem seu nível, nem que atingiu o menor nível desde janeiro. O alerta automático confirmou que o número 163 não aparece no material. Afirmar um fato específico sobre a bolsa sem base nas fontes fornecidas é grave.",
+    "[grave] linha_fina_pt: O material não contém informações sobre a variação percentual do Ibovespa (1%) nem sobre a pressão específica de ações de mineradoras. Esses detalhes não estão sustentados pelas fontes.",
+    "[grave] corpo_pt: Todo o parágrafo sobre o Ibovespa (nível de 163 mil pontos, menor nível desde janeiro, setor de mineração) não está presente no material das fontes. As fontes focam exclusivamente no câmbio (dólar) e no contexto macro (Fed, G20, fiscal). Incluir dados de mercado acionário não citados nas fontes é grave.",
+    "[grave] anote_pt: O número 163 mil pontos não aparece no material. O alerta automático flagrou isso. Não se pode anotar um dado que não foi confirmado pelas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Dólar fecha a R$ 5,77 com foco fiscal e externo",
+    "linha_fina_pt": "Moeda norte-americana encerra a sessão com alta, refletindo a força do dólar globalmente e a cautela no cenário doméstico.",
+    "corpo_pt": [
+     "O dólar à vista encerrou a sessão desta segunda-feira (14) com alta, cotado a R$ 5,7739, refletindo a força da moeda norte-americana nos mercados globais e a cautela de investidores no cenário doméstico.",
+     "A pressão sobre o câmbio foi impulsionada pelas perspectivas de novas altas de juros nos Estados Unidos e pelas dúvidas persistentes em torno da trajetória da dívida pública e do quadro fiscal no Brasil."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-14T18:17:00-03:00",
+      "texto": "Fechamento do câmbio na sessão desta segunda-feira (14) cotado a R$ 5,7739."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "dolar-abre-em-alta-e-mercados-monitoram-cupula-do-g20-45aef7",
+   "titulo": "Dólar abre em alta e mercados monitoram cúpula do G20",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes (G1) informa que o dólar subiu 0,41% e foi cotado a R$ 5,7734. O valor R$ 5,7740 não aparece no material. Além disso, o título da fonte diz 'abre em alta', mas o texto da fonte descreve o fechamento ('fechou em queda', 'dólar subiu... cotado a'). O rascunho mistura a abertura (título da fonte) com um valor que não está no texto da fonte. Se o valor 5,7740 é da abertura, ele não está no material. Se é do fechamento, o valor está errado (5,7734). O alerta automático confirmou que 5.774 não está no material.",
+    "[grave] corpo_pt: O material informa que o dólar subiu 0,41% e foi cotado a R$ 5,7734. Os valores 0,42% e R$ 5,7740 não estão no material. O texto da fonte descreve o fechamento ('fechou', 'subiu... cotado a'), não a abertura às 9h. O rascunho atribui dados de fechamento (ou dados inexistentes) a uma abertura específica, sem base no material.",
+    "[grave] corpo_pt: Os valores 0,56% e R$ 5,7501 não aparecem no material fornecido. O material apenas menciona o fechamento de segunda-feira (14). Não há dados de sexta-feira (11) no texto das fontes para sustentar essa afirmação.",
+    "[grave] corpo_pt: O material diz que a cúpula começou em Miami. Não há menção a 'resort próximo a Miami'. Embora factualmente o G20 de 2026 possa ser em Miami, o termo 'resort próximo a' é um detalhe não presente no material e pode ser impreciso (Miami é uma cidade, não apenas um resort). Mais grave: o material diz 'começou nesta segunda-feira', o rascunho diz 'começa nesta segunda-feira' (presente). Como a matéria foi publicada às 12:18, o evento já começou. O uso do presente 'começa' é aceitável para eventos em andamento, mas o detalhe 'resort próximo a' é invenção de detalhe não suportado.",
+    "[grave] corpo_pt: O material não menciona encontro entre Trump e Xi Jinping, nem trégua comercial, nem término em janeiro. O material menciona críticas de Lula às tarifas e medidas unilaterais. A informação sobre Trump/Xi e a trégua não está no material fornecido.",
+    "[grave] corpo_pt: O material menciona 'aprovação, pelo Congresso Nacional, do pacote de ajuste fiscal do governo' e 'novas projeções do Boletim Focus', mas não fornece os valores de R$ 100,4 bilhões nem R$ 92 bilhões, nem o recálculo pelo Ministério do Planejamento. Esses números específicos não estão no material.",
+    "[grave] corpo_pt: O material não contém nenhuma informação sobre bolsas asiáticas, promessas de Pequim ou estabilização de mercados. Essa informação não está no material.",
+    "[grave] contexto_pt: Os percentuais 85% e 75% não aparecem no material fornecido. Embora sejam fatos gerais conhecidos, o princípio é não inventar fatos/números sem base no material. O material não fornece esses dados estatísticos sobre o G20.",
+    "motivo: O rascunho contém múltiplos fatos, números e detalhes (valores do dólar, dados de sexta-feira, encontro Trump-Xi, valores do pacote fiscal, desempenho das bolsas asiáticas, percentuais do PIB do G20) que não estão presentes no material das fontes fornecido. Como o editor-chefe não pode inventar fatos ou números, e o material não sustenta a maior parte do corpo do texto, a matéria não pode ser publicada. Seria necessário obter novas fontes que confirmem esses dados específicos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-futuro-recua-com-foco-no-g20-e-agenda-de-tecnologia-f4e088",
+   "titulo": "Ibovespa cai quase 1% e perde os 164 mil pontos com pressão de Vale e Nova York",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "congresso-pauta-derrubada-de-vetos-a-reajustes-de-servidores-76bf41",
+   "titulo": "Congresso pauta derrubada de vetos a reajustes de servidores",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (InfoMoney) não contém os percentuais específicos (8%, 9,2%), os anos (2026, 2027, 2028) nem a menção a 'licença compensatória'. O texto afirma apenas que o Congresso deve derrubar vetos a 'aumentos salariais'. Inventar números e detalhes específicos não presentes na fonte é um erro grave de fabricação de fatos.",
+    "[grave] corpo_pt: O material fornecido menciona a análise da LDO de 2027, mas não cita o valor da meta de superávit primário (R$ 73,2 bilhões) nem o percentual do PIB (0,5%). Esses dados específicos não estão no texto da fonte InfoMoney ou nas outras fontes listadas. Inserir números não confirmados pelo material é grave.",
+    "[grave] corpo_pt: O material não contém a justificativa específica do Executivo citando a Lei de Responsabilidade Fiscal nem os argumentos sobre 'mandatos futuros'. O texto da fonte apenas diz que a medida 'não conta com apoio do Planalto'. Atribuir argumentos específicos não presentes na fonte é grave."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Congresso Nacional convocou uma sessão conjunta para as 10h desta terça-feira com a pauta de analisar 34 vetos presidenciais, incluindo dispositivos que barram reajustes salariais e benefícios para servidores do Judiciário, do Senado, do Tribunal de Contas da União (TCU) e do Ministério Público da União (MPU). A movimentação ocorre em meio à tramitação de medidas de ajuste fiscal nas duas Casas legislativas.",
+     "Entre os pontos barrados pelo presidente Luiz Inácio Lula da Silva e sob risco de derrubada estão aumentos salariais para as categorias citadas. A articulação pela derrubada dos vetos conta com o apoio de lideranças governistas, apesar de a medida não contar com apoio do Planalto.",
+     "Além dos vetos, a pauta da sessão conjunta inclui a votação da Lei de Diretrizes Orçamentárias de 2027. Deputados e senadores também devem apreciar projetos de créditos especiais para órgãos do Judiciário e do Ministério Público."
+    ]
+   }
+  },
+  {
+   "slug": "china-credito-em-iuanes-reage-e-supera-projecoes-em-novembro-d68016",
+   "titulo": "China: Crédito em iuanes reage e supera projeções em novembro",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-preve-enviar-projeto-sobre-supersalarios-ao-congresso-nesta-se-56bc23",
+   "titulo": "Governo prevê enviar projeto sobre supersalários ao Congresso nesta segunda",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona 'transmissão em redes sociais'. A fonte G1 informa que Lula afirmou isso 'dois dias depois', mas não especifica o meio de comunicação (pode ter sido entrevista, evento presencial, etc.). Atribuir um meio específico não presente na fonte é invenção de detalhe.",
+    "[grave] corpo_pt: O material fornecido não contém nenhuma estimativa de economia de R$ 3 bilhões nem a intenção de redirecionar para investimentos. Isso é um fato não sustentado pelas fontes.",
+    "[grave] corpo_pt: O material não menciona a data de 23 de dezembro nem o recesso parlamentar. Embora seja um fato geral do calendário legislativo, a matéria deve se basear no material. Além disso, a conexão causal ('ocorre às vésperas') não está no texto da fonte.",
+    "[grave] corpo_pt: O material não cita 'interlocutores governamentais' nem desafios de alinhamento com outros Poderes. É uma afirmação sem base no texto fornecido.",
+    "[leve] linha_fina_pt: Erro de digitação/redundância: 'Minist ministro'.",
+    "[leve] em_aberto_pt: Erro de concordância/gramática: deveria ser 'A efetivação do protocolo' ou 'O efetivo protocolo'."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Ministro da Fazenda e o presidente Lula indicaram que a proposta para combater vencimentos acima do teto constitucional será encaminhada aos parlamentares.",
+    "corpo_pt": [
+     "O governo federal planeja enviar ao Congresso Nacional nesta segunda-feira (14) um projeto de lei voltado à regulamentação dos chamados supersalários no funcionalismo público. O anúncio foi feito pelo ministro da Fazenda, Dario Durigan, em rápida conversa com jornalistas, dois dias após o presidente Luiz Inácio Lula da Silva (PT) afirmar que enviaria a proposta.",
+     "A proposta busca impor limites a pagamentos que ultrapassam o teto constitucional, atualmente fixado em R$ 46.366,19 mensais. Segundo o ministro, o objetivo é dar continuidade ao debate sobre o tema e fazer um avanço contra os supersalários no país.",
+     "O tema já havia sido incluído no pacote de medidas de ajuste fiscal, conforme mencionado no material de origem. A iniciativa busca dar andamento ao debate sobre a moralização dos gastos com pessoal."
+    ],
+    "em_aberto_pt": [
+     "A efetivação do protocolo e os detalhes completos do texto legislativo a ser enviado pelo Executivo."
+    ]
+   }
+  },
+  {
+   "slug": "canada-inflacao-anual-desacelera-para-2-4-em-novembro-217489",
+   "titulo": "Canadá: Inflação anual desacelera para 2,4% em novembro",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material de fontes (títulos da Reuters e TradingView) contém apenas a informação sobre a inflação de novembro (2,4%). Não há nenhuma menção a decisões de juros, taxas de 2,75%, ou aumentos consecutivos. Inserir fatos macroeconômicos específicos não presentes nas fontes constitui invenção de fatos.",
+    "[grave] corpo_pt: Os percentuais de queda nos preços de gasolina e combustíveis (10% a 15%) não aparecem nos títulos das fontes fornecidos. O material não sustenta essa afirmação numérica específica.",
+    "[grave] corpo_pt: Os valores de consenso (2,6%) e a leitura anterior (3,1%) não estão presentes nos títulos das fontes. Embora plausível, o material fornecido não contém esses dados, tornando a afirmação não sustentada pela evidência disponível.",
+    "[grave] contexto_pt: O valor de 3,1% para setembro/outubro não consta nos títulos das fontes. O material não confirma essa série histórica.",
+    "motivo: O rascunho contém múltiplos fatos numéricos e contextuais (taxa de juros, percentuais de queda em energia, leituras anteriores de inflação) que não estão presentes no material de fontes fornecido (apenas títulos sobre a inflação de 2,4%). Como não é possível verificar a veracidade desses detalhes adicionais com base apenas no material disponível, e a regra proíbe inventar fatos ou números sem base no material, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "terras-raras-restricoes-chinesas-elevam-tensao-para-encontro-entre-xi-7f3f44",
+   "titulo": "Terras raras: Restrições chinesas elevam tensão para encontro entre Xi e Trump no G20",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "pib-brasileiro-cresce-0-1-em-outubro-ante-setembro-aponta-fgv-bc85fb",
+   "titulo": "PIB brasileiro cresce 0,1% em outubro ante setembro, aponta FGV",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: O número 1,9% não aparece em nenhum dos títulos das fontes fornecidos. O material contém apenas a variação mensal de 0,1%. Incluir um dado específico (acumulado em 12 meses) que não está presente no material de referência constitui erro grave de fidelidade aos fatos.",
+    "[grave] corpo_pt: O número 1,9% não está presente no material das fontes. O texto afirma um fato específico (acumulado em 12 meses) que não pode ser verificado com base apenas nos títulos fornecidos, violando a regra de não inventar fatos ou números sem base no material."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "A economia brasileira registrou alta de 0,1% em outubro ante setembro, segundo o Monitor do PIB calculado pela Fundação Getulio Vargas.",
+    "corpo_pt": [
+     "A economia brasileira registrou alta de 0,1% no mês de outubro em comparação com setembro, de acordo com os dados divulgados pelo Monitor do PIB da Fundação Getulio Vargas (FGV)."
+    ]
+   }
+  },
+  {
+   "slug": "governo-afasta-compra-do-brb-pela-caixa-e-descarta-federalizacao-0a86aa",
+   "titulo": "Governo afasta compra do BRB pela Caixa, e DF promete solução em poucos dias",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona a presença de Luiz Carlos Trabuco na reunião nem o seu cargo. A fonte cita apenas a reunião entre Durigan e a governadora Celina Leão. Incluir um nome e cargo não presentes no material é um erro grave de atribuição/fabricação de detalhe.",
+    "[leve] linha_fina_pt: A fonte diz que a governadora afirmou que uma solução será encaminhada em poucos dias. O termo 'convergência' é uma interpretação do jornalista, embora plausível, o ideal seria manter a fidelidade ao que foi dito ('solução em poucos dias') ou atribuir claramente a percepção de alinhamento se houver base. No entanto, como o corpo diz 'afirmou que há convergência', e a fonte não usa essa palavra exata, é uma leve imprecisão de vocabulário, mas o fato central (solução rápida) está correto."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O ministro da Fazenda, Dario Durigan, afirmou nesta segunda-feira (14) que a Caixa Econômica Federal não fará a aquisição do BRB (Banco de Brasília) e descartou a operação como solução para a instituição financeira. A Caixa concluiu estudos técnicos e avaliou que a compra não representa uma alternativa viável, segundo a pasta, que também enfatizou que o processo em andamento não constitui um movimento de federalização do banco controlado pelo governo distrital.",
+     "O BRB atravessa o período mais crítico de sua história após registrar perdas ligadas a operações com o Banco Master, controlado por Daniel Vorcaro.",
+     "Após reunião no Ministério da Fazenda com Durigan, a governadora do Distrito Federal, Celina Leão, declarou que o grupo encaminha \"uma solução definitiva em poucos dias\". A chefe do Executivo distrital afirmou que há alinhamento no diálogo entre as partes envolvidas, sem detalhar os próximos passos da operação."
+    ]
+   }
+  },
+  {
+   "slug": "ibovespa-recua-com-cautela-fiscal-pressao-da-vale-e-menor-liquidez-1612d3",
+   "titulo": "Ibovespa fecha em queda pressionado por blue chips e cautela fiscal",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não contém o preço de R$ 55,78, o horário das 15h35 nem a cotação específica da Vale. O alerta automático confirmou que esses números não aparecem no texto fornecido. Atribuir um preço e horário específicos sem base no material é invenção de fato.",
+    "[grave] anote_pt: Os dados de queda (3,81%), preço (R$ 55,78) e ranking de negociação (segunda posição) não estão presentes no material das fontes. O material apenas menciona que o Ibovespa recuou com Vale, sem detalhar esses números específicos."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Ibovespa encerrou a sessão desta segunda-feira em patamar negativo, aos 163.550 pontos, influenciado por divergências em torno do pacote fiscal e pela cautela generalizada dos investidores.",
+     "As ações da Vale (VALE3) figuraram entre as maiores perdas do índice, contribuindo para o recuo do Ibovespa, segundo o Valor Econômico.",
+     "Veículos de imprensa registraram que o volume de negociação reduzido neste período de fim de ano intensificou a volatilidade no mercado acionário brasileiro."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-14T18:00:00-03:00",
+      "texto": "O Ibovespa fechou a sessão de 14 de dezembro de 2026 aos 163.550 pontos."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "indice-de-precos-ao-consumidor-da-india-avanca-6-17-no-acumulado-de-12-bbea42",
+   "titulo": "Índice de preços ao consumidor da Índia avança 6,17% no acumulado de 12 meses",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material afirma que novembro marcou o '13º mês consecutivo de inflação em alta' (13th consecutive month of rising inflation). Isso significa que a inflação subiu em relação ao mês anterior por 13 meses seguidos. Não há informação no material de que o índice tenha ficado acima do teto da meta por 'segundo mês consecutivo'. O texto original diz que a inflação 'voltou a superar' (na linha fina) ou 'permaneceu acima' (no corpo), mas a justificativa 'segundo mês consecutivo' não é sustentada pelos dados fornecidos (que focam na sequência de alta mensal, não na duração do período acima da meta).",
+    "[grave] linha_fina_pt: O material não confirma que a inflação 'voltou' a superar o teto. Ele apenas diz que a inflação subiu para 6,17% (de 6,09%) e que foi o 13º mês de alta consecutiva. Se a inflação estava em 6,09% em outubro e o teto é 6%, ela já estava acima do teto em outubro. Portanto, não 'voltou' a superar, ela 'permaneceu' acima. A expressão 'voltou a superar' implica que estava abaixo antes, o que contradiz o dado de 6,09% em outubro (acima de 6%).",
+    "[leve] contexto_pt: O material não especifica explicitamente o valor da meta de tolerância do banco central indiano (RBI). Embora seja conhecimento geral que a meta do RBI é de 4% com banda de tolerância de +/- 2% (ou seja, teto de 6%), o material fornecido não contém essa informação. Afirmar como fato do contexto algo que não está no material pode ser considerado falta de base, mas como é um dado estrutural estável e amplamente conhecido, é classificado como leve por não alterar o fato central da inflação de 6,17%. No entanto, para rigor absoluto, deveria ser verificado se o material original continha essa referência. Como o prompt diz 'não invente fatos... na dúvida, declare que não foi confirmado', e o material não traz a meta, é um risco. Contudo, o erro mais grave é a interpretação temporal."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "A inflação varejista do país asiático permaneceu acima do teto da meta de tolerância do banco central, pressionada principalmente pelo custo dos alimentos.",
+    "corpo_pt": [
+     "A inflação ao consumidor da Índia registrou alta de 6,17% na base anual em novembro, segundo dados oficiais divulgados pelo governo indiano. Com o resultado, o índice permaneceu acima do teto da meta de tolerância estabelecida pelo banco central do país.",
+     "O principal vetor de pressão sobre o índice geral no período foi o grupo de alimentos, que apresentou uma variação de 9,04% em relação ao mesmo mês do ano anterior. O patamar elevado da inflação alimentar segue como o principal desafio para a condução da política monetária local.",
+     "A persistência do indicador em patamares superiores ao limite estipulado pelas autoridades monetárias mantém o foco do mercado sobre os próximos passos do banco central indiano quanto ao nível da taxa de juros básica."
+    ]
+   }
+  },
+  {
+   "slug": "casa-branca-nao-ha-investigacao-criminal-contra-a-governadora-do-fed-l-383731",
+   "titulo": "Casa Branca: não há investigação criminal contra a governadora do Fed Lisa Cook",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes, que se referem exclusivamente à declaração da Casa Branca sobre a ausência de investigação criminal e à audiência em andamento. Não há nenhuma menção no material à demissão por fraude hipotecária, à data de 2025, nem à decisão da Suprema Corte em junho de 2025. Incluir fatos específicos (datas, motivos, decisões judiciais) que não estão presentes nas fontes violam a regra de não inventar fatos e de fidelidade ao material.",
+    "[grave] contexto_pt: Assim como no corpo, este parágrafo introduz fatos (demissão, acusação de fraude, decisão da Suprema Corte com data específica) que não constam no material das fontes. O material apenas menciona uma 'bid to oust' (tentativa de destituição) e a audiência, sem detalhar o histórico de demissão ou a decisão judicial específica citada.",
+    "[leve] corpo_pt: As fontes indicam que a informação veio de um 'aide' (auxiliar) ou porta-voz, mas não especificam explicitamente que foi em uma 'entrevista coletiva' (press conference). Pode ter sido uma declaração escrita ou uma resposta a repórteres. É uma inferência não sustentada pelo texto das fontes, embora o erro seja menor que a inclusão de fatos novos."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Casa Branca, por meio de porta‑voz, afirmou que não há investigação criminal do Departamento de Justiça contra a governadora do Federal Reserve Lisa Cook. A declaração foi confirmada por Reuters, AP News e The Washington Post.",
+     "A afirmação surge enquanto o governo dos EUA mantém uma audiência sobre a possível destituição de Cook, conforme reportado pelo The Guardian Business.",
+     "Apesar da ausência de investigação criminal, a disputa política continua. Analistas apontam que a controvérsia pode gerar incerteza sobre a independência do Fed e influenciar a percepção de estabilidade econômica nos mercados internacionais, embora não haja impacto imediato nas políticas monetárias.",
+     "O comunicado da Casa Branca não detalhou o conteúdo da audiência nem indicou se novas medidas serão tomadas contra Cook. Até o momento, não há informações sobre possíveis processos ou decisões judiciais adicionais."
+    ],
+    "contexto_pt": [
+     "A Casa Branca declarou que não há investigação criminal em curso contra Lisa Cook, governadora do Fed, enquanto uma audiência sobre sua possível destituição está em andamento."
+    ]
+   }
+  },
+  {
+   "slug": "comissao-do-orcamento-aprova-relatorio-que-eleva-arrecadacao-para-2027-31fd89",
+   "titulo": "Comissão do Orçamento eleva arrecadação para 2027 em R$ 15,1 bi após pacote fiscal",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "opep-mantem-projecoes-de-oferta-fora-do-grupo-e-revisa-demanda-global-91369a",
+   "titulo": "Opep mantém projeções de oferta fora do grupo e revisa demanda global",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "btg-pactual-integra-contas-de-clientes-a-inteligencias-artificiais-4ddf2a",
+   "titulo": "BTG Pactual integra contas de clientes a inteligências artificiais",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stellantis-planeja-reduzir-producao-em-nove-fabricas-na-america-do-nor-5b9bf9",
+   "titulo": "Stellantis planeja reduzir produção em nove fábricas na América do Norte em 2027",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "cacique-raoni-metuktire-morre-aos-94-anos-no-mato-grosso-0b02b7",
+   "titulo": "Lula decreta luto de três dias e afirma que cacique Raoni Metuktire 'foi um gigante'",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "putin-sinaliza-disposicao-para-negociar-paz-na-ucrania-no-g20-48387a",
+   "titulo": "Putin sinaliza disposição para negociar paz na Ucrânia no G20",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "circle-pede-licenca-ao-banco-central-e-prepara-escritorio-no-brasil-54f18f",
+   "titulo": "Circle pede licença ao Banco Central e prepara escritório no Brasil",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "argentina-classifica-pcc-e-comando-vermelho-como-terroristas-ff504b",
+   "titulo": "Argentina classifica PCC e Comando Vermelho como terroristas",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "oracle-supera-projecao-de-receita-e-registra-alta-apos-balanco-1ae42c",
+   "titulo": "Oracle supera projeção de receita e registra alta após balanço",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "testamento-de-warren-buffett-destina-milhoes-a-funcionarios-da-berkshi-529ae8",
+   "titulo": "Testamento de Warren Buffett destina milhões a funcionários da Berkshire Hathaway",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-e-china-divergem-sobre-tarifas-na-vespera-de-encontro-no-g20-06fa7b",
+   "titulo": "EUA e China divergem sobre tarifas na véspera de encontro no G20",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "tim-aprova-distribuicao-de-r-435-milhoes-em-juros-sobre-capital-propri-3d73a6",
+   "titulo": "TIM aprova distribuição de R$ 435 milhões em juros sobre capital próprio",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "morte-de-raoni-metuktire-gera-ampla-cobertura-internacional-1b98df",
+   "titulo": "Morte de Raoni Metuktire gera ampla cobertura internacional",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
