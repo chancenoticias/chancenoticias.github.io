@@ -64,7 +64,7 @@ while t < fim - 0.01:
     if c % 2 == 1: add(timpano(55.0, 0.8), t + beat * 3.5, g=0.5)
     t += 4 * beat; c += 1
 for k in range(int((fim - 1.0) / (beat / 4))):  # pulso de relógio em semicolcheias
-    add(tic(), 1.0 + k * beat / 4, 0.4 if k % 2 else -0.4, 0.22 if k % 4 == 0 else 0.1)
+    add(tic(), 1.0 + k * beat / 4, 0.4 if k % 2 else -0.4, 0.09 if k % 4 == 0 else 0.04)
 # fecho
 add(timpano(73.4, 3.0), fim, g=1.2)
 add(metal([50, 62, 66, 69, 74], 3.5, 1800), fim, g=0.6)
