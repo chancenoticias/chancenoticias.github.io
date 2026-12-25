@@ -38,7 +38,7 @@
      "masthead": site_url ~ "sobre.html#expediente",
      "actionableFeedbackPolicy": site_url ~ "sobre.html#correcoes",
      "founder": {"@type": "Person", "name": editor},
-     "sameAs": ["https://t.me/chancenoticias", "https://whatsapp.com/channel/0029Vb9gLr2CnA7xKuNqww3h"]},
+     "sameAs": ["https://t.me/chancenoticias", "https://whatsapp.com/channel/0029Vb9gLr2CnA7xKuNqww3h", "https://www.instagram.com/chancenoticias/"]},
     {"@type": "WebSite", "name": "Chance", "url": site_url, "inLanguage": "pt-BR",
      "potentialAction": {"@type": "SearchAction", "target": site_url ~ "busca.html?q={q}", "query-input": "required name=q"}}
   ]
@@ -87,7 +87,7 @@ if(n)return;var s=document.createElement("script");s.defer=true;s.src="https://s
 <footer class="foot">
   <div class="wrap">
     <p>{{ t.footer }}</p>
-    <p><a class="wa-link" href="{{ whatsapp }}" rel="noopener">📲 {{ t.wa_follow }}</a></p>
+    <p><a class="wa-link" href="{{ whatsapp }}" rel="noopener">📲 {{ t.wa_follow }}</a> · <a class="wa-link" href="https://www.instagram.com/chancenoticias/" rel="noopener">📷 Instagram</a></p>
     <p>{{ t.contact }}: <a href="mailto:{{ contato }}">{{ contato }}</a> · <a href="{{ root }}{{ 'correcoes.html' if lang == 'pt' else 'en/corrections.html' }}">{{ t.corrections }}</a></p>
     <p class="small">{{ t.updated }} <time data-abs="{{ gerado_em }}">{{ gerado_em }}</time></p>
   </div>

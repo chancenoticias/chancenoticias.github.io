@@ -116,32 +116,55 @@ def gerar(c):
     partes += ["Matéria completa: link na bio 👆", "", "#geopolitica #economia #mercado #brasil"]
     legenda = "\n".join(partes)
     open(f"static/ig/{c['slug']}.txt", "w").write(legenda)
+    try:
+        from reel import gerar_reel
+        gerar_reel(c, foto, f"static/ig/{c['slug']}.mp4")
+    except Exception as e:  # sem vídeo, publica só a imagem
+        print("reel não gerado:", repr(e)[:200])
     print("gerado:", caminho, len(legenda), "caracteres")
+
+
+def _esperar(url):
+    for _ in range(10):  # o arquivo acabou de subir; espera estar acessível
+        if requests.head(url, timeout=20).status_code == 200:
+            return True
+        time.sleep(15)
+    return False
+
+
+def _container(t, dados, tentativas):
+    r = requests.post(f"{API}/{IG}/media", data={**dados, "access_token": t}, timeout=120).json()
+    if "id" not in r:
+        print("falha ao criar o post:", r); return None
+    for _ in range(tentativas):
+        st = requests.get(f"{API}/{r['id']}", params={"fields": "status_code", "access_token": t}, timeout=20).json().get("status_code")
+        if st == "FINISHED":
+            return r["id"]
+        if st == "ERROR":
+            print("a Meta recusou o arquivo"); return None
+        time.sleep(10)
+    return None
 
 
 def publicar(c, feitos):
     t = "".join(os.environ["IG_TOKEN"].split())
-    url = RAW + f"static/ig/{c['slug']}.jpg"
     legenda = open(f"static/ig/{c['slug']}.txt").read()
-    for _ in range(10):  # a imagem acabou de subir; espera estar acessível
-        if requests.head(url, timeout=20).status_code == 200:
-            break
-        time.sleep(15)
-    r = requests.post(f"{API}/{IG}/media", data={"image_url": url, "caption": legenda, "access_token": t}, timeout=60).json()
-    if "id" not in r:
-        sys.exit(f"falha ao criar o post: {r}")
-    cid = r["id"]
-    for _ in range(20):
-        st = requests.get(f"{API}/{cid}", params={"fields": "status_code", "access_token": t}, timeout=20).json().get("status_code")
-        if st == "FINISHED":
-            break
-        if st == "ERROR":
-            sys.exit("a Meta recusou a imagem")
-        time.sleep(6)
+    cid, formato = None, None
+    video = RAW + f"static/ig/{c['slug']}.mp4"
+    if os.path.exists(f"static/ig/{c['slug']}.mp4") and _esperar(video):  # Reel alcança quem ainda não segue
+        cid = _container(t, {"media_type": "REELS", "video_url": video, "caption": legenda, "share_to_feed": "true"}, 40)
+        formato = "reel" if cid else None
+    if not cid:  # sem vídeo ou vídeo recusado: posta a imagem
+        url = RAW + f"static/ig/{c['slug']}.jpg"
+        _esperar(url)
+        cid = _container(t, {"image_url": url, "caption": legenda}, 20)
+        formato = "imagem"
+    if not cid:
+        sys.exit("não foi possível criar o post")
     r = requests.post(f"{API}/{IG}/media_publish", data={"creation_id": cid, "access_token": t}, timeout=60).json()
     if "id" not in r:
         sys.exit(f"falha ao publicar: {r}")
-    feitos.append({"slug": c["slug"], "media_id": r["id"], "foto": c.get("_foto") or escolher_foto(c, feitos), "em": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+    feitos.append({"slug": c["slug"], "media_id": r["id"], "formato": formato, "foto": c.get("_foto") or escolher_foto(c, feitos), "em": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
     json.dump(feitos, open(LOG, "w"), ensure_ascii=False, indent=1)
     print("publicado no Instagram:", c["slug"], r["id"])
 

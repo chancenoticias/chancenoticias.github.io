@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q requests pyyaml pillow
+      - run: pip install -q requests pyyaml pillow; which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - name: Gerar imagem e legenda
         id: gerar
         run: |
@@ -26,7 +26,8 @@ jobs:
         if: steps.gerar.outputs.novo == '1'
         run: |
           git config user.name "chance-bot"; git config user.email "chance-bot@users.noreply.github.com"
-          git add static/ig && git commit -m "instagram: imagem da coluna" && git pull --rebase -X theirs && git push
+          old=$(git ls-files "static/ig/*.mp4"); [ -n "$old" ] && git rm -q $old  # vídeos já publicados saem do repositório
+          git add static/ig && git commit -m "instagram: imagem e vídeo da coluna" && git pull --rebase -X theirs && git push
       - name: Publicar
         if: steps.gerar.outputs.novo == '1'
         run: python tools/instagram.py publicar
