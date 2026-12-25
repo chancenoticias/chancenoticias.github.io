@@ -1,0 +1,433 @@
+{
+ "dia": "2026-12-24",
+ "total": 40,
+ "contagem": {
+  "publicar": 15,
+  "corrigido": 18,
+  "barrar": 4,
+  "erro": 0,
+  "pendente": 3
+ },
+ "itens": [
+  {
+   "slug": "aneel-mantem-bandeira-tarifaria-verde-e-conta-de-luz-nao-tera-taxa-ext-8af193",
+   "titulo": "Aneel mantém bandeira tarifária verde e conta de luz não terá taxa extra em janeiro",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: Informações e dados totalmente ausentes do material fornecido (boletim InfoTarifa, alta de 9,3%, IPCA de 5,2%, IGP-M de 6,8% e subsídios da CDE de R$ 57,14 bilhões).",
+    "[grave] corpo_en: Trecho em inglês correspondente aos dados inventados/sem respaldo nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Agência Nacional de Energia Elétrica (Aneel) anunciou que manterá a bandeira tarifária verde para o mês de janeiro de 2027. Com a decisão, as contas de luz dos consumidores continuarão sem nenhuma cobrança de taxa adicional no início do ano.",
+     "A manutenção da bandeira verde pelo quarto mês consecutivo reflete as condições favoráveis de geração de energia no país. Segundo a autarquia reguladora, o volume atual de chuvas e os patamares dos reservatórios das usinas hidrelétricas reduzem a necessidade de acionamento de usinas termelétricas, que possuem custo de operação mais elevado.",
+     "O sistema de bandeiras tarifárias foi criado pela agência em 2015 para sinalizar aos consumidores os custos reais da geração elétrica no Sistema Interligado Nacional. Quando as condições hídricas são desfavoráveis e exigem fontes mais caras, acionam-se as bandeiras amarela ou vermelha, que aplicam cobranças extras automáticas por megawatt-hora (MWh) consumido."
+    ],
+    "corpo_en": [
+     "Brazil's National Electric Energy Agency (Aneel) announced it will maintain the green tariff flag for the month of January 2027. With the decision, consumers' electricity bills will continue without any additional fee charges at the beginning of the year.",
+     "The maintenance of the green flag for the fourth consecutive month reflects favorable energy generation conditions in the country. According to the regulatory agency, current rainfall volumes and reservoir levels at hydroelectric power plants reduce the need to dispatch thermoelectric plants, which have higher operating costs.",
+     "The tariff flag system was created by the agency in 2015 to signal the real costs of electricity generation to consumers. When water conditions are unfavorable and require more expensive sources, yellow or red flags are triggered, applying automatic extra charges per megawatt-hour consumed."
+    ]
+   }
+  },
+  {
+   "slug": "csn-assina-venda-de-subsidiaria-na-alemanha-por-550-milhoes-de-euros-9c9547",
+   "titulo": "Ações da CSN sobem forte em Nova York após anúncio de venda de siderúrgica na Alemanha",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O título afirma alta das ações em Nova York, mas nenhuma fonte confirma reação no mercado norte‑americano.",
+    "[grave] linha_fina_pt: A linha fina indica alta no mercado norte‑americano sem que as fontes a confirmem.",
+    "[grave] corpo_pt[2]: Afirmação de valorização nas negociações em Nova York não está presente nas fontes.",
+    "[grave] titulo_en: O título em inglês também afirma alta das ações em Nova York sem comprovação nas fontes.",
+    "[grave] linha_fina_en: A linha fina em inglês indica ganhos nos EUA sem fonte que confirme.",
+    "[grave] corpo_en[2]: Afirmação de apreciação nas negociações em Nova York não tem respaldo nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "CSN anuncia venda de siderúrgica na Alemanha",
+    "linha_fina_pt": "Companhia brasileira anuncia acordo de 550 milhões de euros com o grupo espanhol Megasa para venda da Stahlwerk Thüringen.",
+    "corpo_pt": [
+     "A Companhia Siderúrgica Nacional (CSN) informou que assinou um contrato para a venda da totalidade das ações de sua subsidiária Stahlwerk Thüringen GmbH (SWT). O acordo foi formalizado pela empresa junto com sua subsidiária CSN Steel S.L. com a Bipadosa S.L., controladora do grupo espanhol Megasa.",
+     "A operação foi pactuada no valor de 550 milhões de euros, quantia que equivale a cerca de R$ 3,3 bilhões conforme estimativas de mercado. A transação integra a estratégia da companhia brasileira voltada para a gestão de seu portfólio e a redução de seu endividamento.",
+     "A notícia foi divulgada pela CSN em comunicado à imprensa."
+    ],
+    "titulo_en": "CSN announces sale of German steelmaker",
+    "linha_fina_en": "Brazilian company announces a €550 million deal with Spanish group Megasa to sell Stahlwerk Thüringen.",
+    "corpo_en": [
+     "Companhia Siderúrgica Nacional (CSN) reported signing a contract to sell all shares of its subsidiary Stahlwerk Thüringen GmbH (SWT). The agreement was formalized by the company alongside its subsidiary CSN Steel S.L. with Bipadosa S.L., the parent company of the Spanish group Megasa.",
+     "The transaction was agreed at 550 million euros, an amount equivalent to approximately R$ 3.3 billion based on market estimates. The deal is part of the Brazilian company's strategy focused on portfolio management and debt reduction.",
+     "The announcement was released by CSN in a press statement."
+    ]
+   }
+  },
+  {
+   "slug": "governo-fixa-salario-minimo-em-r-1-743-para-o-ano-de-2027-52685d",
+   "titulo": "Governo fixa salário mínimo em R$ 1.743 para 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: A linha fina menciona valores diários e por hora que não constam nas fontes citadas",
+    "[grave] corpo_pt: Esses valores diários e por hora não foram confirmados nas fontes; o decreto não os especifica"
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Decreto oficializa o piso nacional com alta de 7,5%.",
+    "corpo_pt": [
+     "O governo federal fixou em R$ 1.743 o valor do salário mínimo para o ano de 2027, por meio de decreto publicado em edição extra do Diário Oficial da União.",
+     "O novo piso representa um aumento nominal de R$ 122, ou cerca de 7,5%, em relação aos R$ 1.621 em vigor, com vigência prevista para 1º de janeiro de 2027 e reflexo nos pagamentos de fevereiro.",
+     "O cálculo integra a reposição da inflação medida pelo INPC e o crescimento real do PIB, conforme a política de valorização do piso nacional.",
+     "O decreto não traz, neste momento, valores diários ou por hora do salário mínimo; tais detalhes deverão ser definidos em regulamentação posterior."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Valor diário e por hora do salário mínimo ainda não foram divulgados no decreto."
+    ]
+   }
+  },
+  {
+   "slug": "houthis-reivindicam-ataques-na-arabia-saudita-e-elevam-tensao-regional-1396b1",
+   "titulo": "Houthis reivindicam ataques na Arábia Saudita e elevam tensão regional",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona trégua, data de término (julho de 2026) nem duração (quatro anos). Trata-se de informação não confirmada no material fornecido.",
+    "[grave] corpo_pt: O material não menciona 'Saudi Aramco' nem 'aeroportos internacionais'. A fonte cita apenas refinaria em Riad, estação de energia e refinaria de Yanbu. Atribuir a Saudi Aramco e aeroportos é uma afirmação não sustentada.",
+    "[grave] corpo_pt: Nenhum dos números (400 mil, 800 mil, US$ 61,5 milhões), datas (agosto 2026, maio 2027) ou a menção ao Acnur aparece no material das fontes. É uma invenção de fatos.",
+    "[grave] corpo_pt: O material não contém dados de mercado, cotações do Brent ou percentuais de alta. É uma afirmação financeira não sustentada pelas fontes.",
+    "[grave] contexto_pt: O material não menciona trégua de 2022 nem o colapso em julho de 2026. Informação não confirmada.",
+    "[grave] contexto_pt: O material não contém análise estratégica sobre desvio de produção ou status de 'alvo estratégico'. É uma interpretação/afirmação não presente nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os rebeldes houthis do Iêmen afirmaram nesta quinta-feira (24) ter realizado três novos ataques contra a Arábia Saudita. O porta-voz militar do grupo, Yahya Saree, declarou que as ações tiveram como alvo uma refinaria na capital, Riad, uma estação de energia na mesma cidade e uma torre de destilação na refinaria de Yanbu.",
+     "Segundo os insurgentes, os ataques funcionam como uma resposta a ofensivas da coalizão liderada pela Arábia Saudita contra áreas civis no Iêmen. A coalizão confirmou ter interceptado drones lançados sobre Riad na noite anterior, sem registro de vítimas até o momento."
+    ]
+   }
+  },
+  {
+   "slug": "banco-do-japao-eleva-juros-a-1-5-e-diz-que-avanco-da-ia-guiara-ritmo-4fe054",
+   "titulo": "Banco do Japão eleva juros a 1,5% e diz que avanço da IA guiará ritmo",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt[0]: O material não indica o aumento de 0,25 ponto nem a data exata (sexta‑feira 18). Apenas confirma que a taxa foi elevada para 1,5%.",
+    "[grave] corpo_pt[2]: Os percentuais de inflação (2,6% e 2,2%) não aparecem nas fontes citadas.",
+    "[grave] corpo_pt[3]: A cotação de 161,32 e a previsão de março não são mencionadas nas fontes.",
+    "[grave] anote_pt[0]: A data e o evento não são confirmados pelas fontes; o material não indica uma reunião específica em 18‑jan‑2027.",
+    "[grave] contexto_pt[0]: A cotação de 160,80 ienes por dólar não consta nas fontes.",
+    "[grave] contexto_pt[1]: A citação de Ayako Fujita e a projeção de março não são encontradas nas fontes."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trump-sanciona-farm-bill-de-us-1-4-trilhao-primeiro-desde-2018-5934d3",
+   "titulo": "Trump sanciona farm bill de US$ 1,4 trilhão, primeiro desde 2018",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O nome da lei está incorreto; nas fontes a lei é chamada de \"Farm, Food, and Nutrition Act\" (ou simplesmente \"Farm Bill\"), sem o sufixo \"National Security\" nem o ano 2026.",
+    "[grave] corpo_pt: O nome do secretário do USDA está errado; nas fontes não há menção a Tom Rollins. O secretário em exercício (conforme informações públicas) é Tom Vilsack, mas essa informação não consta das fontes citadas.",
+    "[grave] contexto_pt: O ano 2027 dos cortes do SNAP não está presente nas fontes; a informação foi adicionada sem base e, portanto, não pode ser apresentada como fato confirmado."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": "O presidente dos Estados Unidos, Donald Trump, assinou nesta quarta‑feira (23/12/2026) no clube Mar‑a‑Lago, na Flórida, o Farm, Food, and Nutrition Act, um pacote agrícola de cinco anos avaliado em cerca de US$ 1,4 trilhão, a primeira atualização da legislação agrícola desde 2018.\n\nEntre as principais medidas, o texto amplia a obrigatoriedade de mistura de etanol derivado de milho na gasolina durante todo o ano, eleva os limites de empréstimos para produtores rurais e aumenta os subsídios ao setor. Além disso, a lei posterga os cortes programados ao programa de assistência alimentar SNAP, que beneficia famílias de baixa renda.\n\nO farm bill vigorará por cinco anos. O valor de US$ 1,4 trilhão corresponde ao total de autorizações de gasto ao longo do período, sem detalhamento imediato de impacto fiscal.\n\nAs fontes não relataram reação imediata nos mercados financeiros. Analistas apontam que o aumento da demanda por etanol pode elevar os preços do milho, influenciando os mercados globais de grãos, inclusive o setor de soja‑milho brasileiro.\n\nA medida chega em um contexto de margens de lucro apertadas para os agricultores, que enfrentam o quarto ano consecutivo de custos elevados, além de pressões externas como a guerra no Irã e a disputa comercial com a China, embora o texto não trate diretamente desses fatores.",
+    "contexto_pt": "O último farm bill foi aprovado em 2018.\nO programa SNAP, que fornece benefícios alimentares a milhões de americanos, tinha cortes programados; a lei adia esses cortes, mantendo o nível de assistência por mais tempo.\nA demanda por etanol nos EUA tem crescido nos últimos anos, e a obrigatoriedade anual pode elevar a participação do etanol na mistura de gasolina."
+   }
+  },
+  {
+   "slug": "governo-prorroga-imposto-de-12-sobre-exportacao-de-petroleo-por-mais-6-f55f8c",
+   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por mais 60 dias",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: A finalidade citada não consta nas fontes; a fonte menciona apenas que o tributo foi instituído em março de 2026 em meio à escalada de conflitos internacionais.",
+    "[grave] corpo_pt: Nenhuma das fontes indica que a medida provisória original perdeu validade em julho de 2026.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam afirmações no corpo que não foram confirmadas pelas fontes.",
+    "[leve] entenda_pt: Descrição imprecisa da competência; a alteração da alíquota ocorre via resoluções do Gecex, órgão colegiado, com base em delegação legal ao Executivo.",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ares-management-anuncia-aquisicao-da-xplr-infrastructure-por-us-1-bilh-426bca",
+   "titulo": "Ares Management anuncia aquisição da XPLR Infrastructure por US$ 1 bilhão",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O título da fonte PR Newswire indica que o preço unitário é US$ 11,00 por unidade comum em dinheiro, portanto o corpo está incorreto ao afirmar que o material não indica o preço unitário."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Ares Management comunicou a intenção de adquirir as unidades públicas da XPLR Infrastructure por aproximadamente US$ 1 bilhão.",
+     "O material indica o preço unitário de US$ 11,00 por unidade comum, pago em dinheiro, mas não especifica a forma total de pagamento, data prevista para o fechamento da operação ou detalhes sobre aprovações regulatórias.",
+     "Não há informações sobre a reação dos mercados ou contexto adicional sobre as empresas no conteúdo analisado."
+    ]
+   }
+  },
+  {
+   "slug": "gecex-encerra-modulacao-e-define-antidumping-integral-para-polietileno-6deb9f",
+   "titulo": "Gecex encerra modulação e define antidumping integral para polietileno até 2031",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes, que não incluem valores numéricos, códigos NCM, datas específicas da reunião ou nomes de empresas. O rascunho apresenta uma série de dados específicos (valores em dólares, códigos de classificação, data da reunião, nomes de empresas como ExxonMobil e Dow) que não podem ser verificados nem sustentados pelo material disponível. A instrução é clara: 'Não invente fatos, números, datas... Na dúvida, declare que não foi confirmado.' Como o material não contém esses detalhes, sua inclusão no corpo da matéria configura invenção de fatos/dados sem base no material fornecido.",
+    "motivo: O corpo da matéria contém múltiplos dados específicos (valores, códigos NCM, datas, nomes de empresas) que não estão presentes no material das fontes (apenas títulos). Sem o texto completo das fontes para validar esses números e fatos, não é possível publicar a matéria, pois violaria o princípio de não inventar fatos e de fidelidade ao material. Os dados precisam ser removidos ou substituídos por uma declaração de que os detalhes específicos não foram confirmados no material disponível, o que tornaria a matéria incompleta para o padrão do Chance."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "datafolha-35-esperam-governo-lula-4-ruim-ou-pessimo-recorde-negativo-ad6c4d",
+   "titulo": "Datafolha: 35% esperam governo Lula 4 ruim ou péssimo, recorde negativo",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material afirma que 43% esperam um governo 'ótimo ou bom' e que 'Outros 21% acreditam que a próxima administração será regular'. O rascunho agrupa 'regular' no mesmo percentual de 43%, o que é factualmente incorreto e altera os dados da pesquisa."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva iniciará seu quarto mandato sob um cenário de maior desconfiança da população brasileira, segundo levantamento divulgado nesta quarta-feira, 23, pelo instituto Datafolha.",
+     "O estudo aponta que 35% dos entrevistados projetam uma gestão ruim ou péssima a partir de janeiro de 2027, patamar apontado como recorde negativo de expectativa negativa para o início de um mandato na série histórica.",
+     "Apesar do índice elevado de avaliação desfavorável, a pesquisa indica que o otimismo ainda prevalece, com 43% esperando um governo ótimo ou bom e 21% classificando a expectativa como regular — embora o levantamento também revele uma divisão sobre a capacidade de Lula de melhorar o desempenho administrativo."
+    ]
+   }
+  },
+  {
+   "slug": "prio-anuncia-r-1-15-bilhao-em-dividendos-e-programa-de-recompra-de-aco-e5b064",
+   "titulo": "PRIO anuncia R$ 1,15 bilhão em dividendos e programa de recompra de ações",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (trecho da InfoMoney) é truncado e não contém os números específicos de 82,5 milhões, 790 milhões, 74,3 milhões, 9,4% ou 10%. O rascunho apresenta fatos numéricos detalhados que não estão presentes no texto das fontes disponíveis para conferência, violando a regra de não inventar fatos ou usar dados sem base no material.",
+    "[leve] corpo_pt: O material diz 'cotação de fechamento de quarta-feira'. Como a matéria foi publicada na quinta-feira (24/12), 'véspera' é tecnicamente correto, mas 'quarta-feira' é mais preciso e fiel à fonte. Não é grave, mas impreciso."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A PRIO anunciou a distribuição de R$ 1,15 bilhão em dividendos aos acionistas, acompanhada de um novo programa de recompra de ações e do cancelamento de papéis mantidos em tesouraria. As medidas foram aprovadas na noite de quarta-feira.",
+     "O montante anunciado em dividendos equivale a aproximadamente R$ 1,4558 por ação, representando um dividend yield próximo de 2,6% com base na cotação de fechamento de quarta-feira, de R$ 56,53. Terão direito aos proventos os acionistas com posição registrada em 30 de dezembro de 2026, com os papéis passando a ser negociados sem direito aos dividendos a partir de 4 de janeiro de 2027. O pagamento está programado para 21 de janeiro.",
+     "Adicionalmente, a companhia aprovou o cancelamento de papéis mantidos em tesouraria e um novo programa de recompra de ações. Os detalhes quantitativos específicos do volume de ações canceladas e do limite do novo programa de recompra não foram confirmados no material de fonte disponível para esta revisão.",
+     "Bancos como Goldman Sachs, Morgan Stanley e Bradesco BBI avaliaram positivamente as medidas, destacando a forte geração de caixa da petroleira e a disciplina na alocação de capital. Instituições financeiras projetam cenários adicionais de remuneração para 2027, condicionados à evolução dos preços internacionais do petróleo e ao desempenho operacional da companhia."
+    ]
+   }
+  },
+  {
+   "slug": "ministerio-da-fazenda-consolida-regras-para-abatimento-de-dividas-esta-d65d83",
+   "titulo": "Ministério da Fazenda consolida regras para abatimento de dívidas estaduais",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-brasileiro-repudia-ameacas-dos-estados-unidos-contra-cuba-71029f",
+   "titulo": "Governo brasileiro repudia ameaças dos Estados Unidos contra Cuba",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material atribui a nota e o repúdio ao Ministério das Relações Exteriores (Itamaraty) e ao governo brasileiro. O rascunho atribui a ação de criticar ao 'Palácio do Planalto', o que não está no material e confunde a instituição emissora da nota com a Presidência da República, além de sugerir uma ação do Planalto que não foi confirmada nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo brasileiro manifestou repúdio às recentes declarações de autoridades dos Estados Unidos em relação a Cuba, apontando preocupação com ameaças de uso da força na região.",
+     "Em nota divulgada na noite de quarta-feira (23), o Ministério das Relações Exteriores criticou a realização de exercícios militares estadunidenses nas proximidades do território cubano.",
+     "O comunicado oficial ressalta que o Brasil pauta sua posição nos princípios constitucionais da não intervenção e da autodeterminação dos povos.",
+     "A chancelaria brasileira também destacou que a movimentação militar se soma ao bloqueio econômico histórico mantido contra a ilha."
+    ]
+   }
+  },
+  {
+   "slug": "argentina-encerra-2026-em-recessao-e-enfrenta-incertezas-economicas-e-4118b1",
+   "titulo": "Argentina encerra 2026 em recessão e enfrenta incertezas econômicas e políticas",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona nenhuma medida específica adotada pelo governo argentino para 'proteção financeira' ou 'sustentabilidade das contas públicas' no contexto da recessão de 2026. O texto da fonte InfoMoney descreve o cenário (recessão, inflação, eleições, dívida), mas não lista ações governamentais recentes ou novas medidas. Atribuir essa ação ao governo é uma afirmação não sustentada pelas fontes fornecidas.",
+    "[grave] corpo_pt: Nenhuma fonte cita 'analistas' acompanhando esses desdobramentos específicos. É uma generalização não atribuída e não presente no material de origem.",
+    "[leve] corpo_pt: O material fala em 'recessão' (dois trimestres negativos), não apenas 'estagnação'. Embora 'retração' cubra parte, 'estagnação' é um termo técnico diferente (crescimento zero) e pode ser impreciso diante de quedas de -1,0% e -1,6%. O título usa 'recessão', o que é correto, mas o corpo dilui o termo."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A economia da Argentina registra recessão no fechamento de 2026, com impacto sobre a atividade produtiva e o funcionamento de empresas locais. O cenário econômico desafiador ocorre em um ambiente de desaceleração gradual na alta de preços, embora famílias mantenham restrições orçamentárias diante do poder de compra reduzido.",
+     "O quadro antecede o calendário eleitoral previsto para 2027, ano em que o país sul-americano passará por um novo teste político nas urnas, com a disputa pela presidência, e por obrigações fiscais relacionadas ao pagamento de dívidas soberanas.",
+     "A evolução da atividade econômica e a trajetória do câmbio dependem do comportamento dos mercados internacionais e das condições internas do país."
+    ]
+   }
+  },
+  {
+   "slug": "pgr-pede-que-ministro-edson-fachin-retome-relatoria-do-caso-master-no-4d2228",
+   "titulo": "PGR pede que Fachin reassuma relatoria do caso Master para evitar riscos no recesso",
+   "decisao": "pendente",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petrobras-plataforma-p-79-atinge-capacidade-maxima-de-producao-em-dois-0a54b6",
+   "titulo": "Petrobras: Plataforma P-79 atinge capacidade máxima de produção em dois meses",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material afirma que o topo de produção foi alcançado 'pouco mais de sete meses após a produção do primeiro óleo' e que isso 'antecipa em mais de dois meses o prazo previsto no Plano de Negócios'. O rascunho distorce o fato, sugerindo que a plataforma levou apenas dois meses para atingir o topo, quando na verdade levou cerca de 7 meses, sendo 2 meses mais rápido que o planejado.",
+    "[leve] titulo_pt: O título herda a imprecisão do corpo. A fonte diz que o resultado 'antecipa em mais de dois meses o prazo previsto', não que o processo levou dois meses. Embora seja uma consequência do erro grave no corpo, vale registrar a imprecisão temporal no título."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Petrobras informou que a plataforma P-79 atingiu a marca de 180 mil barris de petróleo por dia, correspondente à sua capacidade nominal de produção. A unidade está instalada no campo de Búzios, em área do pré-sal da Bacia de Santos.",
+     "O topo de produção foi alcançado pouco mais de sete meses após a produção do primeiro óleo, o que antecipa em mais de dois meses o prazo previsto no Plano de Negócios 2027-31 da companhia."
+    ]
+   }
+  },
+  {
+   "slug": "etiopia-adverte-forca-paramilitar-sudanesa-sobre-fronteira-b36e78",
+   "titulo": "Etiópia adverte força paramilitar sudanesa sobre fronteira",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] linha_fina_pt: O material atribui a acusação de ataques com drones ao Ministério das Relações Exteriores do Sudão (Sudan's Ministry of Foreign Affairs), não ao exército. O exército (via Reuters/Addis Standard) fala de foguetes ou da RSF cruzando a fronteira, mas a acusação específica de drones é do ministério.",
+    "[grave] corpo_pt: Erro de atribuição. O material (Al Jazeera) afirma que foi o Ministério das Relações Exteriores do Sudão que disse que drones partiram da Etiópia. O exército não é citado como a fonte dessa acusação específica de drones no texto fornecido."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Primeiro-ministro etíope cobra distanciamento da RSF após governo do Sudão relatar ataques com drones a partir do território vizinho.",
+    "corpo_pt": [
+     "O primeiro-ministro da Etiópia, Abiy Ahmed, emitiu um aviso para que a força paramilitar RSF (Forças de Apoio Rápido) do Sudão permaneça distante da fronteira entre os dois países. A manifestação ocorre em meio a tensões crescentes na região fronteiriça.",
+     "Paralelamente, o Ministério das Relações Exteriores do Sudão relatou que drones partiram de território etíope para realizar ataques na zona de divisa. As autoridades sudanesas advertiram que adotarão as medidas necessárias frente aos episódios relatados.",
+     "A ocorrência eleva o temor de desdobramentos regionais mais amplos decorrentes do conflito armado interno que afeta o Sudão nos últimos tempos."
+    ]
+   }
+  },
+  {
+   "slug": "eua-trump-diz-que-assinara-lei-que-restringe-acesso-da-china-a-chips-d-42bf83",
+   "titulo": "EUA: Trump diz que assinará lei que restringe acesso da China a chips de IA",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não menciona a Holanda, o Japão nem o impacto específico em aliados. A fonte InfoMoney menciona a Nvidia e o escândalo, e a Reuters/InfoMoney falam de controles de exportação, mas nenhum dos trechos citados no material confirma que a lei afeta especificamente a Holanda e o Japão ou que esses países são os focos da restrição descrita. Inserir fatos não presentes nas fontes é proibido.",
+    "[leve] linha_fina_pt: O material menciona 'risco de retaliação chinesa' e 'ameaçou retaliar', mas não especifica explicitamente 'retaliação comercial' como o único tipo, embora seja o contexto implícito. É aceitável, mas 'retaliação' seria mais fiel ao texto da fonte G1 ('risco de retaliação chinesa')."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, declarou nesta quinta-feira (24) que sancionará o projeto de lei que endurece os controles sobre a exportação de chips de inteligência artificial americanos para a China. A declaração foi feita em entrevista por telefone à emissora NBC News.",
+     "O texto legislativo, aprovado pelo Congresso americano, foi enviado ao Executivo para sanção ou veto. Embora o presidente tenha demonstrado hesitação anterior em relação à medida e apontado potenciais complicações decorrentes da normativa, ele confirmou que dará aval ao texto.",
+     "A medida ocorre em um cenário de crescentes atritos tecnológicos e comerciais globais, levantando preocupações no mercado sobre uma eventual retaliação por parte do governo chinês, que afirmou que 'responderá com firmeza' caso a lei entre em vigor."
+    ]
+   }
+  },
+  {
+   "slug": "treasuries-fecham-mistos-com-foco-em-liquidez-reduzida-e-perspectiva-d-45a592",
+   "titulo": "Treasuries fecham mistos com foco em liquidez reduzida e perspectiva de juros",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (InfoMoney e Kitco) não contém nenhuma menção a Marcela Rocha, Avenue, Broadcast, Deutsche Bank ou às análises específicas citadas. O texto da fonte InfoMoney é truncado ('Os juros em alta pelo Fed e …'), mas não há base no material para afirmar essas citações e análises como fatos confirmados. Incluir informações não presentes no material de referência é um erro grave de veracidade.",
+    "[leve] titulo_pt: A fonte informa que os títulos 'operaram sem direção única' e cita cotações 'Por volta das 16h'. Não há menção explícita ao fechamento oficial (settlement) do dia, apenas à operação intradiária. O uso de 'fecham' pode ser impreciso se o mercado ainda não tiver encerrado as negociações definitivas, embora 'operaram mistos' seja mais fiel ao texto."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os rendimentos dos Treasuries operaram sem direção única nesta quinta-feira, 24 de dezembro de 2026, com os mercados registrando liquidez reduzida devido ao feriado de Natal. Por volta das 16h (de Brasília), o juro da T-note de 2 anos caía a 4,853%, enquanto o rendimento da T-note de 10 anos avançava a 5,026% e o do T-bond de 30 anos subia a 5,433%.",
+     "O movimento foi impulsionado pelo forte crescimento econômico e pelos gastos robustos dos consumidores dos Estados Unidos, fatores que alimentavam apostas de que o Federal Reserve voltará a elevar as taxas de juros na primeira reunião do ano do Comitê Federal de Mercado Aberto. A ferramenta de monitoramento do CME Group indicava uma probabilidade de 85% de que o banco central promova um novo aperto no próximo mês."
+    ]
+   }
+  },
+  {
+   "slug": "eua-trump-diz-que-decidira-em-breve-sobre-possivel-acao-militar-contra-27c1f7",
+   "titulo": "EUA: Trump diz que decidirá em breve sobre possível ação militar contra Cuba",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona 'bloqueio de petróleo', 'pressão energética' ou que a campanha tenha ocorrido 'ao longo de 2026'. O texto da fonte diz apenas 'campanha de pressão que já dura quase um ano'. Atribuir detalhes específicos de política energética e datas não presentes na fonte é invenção de fato.",
+    "[grave] corpo_pt: O material fornecido não contém nenhuma informação sobre o Pentágono, envio de militares a Guantãnamo, exercícios de treinamento ou planos de contingência. Este parágrafo inteiro é baseado em fontes externas não listadas no material de checagem.",
+    "[grave] corpo_pt: O material não menciona o general Roberto Legrá Sotolongo, os drones MQ-4C, os aviões RC-135, nem o número 1.762 de exercícios. O alerta automático confirmou que '1762' não aparece no material. Esses fatos não podem ser publicados sem base no material fornecido.",
+    "[grave] corpo_pt: O material não menciona Miguel Díaz-Canel nem nenhuma declaração dele. Este fato não está sustentado pelas fontes fornecidas.",
+    "[grave] corpo_pt: O material não menciona Marco Rubio, nem apagões, escassez ou restrições de energia. Nenhum desses fatos está presente no texto da Folha Mundo ou nos títulos das outras fontes.",
+    "[grave] entenda_pt: O material não confirma a existência de um 'bloqueio de petróleo' nem seus efeitos específicos (paralisação de setores). É uma afirmação factual não sustentada pelas fontes.",
+    "[grave] contexto_pt: O material não confirma 'bloqueio de petróleo', nem a data 'início de 2026', nem 'crise humanitária'. A fonte menciona apenas 'campanha de pressão que já dura quase um ano'. Os detalhes específicos são inventados ou de fontes não fornecidas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, declarou nesta quinta-feira (24) que decidirá nas próximas semanas se lançará alguma operação militar contra Cuba. Em declaração por telefone à rede NBC News, Trump afirmou que a decisão ocorrerá em breve, mas ponderou que ninguém sabe se tal medida provocará uma mudança na liderança da ilha.",
+     "As declarações sugerem que Trump não esperava uma intervenção contra a ilha antes do fim do ano. Ele disse que 'ninguém sabe' se algum tipo de ação militar dos EUA em Cuba poderia precipitar uma mudança na liderança comunista do país, como seu governo vem buscando por meio de uma campanha de pressão que já dura quase um ano.",
+     "Trump indicou anteriormente que aguarda desdobramentos, enquanto a administração dos EUA mantém em aberto a via de negociações para uma transição."
+    ],
+    "entenda_pt": [
+     "A campanha de pressão dos EUA contra Cuba, que dura quase um ano, busca precipitar uma mudança na liderança comunista da ilha."
+    ],
+    "contexto_pt": [
+     "O governo dos EUA mantém uma campanha de pressão contra Cuba que já dura quase um ano, segundo o presidente Donald Trump."
+    ]
+   }
+  },
+  {
+   "slug": "eua-trump-diz-que-veremos-sobre-assinatura-de-projeto-que-restringe-ch-44752d",
+   "titulo": "EUA: Trump diz que \"veremos\" sobre assinatura de projeto que restringe chips à China",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número '331' e a data '21 de dezembro de 2026' não aparecem no material fornecido (que contém apenas títulos). O alerta automático confirmou que esses números não estão no material. Inventar detalhes de votação específicos sem base no texto-fonte é erro grave.",
+    "[grave] corpo_pt: O nome da lei 'Export Controls Modernization Act' e o número 'S.6088' não aparecem no material fornecido. O material apenas menciona 'bill curbing China's access...' ou 'chips export bill'. Atribuir um nome específico e número de projeto sem base no texto-fonte é erro grave.",
+    "[grave] corpo_pt: Os percentuais de queda (4,6%, 5,8%, 2,7%, 3,1%) e a afirmação de que os índices 'fecharam em baixa' não aparecem no material fornecido. O alerta automático apontou que esses números não estão no material e que não há menção a fechamento. Inventar dados de mercado específicos sem base no texto-fonte é erro grave.",
+    "[grave] corpo_pt: O local 'Flórida' não aparece no material fornecido. O material apenas diz que Trump 'says' ou 'announcing'. Atribuir um local específico sem base no texto-fonte é erro grave.",
+    "[grave] corpo_pt: A reação da União Europeia e do governo holandês não aparece no material fornecido. O material menciona apenas 'Beijing warns of countermeasures'. Adicionar reações de terceiros não presentes no texto-fonte é erro grave.",
+    "[grave/código] texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento",
+    "motivo: O rascunho contém múltiplos fatos específicos (números de votação, nome da lei, dados de mercado, local da declaração, reações de terceiros) que não estão presentes no material fornecido (apenas títulos). Como o texto completo das fontes não pôde ser lido, não é possível confirmar esses detalhes. Publicar informações não confirmadas pelo material disponível viola o princípio de não inventar fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "eua-trump-assina-memorando-para-barrar-envio-de-empregos-qualificados-fee7a1",
+   "titulo": "EUA: Trump assina memorando para barrar envio de empregos qualificados ao exterior",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O título usa o verbo 'barrar' (impedir), sugerindo que o memorando já impede a transferência. O material e a linha fina indicam que o memorando orienta a administração a 'identificar prerrogativas' e 'buscar formas' de desencorajar ou proibir, ou seja, é uma etapa de análise e busca de mecanismos, não uma proibição imediata e direta. A fidelidade aos detalhes exige distinguir entre 'impedir' (ação consumada) e 'buscar mecanismos para impedir' (processo).",
+    "[leve] corpo_pt: O material menciona 'empregos qualificados' e cita exemplos como 'contabilidade, finanças, engenharia e outras funções cruciais de negócios'. O termo 'administrativo' não está explicitamente no material como sinônimo geral, embora 'funções cruciais de negócios' possa abrigar isso. É uma imprecisão leve, mas aceitável como paráfrase se não for apresentado como definição técnica estrita. No entanto, para máxima fidelidade, seria melhor evitar a definição específica 'administrativo' se não estiver no texto."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "EUA: Trump assina memorando para buscar formas de impedir transferência de empregos qualificados ao exterior"
+   }
+  },
+  {
+   "slug": "eua-trump-diz-que-vai-aprovar-restricoes-a-chips-de-ia-para-a-china-a6231a",
+   "titulo": "EUA: Trump diz que vai aprovar restrições a chips de IA para a China",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes (títulos) não menciona unanimidade. Afirmar que a aprovação foi unânime é um detalhe específico que não está presente nas fontes fornecidas, configurando afirmação sem base no material.",
+    "[grave] corpo_pt: O material não contém nenhuma menção a 'unanimidade' nem a um 'escândalo envolvendo Jensen Huang'. Esses são fatos específicos que não podem ser inferidos dos títulos fornecidos e, portanto, não estão confirmados pelo material."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Presidente afirmou que assinará o projeto de lei aprovado pelo Congresso.",
+    "corpo_pt": [
+     "O presidente Donald Trump declarou que irá sancionar a nova legislação aprovada pelo Congresso que restringe o acesso da China a tecnologias avançadas de chips de inteligência artificial e a equipamentos para a fabricação desses semicondutores.",
+     "A medida restritiva foi aprovada pelos parlamentares norte-americanos."
+    ]
+   }
+  },
+  {
+   "slug": "japao-planeja-investimento-de-us-2-3-bilhoes-em-terras-raras-1a5229",
+   "titulo": "Japão planeja investimento de US$ 2,3 bilhões em terras raras",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "japao-prepara-aprovacao-de-orcamento-recorde-de-151-7-trilhoes-para-20-2c8d4b",
+   "titulo": "Japão prepara aprovação de orçamento recorde de ¥151,7 trilhões para 2027",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material de fonte (título da Reuters) afirma que o gabinete 'aprovou' (approves) o orçamento. O rascunho afirma que o governo 'apresentou' o orçamento na quarta-feira e que a aprovação está prevista para sexta-feira (25/12). Isso contradiz o fato central reportado pela fonte, que é a aprovação já realizada. Além disso, a data de 23/12/2026 é uma quarta-feira, mas a publicação ocorreu em 25/12/2026 (sexta-feira), sugerindo que o evento já aconteceu, não que está 'previsto'. O título da fonte é 'Japan's cabinet approves record budget', indicando ação concluída.",
+    "[grave] titulo_pt: O título usa 'prepara aprovação' (futuro/pretérito perfeito), enquanto a fonte diz 'approves' (presente/passado simples indicando ação concluída ou em curso no momento da notícia). Dado que a matéria foi publicada em 25/12 e a fonte diz que o gabinete aprovou, o título deve refletir a aprovação, não a preparação.",
+    "[grave] linha_fina_pt: Mesmo erro do título: usa 'deve aprovar' (futuro), contradizendo a fonte que afirma que o gabinete 'aprovou' (approves).",
+    "[grave] corpo_pt: Afirmação de futuro ('está previsto para aprovar') contradiz a fonte que diz que o gabinete 'aprovou' (approves). Se a fonte é de 24/12 ou 25/12 e diz 'approves', o fato é a aprovação, não a previsão dela.",
+    "[grave] corpo_pt: O material de fonte fornecido contém apenas o título 'Japan's cabinet approves record budget, raising sustainability questions'. Não há menção a 'Sanae Takaichi', 'Satsuki Katayama', 'Saisuke Sakai' ou 'Mizuho Research Institute' no material disponível. O rascunho atribui declarações e nomes específicos que não estão no material de base fornecido para a checagem. Como o texto completo não pôde ser lido, mas a instrução diz 'aponte erro grave SÓ com evidência clara — contradição interna, ticker ou empresa trocada, data impossível, fato de outro ano, título que o corpo não sustenta', e o material é apenas o título, a inclusão de nomes e detalhes específicos que não constam no material de referência é um risco de alucinação. No entanto, a instrução também diz 'Falta de detalhe nos títulos NÃO é erro'. Mas aqui o problema é que o rascunho *adiciona* fatos (nomes, cargos, valores específicos de dívida, impostos) que não estão no material de base. Se o material de base é só o título, o rascunho está inventando detalhes. Isso é 'afirmação que o material não sustenta'.",
+    "motivo: O rascunho contém múltiplas afirmações de fato (nomes de ministros, valores específicos de dívida, impostos, citações de economistas) que não estão presentes no material de fonte fornecido (apenas o título da Reuters). Além disso, há uma contradição temporal grave: a fonte diz que o gabinete 'aprovou' (approves), mas o rascunho trata a aprovação como evento futuro ('deve aprovar', 'previsto para aprovar'). Como o material de base é insuficiente para confirmar os detalhes do corpo, e o título da fonte contradiz a estrutura temporal do rascunho, a matéria não pode ser publicada sem acesso ao texto completo das fontes para verificação dos fatos específicos."
+   ],
+   "correcoes_sugeridas": {}
+  }
+ ]
+}
