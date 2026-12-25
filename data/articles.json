@@ -87220,6 +87220,12 @@
     "titulo": "Inflation Has Slowed in Argentina. Why Are Families Still Running Out of Money?",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRWFrSHVEZDRMZVZuZ3QtNnVuaFZzNmVBeHNxVjluQnNza0IxdUNBc3dUTE5OcG5mYU8wWlptMW5icjlXTDJKQ3NNYzQyMEFWM1M0cUNVeVYzaFM5UDRPTFotQUpxYl9Dd0p0VjRRR1luLTZUN0U1bEhqbTVtMVBEQTJtWXpIaEpxYmFxNllDWDNVaXJtRjZIVTRySTF3VVhOZGZiQkpVN1VValBjUEhoTlZrMTBIdlZRWFB3?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Milei diz que prevê 'fim inevitável' da inflação na Argentina",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-diz-que-preve-fim-inevitavel-da-inflacao-na-argentina.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -91074,7 +91080,7 @@
   "id": "russia-e-ucrania-trocam-acusacoes-de-vio-dc30a2",
   "slug": "russia-e-ucrania-trocam-acusacoes-de-violacao-em-tregua-de-natal-dc30a2",
   "publicado_em": "2026-12-25T13:28:43Z",
-  "atualizado_em": "2026-12-25T13:28:43Z",
+  "atualizado_em": "2026-12-25T22:17:48Z",
   "tema": "geopolitica",
   "regiao": "mundo",
   "relevancia": 7,
@@ -91087,51 +91093,59 @@
   "origem": "Reuters, AFP e The Guardian",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Rússia e Ucrânia trocam acusações de violação em trégua de Natal",
-   "linha_fina": "Ataques ao longo da linha de frente deixaram mortos e feridos, enquanto trégua mediada pelos Estados Unidos registra instabilidade.",
+   "titulo": "Primeira trégua de Natal entre Rússia e Ucrânia termina com calmaria urbana e incidentes na frente",
+   "linha_fina": "Cessar-fogo mediado pelos Estados Unidos encerrou-se nesta sexta-feira sem grandes ataques de longo alcance, apesar de registros de incidentes com drones próximos à linha de frente.",
    "corpo": [
-    "Autoridades da Rússia e da Ucrânia relataram ataques ao longo da linha de frente nesta sexta-feira (25), resultando em mortes e feridos. Os dois lados trocaram acusações sobre o descumprimento do cessar-fogo de dois dias acordado para as festividades de Natal.",
-    "A trégua em vigor, mediada pelo governo dos Estados Unidos, foi programada para durar das 23h01 de quarta-feira até as 23h01 desta sexta-feira, dia de Natal."
+    "O primeiro de três acordos de cessar-fogo entre Rússia e Ucrânia, negociado com mediação dos Estados Unidos, encerrou-se às 23h01 desta sexta-feira (25). A medida proporcionou uma trégua nas cidades ucranianas, sem registros de ataques de longo alcance.",
+    "Apesar da calmaria em centros urbanos, autoridades dos dois países apontaram incidentes e disparos com drones nas proximidades da linha de frente, resultando em troca de acusações sobre o cumprimento da paralisação temporária das hostilidades voltada para as festividades de Natal."
    ],
-   "por_que_importa": "A manutenção precária de acordos humanitários entre Moscou e Kiev afeta a perspectiva de avanços diplomáticos e mantém o risco de escalada no Leste Europeu.",
+   "por_que_importa": "A observância parcial de acordos humanitários entre Moscou e Kiev serve de termômetro para a viabilidade de futuras conversas diplomáticas intermediadas por Washington no Leste Europeu.",
    "o_que_nao_se_confirmou": [
     "Detalhes exatos sobre o total definitivo de baixas civis e militares e a extensão total dos danos em cada lado da linha de frente."
    ],
-   "sabemos": [
-    "Autoridades de Moscou e Kiev trocaram acusações sobre violações do cessar-fogo de dois dias no Natal.",
-    "Ataques durante o período resultaram em mortes e feridos, conforme relataram agências internacionais."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "Efetividade e cumprimento dos próximos dois períodos de cessar-fogo de 48 horas programados para as festividades de fim de ano."
+    "Efetividade e cumprimento dos dois próximos períodos de cessar-fogo de 48 horas programados para o Ano Novo e o Natal Ortodoxo."
    ],
-   "anote": [],
-   "entenda": [],
+   "anote": [
+    {
+     "quando": "2026-12-25T23:01:00-03:00",
+     "texto": "Término oficial do primeiro período de 48 horas de cessar-fogo negociado para o Natal."
+    }
+   ],
+   "entenda": [
+    "O cronograma de tréguas de fim de ano engloba três períodos distintos de 48 horas, abrangendo separadamente o Natal ocidental, a virada do ano e o Natal Ortodoxo."
+   ],
    "contexto": [
-    "A trégua atual faz parte de um conjunto de três acordos de cessar-fogo de 48 horas negociados com mediação americana para os períodos de Natal e Ano Novo."
+    "As negociações para pausas temporárias nos combates foram conduzidas pela diplomacia americana no início de dezembro com o objetivo de reduzir temporariamente a intensidade dos confrontos armados."
    ]
   },
   "en": {
-   "titulo": "Russia and Ukraine trade accusations over Christmas truce violations",
-   "linha_fina": null,
+   "titulo": "First Christmas truce between Russia and Ukraine ends with urban calm and frontline incidents",
+   "linha_fina": "US-brokered ceasefire concluded on Friday without major long-range strikes, despite reported drone incidents near the frontline.",
    "corpo": [
-    "Authorities from Russia and Ukraine reported attacks along the front line on Friday, resulting in deaths and injuries. Both sides exchanged accusations regarding the breach of the two-day ceasefire agreed upon for the Christmas holiday.",
-    "The ongoing truce, mediated by the United States government, was scheduled to run from 11:01 PM on Wednesday until 11:01 PM on Friday, Christmas Day."
+    "The first of three ceasefire agreements between Russia and Ukraine, brokered by the United States, concluded at 11:01 PM on Friday (25). The measure brought a pause to Ukrainian cities, with no major long-range strikes reported.",
+    "Despite the relative calm in urban centers, authorities from both countries reported drone incidents and localized strikes near the frontline, exchanging accusations over compliance with the temporary halt in hostilities for the Christmas holiday."
    ],
-   "por_que_importa": "The precarious maintenance of humanitarian agreements between Moscow and Kiev affects the outlook for diplomatic progress and sustains escalation risks in Eastern Europe.",
+   "por_que_importa": "The partial observance of humanitarian agreements between Moscow and Kiev serves as an indicator for the feasibility of future diplomatic talks mediated by Washington in Eastern Europe.",
    "o_que_nao_se_confirmou": [
     "Exact details on the definitive total of civilian and military casualties and the full extent of damage on each side of the front line."
    ],
-   "sabemos": [
-    "Authorities from Moscow and Kiev traded accusations regarding violations of the two-day Christmas ceasefire.",
-    "Attacks during the period resulted in deaths and injuries, as reported by international agencies."
-   ],
+   "sabemos": [],
    "em_aberto": [
-    "Effectiveness and compliance with the upcoming two 48-hour ceasefire periods scheduled for the year-end holidays."
+    "Effectiveness and compliance regarding the upcoming two 48-hour ceasefire periods scheduled for the New Year and Orthodox Christmas."
    ],
-   "anote": [],
-   "entenda": [],
+   "anote": [
+    {
+     "quando": "2026-12-25T23:01:00-03:00",
+     "texto": "Official end of the first 48-hour ceasefire period negotiated for Christmas."
+    }
+   ],
+   "entenda": [
+    "The holiday truce schedule comprises three distinct 48-hour periods covering the Western Christmas, the New Year, and Orthodox Christmas separately."
+   ],
    "contexto": [
-    "The current truce is part of a series of three 48-hour ceasefire agreements negotiated with US mediation for the Christmas and New Year holiday periods."
+    "Negotiations for temporary combat halts were conducted by US diplomacy in early December aiming to temporarily reduce the intensity of armed clashes."
    ]
   },
   "chapeu": {
@@ -91201,6 +91215,18 @@
     "titulo": "Russia says ceasefire holding as both sides report thousands of violations",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWExhbnlybWRVMkdXV3EzUjQ3X2lfWGloR2p2Q3VkbzVfaUV2LXlOTzc4b2NqLV9jNU5VTVBIa3BweVJfVm5lSDhfSVRWTWlNUDFxQTFFTkRyaElxWndmV1VpN05BdlllbzdwRnpDR3U0MXdtbjMwS3hQdVJlVUNzUzhoZFRoU2F5Z0FzUTc5OFdhQk45MXMwXzdPbzZfYmtSV0xSd0pYem5sSGljdVB5OHFKNU83UDjSAbwBQVVfeXFMT3Zxd2Z4UXVMSkFpckVtak5lNGt6UzktX05WcmR1ZkxmZ2Q3ODVYVE9YR0dCbHVNeGh6Nm84Z054RXctclVMb2hucVRaSFZQdDNGbGdJWEZxZlZlMGNuSEVrUmJkM1ZTcjZ6T3JSaDBmdWtGV2gtVkk4cXNydjc3V19CU2J1YThZczVzMjdfMmRMd1RXODBsOXJGUVFPM0J3TFFEXzNBaTdRN2ktRmdIdEtIMGU0M2RpOWVFa1A?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Primeira das três tréguas de fim de ano da Guerra da Ucrânia termina sem grandes ataques",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BBC World",
+    "titulo": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -92663,6 +92689,112 @@
     "nome": "BBC",
     "titulo": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "spacex-dan-ives-eleva-preco-alvo-da-acao-f695f2",
+  "slug": "spacex-dan-ives-eleva-preco-alvo-da-acao-para-2027-f695f2",
+  "publicado_em": "2026-12-25T22:18:07Z",
+  "atualizado_em": "2026-12-25T22:18:07Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Investing.com Brasil / 24/7 Wall St.",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "SpaceX: Dan Ives eleva preço-alvo da ação para 2027",
+   "linha_fina": "Instituições financeiras revisam estimativas para a empresa espacial com foco no horizonte de 2027.",
+   "corpo": [
+    "Analistas e instituições financeiras atualizaram projeções e preços-alvo para as ações da SpaceX, apontando estimativas para o ano de 2027.",
+    "Entre as revisões divulgadas, o analista Dan Ives elevou a projeção para os papéis da companhia para US$ 250, em movimento repercutido por plataformas de finanças e portais especializados em mercados."
+   ],
+   "por_que_importa": "A revisão de estimativas para empresas de grande porte em setores intensivos em capital reflete a reavaliação de riscos e perspectivas operacionais por parte de analistas financeiros, servindo como indicador de sentimento para o segmento de tecnologia e inovação.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Efetivação das projeções de preço-alvo e desdobramentos operacionais da SpaceX até 2027."
+   ],
+   "anote": [],
+   "entenda": [
+    "Preço-alvo é uma projeção elaborada por analistas financeiros sobre o valor que uma ação pode atingir em determinado horizonte de tempo, baseada em premissas de crescimento e resultados futuros."
+   ],
+   "contexto": [
+    "Revisões de preço-alvo por analistas expressam expectativas individuais sobre o desempenho futuro de companhias de capital fechado ou aberto, sem constituir garantia de resultados ou preços futuros."
+   ]
+  },
+  "en": {
+   "titulo": "SpaceX: Dan Ives Raises Stock Price Target for 2027",
+   "linha_fina": "Financial institutions update estimates for the space company looking toward the 2027 horizon.",
+   "corpo": [
+    "Analysts and financial institutions have updated projections and price targets for SpaceX shares, pointing to estimates for the year 2027.",
+    "Among the revisions, analyst Dan Ives raised the projection for the company's shares to $250, a move reported by financial platforms and specialized market portals."
+   ],
+   "por_que_importa": "Revisions of estimates for large companies in capital-intensive sectors reflect the reassessment of risks and operational prospects by financial analysts, serving as a sentiment indicator for the technology and innovation segment.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Realization of price target projections and operational developments for SpaceX through 2027."
+   ],
+   "anote": [],
+   "entenda": [
+    "Price target is a projection prepared by financial analysts on the value a stock may reach over a given time horizon, based on assumptions of future growth and results."
+   ],
+   "contexto": [
+    "Price-target revisions by analysts express individual expectations regarding the future performance of companies, without constituting a guarantee of future results or prices."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "spacex",
+   "acoes",
+   "mercados",
+   "tecnologia"
+  ],
+  "entidades": [
+   "SpaceX",
+   "Yorkville Ives"
+  ],
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Preço-alvo de US$ 242,50 para ações da SpaceX em 2027",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTmNidi11dkI3RHJxT2JlR3lfcmlFb0pFT3h6TktxeGV2RlhtTXl6cXNId3RtM29xSlJ5MGVsN1JRZWxNbU13UzRSRmZBOGtzVkhnQjM3eVMzUkpKQjluTnZWX0pTLWpZTmFBMjRxOFdUa1RVek5VanBDNjU1SF9Nc1NB?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+    "titulo": "Yorkville Ives eleva preço-alvo da SpaceX para US$ 250 após marco do voo 16",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdktEdXBnblJfLWs5b0I4dGR3VEVyd1VBMFlETlJ2U2ZtcnVsUjJ3MUhLOEIxSmpldkdyWHk5c2p4V2pBazYyVzJzWVhTaHhaMzJ1WU81eFpjRWpfZFVvZTBrQmNhSnpPd0UxYnJzUFlXWGREdlNnX2JvT2xWQ3oxV0pMT1V4MFozUGNYRjBQdmVTNWRhMldwMmdzZzhBakRJdEc5TlVzdklOU0ZYa2xHSjJpWWNYY0VjcXhUeFBHbmduVHZVcm5nNmRucVg?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "24/7 Wall St.",
+    "titulo": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQTVnWjVHVE1xdVB2NkZlNzlRZWdhN1pzeVl1eDVrLXI0RzA2YVNoSkRiVWhpV1BGMjdBdUJWa3pTY3RocllUaEpNQUE1N1FTa0JsWnI5dHo5LTVjRjhaemhKWEJlM3FxcERYY2ZteWtoNzBxdnYycXpkMW1kcy1rdzJlUkUycG1wTC1nOEVIQ210UGhObDNjQzVYMTJlWHpCeEhvUE5TbUhlUWhNX3JFaF96OHkyTEltZ3FkVWxfcmxZalg2dGJaNnkzLUFqWGI3TTVN?oc=5",
     "tipo": "checagem"
    }
   ],
