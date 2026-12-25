@@ -103,9 +103,9 @@ def gerar_reel(c, foto, destino):
         filtros.append(f"[v{i-1}][{i}]overlay=enable='between(t,{t:.2f},{t + dur:.2f})'[v{i}]")
         t += dur
     n = len(camadas)
-    cmd = (["ffmpeg", "-y", "-loglevel", "error"] + entradas + ["-f", "lavfi", "-t", f"{total}", "-i", "anullsrc=r=44100:cl=stereo",
-           "-filter_complex", ";".join(f for f in filtros if f), "-map", f"[v{n}]", "-map", f"{n + 1}:a", "-t", f"{total}",
+    cmd = (["ffmpeg", "-y", "-loglevel", "error"] + entradas + (["-i", "tools/audio/tema.m4a"] if os.path.exists("tools/audio/tema.m4a") else ["-f", "lavfi", "-t", f"{total}", "-i", "anullsrc=r=44100:cl=stereo"]) + [
+           "-filter_complex", ";".join(f for f in filtros if f), "-map", f"[v{n}]", "-map", f"{n + 1}:a", "-af", f"volume=2.2,alimiter=limit=0.9,afade=t=out:st={total - 1.2}:d=1.2", "-t", f"{total}",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p", "-r", str(FPS),
-           "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", destino])
+           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", destino])
     subprocess.run(cmd, check=True)
     return destino
