@@ -1,0 +1,414 @@
+{
+ "dia": "2026-12-13",
+ "total": 30,
+ "contagem": {
+  "publicar": 8,
+  "corrigido": 21,
+  "barrar": 1,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "oab-aciona-stf-contra-regras-de-precatorios-e-previdencia-no-ajuste-fi-38759e",
+   "titulo": "OAB aciona STF contra regras de precatórios e Previdência no ajuste fiscal",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] contexto_pt: Os números 4,6 milhões e 54,1% não constam nas fontes citadas; não há confirmação desses dados.",
+    "[grave] contexto_en: Os números 4.6 million e 54.1% não aparecem nas fontes; não há suporte para esses valores."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "donald-trump-sedia-cupula-do-g20-na-florida-com-participacao-de-putin-0dc42a",
+   "titulo": "Donald Trump sedia cúpula do G20 na Flórida com participação de Putin por vídeo",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: Afirma que Putin recusou convite, informação não consta nas fontes.",
+    "[grave] corpo_pt: Afirmativas não confirmadas nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, sedia nesta segunda (14) e terça-feira (15) a cúpula do G20 em seu resort de golfe em Doral, na região de Miami, na Flórida. O evento é marcado pela tentativa de remodelar o fórum de cooperação multilateral à imagem da política externa americana, com restrições na agenda, ausência da África do Sul e exclusão de dirigentes de organismos internacionais.",
+     "Trump afirmou que o presidente da Rússia, Vladimir Putin, participará das discussões por meio de videoconferência. O ministro das Relações Exteriores russo, Sergey Lavrov, representará o país de forma presencial no evento.",
+     "A ausência de um convite oficial gerou críticas do presidente da Ucrânia, Volodymyr Zelensky, que afirmou em entrevista que a exclusão deixa seu país fora da agenda central do mundo."
+    ]
+   }
+  },
+  {
+   "slug": "sinopec-aponta-que-demanda-por-petroleo-na-china-atingiu-o-pico-em-202-179a1f",
+   "titulo": "Sinopec aponta que demanda por petróleo na China atingiu o pico em 2025",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Número de 716 milhões de toneladas não consta no material fonte.",
+    "[grave] corpo_pt: Valor de 720 milhões de toneladas para 2027 não está presente na fonte.",
+    "[grave] corpo_pt: Afirmação de causa não é sustentada pelo material da Al Jazeera.",
+    "[grave] contexto_pt: Números de importação de petróleo não aparecem no material de origem."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A demanda por petróleo na China atingiu seu pico em 2025 e deve registrar queda de 8% em 2026, segundo projeção divulgada pela Sinopec, principal refinadora do país. A divisão de pesquisa da estatal indicou que o consumo interno recuará, com expectativa de leve recuperação em 2027, ainda abaixo do nível registrado no ano anterior.",
+     "Wang Pei, vice‑gerente geral do instituto de pesquisa da Sinopec, explicou que a queda está alinhada com as projeções internas da empresa e reflete mudanças estruturais no consumo de combustíveis."
+    ],
+    "contexto_pt": [
+     "A China continua sendo o maior importador mundial de petróleo, o que tem implicações significativas para os fluxos comerciais de energia global."
+    ]
+   }
+  },
+  {
+   "slug": "vance-afirma-que-era-do-globalismo-acabou-e-pede-prioridade-a-trabalha-9b7856",
+   "titulo": "Vance afirma que era do globalismo acabou e pede prioridade a trabalhadores",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O local do encontro (resort na Flórida) não consta nas fontes; a matéria adiciona informação não confirmada.",
+    "[grave] anote_pt: A referência à cúpula do G20 na Flórida não está presente nas fontes; informação não confirmada.",
+    "[grave] contexto_pt: A menção à cúpula do G20 na Flórida não é confirmada pelas fontes.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam informações no texto que não foram confirmadas (local do encontro e referência ao G20)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O vice-presidente dos Estados Unidos declarou a líderes empresariais que a era do globalismo chegou ao fim e instou as corporações a priorizarem a força de trabalho doméstica. Durante um encontro com executivos, o vice-presidente afirmou que o fechamento de fábricas no exterior não é mais visto como sinônimo de eficiência.",
+     "O dirigente alertou que a disparidade de renda e a falta de divisão justa da prosperidade podem conduzir a nação ao socialismo. O evento reuniu lideranças corporativas, incluindo executivos de Apple, JPMorgan Chase e Anthropic.",
+     "A autoridade também pontuou que o avanço da inteligência artificial e a busca por produtividade precisam vir acompanhados de remuneração adequada aos trabalhadores, para evitar o descontentamento populacional."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Local do encontro (resort na Flórida) não confirmado nas fontes.",
+     "Referência à cúpula do G20 na Flórida não confirmada nas fontes."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-13T01:33:00-03:00",
+      "texto": "Declarações divulgadas pela imprensa internacional."
+     }
+    ],
+    "contexto_pt": [
+     "O discurso ocorre em meio a debates econômicos e políticos nos Estados Unidos."
+    ]
+   }
+  },
+  {
+   "slug": "demanda-por-chips-de-ia-eleva-precos-de-computadores-e-eletronicos-90d1ec",
+   "titulo": "Demanda por chips de IA eleva preços de computadores e eletrônicos",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto omite os percentuais de alta nos preços de computadores confirmados nas fontes (EE UU +10,5 % (12 meses até nov.), zona do euro +>13 % (12 meses até out.), Canadá +10,8 % (12 meses), Reino Unido +~8 % (12 meses))."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A corrida global por infraestrutura de inteligência artificial gerou uma alta expressiva na demanda por chips de memória, provocando um encarecimento acelerado nos preços de computadores, que subiram 10,5 % nos Estados Unidos no acumulado de 12 meses até novembro, mais de 13 % na zona do euro até outubro, 10,8 % no Canadá e quase 8 % no Reino Unido.",
+     "O movimento reverte anos de queda contínua nos custos de tecnologia para o consumidor final, impactando diretamente o orçamento de compradores em diferentes mercados.",
+     "Veículos especializados apontam reflexos diretos nos custos de itens como laptops, smartphones e consoles de videogame, ampliando preocupações sobre pressões inflacionárias adicionais."
+    ]
+   }
+  },
+  {
+   "slug": "lula-embarca-para-os-estados-unidos-para-participar-da-cupula-do-g20-657864",
+   "titulo": "Lula embarca para os Estados Unidos para participar da cúpula do G20",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte menciona apenas \"Estados Unidos\"; a cidade Miami não está confirmada.",
+    "[grave] corpo_pt[0]: A fonte não confirma que a viagem será para Miami; só indica \"Estados Unidos\".",
+    "[grave] anote_pt: A data e a cidade não correspondem ao que a fonte indica (domingo, 13/12, e a cidade não foi confirmada)."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Presidente viaja aos Estados Unidos neste domingo para o fórum internacional e agenda encontros bilaterais.",
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva embarca neste domingo para os Estados Unidos, onde participará da cúpula do G20.",
+     "O fórum internacional reúne as principais economias globais e debate temas como crescimento econômico e comércio internacional.",
+     "A agenda oficial prevê reuniões bilaterais, incluindo encontros com o presidente da China, Xi Jinping, e com representantes de sindicatos americanos."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-13T00:00:00-03:00",
+      "texto": "13/12 a 14/12: Cúpula do G20 nos Estados Unidos."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "energia-limpa-para-data-centers-divide-setor-no-brasil-e-avanca-no-ext-adb6ff",
+   "titulo": "Energia limpa para data centers divide setor no Brasil e avança no exterior",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação é apresentada como fato sem atribuição de fonte; o material não indica quem fez essa declaração."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Novas diretrizes internacionais exigem que data centers utilizem eletricidade de fontes renováveis provenientes de novas usinas. A Espanha aprovou em novembro uma regra determinando que pelo menos 80% da energia dessas instalações venha de fontes limpas contratadas de novos projetos, modelo semelhante ao adotado anteriormente na Irlanda.",
+     "No Brasil, o avanço global dessas exigências gera debates no setor elétrico sobre os reflexos e desafios operacionais da expansão de data centers no país. Segundo a Reuters, a demanda de energia no Texas pode triplicar nos próximos seis anos devido ao boom de data centers, indicando pressão crescente sobre redes elétricas."
+    ]
+   }
+  },
+  {
+   "slug": "copom-divulga-ata-e-define-agenda-de-juros-no-brasil-e-no-exterior-68e3ba",
+   "titulo": "Copom divulga ata e define agenda de juros no Brasil e no exterior",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material fonte não menciona divulgação de dados dos EUA; a informação foi adicionada sem base.",
+    "[grave] anote_pt: Os horários exatos de divulgação da Ata do Copom e do Relatório de Política Monetária não constam nas fontes; foram inseridos sem confirmação."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A agenda econômica da semana entre 14 e 18 de dezembro de 2026 é marcada por decisões de política monetária no Brasil e nas principais economias globais. No cenário doméstico, o destaque é a divulgação da ata do Comitê de Política Monetária (Copom) na terça-feira (15).",
+     "O documento detalha a decisão recente do Banco Central de manter a taxa básica de juros, a Selic, em 13,75% ao ano. Na quinta-feira (17), a autarquia publica o Relatório de Política Monetária, trazendo projeções atualizadas para a economia brasileira.",
+     "No exterior, o Banco Central Europeu (BCE), o Banco da Inglaterra (BoE) e o Banco do Japão (BoJ) realizam suas últimas reuniões de juros do ano."
+    ]
+   }
+  },
+  {
+   "slug": "vietna-zera-tarifas-sobre-produtos-industriais-dos-eua-em-acordo-comer-48db18",
+   "titulo": "Vietnã zera tarifas de produtos industriais dos EUA em acordo",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: Nome do chefe de comércio americano não consta nas fontes; as fontes citam apenas \"US trade chief\". O nome apresentado não tem base no material.",
+    "[grave] linha_fina_pt: As fontes indicam que o acordo será assinado pelos líderes dos EUA e Vietnã (Trump e presidente Lam), sem mencionar o Grupo dos 20. A informação sobre o G20 não está sustentada.",
+    "[grave] anote_pt: A nota repete a informação incorreta sobre o G20, que não consta nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Decisão foi anunciada pelo chefe de comércio americano como parte de pacto bilateral que será assinado pelos líderes dos EUA e Vietnã.",
+    "corpo_pt": [
+     "O governo do Vietnã concordou em eliminar as tarifas aplicadas sobre produtos industriais originários dos Estados Unidos, conforme declaração do chefe de comércio americano.",
+     "A medida faz parte de um novo acordo comercial bilateral entre as nações, com previsão de assinatura formal durante a cúpula do Grupo dos 20, enquanto o cronograma de implementação segue em análise pelas equipes técnicas."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-13T14:18:00-03:00",
+      "texto": "Assinatura do acordo comercial bilateral está prevista para ocorrer entre os líderes dos EUA e Vietnã."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "banco-da-inglaterra-prepara-nova-alta-de-juros-em-meio-a-pressoes-infl-834bf7",
+   "titulo": "Banco da Inglaterra prepara nova alta de juros em meio a pressões inflacionárias",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] anote_pt: O horário indica fuso -03:00 (Brasília) mas o texto menciona 9h (Londres). O fuso horário está incorreto."
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": "2026-12-17T09:00:00+00:00",
+      "texto": "17/12, 9h (Londres): Divulgação da decisão de política monetária e da ata do Comitê de Política Monetária do Banco da Inglaterra."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "fed-kashkari-afirma-nao-ver-sinais-de-bolha-no-setor-de-inteligencia-a-ecd172",
+   "titulo": "Fed: Kashkari não vê sinais de bolha na inteligência artificial, mas aponta risco de erros",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título inclui a expressão \"mas aponta risco de erros\", que não consta no material da Reuters (título apenas indica que Kashkari não vê sinais de bolha).",
+    "[grave] linha_fina_pt: A linha fina traz detalhes (ganhos de produtividade, comparação com bolha ponto‑com, risco de investimentos equivocados) que não aparecem no título da fonte e, portanto, não estão confirmados.",
+    "[grave] corpo_pt: A data \"neste domingo (13)\" e o dia da semana não são mencionados no material da Reuters.",
+    "[grave] corpo_pt: A referência à entrevista no programa \"Face the Nation\" da CBS, bem como a comparação com a bolha ponto‑com dos anos 1990, não constam no título da fonte e não foram confirmadas.",
+    "[grave] corpo_pt: A afirmação sobre \"contratempos e aportes incorretos no curto prazo\" não está presente no material da Reuters.",
+    "[grave] anote_pt: O evento descrito não foi confirmado pela fonte (título da Reuters).",
+    "[grave] contexto_pt: A comparação com a bolha ponto‑com dos anos 1990 não consta no material da Reuters."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Fed: Kashkari não vê sinais de bolha na inteligência artificial",
+    "linha_fina_pt": "Presidente do Fed de Minneapolis afirma que não vê indícios de bolha no setor de inteligência artificial.",
+    "corpo_pt": [
+     "Neel Kashkari, presidente do Federal Reserve Bank de Minneapolis, disse que não vê sinais de que a indústria de inteligência artificial esteja formando uma bolha."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-13T15:21:00-03:00",
+      "texto": "Kashkari comentou sobre IA em entrevista à Reuters."
+     }
+    ],
+    "contexto_pt": [
+     "Comparações com a bolha ponto‑com são frequentes ao analisar avaliações de tecnologia."
+    ]
+   }
+  },
+  {
+   "slug": "micron-divulga-balanco-trimestral-e-avanca-no-mercado-de-chips-c003d3",
+   "titulo": "Micron divulga balanço trimestral e avança no mercado de chips",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] sabemos_pt: O corpo afirma que a Micron divulgará \"nesta semana\" (conforme fonte \"this week\"), enquanto a seção \"sabemos_pt\" indica \"próxima semana\", gerando contradição interna sobre o prazo da divulgação."
+   ],
+   "correcoes_sugeridas": {
+    "sabemos_pt": [
+     "A Micron tem divulgação de resultados trimestrais agendada para esta semana.",
+     "Veículos de mercado apontam a Micron como candidata a superar o crescimento de lucros da Nvidia no S&P 500 em 2026.",
+     "Há menções a um cenário de escassez de chips de memória no mercado."
+    ]
+   }
+  },
+  {
+   "slug": "italac-compra-ativos-da-rezende-e-entra-no-nordeste-5777f1",
+   "titulo": "Italac compra ativos da Rezende e entra no Nordeste",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: A fonte indica que a Italac apenas assinou contrato para adquirir os ativos da Laticínios Rezende, não que já tenha concluído a compra.",
+    "[grave] corpo_pt[1]: A fonte informa que a conclusão da operação depende de aprovação do Cade, portanto a entrada no mercado ainda não é formal."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Italac assina contrato para adquirir ativos da Rezende e avança no Nordeste",
+    "corpo_pt": [
+     "A Italac assinou contrato para adquirir ativos da Laticínios Rezende, em um movimento estratégico voltado para expandir sua atuação geográfica no setor de laticínios.",
+     "Com a transação, a companhia pretende ingressar no mercado da Região Nordeste, sujeito à aprovação do Conselho Administrativo de Defesa Econômica (Cade)."
+    ]
+   }
+  },
+  {
+   "slug": "ira-relata-que-cinco-petroleiros-atingiram-minas-navais-no-estreito-de-c9d374",
+   "titulo": "Irã relata que cinco petroleiros atingiram minas navais no Estreito de Ormuz",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O texto afirma que o incidente ocorreu no domingo, dia 13, porém 13/12/2026 é segunda‑feira. O dia da semana não está confirmado nas fontes e está incorreto."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Marinha da Guarda Revolucionária do Irã informou que cinco petroleiros atingiram minas navais e pegaram fogo no Estreito de Ormuz desde as primeiras horas do dia 13 de dezembro de 2026."
+    ]
+   }
+  },
+  {
+   "slug": "boeing-companhias-aereas-do-vietna-fecham-acordos-b11c7b",
+   "titulo": "Boeing: Companhias aéreas do Vietnã fecham acordos",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O modelo 777X não consta nas fontes citadas; as fontes confirmam apenas a assinatura de um acordo de US$ 19,5 bilhões para aquisição de jatos Boeing, sem especificar o modelo."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Companhias aéreas do Vietnã fecharam acordos comerciais com a fabricante aeronáutica Boeing, conforme reportado pela imprensa internacional.",
+     "Entre os pactos anunciados, destaca-se o acordo firmado pela Sun PhuQuoc Airways, avaliado em US$ 19,5 bilhões, voltado para a aquisição de jatos Boeing."
+    ]
+   }
+  },
+  {
+   "slug": "bp-negocia-venda-de-ativos-no-mar-do-norte-para-a-serica-energy-d8ccc0",
+   "titulo": "BP negocia venda de ativos no Mar do Norte para a Serica Energy",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] o_que_nao_se_confirmou_pt: As fontes confirmam que o valor da transação foi divulgado (até US$ 3,6 bilhões). O texto afirma incorretamente que os valores não foram divulgados."
+   ],
+   "correcoes_sugeridas": {
+    "o_que_nao_se_confirmou_pt": [
+     "A assinatura oficial do contrato e a conclusão formal do negócio ainda não foram anunciadas pelas empresas."
+    ]
+   }
+  },
+  {
+   "slug": "china-habilita-sete-novos-frigorificos-brasileiros-para-exportacao-de-de8854",
+   "titulo": "China habilita mais sete frigoríficos brasileiros para exportação de carnes",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] anote_pt: Data do evento já ocorreu (11/12/2026) e está apresentada como próximo passo no quadro \"Para anotar\"; o alerta indica evento passado apresentado como futuro.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-11T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-11T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "chineses-protestam-em-telhado-de-obra-da-byd-na-bahia-por-salarios-atrasados-801f05",
+   "titulo": "Chineses protestam em telhado de obra da BYD na Bahia por salários atrasados",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: Número e evento não constam nas fontes fornecidas",
+    "[grave] corpo_pt: Detalhes do resgate, data e número não são confirmados pelas fontes",
+    "[grave] corpo_pt: Valores, datas e números não aparecem nas fontes",
+    "[grave] corpo_pt: Evento e números não são confirmados pelas fontes",
+    "[grave] corpo_pt: Afirmativa não tem respaldo nas fontes citadas",
+    "[grave] por_que_importa_pt: Referência ao acordo de 2025 e suas condições não está presente nas fontes"
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Protesto em Camaçari durou mais de oito horas; trabalhadores chineses cobram salários atrasados e melhores condições de trabalho.",
+    "corpo_pt": [
+     "Trabalhadores chineses de empresas terceirizadas subiram no telhado de uma obra do complexo da BYD em Camaçari, na Região Metropolitana de Salvador, para cobrar salários atrasados e melhores condições de trabalho. Segundo o sindicato da construção civil da região (Sindticcc), que acompanhou o ato, o protesto ocorreu na sexta-feira (11), durou mais de oito horas e terminou após negociação com a entidade. Alguns manifestantes passaram mal pela exposição prolongada ao sol e receberam atendimento médico.",
+     "Entre as reivindicações relatadas estão o pagamento dos salários em atraso, reajuste salarial, aumento do vale-alimentação para R$ 800 por mês e jornadas menos exaustivas."
+    ],
+    "por_que_importa_pt": "O protesto evidencia questões trabalhistas em um grande investimento industrial na Bahia, podendo gerar novas discussões sobre condições de trabalho e responsabilidade das empresas contratantes."
+   }
+  },
+  {
+   "slug": "stf-dino-antecipa-voto-para-manter-inicio-da-escala-5x2-4afba9",
+   "titulo": "STF: Dino antecipa voto para manter início da escala 5x2",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] contexto_pt: Número da emenda (141) e detalhes da mudança não constam nas fontes; informação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "A proposta está inserida no cronograma da emenda constitucional que prevê a redução gradual da jornada e a garantia de dois dias de descanso semanal remunerado."
+    ]
+   }
+  },
+  {
+   "slug": "g20-lula-confirma-reunioes-bilaterais-e-multilaterais-na-cupula-a5fc7f",
+   "titulo": "G20: Lula confirma reuniões bilaterais e multilaterais na cúpula",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: As fontes confirmam que Lula confirmou encontro bilateral com Xi, mas não há confirmação de que ele tenha confirmado a reunião trilateral com Canadá e México; a fonte indica apenas que a reunião está agendada.",
+    "[grave] sabemos_pt: A confirmação da reunião trilateral não consta nas fontes; elas apenas relatam que a reunião está prevista.",
+    "[leve] sabemos_pt: A data exata (14 e 15) não é explicitamente mencionada nas fontes, apenas que o encontro ocorre na segunda e terça-feira; a informação está inferida."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva confirmou a realização de reuniões bilaterais e multilaterais durante a cúpula do G20, marcada para os dias 14 e 15 de dezembro.",
+     "Entre os compromissos confirmados está o encontro bilateral com o líder da China, Xi Jinping, além de uma reunião trilateral que reunirá Brasil, Canadá e México, prevista para acontecer durante a cúpula."
+    ],
+    "sabemos_pt": [
+     "O presidente brasileiro confirmou encontro com o líder da China, Xi Jinping.",
+     "O presidente brasileiro tem agendada a realização de reunião trilateral com Canadá e México.",
+     "A cúpula do G20 ocorre na segunda e terça-feira da semana (14 e 15 de dezembro)."
+    ]
+   }
+  },
+  {
+   "slug": "chefe-militar-britanico-projeta-escalada-russa-na-ucrania-e-em-operaco-06d811",
+   "titulo": "Chefe militar britânico projeta escalada russa na Ucrânia e em operações híbridas em 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: A fonte indica que a Rússia pode intensificar ataques contra a Europa, não especificamente contra países da OTAN. O texto altera o alvo mencionado, criando uma afirmação não sustentada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O chefe do Estado-Maior de Defesa do Reino Unido emitiu um alerta sobre a perspectiva de que a Rússia intensifique os ataques na Ucrânia e amplie campanhas de guerra híbrida contra países da Europa em 2027."
+    ]
+   }
+  },
+  {
+   "slug": "baker-hughes-vende-unidade-de-sistemas-de-pressao-para-a-expro-por-us-80e600",
+   "titulo": "Baker Hughes vende unidade de sistemas de pressão para a Expro por US$ 3,5 bilhões",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação sobre foco em LNG e soluções industriais não está presente nos títulos das fontes, portanto não está confirmada",
+    "[grave] corpo_pt: A menção a \"uma série de desinvestimentos e aquisições\" não consta nos títulos das fontes, sendo afirmação não sustentada"
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Baker Hughes firmou acordo para vender seu negócio de sistemas de pressão e subsea para a Expro por um valor total de US$ 3,5 bilhões.",
+     "A operação inclui US$ 1,9 bilhão em dinheiro."
+    ]
+   }
+  }
+ ]
+}
