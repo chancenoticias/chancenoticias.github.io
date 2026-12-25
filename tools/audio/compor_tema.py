@@ -1,6 +1,6 @@
 """Compõe o tema de abertura do Chance (original, sintetizado aqui): pulso de relógio, baixo, metais e tímpanos. Gera tools/audio/tema.wav."""
 import numpy as np, wave
-SR, BPM, DUR = 44100, 120, 27.0
+SR, BPM, DUR = 44100, 104, 27.0
 N = int(SR * DUR); mix = np.zeros((N, 2))
 beat = 60 / BPM
 nota = lambda n: 440 * 2 ** ((n - 69) / 12)
@@ -49,7 +49,7 @@ np.random.seed(7)
 for k in range(24):
     add(timpano(73.4, 0.25) * (0.15 + k / 30), k * 0.04)
 add(timpano(73.4, 2.0), 1.0, g=1.2)
-add(metal([62, 66, 69, 74], 1.6, 3200), 1.0, g=1.1)
+add(metal([62, 66, 69, 74], 1.6, 2200), 1.0, g=0.6)
 # progressão (Ré maior): D - Bm - G - A, 1 compasso cada
 acordes = [([62, 66, 69], 38), ([59, 62, 66], 35), ([55, 59, 62], 31), ([57, 61, 64], 33)]
 t0 = 3.0; fim = 22.5; c = 0  # fecho coincide com o cartão final do Reel
@@ -58,16 +58,16 @@ while t < fim - 0.01:
     notas, b = acordes[c % 4]
     for k in range(8):  # baixo em colcheias
         add(baixo(b if k % 4 else b - 12 + 12, beat / 2 * 0.9), t + k * beat / 2, g=0.55)
-    add(metal(notas, beat * 0.45), t, -0.3, 0.55)                 # tempo 1
-    add(metal([n + 12 for n in notas], beat * 0.4, 2000), t + beat * 1.5, 0.3, 0.4)  # contratempo
-    add(metal(notas, beat * 1.6, 1600), t + beat * 2, 0.0, 0.35)
+    add(metal(notas, beat * 0.45, 1600), t, -0.3, 0.3)                 # tempo 1
+    add(metal([n + 12 for n in notas], beat * 0.4, 1400), t + beat * 1.5, 0.3, 0.18)  # contratempo
+    add(metal(notas, beat * 1.6, 1100), t + beat * 2, 0.0, 0.22)
     if c % 2 == 1: add(timpano(55.0, 0.8), t + beat * 3.5, g=0.5)
     t += 4 * beat; c += 1
 for k in range(int((fim - 1.0) / (beat / 4))):  # pulso de relógio em semicolcheias
     add(tic(), 1.0 + k * beat / 4, 0.4 if k % 2 else -0.4, 0.22 if k % 4 == 0 else 0.1)
 # fecho
 add(timpano(73.4, 3.0), fim, g=1.2)
-add(metal([50, 62, 66, 69, 74], 3.5, 2800), fim, g=1.1)
+add(metal([50, 62, 66, 69, 74], 3.5, 1800), fim, g=0.6)
 mix /= np.max(np.abs(mix)) * 1.12
 out = (mix * 32767).astype("<i2")
 with wave.open("tools/audio/tema.wav", "wb") as w:
