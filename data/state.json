@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-25",
-  "chamadas": 85,
+  "chamadas": 87,
   "com_busca": 2
  },
  "editorial": {
@@ -63,8 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "36ecc16dc277f4f3": "2026-12-21T11:17:34Z",
-  "3f7beccf5ce6c1bc": "2026-12-21T11:17:34Z",
   "0c394e385ac02192": "2026-12-21T12:18:29Z",
   "c50335cf50a0f1d6": "2026-12-21T12:18:29Z",
   "e687d77f453e32a0": "2026-12-21T12:18:29Z",
@@ -8236,21 +8234,44 @@
   "387426aeab9c50f6": "2026-12-25T11:17:30Z",
   "ae4b865932908ab8": "2026-12-25T11:17:32Z",
   "3e68168e8c05938e": "2026-12-25T11:17:32Z",
-  "db11e09ff6e03d1e": "2026-12-25T11:17:32Z"
+  "db11e09ff6e03d1e": "2026-12-25T11:17:32Z",
+  "94bb4aad1877b73e": "2026-12-25T12:12:19Z",
+  "de67cea308bfc804": "2026-12-25T12:12:19Z",
+  "3fe5761384a91f24": "2026-12-25T12:12:20Z",
+  "040dd75e897aa55a": "2026-12-25T12:12:23Z",
+  "d60e90ca557422da": "2026-12-25T12:12:23Z",
+  "f06f906ee68f5e67": "2026-12-25T12:12:23Z",
+  "c5a556053bf5ef91": "2026-12-25T12:12:23Z",
+  "91cbc7cd0182af18": "2026-12-25T12:12:24Z",
+  "ed220a7fd3a492c0": "2026-12-25T12:12:24Z",
+  "de10a10c5bcaa6cd": "2026-12-25T12:12:24Z",
+  "9f0492160bfa968e": "2026-12-25T12:12:24Z",
+  "6623af22c06de46f": "2026-12-25T12:12:24Z",
+  "648c838e5dd56d9d": "2026-12-25T12:12:24Z",
+  "37f7fddfb1002d89": "2026-12-25T12:12:24Z",
+  "ae059736c6ddb925": "2026-12-25T12:12:24Z",
+  "4282d79207c58025": "2026-12-25T12:12:24Z",
+  "72f208ebe892b56e": "2026-12-25T12:12:24Z",
+  "0e9185cbd7cfc817": "2026-12-25T12:12:24Z",
+  "cc3c75eb520bbbd3": "2026-12-25T12:12:24Z",
+  "a8947a58d8c4be7d": "2026-12-25T12:12:24Z",
+  "965dc51ad1a2d6c2": "2026-12-25T12:12:24Z",
+  "628b20c6e60b26ce": "2026-12-25T12:12:24Z",
+  "5882e73c411a9c20": "2026-12-25T12:12:24Z",
+  "0137ab898ab2baaf": "2026-12-25T12:12:24Z",
+  "99130345434fe8d4": "2026-12-25T12:12:24Z",
+  "b9fbca66726c2dd3": "2026-12-25T12:12:24Z",
+  "40657127f391b0e1": "2026-12-25T12:12:24Z",
+  "f55f6b5ec4882c41": "2026-12-25T12:12:25Z",
+  "ef807226eabb9545": "2026-12-25T12:12:25Z",
+  "dc30a24d099c2ad9": "2026-12-25T12:12:26Z",
+  "40784f2b002436c9": "2026-12-25T12:12:26Z",
+  "bbc496092de3a071": "2026-12-25T12:12:27Z",
+  "18b80cc2df61bbb2": "2026-12-25T12:12:27Z",
+  "b911b1bf150946df": "2026-12-25T12:12:27Z",
+  "93ceaf3c49bedec8": "2026-12-25T12:12:27Z"
  },
  "pool": [
-  {
-   "id": "cdb36d552f9cbeac",
-   "title": "Cobre cai a mínima de um ano apesar de lacuna de US$ 332 bi",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXMxSG10XzlTdWNGX2RNVmdFSzdIUElxRlpLSk5mcEhaenA3aUQ0TzJSWW8wSENSZk9WVW53ODY5Y243NnJtbkpZMmFtODFPaEZMRUw2Y1Mta0l5UERMcTFfYjFtWTZWcC1PT1lfbWIxYlNGUjh2NUowaWw4WXNNb3FkSVFwVTJXd3RySUE1WQ?oc=5",
-   "summary": "Cobre cai a mínima de um ano apesar de lacuna de US$ 332 bi SpaceMoney",
-   "date": "2026-12-25T03:56:15Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "c514f2369a4ab6e2",
    "title": "Fluxo de ETFs de Bitcoin vira positivo na semana do Natal",
@@ -8262,30 +8283,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "d42a1d292f5945e7",
-   "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-   "link": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-   "summary": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expert Britain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill. The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading...",
-   "date": "2026-12-25T08:00:47Z",
-   "publisher": "The Guardian Business",
-   "feed": "The Guardian Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "32170e86948b7bff",
-   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-   "link": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-   "summary": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Co",
-   "date": "2026-12-25T08:00:47Z",
-   "publisher": "The Guardian Business",
-   "feed": "The Guardian Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "d892a6483faaac7a",
@@ -8324,42 +8321,6 @@
    "region": "brasil"
   },
   {
-   "id": "1b99d7155c6e7743",
-   "title": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
-   "link": "https://www.moneytimes.com.br/empresas-do-ibovespa-pagaram-r-130-bilhoes-em-dividendos-em-2026-veja-ranking/",
-   "summary": "As empresas do Ibovespa fecham 2026 com R$ 130,2 bilhões em dividendos e outros proventos pagos aos acionistas, e a Petrobras (PETR3; PETR4) responde sozinha por R$ 50,4 bilhões, quase 40% do valor. Os dados são de um levantamento da Quantum, que soma dividendos, juros sobre capital próprio (JCP) e outras remunerações em dinheiro. As [&#8230;]",
-   "date": "2026-12-25T11:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "387dc2d39cf10936",
-   "title": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb2VFSjhCQ2hacHpWVHpwMFBzTXI0Y01vd1ZZazEyTWJKbzl0Y05xLUNaVGtPLVFFUlJfa2Q3WnRaMENLRHlhNWdtOWpkcVA0QmJxVkxOQkxFQk9TUi0wSllCci14aG1lMGRTNnN5R3AydV8wMXlDTndSQVk5UVRBUlU5R1RwOVRKOEJjOXZvdXk1NmpOZTRNbUlfNUhEZktQU01wSFA4Qmp4dFdE?oc=5",
-   "summary": "Empresas do Ibovespa pagaram R$ 130 bilhões em dividendos em 2026; veja ranking Money Times",
-   "date": "2026-12-25T11:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4903e53189eb4534",
-   "title": "B3 depende de estrangeiros, que já são 59% do volume",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjUyN3pLQk9oNTYzNFYtOEFEVjZLYWdsd083WHNhdTN4UDNSZXFUNFhFNGF1ejFvTXgzeEo2LTBHNkl6UndXLUdiZVpRUjkyTXgyc2FtOEVuVHhpZ0llVjQ3cXVhVFkzTFhjdy1xNEtYbDY0cUw4UEhEc0FDZGxCQ0ZhdXJMb213RnY4blVfN3h3dFI1RzJvR1diLVJTX18xZ0dwejhTSmtqSkwwUzhKSzVuQQ?oc=5",
-   "summary": "B3 depende de estrangeiros, que já são 59% do volume SpaceMoney",
-   "date": "2026-12-25T10:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "1336406fa2bd9c57",
    "title": "Bancada conservadora maior testa o governo Lula em 2027",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMHpqMFpEbWhtcUpxMHVYVzh5MHlJWDZiSzZQd0JxWmltcUZpcy1lMHNjY2lSYlF6Y2JwQ1FPcUZIcWx3bmFqdWxCUkVTOHl3RmN0YTZmWVRUZmR5Tk4ybTdBdW9VN2xhRkdYRXBHSmtlYU1Ha3dKVDZ1OThCek5pQ092MGc?oc=5",
@@ -8382,9 +8343,129 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "040dd75e897aa55a",
+   "title": "Empresa polonesa chega ao Brasil com investimento de R$ 15 milhões e mira prescrição de dermatologistas",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObUpxdkVxRk5jRTBPNkNTaEN0LVdnekw4dXk1LTJjVFpVQ0oxa1VXaXZRUVM4YW96ZFQ3NXEzTWNjQmxWVEhSVGdzZ0lHQm5wb1h3Q19vZGFiNkVqb2hVY252SVFzbUxLdmdqMUU4NFdlWGVObTZZYXBaSmdOYkhrTXZZQkxnRHp2eE5EbUlfMEg3ODE1QmF0T2s1bUxvU3lGNnBnT0FnQ29tUDZ5YWtGcWhLZm9HbGNMYXp1cThLYUQ1UldRQXpnMjlySUZzVDRSNzRJNUx6aVpmemxaUWVha0NrTHdiTTdESUxZNFhVcjl2QTNBN3lMY1gzV3hhdzDSAY4CQVVfeXFMTl9vdGZaUXRQcjcxN1l5QVQxUFRLYUEyTVZvNmhOOWRmM2tRa2ZxZHBrdUpBSG9BY244Z2FnQXpodjU5RVpsOWx6d0Y3LXBxUjV5SUxpb2JjVGZQZ1VBRm5hd3V2d2RvRW9NWW50cjFsSHI5UFJnaHpIZWh4cFlwMFdVSldGMzdVOUdfZDlVb3dsajE2ZWwwaEtoZFktWVhDeW1YU082Q3NCYk1DV3pueXVuMVYybDRUdURPNzh5aFoycHpfMGMtOEdjSHo3VUhxTDN3djBfbTJfdUt1d2tYUHVta1FyRkE3VmRvc2lNbGpfcllRSHE0dDFubHBuYUV6ZXZ3bzhLNEZCTnhVdmVB?oc=5",
+   "summary": "Empresa polonesa chega ao Brasil com investimento de R$ 15 milhões e mira prescrição de dermatologistas Valor Econômico",
+   "date": "2026-12-25T11:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c5a556053bf5ef91",
+   "title": "Rússia e Ucrânia trocam acusações de violações do cessar-fogo de Natal",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb2g4SUpLRF9sa0pfVTVCbHY1ZklRTVR4Yi1ZQXVxcUdiRDVGR2hIUW1vUXdoTk1QeGpkWFI0bGhiS2JZWlYxamZxS1R1dURLNTYyRTVRTVQ4ZFJiejhiUzRJWWhKNVZiNW5VZFppY3cwa0dfZmhmVEN5a1RfY2ZFSm92aGVQaDZOdWV1VDVwbTJoTFRFcDJwS3ZLRmhIeF82SHkybFJzWVFfc0ZHd1Y4Y3pUdkJFY2NOMlpN0gHKAUFVX3lxTFBhOWl3aFFqcHdjdHA2eDJhanRFMWIxazRoREdmWFJGaGozN2VBT3FyMnFFVE1Jb0VldUU1NWtaQ2hYcS1CV0pIbFpZYTlkYXloRmlZeTF4WmlKYTVsaEw3VHdvQWFyVUx6Zm1yeFZteWJiTGhyVVRYR2N3Nmg5SGRjdHA2VWRNeERmRFVIcmRjM0N3b2IwN1pBelJUc1IxN0doamZFbXI4aDQ4ekNqRkJDNVJRNVJhd0IxMXZQUUdZWnBxRHNLXzlTa1E?oc=5",
+   "summary": "Rússia e Ucrânia trocam acusações de violações do cessar-fogo de Natal Valor Econômico",
+   "date": "2026-12-25T11:56:56Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "91cbc7cd0182af18",
+   "title": "Moraes reduz pena de mais 57 condenados em atos de 8 de Janeiro; 336 já foram beneficiados",
+   "link": "https://www.moneytimes.com.br/moraes-reduz-pena-de-mais-57-condenados-em-atos-de-8-de-janeiro-336-ja-foram-beneficiados-lmrs/",
+   "summary": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu na quinta-feira (24) a pena de mais 57 condenados pelos ataques às sedes dos Três Poderes em 8 de janeiro de 2023, segundo informou seu gabinete. Com a atualização, somam 336 o número de pessoas beneficiadas pela Lei da Dosimetria. Dentre as alterações promovidas [&#8230;]",
+   "date": "2026-12-25T11:37:28Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "648c838e5dd56d9d",
+   "title": "BNB eleva financiamentos do FNE a R$ 53 bilhões",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUG95dGFsQWRtZktjeGNMd2o4Mk01ck1nM05ISExTck14UTZ0Nm84NXEwTDlRWm5hRWtRa2FXd0xxMjk5NXZwc2FQbWRrcnlGV21TVVRpbnZnQUZRS2lHUTVIU0ROdDJsTFRUSldaOXcySVd5UTN4cFhhWGRoc0ZoaXVwZ1c0bThTaklV?oc=5",
+   "summary": "BNB eleva financiamentos do FNE a R$ 53 bilhões SpaceMoney",
+   "date": "2026-12-25T11:32:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ae059736c6ddb925",
+   "title": "Cotistas do Mentore FIDC restringem aquisição de recebíveis",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmdBQTVDZzJreWZNRkxWaHEwc3kzU0pnOG9UNHJ1djZrdVdPcFhQLU1zZDg1LUFiaVRDZk9TVGxqOEgtRy1rdWJid0pOUV9qaG1nMk1VWTJtdjkzQmFxTUlLUE5mY3B3a1RkUHpiODZsaVlBNEZET1dWYUdrSmlxNHFlRk1ELWRJbE9QU3lMUXVsVkhjVGtvYTZn?oc=5",
+   "summary": "Cotistas do Mentore FIDC restringem aquisição de recebíveis SpaceMoney",
+   "date": "2026-12-25T11:32:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4282d79207c58025",
+   "title": "Bancos indianos sob ataque: quem paga pelo dinheiro roubado",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHdXWWxENk81NWh2VFlGa3RUZFdaUjk3WVRJWjZVbmoyOWw5T0JzLWFOQkUwSmpBOHRMakRiYkFPRXlvZWdjTE9CcWd0YXRHcTNHSnZlYl9uQURXUFN1OFp6Z083Mnd4VEdYZVBMLVVMM0d3aDVqSE9tRkgtQTRJRHFHX3ZfLWFZbkx3bm1WbE1UN2xhUDhrLQ?oc=5",
+   "summary": "Bancos indianos sob ataque: quem paga pelo dinheiro roubado SpaceMoney",
+   "date": "2026-12-25T11:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a8947a58d8c4be7d",
+   "title": "Several injured in strikes on Ukraine's Zaporizhzhia, authorities say",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3ZUVDSVY0cUhyWnlqcmJ1ZnN1cGFseUlRQlhXOGVuZWhSX0VRTFZrd3gwR2R0SkxGa0lhYVBQT3M2aWY3Si1BbDVNclFUNXF2dDNOcEswclVOaDFTZkNETnAzRUgyMUpqcnJyRk13YWNHUXJQX1pNV1BB?oc=5",
+   "summary": "Several injured in strikes on Ukraine's Zaporizhzhia, authorities say Reuters",
+   "date": "2026-12-25T11:11:51Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "dc30a24d099c2ad9",
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "summary": "Moscow and Kyiv accuse each other of breaches but first of three ceasefires over holiday period largely holding Russian attacks on Ukraine have killed two people and wounded eight more as Moscow and Kyiv continue to accuse each other of violating the first in a series of 48-hour ceasefire agreements planned for the Christmas and new year period. The first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the same time on Christmas Day. Two more 48-hour pauses are scheduled for the holidays in a tentative sign of progress in the latest US-led negotia",
+   "date": "2026-12-25T11:58:39Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "40784f2b002436c9",
+   "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+   "link": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
+   "summary": "Political and legal experts say voters will want concrete results after passage of Epstein Files Transparency Act II The Jeffrey Epstein controversy is set to continue in 2027 with Democrats going on the offensive and Republicans potentially rejecting an intransigent Donald Trump as he appears committed to stymying more file releases, experts and advocates say. Trump on 16 December vetoed the bill that mandated the release of more Epstein investigative files and Congress overrode his veto with reportedly the greatest override margin in modern US history. The House of Representatives voted 415 ",
+   "date": "2026-12-25T12:00:54Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "18b80cc2df61bbb2",
+   "title": "Sudan accuses RSF of launching attacks from Ethiopia",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia?traffic_source=rss",
+   "summary": "Sudan’s army says RSF fighters crossed from Ethiopian territory to launch attacks in Gadarif",
+   "date": "2026-12-25T12:05:27Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-25T11:24:16Z",
+ "ultimo_ciclo": "2026-12-25T12:13:00Z",
  "rejeitados": [
   {
    "em": "2026-12-06T19:11:37Z",
