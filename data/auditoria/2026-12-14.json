@@ -2,10 +2,9 @@
  "dia": "2026-12-14",
  "total": 58,
  "contagem": {
-  "corrigido": 15,
+  "corrigido": 16,
   "barrar": 7,
-  "pendente": 5,
-  "publicar": 31
+  "publicar": 35
  },
  "itens": [
   {
@@ -457,54 +456,34 @@
    }
   },
   {
-   "slug": "oracle-supera-projecao-de-receita-e-registra-alta-apos-balanco-1ae42c",
-   "titulo": "Oracle supera projeção de receita e registra alta após balanço",
-   "decisao": "pendente",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "testamento-de-warren-buffett-destina-milhoes-a-funcionarios-da-berkshi-529ae8",
-   "titulo": "Testamento de Warren Buffett destina milhões a funcionários da Berkshire Hathaway",
-   "decisao": "pendente",
-   "textos_lidos": 1,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "eua-e-china-divergem-sobre-tarifas-na-vespera-de-encontro-no-g20-06fa7b",
-   "titulo": "EUA e China divergem sobre tarifas na véspera de encontro no G20",
-   "decisao": "pendente",
-   "textos_lidos": 0,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
-   "slug": "tim-aprova-distribuicao-de-r-435-milhoes-em-juros-sobre-capital-propri-3d73a6",
-   "titulo": "TIM aprova distribuição de R$ 435 milhões em juros sobre capital próprio",
-   "decisao": "pendente",
-   "textos_lidos": 0,
-   "problemas": [
-    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
-   ],
-   "correcoes_sugeridas": {}
-  },
-  {
    "slug": "morte-de-raoni-metuktire-gera-ampla-cobertura-internacional-1b98df",
    "titulo": "Morte de Raoni Metuktire gera ampla cobertura internacional",
-   "decisao": "pendente",
+   "decisao": "corrigido",
    "textos_lidos": 1,
    "problemas": [
-    "revisor indisponível: Groq HTTP 429 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organizati"
+    "[grave] corpo_pt: A idade 94 não consta no material fonte.",
+    "[grave] corpo_pt: Não há confirmação de que o governo decretou luto oficial de três dias no material.",
+    "[grave] corpo_pt: O material não atribui essa frase ao Le Monde; a menção ao jornal é genérica.",
+    "[grave] corpo_en: The source does not state Raoni's age as 94.",
+    "[grave] corpo_en: There is no confirmation in the source that the government declared three days of official mourning.",
+    "[grave] corpo_en: The source does not contain this specific attribution to Le Monde."
    ],
-   "correcoes_sugeridas": {}
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Na segunda‑feira (14) em Mato Grosso, faleceu o cacique Raoni Metuktire, líder da etnia Kayapó.",
+     "O The New York Times o descreveu como o rosto internacional do movimento pelos direitos territoriais indígenas no Brasil. O Guardian recordou sua atuação desde a década de 1950 e ressaltou a turnê mundial de 1989 ao lado do músico Sting, que percorreu 13 países denunciando o desmatamento. O Le Monde destacou seu legado na defesa da Amazônia, enquanto o El País ressaltou sua projeção global.",
+     "As publicações também lembraram os ataques sofridos por Raoni a partir de 2019, quando o então presidente Jair Bolsonaro intensificou o desmatamento no bioma. Os jornais enfatizaram as inúmeras visitas de Raoni a chefes de Estado e a sua capacidade de levar as reivindicações indígenas a fóruns internacionais.",
+     "A atenção internacional evidencia o vínculo entre a liderança indígena e a reputação do Brasil em acordos climáticos e políticas de conservação.",
+     "Até o momento, não foram anunciadas mudanças concretas em políticas públicas. Contudo, a repercussão reforça a pressão sobre autoridades para intensificar a proteção da Amazônia e pode influenciar negociações diplomáticas relacionadas ao meio ambiente."
+    ],
+    "corpo_en": [
+     "On Monday (the 14th) in Mato Grosso, cacique Raoni Metuktire, leader of the Kayapó people, died.",
+     "The New York Times described him as the international face of the indigenous territorial rights movement in Brazil. The Guardian recalled his activism since the 1950s and highlighted the 1989 world tour with musician Sting, which visited 13 countries to denounce deforestation. Le Monde highlighted his legacy in defending the Amazon, while El País noted his global profile.",
+     "The articles also mentioned attacks he suffered from 2019 onward, when then‑president Jair Bolsonaro saw a rise in deforestation in the biome. Newspapers emphasized Raoni’s numerous meetings with heads of state and his ability to bring indigenous demands to international forums.",
+     "The international attention highlights the link between indigenous leadership and Brazil’s reputation in climate agreements and conservation policies.",
+     "No concrete policy changes have been announced yet. However, the coverage adds pressure on authorities to strengthen Amazon protection and may influence diplomatic negotiations related to the environment."
+    ]
+   }
   }
  ]
 }
