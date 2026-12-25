@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-25",
-  "chamadas": 114,
+  "chamadas": 122,
   "com_busca": 2
  },
  "editorial": {
@@ -63,26 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "103c8586339d63cc": "2026-12-21T13:47:23Z",
-  "677df116b24cffff": "2026-12-21T13:47:23Z",
-  "a916f0d84d1bb323": "2026-12-21T13:47:23Z",
-  "669ccbbbe752450d": "2026-12-21T13:47:25Z",
-  "3a2a7a8e1f6bb3d0": "2026-12-21T13:47:27Z",
-  "eb08cb925f7ad95d": "2026-12-21T13:47:28Z",
-  "fce648d3c91f5803": "2026-12-21T13:47:28Z",
-  "73ef74d5506d2cff": "2026-12-21T13:47:29Z",
-  "b9dbd3a7ae5cbc5a": "2026-12-21T13:47:30Z",
-  "1e4ac320fa96fe01": "2026-12-21T13:47:31Z",
-  "e49b32d83e0110c1": "2026-12-21T13:47:31Z",
-  "3994e857f744fa44": "2026-12-21T13:47:31Z",
-  "c1dc29775229248a": "2026-12-21T13:47:31Z",
-  "51d5df0598391796": "2026-12-21T13:47:31Z",
-  "9dd89b70c02ce21b": "2026-12-21T13:47:31Z",
-  "fcdabab26db884dc": "2026-12-21T13:47:31Z",
-  "806422911d4d2ee1": "2026-12-21T13:47:31Z",
-  "51ad87c524d57bb7": "2026-12-21T13:47:31Z",
-  "5ab52787bd957b36": "2026-12-21T13:47:31Z",
-  "9b859eea0eba3d01": "2026-12-21T13:47:31Z",
   "5d7a6b6092e004da": "2026-12-21T13:47:32Z",
   "32e1223801b2eecd": "2026-12-21T13:47:32Z",
   "f7e58ed540aab610": "2026-12-21T13:47:32Z",
@@ -8100,21 +8080,21 @@
   "0a3fb234a0840b9f": "2026-12-25T13:25:45Z",
   "22e8f2cd6db32e0d": "2026-12-25T13:25:45Z",
   "87bf66796b14e322": "2026-12-25T13:25:45Z",
-  "567888984aedeca4": "2026-12-25T13:25:45Z"
+  "567888984aedeca4": "2026-12-25T13:25:45Z",
+  "86d1360a28df5901": "2026-12-25T13:47:28Z",
+  "9a4509ad3dc9bce1": "2026-12-25T13:47:29Z",
+  "2bfa9390d8042691": "2026-12-25T13:47:29Z",
+  "8b66ab04ec78b49f": "2026-12-25T13:47:29Z",
+  "f8b7c9d2d47795ad": "2026-12-25T13:47:29Z",
+  "debdb54461a03a22": "2026-12-25T13:47:29Z",
+  "770212bfeb84dba1": "2026-12-25T13:47:29Z",
+  "ba9eb3e19e8e5d3c": "2026-12-25T13:47:29Z",
+  "5d8b71674a86b33c": "2026-12-25T13:47:30Z",
+  "1a10bb04c69c5edf": "2026-12-25T13:47:30Z",
+  "02e675ea127cbc29": "2026-12-25T13:47:30Z",
+  "eb95bf02432ba078": "2026-12-25T13:47:32Z"
  },
  "pool": [
-  {
-   "id": "d892a6483faaac7a",
-   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-   "link": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
-   "date": "2026-12-25T07:47:58Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "1336406fa2bd9c57",
    "title": "Bancada conservadora maior testa o governo Lula em 2027",
@@ -8152,36 +8132,12 @@
    "region": "brasil"
   },
   {
-   "id": "3ef5a5c8714a007f",
-   "title": "Trump diz que Rubio está em contato com Cuba e que país está ‘muito enfraquecido’",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYXNreWlKYl9UbVFhMFd1ai0yeXVpMXNFM3lWU0JmV1NyWThLeFJkaHlVVHZ4VVNmQmZ2czM5akhxS0xISE4xR09GWW10SkRjRFZrekUwN0FyeTVfenRlb2xIdHhlQ2pCRjc4LXBfRS1Na29NQ3l1cnlNVXFnLTItQlBVUTM1VmxHRndyZElXSmpLOHdRRnFUSTNabUtfU3M4SGxCRHUwMXBkNDFOSVZXdzdjWUs0YnhnZ2lpanhna0J6UThIOUJBWHRGa9IB2gFBVV95cUxNbGFsVkx6dm9TMHFDY1lSWVhYa1ozWHlzNXBnMkU1ZjlCazdTWVVacnEtclF2N1ZpY0ZLR0VBemV4OXNZSndtTEx1V0tCMWVqOHNiRkdpcmNfOXdsSzZCc3Y1OUVZdjRFaC14aWZmQkJLRzRVX1hiNTFoRGZ3MGM3YjNHVHgtRjhPS1liZm0ySXNYZ2VQZkxQYTk5SlJzRU03U1drU0NsSVFxVGdfX3g4TERBWlQ1Wmx5VVh0OFlhcXloTzBEQU5UMTRpMkFqSUJwUFhsUGRDOVhIQQ?oc=5",
-   "summary": "Trump diz que Rubio está em contato com Cuba e que país está ‘muito enfraquecido’ Valor Econômico",
-   "date": "2026-12-25T12:53:45Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "45e449aa38ea4bee",
    "title": "Brasil: Ibovespa sobe 0,63% e fecha aos 166.987 pontos nesta quinta-feira",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2lNMjZWQVExc2lNOGx0eDNzaWpvVm9tYmF3dm92UnhqZXBrbkZMR1h1cWZtNFZXZEFXbl9YSzdZVUxIR0Z4OC0xZGpmb3dTUG9wUEFpRHd2MHJMZ2E1QWluNFN2X05SeUszOFh0YjV2cGlDUl9HWjFLbUdoWlFuN3l1MTg5cmd1NV9ldUVGVk15YmNhWEFNRDB3YTNpaFduYTZrRU91Y25XR0ZZU3c?oc=5",
    "summary": "Brasil: Ibovespa sobe 0,63% e fecha aos 166.987 pontos nesta quinta-feira Prensa Mercosur",
    "date": "2026-12-25T12:50:37Z",
    "publisher": "Prensa Mercosur",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "522bc3eeb9234f04",
-   "title": "Trump avalia ação militar em Cuba e Rubio freia expectativa",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUk0dFM2RHFtUC13eXJDbWlZcDU0R0o4N1RYN3BNeHVqbTFKMmhwaU5URzY1d0V1VktJSHVMWEs0RUFHaTBtTGhUREpHZ3pBVDFPeXBFMmg4N1YyV1RveWxiUl9TY3B4R0lRZzFfYnUyRnNLbFZUcjBXeWtrM3ZweWp6VUZfUEZ0V1NDdUVEaGJHZmJGeUo4?oc=5",
-   "summary": "Trump avalia ação militar em Cuba e Rubio freia expectativa SpaceMoney",
-   "date": "2026-12-25T13:05:00Z",
-   "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -8222,9 +8178,57 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "9a4509ad3dc9bce1",
+   "title": "Em pronunciamento, Lula celebra fim da escala 6×1 e das bets",
+   "link": "https://www.moneytimes.com.br/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-lmrs/",
+   "summary": "Em pronunciamento em rede nacional de rádio e televisão na noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez. No discurso, o [&#8230;]",
+   "date": "2026-12-25T13:43:11Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8b66ab04ec78b49f",
+   "title": "Grupo Marex fecha acordo para comprar corretora Nova Futura",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kM0RyT3dBSkhYTXFCN2FEZ2tkZUxtdmxzQ3VGYTd1ZEFmWGNDXzFqWjBNSTRqalBxcGZEbzBvbHJyWmhJUC1XUGxRdkQyWm0wY0owVDFsSTY1b0FOYTBLR1BqTlVsenJYQmMtTTRRbHBYd05KeDln?oc=5",
+   "summary": "Grupo Marex fecha acordo para comprar corretora Nova Futura Let's Money",
+   "date": "2026-12-25T13:24:46Z",
+   "publisher": "Let's Money",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "debdb54461a03a22",
+   "title": "Justiça suspende cotas e resgates do FIDC de R$ 153 milhões",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT1AzcVZ5RWltanBPLXZJREZxQ3hSWWFEd2FRVmhJV0FRUC02REtlbWUxQzBkeUFVMnpmTEFUVFZFSE9yck9FeDFPcXlOblZ0RWJ2LVpIV25yUE5JM2JxR1EyZ1Q4ZDBEVmx3WE9BMHFqWDdKNzF0ZmhMUzQ1UjVWY0xqd3R1c1pnN0JBaFh3TjVHNEN1RXAxYTVpZ0RQYUVoaUxxS3hR?oc=5",
+   "summary": "Justiça suspende cotas e resgates do FIDC de R$ 153 milhões SpaceMoney",
+   "date": "2026-12-25T13:32:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "770212bfeb84dba1",
+   "title": "FIDC SBK Capital tem cotas e carteira bloqueadas",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEJIa1pMODJOVUlubHVaQk5USWdTRjIwTmdsRW1QeWpabjFzLThHSXM4RDBqTkowZW1xTnJWQi1lWFZRb3Z0TmFqajcwX25teWtMdGFvZ2s4QmhlQnY2QWJXcERMeFdBQThRdlFHMDMyTnV1aWotT1JDWjU4aWpTRkpTR2E2NGQ3Nzd2RjRlUFRLTlozNHhXQUxtdGlPNllWWFpSWg?oc=5",
+   "summary": "FIDC SBK Capital tem cotas e carteira bloqueadas SpaceMoney",
+   "date": "2026-12-25T13:32:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-25T13:28:51Z",
+ "ultimo_ciclo": "2026-12-25T13:50:31Z",
  "rejeitados": [
   {
    "em": "2026-12-06T20:48:20Z",
@@ -11672,6 +11676,18 @@
     "[grave] corpo_pt: O material fornecido não cita 'armamentos pesados'; o trecho da fonte foi cortado em 'a Rússia usou dro', não havendo confirmação sobre o tipo de armamento alegado por Zelensky.",
     "[grave] corpo_en: O material de origem não sustenta o uso de 'heavy weaponry'; a informação na fonte está incompleta ('dro') e não confirma armamentos pesados."
    ]
+  },
+  {
+   "em": "2026-12-25T13:47:59Z",
+   "titulo": "Rússia e Ucrânia trocam acusações de violação em trégua de Natal",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-25T13:50:31Z",
+   "titulo": "Japão eleva gastos com tropas dos EUA para 10,25 bilhões de dólares",
+   "decisao": "publicar",
+   "problemas": []
   }
  ]
 }
