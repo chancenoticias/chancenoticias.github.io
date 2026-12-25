@@ -87072,6 +87072,12 @@
     "titulo": "China diz que EUA devem 'cessar ameaças de uso da força' contra Cuba",
     "url": "https://g1.globo.com/mundo/noticia/2026/12/25/china-diz-que-eua-devem-cessar-ameacas-de-uso-da-forca-contra-cuba.ghtml",
     "tipo": "noticia"
+   },
+   {
+    "nome": "BBC World",
+    "titulo": "Why are tensions high between the US and Cuba right now?",
+    "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -87327,6 +87333,12 @@
     "nome": "Agência Brasil",
     "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
     "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+    "url": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
     "tipo": "noticia"
    }
   ],
@@ -91511,6 +91523,121 @@
     "nome": "Reuters",
     "titulo": "Finland says object it shot down was likely to have been a Russian cruise missile",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "eua-e-china-pequim-adverte-contra-projet-2d0ba3",
+  "slug": "eua-e-china-pequim-adverte-contra-projeto-de-lei-de-chips-2d0ba3",
+  "publicado_em": "2026-12-25T15:48:58Z",
+  "atualizado_em": "2026-12-25T15:48:58Z",
+  "tema": "geopolitica",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Bloomberg.com / South China Morning Post / Al Jazeera",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "EUA e China: Pequim adverte contra projeto de lei de chips",
+   "linha_fina": "O presidente Donald Trump afirmou que assinará a legislação, enquanto o governo chinês criticou a medida e prometeu contramedidas.",
+   "corpo": [
+    "O governo da China advertiu contra o avanço de um projeto de lei de controle de exportação de semicondutores nos Estados Unidos. A medida tem o apoio do presidente Donald Trump, que declarou publicamente que assinará a nova legislação voltada ao setor de tecnologia.",
+    "Em resposta à iniciativa americana, autoridades em Pequim afirmaram que as restrições propostas trazem o risco de provocar instabilidade e transtornos significativos nas cadeias globais de suprimento e nos fluxos industriais internacionais.",
+    "Diante da perspectiva de formalização das regras, o governo chinês sinalizou que poderá adotar medidas de retaliação caso a proposta seja implementada de forma definitiva pelos Estados Unidos."
+   ],
+   "por_que_importa": "O acirramento de barreiras comerciais entre as duas maiores economias globais afeta diretamente o comércio internacional de componentes eletrônicos, podendo encarecer insumos tecnológicos e reorganizar rotas logísticas e industriais ao redor do mundo.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Quais serão as medidas exatas de retaliação que a China planeja aplicar.",
+    "O impacto mensurável que o controle de exportação causará de fato nas cadeias internacionais."
+   ],
+   "anote": [],
+   "entenda": [
+    "Controle de exportação: Restrições legais impostas por um país para impedir a venda de tecnologias sensíveis, como semicondutores avançados, a determinadas nações."
+   ],
+   "contexto": [
+    "O setor de semicondutores é considerado estratégico globalmente, servindo de base para a produção de eletrônicos, automóveis e equipamentos de defesa."
+   ]
+  },
+  "en": {
+   "titulo": "US and China: Beijing warns against chip export bill",
+   "linha_fina": null,
+   "corpo": [
+    "The Chinese government issued a warning against a proposed US semiconductor export control bill. The measure is backed by US President Donald Trump, who stated publicly that he will sign the new technology legislation.",
+    "In response to the US initiative, authorities in Beijing argued that the proposed restrictions risk causing instability and significant disruptions in global supply chains and international industrial flows.",
+    "Facing the prospect of the rules being formalized, Chinese authorities signaled that they may adopt retaliation measures if the proposal is permanently implemented by the United States."
+   ],
+   "por_que_importa": "Escalating trade barriers between the world's two largest economies directly impacts international trade in electronic components, potentially driving up technology input costs and reorganizing global logistics and industrial routes.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The exact retaliation measures that China plans to implement.",
+    "The measurable impact that the export control will actually cause on international supply chains."
+   ],
+   "anote": [],
+   "entenda": [
+    "Export control: Legal restrictions imposed by a country to prevent the sale of sensitive technologies, such as advanced semiconductors, to certain nations."
+   ],
+   "contexto": [
+    "The semiconductor sector is considered globally strategic, serving as the foundation for the production of electronics, automobiles, and defense equipment."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "china",
+   "eua",
+   "semicondutores",
+   "tecnologia",
+   "comercio",
+   "exportacao"
+  ],
+  "entidades": [
+   "Donald Trump",
+   "Estados Unidos",
+   "China",
+   "Pequim"
+  ],
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Supply chain ‘chaos’: China warns US against signing export bill",
+    "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Bloomberg.com",
+    "titulo": "Trump Says He Will Sign Chip Export Control Legislation",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Global Times",
+    "titulo": "China vows countermeasures against US chip bill; Washington should bear full responsibility for shocks in global supply chains",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHX0RRR3pHNXFPTFFvSEpkS3Nfbk1xU3BkLWFRRXpjZ0RrU1E1U2J0ZzNlOC1zSHdJaDdZNlNwcDk2WXBURXMxaXd6UXQ4TUo4R2hXOFItaUVLaVNYRHdVRHF3?oc=5",
     "tipo": "checagem"
    }
   ],
