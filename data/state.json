@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-25",
-  "chamadas": 211,
-  "com_busca": 5
+  "chamadas": 223,
+  "com_busca": 6
  },
  "editorial": {
   "pendentes": {
@@ -63,59 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "36ede9395e394f9e": "2026-12-21T20:17:30Z",
-  "b0a56ba717e14d0a": "2026-12-21T20:17:30Z",
-  "56667a9a0a8366ac": "2026-12-21T20:17:31Z",
-  "42038e77edc86beb": "2026-12-21T20:17:32Z",
-  "bc2671ec7652a8b0": "2026-12-21T20:17:32Z",
-  "f8be57e662ce4532": "2026-12-21T20:17:32Z",
-  "136447279972c9de": "2026-12-21T20:17:32Z",
-  "4361f7a698d599c2": "2026-12-21T20:17:32Z",
-  "5ddf2c6cced7e9ed": "2026-12-21T20:17:32Z",
-  "ebaed45888f1d0e9": "2026-12-21T20:17:32Z",
-  "67cba0c07047001a": "2026-12-21T20:17:33Z",
-  "d16daff6a8331ed4": "2026-12-21T20:17:33Z",
-  "60da0da434c32e1a": "2026-12-21T20:17:33Z",
-  "f3d2315d220cfb00": "2026-12-21T20:17:33Z",
-  "64eeddd367959dfa": "2026-12-21T20:17:33Z",
-  "bfe4e52e67daa606": "2026-12-21T20:17:33Z",
-  "bac8854c7f5cfad1": "2026-12-21T20:17:33Z",
-  "29eaa16241342c7c": "2026-12-21T20:17:33Z",
-  "fa26aad429c3c7b1": "2026-12-21T20:17:33Z",
-  "b3c55abec24262db": "2026-12-21T20:17:33Z",
-  "705b73ecc9a58103": "2026-12-21T20:17:33Z",
-  "bf7e1a8b55c48c40": "2026-12-21T20:17:33Z",
-  "3000413d9c8b5a60": "2026-12-21T20:17:33Z",
-  "1601741c82e28220": "2026-12-21T20:17:33Z",
-  "3912a8b190f35cd4": "2026-12-21T20:17:33Z",
-  "53695ee0d7ecacab": "2026-12-21T20:17:33Z",
-  "c81f5785992b3364": "2026-12-21T20:17:33Z",
-  "c4bba89b39022669": "2026-12-21T20:17:33Z",
-  "0b7d536d49ec99e2": "2026-12-21T20:17:33Z",
-  "e500259248fdbe34": "2026-12-21T20:17:33Z",
-  "28e3f9e44abcf5e0": "2026-12-21T20:17:33Z",
-  "f58827bd7355c402": "2026-12-21T20:17:33Z",
-  "f505870ba0b7c992": "2026-12-21T20:17:33Z",
-  "c3df17ef74da8db4": "2026-12-21T20:17:33Z",
-  "bc0aa1640ed7aaaf": "2026-12-21T20:17:33Z",
-  "da51f6493484bfa0": "2026-12-21T20:17:33Z",
-  "dadf3be2e81c74ef": "2026-12-21T20:17:33Z",
-  "87e980ba2479fe79": "2026-12-21T20:17:34Z",
-  "f9aa59d2d5bfc812": "2026-12-21T20:17:34Z",
-  "ec363e3b4952b7be": "2026-12-21T20:17:34Z",
-  "c0fffb0242e6394b": "2026-12-21T20:17:34Z",
-  "16febedf34ee902d": "2026-12-21T20:17:34Z",
-  "ba8a8819b008f43d": "2026-12-21T20:17:34Z",
-  "93eb325a80ec261b": "2026-12-21T20:17:34Z",
-  "86c2b8fd4575acda": "2026-12-21T20:17:34Z",
-  "3044076ae56f86a5": "2026-12-21T20:17:34Z",
-  "b47a415bcb11d79e": "2026-12-21T20:17:34Z",
-  "79c99ffe21ed60a4": "2026-12-21T20:17:34Z",
-  "e19679a33c156a7a": "2026-12-21T20:17:34Z",
-  "ce5fc3b5a31fa67a": "2026-12-21T20:17:35Z",
-  "4981f0d137f3ee8a": "2026-12-21T20:17:35Z",
-  "da43421a02504898": "2026-12-21T20:17:35Z",
-  "c1d3fe73ab871bc8": "2026-12-21T20:17:36Z",
   "d6ada4b4f59aba7b": "2026-12-21T20:47:43Z",
   "13044246a138f680": "2026-12-21T20:47:49Z",
   "8d7fb3d96c957ef5": "2026-12-21T20:47:50Z",
@@ -7539,7 +7486,21 @@
   "1b60ffee992f748b": "2026-12-25T20:17:27Z",
   "1b66ef8844f8899f": "2026-12-25T20:17:28Z",
   "3d4cd311cf2cf3fe": "2026-12-25T20:17:28Z",
-  "88bdde468a558635": "2026-12-25T20:17:28Z"
+  "88bdde468a558635": "2026-12-25T20:17:28Z",
+  "b8d822fd75f07fc6": "2026-12-25T20:47:24Z",
+  "72e0ffa4d76f3a17": "2026-12-25T20:47:30Z",
+  "c2741a7805ba5f08": "2026-12-25T20:47:30Z",
+  "2a1c340ab8ff31ce": "2026-12-25T20:47:30Z",
+  "63222f1a9b6a9489": "2026-12-25T20:47:31Z",
+  "6ae8768416953c25": "2026-12-25T20:47:31Z",
+  "3147c40b9f070362": "2026-12-25T20:47:31Z",
+  "af9ffe2128bf2c0b": "2026-12-25T20:47:31Z",
+  "e52b7749f861bfa5": "2026-12-25T20:47:31Z",
+  "8d22cbd23f806ceb": "2026-12-25T20:47:32Z",
+  "9ab51bd7f98cece0": "2026-12-25T20:47:32Z",
+  "ae7151846d4762f4": "2026-12-25T20:47:33Z",
+  "15ff652b47f269ed": "2026-12-25T20:47:33Z",
+  "f24a7744e4a77155": "2026-12-25T20:47:33Z"
  },
  "pool": [
   {
@@ -7553,19 +7514,22 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "e52b7749f861bfa5",
+   "title": "Ponte da Crimeia volta a receber carros de passeio",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWjk2djFFYUpZVnlVSjJFYzduczBuTDlDTHVNOUlxTndKakRXU2l4dlBMRDBJZGpUVTBYSDBuWHdUS21ZOC1IeWlwRzY3Nnh4TWZjQ0xNTl8wOWhKVm5ITE1HTXJzaDMwVkE0RlVNMjFmNG9kbEpOeEtrc2pIZWtrSDUyZVJrT1pOTDdLUDdmTFA4SE9rbnpv?oc=5",
+   "summary": "Ponte da Crimeia volta a receber carros de passeio SpaceMoney",
+   "date": "2026-12-25T20:26:15Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-25T20:17:44Z",
+ "ultimo_ciclo": "2026-12-25T20:51:26Z",
  "rejeitados": [
-  {
-   "em": "2026-12-10T00:18:29Z",
-   "titulo": "Milei arranca letreiro do Banco Central argentino e sanciona reforma no órgão",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado",
-    "Folha Mundo"
-   ]
-  },
   {
    "em": "2026-12-10T19:53:25Z",
    "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
@@ -9258,13 +9222,21 @@
    "fontes": [
     "Gazeta Mercantil"
    ]
+  },
+  {
+   "em": "2026-12-25T20:51:02Z",
+   "titulo": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Al Jazeera"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 661,
+  "total": 664,
   "dia": "2026-12-25",
-  "hoje": 28
+  "hoje": 31
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -9326,7 +9298,7 @@
  },
  "impacto_dia": {
   "dia": "2026-12-25",
-  "n": 1
+  "n": 2
  },
  "incompletos": {},
  "revisoes": [
@@ -11098,6 +11070,18 @@
     "[grave] corpo_pt: A data de publicação em 2027 não foi confirmada por nenhuma fonte; a afirmação não tem sustentação no material.",
     "[grave] corpo_en: A previsão de divulgação em 2027 não consta nas fontes; é conclusão não confirmada."
    ]
+  },
+  {
+   "em": "2026-12-25T20:50:53Z",
+   "titulo": "PGFN: Perdão de dívidas do MEI começa em janeiro de 2027",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-25T20:51:17Z",
+   "titulo": "Guerra na Ucrânia: Chega ao fim trégua de Natal entre forças russas e ucranianas",
+   "decisao": "publicar",
+   "problemas": []
   }
  ]
 }
