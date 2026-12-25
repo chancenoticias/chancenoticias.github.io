@@ -10,11 +10,27 @@ IG = os.environ.get("IG_USER_ID") or "17841477224606595"
 API = "https://graph.facebook.com/v21.0"
 RAW = "https://raw.githubusercontent.com/chancenoticias/chancenoticias.github.io/main/"
 LOG = "data/instagram.json"
-FOTO_TEMA = [(r"chip|semicondut|tecnolog|nvidia", "chips-semicondutores.jpg"), (r"petr[óo]leo|ormuz|brent|opep", "navio-petroleiro.jpg"),
-             (r"china|pequim|xi ", "pequim.jpg"), (r"r[úu]ssia|kremlin|ucr[âa]nia|putin", "kremlin.jpg"),
-             (r"fed\b|juro|tesouro americano|treasur", "federal-reserve.jpg"), (r"soja|agro|gr[ãa]o", "colheita-graos.jpg"),
-             (r"tarifa|com[ée]rcio|exporta", "porto-conteineres.jpg"), (r"bce|europ", "banco-central-europeu.jpg"),
-             (r"selic|copom|banco central", "banco-central-brasil.jpg")]
+FOTO_TEMA = {  # foto -> padrões; vence a que mais casa com o texto da coluna, evitando as usadas nos últimos posts
+    "chips-semicondutores.jpg": r"chip|semicondut|nvidia|terras raras",
+    "data-center.jpg": r"intelig[êe]ncia artificial|\bia\b|data center|nuvem|tecnolog",
+    "navio-petroleiro.jpg": r"petr[óo]leo|ormuz|brent|opep|venezuela|caribe",
+    "pequim.jpg": r"china|chin[êe]s|pequim|\bxi\b",
+    "kremlin.jpg": r"r[úu]ssia|kremlin|ucr[âa]nia|putin",
+    "federal-reserve.jpg": r"\bfed\b|federal reserve|treasur|tesouro americano",
+    "bolsa-nova-york.jpg": r"wall street|nova york|s&p|nasdaq|bolsas? americana",
+    "colheita-graos.jpg": r"soja|agro|gr[ãa]os?|milho|safra",
+    "gado-pasto.jpg": r"carne|gado|frigor[íi]fic|pecu[áa]ri",
+    "porto-conteineres.jpg": r"tarifa|com[ée]rcio|exporta|importa|tr[ée]gua",
+    "banco-central-europeu.jpg": r"\bbce\b|europ|\bue\b|bruxelas",
+    "banco-central-brasil.jpg": r"selic|copom|banco central do brasil|galípolo|galipolo",
+    "palacio-planalto.jpg": r"\blula\b|planalto|governo federal|itamaraty|diplomacia",
+    "esplanada-noite.jpg": r"congresso|c[âa]mara|senado|bras[íi]lia",
+    "stf-sede.jpg": r"\bstf\b|supremo",
+    "cedula-20-reais.jpg": r"\breal\b|c[âa]mbio|d[óo]lar",
+    "usina-itaipu.jpg": r"energia el[ée]trica|hidrel[ée]tric|itaipu",
+    "energia-eolica.jpg": r"clima|cop\d*|transi[çc][ãa]o energ|e[óo]lic|renov[áa]ve",
+    "prateleiras-supermercado.jpg": r"infla[çc][ãa]o|pre[çc]os? dos alimentos|supermercado",
+}
 
 
 def carregar():
@@ -25,18 +41,29 @@ def carregar():
     return (pend[0] if pend else None), feitos
 
 
-def escolher_foto(c):
-    texto = (c["pt"]["titulo"] + " " + c["pt"].get("linha_fina", "")).lower()
-    for pad, f in FOTO_TEMA:
-        if re.search(pad, texto):
+def escolher_foto(c, feitos=()):
+    p = c["pt"]
+    corpo = json.dumps({k: v for k, v in p.items() if k not in ("titulo", "linha_fina")}, ensure_ascii=False)
+    texto = (p["titulo"] + " " + p.get("linha_fina", "")).lower()
+    recentes = [f.get("foto") for f in list(feitos)[-6:]]
+    def nota(item):
+        f, pad = item
+        return 3 * len(re.findall(pad, texto)) + len(re.findall(pad, corpo.lower()))
+    cands = sorted(FOTO_TEMA.items(), key=nota, reverse=True)
+    for f, pad in cands:  # melhor foto que não apareceu nos últimos 6 posts
+        if f not in recentes and nota((f, pad)) > 0:
             return f
-    return "esplanada-noite.jpg"
+    for f, _ in cands:
+        if f not in recentes:
+            return f
+    return cands[0][0]
 
 
 def gerar(c):
     p = c["pt"]
     fotos = {f["arquivo"]: f for f in yaml.safe_load(open("config/fotos_aprovadas.yaml"))["fotos"]}
-    foto = escolher_foto(c)
+    foto = escolher_foto(c, json.load(open(LOG)) if os.path.exists(LOG) else [])
+    c["_foto"] = foto
     cred = fotos.get(foto, {}).get("credito", "")
     W, H = 1080, 1350
     bg = Image.open("static/fotos/" + foto).convert("RGB")
@@ -114,7 +141,7 @@ def publicar(c, feitos):
     r = requests.post(f"{API}/{IG}/media_publish", data={"creation_id": cid, "access_token": t}, timeout=60).json()
     if "id" not in r:
         sys.exit(f"falha ao publicar: {r}")
-    feitos.append({"slug": c["slug"], "media_id": r["id"], "em": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
+    feitos.append({"slug": c["slug"], "media_id": r["id"], "foto": c.get("_foto") or escolher_foto(c, feitos), "em": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())})
     json.dump(feitos, open(LOG, "w"), ensure_ascii=False, indent=1)
     print("publicado no Instagram:", c["slug"], r["id"])
 
