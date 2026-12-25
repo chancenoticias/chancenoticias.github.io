@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-25",
-  "chamadas": 208,
+  "chamadas": 211,
   "com_busca": 5
  },
  "editorial": {
@@ -63,10 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "cd40c78942dc71f8": "2026-12-21T20:17:23Z",
-  "4812fcccb5fa9b4d": "2026-12-21T20:17:29Z",
-  "22e836b2fa469df4": "2026-12-21T20:17:29Z",
-  "4ca86f0dc1b5471e": "2026-12-21T20:17:29Z",
   "36ede9395e394f9e": "2026-12-21T20:17:30Z",
   "b0a56ba717e14d0a": "2026-12-21T20:17:30Z",
   "56667a9a0a8366ac": "2026-12-21T20:17:31Z",
@@ -7524,10 +7520,42 @@
   "d577fd875f0985eb": "2026-12-25T19:47:40Z",
   "0b071b09790cc4ae": "2026-12-25T19:47:40Z",
   "38e0dc42be5ce825": "2026-12-25T19:47:40Z",
-  "2e401887303cc167": "2026-12-25T19:47:40Z"
+  "2e401887303cc167": "2026-12-25T19:47:40Z",
+  "09ef48399e0f636f": "2026-12-25T20:17:18Z",
+  "1ab09196281bed4f": "2026-12-25T20:17:25Z",
+  "e20197c29ccd6942": "2026-12-25T20:17:26Z",
+  "88b6cdfe60b0d667": "2026-12-25T20:17:26Z",
+  "e9f4163bb154835d": "2026-12-25T20:17:27Z",
+  "d09312ea334a4363": "2026-12-25T20:17:27Z",
+  "90fc809cb46b3c4e": "2026-12-25T20:17:27Z",
+  "4645ba43d8f25562": "2026-12-25T20:17:27Z",
+  "b4b5801d96428320": "2026-12-25T20:17:27Z",
+  "35d1a39e581f29c1": "2026-12-25T20:17:27Z",
+  "9cd452ed6edab7fd": "2026-12-25T20:17:27Z",
+  "e0c2b5ed935127a0": "2026-12-25T20:17:27Z",
+  "049f4c1bb6197845": "2026-12-25T20:17:27Z",
+  "6a6c06650b5fe402": "2026-12-25T20:17:27Z",
+  "42a97e6ccebd2085": "2026-12-25T20:17:27Z",
+  "1b60ffee992f748b": "2026-12-25T20:17:27Z",
+  "1b66ef8844f8899f": "2026-12-25T20:17:28Z",
+  "3d4cd311cf2cf3fe": "2026-12-25T20:17:28Z",
+  "88bdde468a558635": "2026-12-25T20:17:28Z"
  },
- "pool": [],
- "ultimo_ciclo": "2026-12-25T19:48:00Z",
+ "pool": [
+  {
+   "id": "88b6cdfe60b0d667",
+   "title": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVQ1OE1nSXlZSU5CWjh5RkxZc09fbFNMUG5uXy1VNzBEVWFrTlVNWnJzRmxtOU44WG5qU0p0Y1FRXzFxekVHZlM2MFJoVURtVGFoTFVESmRXSklwVWxRZG5SdDJMUzNPZVN1UUl1TnZicU1pWm1MWHFGWVU5RTl4UUJwUTRYVHZQNG8zSTFISUphN1owbm1laTJwWHhfS1FoR3NOTGlkbzM2NUxtRWhUdUZ0UWVfWllMVXhOd1BjVDh5VE5pYlAxbzlNbmVMZGVyNEFn0gHiAUFVX3lxTE5QZFNtemYwQ1VjWWs1QlVCeE9EYllqZHZqaUhXbjQ0NUhiaEJJb01sVXVUM1pqT1FpeXFYSXE1R1ExckpPWUIyZmJQS1BIQnFieF9EamFoNjNFZlZFcnM0NkdRMllpTHNKblhwNHRQTktaRExDdkhJVWwydGpVNmpsVk45V2w1RDBlRFZVVEYtR3pUMEE4UU5VQkl5U2JKWTRtM2I3RkdaTDVOYjhIdGlpeThMUU1lX21TMGhlUmZsWmItUElmVWpkNjdPX2I3QWl2SFhXbF9BYVktMmlLN01aVVE?oc=5",
+   "summary": "Desaprovação ao Congresso recua, mas é maior que no fim de 2022, aponta Datafolha Valor Econômico",
+   "date": "2026-12-25T20:04:47Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  }
+ ],
+ "ultimo_ciclo": "2026-12-25T20:17:44Z",
  "rejeitados": [
   {
    "em": "2026-12-10T00:18:29Z",
