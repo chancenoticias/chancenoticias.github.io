@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-26",
-  "chamadas": 4,
-  "com_busca": 0
+  "chamadas": 23,
+  "com_busca": 1
  },
  "editorial": {
   "pendentes": {
@@ -63,143 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "494cc7c28dad252f": "2026-12-22T01:17:34Z",
-  "558e68c43d8c54f3": "2026-12-22T06:17:20Z",
-  "7528c94739023a2d": "2026-12-22T06:17:20Z",
-  "b8a86714acac473f": "2026-12-22T06:17:21Z",
-  "7cfe6e909ad6df39": "2026-12-22T06:17:21Z",
-  "83aa51a7c2fc5407": "2026-12-22T06:17:21Z",
-  "d7d030a16f0181a8": "2026-12-22T06:17:22Z",
-  "8b668ccb5f30d00b": "2026-12-22T06:17:22Z",
-  "a93a288535d27dd5": "2026-12-22T06:17:23Z",
-  "f846b51a2adb1219": "2026-12-22T06:17:24Z",
-  "5e964606da3244c2": "2026-12-22T06:17:24Z",
-  "8e64d871a4047d0c": "2026-12-22T06:17:24Z",
-  "5f1dc2170790cf74": "2026-12-22T06:17:24Z",
-  "591b633a5084561e": "2026-12-22T06:17:24Z",
-  "a52327b7bd4087e5": "2026-12-22T06:17:24Z",
-  "31b38fe11cb473f2": "2026-12-22T06:17:24Z",
-  "b651dcff33a06003": "2026-12-22T06:17:24Z",
-  "145f232ebc4b1904": "2026-12-22T06:17:24Z",
-  "d1664e3d49eb1936": "2026-12-22T06:17:24Z",
-  "70b6b04252ce22d1": "2026-12-22T06:17:24Z",
-  "9bd3a26b33462325": "2026-12-22T06:17:25Z",
-  "0f1931368e3cd36a": "2026-12-22T06:17:25Z",
-  "9b44b907a565173c": "2026-12-22T06:17:25Z",
-  "95ea2cdb70d6fd13": "2026-12-22T06:17:27Z",
-  "69b733afe2d4463b": "2026-12-22T06:17:27Z",
-  "b24a753a931fed14": "2026-12-22T06:17:27Z",
-  "1fe845d3ead3e200": "2026-12-22T06:17:27Z",
-  "a50385893c6785f1": "2026-12-22T06:17:27Z",
-  "4452c01557413a1a": "2026-12-22T06:17:27Z",
-  "c276a848e5f610d7": "2026-12-22T06:17:27Z",
-  "56fbc8fb16a5474b": "2026-12-22T06:17:27Z",
-  "e9534b953b8bb774": "2026-12-22T06:17:27Z",
-  "912cb3ec8a07a415": "2026-12-22T06:17:27Z",
-  "46bfd23b7cf3fea4": "2026-12-22T06:17:27Z",
-  "7c1b1c8647039da7": "2026-12-22T06:17:27Z",
-  "9cca6252ece0cea8": "2026-12-22T06:17:27Z",
-  "e0111d48fdaab9b0": "2026-12-22T06:17:27Z",
-  "3a2d1dd0fc1b155d": "2026-12-22T06:17:27Z",
-  "7f6947c9db91acfd": "2026-12-22T06:17:27Z",
-  "aced06a9bdb8dc0d": "2026-12-22T06:17:27Z",
-  "e4d5e6de59a9545a": "2026-12-22T06:17:27Z",
-  "e7b961f6dc34f2a4": "2026-12-22T06:17:27Z",
-  "cc6702177dddefd1": "2026-12-22T06:17:27Z",
-  "42a784f4c9ee827f": "2026-12-22T06:17:27Z",
-  "270260ae1e07b321": "2026-12-22T06:17:27Z",
-  "078ab56e4e11e436": "2026-12-22T06:17:27Z",
-  "445335f022816473": "2026-12-22T06:17:27Z",
-  "a9b5611960b5cc0a": "2026-12-22T06:17:27Z",
-  "de8de1816bf8c8f0": "2026-12-22T06:17:27Z",
-  "b46d97376882f74a": "2026-12-22T06:17:27Z",
-  "610492db524e9bf9": "2026-12-22T06:17:27Z",
-  "61a43d5e306d9eb4": "2026-12-22T06:17:27Z",
-  "6d5dc7657cee9719": "2026-12-22T06:17:27Z",
-  "49639fb55c1db1f6": "2026-12-22T06:17:27Z",
-  "0c796c8676e51a08": "2026-12-22T06:17:27Z",
-  "6aec4cf9ed082535": "2026-12-22T06:17:27Z",
-  "13c5896181c73e8e": "2026-12-22T06:17:27Z",
-  "9e69c259deccfee6": "2026-12-22T06:17:27Z",
-  "bc14c0aaef9a1983": "2026-12-22T06:17:27Z",
-  "cad099c96cd09932": "2026-12-22T06:17:27Z",
-  "37acdaec87a7a025": "2026-12-22T06:17:27Z",
-  "0991eb3027473261": "2026-12-22T06:17:27Z",
-  "ab77499e83be8241": "2026-12-22T06:17:27Z",
-  "052fefdc978f16b0": "2026-12-22T06:17:27Z",
-  "eef46a2f8cce2d31": "2026-12-22T06:17:27Z",
-  "25057fe6a673c00a": "2026-12-22T06:17:27Z",
-  "e8418072f68f0d91": "2026-12-22T06:17:27Z",
-  "b71c2555f80bd083": "2026-12-22T06:17:27Z",
-  "4af69601d01009eb": "2026-12-22T06:17:27Z",
-  "33fb5ebaa956c47d": "2026-12-22T06:17:27Z",
-  "9979a84fcffa09a2": "2026-12-22T06:17:27Z",
-  "a165b0852f11957e": "2026-12-22T06:17:27Z",
-  "9db8ee1f6befb4a7": "2026-12-22T06:17:27Z",
-  "b3478867b525ec39": "2026-12-22T06:17:27Z",
-  "81ec4eb2fdfead6c": "2026-12-22T06:17:27Z",
-  "29ea9e4b6433fac8": "2026-12-22T06:17:27Z",
-  "5865008558b4b180": "2026-12-22T06:17:27Z",
-  "5af226a8d284d71a": "2026-12-22T06:17:27Z",
-  "41917c3aa79cc542": "2026-12-22T06:17:27Z",
-  "2605d7dea578581c": "2026-12-22T06:17:27Z",
-  "232b96b3b1cb5172": "2026-12-22T06:17:27Z",
-  "8d87a19d93618e3e": "2026-12-22T06:17:27Z",
-  "ed71d6d861b6b566": "2026-12-22T06:17:27Z",
-  "8371573b3cbf2b6d": "2026-12-22T06:17:27Z",
-  "c6c9de827b3bf1d1": "2026-12-22T06:17:27Z",
-  "6ce17953485d4b19": "2026-12-22T06:17:27Z",
-  "37f1681293c7760b": "2026-12-22T06:17:27Z",
-  "da6948e0798d5f16": "2026-12-22T06:17:27Z",
-  "043f4593db7e2cca": "2026-12-22T06:17:27Z",
-  "49bdc7e69dee6b5f": "2026-12-22T06:17:27Z",
-  "f8edfbf6a4e8eb54": "2026-12-22T06:17:27Z",
-  "d0fe38cedd6f80a9": "2026-12-22T06:17:27Z",
-  "5cafa86711c153de": "2026-12-22T06:17:27Z",
-  "6f36d4c1fbc8b6dc": "2026-12-22T06:17:27Z",
-  "dff3f29aa273b05c": "2026-12-22T06:17:27Z",
-  "b17897ae29952430": "2026-12-22T06:17:27Z",
-  "e3a0b747e1f330e9": "2026-12-22T06:17:27Z",
-  "058bc4dac4c8d6ed": "2026-12-22T06:17:27Z",
-  "ad5d292dd5dc1242": "2026-12-22T06:17:27Z",
-  "e7497b4d94e83c77": "2026-12-22T06:17:27Z",
-  "200f41c92b1d4d0f": "2026-12-22T06:17:27Z",
-  "8db5050b2dff7e86": "2026-12-22T06:17:27Z",
-  "6cbd6b7fc61c6dcc": "2026-12-22T06:17:27Z",
-  "fbdb95a09c225a84": "2026-12-22T06:17:27Z",
-  "db409eb2e7c277f3": "2026-12-22T06:17:27Z",
-  "e264094a80878f76": "2026-12-22T06:17:27Z",
-  "57c4f3b38fe22d3a": "2026-12-22T06:17:27Z",
-  "d568f962af5edd38": "2026-12-22T06:17:27Z",
-  "405a3a9ee06e5b81": "2026-12-22T06:17:28Z",
-  "7110882a239eca5e": "2026-12-22T06:17:28Z",
-  "6fecf869b103aefe": "2026-12-22T06:17:28Z",
-  "d577d0e6533a6576": "2026-12-22T06:17:28Z",
-  "2ffddcefa3e93d65": "2026-12-22T06:17:28Z",
-  "dfbd13412c748ad8": "2026-12-22T06:17:28Z",
-  "e24bfe292296235d": "2026-12-22T06:17:29Z",
-  "a32355d2f63ef611": "2026-12-22T06:17:29Z",
-  "6bc79b49399d938f": "2026-12-22T06:17:29Z",
-  "563f3e630ad9625d": "2026-12-22T06:17:29Z",
-  "f8e497f0f9a13775": "2026-12-22T06:17:29Z",
-  "13a6784a9f412412": "2026-12-22T06:17:29Z",
-  "64960752b7738b31": "2026-12-22T06:17:29Z",
-  "3264c90cecc0e776": "2026-12-22T06:17:29Z",
-  "4622e6db1a79c394": "2026-12-22T06:17:29Z",
-  "4addd4cb6021ebbc": "2026-12-22T06:17:29Z",
-  "037d31d48c6b88a3": "2026-12-22T06:17:29Z",
-  "616b885b07a28522": "2026-12-22T06:17:29Z",
-  "2b4bbfb87e5e5a34": "2026-12-22T06:17:29Z",
-  "90ca6902b08f7087": "2026-12-22T06:17:29Z",
-  "a1070f80637ed4f6": "2026-12-22T06:17:29Z",
-  "a6eea8749e0ecd4e": "2026-12-22T06:17:29Z",
-  "8338246394fbecbf": "2026-12-22T06:17:29Z",
-  "500bd1c5096d0562": "2026-12-22T06:17:29Z",
-  "dffef203d477d717": "2026-12-22T06:17:29Z",
-  "d472a7c01335d279": "2026-12-22T06:17:29Z",
-  "282361975453102f": "2026-12-22T06:17:29Z",
-  "c294bf106a32ae71": "2026-12-22T06:17:29Z",
-  "b9078564cc6b5b12": "2026-12-22T06:17:29Z",
   "048cb22846f0176c": "2026-12-22T09:17:25Z",
   "96d28ad57e315d08": "2026-12-22T09:17:25Z",
   "7603bf4e636aad10": "2026-12-22T09:17:25Z",
@@ -6992,7 +6855,80 @@
   "ff4f048dc9ee0310": "2026-12-26T01:17:31Z",
   "0a0feb2084103215": "2026-12-26T01:17:33Z",
   "251268dbdc4d625a": "2026-12-26T01:17:33Z",
-  "b5c8d942cae83be7": "2026-12-26T01:17:33Z"
+  "b5c8d942cae83be7": "2026-12-26T01:17:33Z",
+  "a1237a8fc7df81bd": "2026-12-26T06:17:21Z",
+  "e66e530872a7d4ea": "2026-12-26T06:17:21Z",
+  "522cfa6fc285e1b4": "2026-12-26T06:17:22Z",
+  "51a3ad310f45bef8": "2026-12-26T06:17:25Z",
+  "57b3636b1326edd8": "2026-12-26T06:17:25Z",
+  "9d3aef6cfb50fea1": "2026-12-26T06:17:25Z",
+  "29a1122eecf30755": "2026-12-26T06:17:25Z",
+  "e5845a11e5ac2c57": "2026-12-26T06:17:25Z",
+  "8f7bc72e3651045c": "2026-12-26T06:17:25Z",
+  "d66e4fd7d0141dd4": "2026-12-26T06:17:26Z",
+  "de22c21aeb2dfe67": "2026-12-26T06:17:26Z",
+  "9c1b8b14f5d012a3": "2026-12-26T06:17:26Z",
+  "8668d159f48c22c9": "2026-12-26T06:17:27Z",
+  "8d19b1ab675c6a8e": "2026-12-26T06:17:27Z",
+  "0ab071465f1b0f6d": "2026-12-26T06:17:27Z",
+  "e2e3e4346cd94691": "2026-12-26T06:17:27Z",
+  "53ed7a3854f1e714": "2026-12-26T06:17:27Z",
+  "dd7f946d478410ed": "2026-12-26T06:17:27Z",
+  "3583d66cdd09bc3d": "2026-12-26T06:17:27Z",
+  "4d42b6d35cba2900": "2026-12-26T06:17:27Z",
+  "59417125ab134f34": "2026-12-26T06:17:27Z",
+  "4b1c7f7af436056c": "2026-12-26T06:17:27Z",
+  "c60209772b9ad5f8": "2026-12-26T06:17:27Z",
+  "9e1dd8727b5dbb26": "2026-12-26T06:17:27Z",
+  "b72c1b48be597db4": "2026-12-26T06:17:27Z",
+  "b753a8383fb2b76f": "2026-12-26T06:17:27Z",
+  "c90fb8f01fcc6c75": "2026-12-26T06:17:27Z",
+  "94182a11d86f7850": "2026-12-26T06:17:27Z",
+  "92ee18c6eaaab525": "2026-12-26T06:17:27Z",
+  "7d6d6debf4113b4c": "2026-12-26T06:17:27Z",
+  "111f12b5e051f5c2": "2026-12-26T06:17:27Z",
+  "af365f71c4d634a0": "2026-12-26T06:17:27Z",
+  "6fa7e3e2c063855e": "2026-12-26T06:17:27Z",
+  "3afa05c7f9ab1871": "2026-12-26T06:17:27Z",
+  "99318e35b0eaa84a": "2026-12-26T06:17:27Z",
+  "2b1b0902a1030318": "2026-12-26T06:17:27Z",
+  "6c02128d42c172b9": "2026-12-26T06:17:27Z",
+  "9d4f47b068002bcc": "2026-12-26T06:17:27Z",
+  "de16907c33321c74": "2026-12-26T06:17:27Z",
+  "5c72acb8dad4e510": "2026-12-26T06:17:27Z",
+  "c80c232966508561": "2026-12-26T06:17:27Z",
+  "0605b8aeb89ce2e5": "2026-12-26T06:17:27Z",
+  "e5eff9aa5059aacb": "2026-12-26T06:17:28Z",
+  "aa38f560d0706254": "2026-12-26T06:17:28Z",
+  "f01763bcbe0dfb7d": "2026-12-26T06:17:28Z",
+  "43de4562a8b5c203": "2026-12-26T06:17:28Z",
+  "3f02ad08012e0852": "2026-12-26T06:17:28Z",
+  "3db1f0cdcf54690d": "2026-12-26T06:17:28Z",
+  "f8ff97e1807bacda": "2026-12-26T06:17:29Z",
+  "22a9bda61c386485": "2026-12-26T06:17:29Z",
+  "08b269ed200c3438": "2026-12-26T06:17:29Z",
+  "dc430bd9f5f5b66d": "2026-12-26T06:17:29Z",
+  "8a2f18fbdbb1c722": "2026-12-26T06:17:29Z",
+  "7c3245f7ba1bc5c1": "2026-12-26T06:17:29Z",
+  "50e1ad26ed45185a": "2026-12-26T06:17:29Z",
+  "9b05422579fdb08f": "2026-12-26T06:17:29Z",
+  "e90c227fd4409a11": "2026-12-26T06:17:29Z",
+  "fbe1831ed330f79f": "2026-12-26T06:17:29Z",
+  "00a0ebe3e9f3f535": "2026-12-26T06:17:29Z",
+  "3c8f55b030eb188a": "2026-12-26T06:17:29Z",
+  "614765f9d071927d": "2026-12-26T06:17:29Z",
+  "bf10a6de565abf63": "2026-12-26T06:17:29Z",
+  "d9a66e5772d0fe6b": "2026-12-26T06:17:29Z",
+  "32eb052fabb7e15d": "2026-12-26T06:17:29Z",
+  "0d6d0e56c413d2fa": "2026-12-26T06:17:29Z",
+  "29f125940e3f9fa2": "2026-12-26T06:17:29Z",
+  "9e32b106f9d1a783": "2026-12-26T06:17:29Z",
+  "2cc85b7f8e4bc284": "2026-12-26T06:17:29Z",
+  "e33d8f16b025dc1e": "2026-12-26T06:17:29Z",
+  "9d028854a7c04ca3": "2026-12-26T06:17:29Z",
+  "b11f8a71fa221302": "2026-12-26T06:17:29Z",
+  "15bab6bfe8ee04c1": "2026-12-26T06:17:29Z",
+  "80912da7a0c91cbb": "2026-12-26T06:17:29Z"
  },
  "pool": [
   {
@@ -7006,47 +6942,94 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "522cfa6fc285e1b4",
+   "title": "Novas escolhas de Lula podem ampliar espaço do PT no primeiro escalão após queda de participação no último governo",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/26/novas-escolhas-de-lula-podem-ampliar-espaco-do-pt-no-primeiro-escalao-apos-queda-de-participacao-no-ultimo-governo.ghtml",
+   "summary": "Vista aérea da Esplanada dos Ministérios Divulgação/Câmara dos Deputados As escolhas do presidente Lula para seu quarto mandato, que começa em janeiro, indicam que o PT pode recuperar parte do espaço perdido no primeiro escalão do governo federal ao longo das últimas duas décadas. Até a publicação desta reportagem, Lula havia anunciado 18 nomes para o próximo governo, que pode ter um número recorde de 41 ministérios. Entre os nomes anunciados, onze são filiados ao PT. A lista inclui Camilo Santana (Casa Civil), Gleisi Hoffmann(Desenvolvimento Social), Rui Costa(Minas e Energia), Guilherme Boul",
+   "date": "2026-12-26T03:00:00Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b72c1b48be597db4",
+   "title": "Petistas somam 11 dos nomes anunciados por Lula",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHpkeW0zdUJDME1OUk1OWlIxb2NoLW5wS0VwMDZDd0dVMnFfclVQS3FsbzRYVHZYOTBqeGJyM1Z6OFRnRTZUOWdzd2RLeEg4SFZHdXRwekZTZllSandnSGxVMlVlRDEzenRDWEMyZFB0VjktWjNPQzdBUE5jMklvMDh5NmpKUQ?oc=5",
+   "summary": "Petistas somam 11 dos nomes anunciados por Lula SpaceMoney",
+   "date": "2026-12-26T03:25:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "94182a11d86f7850",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+   "summary": "South Korea to begin work on nuclear-powered submarine, seeks US fuel Reuters",
+   "date": "2026-12-26T04:22:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7d6d6debf4113b4c",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "summary": "US warship spotted off Cuba as fears of military strike mount Reuters",
+   "date": "2026-12-26T04:44:53Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "dc430bd9f5f5b66d",
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+   "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+   "date": "2026-12-26T02:46:24Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "50e1ad26ed45185a",
+   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+   "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
+   "date": "2026-12-26T02:14:08Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "3c8f55b030eb188a",
+   "title": "US warship spotted near Cuba as military tensions escalate",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+   "date": "2026-12-26T05:16:38Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-26T01:17:43Z",
+ "ultimo_ciclo": "2026-12-26T06:21:59Z",
  "rejeitados": [
-  {
-   "em": "2026-12-10T19:53:25Z",
-   "titulo": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado",
-    "InfoMoney",
-    "Money Times",
-    "g1 Economia"
-   ]
-  },
-  {
-   "em": "2026-12-10T20:18:04Z",
-   "titulo": "Mendonça nega prisão domiciliar ao 'Careca do INSS' e a ex-presidente do órgão",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico",
-    "g1 Política"
-   ]
-  },
-  {
-   "em": "2026-12-11T11:14:50Z",
-   "titulo": "Raízen (RAIZ55) inicia venda de negócio de distribuição de combustível e lubrificantes, dizem fontes",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "InfoMoney",
-    "Money Times"
-   ]
-  },
-  {
-   "em": "2026-12-11T11:17:53Z",
-   "titulo": "Only one more to go? Five questions for the ECB",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-11T11:52:04Z",
    "titulo": "Agenda econômica: o que pode mexer com a Bolsa e o dólar nesta sexta-feira (11)",
@@ -8710,13 +8693,45 @@
    "fontes": [
     "Al Jazeera"
    ]
+  },
+  {
+   "em": "2026-12-26T06:20:53Z",
+   "titulo": "Desaceleração do emprego se espalha e põe freio em pedidos de demissão",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
+  },
+  {
+   "em": "2026-12-26T06:21:16Z",
+   "titulo": "Receita Federal estava pronta, e adiamento da reforma tributária foi 'gesto' a setores, diz Ceron",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
+  },
+  {
+   "em": "2026-12-26T06:21:34Z",
+   "titulo": "Ceron defende regra que prioriza concessionárias em pagamento de precatórios",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
+  },
+  {
+   "em": "2026-12-26T06:21:59Z",
+   "titulo": "Datafolha: Avaliação negativa do STF recua para 40% após recorde histórico",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Poder"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 664,
+  "total": 672,
   "dia": "2026-12-26",
-  "hoje": 0
+  "hoje": 8
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8777,8 +8792,8 @@
   "TEND3": true
  },
  "impacto_dia": {
-  "dia": "2026-12-25",
-  "n": 2
+  "dia": "2026-12-26",
+  "n": 0
  },
  "incompletos": {},
  "revisoes": [
@@ -10585,6 +10600,30 @@
     "[grave] corpo_en: A fonte não menciona ativos energéticos; a afirmação não tem respaldo.",
     "[leve] corpo_pt: Erro tipográfico; o correto é \"porta-voz\"."
    ]
+  },
+  {
+   "em": "2026-12-26T06:20:53Z",
+   "titulo": "Mercado de trabalho formal desacelera no Brasil e reduz pedidos de demissão",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-26T06:21:16Z",
+   "titulo": "Governo decide adiar início da reforma tributária por 60 dias",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-26T06:21:34Z",
+   "titulo": "Secretário-executivo da Fazenda defende prioridade a concessionárias em precatórios",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-26T06:21:59Z",
+   "titulo": "Datafolha: Avaliação negativa do STF recua para 40% em dezembro",
+   "decisao": "publicar",
+   "problemas": []
   }
  ]
 }
