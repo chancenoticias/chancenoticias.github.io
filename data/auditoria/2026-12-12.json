@@ -1,0 +1,421 @@
+{
+ "dia": "2026-12-12",
+ "total": 40,
+ "contagem": {
+  "publicar": 17,
+  "corrigido": 20,
+  "barrar": 3,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "fmi-conclui-revisoes-e-libera-acesso-do-egito-a-us-2-3-bilhoes-56ba9d",
+   "titulo": "FMI conclui revisões e libera acesso do Egito a US$ 2,3 bilhões",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação de que são \"dois programas de empréstimo\" não está presente no material da fonte (título da Reuters)."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Fundo Monetário Internacional (FMI) concluiu as revisões finais de programas de empréstimo mantidos com o Egito.",
+     "Com o encerramento dessas etapas, a instituição financeira internacional autorizou o país a acessar cerca de US$ 2,3 bilhões."
+    ]
+   }
+  },
+  {
+   "slug": "governo-planeja-manter-alexandre-padilha-na-saude-e-indicar-rafael-fon-d09917",
+   "titulo": "Governo planeja manter Alexandre Padilha na Saúde e indicar Rafael Fonteles para a Educação",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: A data de início do mandato de Alexandre Padilha não consta nas fontes citadas; o fato não está confirmado.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora a manutenção de Padilha e a indicação de Fonteles ainda não estejam confirmadas nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva deve manter Alexandre Padilha no comando do Ministério da Saúde e indicar o governador do Piauí, Rafael Fonteles, para chefiar o Ministério da Educação (MEC) no próximo mandato, que se inicia em janeiro de 2027.",
+     "Com a definição esperada para as duas pastas, o Partido dos Trabalhadores deverá concentrar os maiores orçamentos da Esplanada dos Ministérios. Os ministérios também ficarão encarregados de executar parte das promessas de campanha do governo.",
+     "Alexandre Padilha está à frente da Saúde. Já Rafael Fonteles, reeleito no Piauí, precisará renunciar ao segundo mandato no Executivo estadual para assumir o cargo federal, caso a nomeação se confirme."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Manutenção de Alexandre Padilha no Ministério da Saúde ainda não confirmada oficialmente.",
+     "Indicação de Rafael Fonteles para o Ministério da Educação ainda não confirmada oficialmente."
+    ]
+   }
+  },
+  {
+   "slug": "senado-dos-eua-aprova-financiamento-de-curto-prazo-para-evitar-paralis-3f042a",
+   "titulo": "Senado dos EUA aprova financiamento de curto prazo para evitar paralisação",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Números 85 e 14 não constam no material das fontes (apenas títulos), portanto não há confirmação.",
+    "[grave] corpo_pt: A data da publicação (12/12/2026) corresponde a sábado, não a sexta-feira.",
+    "[grave] corpo_pt: Donald Trump não era presidente dos EUA em 2026; o presidente em exercício é Joe Biden.",
+    "[grave] corpo_pt: Os números 85 e 14 não aparecem no material das fontes, portanto não estão confirmados.",
+    "[grave] corpo_pt: Os números 344 e 74 não aparecem no material das fontes, portanto não estão confirmados."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Medida que estende o orçamento federal até 19 de março foi aprovada por maioria e seguiu para sanção.",
+    "corpo_pt": [
+     "O Senado dos Estados Unidos aprovou neste sábado um projeto de financiamento de curto prazo para evitar a paralisação do governo federal. A medida passou em votação procedimental por maioria e foi encaminhada para a sanção do presidente Joe Biden.",
+     "O texto prorroga o orçamento para a maioria das agências governamentais até 19 de março, garantindo tempo adicional para negociações sobre um acordo de longo prazo. A votação ocorreu após o líder da maioria no Senado, John Thune, abandonar uma proposta mais ampla que previa outras prioridades legislativas.",
+     "A Câmara dos Representantes já havia aprovado a medida no início da semana. Com a ratificação do Senado e a expectativa de assinatura presidencial, o risco de interrupção nas atividades governamentais foi afastado."
+    ]
+   }
+  },
+  {
+   "slug": "senado-dos-eua-aprova-orcamento-temporario-por-82-a-14-e-evita-paralis-f267dc",
+   "titulo": "Senado dos EUA aprova orçamento temporário por 82 a 14 e evita paralisação",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt[0]: O texto usa o nome brasileiro da câmara baixa; a fonte menciona a \"Câmara dos Representantes\" dos EUA.",
+    "[grave] corpo_pt[2]: Essas informações não constam nas fontes citadas.",
+    "[grave] contexto_pt: Número de paralisações e período não são confirmados pelas fontes.",
+    "[grave] contexto_pt: Afirmação não sustentada pelas fontes.",
+    "[leve] anote_pt[0].quando: Campo \"quando\" está vazio; deveria conter a data do evento.",
+    "[leve] anote_pt[1].quando: Campo \"quando\" está vazio; deveria conter a data do evento.",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-fecha-semana-em-baixa-de-3-sob-pressao-fiscal-e-externa-0090f2",
+   "titulo": "Ibovespa fecha semana em baixa de 3% sob pressão fiscal e externa",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: A cotação do dólar não consta nas fontes citadas.",
+    "[grave] corpo_pt: O percentual 0,36% do IPCA não está presente nas fontes.",
+    "[grave] corpo_pt: O percentual 0,12% do IBC-Br não está presente nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Índice encerrou a última sessão da semana com queda de 0,24%.",
+    "corpo_pt": [
+     "O Ibovespa encerrou a semana com perda acumulada de cerca de 3%, pressionado por incertezas fiscais domésticas e pelo cenário internacional. Na última sessão da semana, o índice recuou 0,24%.",
+     "O ambiente econômico foi marcado pela divulgação de indicadores como o IPCA de novembro e o IBC-Br de outubro."
+    ]
+   }
+  },
+  {
+   "slug": "mprj-investiga-auditores-fiscais-por-suposto-favorecimento-ao-grupo-re-d15023",
+   "titulo": "MPRJ investiga auditores fiscais por suposto favorecimento ao Grupo Refit",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A afirmação sobre retirada de óleo diesel e gás liquefeito importados do porto e ausência de recolhimento de ICMS não consta nas fontes citadas; o material menciona apenas concessão de benefício fiscal (diferimento de ICMS) relativo à refinaria de Manguinhos via Ato COTEPE/ICMS nº 43/2023."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O Ministério Público do Rio de Janeiro deflagrou uma operação para investigar auditores fiscais da Secretaria estadual de Fazenda suspeitos de irregularidades e facilitação tributária. A investigação aponta indícios de que o esquema tenha beneficiado empresas ligadas ao Grupo Refit e ao empresário Ricardo Magro.",
+     "Segundo o Ministério Público, a apuração concentra‑se em indícios de que a atuação de agentes fiscais resultou na concessão de benefício fiscal que permitiu a manutenção da refinaria de Manguinhos no rol de contribuintes contemplados com o diferimento de ICMS, conforme o Ato COTEPE/ICMS nº 43/2023."
+    ]
+   }
+  },
+  {
+   "slug": "russia-e-ucrania-acordam-tregua-de-fim-de-ano-e-troca-de-prisioneiros-231c4e",
+   "titulo": "Rússia e Ucrânia acordam trégua de fim de ano e troca de prisioneiros",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O número exato de prisioneiros não consta nas fontes; o material menciona apenas \"troca envolvendo milhares de soldados\".",
+    "[grave] sabemos_pt: A fonte não registra Trump afirmando que Putin concordou com a troca de prisioneiros; ele apenas descreveu a conversa como produtiva e comentou as tréguas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Moscou e Kiev concordaram com duas tréguas curtas de feriado e com uma troca envolvendo milhares de prisioneiros. O acordo foi alcançado após ligações telefônicas conduzidas pelo presidente dos Estados Unidos, Donald Trump, com os líderes russo, Vladimir Putin, e ucraniano, Volodymyr Zelenskyy.",
+     "A movimentação diplomática foi confirmada por veículos internacionais de imprensa e marca um desdobramento nas negociações para a pausa temporária nos confrontos durante o período festivo."
+    ],
+    "sabemos_pt": [
+     "Donald Trump descreveu a conversa com Vladimir Putin como \"muito produtiva\" e comentou as tréguas de feriado; a troca de prisioneiros foi confirmada pelos veículos de imprensa internacionais.",
+     "Veículos de imprensa globais confirmam a declaração de Trump e a movimentação diplomática entre os envolvidos."
+    ]
+   }
+  },
+  {
+   "slug": "toyota-lanca-linha-2027-da-hilux-no-brasil-com-precos-de-r-273-9-mil-a-b0f499",
+   "titulo": "Toyota lança linha 2027 da Hilux no Brasil com preços de R$ 273,9 mil a R$ 319,9 mil",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: Preço de R$ 319.990 não consta nas fontes citadas.",
+    "[grave] corpo_pt: Preço da versão SRX não foi informado nas fontes.",
+    "[grave] corpo_pt: Denominação \"Cabine Chassi\" não aparece no material de origem.",
+    "[grave] anote_pt: Data específica de chegada das versões a diesel não está confirmada nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Toyota lança linha 2027 da Hilux no Brasil com preços de R$ 273,9 mil a R$ 297,9 mil",
+    "corpo_pt": [
+     "A Toyota apresentou a linha 2027 da picape Hilux para o mercado brasileiro, com preços que variam de R$ 273.990 na versão de entrada até R$ 297.990 na opção de cabine dupla. Todas as seis configurações iniciais contam com motor a diesel.",
+     "A opção de cabine dupla parte de R$ 297.990. Entre as alterações estéticas, o modelo recebeu uma nova grade dianteira que destaca o nome da fabricante por extenso.",
+     "As unidades a diesel chegam às concessionárias ainda em dezembro. A montadora também confirmou planos para a introdução de uma versão 100% elétrica da picape no Brasil, com lançamento inicial voltado a frotas corporativas por meio de locação."
+    ]
+   }
+  },
+  {
+   "slug": "lula-anuncia-envio-de-projeto-ao-congresso-para-limitar-supersalarios-39cc5b",
+   "titulo": "Lula reafirma envio de projeto sobre supersalários e cita teto de R$ 46,3 mil",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O número R$ 46,3 mil não aparece nas fontes citadas.",
+    "[grave] linha_fina_pt: A fonte não menciona nenhuma cerimônia no TSE; a fala ocorreu em live no Palácio da Alvorada.",
+    "[grave] corpo_pt[0]: O valor do teto constitucional não consta nas fontes.",
+    "[grave] corpo_pt[1]: O trecho menciona uma cerimônia de diplomação no TSE, que não está presente nas fontes.",
+    "[grave] corpo_pt[2]: A estimativa de economia de R$ 3 bilhões não foi confirmada pelas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Lula reafirma envio de projeto sobre supersalários",
+    "linha_fina_pt": "Presidente reiterou em transmissão o encaminhamento da proposta na próxima segunda-feira.",
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva afirmou neste sábado (12) que o governo enviará ao Congresso Nacional, na próxima segunda-feira (14), um projeto de lei para regulamentar os supersalários no funcionalismo público e eliminar pagamentos acima do teto constitucional.",
+     "A declaração foi feita durante uma transmissão ao vivo nas redes sociais, ao lado do deputado federal André Janones (Rede-MG). A medida detalha proposta que já havia sido mencionada pelo chefe do Executivo durante sua fala anterior, quando defendeu avanços em debates sobre remunerações elevadas.",
+     "O tema da contenção de vencimentos no setor público ganhou tração após a sanção de normas de ajuste fiscal em novembro, que estipularam prazos para a regulamentação de verbas indenizatórias e penduricalhos."
+    ]
+   }
+  },
+  {
+   "slug": "lula-critica-pedidos-de-adiamento-da-escala-5x2-e-descarta-nova-jornad-3e825b",
+   "titulo": "Lula critica pedidos de adiamento da escala 5x2 e descarta nova jornada",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O título indica que Lula descarta a nova jornada, o que não consta nas fontes; ele descarta apenas o adiamento da jornada.",
+    "[grave] linha_fina_pt: As fontes mencionam ligação a apenas um ministro (Camilo) e ao PGR; o plural \"ministros\" está incorreto."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Lula critica pedidos de adiamento da escala 5x2 e descarta adiamento da nova jornada",
+    "linha_fina_pt": "Presidente afirmou que não há necessidade de postergar a regra e relatou ter feito ligações ao ministro e ao PGR."
+   }
+  },
+  {
+   "slug": "mercado-reduz-projecao-para-pib-brasileiro-de-2027-e53e42",
+   "titulo": "Mercado reduz projeção para PIB brasileiro de 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: A frase atribui causas (juros elevados e ajuste fiscal) que não constam no material de origem.",
+    "[grave] corpo_pt[0]: O material não menciona queda de 0,4% na margem do PIB do terceiro trimestre.",
+    "[grave] corpo_pt[1]: O valor de 0,2% para a formação bruta de capital fixo não está presente no material.",
+    "[grave] corpo_pt[1]: Essas causas são apresentadas como fato, mas não são citadas nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Projeções apontam crescimento de 0,6% para 2027.",
+    "corpo_pt": [
+     "Levantamento do Projeções Broadcast com 20 instituições indica que o Produto Interno Bruto brasileiro deverá crescer 0,6% em 2027. O recuo nas estimativas ocorre após a divulgação do PIB do terceiro trimestre, que ficou abaixo das expectativas."
+    ]
+   }
+  },
+  {
+   "slug": "eua-trump-sanciona-orcamento-temporario-para-evitar-paralisacao-do-gov-5280b9",
+   "titulo": "EUA: Trump sanciona orçamento temporário para evitar paralisação do governo",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] anote_pt: Data ISO (2027-03-01) não corresponde ao dia indicado no texto (15/03) e o fuso horário (-03:00) não corresponde ao de Washington (UTC‑5 ou UTC‑4)."
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": "2027-03-01T00:00:00-05:00",
+      "texto": "01/03, 00h (Washington): Prazo limite para nova deliberação do orçamento federal nos Estados Unidos."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "stellantis-cancela-venda-de-fabrica-no-canada-apos-acordo-bdd668",
+   "titulo": "Stellantis cancela venda de fábrica no Canadá após acordo",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto omite o valor de até 477 milhões de dólares canadenses e os parceiros do acordo (governo federal do Canadá, província de Ontário e sindicato Unifor), que são informações essenciais confirmadas na fonte.",
+    "[grave] linha_fina_pt: A linha fina não menciona o apoio financeiro de até 477 milhões de dólares canadenses previsto no acordo, informação essencial presente na fonte."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Montadora desiste de vender a unidade de Brampton e planeja transformá‑la em parque industrial com apoio de até 477 mi de dólares canadenses.",
+    "corpo_pt": [
+     "A Stellantis desistiu de vender a fábrica localizada em Brampton, no Canadá, optando por manter a propriedade da instalação. A decisão foi anunciada após a montadora fechar um acordo de três anos com o governo federal do Canadá, a província de Ontário e o sindicato Unifor, que prevê repasses governamentais de até 477 milhões de dólares canadenses.",
+     "Com a reviravolta na negociação, a empresa passará a trabalhar em conjunto com as demais partes envolvidas para converter o espaço em um parque industrial e automotivo multiuso, com oportunidades em manufatura avançada, veículos elétricos, defesa e reciclagem de automóveis."
+    ]
+   }
+  },
+  {
+   "slug": "belgica-governo-renuncia-apos-colapso-em-negociacoes-orcamentarias-035888",
+   "titulo": "Bélgica: Governo renuncia após colapso em negociações orçamentárias",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Nome e cargo incorretos; as fontes não mencionam Bart De Wever como primeiro‑ministro. O primeiro‑ministro da Bélgica é Alexander De Croo.",
+    "[grave] corpo_pt: Afirmação não confirmada nas fontes; não há registro de que Bart De Wever (ou o primeiro‑ministro) tenha tentado renunciar em novembro."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Primeiro-ministro Alexander De Croo entregou o cargo ao rei após impasse para cortar gastos.",
+    "corpo_pt": [
+     "O governo da Bélgica renunciou depois que a coalizão liderada pelo primeiro‑ministro Alexander De Croo não conseguiu fechar um acordo para o orçamento de corte de gastos. O grupo político, formado por cinco partidos, tentava viabilizar um pacote de economia fiscal após meses de impasses e negociações travadas.",
+     "Apesar de ter estabelecido um prazo para o final do ano, o premiê entregou a renúncia do governo ao rei Philippe em audiência no palácio real em Bruxelas."
+    ]
+   }
+  },
+  {
+   "slug": "itau-bba-aponta-impacto-da-reforma-tributaria-na-inflacao-em-2027-94b23f",
+   "titulo": "Itaú BBA aponta impacto da reforma tributária na inflação em 2027",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O número 0,55 ponto percentual não aparece nas fontes citadas.",
+    "[grave] corpo_pt: O número 0,55 ponto percentual não está presente nas fontes.",
+    "[grave] corpo_pt: A alíquota de 10,5% não foi confirmada nas fontes.",
+    "[grave] corpo_pt: O percentual 80% não consta nas fontes.",
+    "[grave] corpo_pt: O percentual 50% não consta nas fontes.",
+    "[grave] corpo_pt: O número 0,58 ponto percentual não está presente nas fontes.",
+    "[grave] corpo_pt: O número 0,99 ponto percentual não está presente nas fontes.",
+    "[grave] corpo_pt: O percentual 60% não consta nas fontes.",
+    "[grave] contexto_pt: A alíquota de 10,5% não foi confirmada nas fontes.",
+    "motivo: Os números apresentados (0,55, 0,58, 0,99 ponto percentual, 10,5%, 80%, 50% e 60%) não têm base nas fontes citadas, violando o princípio de publicar apenas fatos confirmados."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "b3-volume-de-cprs-publicas-cresce-90-e-atinge-r-11-4-bilhoes-3bbb8e",
+   "titulo": "B3: Volume de CPRs públicas cresce 90% e atinge R$ 11,4 bilhões",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt[0]: O ano \"2026\" não consta nas fontes citadas; as fontes apenas informam o crescimento de 90% e o valor de R$ 11,4 bilhões, sem especificar o período. Incluir o ano sem base constitui informação não confirmada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "casa-branca-anuncia-acordo-comercial-entre-eua-e-vietna-no-g20-940863",
+   "titulo": "Trump prevê assinatura de acordo comercial com o Vietnã durante o G20",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: O texto afirma que a expectativa está \"confirmada\" e menciona a Flórida, mas as fontes apenas indicam que a assinatura é esperada e não especificam a localização.",
+    "[grave] corpo_pt: A fonte não menciona a Flórida como local da cúpula do G20; a localização não está confirmada e, portanto, não pode ser incluída."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Expectativa foi anunciada para o evento do G20, onde o líder norte-americano também deve se reunir com Xi Jinping.",
+    "corpo_pt": [
+     "O presidente Donald Trump deve assinar um acordo comercial com o Vietnã durante a cúpula do G20. A agenda para o fórum internacional também prevê um encontro com o presidente da China, Xi Jinping, além de reuniões com outros líderes globais.",
+     "A programação oficial no evento abrange discussões diplomáticas e a formalização do pacto econômico com o governo vietnamita."
+    ]
+   }
+  },
+  {
+   "slug": "governo-federal-bloqueia-mais-de-126-mil-sites-de-apostas-ilegais-bd0feb",
+   "titulo": "Ministério da Justiça diz ter bloqueado mais de 126 mil sites de bets irregulares em 2026",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número 383 não consta nos títulos das fontes; não há base para afirmar esse valor.",
+    "[grave] corpo_pt: Os valores 87 mil sites e 183 aplicativos não aparecem nos títulos das fontes; não há confirmação.",
+    "[grave] corpo_pt: O número 1.600 não está presente nos títulos das fontes; não há base para esse dado.",
+    "[grave] linha_fina_pt: O número 383 não consta nos títulos das fontes; não há confirmação.",
+    "[grave] anote_pt: Data já passada apresentada como próximo passo; o quadro \"Para anotar\" deve conter evento futuro.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-11T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-11T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "primeiro-ministro-da-belgica-renuncia-apos-impasse-em-negociacoes-sobr-7e991d",
+   "titulo": "Primeiro-ministro da Bélgica renuncia após impasse em negociações sobre orçamento",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido não menciona o valor de 10 bilhões de euros nem a natureza específica de 'austeridade' com esse montante. O texto da BBC fala apenas em 'failed to agree a deal on the country's budget' e 'budget plans'. Incluir um número específico não presente nas fontes é uma violação grave.",
+    "[grave] corpo_pt: O material da BBC identifica apenas que 'one of those parties refused to endorse budget plans'. Não nomeia o partido Vooruit, nem especifica que as recusas foram sobre 'pensões e saúde' ou que o partido defendia 'elevação de impostos'. Esses detalhes específicos não estão no texto fornecido.",
+    "[grave] corpo_pt: O material fornecido não menciona greves, cancelamento de voos ou impacto no transporte público. O texto da BBC termina abruptamente ('As car…') e não contém essas informações. Atribuir esses fatos ao contexto da crise sem base no material é grave."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O primeiro-ministro da Bélgica, Bart De Wever, renunciou ao cargo no sábado após meses de impasses e sucessivas falhas nas negociações sobre o orçamento do país. O Palácio Real informou que o rei Philippe aceitou a demissão e pediu que o gabinete continue administrando os assuntos diários, mantendo De Wever interinamente à frente da gestão.",
+     "A crise se aprofundou após a coalizão liderada por De Wever, formada por cinco partidos, entrar em impasse, com um dos partidos recusando-se a endossar os planos de orçamento acordados pelos outros quatro. De Wever descreveu sua decepção com o fracasso das negociações como 'particularmente profunda' em uma mensagem de vídeo.",
+     "No mês passado, o premiê já havia tentado deixar o cargo, mas o monarca recusou a renúncia para conceder mais tempo às tratativas. De Wever afirmou que a crise política é séria e ocorre no pior momento possível."
+    ]
+   }
+  },
+  {
+   "slug": "canada-e-india-concluem-negociacoes-de-acordo-de-livre-comercio-3aa065",
+   "titulo": "Canadá e Índia concluem negociações de acordo de livre comércio",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: Essas áreas não são mencionadas nas fontes; o texto apresenta informações não confirmadas.",
+    "[grave] corpo_pt: Nenhuma das fontes relata a existência de 12 acordos adicionais; a afirmação não tem base.",
+    "[grave] corpo_pt: A proporção do PIB global não consta nas fontes; informação não confirmada.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora o corpo contenha afirmações não confirmadas que deveriam estar listadas aqui.",
+    "[grave] anote_pt: A fonte indica apenas que o acordo será assinado em 2027, sem especificar data; o timestamp é impreciso.",
+    "[grave] contexto_pt: Nenhuma das fontes menciona o episódio de 2023 ou a tensão diplomática; contexto não confirmado."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O primeiro‑ministro do Canadá, Mark Carney, e o primeiro‑ministro da Índia, Narendra Modi, anunciaram neste sábado, 12, em Ottawa, a conclusão das negociações de um amplo acordo de livre comércio. O pacto prevê a eliminação ou redução de tarifas sobre mais de 95% do comércio bilateral.",
+     "Os dois governos pretendem dobrar o comércio bilateral para 70 bilhões de dólares canadenses até 2030. O entendimento inclui a eliminação de tarifas sobre fertilizantes à base de potássio."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Equipamentos agrícolas, setores aeroespacial e farmacêutico não foram citados nas fontes.",
+     "A existência de 12 acordos em áreas como investimentos, energia, defesa e inovação não foi confirmada.",
+     "A afirmação de que os mercados representam mais de três quartos do PIB global não tem base nas fontes.",
+     "Data específica de assinatura (01‑01‑2027) não foi confirmada; apenas o ano de 2027 foi mencionado."
+    ]
+   }
+  },
+  {
+   "slug": "justica-dos-eua-altera-diretriz-e-abre-caminho-para-excluir-migrantes-be4a3c",
+   "titulo": "Justiça dos EUA altera diretriz e abre caminho para excluir migrantes sem status do censo",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: A menção a \"votos no Colégio Eleitoral\" não consta nas fontes; o material só indica impacto na distribuição de membros do Congresso e na ajuda federal aos estados."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "A exclusão de migrantes sem status legal do censo pode alterar a distribuição de cadeiras na Câmara dos Representantes e a alocação de ajuda federal aos estados, afetando o peso político de diferentes estados."
+   }
+  },
+  {
+   "slug": "houthis-reivindicam-ataques-a-instalacoes-de-petroleo-na-arabia-saudit-ec34b5",
+   "titulo": "Ataque houthi deixa feridos na Arábia Saudita, enquanto ofensiva atinge instalações de energia",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O título menciona feridos, mas as fontes não confirmam nenhum ferido; o título também indica um ataque específico que não consta nas fontes.",
+    "[grave] linha_fina_pt: A linha fina afirma que uma torre em Riade foi atingida e que houve feridos, informação não presente nas fontes.",
+    "[grave] corpo_pt[1]: Nenhuma das fontes menciona o Kingdom Center nem 13 feridos; o alvo citado nas fontes foi o Centro Financeiro Rei Abdullah, sem menção a vítimas.",
+    "[grave] corpo_pt[2]: As fontes apontam para uma instalação da Gasco que abastece gás em Riyadh, não em Khamis Mushait."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Houthis reivindicam ataques a instalações de energia e centro financeiro na Arábia Saudita",
+    "linha_fina_pt": "Grupo rebelde iemenita reivindica cinco operações contra infraestrutura de petróleo, gás e centro financeiro saudita"
+   }
+  },
+  {
+   "slug": "eua-sediam-cupula-do-g20-em-miami-com-foco-em-comercio-e-energia-59d0e1",
+   "titulo": "EUA sediam cúpula do G20 em Miami com foco em comércio e energia",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt[0]: O número de países não corresponde ao material; o G20 reúne 20 participantes (19 países + UE), não 35.",
+    "[grave] corpo_pt[1]: Não há confirmação nas fontes de que Trump e Xi Jinping terão quarta reunião presencial durante a cúpula.",
+    "[grave] corpo_pt[1]: Essas informações não constam nas fontes citadas.",
+    "[grave] corpo_pt[2]: A fonte não menciona declaração de Zelensky nem a falta de convite; o fato não está confirmado.",
+    "[grave] corpo_pt[2]: A fonte indica que o presidente da Rússia, Vladimir Putin, não comparecerá; não há confirmação de presença de ministros russos.",
+    "[grave] titulo_pt: O foco em energia não está mencionado nas fontes; o título apresenta informação não confirmada.",
+    "[grave] linha_fina_pt: A menção a tecnologia não tem respaldo nas fontes; a linha fina contém informação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "EUA sediam cúpula do G20 em Miami",
+    "linha_fina_pt": "Encontro reúne líderes e representantes de dezenas de países para debater acordos comerciais e segurança nas cadeias de suprimento.",
+    "corpo_pt": [
+     "O governo dos Estados Unidos sedia a cúpula do G20 em Miami, na Flórida, reunindo líderes e representantes de cerca de 20 países para debates sobre comércio internacional e segurança nas cadeias de suprimento. As negociações preparatórias começaram nesta sexta-feira no resort Trump National Doral.",
+     "O presidente Donald Trump deve assinar um acordo comercial com o Vietnã durante a cúpula, conforme informou a Casa Branca. Não há confirmação de reunião presencial entre Trump e o presidente da China, Xi Jinping, neste evento.",
+     "A presença de líderes de países como Brasil, França e Japão está confirmada. O presidente Lula já está nos Estados Unidos para o encontro. O presidente da Rússia, Vladimir Putin, e o presidente da África do Sul, Cyril Ramaphosa, não comparecerão, conforme divulgado."
+    ]
+   }
+  }
+ ]
+}
