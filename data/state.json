@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-26",
-  "chamadas": 40,
+  "chamadas": 46,
   "com_busca": 2
  },
  "editorial": {
@@ -63,53 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "5d0dc69404a34bc3": "2026-12-22T09:17:38Z",
-  "5022ca5d683b9e6a": "2026-12-22T09:17:38Z",
-  "7fb0b99c663ed29d": "2026-12-22T10:01:14Z",
-  "d36a54c5b51d803a": "2026-12-22T10:01:15Z",
-  "8f3b7b49802583a6": "2026-12-22T10:01:18Z",
-  "802ccc7da174e758": "2026-12-22T10:01:19Z",
-  "3c031255a93fc962": "2026-12-22T10:01:19Z",
-  "bd1f42240105b251": "2026-12-22T10:01:19Z",
-  "af2eec41d60c9bdd": "2026-12-22T10:01:19Z",
-  "61c0ce995a83c14f": "2026-12-22T10:01:19Z",
-  "c6a69e2a135f117c": "2026-12-22T10:01:19Z",
-  "c5ccd4fa87890acb": "2026-12-22T10:01:19Z",
-  "8710c38a82d76712": "2026-12-22T10:01:19Z",
-  "d47edfdd9aa81835": "2026-12-22T10:01:20Z",
-  "af50eb3e90b430b3": "2026-12-22T10:01:20Z",
-  "c252aa86972ecd2b": "2026-12-22T10:01:20Z",
-  "f63158738194b817": "2026-12-22T10:01:20Z",
-  "3f912b8be9eba06f": "2026-12-22T10:01:20Z",
-  "14ecec06cd6bbac4": "2026-12-22T10:01:20Z",
-  "4c7d653c482c3bd4": "2026-12-22T10:01:20Z",
-  "86fd9453fe935550": "2026-12-22T10:01:20Z",
-  "15b623bece36b858": "2026-12-22T10:01:20Z",
-  "5f3783010f81d4dd": "2026-12-22T10:01:20Z",
-  "a4c94d65241f51f5": "2026-12-22T10:01:21Z",
-  "82be431607fe37e6": "2026-12-22T10:01:21Z",
-  "c234a07347802f17": "2026-12-22T10:01:21Z",
-  "cdf843098a4dbeab": "2026-12-22T10:01:21Z",
-  "06f5ed00837d0037": "2026-12-22T10:01:21Z",
-  "443949380969a6fa": "2026-12-22T10:01:21Z",
-  "fa2249e20f8acc71": "2026-12-22T10:01:21Z",
-  "264205b1464667df": "2026-12-22T10:01:21Z",
-  "88d0c4dc0a1f1156": "2026-12-22T10:01:21Z",
-  "5ddd344f0cdd1b90": "2026-12-22T10:01:21Z",
-  "30d7a8a1019cb2de": "2026-12-22T10:01:21Z",
-  "39c1dccfc3ae49aa": "2026-12-22T10:01:21Z",
-  "e4ec0bc403d07702": "2026-12-22T10:01:21Z",
-  "cb99eeb3a1f5780c": "2026-12-22T10:01:21Z",
-  "5ca6c0dbb8805fc7": "2026-12-22T10:01:21Z",
-  "6286455f5f80f658": "2026-12-22T10:01:22Z",
-  "7c69177016193859": "2026-12-22T10:01:22Z",
-  "7da40ecaaca6a884": "2026-12-22T10:01:22Z",
-  "f1809dbd8785f6eb": "2026-12-22T10:01:22Z",
-  "3c97123c3a555d0f": "2026-12-22T10:01:22Z",
-  "ecdbc525fa2b3a20": "2026-12-22T10:01:22Z",
-  "95742c363f3f55c8": "2026-12-22T10:01:23Z",
-  "2c85de9fd21be520": "2026-12-22T10:01:23Z",
-  "ae1aed695794abf3": "2026-12-22T10:01:23Z",
   "e80a00af7494b547": "2026-12-22T10:21:30Z",
   "44bf8976d4c3f179": "2026-12-22T10:21:33Z",
   "7333819a2731103f": "2026-12-22T10:21:33Z",
@@ -6737,7 +6690,53 @@
   "a14e64511805f8d8": "2026-12-26T09:17:34Z",
   "e5304bebb63e72e5": "2026-12-26T09:17:34Z",
   "d9b3091cf017a846": "2026-12-26T09:17:34Z",
-  "c9330db8c64fe269": "2026-12-26T09:17:34Z"
+  "c9330db8c64fe269": "2026-12-26T09:17:34Z",
+  "f3c5f60bce7d8a9b": "2026-12-26T10:17:26Z",
+  "4a5105fc677be54d": "2026-12-26T10:17:27Z",
+  "f05696d80783025a": "2026-12-26T10:17:29Z",
+  "802527629c409255": "2026-12-26T10:17:29Z",
+  "a1c5aac3a0b7022b": "2026-12-26T10:17:29Z",
+  "4d4ce4f61ff624a9": "2026-12-26T10:17:30Z",
+  "7595cec299b0965d": "2026-12-26T10:17:30Z",
+  "330238b76c72cd95": "2026-12-26T10:17:30Z",
+  "fe1ed305c0e10d65": "2026-12-26T10:17:30Z",
+  "f8e444bc61d97271": "2026-12-26T10:17:30Z",
+  "dae4df81bf938894": "2026-12-26T10:17:30Z",
+  "96a710d047c751ef": "2026-12-26T10:17:30Z",
+  "9730583a3a41abb0": "2026-12-26T10:17:30Z",
+  "f6d886bc126cdfc5": "2026-12-26T10:17:30Z",
+  "b4b2f3bb006b4724": "2026-12-26T10:17:30Z",
+  "6a0de22e397250fc": "2026-12-26T10:17:30Z",
+  "b15231f829720c51": "2026-12-26T10:17:30Z",
+  "68d2225d70de7880": "2026-12-26T10:17:30Z",
+  "121d129d7600ee5b": "2026-12-26T10:17:30Z",
+  "d30529cf03b71345": "2026-12-26T10:17:30Z",
+  "29a9e88f1a7aa1f0": "2026-12-26T10:17:30Z",
+  "5fd7958ac49b55ad": "2026-12-26T10:17:30Z",
+  "2cdbb80cbe3a698a": "2026-12-26T10:17:31Z",
+  "3dd5df0af897538e": "2026-12-26T10:17:31Z",
+  "a8439b14d1547380": "2026-12-26T10:17:31Z",
+  "702aa1a7b0b41223": "2026-12-26T10:17:31Z",
+  "50d7083910835373": "2026-12-26T10:17:31Z",
+  "818c7094eb41eb0d": "2026-12-26T10:17:31Z",
+  "5bc2c99a72aac354": "2026-12-26T10:17:31Z",
+  "b791c7e31217f1ac": "2026-12-26T10:17:31Z",
+  "bdc9207e3d9fee51": "2026-12-26T10:17:31Z",
+  "2ab49afa2ac8a52f": "2026-12-26T10:17:31Z",
+  "2ab124db4e97cf5d": "2026-12-26T10:17:31Z",
+  "d5005cefd61051d4": "2026-12-26T10:17:31Z",
+  "32e58e7dd8c69be7": "2026-12-26T10:17:31Z",
+  "77af5fc63c84bba9": "2026-12-26T10:17:31Z",
+  "fdd921ea29fa80c8": "2026-12-26T10:17:31Z",
+  "c92f786c05e0d9c0": "2026-12-26T10:17:31Z",
+  "d3f3a62c66281f15": "2026-12-26T10:17:31Z",
+  "0082f6ad2f405e1e": "2026-12-26T10:17:31Z",
+  "c177107cb5eca796": "2026-12-26T10:17:32Z",
+  "6389b7c951fab436": "2026-12-26T10:17:33Z",
+  "6f9bd6c8e316bacc": "2026-12-26T10:17:33Z",
+  "69de493be3442917": "2026-12-26T10:17:33Z",
+  "e0ef41da635c2d32": "2026-12-26T10:17:33Z",
+  "a672124468752209": "2026-12-26T10:17:33Z"
  },
  "pool": [
   {
@@ -6765,54 +6764,6 @@
    "region": "brasil"
   },
   {
-   "id": "50e1ad26ed45185a",
-   "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
-   "summary": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism The Iranian government has declared the Royal Australian Navy a terrorist organisation in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism. In a statement on Friday, Iran’s foreign minister said the move from Australia violated “the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach”. Continue reading...",
-   "date": "2026-12-26T02:14:08Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6e9859b3b4f797db",
-   "title": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
-   "summary": "Neste ano, conversas em algumas cidades do Brasil já passaram dos 40°C mesmo antes do verão. Fernando Frazão/Agência Brasil Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas. Todos os dias, às 7h, sai às ruas da cidade em busca de passageiros. Roda até as 13h, faz um intervalo para almoço e descanso e retoma as atividades das 16h até as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calça jeans, camisa de manga longa, luvas, máscara, capacete e o colete da profissão. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 É justamente quando as te",
-   "date": "2026-12-26T07:00:01Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "441a6f29949cb4d3",
-   "title": "Rússia ataca Kiev com mísseis após fim de trégua de Natal e deixa 1 morto e 13 feridos",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/26/russia-ataca-kiev-com-misseis-apos-fim-de-tregua-de-natal.ghtml",
-   "summary": "Foto divulgada pelo Serviço Estatal de Emergências da Ucrânia neste sábado (26) mostra pessoas reunidas no local de um ataque aéreo russo, ao lado de um prédio danificado em Kiev, em meio à invasão russa da Ucrânia. AFP PHOTO / STATE EMERGENCY SERVICE OF UKRAINE. A Rússia atacou a capital ucraniana com mísseis pouco depois do fim de um cessar-fogo de Natal, deixando uma pessoa morta, mais de uma dezena de feridos e interrompendo o abastecimento de água em grande parte da cidade, informaram autoridades ucranianas na madrugada deste sábado (26). A trégua de 48 horas, a primeira de três previstas",
-   "date": "2026-12-26T08:47:32Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "3954d40edf9c181b",
-   "title": "CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força",
-   "link": "https://www.infomoney.com.br/onde-investir/cdb-de-100-do-cdi-vale-a-pena-em-2027-com-ir-nas-letras-papel-ganha-forca/",
-   "summary": "Juro alto garante retorno de 11% líquido em um ano; analistas dizem quando faz sentido trocar por um banco médio ou aceitar menos que o CDI The post CDB de 100% do CDI vale a pena em 2027? Com IR nas letras, papel ganha força appeared first on InfoMoney .",
-   "date": "2026-12-26T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "2f6d2f0aa3aafe7f",
    "title": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
    "link": "https://www.infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros/",
@@ -6823,42 +6774,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "225fe26159af7dd5",
-   "title": "CDB de 100% do CDI ganha força com IR de 5% nas LCIs",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQUNFWmo3TWtJXzg3QXZlSmp4NGI0Tjl0SmItRE9sNVhtYUlQblg5RjByTEwwWVJ3QlY2Z2oyeFZ0U1dZbWVjVVFlSlBaNzlfV3pPUHVzTTBZeUVlX3BUd1hGNmZwQkpuOW8tNWNMdDd6TlRvTWlfQXRGTW5VRlhtZzU0U2JWMTd1ZWxV?oc=5",
-   "summary": "CDB de 100% do CDI ganha força com IR de 5% nas LCIs SpaceMoney",
-   "date": "2026-12-26T08:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ceae512465fc7d68",
-   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-   "summary": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
-   "date": "2026-12-26T07:25:15Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "97a796e24de0c7e8",
-   "title": "Unlicensed gambling firms face Premier League sponsorship ban from 2027",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUll1aFpUYVFMd29adkZCNWRmQ3hLS2hLazk5aHBleVJVNHF2WWdydlYxS21faXVlOE5wdUVReTBXa2wwTVNEdDdHSGVkMW5BQUZoRXktSjdYM2dnS1J5eFRQdXV1eUFELVVqMUNBMTVDelk1akpZcTdoNWNXX1VKVmRiNXVKUTFaYk5HbXVyLWU2ZWNfTVVhUlAwaUlXdmRiRVJLU2haTUl2Z0pGS3d6T3BJTWFsZTQ?oc=5",
-   "summary": "Unlicensed gambling firms face Premier League sponsorship ban from 2027 Reuters",
-   "date": "2026-12-26T08:37:21Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "6795f32abb823211",
@@ -6873,52 +6788,32 @@
    "region": "mundo"
   },
   {
-   "id": "6c7c9d769820ed16",
-   "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-   "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-   "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Co",
-   "date": "2026-12-26T09:00:17Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
+   "id": "4a5105fc677be54d",
+   "title": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
+   "summary": "Após usar tecnologia para implementar a jornada 5x2 sem necessidade de contratações extraordinárias , a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que são três dias consecutivos de descanso -sempre aos sábados, domingos e segundas-feiras- a cada seis semanas. Além disso, a empresa implementou a short friday , horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE). Leia mais (12/26/2026 - 07h00)",
+   "date": "2026-12-26T10:00:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
    "tier": "B",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
   },
   {
-   "id": "09874ea839f646fe",
-   "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
-   "link": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
-   "summary": "People forecast to spend £3.7bn in post-Christmas sales – 2% down on 2025 – amid shift to online spending Fewer people are expected to hit the shops for the UK Boxing Day sales, as a squeeze on household finances and the shift to spending online from the sofa continuing to hurt high streets. Shoppers are still forecast to splurge £3.7bn in the post-Christmas sales but the figure is down 2% on last year as cost of living pressures and a longer festive holiday dampen what is traditionally one of the biggest shopping days of the year. Continue reading...",
-   "date": "2026-12-26T07:00:14Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
+   "id": "7595cec299b0965d",
+   "title": "Imóvel em 2027: preço negociável, mas juros seguem altos",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczVFUS0tRzVVQmp0dk1QVjJ6eVN3MkRid0VwUFVZbWdnYnRETUZ2Tml1bVowaUVuUWxkWHdhWXcybnUxRXVwaHVqaFI1ZXlIeEJ5cFlIUk1sOU80WVI0WVU1UWlOSUlJVEhPYnJ4bGZCS0pkSUt3Mk02VVV5T2c5MWI5cXN0aDk4ZmVsMjRaUzAtLUU?oc=5",
+   "summary": "Imóvel em 2027: preço negociável, mas juros seguem altos SpaceMoney",
+   "date": "2026-12-26T09:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "dc260f6d60f3aad3",
-   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "summary": "Sudan&#039;s foreign minister calls for immediate international intervention to prevent further escalation.",
-   "date": "2026-12-26T07:55:15Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-26T09:32:24Z",
+ "ultimo_ciclo": "2026-12-26T10:21:51Z",
  "rejeitados": [
-  {
-   "em": "2026-12-11T12:06:06Z",
-   "titulo": "Minério de ferro recua 2,69% na Bolsa de Dalian",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-11T12:09:44Z",
    "titulo": "Dólar corrige excessos no exterior, mas se encaminha para a sétima alta semanal consecutiva",
@@ -8612,13 +8507,28 @@
    "fontes": [
     "Bahia Na Política"
    ]
+  },
+  {
+   "em": "2026-12-26T10:21:51Z",
+   "titulo": "CDB de 100% do CDI ganha força com IR de 5% nas LCIs",
+   "veredito": "revisor",
+   "fontes": [
+    "InfoMoney",
+    "SpaceMoney"
+   ],
+   "problemas": [
+    "[grave] anote_pt: A data da reunião do Copom em 26 de janeiro de 2027 não consta nas fontes. As fontes mencionam apenas a reunião de dezembro de 2026, sem especificar dia, e não confirmam nenhum encontro em janeiro de 2027.",
+    "[grave] anote_en: Mesmo erro do campo anote_pt: a data da reunião do Copom em 26 de janeiro de 2027 não está confirmada nas fontes.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-16T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-16T00:00:00-03:00) apresentado como próximo passo"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 675,
+  "total": 677,
   "dia": "2026-12-26",
-  "hoje": 11
+  "hoje": 13
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -10540,6 +10450,17 @@
     "[leve] corpo_pt: A afirmação não tem suporte nas fontes citadas; nenhuma delas menciona impacto nos índices ou preços das ações.",
     "[leve] corpo_en: O número exato não aparece nas fontes; brapi.dev indica R$ 1,21 por ação e gazetamercantil indica R$ 1,21035949. O valor apresentado está arredondado de forma não explicitada.",
     "[leve] corpo_en: A afirmação não tem suporte nas fontes citadas; nenhuma delas menciona impacto nos índices ou preços das ações."
+   ]
+  },
+  {
+   "em": "2026-12-26T10:21:51Z",
+   "titulo": "CDB de 100% do CDI ganha atratividade com nova tributação de 5% nas LCIs a partir de 2027",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] anote_pt: A data da reunião do Copom em 26 de janeiro de 2027 não consta nas fontes. As fontes mencionam apenas a reunião de dezembro de 2026, sem especificar dia, e não confirmam nenhum encontro em janeiro de 2027.",
+    "[grave] anote_en: Mesmo erro do campo anote_pt: a data da reunião do Copom em 26 de janeiro de 2027 não está confirmada nas fontes.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-16T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-16T00:00:00-03:00) apresentado como próximo passo"
    ]
   }
  ]
