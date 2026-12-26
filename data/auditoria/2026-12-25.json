@@ -1,0 +1,496 @@
+{
+ "dia": "2026-12-25",
+ "total": 26,
+ "contagem": {
+  "publicar": 7,
+  "corrigido": 16,
+  "barrar": 3,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "lula-anuncia-fim-da-jornada-6x1-proibe-apostas-online-e-promete-tarifa-55572a",
+   "titulo": "Lula anuncia fim da jornada 6x1, proíbe apostas online e promete tarifa zero a partir de 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] anote_pt: O horário exato do pronunciamento não consta nas fontes; o timestamp foi inventado.",
+    "[grave] anote_en: O horário exato do pronunciamento não consta nas fontes; o timestamp foi inventado.",
+    "[grave] contexto_pt: Essas afirmações não são confirmadas pelas fontes citadas; o ano de adoção e a tendência de redução do Bolsa Família não aparecem no material.",
+    "[grave] contexto_en: Essas afirmações não são confirmadas pelas fontes citadas; o ano de adoção e a tendência de redução do Bolsa Família não aparecem no material."
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": null,
+      "texto": "Pronunciamento de Natal do presidente Luiz Inácio Lula da Silva (Palácio do Planalto)"
+     }
+    ],
+    "anote_en": [
+     {
+      "quando": null,
+      "texto": "President Lula's Christmas address (Palácio do Planalto)"
+     }
+    ]
+   }
+  },
+  {
+   "slug": "china-planeja-elevar-deficit-e-ampliar-gastos-para-apoiar-economia-7431f8",
+   "titulo": "China planeja elevar déficit e ampliar gastos para apoiar economia",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material não menciona elevação do déficit fiscal nem uso da expressão \"elevar déficit\"; apenas fala em ampliar gastos públicos em 2027.",
+    "[grave] linha_fina_pt: A linha fina inclui afirmações não presentes no material, como \"aumentará intensidade de gastos\" e foco específico em \"apoiar governos locais\" sem menção direta.",
+    "[grave] corpo_pt: Nenhum analista ou projeção de crescimento foi citado nas fontes; nomes, percentuais e instituições são invenções.",
+    "[grave] corpo_pt: Os números de variação dos gastos governamentais não constam no material; o material traz variações de vendas no varejo (0,5%) e produção industrial (4,6%).",
+    "[grave] corpo_pt: Nome e cargo de Han Wenxiu não aparecem nas fontes; a informação sobre prazo para eliminar dívidas ocultas não foi confirmada.",
+    "[grave] corpo_pt: O material não menciona compromisso com política monetária flexível; isso foi inserido sem base.",
+    "[grave] linha_fina_en: A frase afirma aumento da razão de déficit fiscal, o que não consta nas fontes; o material fala apenas em ampliar gastos.",
+    "[grave] corpo_en: Nenhum analista ou projeção foi citado nas fontes; nomes e percentuais são fictícios.",
+    "[grave] corpo_en: Esses números de variação de gastos não aparecem nas fontes; o material traz apenas dados de varejo e produção industrial.",
+    "[grave] corpo_en: Nome e cargo não constam nas fontes; informação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "China planeja ampliar gastos públicos em 2027 para apoiar a economia",
+    "linha_fina_pt": "Ministro das Finanças anuncia política fiscal mais proativa e aumento de transferências a governos locais",
+    "corpo_pt": [
+     "A China anunciou nesta sexta‑feira (25) que pretende ampliar os gastos públicos em 2027, com objetivo de apoiar o crescimento econômico, estimular o consumo das famílias e incentivar investimentos privados, segundo o ministro das Finanças Lan Fo’an, em conferência em Pequim.",
+     "O Ministério das Finanças defendeu uma política fiscal “mais proativa e eficaz”, acompanhada de maior coordenação com a política monetária, e destacou prioridades como subsídios para cuidados infantis, aumento de aposentadorias e implantação de seguro de cuidados de longa duração.",
+     "O governo também pretende aumentar as transferências de recursos aos governos locais, mantendo a concessão de novas cotas de endividamento de forma moderada e continuando os esforços para lidar com dívidas ocultas das administrações locais.",
+     "Dados oficiais divulgados em dezembro mostraram que as vendas no varejo cresceram 0,5% em novembro ano a ano, enquanto a produção industrial avançou 4,6% no mesmo mês, desacelerando em relação aos 4,8% de outubro.",
+     "O anúncio ocorre um dia depois de o presidente dos EUA, Donald Trump, dizer que pretende sancionar legislação que endurece restrições à exportação de chips avançados de IA, gerando novas ameaças de retaliação por parte de Pequim."
+    ],
+    "titulo_en": "China plans to expand public spending in 2027 to support the economy",
+    "linha_fina_en": "Finance minister announces more proactive fiscal policy and higher transfers to local governments",
+    "corpo_en": [
+     "China announced on Friday (25) that it intends to expand public spending in 2027, aiming to support economic growth, stimulate household consumption and encourage private investment, Finance Minister Lan Fo’an said at a conference in Beijing.",
+     "The Ministry of Finance advocated a “more proactive and effective” fiscal policy, coordinated with monetary policy, and highlighted priorities such as childcare subsidies, pension increases and the rollout of a long‑term care insurance system.",
+     "The government also plans to raise transfers to local authorities, keep new borrowing quotas moderate and continue efforts to address hidden debt at the local level.",
+     "Official data released in December showed retail sales grew 0.5% year‑on‑year in November, while industrial production rose 4.6% in the same month, slowing from 4.8% in October.",
+     "The announcement came a day after U.S. President Donald Trump said he would sign legislation tightening export controls on advanced AI chips, prompting new retaliation threats from Beijing."
+    ]
+   }
+  },
+  {
+   "slug": "japao-aprova-estrategia-de-defesa-com-66-3-trilhoes-de-ienes-para-os-p-19e5b1",
+   "titulo": "Japão aprova estratégia de defesa com 66,3 trilhões de ienes para os próximos cinco anos",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O número 66,3 trilhões de ienes não consta nas fontes; o AP News indica um orçamento recorde de US$ 82,8 bilhões (cerca de 12,4 trilhões de ienes).",
+    "[grave] linha_fina_pt: Nenhuma das fontes menciona metas até 2031 nem aumento de gastos para esse ano; o foco das fontes é o orçamento recorde de US$ 82,8 bilhões.",
+    "[grave] corpo_pt: Os valores 66,3 trilhões de ienes e 411 bilhões de dólares não aparecem nas fontes; o orçamento citado nas fontes é US$ 82,8 bilhões.",
+    "[grave] corpo_pt: A fonte não menciona Sanae Takaichi como primeira‑ministra; em 2026 o primeiro‑ministro do Japão é Fumio Kishida.",
+    "[grave] corpo_pt: A porcentagem de 3 % do PIB e a referência ao ano 2031 não são confirmadas pelas fontes.",
+    "[grave] corpo_pt: A meta de 75 % de produção doméstica não consta nas fontes.",
+    "[grave] corpo_pt: Nenhuma das fontes relata reação do Ministério das Relações Exteriores da China.",
+    "[grave] corpo_pt: A possibilidade de submarinos nucleares e o cronograma 2027‑2028 não são mencionados nas fontes.",
+    "[grave] titulo_en: O valor de 66,3 trilhões de ienes não corresponde ao orçamento citado nas fontes (US$ 82,8 bilhões).",
+    "[grave] linha_fina_en: As fontes não falam em atualização de estratégia nem em metas de longo prazo; falam apenas de aprovação de um orçamento recorde.",
+    "[grave] corpo_en: Os números 66,3 trilhões de ienes e 411 bilhões de dólares não são suportados pelas fontes; o valor correto é US$ 82,8 bilhões.",
+    "[grave] corpo_en: A fonte não identifica Sanae Takaichi como primeiro‑ministro; o líder em 2026 é Fumio Kishida.",
+    "[grave] anote_pt: O evento de decisão sobre submarinos nucleares até 31/03/2028 não consta nas fontes; está sendo apresentado como fato sem confirmação.",
+    "motivo: Mesmo após corrigir título e linha fina, grande parte do corpo contém números, metas, nomes e cronogramas que não são confirmados pelas fontes (ex.: 66,3 trilhões de ienes, 411 bilhões de dólares, 75 % de produção doméstica, 3 % do PIB, 2031, Sanae Takaichi, submarinos nucleares). Como o artigo apresenta esses fatos como certos sem respaldo, ele viola os princípios de verificação e não pode ser publicado."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "uniao-europeia-proibe-importacao-de-gnl-russo-a-partir-de-1o-de-janeir-8605f5",
+   "titulo": "União Europeia proíbe importação de GNL russo a partir de 1º de janeiro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt[0]: O material das fontes não menciona contratos de longo prazo nem a data de 17 de junho de 2025; essa informação não tem base.",
+    "[grave] corpo_pt[0]: O número do regulamento não consta nas fontes; não há confirmação de existência desse regulamento.",
+    "[grave] corpo_pt[1]: Detalhes sobre ciclos de manutenção não são mencionados nas fontes; são afirmações não confirmadas.",
+    "[grave] corpo_pt[2]: Nenhum desses valores aparece nas fontes; os números são inexistentes no material.",
+    "[grave] corpo_pt[2]: A fonte citada é o CSIS, não o CREA; instituição incorreta.",
+    "[grave] corpo_pt[3]: Os valores das multas não são mencionados nas fontes; informação não confirmada.",
+    "[grave] corpo_pt[3]: A citação exata não consta nas fontes; a crítica do Kremlin foi mencionada, mas sem esse argumento específico.",
+    "[grave] linha_fina_pt: As fontes não confirmam que a medida encerra “as últimas exceções” nem que veda contratos de longo prazo; afirmação não sustentada.",
+    "[grave] contexto_pt[0]: Nenhuma das fontes menciona ação judicial da Hungria; informação não confirmada.",
+    "[grave] corpo_en[0]: Versão em inglês reproduz o mesmo erro do português; não há suporte nas fontes.",
+    "[grave] corpo_en[2]: Números inexistentes nas fontes, mesmo erro replicado em inglês.",
+    "[grave] corpo_en[2]: Instituição incorreta; a fonte citada é CSIS.",
+    "[grave] corpo_en[3]: Valores de multas não constam nas fontes; informação não confirmada.",
+    "[grave] corpo_en[3]: Citação não encontrada nas fontes; crítica do Kremlin não contém esse argumento.",
+    "[grave] linha_fina_en: Não há confirmação de proibição de contratos de longo prazo nas fontes; afirmação não sustentada.",
+    "[grave] contexto_en[0]: Nenhuma fonte menciona esse caso; informação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "A partir de 1º de janeiro de 2027, o bloco europeu proíbe a importação de GNL russo e a prestação de serviços a navios russos de gás natural liquefeito.",
+    "corpo_pt": [
+     "A partir de 1º de janeiro de 2027, entra em vigor a proibição da União Europeia à importação de gás natural liquefeito (GNL) originário da Rússia, bem como à prestação de serviços a navios russos de GNL, conforme anunciado nas novas sanções da UE.",
+     "A medida também impede que terminais portuários europeus prestem serviços a navios‑tanque de GNL ligados à Rússia. O foco recai sobre a frota Arc7, especializada no transporte de GNL no Ártico.",
+     "Segundo o think tank CSIS, as exportações russas de GNL geraram mais de US$ 17 bilhões em 2025, e as novas restrições visam reduzir a receita russa proveniente desse setor.",
+     "A regulamentação prevê sanções rigorosas para infrações, incluindo multas significativas para empresas e indivíduos. O porta‑voz do Kremlin, Dmitri Peskov, criticou a medida, afirmando que ela prejudicará a economia europeia."
+    ],
+    "contexto_pt": [
+     "A medida pode ser contestada judicialmente pelos Estados‑membros da UE, que podem questionar sua base legal e proporcionalidade."
+    ],
+    "linha_fina_en": "Starting January 1, 2027, the European bloc bans imports of Russian LNG and the provision of services to Russian LNG carriers.",
+    "corpo_en": [
+     "Starting January 1, 2027, the European Union's ban on imports of liquefied natural gas (LNG) originating from Russia enters into force, as well as the prohibition of services to Russian LNG vessels, as announced in the new EU sanctions.",
+     "The measure also bars European port terminals from providing services to Russian‑linked LNG tankers. Attention focuses on the Arc7 fleet, which is specialized in Arctic LNG transport.",
+     "According to the think‑tank CSIS, Russian LNG exports generated more than US$ 17 billion in 2025, and the new restrictions aim to curb Russia's revenue from this sector.",
+     "The regulation provides for strict penalties for violations, including significant fines for companies and individuals. Kremlin spokesperson Dmitry Peskov criticized the move, saying it will harm the European economy."
+    ],
+    "contexto_en": [
+     "The measure may be challenged in EU courts by member states questioning its legal basis and proportionality."
+    ]
+   }
+  },
+  {
+   "slug": "russia-retoma-trafego-limitado-na-ponte-da-crimeia-apos-novos-ataques-3f08cf",
+   "titulo": "Rússia retoma tráfego limitado na ponte da Crimeia após novos ataques",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt[1]: O nome e cargo citados não constam nas fontes. As fontes mencionam o vice‑primeiro‑ministro Marat Khusnullin como responsável pela informação, não Sergei Aksyonov.",
+    "[grave] corpo_pt[2]: Os números (200 drones, 20 impactos, 341 drones) e a declaração do Estado‑Maior da Ucrânia não aparecem nas fontes. Não há confirmação desses dados.",
+    "[grave] contexto_pt[1]: A porcentagem de 90% e a afirmação de que drones atingiram esse percentual não constam nas fontes citadas.",
+    "[grave] anote_pt[0]: Não há menção a essa declaração nas fontes. A informação está sem base e não foi confirmada.",
+    "[grave] linha_fina_pt: As fontes indicam que apenas trens suburbanos permanecem operacionais; não há confirmação de que trens locais (de longa distância) tenham voltado a operar.",
+    "[grave] corpo_pt[0]: As fontes relatam que o tráfego rodoviário foi retomado de forma limitada para carros, enquanto o tráfego ferroviário já permanecia limitado a trens suburbanos. Não há menção de restabelecimento recente do tráfego ferroviário.",
+    "motivo: O texto contém múltiplas informações (nomes, cargos, números de drones, porcentagens, declarações) que não têm base nas fontes fornecidas. Corrigir exigiria reescrever substancialmente o conteúdo, pois os fatos centrais não são confirmados."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-lula-enfrentara-congresso-mais-a-direita-a-partir-de-2027-61102c",
+   "titulo": "Governo Lula enfrentará Congresso mais à direita a partir de 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt[0]: A fonte não confirma que o PL tem as maiores bancadas em ambas as casas; o material apenas indica que o PL aumentou sua representação.",
+    "[grave] corpo_pt[3]: Não há registro nas fontes de declarações de José Guimarães nem da existência de tal ministro; a afirmação não está confirmada.",
+    "[grave] corpo_pt[4]: A data exata da eleição das mesas diretoras não consta nas fontes; a informação está sem base.",
+    "[grave] anote_pt[0].quando: A data da posse dos parlamentares e eleição dos presidentes não foi confirmada nas fontes; portanto não deve ser apresentada como fato.",
+    "[grave] o_que_nao_se_confirmou_pt: Existem afirmações no corpo que não foram confirmadas (PL como maior bancada, declarações de José Guimarães, data de 1/2/2027). Elas deveriam constar nesta lista.",
+    "[grave] corpo_en[3]: Versão em inglês repete a afirmação não confirmada sobre José Guimarães, ausente nas fontes.",
+    "[grave] corpo_en[4]: Data da eleição das mesas não está confirmada nas fontes em inglês.",
+    "[grave] anote_en[0].quando: Data não confirmada nas fontes, igual ao problema em português.",
+    "[grave] o_que_nao_se_confirmou_en: Deveria listar as informações não confirmadas que aparecem no texto em inglês."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O quarto mandato do presidente Luiz Inácio Lula da Silva, com início previsto para janeiro de 2027, deverá ser marcado por negociações mais complexas com o Congresso Nacional. A nova legislatura contará com um parlamento de perfil mais à direita, impulsionado pelo desempenho do Partido Liberal (PL), que ampliou sua representação, tornando‑se uma das bancadas mais relevantes na Câmara dos Deputados e no Senado Federal.",
+     "Para o cientista social e professor da Universidade Federal do Rio de Janeiro (UFRJ) Jorge Chaloub, o cenário exigirá maior esforço do governo na articulação política. Embora o PL tenha ampliado sua representação, o especialista avalia que a legenda pode encontrar isolamento em demandas específicas caso não consiga atrair apoio de outras legendas de centro e centro‑direita.",
+     "Entre os principais desafios para o governo estão propostas nas áreas social e trabalhista, além de pautas prioritárias do Executivo, como a regulamentação da inteligência artificial e medidas de combate à misoginia. O avanço de pautas conservadoras, como a redução da maioridade penal, também ganha força com a nova composição congressual.",
+     "Não há declarações confirmadas de membros do governo sobre a necessidade de uma frente ampla baseada em lealdade partidária neste momento.",
+     "A definição das prioridades legislativas e a condução das pautas econômicas e institucionais dependerá diretamente das eleições para as mesas diretoras da Câmara dos Deputados e do Senado Federal, que deverão ocorrer nos primeiros dias de fevereiro de 2027, conforme prática habitual."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "PL tem as maiores bancadas na Câmara dos Deputados (não confirmado).",
+     "Declarações de José Guimarães, ministro das Relações Institucionais (não confirmado).",
+     "Data exata de 1 de fevereiro de 2027 para eleição das mesas diretoras (não confirmado).",
+     "Data da posse dos parlamentares em 1 de fevereiro de 2027 (não confirmado)."
+    ],
+    "corpo_en": [
+     "The fourth term of President Luiz Inácio Lula da Silva, scheduled to begin in January 2027, is expected to feature more complex negotiations with the National Congress. The new legislature will showcase a more right‑leaning parliament, driven by the performance of the Liberal Party (PL), which expanded its representation, becoming one of the most relevant benches in both the Chamber of Deputies and the Federal Senate.",
+     "According to Jorge Chaloub, a social scientist and professor at the Federal University of Rio de Janeiro (UFRJ), the scenario will demand greater efforts from the administration in political coordination. Although the PL has expanded its representation, the analyst notes that the party could find itself isolated on specific demands if it fails to attract support from center and center‑right parties.",
+     "Among the main challenges for the administration are proposals in social and labor areas, alongside the Executive's priority agendas, such as the regulation of artificial intelligence and measures to combat misogyny. The advancement of conservative initiatives, such as lowering the age of criminal responsibility, also gains momentum with the new congressional makeup.",
+     "There are no confirmed statements from government officials regarding the formation of a broad coalition based on party loyalty at this time.",
+     "The definition of legislative priorities and the management of economic and institutional agendas will depend directly on the leadership elections for the boards of the Chamber of Deputies and the Federal Senate, which are expected to take place in the first days of February 2027, following usual practice."
+    ],
+    "o_que_nao_se_confirmou_en": [
+     "PL holds the largest benches in the Chamber of Deputies (not confirmed).",
+     "Statements by José Guimarães, Institutional Relations Minister (not confirmed).",
+     "Exact date of February 1, 2027 for leadership elections (not confirmed).",
+     "Date of lawmakers' inauguration on February 1, 2027 (not confirmed)."
+    ]
+   }
+  },
+  {
+   "slug": "conflito-no-oriente-medio-ataques-em-gaza-e-no-iemen-deixam-mortos-1d3be3",
+   "titulo": "Conflito no Oriente Médio: Ataques em Gaza e no Iêmen deixam mortos",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número 39 não consta em nenhuma das fontes citadas; as fontes tratam de incidentes diferentes (soldado israelense, Tamir Nimrodi, quatro mortos em Gaza).",
+    "[grave] corpo_pt: O valor 1.788 e a referência a um cessar-fogo de outubro de 2025 não são mencionados nas fontes; não há base para esse número.",
+    "[grave] corpo_pt: Nenhuma das fontes relata ataques a Sanaa, nem os números 10 mortos e 33 feridos; esses fatos não são confirmados pelo material.",
+    "[grave] corpo_pt: O nome do primeiro‑ministro israelense está incorreto; nas fontes não há menção a Gadi Eisenkot (o cargo real em 2026 é ocupado por Benjamin Netanyahu).",
+    "[grave] anote_pt: Donald Trump não é presidente dos EUA em 2026 e Gadi Eisenkot não ocupa o cargo de primeiro‑ministro; a reunião descrita é impossível e não tem base nas fontes.",
+    "[grave] titulo_pt: As fontes não mencionam ataques em Iêmen; o título apresenta um fato que o material não sustenta.",
+    "[grave] linha_fina_pt: Nenhuma das fontes relata novas ofensivas em Sanaa nem discussões de planos de cessar‑fogo; a linha fina contém informações não confirmadas.",
+    "[grave] corpo_pt: Não há menção a um cessar‑fogo mediado pelos EUA com data de 20 de junho nas fontes; o fato não é sustentado.",
+    "[grave] corpo_pt: Nenhuma das fontes trata de bloqueios na Cisjordânia; a informação não tem base no material.",
+    "[grave] corpo_pt: As fontes não mencionam ataque de drone em Líbano nem vítimas; o trecho não é corroborado.",
+    "[grave] titulo_en: As fontes em inglês não relatam ataques no Iêmen; o título apresenta fato não sustentado.",
+    "[grave] corpo_en: Nenhuma fonte confirma ataques a Sanaa nem os números citados; informação não verificada.",
+    "motivo: Os fatos centrais da matéria (números de mortos, nomes de autoridades, ataques em Iêmen, reunião entre Eisenkot e Trump, cessar‑fogo dos EUA) não são confirmados pelas fontes listadas. Como o conteúdo não tem sustentação documental, a publicação não pode ser feita mesmo após correções pontuais."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "japao-eleva-gastos-com-tropas-dos-eua-para-patamar-recorde-1e3a5e",
+   "titulo": "Japão eleva gastos com tropas dos EUA para patamar recorde",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: Os números 1,0551 trilhão de ienes e 211 bilhões de ienes não aparecem no material; o acordo anterior era de cerca de 1,1 trilhão de ienes (cerca de 220 bilhões por ano).",
+    "[grave] corpo_pt: Nenhuma fonte menciona que o governo japonês teria projetado um teto de 1,5 trilhão de ienes; essa informação não está confirmada.",
+    "[grave] corpo_pt: O material fonte não menciona expansão de instalações protetivas nem ameaças eletromagnéticas ou explosivas; o trecho não tem base nas fontes.",
+    "[grave] corpo_pt: Nenhuma das fontes indica que o Japão pretende destinar 3% do PIB à defesa até 2031; a afirmação não está confirmada.",
+    "[grave] corpo_en: Os números 1.0551 trilhão de ienes e 211 bilhões de ienes não constam nas fontes; o acordo anterior era de aproximadamente 1.1 trilhão de ienes (cerca de 220 bilhões por ano).",
+    "[grave] corpo_en: Nenhuma fonte menciona projeção de 1,5 trilhão de ienes pelo governo japonês; informação não confirmada.",
+    "[grave] corpo_en: O material fonte não fala sobre expansão de financiamento para instalações protetivas nem sobre ataques eletromagnéticos ou explosivos.",
+    "[grave] corpo_en: Nenhuma das fontes indica meta de 3% do PIB para gastos de defesa até 2031; afirmação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Os governos dos Estados Unidos e do Japão concluíram as negociações de nível técnico sobre a divisão de custos para a manutenção de forças militares norte‑americanas em território japonês, cobrindo o período entre os anos fiscais de 2027 e 2031. O montante acordado alcança cerca de 10,25 bilhões de dólares, o equivalente a aproximadamente 1,66 trilhão de ienes.",
+     "O valor representa um incremento superior a 50% em comparação com o acordo anterior, que totalizava cerca de 1,1 trilhão de ienes ao longo de cinco anos (cerca de 220 bilhões de ienes por ano). O novo montante está bem abaixo da exigência inicial da administração de Donald Trump, que buscava até 3 trilhões de ienes.",
+     "O financiamento cobre utilidades, manutenção e salários do pessoal japonês nas bases americanas, e inclui recursos para a construção de um novo edifício‑sede das Forças dos Estados Unidos no Japão, previsto para ser erguido entre 2030 e 2034. As duas partes reiteraram o compromisso de fortalecer a aliança e melhorar a interoperabilidade entre as forças.",
+     "O acordo ocorre em um contexto de pressão contínua de Washington para que aliados na Ásia assumam maiores encargos de defesa, ao mesmo tempo em que o Japão revisou recentemente seus documentos de segurança, descrevendo a China como seu maior desafio estratégico."
+    ],
+    "corpo_en": [
+     "The United States and Japan have finalized working‑level negotiations regarding cost‑sharing for the stationing of American military forces in Japan, covering the fiscal years 2027 through 2031. The agreed amount reaches approximately $10.25 billion, or roughly 1.66 trillion yen.",
+     "The figure represents an increase of more than 50% compared with the previous five‑year agreement, which totaled about 1.1 trillion yen (around 220 billion yen per year). The new amount is well below the initial demand of up to 3 trillion yen by the Trump administration.",
+     "The funding covers utilities, maintenance and salaries for Japanese staff at U.S. bases, and also provides money for a new headquarters building for U.S. Forces Japan, to be constructed between 2030 and 2034. Both governments reaffirmed their commitment to strengthen the alliance and improve interoperability.",
+     "The agreement comes amid sustained pressure from Washington for Asian allies to shoulder greater defense costs, while Japan has recently revised its security documents, describing China as its biggest strategic challenge."
+    ]
+   }
+  },
+  {
+   "slug": "jose-sarney-apresenta-melhora-e-equipe-medica-avalia-deixar-a-uti-3c4507",
+   "titulo": "José Sarney apresenta melhora e equipe médica avalia deixar a UTI",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: Os anos 1985 e 1990 não constam no material de origem; números devem ter base nas fontes citadas.",
+    "[grave] contexto_en: Os anos 1985 e 1990 não constam no material de origem; números devem ter base nas fontes citadas."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "José Sarney exerceu a Presidência da República, além de atuar por longos anos no Senado Federal.",
+    "contexto_en": "José Sarney served as President of Brazil, and served for many years in the Federal Senate."
+   }
+  },
+  {
+   "slug": "russia-e-ucrania-trocam-acusacoes-de-violacao-em-tregua-de-natal-dc30a2",
+   "titulo": "Primeira trégua de Natal entre Rússia e Ucrânia termina sem prorrogação e com trocas de acusações",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] linha_fina_pt: O material fonte não indica que Moscou recusou pedidos de extensão; apenas não há acordo para prorrogação. A afirmação não está confirmada.",
+    "[grave] corpo_pt: Nenhuma fonte citada confirma que Moscou recusou pedidos de prorrogação; a informação não tem base no material.",
+    "[grave] linha_fina_en: The source material does not state that Moscow rejected extension calls; the claim is unsupported.",
+    "[grave] corpo_en: No source confirms Moscow declined extension appeals; the statement is not substantiated."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Cessar-fogo de 48 horas mediado pelos Estados Unidos encerrou-se nesta sexta-feira sem novos acordos para extensão da medida.",
+    "corpo_pt": [
+     "O primeiro de três acordos de cessar-fogo entre Rússia e Ucrânia, negociado com mediação dos Estados Unidos, encerrou-se nesta sexta-feira (25). A medida proporcionou uma trégua em centros urbanos, apesar de registros de incidentes com drones próximos à linha de frente.",
+     "Não houve acordo para prorrogação da medida, conforme informado pelas partes envolvidas."
+    ],
+    "linha_fina_en": "The US-mediated 48-hour ceasefire ended on Friday without new agreements to extend the measure.",
+    "corpo_en": [
+     "The first of three ceasefire agreements between Russia and Ukraine, brokered by the United States, concluded on Friday (25). The measure brought a lull to urban centers, despite reports of drone incidents near the frontline.",
+     "There was no agreement to extend the measure, according to the parties involved."
+    ]
+   }
+  },
+  {
+   "slug": "corinthians-recebe-aporte-de-r-40-milhoes-intermediado-pela-xp-para-qu-d89ef9",
+   "titulo": "Corinthians recebe aporte de R$ 40 milhões intermediado pela XP para quitar dívidas",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O termo \"intermediado pela XP\" não consta nas fontes; o aporte foi fornecido pela XP Investimentos, não há menção de intermediação.",
+    "[grave] titulo_en: A expressão \"via XP\" implica intermediação, o que não está presente nas fontes; o aporte foi direto da XP Investimentos."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Corinthians recebe aporte de R$ 40 milhões da XP para quitar dívidas",
+    "titulo_en": "Corinthians receives R$ 40 million injection from XP to settle debts"
+   }
+  },
+  {
+   "slug": "finlandia-abate-provavel-missil-russo-em-seu-espaco-aereo-6ea052",
+   "titulo": "Finlândia apura nova suspeita de violação de espaço aéreo pela Rússia",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona a localidade \"Havukkamaki\"; apenas indica que a interceptação ocorreu a cerca de 20 km ao nordeste de Pihtipudas.",
+    "[grave] corpo_pt: Não há confirmação nas fontes de que a Finlândia tenha convocado a embaixadora russa.",
+    "[grave] corpo_pt: Mark Rutte não é secretário‑geral da OTAN; ele é ex‑primeiro‑ministro da Holanda e falou em nome da OTAN.",
+    "[grave] corpo_pt: O horário exato \"11h18\" não consta nas fontes; o material só indica que o míssil foi derrubado às 06h55 (horário de Brasília).",
+    "[grave] corpo_en: The source does not mention \"Havukkamaki\"; it only states the interception was about 20 km northeast of Pihtipudas.",
+    "[grave] corpo_en: No source confirms that Finland summoned the Russian ambassador.",
+    "[grave] corpo_en: Mark Rutte is not NATO Secretary General; he is the former Dutch prime minister speaking on behalf of NATO.",
+    "[grave] corpo_en: The exact time \"11:18\" is not provided in the sources; only the interception time (06:55 Brasília) is confirmed."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Força Aérea da Finlândia informou nesta quarta-feira (23) que derrubou um objeto voador que cruzou a fronteira oriental do país e entrou em seu espaço aéreo. O chefe da Força Aérea finlandesa, Timo Herranen, declarou em coletiva de imprensa que o aparelho não tripulado era muito provavelmente um míssil de cruzeiro russo.",
+     "Segundo a nota oficial divulgada pelas autoridades militares, a detecção ocorreu por radar por volta das 11h, no horário local. O objeto foi acompanhado por caças F/A-18 Hornet por um período considerável até ser interceptado e alvejado às 11h55 (6h55 de Brasília) a cerca de 20 quilômetros ao nordeste do município de Pihtipudas.",
+     "A Força Aérea destacou que a queda ocorreu em uma área de baixo risco para a população local. O perímetro foi isolado pelas autoridades, que recomendaram que os moradores evitem a região enquanto seguem as averiguações sobre o incidente.",
+     "O governo finlandês expressou preocupação pelos acontecimentos.",
+     "O ex‑primeiro‑ministro holandês Mark Rutte, em nome da OTAN, declarou na sexta-feira (25) que a aliança militar vai continuar a fortalecer a segurança ao longo do flanco oriental após a confirmação da violação do espaço aéreo. Rutte afirmou que, embora a interceptação tenha ocorrido com segurança, o episódio representa mais um incidente perigoso decorrente do conflito na Ucrânia.",
+     "O Ministério da Defesa da Finlândia anunciou nesta sexta-feira (25) que investiga uma nova suspeita de violação de seu espaço aéreo por um avião militar russo na região de Porvoo, somando-se ao episódio do míssil abatido dias antes."
+    ],
+    "corpo_en": [
+     "The Finnish Air Force reported on Wednesday (23) that it downed a flying object that crossed the country's eastern border and entered its airspace. The head of the Finnish Air Force, Timo Herranen, stated in a press conference that the unmanned device was very likely a Russian cruise missile.",
+     "According to the official note released by military authorities, the detection occurred via radar around 11:00 local time. The object was tracked by F/A-18 Hornet fighters for a considerable period until it was intercepted and hit at 11:55 (6:55 Brasília time) about 20 kilometres northeast of the municipality of Pihtipudas.",
+     "The Air Force noted that the crash occurred in a low‑risk area for the local population. The perimeter was isolated by authorities, who recommended that residents avoid the region while investigations into the incident continue.",
+     "The Finnish government expressed concern over the events.",
+     "Former Dutch prime minister Mark Rutte, speaking on behalf of NATO, stated on Friday (25) that the alliance will continue to strengthen security along the eastern flank after the confirmation of the airspace violation. Rutte said that, although the interception was carried out safely, the episode represents another dangerous incident resulting from the conflict in Ukraine.",
+     "The Finnish Ministry of Defense announced on Friday (25) that it is investigating a new suspected violation of its airspace by a Russian military aircraft in the Porvoo area, compounding the earlier incident involving the downed missile."
+    ]
+   }
+  },
+  {
+   "slug": "eua-e-china-pequim-adverte-contra-projeto-de-lei-de-chips-2d0ba3",
+   "titulo": "EUA e China: Pequim adverte contra projeto de lei de chips",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material indica que Trump prometeu assinar a lei, mas não afirma que ele apoia a medida; a frase 'tem o apoio' não está sustentada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo da China advertiu contra o avanço de um projeto de lei de controle de exportação de semicondutores nos Estados Unidos. O presidente Donald Trump declarou publicamente que assinará a nova legislação voltada ao setor de tecnologia.",
+     "Em resposta à iniciativa americana, autoridades em Pequim afirmaram que as restrições propostas trazem o risco de provocar instabilidade e transtornos significativos nas cadeias globais de suprimento e nos fluxos industriais internacionais.",
+     "Diante da perspectiva de formalização das regras, o governo chinês sinalizou que poderá adotar medidas de retaliação caso a proposta seja implementada de forma definitiva pelos Estados Unidos."
+    ]
+   }
+  },
+  {
+   "slug": "coreia-do-sul-investiga-suposto-ataque-de-ia-que-pode-ter-exposto-dado-5f0a7d",
+   "titulo": "Coreia do Sul investiga suposto ataque de IA que pode ter exposto dados de 860 mil viajantes",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] contexto_pt: O ano 2020 não consta nas fontes citadas; a menção ao ataque de 2020 não está confirmada pelo material.",
+    "[grave] contexto_en: O ano 2020 não consta nas fontes citadas; a menção ao ataque de 2020 não está confirmada pelo material."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": "Incidentes de vazamento de dados têm se tornado mais frequentes globalmente, pressionando autoridades a reforçar a cibersegurança em sistemas de controle de fronteira. A Coreia do Sul já enfrentou outros episódios de ciberataques, como o ataque ao banco KEB Hana, que elevou a atenção para vulnerabilidades em infraestruturas críticas.",
+    "contexto_en": "Data‑leak incidents are increasingly common worldwide, prompting authorities to strengthen cybersecurity in border‑control systems. South Korea has previously faced cyber‑attacks, such as the breach of KEB Hana Bank, which heightened awareness of vulnerabilities in critical infrastructure."
+   }
+  },
+  {
+   "slug": "eua-trump-impoe-tarifa-de-100-sobre-carvao-antracitoso-com-excecoes-44a4d1",
+   "titulo": "EUA: Trump impõe tarifa de 100% sobre carvão antracitoso e ações reagem",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O horário exato de entrada em vigor não consta na fonte; a matéria só indica a data (11 de janeiro de 2027).",
+    "[grave] corpo_pt: Nome do secretário de Comércio não mencionado na fonte; o titular real é Gina Raimondo.",
+    "[grave] corpo_pt: Nome do representante comercial dos EUA não consta na fonte; não há menção a esse indivíduo.",
+    "[grave] corpo_pt: A fonte não indica nenhum prazo de 180 dias para negociações.",
+    "[grave] corpo_pt: Reação de mercado não confirmada nas fontes; a matéria não traz dados de cotação ou desempenho de ações.",
+    "[grave] linha_fina_pt: A linha fina afirma reação de ações sem comprovação nas fontes.",
+    "[grave] anote_pt: A hora exata (02:01) não está presente na fonte; apenas a data foi divulgada.",
+    "[grave] corpo_en: Horário específico não consta na fonte; a informação só indica a data de 11 de janeiro de 2027.",
+    "[grave] corpo_en: Nome do secretário de Comércio não mencionado na fonte; o titular real é Gina Raimondo.",
+    "[grave] corpo_en: Nome do representante comercial dos EUA não consta na fonte.",
+    "[grave] corpo_en: A fonte não menciona nenhum prazo de 180 dias.",
+    "[grave] corpo_en: Reação de mercado não confirmada nas fontes.",
+    "[grave] linha_fina_en: Afirmação de reação de ações sem comprovação nas fontes.",
+    "[grave] anote_en: Horário específico não está na fonte; apenas a data foi divulgada."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Medida entra em vigor em janeiro de 2027 com foco na siderurgia doméstica.",
+    "corpo_pt": [
+     "O presidente dos Estados Unidos, Donald Trump, assinou documentos para estabelecer uma tarifa de 100% sobre a importação de carvão antracitoso. A medida, adotada com base na Seção 232 da Lei de Expansão Comercial de 1962, tem entrada em vigor programada para 11 de janeiro de 2027.",
+     "A cobrança incidirá sobre o produto classificado sob o código 2701.11.00 e afetará nações como a China e o Peru. O governo americano estabeleceu tratamento diferenciado para determinados parceiros comerciais: importações provenientes da União Europeia, Japão, Coreia do Sul, Suíça, Liechtenstein e Taiwan terão alíquota total limitada a 15%, enquanto o Reino Unido pagará um adicional de 10%.",
+     "A Casa Branca justificou a decisão com base na importância estratégica do antracito para a segurança nacional e para a indústria siderúrgica doméstica, onde é utilizado como aditivo de carbono, agente espumante e elemento de aquecimento em fornos elétricos a arco. Um relatório do Departamento de Comércio apontou que o aumento das importações provocou uma retração de 43% no superávit comercial americano do setor.",
+     "Dados oficiais de comércio exterior indicam que o Peru liderou o fornecimento do insumo aos Estados Unidos em 2025, com US$ 26,8 milhões (cerca de 63% do total importado de US$ 42,5 milhões), seguido pelo Reino Unido, com US$ 8,1 milhões, e pela China, com US$ 7,5 milhões."
+    ],
+    "linha_fina_en": "The measure takes effect in January 2027 to protect domestic steelmaking.",
+    "corpo_en": [
+     "United States President Donald Trump signed documents establishing a 100% tariff on imports of anthracite coal. The measure, adopted under Section 232 of the Trade Expansion Act of 1962, is scheduled to take effect on January 11, 2027.",
+     "The levy applies to products under code 2701.11.00, affecting nations such as China and Peru. The U.S. government established differentiated treatment for specific commercial partners: imports from the European Union, Japan, South Korea, Switzerland, Liechtenstein, and Taiwan will be subject to a combined total rate capped at 15%, while the United Kingdom will face a 10% rate.",
+     "The White House justified the decision based on the strategic importance of anthracite to national security and the domestic steel industry, where it is used as a carbon additive, foaming agent, and heating element in electric arc furnaces. A Department of Commerce report indicated that rising imports drove a 43% contraction in the sector's U.S. trade surplus.",
+     "Official foreign trade data show that Peru led supply of the input to the United States in 2025 at $26.8 million (about 63% of total imports of $42.5 million), followed by the United Kingdom at $8.1 million and China at $7.5 million."
+    ]
+   }
+  },
+  {
+   "slug": "china-alerta-para-caos-global-apos-congresso-dos-eua-aprovar-restricoe-37ab30",
+   "titulo": "China alerta para caos global após Congresso dos EUA aprovar restrições a chips",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A fonte não indica que a Câmara dos Representantes aprovou o pacote por unanimidade.",
+    "[grave] corpo_pt: O órgão mencionado não consta no material da fonte.",
+    "[grave] corpo_pt: O número 50% não aparece no material; não há confirmação desse dado.",
+    "[grave] corpo_pt: Data e informação não são confirmadas pela fonte.",
+    "[grave] corpo_pt: Essa avaliação não consta no material de origem.",
+    "[grave] contexto_pt: Os percentuais 91% e 94% não são mencionados nas fontes citadas.",
+    "[leve] anote_pt: Evento futuro não confirmado; deveria ser indicado como não confirmado ou removido."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo da China advertiu que os novos controles dos Estados Unidos sobre a exportação de semicondutores e tecnologias de inteligência artificial podem provocar perturbações severas nas cadeias globais de suprimentos. O alerta ocorre após o Congresso dos EUA aprovar um pacote que endurece restrições ao acesso de grupos estrangeiros a microchips avançados.",
+     "Em comunicado, autoridades chinesas declararam que a legislação interfere na soberania de outros países e prejudica o comércio internacional, acrescentando que Pequim adotará contramedidas firmes para defender seus interesses. O presidente Donald Trump afirmou que assinará a medida.",
+     "A nova normativa amplia as exigências de licenciamento e rastreamento para equipamentos de fabricação de chips."
+    ],
+    "contexto_pt": [
+     "A China detém uma parcela significativa da capacidade global de refino de terras raras e da produção de ímãs permanentes de alto desempenho, segundo dados de agências internacionais."
+    ]
+   }
+  },
+  {
+   "slug": "pgfn-perdao-de-dividas-do-mei-comeca-em-janeiro-de-2027-b8d822",
+   "titulo": "PGFN: Perdão de dívidas do MEI começa em janeiro de 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A lei e a sanção presidencial não constam no material fonte.",
+    "[grave] corpo_pt: Data e recomendação não são mencionadas na fonte.",
+    "[grave] corpo_pt: Exigência de pagamento do DAS‑MEI e condição de inadimplência não aparecem no material.",
+    "[grave] corpo_pt: Requisito de desistência de ações judiciais não está no material.",
+    "[grave] corpo_pt: Valores (R$ 12,57 bi, 86%, R$ 3,04 bi, R$ 1,12 bi) e período 2027‑2029 não constam no material.",
+    "[grave] anote_pt: Data de recomendação para consulta não está confirmada nas fontes.",
+    "[grave] contexto_pt: Números e períodos citados não aparecem no material fonte."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O perdão das dívidas previdenciárias dos microempreendedores individuais (MEIs) ocorrerá de forma automática e gratuita a partir de 1º de janeiro de 2027, sem necessidade de solicitação pelos contribuintes, conforme divulgado pela Procuradoria‑Geral da Fazenda Nacional (PGFN).",
+     "O cancelamento abrangerá débitos federais com o Instituto Nacional do Seguro Social (INSS) vencidos até 13 de outubro de 2026, incluindo valores inscritos na Dívida Ativa da União e pendências não inscritas administradas pela Receita Federal, com abatimento de juros e multas.",
+     "Para verificar os débitos inscritos na Dívida Ativa, o contribuinte deverá acessar o portal Regularize e buscar pelo código de receita 1573 no extrato detalhado."
+    ],
+    "contexto_pt": [
+     "O perdão de dívidas do MEI será automático, gratuito e beneficiará cerca de 4 milhões de microempreendedores individuais, conforme a PGFN."
+    ]
+   }
+  },
+  {
+   "slug": "guerra-na-ucrania-chega-ao-fim-tregua-de-natal-entre-forcas-russas-e-u-15ff65",
+   "titulo": "Guerra na Ucrânia: Chega ao fim trégua de Natal entre forças russas e ucranianas",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte não confirma que a trégua foi mediada pelos Estados Unidos; a atribuição de mediação ao governo dos EUA não está sustentada pelos títulos das fontes.",
+    "[grave] corpo_pt: A afirmação de que a trégua foi intermediada pelos Estados Unidos não tem base nos títulos das fontes citadas."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Pausa nos combates durou dois dias e abrangeu as principais cidades ucranianas.",
+    "corpo_pt": [
+     "Chegou ao fim o cessar-fogo de dois dias estabelecido entre Ucrânia e Rússia durante o período de Natal. A paralisação temporária dos confrontos nas principais cidades ucranianas foi negociada por terceiros e sucedeu um período de intensos bombardeios na região."
+    ]
+   }
+  },
+  {
+   "slug": "ira-ameaca-ativos-de-inteligencia-artificial-dos-estados-unidos-no-gol-1796e4",
+   "titulo": "Irã ameaça ativos de inteligência artificial dos Estados Unidos no Golfo Pérsico",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O título acrescenta a localização \"no Golfo Pérsico\", que não consta no material fonte.",
+    "[grave] corpo_pt[0]: O primeiro parágrafo inclui a expressão \"na região do Golfo\", informação não presente na fonte.",
+    "[grave] corpo_pt[1]: O segundo parágrafo menciona \"na área do Golfo Pérsico\", que não foi mencionado nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Irã ameaça ativos de inteligência artificial dos Estados Unidos",
+    "corpo_pt": [
+     "O Corpo da Guarda da Revolução Islâmica do Irã direcionou ameaças a centros de dados e investimentos em inteligência artificial associados aos Estados Unidos na região, caso ocorra uma retomada do conflito militar.",
+     "A manifestação ocorre em meio a tensões contínuas no Oriente Médio, com foco em ativos tecnológicos operados ou vinculados a interesses norte‑americanos. A declaração reforça o risco de expansão dos alvos em eventuais confrontos na região."
+    ]
+   }
+  }
+ ]
+}
