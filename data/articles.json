@@ -87126,6 +87126,12 @@
     "titulo": "Why are tensions high between the US and Cuba right now?",
     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "China says US must ‘stop threatening Cuba’",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -90830,6 +90836,12 @@
     "titulo": "IDF says hostage Tamir Nimrodi likely killed in Israeli strike in October 2023",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lZllVTzNMVl83TWJwX0xLeExNVk4zLTBpZ1czbVJFaHJWMVllTk5JVlhYRzU1NTdBNm5XTFlsU2xDUVNUdHFFZ29xQk54YXo0M1lzbGQ3d3psUXlwT2ZFUUJWaXRCMmZ5QkZURTB3?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Israeli fire kills at least four people in Gaza, and other Mideast news",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -93141,6 +93153,119 @@
     "nome": "Yonhap News Agency",
     "titulo": "Lee says S. Korea began process to build nuclear-powered submarines",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VMTlLMGMySFh4UUFJU29SQjlGUWhzN28xS0tfeHMwSE5yTk9YOERzeDF4YUxaS1pZVG85U3FEZ3R2Y3I1bUlfRGtXcC1SMkRSbkpmYnB0NFRPQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "s-p-global-rebaixa-rating-da-nvidia-para-ab5436",
+  "slug": "s-p-global-rebaixa-rating-da-nvidia-para-aa-e-cita-falhas-de-governanc-ab5436",
+  "publicado_em": "2026-12-26T11:19:36Z",
+  "atualizado_em": "2026-12-26T11:19:36Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "S&P Global Ratings",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "S&P Global rebaixa rating da Nvidia para AA- e cita falhas de governança e controle",
+   "linha_fina": "Agência reduziu a nota de crédito de longo prazo da fabricante de chips, apontando escândalos de gestão e investigações sobre controles de exportação.",
+   "corpo": [
+    "A S&P Global Ratings rebaixou o rating de crédito de emissor de longo prazo da Nvidia de 'AA' para 'AA-', atribuindo perspectiva negativa à fabricante de chips. O rating de curto prazo e as notas de commercial paper da companhia permaneceram inalterados em 'A-1+'.",
+    "A decisão foi motivada por preocupações em torno da estrutura de gestão e governança corporativa da empresa. A agência apontou deficiências na supervisão executiva e na gestão de riscos, citando falhas nos controles internos que envolveram o executivo-chefe Jensen Huang.",
+    "Além das questões internas de governança, a S&P destacou investigações federais e estaduais relacionadas a controles de exportação para a China e revisões em remessas de produtos controlados para Taiwan. Em decorrência disso, o modificador de gestão e governança da companhia foi revisado de neutro para moderadamente negativo.",
+    "O rebaixamento ocorre em um momento de maior rigor regulatório no setor tecnológico. Recentemente, o Congresso dos Estados Unidos aprovou novas legislações de controle de exportação, como a Export Controls Modernization Act e a MATCH Act, com o objetivo de restringir o acesso chinês a semicondutores avançados e equipamentos de fabricação.",
+    "No mercado financeiro, a movimentação coincidiu com perdas generalizadas nas bolsas americanas e uma forte desvalorização em índices do setor de semicondutores, refletindo a cautela de investidores diante dos riscos regulatórios e de governança que cercam a cadeia de suprimentos de inteligência artificial."
+   ],
+   "por_que_importa": "Alterações em classificações de risco de grandes empresas tecnológicas afetam o custo de captação de recursos no mercado de crédito e moldam a percepção de risco de contraparte para fornecedores e credores em todo o setor de inteligência artificial.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Conclusão de investigações oficiais sobre controles de exportação.",
+    "Efeito final do rebaixamento sobre acordos financeiros e garantias de longo prazo da companhia."
+   ],
+   "anote": [],
+   "entenda": [
+    "Rating de crédito é a nota atribuída por agências especializadas para medir a capacidade de uma empresa ou governo honrar seus compromissos financeiros."
+   ],
+   "contexto": [
+    "O escândalo corporativo envolvendo a liderança da Nvidia incluiu a renúncia temporária do diretor-presidente Jensen Huang e sua posterior recondução ao cargo semanas depois."
+   ]
+  },
+  "en": {
+   "titulo": "S&P Global Downgrades Nvidia Rating to AA- Amid Governance and Export Concerns",
+   "linha_fina": "Credit rating agency lowered the chipmaker's long-term rating, pointing to management scandals and export control investigations.",
+   "corpo": [
+    "S&P Global Ratings lowered NVIDIA Corp.'s long-term issuer credit rating from 'AA' to 'AA-', assigning a negative outlook to the chip manufacturer. The short-term issuer credit rating and commercial paper rating were kept at 'A-1+'.",
+    "The downgrade was driven by concerns regarding the company's management and governance framework. The agency cited deficiencies in executive oversight and risk management, highlighting internal control weaknesses involving Chief Executive Officer Jensen Huang.",
+    "In addition to internal governance issues, S&P pointed to federal and state investigations regarding export controls to China and reviews of shipments of controlled products to Taiwan. Consequently, the company's management and governance modifier was revised from neutral to moderately negative.",
+    "The rating action unfolds amid heightened regulatory scrutiny in the technology sector. The U.S. Congress recently passed new export control legislation, including the Export Controls Modernization Act and the MATCH Act, aimed at limiting China's access to advanced semiconductors and manufacturing equipment.",
+    "In financial markets, the credit action coincided with broad losses across U.S. stock exchanges and steep declines in semiconductor sector indexes, reflecting investor caution over regulatory and governance risks surrounding the artificial intelligence supply chain."
+   ],
+   "por_que_importa": "Changes in credit ratings for major technology companies influence capital-raising costs in debt markets and shape counterparty risk perceptions for suppliers and lenders across the artificial intelligence sector.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Conclusion of official investigations regarding export controls.",
+    "Final impact of the downgrade on the company's long-term financing agreements and guarantees."
+   ],
+   "anote": [],
+   "entenda": [
+    "A credit rating is an assessment assigned by specialized agencies to measure a company's or government's ability to meet its financial obligations."
+   ],
+   "contexto": [
+    "Corporate governance issues at Nvidia included the temporary resignation of CEO Jensen Huang and his subsequent reinstatement to the role weeks later."
+   ]
+  },
+  "chapeu": {
+   "pt": "Tecnologia",
+   "en": "Technology"
+  },
+  "empresa": null,
+  "tags": [
+   "nvidia",
+   "sp",
+   "chips",
+   "mercados",
+   "eua",
+   "china"
+  ],
+  "entidades": [
+   "Nvidia",
+   "S&P Global Ratings",
+   "Jensen Huang",
+   "Congresso dos Estados Unidos"
+  ],
+  "foto": {
+   "id": "chips-semicondutores",
+   "arquivo": "chips-semicondutores.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Disco de silício com chips (semicondutores, tecnologia)",
+   "credito": "Foto: DrHughManning / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Semiconductor_Wafer_of_Microelectronics.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Os recados da S&P ao rebaixar o rating da Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXlCRzd4dEEwSUw0MEhmdHVXT2Q3TEJfN0Ntckx3NWlrZGxGME9YRzR3NmZ1S2w1clZEMjhkSGp5ZnVhVGswdTl1Z2swSjRTZDMxdjJxcl9wOWtTdHUwTWFkMFBSdzhwdkUxTVRza2tYUXJKRllpdTBWMUNJc3V2eXdBVFNheE00TEFEOFMtRXlHcXFtZm8tWUJaTXVGZmFBSmpVWlpIbDVoa3ZlLV9OUA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BPMoney",
+    "titulo": "S&P corta rating da Nvidia e cita falhas de governança ligadas a escândalos de Huang",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblY3MXZzY1VleHZyemlxdEhOVllVdjdVU1VLcTRWMXdoT094d1ZwSFlWeUtKM2ZkcTBSTlpUZDVJZzJWM3B2NE9YaU44Y3pyaUFpUUhCSkZqeDVfUGJiaVAzS21JUXkyTW9reVB5UXlYM2xpenZOaW9VOEFKdDY2RmlQN1Vnd3I3dVZsUUhNVk0xcDZpSEdmTlNnRGVMdw?oc=5",
     "tipo": "checagem"
    }
   ],
