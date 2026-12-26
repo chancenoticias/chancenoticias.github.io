@@ -93126,7 +93126,7 @@
   "id": "s-p-global-rebaixa-rating-da-nvidia-para-ab5436",
   "slug": "s-p-global-rebaixa-rating-da-nvidia-para-aa-e-cita-falhas-de-governanc-ab5436",
   "publicado_em": "2026-12-26T11:19:36Z",
-  "atualizado_em": "2026-12-26T11:19:36Z",
+  "atualizado_em": "2026-12-26T12:23:56Z",
   "tema": "mercados",
   "regiao": "mundo",
   "relevancia": 7,
@@ -93139,14 +93139,14 @@
   "origem": "S&P Global Ratings",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "S&P Global rebaixa rating da Nvidia para AA- e cita falhas de governança e controle",
-   "linha_fina": "Agência reduziu a nota de crédito de longo prazo da fabricante de chips, apontando escândalos de gestão e investigações sobre controles de exportação.",
+   "titulo": "S&P Global rebaixa rating da Nvidia para AA- com perspectiva negativa após falhas de governança",
+   "linha_fina": "Agência reduziu a nota de crédito de longo prazo da fabricante de chips, citando deficiências nos controles internos e investigações sobre conformidade.",
    "corpo": [
     "A S&P Global Ratings rebaixou o rating de crédito de emissor de longo prazo da Nvidia de 'AA' para 'AA-', atribuindo perspectiva negativa à fabricante de chips. O rating de curto prazo e as notas de commercial paper da companhia permaneceram inalterados em 'A-1+'.",
     "A decisão foi motivada por preocupações em torno da estrutura de gestão e governança corporativa da empresa. A agência apontou deficiências na supervisão executiva e na gestão de riscos, citando falhas nos controles internos que envolveram o executivo-chefe Jensen Huang.",
     "Além das questões internas de governança, a S&P destacou investigações federais e estaduais relacionadas a controles de exportação para a China e revisões em remessas de produtos controlados para Taiwan. Em decorrência disso, o modificador de gestão e governança da companhia foi revisado de neutro para moderadamente negativo.",
-    "O rebaixamento ocorre em um momento de maior rigor regulatório no setor tecnológico. Recentemente, o Congresso dos Estados Unidos aprovou novas legislações de controle de exportação, como a Export Controls Modernization Act e a MATCH Act, com o objetivo de restringir o acesso chinês a semicondutores avançados e equipamentos de fabricação.",
-    "No mercado financeiro, a movimentação coincidiu com perdas generalizadas nas bolsas americanas e uma forte desvalorização em índices do setor de semicondutores, refletindo a cautela de investidores diante dos riscos regulatórios e de governança que cercam a cadeia de suprimentos de inteligência artificial."
+    "No mercado financeiro, a movimentação coincidiu com perdas generalizadas nas bolsas americanas e uma forte desvalorização em índices do setor de semicondutores, com o Philadelphia Semiconductor Index registrando queda superior a 6% durante o pregão em Nova York.",
+    "O rebaixamento ocorre em um momento de maior rigor regulatório no setor tecnológico. Recentemente, o Congresso dos Estados Unidos aprovou novas legislações de controle de exportação, como a Export Controls Modernization Act e a MATCH Act, com o objetivo de restringir o acesso chinês a semicondutores avançados e equipamentos de fabricação."
    ],
    "por_que_importa": "Alterações em classificações de risco de grandes empresas tecnológicas afetam o custo de captação de recursos no mercado de crédito e moldam a percepção de risco de contraparte para fornecedores e credores em todo o setor de inteligência artificial.",
    "o_que_nao_se_confirmou": [],
@@ -93164,28 +93164,28 @@
    ]
   },
   "en": {
-   "titulo": "S&P Global Downgrades Nvidia Rating to AA- Amid Governance and Export Concerns",
-   "linha_fina": "Credit rating agency lowered the chipmaker's long-term rating, pointing to management scandals and export control investigations.",
+   "titulo": "S&P Global Downgrades Nvidia to AA- With Negative Outlook Amid Governance Failures",
+   "linha_fina": "The agency lowered the long-term credit rating of the chipmaker, citing internal control deficiencies and compliance investigations.",
    "corpo": [
-    "S&P Global Ratings lowered NVIDIA Corp.'s long-term issuer credit rating from 'AA' to 'AA-', assigning a negative outlook to the chip manufacturer. The short-term issuer credit rating and commercial paper rating were kept at 'A-1+'.",
-    "The downgrade was driven by concerns regarding the company's management and governance framework. The agency cited deficiencies in executive oversight and risk management, highlighting internal control weaknesses involving Chief Executive Officer Jensen Huang.",
-    "In addition to internal governance issues, S&P pointed to federal and state investigations regarding export controls to China and reviews of shipments of controlled products to Taiwan. Consequently, the company's management and governance modifier was revised from neutral to moderately negative.",
-    "The rating action unfolds amid heightened regulatory scrutiny in the technology sector. The U.S. Congress recently passed new export control legislation, including the Export Controls Modernization Act and the MATCH Act, aimed at limiting China's access to advanced semiconductors and manufacturing equipment.",
-    "In financial markets, the credit action coincided with broad losses across U.S. stock exchanges and steep declines in semiconductor sector indexes, reflecting investor caution over regulatory and governance risks surrounding the artificial intelligence supply chain."
+    "S&P Global Ratings lowered NVIDIA Corp.'s long-term issuer credit rating from 'AA' to 'AA-' with a negative outlook. The short-term issuer credit rating and commercial paper rating remained unchanged at 'A-1+.'",
+    "The decision was driven by concerns surrounding the company's management and corporate governance framework. The agency pointed to executive oversight and risk management deficiencies, citing internal control failures involving CEO Jensen Huang.",
+    "In addition to internal governance issues, S&P highlighted federal and state investigations related to export controls for China and reviews of shipments of controlled products to Taiwan. Consequently, the company's management and governance modifier was revised from neutral to moderately negative.",
+    "In financial markets, the move coincided with broad losses across U.S. stock exchanges and a sharp decline in semiconductor sector indices, with the Philadelphia Semiconductor Index dropping over 6% during the trading session in New York.",
+    "The downgrade comes amid heightened regulatory scrutiny in the technology sector. The U.S. Congress recently passed new export control legislation, such as the Export Controls Modernization Act and the MATCH Act, aimed at restricting China's access to advanced semiconductors and manufacturing equipment."
    ],
-   "por_que_importa": "Changes in credit ratings for major technology companies influence capital-raising costs in debt markets and shape counterparty risk perceptions for suppliers and lenders across the artificial intelligence sector.",
+   "por_que_importa": "Changes in credit ratings for major tech companies affect borrowing costs in credit markets and shape counterparty risk perceptions for suppliers and creditors throughout the artificial intelligence sector.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
     "Conclusion of official investigations regarding export controls.",
-    "Final impact of the downgrade on the company's long-term financing agreements and guarantees."
+    "Final effect of the downgrade on the company's financial agreements and long-term guarantees."
    ],
    "anote": [],
    "entenda": [
-    "A credit rating is an assessment assigned by specialized agencies to measure a company's or government's ability to meet its financial obligations."
+    "A credit rating is a grade assigned by specialized agencies to measure a company's or government's ability to honor its financial commitments."
    ],
    "contexto": [
-    "Corporate governance issues at Nvidia included the temporary resignation of CEO Jensen Huang and his subsequent reinstatement to the role weeks later."
+    "The corporate scandal involving Nvidia's leadership included the temporary resignation of CEO Jensen Huang and his subsequent reinstatement to the position weeks later."
    ]
   },
   "chapeu": {

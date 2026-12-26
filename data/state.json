@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-26",
-  "chamadas": 56,
-  "com_busca": 2
+  "chamadas": 67,
+  "com_busca": 3
  },
  "editorial": {
   "pendentes": {
@@ -6387,57 +6387,49 @@
   "db001179c3563099": "2026-12-26T11:17:31Z",
   "6432b58c187089dc": "2026-12-26T11:17:31Z",
   "085906ff274181d8": "2026-12-26T11:17:31Z",
-  "d7278cb5560ef5d9": "2026-12-26T12:16:26Z",
-  "0016203efde0f009": "2026-12-26T12:16:27Z",
-  "4928a073b70b0d16": "2026-12-26T12:16:27Z",
-  "44ff569ce680061e": "2026-12-26T12:16:31Z",
-  "d76b064aabe63fd5": "2026-12-26T12:16:31Z",
-  "6b37e8e41f0e3f41": "2026-12-26T12:16:31Z",
-  "1aa50276ef1b7ffd": "2026-12-26T12:16:31Z",
-  "d8660b3e44898ab2": "2026-12-26T12:16:31Z",
-  "58c504a52100fff6": "2026-12-26T12:16:31Z",
-  "01d1b8109e3078a7": "2026-12-26T12:16:31Z",
-  "226fe732b185da16": "2026-12-26T12:16:31Z",
-  "0edda2b09fa9572a": "2026-12-26T12:16:32Z",
-  "84a28fca241783af": "2026-12-26T12:16:32Z",
-  "e087f5cb4f31e81f": "2026-12-26T12:16:32Z",
-  "276162caa0ef4b41": "2026-12-26T12:16:32Z",
-  "2f198ac77eb21c35": "2026-12-26T12:16:32Z",
-  "9fbe6b773452ef7c": "2026-12-26T12:16:32Z",
-  "02b99807e19a904f": "2026-12-26T12:16:32Z",
-  "cc81a876d69ae0ea": "2026-12-26T12:16:32Z",
-  "129eef4eea8f6179": "2026-12-26T12:16:32Z",
-  "637c4d8522b6e283": "2026-12-26T12:16:32Z",
-  "a0f5ac9a3a8fb052": "2026-12-26T12:16:32Z",
-  "31b4e2387871db4c": "2026-12-26T12:16:32Z",
-  "79ffe4755869d87f": "2026-12-26T12:16:32Z",
-  "c979b59ef8f2bf32": "2026-12-26T12:16:32Z",
-  "f03b9aaa3ae981cf": "2026-12-26T12:16:32Z",
-  "4c2fec908848d064": "2026-12-26T12:16:32Z",
-  "d532317b5db13620": "2026-12-26T12:16:32Z",
-  "0e5a4bf328691227": "2026-12-26T12:16:32Z",
-  "40f044ad2878d7ac": "2026-12-26T12:16:32Z",
-  "6a6ec7f50096f035": "2026-12-26T12:16:32Z",
-  "0d181d91052c5a94": "2026-12-26T12:16:32Z",
-  "d969969b2cc6e929": "2026-12-26T12:16:32Z",
-  "4e82f5af37046f08": "2026-12-26T12:16:32Z",
-  "d81e57eefc52e9e4": "2026-12-26T12:16:32Z",
-  "0dffb89e3e5a8b96": "2026-12-26T12:16:33Z",
-  "08c6935386def07f": "2026-12-26T12:16:33Z",
-  "0971d1830b92dc35": "2026-12-26T12:16:33Z",
-  "3640a8274c5ecb15": "2026-12-26T12:16:33Z",
-  "1836e64a6a2e277d": "2026-12-26T12:16:33Z",
-  "c0ee692aff7edfcf": "2026-12-26T12:16:33Z",
-  "d47c1f9260903426": "2026-12-26T12:16:33Z",
-  "35694651d7523e93": "2026-12-26T12:16:33Z",
-  "dbf991f6e4b9941f": "2026-12-26T12:16:34Z",
-  "2cda88aed0f1a6fe": "2026-12-26T12:16:34Z",
-  "b25644cea310d395": "2026-12-26T12:16:34Z",
-  "39c34cfe90e8d4e8": "2026-12-26T12:16:34Z",
-  "2378a4a121f98651": "2026-12-26T12:16:34Z",
-  "77fa5896b2cab7fa": "2026-12-26T12:16:34Z",
-  "f463dab114910d6d": "2026-12-26T12:16:34Z",
-  "32e7ecd025e1b5e4": "2026-12-26T12:16:34Z"
+  "d7278cb5560ef5d9": "2026-12-26T12:18:06Z",
+  "0016203efde0f009": "2026-12-26T12:18:07Z",
+  "4928a073b70b0d16": "2026-12-26T12:18:07Z",
+  "44ff569ce680061e": "2026-12-26T12:18:09Z",
+  "d76b064aabe63fd5": "2026-12-26T12:18:09Z",
+  "6b37e8e41f0e3f41": "2026-12-26T12:18:09Z",
+  "1aa50276ef1b7ffd": "2026-12-26T12:18:09Z",
+  "d8660b3e44898ab2": "2026-12-26T12:18:09Z",
+  "58c504a52100fff6": "2026-12-26T12:18:09Z",
+  "01d1b8109e3078a7": "2026-12-26T12:18:09Z",
+  "226fe732b185da16": "2026-12-26T12:18:10Z",
+  "0edda2b09fa9572a": "2026-12-26T12:18:10Z",
+  "84a28fca241783af": "2026-12-26T12:18:10Z",
+  "e087f5cb4f31e81f": "2026-12-26T12:18:10Z",
+  "2f198ac77eb21c35": "2026-12-26T12:18:10Z",
+  "276162caa0ef4b41": "2026-12-26T12:18:10Z",
+  "9fbe6b773452ef7c": "2026-12-26T12:18:10Z",
+  "02b99807e19a904f": "2026-12-26T12:18:10Z",
+  "cc81a876d69ae0ea": "2026-12-26T12:18:10Z",
+  "129eef4eea8f6179": "2026-12-26T12:18:10Z",
+  "637c4d8522b6e283": "2026-12-26T12:18:10Z",
+  "a0f5ac9a3a8fb052": "2026-12-26T12:18:10Z",
+  "31b4e2387871db4c": "2026-12-26T12:18:10Z",
+  "79ffe4755869d87f": "2026-12-26T12:18:10Z",
+  "c979b59ef8f2bf32": "2026-12-26T12:18:10Z",
+  "b6b52914d02e544a": "2026-12-26T12:18:10Z",
+  "d532317b5db13620": "2026-12-26T12:18:10Z",
+  "6a6ec7f50096f035": "2026-12-26T12:18:10Z",
+  "0d181d91052c5a94": "2026-12-26T12:18:10Z",
+  "d969969b2cc6e929": "2026-12-26T12:18:10Z",
+  "4e82f5af37046f08": "2026-12-26T12:18:10Z",
+  "d81e57eefc52e9e4": "2026-12-26T12:18:11Z",
+  "05273e49fd6f1db9": "2026-12-26T12:18:11Z",
+  "8d35a814df06b94f": "2026-12-26T12:18:11Z",
+  "c0ee692aff7edfcf": "2026-12-26T12:18:11Z",
+  "dbf991f6e4b9941f": "2026-12-26T12:18:11Z",
+  "2cda88aed0f1a6fe": "2026-12-26T12:18:11Z",
+  "b25644cea310d395": "2026-12-26T12:18:11Z",
+  "39c34cfe90e8d4e8": "2026-12-26T12:18:11Z",
+  "2378a4a121f98651": "2026-12-26T12:18:11Z",
+  "77fa5896b2cab7fa": "2026-12-26T12:18:11Z",
+  "f463dab114910d6d": "2026-12-26T12:18:11Z",
+  "32e7ecd025e1b5e4": "2026-12-26T12:18:11Z"
  },
  "pool": [
   {
@@ -6465,18 +6457,6 @@
    "region": "mundo"
   },
   {
-   "id": "4a5105fc677be54d",
-   "title": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/sou-o-primeiro-a-ir-embora-diz-ceo-da-pague-menos-apos-ampliar-escala-5x2.shtml",
-   "summary": "Após usar tecnologia para implementar a jornada 5x2 sem necessidade de contratações extraordinárias , a Pague Menos ampliou a medida ao adotar o que chama de superfolga, que são três dias consecutivos de descanso -sempre aos sábados, domingos e segundas-feiras- a cada seis semanas. Além disso, a empresa implementou a short friday , horário mais curto às sextas-feiras, na sede da companhia em Fortaleza (CE). Leia mais (12/26/2026 - 07h00)",
-   "date": "2026-12-26T10:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7595cec299b0965d",
    "title": "Imóvel em 2027: preço negociável, mas juros seguem altos",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczVFUS0tRzVVQmp0dk1QVjJ6eVN3MkRid0VwUFVZbWdnYnRETUZ2Tml1bVowaUVuUWxkWHdhWXcybnUxRXVwaHVqaFI1ZXlIeEJ5cFlIUk1sOU80WVI0WVU1UWlOSUlJVEhPYnJ4bGZCS0pkSUt3Mk02VVV5T2c5MWI5cXN0aDk4ZmVsMjRaUzAtLUU?oc=5",
@@ -6501,18 +6481,6 @@
    "region": "brasil"
   },
   {
-   "id": "ee212eff23316932",
-   "title": "Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTBoSHpPWE5MZGdPZG9RLVkyWWtlc1BNZTE3cU04LTVaZzhjLUpFd05SQ2Uwajc3RFQ1Qk1ibUh1M2w2NnB5SHBoXzlmWFN5eHhWY1BUWi1VTi1pT0RYX0tMRFJ6U3dMelB1V2pjbTE1cHdjRFdMb0hxbExsTjJRY09WME9IcmFhQW5rUF8yaU9WNG0zVTNLdTZxbHdVWE0?oc=5",
-   "summary": "Congress' outgoing budget scorekeeper expects US will solve fiscal impasse. It's just unclear when AP News",
-   "date": "2026-12-26T11:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "7194ff820f458e62",
    "title": "South Korean president says nuclear submarine plan is advancing, but US fuel deal unresolved",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWJWWmZ1YVl2b3p0VHh4U3ZxS1RIR0tmaGlVblh6V05UQnJtSko0RklCb3FTYWowejZidldoSV9BaHh5eU9USmFETUZNSjdmN0VUMEoyektTMzlTaW45eUVfWlpiTTV6TjZlRzZoUVFuZy1wbjY4NmZma3ZlXzJONWt5ZHlRZTUwVmNOWTZwbkpkUjdxSTU0TVRSbG1iUQ?oc=5",
@@ -6521,18 +6489,6 @@
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "052a2f33638f2292",
-   "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "link": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-   "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
-   "date": "2026-12-26T08:00:16Z",
-   "publisher": "The Guardian Business",
-   "feed": "The Guardian Business",
-   "tier": "B",
    "lang": "en",
    "region": "mundo"
   },
@@ -6571,82 +6527,10 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "d8660b3e44898ab2",
-   "title": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNelFOdkZvTks4VmxlWVNKdTZoZFM4ZThvc09jem12OGRDV1dxbkhzZjlrellFMk9wOHN0VnNXQWpVZGlCY2UzeTJnT29lalBHcExYX1JjNjZXRFBNVFp3NG5wOFlPcHJnYUp3ZEtWaklNX2dOTDNDU3R3aUFJNWVqbTRGWGVOcGhDeUtxam91ajREbzB4TURQRUU3ZGtZV0QzTmpTNlI2S05KbVJfd0dEdlpNaVZIaU5sUjg4Sl9TQlp0LUNnYmxTVXJtRldaTTRwZGN4RkZBUmQ2UXhZUjQzcdIB7wFBVV95cUxPU21xQU5hSnRQSEhUVkNLYXpvY054M1dnRmViZTI4NXdFMWxsS0d5VzdYcXlqM1BMYW5YLXc0UUV6aXhHbFpzRXFlZTZuZFFhR0lVZld0RnZobXZ2Y2pTNVZpQkh5eklrdnlRM1pvaURjUVBZVVluVkpGR3NhN0xTUTB5anRld1FqaDdjWkxySlgwYmtVNGRvbUFETkNEcEZpVXhsaXZ1SkdfOGVlTnB0UTlucWd0TXk2TzJQQmJuZzQ0MWdzRVREcFRUTG96UVlXRWFMRjFHV21HMFowajZqQXE1QnczUVVfRnIwS3JjYw?oc=5",
-   "summary": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro Valor Econômico",
-   "date": "2026-12-26T11:18:34Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "58c504a52100fff6",
-   "title": "Os recados da S&P ao rebaixar o rating da Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLXlCRzd4dEEwSUw0MEhmdHVXT2Q3TEJfN0Ntckx3NWlrZGxGME9YRzR3NmZ1S2w1clZEMjhkSGp5ZnVhVGswdTl1Z2swSjRTZDMxdjJxcl9wOWtTdHUwTWFkMFBSdzhwdkUxTVRza2tYUXJKRllpdTBWMUNJc3V2eXdBVFNheE00TEFEOFMtRXlHcXFtZm8tWUJaTXVGZmFBSmpVWlpIbDVoa3ZlLV9OUNIBvwFBVV95cUxNUTVOeVNaUkF4b1JhQzRoUlF0Q3RkVnlmMFVhd2Q4YTAzcDZ6QWdqRTNXVl9oNkJZZ0JUSThKTHJxY2E1VmUyYkplb0VacWxRUVVlOEhtQnhPYmZ0cWxEN3V6aEdWRTM5dVZqSm1HWlFWR3RMQTI4dEh3Q1VVbjNaYy1jSWc0NV9QaDFrRVo1WVBTcW84TlZzUFhmekpkeUNNNzVmTnRMNkRmTEtWYWhPUEhHNFpmS3lwU1VUZFlMQQ?oc=5",
-   "summary": "Os recados da S&P ao rebaixar o rating da Nvidia Valor Econômico",
-   "date": "2026-12-26T11:03:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "01d1b8109e3078a7",
-   "title": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT1pHUjNQRzNBM09Nd1ktM1poRktsSUlBZEs4SUNGYzFNTjJyNGtfNGNBTHVlN3Z2S0Nmb3NSLVR2Y2YzODBpN19Jd2tWSlA2YkQxOC1FUGRjbEswSTBHS1EzRkFxRVBzZTk4Z19GLUhTblh3WnRJVDg3UGREWFFmdGlzbTdhLUFueHhzQ2ZwZ0Q1WE5BajkxcU1JcDFHVUx0LUJ1V2ZSWXpPSjgzR3RTdVZ4VzZacE9JLW5GT0pUVVB0cW50SXZ4bDFaenJCeTFl0gHfAUFVX3lxTE1UVGJqakR4WGJNakdEVEZzZzFOWUNUMTM2QVNrTngwQVY3X3gtNVZydjZ0UTlLZXl3d0JMc0s2c1loS2tGQ3RocVk2U2lpeHR2a3hzMHpzM2xhYlBrMTEwMWhNUHFGWTB3S0RNNHluemlyelBBM3BJdllGcmdOSUtzSU03NnF3VHhJRm9NZldWZ25SY2VNYkRwdlVHUVlvc0FlODZnME1MRUJuWFdDX0tuRUo3Mm9DTGZFMWZ1QUtLM3YtSHMxRDlobmJVbzJaTVoxTUc3eUM4aEo2dzlidTg?oc=5",
-   "summary": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio Valor Econômico",
-   "date": "2026-12-26T11:59:49Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2378a4a121f98651",
-   "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-   "link": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-   "summary": "Fox News and Wall Street Journal have ramped up attacks on vice-president – could that open the door to Marco Rubio? Danny Boyle’s new film Ink , a drama about Rupert Murdoch’s first year as owner of Britain’s Sun newspaper, includes a scene in which the Australian media entrepreneur tells his editor Larry Lamb: “Might need to move pieces around. As we expand; keep things fresh.” Fifty-seven years after acquiring the Sun and turning it into Fleet Street’s bestselling newspaper, and 30 years after launching the US cable network Fox News , Murdoch is still looking to move pieces around. This tim",
-   "date": "2026-12-26T12:00:21Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-26T12:16:49Z",
+ "ultimo_ciclo": "2026-12-26T12:31:46Z",
  "rejeitados": [
-  {
-   "em": "2026-12-11T13:19:45Z",
-   "titulo": "Dólar abre em queda com desvalorização da moeda no exterior",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
-  {
-   "em": "2026-12-11T14:18:31Z",
-   "titulo": "Taxas do Tesouro Direto recuam em meio a IPCA em linha e avanço do pacote fiscal",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
-  {
-   "em": "2026-12-11T14:21:45Z",
-   "titulo": "Minério de ferro cai 6,3% na semana e tem menor valor em quatro anos",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
   {
    "em": "2026-12-11T18:19:24Z",
    "titulo": "Motta manobra para liberar doações de empresas e manda PEC à promulgação mesmo após Câmara alterá-la",
@@ -8331,13 +8215,40 @@
    "fontes": [
     "SpaceMoney"
    ]
+  },
+  {
+   "em": "2026-12-26T12:31:11Z",
+   "titulo": "FT: Preços do petróleo devem cair em 2027 com retomada de exportações do Oriente Médio",
+   "veredito": "revisor",
+   "fontes": [
+    "Valor Econômico"
+   ],
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
+  },
+  {
+   "em": "2026-12-26T12:31:14Z",
+   "titulo": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Valor Econômico"
+   ]
+  },
+  {
+   "em": "2026-12-26T12:31:46Z",
+   "titulo": "'Sou o primeiro a ir embora', diz CEO da Pague Menos após ampliar escala 5x2",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Folha Mercado"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 679,
+  "total": 681,
   "dia": "2026-12-26",
-  "hoje": 15
+  "hoje": 17
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -10277,6 +10188,14 @@
    "titulo": "S&P Global rebaixa rating da Nvidia para AA- e cita falhas de governança e controle",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2026-12-26T12:31:11Z",
+   "titulo": "Petróleo: Bancos de Wall Street projetam queda nos preços para 2027",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
   }
  ]
 }
