@@ -89108,6 +89108,18 @@
     "titulo": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "ASML e Samsung: lei de chips dos EUA pode afetar aliados",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGJGNnVwQnl6ckpUbDUtTW1kZTQ2a2RMTlFiRmVCTEtzRG5CdTRkelZ6MGJ2cnVxTVpfWElLaUJMZ1hkMUJ2cndkenl6RHk2QXNqTXJETkxHNUdxOThVR2xZQ3NmX2w5cjNhWHVKWERfbGZ6MGIzNjdWdEE4c0xCU3NEcw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Can the US block China’s access to AI chips?",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -93626,6 +93638,12 @@
     "titulo": "Ataque de drone dos houthis a escola no Iêmen deixa sete mortos e 60 feridos, diz governo",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcUQzSjU3YzBXY0ZSanhpMUtWeUZZOGEyT3k4YTBDMWxfb1ZuS1F6SzFZdHE5ZlNKbEhQNDVxb0VubmlRRHNkRjhqMjNLenF4bEloMG5QQWItUlZ2cURkaVFScGlNOVF5elZ2bXZzU1htRXVYQTJzdWtsZlpoZVpOMmx5RGowa1FCOVpxdV9JUjdJNzFNVkF6cFEzdFNUdi1fS0wxbEhmWWJlU2VJelVYdW9YU3lsRE9sZjZvVkpFVDBUUzJ2MDBoM1NMY240ZUNnQURla2xKMk52UQ?oc=5",
     "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mundo",
+    "titulo": "Ataque de drone a uma escola no Iêmen deixa 7 mortos e 60 feridos",
+    "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ataque-de-drone-a-uma-escola-no-iemen-deixa-7-mortos-e-60-feridos.shtml",
+    "tipo": "noticia"
    }
   ],
   "comentario": null
@@ -94208,5 +94226,350 @@
     ]
    }
   }
+ },
+ {
+  "id": "alckmin-diz-que-destino-do-coaf-segue-em-4b69ec",
+  "slug": "alckmin-diz-que-destino-do-coaf-segue-em-aberto-no-governo-4b69ec",
+  "publicado_em": "2026-12-26T20:22:40Z",
+  "atualizado_em": "2026-12-26T20:22:40Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "afirmacao_polemica",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Veículos de imprensa brasileiros",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Alckmin diz que destino do Coaf segue em aberto no governo",
+   "linha_fina": "Vice-presidente afirmou que órgão costuma ficar ligado à Fazenda ou ao Banco Central, e não à Segurança Pública.",
+   "corpo": [
+    "O vice-presidente da República, Geraldo Alckmin, declarou neste sábado (26) que ainda não há uma definição oficial sobre qual pasta abrigará o Conselho de Controle de Atividades Financeiras (Coaf) a partir de 2027. O órgão tem sido alvo de debates na reorganização da Esplanada dos Ministérios.",
+    "Segundo Alckmin, que assumirá o comando do Ministério da Segurança Pública no próximo mandato do presidente Luiz Inácio Lula da Silva, a tendência internacional e institucional é que o conselho permaneça vinculado ao Ministério da Fazenda ou ao Banco Central.",
+    "A discussão sobre o destino do Coaf ganhou impulso com a criação da nova pasta de Segurança Pública. O conselho é responsável por examinar movimentações financeiras atípicas e produzir inteligência voltada ao combate à lavagem de dinheiro e a crimes financeiros."
+   ],
+   "por_que_importa": "A definição da tutela do Coaf impacta a articulação institucional de órgãos de inteligência financeira e fiscal, influenciando o rastreamento de operações atípicas e a cooperação com autoridades tributárias.",
+   "o_que_nao_se_confirmou": [
+    "A informação de que o Coaf seria transferido de forma definitiva para o Ministério da Fazenda ou para o Banco Central."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "A decisão final do governo federal sobre a alocação definitiva do Coaf na Esplanada dos Ministérios."
+   ],
+   "anote": [],
+   "entenda": [
+    "O Coaf é o órgão brasileiro encarregado de receber, examinar e identificar transações financeiras suspeitas, repassando dados de inteligência para os órgãos de persecução penal e fiscal."
+   ],
+   "contexto": [
+    "A reorganização ministerial para o quarto mandato presidencial inclui a criação de novas pastas e ajustes na estrutura de controle e segurança."
+   ]
+  },
+  "en": {
+   "titulo": "Alckmin says Coaf's future structure remains undecided",
+   "linha_fina": "Vice president stated that the financial intelligence agency typically belongs to the Treasury or the Central Bank.",
+   "corpo": [
+    "Brazilian Vice President Geraldo Alckmin stated on Saturday (26) that there is no final decision regarding which government branch will house the Council for Financial Activities Control (Coaf) starting in 2027. The agency has been part of discussions surrounding the administrative reorganization.",
+    "According to Alckmin, who will lead the Ministry of Public Security in the upcoming term of President Luiz Inácio Lula da Silva, international and institutional practice suggests the agency is usually linked to the Ministry of Finance or the Central Bank.",
+    "The debate over Coaf's destination intensified with the creation of the Public Security Ministry. The council is responsible for examining atypical financial transactions and producing intelligence to combat money laundering."
+   ],
+   "por_que_importa": "The administrative placement of Coaf influences how financial intelligence and tax authorities coordinate investigations into suspicious transactions.",
+   "o_que_nao_se_confirmou": [
+    "The claim that Coaf's transfer to the Ministry of Finance or the Central Bank has already been finalized."
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "The final federal government decision regarding Coaf's ultimate administrative affiliation."
+   ],
+   "anote": [],
+   "entenda": [
+    "Coaf is Brazil's financial intelligence unit tasked with receiving and analyzing suspicious transaction reports to counter money laundering."
+   ],
+   "contexto": [
+    "The restructuring of federal ministries involves the creation of new portfolios and adjustments to national security and intelligence frameworks."
+   ]
+  },
+  "chapeu": {
+   "pt": "Governo Federal",
+   "en": "Federal Government"
+  },
+  "empresa": null,
+  "tags": [
+   "coaf",
+   "governo",
+   "seguranca-publica",
+   "fazenda",
+   "banco-central"
+  ],
+  "entidades": [
+   "Geraldo Alckmin",
+   "Luiz Inácio Lula da Silva",
+   "Coaf",
+   "Ministério da Fazenda",
+   "Banco Central",
+   "Ministério da Segurança Pública"
+  ],
+  "foto": {
+   "id": "esplanada-noite",
+   "arquivo": "esplanada-noite.jpg",
+   "temas": [
+    "politica",
+    "economia"
+   ],
+   "descricao": "Esplanada dos Ministérios e Congresso Nacional à noite, em Brasília",
+   "credito": "Foto: Dasfour2022 / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Esplanada_dos_Ministerios_a_noite.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Alckmin sinaliza que Coaf deve ficar na Fazenda ou no BC, e não na Segurança Pública",
+    "url": "https://www.infomoney.com.br/politica/alckmin-sinaliza-que-coaf-deve-ficar-na-fazenda-ou-no-bc-e-nao-na-seguranca-publica/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "O GLOBO",
+    "titulo": "Alckmin diz que não há decisão sobre transferir Coaf para Segurança Pública: 'Normalmente fica na Fazenda ou no Banco Central'",
+    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVmVkVl9XbDVxNWpzdHAteGpIempQaXVfNzVKZ1BNN2lXZVdQd2VmREpFLUp3NFRBaTRsalpMTGs4amN0WGZUZERFZS1fcktkU3pkOFgyWS1VeF9HV3hJVG8xR0pXVGMwMU92WERURElUNlExd283NjhIcnNGa0hiRVlJYkZiQ0RnUnRJZ3E0bWZlcmx1WWVCcy1LRW05ZjA0ZlU0RVNrTjJORy1mMFFpZzRyZTVJa00zWnRaSmZRdWpEY3BLbHhQR1ZqLU01dzlVNXNMYkdvd2tlY3JCSWlrcHpOOXE4aDF3bTh1eUlWNm42dlNHYkRiMXlVRWh5czVmRTYyajU1eGpkbXFsSWfSAZwCQVVfeXFMUHZPcWh3MjRjSWtUYVktdlJGc2M5ZWlaVGVCdVRaWTMyekZ0Y0s5ZWZRcHFaZk1NRXZBTGtnQmJuUjJRZ2pUZ19sMGdSY3BRRkpCY0ZPYk5JVGpELUlxTW5BS3ZBbXNMaXJKc2hGVWJ4MElLaU05bXZTR1B5cXFKZzBzLU5tVW9MalJsdjVDZGhJRmVxNmNFOW5SWVVMNXpfV3dtaUZtMnJuMXhVNTNGMXJuNE0tQ3J1aG00VldZb3g5WUlYUTBWRER4dHBkcWlyS3lOdmFzalhoMmFfZ1RyX190cHBBWmNUQVpjM1NsQWhjaF9zRk9jZERYWGNIZkZVb285TW1kb0dSQi1kdF9SSk5OZGloYnFKMEtvUHI?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Metrópoles",
+    "titulo": "Alckmin: Coaf segue indefinido e estrutura da Segurança sai semana que vem",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdWkyMUNxVGlvZHpJTXBOV2JEMjlpaXdWNUhvd2Fmc0l0WGJyZFVmQnRlU1JyT2VrT1dqRWlFWVg3Q19EeUVZVWVjcjBTeWtON3MyUGpTSGxhNmlFN0FnSUFYSE1scVU5bjVscmppRGYxOHZCVTJUbF9ZX2dmbS15LTVaeDVDYW1aUGJxNHlVaVRBQ2p1X3VTazZaZkFIZ1hSRGZKWDdoVQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "filhos-de-warren-buffett-assumem-control-6d73d5",
+  "slug": "filhos-de-warren-buffett-assumem-controle-de-votos-na-berkshire-hathaw-6d73d5",
+  "publicado_em": "2026-12-26T20:28:14Z",
+  "atualizado_em": "2026-12-26T20:28:14Z",
+  "tema": "mercados",
+  "regiao": "mundo",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "CNBC",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Filhos de Warren Buffett assumem controle de votos na Berkshire Hathaway",
+   "linha_fina": "Espólio de Warren Buffett detém 29,6% do poder de voto na Berkshire Hathaway sob gestão conjunta dos três herdeiros.",
+   "corpo": [
+    "O espólio de Warren Buffett informou nesta semana que seus três filhos assumiram formalmente o controle conjunto de um bloco de ações da Berkshire Hathaway que assegura 29,6% do poder de voto na companhia. A designação ocorreu por ordem de um tribunal de sucessões no condado de Douglas, no estado americano de Nebraska, após o falecimento de Warren Buffett ocorrido em 1 de dezembro.",
+    "Documentos regulatórios enviados à Securities and Exchange Commission (SEC) apontam que Susan A. Buffett, Howard G. Buffett e Peter A. Buffett foram nomeados co‑representantes pessoais do espólio em 14 de dezembro. O grupo passa a deter o poder exclusivo de voto e de disposição sobre 182.140 ações Classe A e 1.162 ações Classe B.",
+    "A participação detida pelo espólio equivale a 38,4% das ações Classe A em circulação, menos de 0,01% das ações Classe B, e representa 12,9% do interesse econômico total na empresa. O conjunto acionário possui valor estimado em cerca de US$ 160 bilhões com base nas cotações da Bolsa de Nova York.",
+    "A legislação de sucessões de Nebraska e as regras estabelecidas determinam que os três irmãos devem atuar em conjunto nas decisões de voto e movimentação dos papéis durante o processo de administração do espólio. A legislação estadual estipula que a concordância de todos é necessária para atos de co‑representantes, a menos que o testamento traga disposições em contrário.",
+    "Conforme as diretrizes de doação planejadas para o patrimônio, as ações devem ser repassadas a fundações de caridade até 31 de dezembro de 2034. Esse processo exigirá a conversão gradual de ações Classe A em papéis Classe B para alienação, o que resultará na diluição do bloco de votos ao longo dos próximos anos."
+   ],
+   "por_que_importa": "A estrutura de controle da Berkshire Hathaway sob a tutela dos herdeiros antecede a execução do plano de doação gradual das ações para fundações de caridade. A transição acionária e as futuras conversões de papéis moldam a governança de um dos maiores conglomerados corporativos globais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O testamento detalhado de Warren Buffett não foi tornado público integralmente para esclarecer eventuais regras específicas sobre a movimentação dos papéis."
+   ],
+   "anote": [],
+   "entenda": [
+    "As ações Classe A e Classe B da Berkshire Hathaway possuem estruturas distintas de votação: os papéis Classe A dão direito a um voto por ação, enquanto as ações Classe B concedem uma fração equivalente a um dezmilésimo de voto."
+   ],
+   "contexto": [
+    "O testamento de Warren Buffett prevê a destinação de sua fortuna acumulada a instituições de caridade e fundações familiares, processo que gradual e progressivamente reduzirá a participação acionária e o poder de voto ao longo dos próximos anos, com prazo limite estipulado até 2034."
+   ]
+  },
+  "en": {
+   "titulo": "Warren Buffett's children take control of voting power at Berkshire Hathaway",
+   "linha_fina": "Buffett's estate holds 29.6% of Berkshire Hathaway's voting power under the joint management of his three children.",
+   "corpo": [
+    "Warren Buffett's three children have officially assumed joint control of the block of Berkshire Hathaway shares that grants 29.6% of the company's voting power, according to regulatory filings. The appointment was ordered by a Nebraska probate court following Buffett's death on December 1.",
+    "Susan A. Buffett, Howard G. Buffett, and Peter A. Buffett were appointed as personal co-representatives of the estate on December 14. Filings with the U.S. Securities and Exchange Commission show they hold sole voting and dispositive power over 182,140 Class A shares and 1,162 Class B shares.",
+    "The estate's holdings account for approximately 38.4% of the outstanding Class A stock, less than 0.01% of Class B stock, and 12.9% of the total economic interest. The stake is valued at roughly $160 billion based on recent market prices.",
+    "Under Nebraska probate law, the three siblings must act jointly in voting and disposing of the shares during the administration of the estate, unless the will provides otherwise.",
+    "Under the planned philanthropic guidelines for the estate, the shares are scheduled to be donated to charitable foundations by December 31, 2034. This process will require the gradual conversion of Class A shares into Class B stock for disposition, which will dilute the voting block over the coming years."
+   ],
+   "por_que_importa": "The joint voting control by Buffett's children precedes the execution of planned philanthropic donations that will gradually reduce the estate's ownership stake and voting influence over time.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The complete contents of Warren Buffett's will have not been fully disclosed to the public regarding specific estate administration directives."
+   ],
+   "anote": [],
+   "entenda": [
+    "Class A and Class B shares of Berkshire Hathaway carry different voting structures, with Class A shares holding significantly higher voting weight compared to their economic value."
+   ],
+   "contexto": [
+    "Buffett's long-term philanthropic strategy involves donating his accumulated wealth to charitable foundations, a process expected to progressively dilute the family's voting block through 2034."
+   ]
+  },
+  "chapeu": {
+   "pt": "Empresas",
+   "en": "Companies"
+  },
+  "empresa": null,
+  "tags": [
+   "berkshire-hathaway",
+   "warren-buffett",
+   "mercados",
+   "eua",
+   "acoes"
+  ],
+  "entidades": [
+   "Warren Buffett",
+   "Susan A. Buffett",
+   "Howard G. Buffett",
+   "Peter A. Buffett",
+   "Berkshire Hathaway",
+   "SEC"
+  ],
+  "foto": {
+   "id": "bolsa-nova-york",
+   "arquivo": "bolsa-nova-york.jpg",
+   "temas": [
+    "mercados"
+   ],
+   "descricao": "Fachada da Bolsa de Valores de Nova York",
+   "credito": "Foto: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Wall_Street_--_2012_--_6614.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Controle da Berkshire segue com os filhos de Buffett",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWVQQzJoUTlxZlBxT3NUR2tmY2gwRE53eUdXZXAzSWRWcTAtdU9VMTNMRTRsNVpXb2VyMHU5N191UlJSNWlfQk9kUVFHVV9QUnZaZm96cGp6Z0NwSU94SGVMakFDSlZydUdVYVByV0dHQmNuMEwxSE9mNEhNWXhCdmhvczJVY1A4RnJkNUNJZ2llWVM1cEVEazlR?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BigGo Finance",
+    "titulo": "Buffett Estate Holds 29.6% Voting Control of Berkshire as His Children Take the Reins",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54ajJxLU1UUnE4bnZ6c3hPQUNHd1pFamJqakRvclFramJZWnVER2dOdG1WSk15UGs3cm1VcmJyWXN2N3lIYmxWM2VTZmdqLXRDbVZMaHZ5STk3NVNxRDlTTC01VkRVemVEQ2M5NnVxZm1DNTVTdHc?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "CNBC",
+    "titulo": "Buffett's children remain in control at Berkshire... for now",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJZandMWEsxZmJHREhLYk9Tbi1hYnktdk9TcnZCXzdvN1RPV21NTGk3d2hFY1ltTWtLWUZHSzdTUkVGZE5UZ2RwX0l3VVRrajhhblN0LVlyeGdhNlI4QXpRUVBHLXV2UmRlYnVRTll2T2VIQ2ZFQm1FN09RU0lkeUdneXdoOS00aXQtcjMyVHotQkpRc1J2ZdIBngFBVV95cUxNZ29vd19RbGM3UUJ0eVRvSW9pcDl6UXhlN01HeWxOS0RYVXIxMU5pMTVYckZZRWhxTDRjWUM1QVU2S09mRll3UXAtVDZXSkNaZndrRF84cHVWQk5sUC0yblg5Uy1sdU4ySUlneW9HQ1BaOWFpUi1sdnlFYTM1UGQ2Q0ZWVVQ3dENTdV9xMVpDMEZQU1dOQVhmUUhNSnpQZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "lula-volta-a-davos-apos-20-anos-e-preten-b02556",
+  "slug": "lula-volta-a-davos-apos-20-anos-e-pretende-defender-o-multilateralismo-b02556",
+  "publicado_em": "2026-12-26T20:29:16Z",
+  "atualizado_em": "2026-12-26T20:29:16Z",
+  "tema": "geopolitica",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Lula volta a Davos após 20 anos e pretende defender o multilateralismo",
+   "linha_fina": "Presidente brasileiro participará do Fórum Econômico Mundial 2026, reforçando a agenda multilateralista.",
+   "corpo": [
+    "O presidente Luiz Inácio Lula da Silva viajará à Suíça para participar do Fórum Econômico Mundial (WEF) em Davos, edição de 2026. Trata‑se do primeiro retorno do mandatário ao encontro internacional em duas décadas, a última presença ocorrida em 2006.",
+    "De acordo com informações divulgadas, Lula pretende usar a ocasião para defender o multilateralismo. Não foram confirmados detalhes sobre a programação específica, como palestras ou encontros que ele terá.",
+    "A presença de Lula em Davos está alinhada à política externa brasileira, que busca maior protagonismo em organismos internacionais e a ampliação de acordos comerciais. Analistas apontam que a defesa do multilateralismo pode influenciar a agenda diplomática do país nos próximos meses."
+   ],
+   "por_que_importa": "A ênfase no multilateralismo pode orientar a agenda diplomática do Brasil, afetando negociações comerciais e a atuação em organismos internacionais, com reflexos na economia e nas relações externas do país.",
+   "o_que_nao_se_confirmou": [
+    "Detalhes específicos da agenda de Lula no evento (palestras, encontros)",
+    "Se Lula abordará especificamente os efeitos da guerra e a falta de liderança para coordenar a paz"
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Programação detalhada da participação de Lula em Davos (palestras, reuniões bilaterais)",
+    "Temas exatos que serão abordados por Lula durante o evento"
+   ],
+   "anote": [],
+   "entenda": [
+    "Multilateralismo: política externa que privilegia a cooperação entre vários países e organizações internacionais para resolver questões globais.",
+    "Fórum Econômico Mundial (WEF): encontro anual realizado em Davos (Suíça) que reúne chefes de Estado, executivos e acadêmicos para debater desafios econômicos e sociais."
+   ],
+   "contexto": [
+    "O WEF de Davos reúne anualmente líderes políticos, empresariais e da sociedade civil para discutir questões globais de economia, tecnologia e governança.",
+    "Lula já havia participado de Davos em 2006; seu retorno reflete a estratégia de reforçar a presença do Brasil em fóruns multilaterais."
+   ]
+  },
+  "en": {
+   "titulo": "Lula returns to Davos after 20 years and intends to defend multilateralism",
+   "linha_fina": "Brazilian president will attend the 2026 World Economic Forum, emphasizing a multilateral agenda.",
+   "corpo": [
+    "President Luiz Inácio Lula da Silva will travel to Switzerland to attend the World Economic Forum (WEF) in Davos for its 2026 edition. This marks his first appearance at the international gathering in two decades, the last time being in 2006.",
+    "According to reports, Lula intends to use the platform to defend multilateralism. Specific details of his schedule, such as speeches or meetings, have not been confirmed.",
+    "Lula’s presence in Davos aligns with Brazil’s foreign‑policy strategy of seeking a greater role in international institutions and expanding trade agreements. Analysts note that a multilateral stance could shape the country’s diplomatic agenda in the coming months."
+   ],
+   "por_que_importa": "Emphasizing multilateralism may shape Brazil’s diplomatic agenda, influencing trade negotiations and its participation in international bodies, with broader implications for the economy and external relations.",
+   "o_que_nao_se_confirmou": [
+    "Specific details of Lula’s agenda at the event (speeches, meetings)",
+    "Whether Lula will specifically address war effects and the lack of leadership to coordinate peace"
+   ],
+   "sabemos": [],
+   "em_aberto": [
+    "Detailed schedule of Lula’s participation in Davos (speeches, bilateral meetings)",
+    "Exact topics Lula will address during the event"
+   ],
+   "anote": [],
+   "entenda": [
+    "Multilateralism: a foreign‑policy approach that prioritizes cooperation among multiple countries and international organizations to address global issues.",
+    "World Economic Forum (WEF): an annual meeting held in Davos, Switzerland, bringing together heads of state, business leaders, and academics to discuss economic and social challenges."
+   ],
+   "contexto": [
+    "The WEF in Davos convenes each year leaders from politics, business and civil society to discuss global economic, technological and governance issues.",
+    "Lula last attended Davos in 2006; his return reflects Brazil’s strategy to strengthen its presence in multilateral forums."
+   ]
+  },
+  "chapeu": {
+   "pt": "Política Internacional",
+   "en": "International Politics"
+  },
+  "empresa": null,
+  "tags": [
+   "davos",
+   "multilateralismo",
+   "brasil",
+   "politica-exterior",
+   "foro-economico-mundial"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Brasil",
+   "Fórum Econômico Mundial"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
+    "url": "https://www.infomoney.com.br/politica/lula-retorna-a-davos-apos-20-anos-para-defender-multilateralismo/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula retorna a Davos após 20 anos para defender multilateralismo",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRHFQTjc4T2t3cUVHVGh2YktCV3NhLTJzM0RROV85OFFwdWlSOERCX1pYS1h2R09lazhDOVAwaks4S09PRWlFMWRsMTgyVGxhNWdlT0FuV3BJRXQ4UWYwdjFXeTFodkVrdTlkTm5RdTk2ektTN3p5RDZBdlRLN0U2TnMxajBVS1VMSGxKcVNLQmQ3dlFRRWdYUmdwVkMzZVNDOHZqd3BB0gGrAUFVX3lxTE1WdDlSdGhjR1ZmTW1KenN1WGUwQmVkN1NnNVZRZHR1Q1lBeVduQ2lSdWVQcl9HUTZvSkVWeWJWWVFJRjFmT1ZrR2FVVklDaW1xOWZRcWdSSEVNaHNoNmNDT19DMmZBbEgwLV8wTkZFV0lWTlJ2bTk2akxKeVlSU1k4NnpiYm5zZWVWaFhQNEtuSGZ3WUJUVDJsTFI4aXhMV2JGWUppWkNTUDd3MA?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "SBT News",
+    "titulo": "Lula voltará a Davos após 20 anos para defender multilateralismo",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUlvZWRjeTJST09rN1pKR2tiNFVESFdYdTNlbFpuN0pzM1pObXMwYnV3VUw4Z2VpVzB5cGlIVm9LY2JLUHlEbDJRRDBzelE2OFVrSno2SXJWN0JHR2NMRHFkM25mb0xYUE1hb1d3Uy1NRHRhZ2lhQ1poRUJuQ1lkQWpZczBMUWFkdmFFc3BUUjgwc2RDbXlXY29JYVowUEdLdVliV2F2N1BvZw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
