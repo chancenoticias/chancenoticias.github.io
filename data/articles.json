@@ -95560,7 +95560,7 @@
   "id": "ata-do-fed-e-dados-fiscais-marcam-a-ulti-402ef8",
   "slug": "ata-do-fed-e-dados-fiscais-marcam-a-ultima-semana-de-2026-402ef8",
   "publicado_em": "2026-12-27T11:25:53Z",
-  "atualizado_em": "2026-12-27T15:20:44Z",
+  "atualizado_em": "2026-12-27T19:17:59Z",
   "tema": "mercados",
   "regiao": "brasil",
   "relevancia": 8,
@@ -95590,20 +95590,20 @@
    ]
   },
   "en": {
-   "titulo": "Public finances, employment and inflation mark the last week of 2026",
-   "linha_fina": "Shorter period for the financial market brings indicators to calibrate expectations for 2027.",
+   "titulo": "Public finances, IGP-M and Fed minutes mark three-session week on B3",
+   "linha_fina": "Shorter period for the financial market brings indicators and Focus Report to calibrate expectations for 2027.",
    "corpo": [
-    "The last week of 2026 in financial markets is marked by expectations surrounding the release of the Federal Reserve (Fed) minutes and fiscal data in Brazil. The period also features relevant economic indicators, such as the Focus Report.",
-    "The economic agenda for the period includes data on the labor market, public accounts, and inflation, serving for investors to calibrate expectations for the next year amid attention focused on the trajectory of Brazilian debt."
+    "The last week of 2026 in the financial markets is marked by expectations surrounding the release of the Federal Reserve (Fed) minutes, the IGP-M price index, and fiscal data in Brazil, during a period in which the B3 will have only three trading sessions.",
+    "The economic agenda for the period includes data on the labor market, public accounts, and inflation, in addition to the Focus Report, serving for investors to calibrate expectations for the next year amid attention turned to the trajectory of the Brazilian debt."
    ],
-   "por_que_importa": "The agenda for the final week of the year brings together monetary policy releases and fiscal data that serve as a reference for calibrating interest rate and inflation expectations, impacting price formation in the financial and foreign exchange markets.",
+   "por_que_importa": "The agenda of the last week of the year brings together monetary policy releases and fiscal data that serve as a reference for calibrating interest rate and inflation expectations, impacting price formation in the financial and foreign exchange markets.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [],
    "anote": [],
    "entenda": [],
    "contexto": [
-    "The reduction of liquidity in weeks with extended holidays tends to intensify price volatility in stock and exchange markets."
+    "The reduction of liquidity in weeks with extended holidays and a smaller number of trading sessions usually intensifies price volatility in stock and foreign exchange markets."
    ]
   },
   "chapeu": {
@@ -95646,6 +95646,12 @@
     "nome": "Money Times",
     "titulo": "Última semana de 2026 tem dados de emprego, contas públicas e inflação; confira a agenda",
     "url": "https://www.moneytimes.com.br/ultima-semana-de-2026-tem-dados-de-emprego-contas-publicas-e-inflacao-confira-a-agenda-jcav/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Prensa Mercosur",
+    "titulo": "Semana tem boletim Focus, IGP-M e ata do Fed, e a B3 terá apenas três pregões",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnpTNHhjVlhpWVFoalV0ODRPSXpDSWxCTktYNWdFMU1TaTlIMW5xbHZRU0lNcW9FdzdyT2dDbU8tM2JzYl9BbE5vdHlONUtZV2JuSWUxTnFWZDIycnJ5SHp3ZVFzUmg4Rk9XRUtzMEFJb3VvN2xvWW9JdjYyMnhTcmhkXzRQclRlSkpxR3ZZRnI5VXlMSEZETWpZNVdqZEZUd0FHWHNCVXhCSENoR251Zkwxckk?oc=5",
     "tipo": "noticia"
    }
   ],
@@ -96756,6 +96762,119 @@
     "nome": "Trinidad Guardian",
     "titulo": "CARICOM offers to mediate as US-Cuba tensions escalate; T&T disassociates",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeV90QzhmZVhKZGRvZlVRWUh3ZEg1YzVBOTE5UGNPUkZ6Q0RSckliQmdvZFB4NWpqQ2x2NzUtbmFZSVpXcnpSMlZxUkQzRm1yZ0VpRk9yemxJUE96T2JzZEs4aUVCaXZBQmZRU3dzRFBOaU5keGtWT3ZFV05CN2FqbWZlYXFlOEZ2Tk1FelB4a25TZFNoclZsWUZCVG5pREJGTXRpaU13UE1Zdl8yeEkzZTl2TUFfSkgxWU9wcjU5M1Vrdw?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "fundos-de-ia-lideram-ganhos-em-2026-enqu-1bd9a5",
+  "slug": "fundos-de-ia-lideram-ganhos-em-2026-enquanto-criptoativos-acumulam-per-1bd9a5",
+  "publicado_em": "2026-12-27T19:20:55Z",
+  "atualizado_em": "2026-12-27T19:20:55Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Folha de S.Paulo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Fundos de IA lideram ganhos em 2026, enquanto criptoativos acumulam perdas",
+   "linha_fina": "Levantamento mostra bom desempenho de carteiras ligadas à inteligência artificial e forte queda em criptomoedas no período.",
+   "corpo": [
+    "Fundos de investimento voltados a ações americanas de inteligência artificial, estratégias de compra e venda e operações macroeconômicas figuraram entre os melhores desempenhos de 2026. Segundo levantamento da Economatica para a Folha, o estudo considerou a rentabilidade acumulada entre 30 de dezembro de 2025 e 14 de dezembro de 2026 para fundos com patrimônio mínimo de R$ 100 milhões e ao menos cem cotistas.",
+    "No período, o CDI acumulou alta de 13,41%, enquanto o Ibovespa avançou 1,51%. Fundos de ações americanas e globais ligados à tecnologia e IA registraram retornos de 11% a 28%. Israel Massa, CFO da Economatica, apontou que a corrida por chips e data centers impulsionou Wall Street entre abril e junho, beneficiando essas carteiras. Ações de empresas de chips como Micron, AMD, Marvell e Intel acumularam quedas recentes de até 50,80% desde outubro, mas ainda mantêm ganhos no acumulado de 2026.",
+    "Por outro lado, o mercado de criptoativos registrou perdas expressivas. O Bitcoin acumulou queda de cerca de 52% em 2026, cotado em torno de US$ 44,5 mil, após abrir o ano na faixa de US$ 86,6 mil. O Ethereum apresentou baixa de 51,6%, e dados da CoinLore indicaram que apenas 46 das 634 criptomoedas monitoradas estavam no campo positivo em meados de dezembro. Em contraste, tokens específicos associados a recompra e inteligência artificial registraram altas expressivas, como o Venice Token, que liderou a ponta positiva.",
+    "No Brasil, as small caps recuaram 4,6%, pressionadas por juros elevados que encarecem o crédito. José Ronaldo Souza Jr., economista e professor do Ibmec, destacou que a Selic alta manteve o CDI próximo de 13% ao ano, dificultando que gestores superassem a referência em um cenário marcado também por conflitos geopolíticos e aperto monetário nos Estados Unidos, onde o Federal Reserve elevou os juros para a faixa de 4% a 4,25% e projetou novas altas para 2027."
+   ],
+   "por_que_importa": "O desempenho dispar entre classes de ativos em 2026 reflete a seletividade dos mercados globais em um ambiente de juros elevados. Enquanto a demanda por infraestrutura tecnológica impulsionou fundos expostos à inteligência artificial, o aperto monetário e a aversão ao risco penalizaram ativos especulativos como criptomoedas e empresas de menor capitalização.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Small caps são ações de empresas de menor capitalização na bolsa, que costumam ser mais sensíveis a ciclos de juros altos por dependerem de crédito."
+   ],
+   "contexto": [
+    "O Federal Reserve elevou os juros americanos para a faixa de 4% a 4,25% ao longo do ano e sinalizou mais duas altas para 2027.",
+    "A Comissão de Valores Mobiliários dos Estados Unidos (SEC) revogou as regras 611 e 610(e) do Regulamento NMS, medida que pode facilitar a concorrência entre plataformas tradicionais e mercados baseados em blockchain."
+   ]
+  },
+  "en": {
+   "titulo": "AI funds lead 2026 gains as crypto assets post steep losses",
+   "linha_fina": "Data shows strong performance for artificial intelligence portfolios and sharp declines in cryptocurrencies over the year.",
+   "corpo": [
+    "Investment funds focused on American AI stocks, long-short strategies, and macroeconomic operations ranked among the best performers of 2026, according to an Economatica study for Folha covering the period from December 30, 2025, to December 14, 2026, for funds with at least R$ 100 million in assets and one hundred shareholders.",
+    "During the period, the CDI rate accumulated a 13.41% gain, while the Ibovespa advanced 1.51%. Global tech and AI funds posted returns between 11% and 28%. Israel Massa, CFO of Economatica, noted that the race for chips and data centers propelled Wall Street between April and June. Chip stocks such as Micron, AMD, Marvell, and Intel recorded recent drops of up to 50.80% since October, but still retained gains for the full year of 2026.",
+    "Conversely, the crypto market suffered steep losses. Bitcoin dropped about 52% in 2026 to around $44,500, after opening the year near $86,600. Ethereum fell 51.6%, and CoinLore data showed only 46 out of 634 tracked cryptocurrencies in positive territory by mid-December. In contrast, specific tokens associated with buybacks and artificial intelligence posted significant gains, led by Venice Token on the positive side.",
+    "In Brazil, small caps fell 4.6%, pressured by high interest rates. José Ronaldo Souza Jr., an economist and professor at Ibmec, highlighted that high rates kept the benchmark yield strong, making it harder for managers to outperform the reference rate amid geopolitical tensions and U.S. monetary tightening, where the Federal Reserve raised rates to the 4% to 4.25% range and projected further hikes for 2027."
+   ],
+   "por_que_importa": "The divergence in asset performance in 2026 reflects market selectivity amid high interest rates, where technological infrastructure demand favored AI funds while monetary tightening weighed on speculative assets.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Small caps are shares of smaller capitalization companies, typically more sensitive to high interest rate cycles due to credit reliance."
+   ],
+   "contexto": [
+    "The U.S. Federal Reserve raised interest rates to a range of 4% to 4.25% during the year and projected two additional hikes for 2027.",
+    "The U.S. Securities and Exchange Commission (SEC) revoked rules 611 and 610(e) of Regulation NMS, potentially easing competition between traditional and blockchain markets."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "fundos",
+   "inteligencia-artificial",
+   "criptomoedas",
+   "bitcoin",
+   "juros",
+   "bolsa"
+  ],
+  "entidades": [
+   "Economatica",
+   "Folha",
+   "Federal Reserve",
+   "SEC",
+   "Ibmec"
+  ],
+  "foto": {
+   "id": "data-center",
+   "arquivo": "data-center.jpg",
+   "temas": [
+    "mercados",
+    "economia"
+   ],
+   "descricao": "Corredor de servidores em data center (tecnologia, inteligência artificial)",
+   "credito": "Foto: BalticServers.com / Wikimedia Commons (CC BY-SA 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha de S.Paulo",
+    "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Jornal de Brasília",
+    "titulo": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRzhrODlEb01GX2dYTG9DZ0Zib3BxTVFYVkdWV3d2LVlHdWhVekJjVWcxMnRLQ3BZTkUyajhqQksyQWxDV3ZPNXh5X2kxNHBaUE9EQmtZdnpCT1VlRU94ZmJOSktZNkhMQ0lOSEZBVWxWYzBfQmI5b0F5NGtYXzYxNkIyakMtYWV0WG9NVXZnaG5kajZHWmNhZWRPYzlqWlhFWTlFVUVCVEd3ZVlmblM0ZUczcklueFk5UktrSWt6aVRHenQzZnlab3MwQmFxX2x5ZVdDRWtHQ25FUzBER0RF?oc=5",
     "tipo": "checagem"
    }
   ],

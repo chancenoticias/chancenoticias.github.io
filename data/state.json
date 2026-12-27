@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 154,
-  "com_busca": 3
+  "chamadas": 168,
+  "com_busca": 5
  },
  "editorial": {
   "pendentes": {
@@ -63,45 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "54c6cdb0d9b96597": "2026-12-23T18:47:21Z",
-  "a8ddbd15eadb835f": "2026-12-23T18:47:22Z",
-  "67174666147a91d8": "2026-12-23T18:47:25Z",
-  "6a60ebaa05418d7b": "2026-12-23T18:47:25Z",
-  "a242a055ba9376fb": "2026-12-23T18:47:26Z",
-  "e9bea25d58b16fc3": "2026-12-23T18:47:26Z",
-  "495cf3013a7cbe85": "2026-12-23T18:47:27Z",
-  "de708e491da6e995": "2026-12-23T18:47:27Z",
-  "6d3538c03e193ccc": "2026-12-23T18:47:27Z",
-  "de53f2bfe211f34c": "2026-12-23T18:47:27Z",
-  "4af617b941b1a3cb": "2026-12-23T18:47:27Z",
-  "9376ad973671a44a": "2026-12-23T18:47:27Z",
-  "18121bb4e23c5b5e": "2026-12-23T18:47:27Z",
-  "1dc1b043a1d453b9": "2026-12-23T18:47:27Z",
-  "6ef6be7f53e60d1e": "2026-12-23T18:47:28Z",
-  "4d65eb661dd9280b": "2026-12-23T18:47:28Z",
-  "bcef5134a372e1b2": "2026-12-23T18:47:28Z",
-  "02b2992f63d1b3fe": "2026-12-23T18:47:28Z",
-  "a93f21c0bc61a04d": "2026-12-23T18:47:28Z",
-  "2cee5cc217bf6716": "2026-12-23T18:47:28Z",
-  "edee2565667abaec": "2026-12-23T18:47:28Z",
-  "0b1a412a07178a2d": "2026-12-23T18:47:29Z",
-  "ac95d6ba691d42be": "2026-12-23T18:47:29Z",
-  "a925a47d76288f29": "2026-12-23T18:47:29Z",
-  "b3c5eff4f20696ff": "2026-12-23T18:47:29Z",
-  "e5c187f40d0abbe8": "2026-12-23T18:47:29Z",
-  "e47101f23ea5c60f": "2026-12-23T18:47:29Z",
-  "0131f13776e051ac": "2026-12-23T18:47:29Z",
-  "74dc09d83ba45742": "2026-12-23T18:47:29Z",
-  "0cc2a7c9cbe29fe9": "2026-12-23T18:47:29Z",
-  "2cfa03f213d778d6": "2026-12-23T18:47:29Z",
-  "08d0f51f93174c22": "2026-12-23T18:47:29Z",
-  "e43678c3f3ce7c67": "2026-12-23T18:47:29Z",
-  "fa2687e806689534": "2026-12-23T18:47:30Z",
-  "d6ce97cd67122894": "2026-12-23T19:17:23Z",
-  "b19dff5c726047f6": "2026-12-23T19:17:23Z",
-  "eb86bc6d838c0b8e": "2026-12-23T19:17:23Z",
-  "9de5f316e09b7b2b": "2026-12-23T19:17:23Z",
-  "7a3d8bda7be581c4": "2026-12-23T19:17:29Z",
   "ca9db84f491a5fb9": "2026-12-23T19:17:31Z",
   "cc015e7d52c63c00": "2026-12-23T19:17:31Z",
   "a5e8611eba451418": "2026-12-23T19:17:32Z",
@@ -4529,7 +4490,57 @@
   "e41292406f8b4751": "2026-12-27T18:17:32Z",
   "17a2ffdd289b0da9": "2026-12-27T18:17:32Z",
   "daf5b8e3bc62c206": "2026-12-27T18:17:34Z",
-  "03ca60da57cc1239": "2026-12-27T18:17:34Z"
+  "03ca60da57cc1239": "2026-12-27T18:17:34Z",
+  "1a2457cbeb1669d9": "2026-12-27T19:17:18Z",
+  "db7888fd364cf64d": "2026-12-27T19:17:18Z",
+  "b8eab9e71cd1b915": "2026-12-27T19:17:18Z",
+  "d2d4b3dfcab43f25": "2026-12-27T19:17:22Z",
+  "8442f90bb650c7da": "2026-12-27T19:17:23Z",
+  "66cc47afa0195a6b": "2026-12-27T19:17:23Z",
+  "9e38a397a7d26284": "2026-12-27T19:17:25Z",
+  "1b3e9defb163aa4b": "2026-12-27T19:17:26Z",
+  "c1cf4c1d3f69bf1c": "2026-12-27T19:17:26Z",
+  "dae4e1bccf315268": "2026-12-27T19:17:26Z",
+  "45f069225ef0d9e1": "2026-12-27T19:17:26Z",
+  "5c00de81e0a8211f": "2026-12-27T19:17:26Z",
+  "1299d5c7538acdfa": "2026-12-27T19:17:26Z",
+  "22909e3341642bef": "2026-12-27T19:17:26Z",
+  "8f5d4496c725c548": "2026-12-27T19:17:26Z",
+  "8d422bdb86ec746c": "2026-12-27T19:17:26Z",
+  "c28f626c7f5f83fe": "2026-12-27T19:17:26Z",
+  "5a547628f336a1cf": "2026-12-27T19:17:26Z",
+  "e4f81569336c4bc2": "2026-12-27T19:17:27Z",
+  "44bfcf57a0acdf8a": "2026-12-27T19:17:27Z",
+  "7c77d375163eef6e": "2026-12-27T19:17:27Z",
+  "50f812b90b249db7": "2026-12-27T19:17:27Z",
+  "76c15ab79ba1517f": "2026-12-27T19:17:27Z",
+  "b7b924e2cb5420ef": "2026-12-27T19:17:27Z",
+  "f1fcd2b65ce8993c": "2026-12-27T19:17:27Z",
+  "364fd43c9724bb6b": "2026-12-27T19:17:28Z",
+  "10f6288179d00142": "2026-12-27T19:17:28Z",
+  "743b2f30e21ce7a4": "2026-12-27T19:17:28Z",
+  "cf1bdcedf1780095": "2026-12-27T19:17:28Z",
+  "9f94305aa731e1e0": "2026-12-27T19:17:28Z",
+  "5897654ca3e14fe9": "2026-12-27T19:17:28Z",
+  "7badf4ec564888d5": "2026-12-27T19:17:28Z",
+  "abe8c15c4f7566b1": "2026-12-27T19:17:28Z",
+  "9ee37110702d204b": "2026-12-27T19:17:28Z",
+  "e4470d340be170a5": "2026-12-27T19:17:28Z",
+  "dd81f953f726d4e2": "2026-12-27T19:17:28Z",
+  "939d441786352ce7": "2026-12-27T19:17:28Z",
+  "d2f853a3176e3595": "2026-12-27T19:17:28Z",
+  "823179e7a71ba033": "2026-12-27T19:17:30Z",
+  "1e43075247db05fc": "2026-12-27T19:17:30Z",
+  "780f65a01f5136b9": "2026-12-27T19:17:30Z",
+  "d2a11d8dc79d9705": "2026-12-27T19:17:30Z",
+  "f2658e0cf2f0e55d": "2026-12-27T19:17:30Z",
+  "26e1249889ffaf92": "2026-12-27T19:17:31Z",
+  "c57dc94e028c5781": "2026-12-27T19:17:31Z",
+  "6931c4df3f2a79e0": "2026-12-27T19:17:31Z",
+  "33c7c6815726b16b": "2026-12-27T19:17:31Z",
+  "06e7932c5a51bf95": "2026-12-27T19:17:31Z",
+  "93c4d5ec1fb5e015": "2026-12-27T19:17:31Z",
+  "213c9ae9c087a2aa": "2026-12-27T19:17:31Z"
  },
  "pool": [
   {
@@ -4581,30 +4592,6 @@
    "region": "brasil"
   },
   {
-   "id": "03379f1b2df9af94",
-   "title": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
-   "summary": "Atleta brasileira presa na Rússia pediu ajuda em carta: 'Muitas coisas cruéis juntas' A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chegou a Brasília acompanhada de outros cinco brasileiros que também estavam detidos no país. A informação foi divulgada em nota conjunta dos ministérios das Relações Exteriores e da Justiça e Segurança Pública do Brasil. A nota também confirmou a extradição de um cidadão russo que cumpria pena no Brasil. Segundo os ministérios, a entrega foi re",
-   "date": "2026-12-27T17:48:01Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1bd9a50c3d64e52e",
-   "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
-   "summary": "Fundos de investimento que apostaram em ações americanas ligadas à IA (inteligência artificial), em estratégias de compra e venda de ações e em operações macroeconômicas tiveram alguns dos melhores desempenhos de 2026. Na ponta negativa, carteiras expostas a criptomoedas , small caps brasileiras e ouro registraram as maiores perdas, segundo levantamento da Economatica para a Folha . Leia mais (12/27/2026 - 15h00)",
-   "date": "2026-12-27T18:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d47663558359037a",
    "title": "Chile vai rever acordo entre Anglo American e Codelco após vazamentos em mina",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdGFvTUNqTm1RQkp6dF8wTUZOU293M1p2YlI5NHMyczVvb1FJQnpqNDVzLU1ncmtCQktRT0p0LV9kLXQ5Vy14dVBRVUtMdUk3eUFrOHp2YUpTZ1RST2V1TzBjUFNJQWtYV1dYVURqSm1iZDdicGt0RDJOSDd6T05BTW5QX3AzdjJmdURjT094cExzd1RjQ0s1cUNiTGhHVV9zdHZWVDhvY0NodzFfemJsVHZkT1lGeHNxVWg1R1Z6NS16T09Pbk92elY4ZmdXb09n0gHfAUFVX3lxTE5DeDVzMXhfTWd0NDBLUy1Vb19qSDJZYnYxQlNlUmd2eDRWT2x3Zkh0ZWtYaU9LVDV6clVqaUZkSjNTRi1uOXFkaTlXZGI0TWN5a2RKdGlleWxWYUtRa0k1RjFjSEpBZDBleU1IU3dTdi15N2hhaUZybUJNM1BwOGNBZ0pQZG1PdmJha3VtTnJzSnI1Z0Z2cThQQnhtRTRSdHhwNWJnaWgwSURrSW81alFnVVVxd1J1VGNFc3BCNzNpNFdWSC1yeWRNUko0QVlyZjFSX2R5T2I4VlFvM2IzbzQ?oc=5",
@@ -4612,18 +4599,6 @@
    "date": "2026-12-27T17:58:21Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "525bbea40a7b9fe5",
-   "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUk1PbjNrRXQtWFp2MHVERnBiV1hUNWx5WFpjRmpTWXVUZ2FXQ2ZZTnhXY2dHS1puUmxlMjZaRDdPekJCNFRHeGlfWDVZMEF2elZXRkstZnVGNU5qa3M1RXNkZnRod0ZHTHNucFY4TFBuSzNZMzJPVXhSZ21yczdydFdQeXlrTFlPWG5pZEt6R0t2Y0dyX0EzTW1TcE5iS2JJSFFjQTJxUVhlMWswaEIxemxTa2NLbUc5bjJydmc2YXNIb3h2UWd5dm9oRHJtVmZTQXktT19qbzNHWEk3SnhvTA?oc=5",
-   "summary": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas Folha de S.Paulo",
-   "date": "2026-12-27T18:00:00Z",
-   "publisher": "Folha de S.Paulo",
-   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -4651,18 +4626,190 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "db7888fd364cf64d",
+   "title": "Economia Circular vai integrar currículos da Educação Profissional",
+   "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/economia-circular-vai-integrar-curriculos-da-educacao-profissional",
+   "summary": "A Economia Circular, modelo de produção e consumo que busca manter em circulação materiais e recursos pelo maior tempo possível, vai integrar a base curricular da Rede Federal de Educação Profissional e Tecnológica (EPT) do país. A iniciativa faz parte da segunda fase do programa Profissionais do Futuro , realizado por meio de uma parceria entre a Agência Alemã de Cooperação Internacional (GIZ), o Ministério da Educação e o Instituto Brasileiro de Economia Circular (Ibec). Notícias relacionadas: Quatro em cada 10 brasileiros nunca ouviram falar em economia circular. Senado aprova política naci",
+   "date": "2026-12-27T17:57:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8442f90bb650c7da",
+   "title": "Israel: protesto convocado por Netanyahu termina com 100 presos e 31 agentes feridos",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/israel-protesto-convocado-por-netanyahu-termina-com-100-presos-e-31-agentes-feridos.ghtml",
+   "summary": "Manifestantes participam de protesto contra o novo governo liderado pelo primeiro-ministro Gadi Eisenkot, em Tel Aviv REUTERS/Shir Torem A polícia de Israel informou neste domingo (27) que 100 pessoas foram detidas durante os distúrbios em Tel Aviv na noite de sábado, após um protesto convocado pelo ex-primeiro-ministro Benjamin Netanyahu contra o novo governo de Gadi Eisenkot, nos quais pelo menos 31 agentes das forças de segurança ficaram feridos. Segundo um comunicado da polícia, 31 agentes ficaram feridos durante o protesto e um cavalo das forças de segurança sofreu um ferimento causado po",
+   "date": "2026-12-27T18:33:16Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "66cc47afa0195a6b",
+   "title": "Ataques israelenses deixam quatro mortos em Gaza, incluindo criança",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataques-israelenses-deixam-quatro-mortos-em-gaza-incluindo-crianca.ghtml",
+   "summary": "Palestinos inspecionam os destroços de uma casa atingida por um ataque aéreo israelense na Cidade de Gaza. REUTERS/Dawoud Abu Alkas Quatro pessoas, entre elas uma menina de 11 anos, morreram neste domingo (27) em ataques aéreos e disparos israelenses na Faixa de Gaza, segundo os serviços de emergência do território palestino. A região foi devastada pela guerra entre Israel e o grupo islamista palestino Hamas. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 Questionado pela AFP, o Exército israelense disse que não tem conhecimento de nenhum disparo que tivesse custado a vida de uma menina",
+   "date": "2026-12-27T18:30:15Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "c1cf4c1d3f69bf1c",
+   "title": "Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar",
+   "link": "https://www.infomoney.com.br/mundo/paises-do-caribe-oferecem-mediacao-entre-eua-e-cuba-diante-de-tensao-militar/",
+   "summary": "Proposta diplomática ocorre após reforço da presença militar americana na região e novas medidas de pressão econômica contra Havana The post Países do Caribe oferecem mediação entre EUA e Cuba diante de tensão militar appeared first on InfoMoney .",
+   "date": "2026-12-27T18:58:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dae4e1bccf315268",
+   "title": "Vodafone afirma ter sido alvo de um ataque cibernético antes do Natal",
+   "link": "https://www.infomoney.com.br/business/vodafone-afirma-ter-sido-alvo-de-um-ataque-cibernetico-antes-do-natal/",
+   "summary": "A empresa confirmou que um terceiro não autorizado acessou informações limitadas sobre alguns clientes The post Vodafone afirma ter sido alvo de um ataque cibernético antes do Natal appeared first on InfoMoney .",
+   "date": "2026-12-27T18:45:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1299d5c7538acdfa",
+   "title": "Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália",
+   "link": "https://www.infomoney.com.br/mundo/trump-pretende-proibir-que-somalis-enviem-dinheiro-dos-eua-para-somalia/",
+   "summary": "Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália The post Trump pretende proibir que somalis enviem dinheiro dos EUA para Somália appeared first on InfoMoney .",
+   "date": "2026-12-27T18:10:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8d422bdb86ec746c",
+   "title": "Trump busca proibir somalis de enviar dinheiro dos EUA para Somália",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdjRTclI5SURBT2dSVEk5S0VRSVU4YTExaHVqTmRtdlVyVUo0X1QzRk9GRXIxOUlIcG9kUWlpbnhoU1QzWUM4RHhDN2ZaMkV3NExhVGRyRU5LVE0yLUVmcmpITml1c2t1QWQ1cXFXRmhzLUdHTkRHVnZYdlNpdzVsZTdrVGtibDZWa0tkeGY2VThlanprZjRqbzUtd2J4UnRMa014RUNZNzltVTZFVjBwc3JIbHV3M0lHd0NDMTNB0gHMAUFVX3lxTFAwM2ZLUXFOLWhJT2ktN3dkRXRPd2ZTYUJUUmUtX0NmSkp2OVRmbTUydWU5MW5QNFIzUXViMkhsdXpRVUhDc0MzaG0wZVg1bUVFdi0wWndiaERZM3oweVFSODZSS3kyOU1uUWtMd0pEX0FCT21zSGk5WXA2UE15RDZJaFc2TFV2OElPS1VJQmZOZmF0QlJJWC14Wnl2aXFqN19FNTdfelhrMFI0clNvTnhEQ1VQald2NHF3alpsNGFuVkpYcEd0VmdUZnBEYw?oc=5",
+   "summary": "Trump busca proibir somalis de enviar dinheiro dos EUA para Somália Valor Econômico",
+   "date": "2026-12-27T17:33:27Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7c77d375163eef6e",
+   "title": "Regras do CARF atingem usuários da Binance e OKX",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczVMYlZRcnc1MDhZaTVWbVlXS0J0NFJHMDBrSlZZSnFfSmhUOXZTSm1OaGI3R19lSkNtLUl0b0c3NkNTM0FEQlNrdEtoVW1tVjFaaERxdVgwWTdNQnM3TFVDdGV6U0RuVzUycGRNMlZPSU91dHZaOXJJajJSbVZPZWFlbkVUTnMxTUpHdTgxeEY?oc=5",
+   "summary": "Regras do CARF atingem usuários da Binance e OKX SpaceMoney",
+   "date": "2026-12-27T18:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f1fcd2b65ce8993c",
+   "title": "Irã diz que manterá programa nuclear e está mais forte",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHNTR1k1NUx6WFhjQktwY3V3Qy1oMmtEUmdqc1JSeW5tSGo4M0xYRGlCeHhpN1RqOEttVTRnS0hSUTBTc3hrSEZ0enYwb2FlQkdlRWJXTmc2WHE0RFp6Z3BQQkpLcnZMeUlkRm82TDNoYkpJa1IxQUNIbWZRSm95ZlN4cEcwQU1SSk9XRnUwalRiam14Z24wUlhoYW5TOTd2THc?oc=5",
+   "summary": "Irã diz que manterá programa nuclear e está mais forte SpaceMoney",
+   "date": "2026-12-27T18:19:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5897654ca3e14fe9",
+   "title": "Russian drone strikes on Ukrainian capital Kyiv kill one, injure six, mayor says",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0?oc=5",
+   "summary": "Russian drone strikes on Ukrainian capital Kyiv kill one, injure six, mayor says Reuters",
+   "date": "2026-12-27T18:21:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7badf4ec564888d5",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5",
+   "summary": "Axis Bank says it detected cybersecurity incident but no impact on operations Reuters",
+   "date": "2026-12-27T18:37:29Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e4470d340be170a5",
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+   "date": "2026-12-27T19:04:29Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d2a11d8dc79d9705",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "summary": "Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi Eisenkot took over as prime minister earlier this ⁠month. Two airstrikes targeted a building in the village ⁠of Nabi Chit and followed an Israeli military evacuation warning – the first in Lebanon since early September – urging residents to move at least 300 metres away from what it said were Hezbollah facili",
+   "date": "2026-12-27T18:18:58Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "26e1249889ffaf92",
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "summary": "Investors are often guilty of the ‘gambler’s fallacy.’ But here’s how the odds actually work.",
+   "date": "2026-12-27T15:25:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "213c9ae9c087a2aa",
+   "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+   "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+   "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+   "date": "2026-12-27T17:54:48Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T18:24:02Z",
+ "ultimo_ciclo": "2026-12-27T19:25:54Z",
  "rejeitados": [
-  {
-   "em": "2026-12-15T20:56:04Z",
-   "titulo": "Ibovespa oscila perto da estabilidade em sessão de baixa liquidez e cautela fiscal",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-15T22:24:02Z",
    "titulo": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
@@ -6378,13 +6525,24 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2026-12-27T19:25:54Z",
+   "titulo": "Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "veredito": "revisor",
+   "fontes": [
+    "Agência Brasil"
+   ],
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 721,
+  "total": 725,
   "dia": "2026-12-27",
-  "hoje": 23
+  "hoje": 27
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8640,6 +8798,20 @@
     "[grave] corpo_en: O dia da semana indicado (Friday) não corresponde ao dia 27/12/2026, que é Monday. O material só menciona a data, não o dia da semana.",
     "[grave] corpo_pt: A fonte citada no material é \"Folha Mercado\", não \"Folha de S.Paulo\". A atribuição está incorreta.",
     "[grave] corpo_en: A fonte citada no material é \"Folha Mercado\", não \"Folha de S.Paulo\". A atribuição está incorreta."
+   ]
+  },
+  {
+   "em": "2026-12-27T19:20:55Z",
+   "titulo": "Fundos de IA lideram ganhos em 2026, enquanto criptoativos acumulam perdas",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-27T19:25:54Z",
+   "titulo": "Reforma tributária: Prazo para CNPJ técnico de autônomos vai a março de 2027",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
    ]
   }
  ]
