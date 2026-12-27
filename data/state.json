@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 27,
-  "com_busca": 0
+  "chamadas": 41,
+  "com_busca": 1
  },
  "editorial": {
   "pendentes": {
@@ -63,32 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "de12a778f5c085ff": "2026-12-23T06:17:36Z",
-  "576c49b70ca249e3": "2026-12-23T06:17:36Z",
-  "2751d19d40d69069": "2026-12-23T06:17:36Z",
-  "af5ddbcad48ba2aa": "2026-12-23T06:17:36Z",
-  "9082a5a29896be57": "2026-12-23T06:17:36Z",
-  "bb55c0946b52a1d5": "2026-12-23T06:17:36Z",
-  "b28d14f3a06f76a6": "2026-12-23T06:17:36Z",
-  "fa130741dad84295": "2026-12-23T06:17:36Z",
-  "cc6e3f7cc8c922e1": "2026-12-23T06:17:36Z",
-  "a29ed4d2e3005272": "2026-12-23T06:17:36Z",
-  "2cf87516572a990b": "2026-12-23T06:17:36Z",
-  "f06e744193221f24": "2026-12-23T06:17:36Z",
-  "1fc753290f7c7e00": "2026-12-23T06:17:36Z",
-  "21a4923733d83226": "2026-12-23T06:17:36Z",
-  "645c1c50532b2f5f": "2026-12-23T06:17:36Z",
-  "59d8966a9a502dde": "2026-12-23T06:17:37Z",
-  "410ad6b1677cb442": "2026-12-23T06:17:37Z",
-  "9afa1bd91fefa0b8": "2026-12-23T06:17:37Z",
-  "c6a6aee1304ee542": "2026-12-23T06:17:37Z",
-  "f1ea774dc797fdae": "2026-12-23T06:17:37Z",
-  "73786ddab919f245": "2026-12-23T06:17:37Z",
-  "4ea691b88fddfa86": "2026-12-23T06:17:37Z",
-  "5ba54ef68c2bb088": "2026-12-23T06:17:37Z",
-  "cd32eda75427c91b": "2026-12-23T06:17:37Z",
-  "bc1a8e3b75982151": "2026-12-23T06:17:37Z",
-  "f36af494dae14c3f": "2026-12-23T06:17:37Z",
   "5ddf55c9e6af8e83": "2026-12-23T09:17:26Z",
   "afdef0273ea981f4": "2026-12-23T09:17:29Z",
   "d44d9b3ba4a3a5df": "2026-12-23T09:17:31Z",
@@ -4999,39 +4973,81 @@
   "d02be9b98875793c": "2026-12-27T06:17:33Z",
   "a2200b6d01190a43": "2026-12-27T06:17:33Z",
   "dac5730f0486e583": "2026-12-27T06:17:33Z",
-  "7ee653da6f2d8823": "2026-12-27T06:17:33Z"
+  "7ee653da6f2d8823": "2026-12-27T06:17:33Z",
+  "1f854e0b386f36c5": "2026-12-27T08:58:36Z",
+  "43911e8273e9d012": "2026-12-27T08:58:38Z",
+  "258f092fe685b9d7": "2026-12-27T08:58:38Z",
+  "11981f90b38cd8ed": "2026-12-27T08:58:38Z",
+  "558af015e1c5396d": "2026-12-27T08:58:38Z",
+  "9f979d60dfd4c1da": "2026-12-27T08:58:38Z",
+  "d3dc51dbd26f858e": "2026-12-27T08:58:39Z",
+  "3d9f052232f137da": "2026-12-27T08:58:39Z",
+  "bf355820dd3a4f1d": "2026-12-27T08:58:39Z",
+  "51e332f31768ff96": "2026-12-27T08:58:40Z",
+  "f874b9ba596f451b": "2026-12-27T08:58:40Z",
+  "f45a58a8d6d2ad17": "2026-12-27T08:58:40Z",
+  "2218f08dc921fd5b": "2026-12-27T08:58:41Z",
+  "4b0d2cdbf5f46ed6": "2026-12-27T08:58:41Z",
+  "709b1f880bf1f517": "2026-12-27T08:58:41Z",
+  "6c33788506622efc": "2026-12-27T08:58:41Z",
+  "299c06f10d31aa7a": "2026-12-27T08:58:41Z",
+  "e08ca6fc83634e58": "2026-12-27T08:58:41Z",
+  "c173376ac268e323": "2026-12-27T08:58:41Z",
+  "7fcda028df64b7f5": "2026-12-27T08:58:41Z",
+  "22944b0030722e61": "2026-12-27T08:58:41Z",
+  "f63ba3abadfffbee": "2026-12-27T08:58:41Z",
+  "bdf151c5614985bc": "2026-12-27T08:58:41Z",
+  "c0bc71f890db2916": "2026-12-27T08:58:41Z",
+  "01d28a0e2704babd": "2026-12-27T08:58:41Z",
+  "e70bb4011f148124": "2026-12-27T08:58:41Z",
+  "4d27fba99b5b4b4f": "2026-12-27T08:58:41Z",
+  "1bbe1205fb53b58f": "2026-12-27T08:58:41Z",
+  "fb2a387139706252": "2026-12-27T08:58:41Z",
+  "3ca43652205149bf": "2026-12-27T08:58:41Z",
+  "dd3f9e880a357029": "2026-12-27T08:58:41Z",
+  "3913f10167176919": "2026-12-27T08:58:41Z",
+  "6cf698e8784d91c2": "2026-12-27T08:58:41Z",
+  "2afa61508fae9d92": "2026-12-27T08:58:41Z",
+  "65a594e7a23a700d": "2026-12-27T08:58:41Z",
+  "65f2cc1403623534": "2026-12-27T08:58:42Z",
+  "c6de929c7b8bb395": "2026-12-27T08:58:42Z",
+  "22d567d45f8f885b": "2026-12-27T08:58:42Z",
+  "13ea45c9b47205a7": "2026-12-27T08:58:42Z",
+  "5214891afbc558d0": "2026-12-27T08:58:42Z",
+  "ae1e17b8f6840ec8": "2026-12-27T08:58:42Z",
+  "2976fa0630a387b6": "2026-12-27T08:58:42Z",
+  "0f9a8dd21eaeedf1": "2026-12-27T08:58:42Z",
+  "6e55d12e47770d49": "2026-12-27T08:58:42Z",
+  "fe88b8607331d85b": "2026-12-27T08:58:42Z",
+  "16ef2f187380e363": "2026-12-27T08:58:42Z",
+  "bf433a8d47c8bb0b": "2026-12-27T08:58:42Z",
+  "5b5f0668f47cb1bc": "2026-12-27T08:58:42Z",
+  "5df923ea9ee08c69": "2026-12-27T08:58:42Z",
+  "51d18c9c4cdcb840": "2026-12-27T08:58:42Z",
+  "d17fb8af45bfdca9": "2026-12-27T08:58:42Z",
+  "b3cebd64eb3420cc": "2026-12-27T08:58:42Z",
+  "4bbe84d575a094a6": "2026-12-27T08:58:43Z",
+  "850d91efac038517": "2026-12-27T08:58:43Z",
+  "e3bdc3359e015b02": "2026-12-27T08:58:43Z",
+  "a1eeda6c5ad496fd": "2026-12-27T08:58:43Z",
+  "0be1a47d04f41849": "2026-12-27T08:58:43Z",
+  "123bb48366d639dd": "2026-12-27T08:58:43Z",
+  "d97cc7d1787e4afe": "2026-12-27T08:58:43Z",
+  "1b6c578c9739d5e5": "2026-12-27T08:58:43Z",
+  "7599b10f2e152dd8": "2026-12-27T08:58:44Z",
+  "748405ef02b21f13": "2026-12-27T08:58:44Z",
+  "5b152d9292753eaa": "2026-12-27T08:58:44Z",
+  "6fb8eee9613a7b65": "2026-12-27T08:58:44Z",
+  "2d6897c799d3c09b": "2026-12-27T08:58:44Z",
+  "ab72f91f36695338": "2026-12-27T08:58:44Z"
  },
  "pool": [
-  {
-   "id": "8bf6a5e336b10e87",
-   "title": "Agenda de política: Lula deve fechar equipe de ministros entre os dias 31 e 1º",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcWR3NDQ4YUxRX1BYVHE3Y3VYcW1vdjM4WlpENGlIMXp0Rzl3dE5IdzItSEtpejJTQWp2blJ0Mm9ORjdzaEQzUzlkS0t0Yk5wMmZzSnJxYjlodWxHZW5XQzRwaDJ5WWgydGhqeDREd2N1TGhVUThFWDBuMElpYXNaaENYUUU5SG9uTWtQblhWUDFONjlwenVNU3NncWdzOVk4VU5nUm9Eb0s1eHNzaXFkVmdsTURaUXdLSHBwRjlwZm9HUW1RTWZqdHJIZmdZLXZw0gHfAUFVX3lxTE1GS2xobDF5LTJzNzVDV2t5WVp3VnFqTGZkTWxnSjl3M2dlMmxrNlhsaXdqTy1pNWloWlQ2clFaLWoySVRjV19zWlFKUklQcXUxc2l4Q0lBM3FMSk5yOThFbmN5VW9Rd2ZORDc0VW1rNWhVdmE2clV1T211bWRNWXRfVF9ydm1OeUdIb0g3NGlMM1FSVENySDZvTVpvd1ZzaDRBeXBKZjNCZ2pybUMtOC16VDlYQ3FlVlh4S2UyejRGTkQ4UVlhS0g4c0g1S083a2o0UlFtaEoyQ1RjVDVzMms?oc=5",
-   "summary": "Agenda de política: Lula deve fechar equipe de ministros entre os dias 31 e 1º Valor Econômico",
-   "date": "2026-12-26T22:56:02Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "4e904cdc90a1b520",
    "title": "Presidente de Cuba diz que a ilha não se renderá diante de uma agressão dos EUA",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/27/presidente-de-cuba-diz-que-a-ilha-nao-se-rendera-diante-de-uma-agressao-dos-eua.ghtml",
    "summary": "Turistas de cruzeiro avistam navio de guerra americano perto da costa de Cuba O presidente de Cuba, Miguel Díaz-Canel, afirmou, neste sábado (26), que seu país não se renderá diante de uma agressão dos Estados Unidos, em meio às crescentes especulações sobre uma possível operação militar americana na ilha, reportou o jornal oficialista Granma. A tensão aumentou depois que o Exército dos Estados Unidos deslocou, nas últimas 24 horas, pelo menos 22 aviões-tanque de diferentes pontos do país para bases na Flórida, perto de Cuba, segundo uma análise de dados de voo realizada neste sábado pela AFP.",
    "date": "2026-12-27T03:21:21Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "caaf94a283d80ef4",
-   "title": "Tumulto antes de show deixa 9 mortos em Camarões",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/26/tumulto-show-mortos-camaroes.ghtml",
-   "summary": "Espectadores se reúnem no Estádio Militar de Yaoundé, em Camarões, onde ocorreu um tumulto antes do início de um show do rapper francês Tiakola, marcado para 26 de dezembro de 2026. NOUMBISSI MOYO KEVIN AUDRAN / AFP Pelo menos nove pessoas morreram em um tumulto em Camarões neste sábado (26), enquanto espectadores tentavam entrar no estádio militar de Yaoundé, onde o rapper francês Tiakola faria uma apresentação, segundo a rádio pública camaronesa (CRTV). 📱Favorite o g1 no Google e acompanhe as principais notícias do dia “Já recebemos nove corpos. São meninas”, afirmou o médico-legista Mogue, ",
-   "date": "2026-12-27T02:49:06Z",
    "publisher": "g1 Mundo",
    "feed": "g1 Mundo",
    "tier": "B",
@@ -5183,18 +5199,6 @@
    "region": "mundo"
   },
   {
-   "id": "b8c4df84d3f18822",
-   "title": "Cooper Flagg pours in 41 points as Mavericks surge past Suns",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcUJGZGV6TE5VZDNRQUhGblZwMEFubXJlYU5QY29uYndGN2JVTTdwb1ZwQml5SGVYUlRRdGlrYjZWV1ZDa2NwUWE1bDhpSEZlSmtrR0ZXdE5iT05FcmtKUTFxZnNwcjFid3piRTR4M2Rnekk5RURtQlRFLWtwWHRhckdiWGotam5qVTRHSUphNTNzbnk5eENZMmRWazdTUWdzN1VERk41cmUxS09tM19IeVNXMA?oc=5",
-   "summary": "Cooper Flagg pours in 41 points as Mavericks surge past Suns Reuters",
-   "date": "2026-12-27T04:46:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f52d120dfd866cd3",
    "title": "Isaiah Joe, Pistons separate late to beat Bulls",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRExpWjJZRlhrWGxwaHo0YnR5eERtZ1hIdkNMQ011RVAwTkV0ekh6NmFja25PTUZhSy02Uy1qMXA2Y0pOeFlJNDdqRG96LUxuanhMclh0aGlNLWtyOURhdi05QWl2ZGcwWFllLWJCUWxSMjNTRXdCQUU0ZWprYnlmazNScHU1WWpFWjhsSEZ6YUNIbUNNQ1N0dWhHQnZYSXRVQlFGRQ?oc=5",
@@ -5219,30 +5223,6 @@
    "region": "mundo"
   },
   {
-   "id": "3934c84db7cf46bd",
-   "title": "Commanders rally from down 10 to stun Vikings with late interception",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUWx6ODdEQmxZQU9XdGhvcldrSnVpSTRHNUpJUWg3S0ZnMXl1dUU4ZXkwSzF0cWVwYmx5T0VZTlBSbm4ydENTb19fUUNYQVh0cVExUi02RUVhOGNiWkJKbXB3VUhSdEswZjBEREg1TmtULWNFaHg3ZzJSQVdVU3RGaXdXU3NqSVNCV29MQ0FSeHQ5QkUyNG9ONnF4R3hKaU1CeFFFQVRfU0l4ai13dkhsc09R?oc=5",
-   "summary": "Commanders rally from down 10 to stun Vikings with late interception Reuters",
-   "date": "2026-12-27T04:42:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f1c9b1675bc66990",
-   "title": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSldpWGFUVF95bXgtWkppN3JkVV94Zm8yS2NJdlFPZWFwWmFQNFFPVmZrQThodlZjOWlWMHNFTjVwSlVaaWloaTlLcjNWUWhCejNzUWJfQk9sY2IzOUx2VVdEMVlHZC0taS0zMFJ6TnY3Zk1nMFNMMTZFc2JHWm1oTC0zQ1FRcXNsa3pUcQ?oc=5",
-   "summary": "Commanders defense keeps Vikings from clinching in 17-10 win after Daniels TD pass breaks tie in 4th AP News",
-   "date": "2026-12-27T04:28:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "737dc1c457ed3ea0",
    "title": "Anton Forsberg makes 31 saves as Kings start crucial stretch by beating Mammoth 4-0",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQU5nN0s0Tmtwb0lBNjIyc0N3YXdNWWdTVndQRFFUSUxqZ3BuUTlOY0VWLWljeGdnM1Uza1NGOUd4S0NBdXlQTzg3a0xKblIyV0JKZmF0YXc3VXBFeFBlRnd6TkRvSVprUzl5b3drOTUxQktCeWZmYUxpZE9QOThCZkxqMjAwZw?oc=5",
@@ -5255,47 +5235,11 @@
    "region": "mundo"
   },
   {
-   "id": "b93ba0fcfba833dc",
-   "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFR6dlNGbklHOTRObUVHREVnclh2RlZROE1DMGhndWQ0S2IyYm5FS3VGY2JYR2cxSUxDM2ltSjdKTjVXVV96R3VDN0pEQWJxSUNzakJGV2VqcVNSeVZkQnlfQ04yME43ZXhqV19xZGlNcEIwX19vd0R5aExsVnF1T21LLTlaX1Rfbnk5eg?oc=5",
-   "summary": "Grizzlies remain comfortable on road, cruise past Clippers 122-100 AP News",
-   "date": "2026-12-27T06:12:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "85b8c57df9487ac6",
    "title": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
    "summary": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing AP News",
    "date": "2026-12-27T05:31:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "853dc6ba1eb0897e",
-   "title": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWl4YmtIdkRDM18wT1FjWmYtelVsZTQyazFjbDhRQkFISGdzc1A5cXdrY005ZERNbmtPVTVOWWRaWFdvUXZneUV1UDdJTTVGMEpFbXJhekdzdkJJbzVNaWllTUpPLXZuci0zcHdVT2xJZV9PYVdOZ19rLTFPTUhJNWtmbWZDdG8?oc=5",
-   "summary": "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1 AP News",
-   "date": "2026-12-27T06:10:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3da259bcbbdf99dc",
-   "title": "Celebrini scores lone shootout goal, Sharks beat Golden Knights 4-3 for 6th straight win",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ3RFOENTMTNLMFJ3b3ZZcXQ4dk5ISlRmUjdUMEFvTm8xdUZNQ1ozR2RMR09QMVlwZDlyRnQ2UzBqN19adW8wa3lRam9JMmJMMi03NzlxSFJveUZ3WWVHNUpCd29DWFpzM0l2YlFhdHhJQmJPOE4xYmdWMmhlQVNQcjU4ZEt2cEtzUlgtaHpfMGU?oc=5",
-   "summary": "Celebrini scores lone shootout goal, Sharks beat Golden Knights 4-3 for 6th straight win AP News",
-   "date": "2026-12-27T06:05:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
    "tier": "A",
@@ -5322,18 +5266,6 @@
    "date": "2026-12-27T05:20:03Z",
    "publisher": "BBC World",
    "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1fefefc8fd97cd11",
-   "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-   "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-   "summary": "Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and self-restraint. It was the year when the US secretary of state, Marco Rubio, could declare the law was irrelevant when confronted by the powerful by saying : “Stop quoting laws to men with swords.” Majid al-Ansari, an adviser to the unofficial global mediator in chief , Qatar’s prime minister, has enjoyed a un",
-   "date": "2026-12-27T06:00:43Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -5385,43 +5317,106 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "258f092fe685b9d7",
+   "title": "Resorts de esqui apostam em neve feita com água de reúso para driblar mudanças climáticas",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/resorts-de-esqui-apostam-em-neve-feita-com-agua-de-reuso-para-driblar-mudancas-climaticas.shtml",
+   "summary": "Nesta semana, os hóspedes do Montage Hotel, em Montana, nos Estados Unidos , estão pagando cerca de US$ 2.000 (R$ 11.280) por noite. O preço elevado inclui a comodidade de sair pela porta dos fundos e já estar nas pistas do Big Sky Resort, onde um arsenal de mangueiras e canhões passou semanas produzindo uma espessa camada de neve artificial. Leia mais (12/27/2026 - 04h00)",
+   "date": "2026-12-27T07:00:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9f979d60dfd4c1da",
+   "title": "Escolhido de Lula para Agricultura tem 3 assessores que acumulam empregos e jornadas incompatíveis",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-de-lula-para-agricultura-tem-3-assessores-que-acumulam-empregos-e-jornadas-incompativeis.shtml",
+   "summary": "O deputado federal Domingos Neto (PSD-CE), escolhido pelo presidente Lula (PT) para o Ministério da Agricultura , mantém em seu gabinete na Câmara três secretários parlamentares que exercem, em horário de expediente, atividades incompatíveis com a jornada de 40 horas semanais exigida pelo cargo. Leia mais (12/27/2026 - 04h00)",
+   "date": "2026-12-27T07:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a1eeda6c5ad496fd",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "summary": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks The practice of keeping mother pigs in crates that severely harm their health and welfare will be phased out under a forthcoming EU law, in response to a public outcry over animals in cages. The European commissioner responsible for animal welfare, Olivér Várhelyi, confirmed in early December he would table long-awaited draft legislation on pig welfare in the second quarter of 2027. This law would bring “a transition from crate to pen systems”, a Europea",
+   "date": "2026-12-27T07:00:46Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0be1a47d04f41849",
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "summary": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos The boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures landing on ministers’ desks next month. Martin Rolfe, the chief executive of National Air Traffic Services (Nats) and self-described “most disliked man” in Britain, said there was no guarantee against repeats of the events that had disrupted the flights of hundreds of thousands of passengers in September, saying: “Something else will happen at some point.”. Co",
+   "date": "2026-12-27T07:00:44Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "123bb48366d639dd",
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+   "link": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "summary": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her avowed homecoming. Hasina, who faces a death sentence for crimes against humanity, will attempt to enter Bangladesh on Monday through the Benapole crossing on the border with India, her Awami League party said. Continue reading...",
+   "date": "2026-12-27T07:15:17Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5b152d9292753eaa",
+   "title": "Trump has not lost his power to shape US politics",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+   "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+   "date": "2026-12-27T07:04:44Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "2d6897c799d3c09b",
+   "title": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
+   "link": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
+   "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza&#039;s healthcare.",
+   "date": "2026-12-27T06:58:06Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ab72f91f36695338",
+   "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+   "date": "2026-12-27T06:03:04Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T06:19:52Z",
+ "ultimo_ciclo": "2026-12-27T09:06:56Z",
  "rejeitados": [
-  {
-   "em": "2026-12-14T01:18:20Z",
-   "titulo": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "veredito": "assunto_trocado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-14T06:18:10Z",
-   "titulo": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico",
-    "g1 Mundo"
-   ]
-  },
-  {
-   "em": "2026-12-14T06:19:30Z",
-   "titulo": "Morning Bid: Fistful of central banks shoot it out with Nvidia",
-   "veredito": "assunto_trocado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-14T09:55:31Z",
-   "titulo": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-14T09:55:54Z",
    "titulo": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
@@ -7102,13 +7097,52 @@
    "fontes": [
     "Reuters"
    ]
+  },
+  {
+   "em": "2026-12-27T08:59:33Z",
+   "titulo": "Comandante alertou Trump para riscos antes da guerra no Irã, mostram emails",
+   "veredito": "revisor",
+   "fontes": [
+    "Folha Mundo"
+   ],
+   "problemas": [
+    "[grave/realidade] a matéria diz que Petróleo Brent subiu, mas a cotação real caiu 2.99% no pregão de 2026-12-24"
+   ]
+  },
+  {
+   "em": "2026-12-27T09:06:51Z",
+   "titulo": "Semana tem boletim Focus, IGP-M e ata do Fed, e a B3 terá apenas três pregões",
+   "veredito": "revisor",
+   "fontes": [
+    "Acia Araçatuba"
+   ],
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
+   ]
+  },
+  {
+   "em": "2026-12-27T09:06:53Z",
+   "titulo": "Russia says it struck cargo vessel near Ukraine's Odesa",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
+  },
+  {
+   "em": "2026-12-27T09:06:56Z",
+   "titulo": "Eletricidade é o novo ouro da IA: como investir na corrida por energia em 2027",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "InfoMoney",
+    "SpaceMoney"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 702,
+  "total": 706,
   "dia": "2026-12-27",
-  "hoje": 4
+  "hoje": 8
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -9214,6 +9248,22 @@
    "problemas": [
     "[grave] linha_fina_pt: Contradição numérica óbvia na linha fina (entre 27% e 27%). O material fala em proporção de aproximadamente 27% ou variando entre seis e 11 ministras.",
     "[grave] linha_fina_en: Contradição numérica na linha fina em inglês (entre 27% e 27%), repetindo o erro da versão em português."
+   ]
+  },
+  {
+   "em": "2026-12-27T08:59:33Z",
+   "titulo": "Petróleo sobe com tensões no Oriente Médio e projeções de excesso de oferta",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave/realidade] a matéria diz que Petróleo Brent subiu, mas a cotação real caiu 2.99% no pregão de 2026-12-24"
+   ]
+  },
+  {
+   "em": "2026-12-27T09:06:51Z",
+   "titulo": "B3 terá apenas três pregões em semana de Focus, IGP-M e ata do Fed",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
    ]
   }
  ]
