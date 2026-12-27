@@ -1,13 +1,38 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 178,
+  "chamadas": 186,
   "com_busca": 5,
   "por": {
    "triagem|groq": [
-    4,
-    78281,
-    14330
+    5,
+    100326,
+    18942
+   ],
+   "triagem|lite": [
+    1,
+    20228,
+    10546
+   ],
+   "atualizar|lite": [
+    2,
+    13640,
+    32
+   ],
+   "verificar|lite": [
+    1,
+    9025,
+    2086
+   ],
+   "redigir|lite": [
+    1,
+    22882,
+    4563
+   ],
+   "revisar|lite": [
+    1,
+    20728,
+    93
    ]
   }
  },
@@ -70,93 +95,6 @@
   "offset": 196882057
  },
  "seen": {
-  "2255dc1253cd5e11": "2026-12-23T20:17:40Z",
-  "b5ecdfb0d187b19d": "2026-12-23T20:17:40Z",
-  "026f460144df466d": "2026-12-23T20:17:40Z",
-  "be503741cec34aaf": "2026-12-23T20:17:40Z",
-  "512a688210c23fe4": "2026-12-23T20:17:42Z",
-  "7e2c3602764c5d99": "2026-12-23T20:17:45Z",
-  "b3a724e521e9070f": "2026-12-23T20:17:46Z",
-  "9b0c1b6503fec437": "2026-12-23T20:17:46Z",
-  "1bc783d5ecbc34ea": "2026-12-23T20:17:47Z",
-  "156bd8586ae74cce": "2026-12-23T20:17:48Z",
-  "be766b0ccf5a4022": "2026-12-23T20:17:48Z",
-  "aa85a3fbdb8fe566": "2026-12-23T20:17:49Z",
-  "e935c259c4b39784": "2026-12-23T20:17:49Z",
-  "8da8bddcb1b08d6b": "2026-12-23T20:17:49Z",
-  "ef7a8ae2ea6b5b57": "2026-12-23T20:17:49Z",
-  "1d1b06cf644e53a9": "2026-12-23T20:17:49Z",
-  "a7df2f2eeb2d3c64": "2026-12-23T20:17:49Z",
-  "be11eb7137b87565": "2026-12-23T20:17:49Z",
-  "17b1cfcbeb93a9f1": "2026-12-23T20:17:49Z",
-  "2445a810a063b945": "2026-12-23T20:17:49Z",
-  "7f2a4141a17bdcc8": "2026-12-23T20:17:49Z",
-  "cddc9746c454df4a": "2026-12-23T20:17:49Z",
-  "f0e3604c61b844ab": "2026-12-23T20:17:49Z",
-  "6cb77c2d76a6746d": "2026-12-23T20:17:49Z",
-  "54b71d6b3e5db148": "2026-12-23T20:17:49Z",
-  "148be209f497efa1": "2026-12-23T20:17:49Z",
-  "57f0ba0ed28f4a41": "2026-12-23T20:17:50Z",
-  "e5daf89d917304de": "2026-12-23T20:17:50Z",
-  "3558d3e834828aa2": "2026-12-23T20:17:50Z",
-  "cf7d056faab072a5": "2026-12-23T20:17:50Z",
-  "b503748473c2b187": "2026-12-23T20:17:50Z",
-  "97f4021e39e33b61": "2026-12-23T20:17:50Z",
-  "6fad8b25bdff6573": "2026-12-23T20:17:50Z",
-  "e947b759949632a5": "2026-12-23T20:17:50Z",
-  "9ca420ac32e0ee72": "2026-12-23T20:17:50Z",
-  "11a1ed4083170099": "2026-12-23T20:17:50Z",
-  "15be4ead279f8c64": "2026-12-23T20:17:50Z",
-  "1f5dbae2c8b55e09": "2026-12-23T20:17:50Z",
-  "36adfd1d86b9999f": "2026-12-23T20:17:53Z",
-  "307009db6e4bb231": "2026-12-23T20:17:53Z",
-  "3c0fd56f8d6d3c41": "2026-12-23T20:17:53Z",
-  "846c8d8bec9865a0": "2026-12-23T20:17:53Z",
-  "55afc4912fc52da4": "2026-12-23T20:17:53Z",
-  "34169620f78c0beb": "2026-12-23T20:17:53Z",
-  "fd54150e4613731a": "2026-12-23T20:17:53Z",
-  "c829b654de68e0cf": "2026-12-23T20:17:53Z",
-  "6384ed987a88e66b": "2026-12-23T20:47:22Z",
-  "31650746b25291da": "2026-12-23T20:47:22Z",
-  "d212696efdc7dd5a": "2026-12-23T20:47:24Z",
-  "04b7aa44dade8879": "2026-12-23T20:47:26Z",
-  "52f8d4ae8c6cd34f": "2026-12-23T20:47:26Z",
-  "682879f317d1e4ff": "2026-12-23T20:47:26Z",
-  "2922b4c8e4f546ad": "2026-12-23T20:47:27Z",
-  "12a255117271178a": "2026-12-23T20:47:28Z",
-  "2fdc38ca6858dfe5": "2026-12-23T20:47:28Z",
-  "461937e21f74d862": "2026-12-23T20:47:28Z",
-  "8cf1f61c96c99d4b": "2026-12-23T20:47:28Z",
-  "82f1fa5d031d7246": "2026-12-23T20:47:28Z",
-  "3daa053d1da31a00": "2026-12-23T20:47:28Z",
-  "6bbabb57f4beba5c": "2026-12-23T20:47:28Z",
-  "c4565e4f0d4a1464": "2026-12-23T20:47:28Z",
-  "fb2891fec99aec97": "2026-12-23T20:47:28Z",
-  "815e1808b7349153": "2026-12-23T20:47:28Z",
-  "c5569e1e012652c2": "2026-12-23T20:47:28Z",
-  "349c518111876264": "2026-12-23T20:47:29Z",
-  "e24696af2416a98d": "2026-12-23T20:47:29Z",
-  "df5d07d33bb49154": "2026-12-23T20:47:29Z",
-  "bb929c85d17ef111": "2026-12-23T20:47:29Z",
-  "1c43fc8ce9f4754c": "2026-12-23T20:47:29Z",
-  "64fd5f88f292b07b": "2026-12-23T20:47:29Z",
-  "d22867641a6e14ed": "2026-12-23T20:47:29Z",
-  "6ccd103478957b8a": "2026-12-23T20:47:29Z",
-  "5b529054b51ef823": "2026-12-23T20:47:30Z",
-  "dbfeed14fc061a03": "2026-12-23T20:47:30Z",
-  "ad2a8f1baa991050": "2026-12-23T20:47:30Z",
-  "67c7e33a9c20a67b": "2026-12-23T20:47:30Z",
-  "05d2061e5bfb5ff5": "2026-12-23T20:47:30Z",
-  "6725ed6a18e7239f": "2026-12-23T20:47:30Z",
-  "3fe71a9b0ebc3939": "2026-12-23T20:47:30Z",
-  "7324fa2575145dbd": "2026-12-23T20:47:30Z",
-  "9098ec19b9b03635": "2026-12-23T20:47:30Z",
-  "d2d7b6379910bfa0": "2026-12-23T20:47:30Z",
-  "88f1182c9fa93da7": "2026-12-23T20:47:30Z",
-  "50227b5a6db8f552": "2026-12-23T20:47:30Z",
-  "57375f7352662fa1": "2026-12-23T20:47:30Z",
-  "28e63d10cffc95bb": "2026-12-23T20:47:31Z",
-  "4718b098506672bb": "2026-12-23T20:47:32Z",
   "5d4021bf69fb4e71": "2026-12-23T21:10:06Z",
   "5a8b2404fccdb2ca": "2026-12-23T21:10:12Z",
   "3d19d51824333113": "2026-12-23T21:10:15Z",
@@ -4552,21 +4490,32 @@
   "4a53b3cd12814b68": "2026-12-27T20:17:30Z",
   "69f0948a23e8cc15": "2026-12-27T20:17:30Z",
   "8250edcd94467c5f": "2026-12-27T20:17:30Z",
-  "1829b34c4596a590": "2026-12-27T20:17:31Z"
+  "1829b34c4596a590": "2026-12-27T20:17:31Z",
+  "3bab3656116cba32": "2026-12-27T20:52:43Z",
+  "3878e23547671797": "2026-12-27T20:52:43Z",
+  "dd5db7eb314d404e": "2026-12-27T20:52:44Z",
+  "3f69c13466f078f4": "2026-12-27T20:52:45Z",
+  "2afc498a901f8c0f": "2026-12-27T20:52:45Z",
+  "317ae3d777987b67": "2026-12-27T20:52:45Z",
+  "8c242cd9aff08fe7": "2026-12-27T20:52:45Z",
+  "a018eb87e3151b43": "2026-12-27T20:52:45Z",
+  "117677835a6b78d1": "2026-12-27T20:52:45Z",
+  "39600d014f4c18d4": "2026-12-27T20:52:45Z",
+  "7656800f6decf9af": "2026-12-27T20:52:45Z",
+  "28b79c492c5938aa": "2026-12-27T20:52:45Z",
+  "07090781671d599d": "2026-12-27T20:52:45Z",
+  "db22e3b046206b73": "2026-12-27T20:52:45Z",
+  "1e4b6a14a0e1ce22": "2026-12-27T20:52:45Z",
+  "d12c2973a197e404": "2026-12-27T20:52:45Z",
+  "3c965a92daf0f627": "2026-12-27T20:52:45Z",
+  "68099f5d409d2a8e": "2026-12-27T20:52:45Z",
+  "91c8b33593a05f5c": "2026-12-27T20:52:45Z",
+  "cf16df39a0a4fe9b": "2026-12-27T20:52:45Z",
+  "ea79126f464625ab": "2026-12-27T20:52:45Z",
+  "1df7d8a0ebd33567": "2026-12-27T20:52:47Z",
+  "6c783cdc58165c68": "2026-12-27T20:52:47Z"
  },
  "pool": [
-  {
-   "id": "e8f22cb1b6e01c82",
-   "title": "SK Hynix antecipa produção de nova geração de chips e acirra disputa com Samsung e Micron por memória de IA",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEZQbWZ4ZmItaFA3NGFNX3JiOXhXbU1CTFdjM3JaeS1EdWFVU2VYaWRnNjZKcVljYUdvWDhSVEpncGFZMXlDaklpYXJmQk44WjB0N2xBZ3VxU2VsNWR1TndRZFd5a1N0NTdfcEYyRW8wcXFBZDV5QTBVX1QtRS05U2U1TEs2MHNNUFRDa3BpU3N4NXZkT3I2X1lOalpRYi1sSUpPQl93X1A1OXI3SzJ1M1Y0ZnNoRGdDamEtSXJyakdWMzlRc0psWWdyd3JjX1YwRnN3SXkxVDgybkFLcWt4Y2k3MGNGQldRaDlyVS1VVWJvRmNEMnZobNIBhwJBVV95cUxQWGZrTjFQbDZEU25SdWUyZDdZVzYzYmtUeGVSTW44emZJd1VlaVNjNnJiNlVnVUJCN2tkZDFST1FIZ0xiQjY1UlpyNWxvYVhTdVl3M09nMk9Pa3E1YlVGcnZfbFlUM3luckN2MlFpVm5KMnduMjN3cFFwUGtKWHR1NzBSRjU2OGdybHNOM3FoZ25GZW02cjNYenhLOGllMmNoOTF0WE01YXl3U2lpb3ZVWGlLdzhvem1tU21icDdlRTBOQ3gzdlhfU3REbFZCcnQ3ek1DTHRFT1A3Q0ZuRDNWT2wxNDFDM2pPR3FlLU94Zk9fbEVvYm0ycmR6STltbnk4akl2WkMtWQ?oc=5",
-   "summary": "SK Hynix antecipa produção de nova geração de chips e acirra disputa com Samsung e Micron por memória de IA Valor Econômico",
-   "date": "2026-12-27T13:43:08Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "d47663558359037a",
    "title": "Chile vai rever acordo entre Anglo American e Codelco após vazamentos em mina",
@@ -4578,162 +4527,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "7c77d375163eef6e",
-   "title": "Regras do CARF atingem usuários da Binance e OKX",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczVMYlZRcnc1MDhZaTVWbVlXS0J0NFJHMDBrSlZZSnFfSmhUOXZTSm1OaGI3R19lSkNtLUl0b0c3NkNTM0FEQlNrdEtoVW1tVjFaaERxdVgwWTdNQnM3TFVDdGV6U0RuVzUycGRNMlZPSU91dHZaOXJJajJSbVZPZWFlbkVUTnMxTUpHdTgxeEY?oc=5",
-   "summary": "Regras do CARF atingem usuários da Binance e OKX SpaceMoney",
-   "date": "2026-12-27T18:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "843172464884bbc7",
-   "title": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
-   "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Autoridades russas vinham vinculando, em reuniões reservadas em Brasília, a liberação dos brasileiros à entrega de Sergey Cherkasov há pelo menos cinco meses.",
-   "date": "2026-12-27T19:24:46Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "cabc1ce69940f668",
-   "title": "Ataques russo na capital ucraniana Kiev matam uma pessoa e ferem seis, diz prefeito",
-   "link": "https://www.infomoney.com.br/mundo/ataques-russo-na-capital-ucraniana-kiev-matam-uma-pessoa-e-ferem-seis-diz-prefeito/",
-   "summary": "Ataques foi feito com drones The post Ataques russo na capital ucraniana Kiev matam uma pessoa e ferem seis, diz prefeito appeared first on InfoMoney .",
-   "date": "2026-12-27T18:54:28Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "dcd29ba99fcfa91b",
-   "title": "Baleia-jubarte de 12 metros aparece morta em praia da Guatemala; causa é investigada",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/baleia-jubarte-de-12-metros-aparece-morta-em-praia-da-guatemala-causa-e-investigada.ghtml",
-   "summary": "Baleia jubarte (Megaptera novaeangliae) morta em uma praia em Puerto San José, Escuintla, Guatemala, em 27 de dezembro de 2026 DIVULGAÇÃO / CONAP / AFP Uma baleia-jubarte com cerca de 12 metros de comprimento e um peso estimado em 30 toneladas foi encontrada em uma praia do Pacífico na Guatemala, informou o Conselho Nacional de Áreas Protegidas neste domingo (27). O cetáceo foi encontrado no sábado por moradores no município costeiro de San José, cerca de 110 km ao sul da Cidade da Guatemala, informou a instituição em uma mensagem enviada a jornalistas. Imagens compartilhadas com a imprensa pe",
-   "date": "2026-12-27T19:53:27Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "1f775d2e0c86a8a1",
-   "title": "Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026",
-   "link": "https://www.infomoney.com.br/mercados/calendario-economico-ata-do-fomc-emprego-e-mais-destaques-da-ultima-semana-de-2026/",
-   "summary": "Tudo o que o investidor precisa saber antes de operar na semana The post Calendário econômico: ata do Fomc, emprego e mais destaques da última semana de 2026 appeared first on InfoMoney .",
-   "date": "2026-12-27T20:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5e169395658dc7be",
-   "title": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos",
-   "link": "https://www.infomoney.com.br/esportes/tatyana-tarasova-treinadora-de-muitos-campeoes-olimpicos-morre-aos-79-anos/",
-   "summary": "Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos The post Tatyana Tarasova, treinadora de muitos campeões olímpicos, morre aos 79 anos appeared first on InfoMoney .",
-   "date": "2026-12-27T19:55:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "93643147bcb8ea8d",
-   "title": "Democratas dos EUA e alguns republicanos alertam contra ataque de Trump a Cuba",
-   "link": "https://www.infomoney.com.br/mundo/democratas-dos-eua-e-alguns-republicanos-alertam-contra-ataque-de-trump-a-cuba/",
-   "summary": "Os parlamentares afirmaram que um ataque sem a aprovação do Congresso seria ilegal The post Democratas dos EUA e alguns republicanos alertam contra ataque de Trump a Cuba appeared first on InfoMoney .",
-   "date": "2026-12-27T19:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7a61b68b30857b92",
-   "title": "Axis Bank, da Índia, detecta incidente de segurança cibernética",
-   "link": "https://www.infomoney.com.br/business/axis-bank-da-india-detecta-incidente-de-seguranca-cibernetica/",
-   "summary": "O incidente não teve impacto nas operações, segundo o banco The post Axis Bank, da Índia, detecta incidente de segurança cibernética appeared first on InfoMoney .",
-   "date": "2026-12-27T19:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "dafbcdd4010f6e4b",
-   "title": "Democratas e republicanos manifestam preocupação com a possibilidade de Trump atacar Cuba",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYjlQUWRfbFBNbE1kNTlpSlNfLUdnV2lGa0wxZmFzTDBYOE5aMGtfeUlzUGt0ZFp4ZGFkVUQtSUl0MWk5Y0RpUWZzMFpaemRCN1JkdGVXLTFkYlZlZWZwbmhPdldHemY5VmlFWmU1U3ZvMVBtSmVHb3E5Z3daa1oyUkRwcHY1YmZTMU1tZTdUc0dtRnBFQWs1bUtBU1ZBMnhtN1l2UFVVeE4yUWRTZUVwVXZ1aHRMc2g1WkNQZ3pvVzVMYnM4eXlLY25KcFdaaG4xV2UzQVFDY2xpZ9IB6AFBVV95cUxNZ1FuOG5tNGxWdnl2UUQxM3JqVm5fa3FrUDh0TFBrZlV2SmdrMVdXUE9KZ3RpSHNHNzFySE1RcEd1RER3czZGVV9naEdab1lzYU1QV242c01qVFhZTUsycmxPdkUtc2pYb3B2UWhLZ25Zczl0ekRpUENJdGgxaGYzbjVSemVHT0FQYXVQNkNHUWFfNVJHalpacS1oeHFqa1lSalViMzVlUkQ3Z0JiTTg4TEV5UnNld05CUkJuM0NhYTVJWmJPT1VMdTMxaTNJWkh3MHYyZWltMHpzUHE3LUY3dnJkUVFCSGNH?oc=5",
-   "summary": "Democratas e republicanos manifestam preocupação com a possibilidade de Trump atacar Cuba Valor Econômico",
-   "date": "2026-12-27T19:55:20Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "13071ad68209f582",
-   "title": "SK hynix antecipa HBM4E; Samsung deve ultrapassá-la em 2027",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDBrdERyVTZmaVlxUURGUzlSUnR5VWVScThBcE5ocXVmX3ROUWM3VUtqNmJsVEJsOGxHRExnUU10a0Z2ckpWMmxkaHdNMVRCaDE2ZWlKUVVHSmdpamh4ZUtHYzRkRHhWT2JEelp5N1FRZW85LTdhSGVEM2U4MEphMmxrVlc?oc=5",
-   "summary": "SK hynix antecipa HBM4E; Samsung deve ultrapassá-la em 2027 SpaceMoney",
-   "date": "2026-12-27T19:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7ba1e2ed340424e0",
-   "title": "Pequenos negócios enfrentam nova fase tributária em janeiro",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjZyVEZmbkxCUHVSTDJwd21HQkFmYkFWZHpuS1J3VnhfZk05WUREb21kSy1UOWIyb1BMOXVTemJLR1lZS2VQNTBHV1d1TkdodFZ3R1YzcTI5YVJmUHd3bUowM0pEVW04OWJvRnN3SC1fQ3N1UjJrX1VQdGZFY1FRODlhTm83STBs?oc=5",
-   "summary": "Pequenos negócios enfrentam nova fase tributária em janeiro SpaceMoney",
-   "date": "2026-12-27T19:48:06Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6a4baa2055c1d7f2",
-   "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
-   "summary": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict Reuters",
-   "date": "2026-12-27T19:51:16Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e502741cf89e0695",
-   "title": "She said yes: Paul Skenes, Livvy Dunne engaged",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeENfMHZpbUJnWFpObEJSRXMtbzBCMDF0bDg0TGhjSElJdnNlVXItNENvVzVGVF9UbHRFendwNlZMRUk0cjZ3WExwQko3RDBXcWtaVUFqMDZhR1dHb0xsdnBJbExyaXRmYUlJc1lNR3AxOXpxeEoteFdxM2JTNDJ2ZW5LLW12d3lCM2oxT196b1lsaFlMX2pB?oc=5",
-   "summary": "She said yes: Paul Skenes, Livvy Dunne engaged Reuters",
-   "date": "2026-12-27T19:25:55Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "675cc44aadd69417",
@@ -4904,18 +4697,6 @@
    "region": "mundo"
   },
   {
-   "id": "8388d94b7c1aa713",
-   "title": "Kalani Sitake has No. 8 seed BYU dancing its way into Peach Bowl against No. 1 Georgia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWczYXZIU3UtaTNMSHpLUllXS1pvNjBUM2d5T1cwNW83WnFibFF0RFRFQURwRVJyUmxaUl9EdzBZNmJ2M3lWT2U1dHpTbTgxeUVOMVZsUEdqQXNVdi1sRFItMG9LbWFvZHp4NnhqbThNeTlCZjVwT1ZuX2dBVm1NVjBQeENzV0R4YXYydGduWDRoNFU?oc=5",
-   "summary": "Kalani Sitake has No. 8 seed BYU dancing its way into Peach Bowl against No. 1 Georgia AP News",
-   "date": "2026-12-27T20:12:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fc75ab3289841afb",
    "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjFYbTZwdXBOQzFyS1Ywd3VIUmh5WlF4OGozMkpwZjJSUFRVYW9UOEVPVFdVa0xydDh5aFVpZ3NnWDk1MXNKRHFjNVUwdFJaQTRKYktMOWoybkJJelp5dk5QQXFSa2FBLXBaS0FYeXFhOHFLczNWYTJfdjU2ejlRVFEwRnFtMXZwU3Q0alhCMTM4Ymc?oc=5",
@@ -4926,9 +4707,129 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "2afc498a901f8c0f",
+   "title": "Investidor estrangeiro retira mais de US$ 660 milhões da B3 em uma semana",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnR5N1o3aWp5cndWLXNEaGFvSGVZZGYydDdpeUdvYzNyYmliN09BUXlpWTBjTTJKMkxNUXhoNVYyQmtCc1BXOUp0dXFybFFlbzhVdjRGYjlTZ003TWpOMHlRa1FnMEwxSThNTkFhUnptVDdlTEJFUHItZVlxbS1FSXpCWWFDZHpMaVB1eVZWbkRHMW5qRlJxQlJ6dw?oc=5",
+   "summary": "Investidor estrangeiro retira mais de US$ 660 milhões da B3 em uma semana melhorinvestimento.net",
+   "date": "2026-12-27T20:46:46Z",
+   "publisher": "melhorinvestimento.net",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "317ae3d777987b67",
+   "title": "ETFs de Bitcoin voltam ao positivo na semana de Natal",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNU1YSmxDWFZ6d1p6cDZOdGw0ZktaOXdhQWZ3bTBNZ2RYREJtOVhRVGVGOGYwZ2VleXF5WWhZSllOZHRydnhCUlVFYWtvRjExLVhnd0JmOC0tZlltNjhkUk8ydU4tWHlrQVZxSDFNRzEzS08tOGN4b2FmcDRkMF9aajItNlljcW9LR0NpMURTdExsY19DU1o4MFJmSWxpT2pvQkhEU2pB?oc=5",
+   "summary": "ETFs de Bitcoin voltam ao positivo na semana de Natal SpaceMoney",
+   "date": "2026-12-27T20:17:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "39600d014f4c18d4",
+   "title": "Ataques com IA levam bancos a reforçar segurança digital",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPXzlWUnl1MGtwRnpieU8yaEZ0ZmRVTEpJX0NBQXNPaUF6bjVsZllJVFB4VEJzU05aMHRWUHM4ckFMSENPTTJUX1EzZDJ2RTJ5Mng3bjhnWkoxR3dPa2ZMdDVRSnk0V0NSdjN5Vzl5ZVJya0Fwek9UNE5TRXNhWWhOSXJQNVpPdDA0RHYtU25QcGZhVFh0?oc=5",
+   "summary": "Ataques com IA levam bancos a reforçar segurança digital SpaceMoney",
+   "date": "2026-12-27T20:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "db22e3b046206b73",
+   "title": "Aberdeen Group PLC (ABDN.L) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JaXV2cTlmbjJTRm5VTkdYYUZrWXJhOU15V3pvT19LYlFXSUUzbVRLSmNRRHRBMm5pWDAycmhxYTNYQ1cyQUNQcExmQ1A1eGNQTTM0NDJuaFprYTB1R2c?oc=5",
+   "summary": "Aberdeen Group PLC (ABDN.L) | Stock Price & Latest News Reuters",
+   "date": "2026-12-27T19:03:31Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "1e4b6a14a0e1ce22",
+   "title": "Corgi UUUU 2x Daily ETF (UUUC.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUzd6ZXczNnVFT1FKM2dQUU1taDhkdFN1bHpFU1gtN0NENFlSX3lvWWhhLTNXdm5YbzBITl9qNS1JRXlfcTVnYmhVS25tSC1XbFVidEducEs?oc=5",
+   "summary": "Corgi UUUU 2x Daily ETF (UUUC.N) | Stock Price & Latest News Reuters",
+   "date": "2026-12-27T19:23:50Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d12c2973a197e404",
+   "title": "US asked Iran for direct talks, says senior Iranian official",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+   "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
+   "date": "2026-12-27T20:25:41Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "68099f5d409d2a8e",
+   "title": "Pro-Netanyahu protesters clash with Israeli police - December 27, 2026 | رويترز",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWlRYMjZSdUsxUk9iOFlUWTUyQ3VoWFVycm4ydmE5ckU5MEVPU2NIY0lGcVBrWkpGYXQ2bXRLM045N1RVYWV0SGRCbmc4N3lMMG1qYmdMVWlDdF9oYnZXY0RmNC01ZlIwMkpKTE5QYUlqZkRYdE1kaUFLSWxEd2s?oc=5",
+   "summary": "Pro-Netanyahu protesters clash with Israeli police - December 27, 2026 | رويترز Reuters",
+   "date": "2026-12-27T19:50:48Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "91c8b33593a05f5c",
+   "title": "PWHL rescinds Roberts’ 1-game suspension for illegal check to the head",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3R0XzVjbmhrRjZ4ZjRJS2pzY3ZRZkVVV1N1SkROUXJwT0ctOThqMktmREJIVU1WeHZ5ZU5BNFpHSzBXdF9XVHp2SW52ZG9UZHVzMnN0Mk50UlQ0aDFYRjZUWUhtUXhxbXYtOEl5aE96WUIxTmtkbWhFN1VFWFIzY0xCVmQyMlVEd0ZOVWdiMkJWUmlqRE1XZnhUbWVkc3M3OFE?oc=5",
+   "summary": "PWHL rescinds Roberts’ 1-game suspension for illegal check to the head AP News",
+   "date": "2026-12-27T20:22:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ea79126f464625ab",
+   "title": "Running game begins to find its stride as Bengals continue drive toward a playoff berth",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGNXOTNHWm9VOEJwWW5wcnJfX0RrR1JGeVZaRjBVS19mVXE4UVQ3cWNTaUw0dmY5VGgzZlJrZnpWZUEydkhGTnFrUi02bUs3TmxMNzJwQ3lPQjAtVmtxbWVET1ZKZk5JT19vaGxoYmdGbDB0eHNNM3JsMWU1cS1SekpUVHBxcnV5MGRqbFRRczFadw?oc=5",
+   "summary": "Running game begins to find its stride as Bengals continue drive toward a playoff berth AP News",
+   "date": "2026-12-27T19:32:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "1df7d8a0ebd33567",
+   "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+   "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+   "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid asse",
+   "date": "2026-12-27T20:34:30Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T20:18:17Z",
+ "ultimo_ciclo": "2026-12-27T20:54:55Z",
  "rejeitados": [
   {
    "em": "2026-12-15T22:25:40Z",
@@ -8933,8 +8834,44 @@
    "problemas": [
     "revisor indisponível: Groq HTTP 413 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-20b` in organizatio"
    ]
+  },
+  {
+   "em": "2026-12-27T20:54:55Z",
+   "titulo": "Brasil extradita suposto espião russo em troca de jogadora e brasileiros detidos",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
  "ralos": {},
- "ia_fora": {}
+ "ia_fora": {
+  "flash": "2026-12-28T08:00:00+00:00"
+ },
+ "giro": {
+  "2026-12-27": {
+   "politica": [
+    {
+     "titulo": "Democratas e republicanos manifestam preocupação com a possibilidade de Trump atacar Cuba",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYjlQUWRfbFBNbE1kNTlpSlNfLUdnV2lGa0wxZmFzTDBYOE5aMGtfeUlzUGt0ZFp4ZGFkVUQtSUl0MWk5Y0RpUWZzMFpaemRCN1JkdGVXLTFkYlZlZWZwbmhPdldHemY5VmlFWmU1U3ZvMVBtSmVHb3E5Z3daa1oyUkRwcHY1YmZTMU1tZTdUc0dtRnBFQWs1bUtBU1ZBMnhtN1l2UFVVeE4yUWRTZUVwVXZ1aHRMc2g1WkNQZ3pvVzVMYnM4eXlLY25KcFdaaG4xV2UzQVFDY2xpZ9IB6AFBVV95cUxNZ1FuOG5tNGxWdnl2UUQxM3JqVm5fa3FrUDh0TFBrZlV2SmdrMVdXUE9KZ3RpSHNHNzFySE1RcEd1RER3czZGVV9naEdab1lzYU1QV242c01qVFhZTUsycmxPdkUtc2pYb3B2UWhLZ25Zczl0ekRpUENJdGgxaGYzbjVSemVHT0FQYXVQNkNHUWFfNVJHalpacS1oeHFqa1lSalViMzVlUkQ3Z0JiTTg4TEV5UnNld05CUkJuM0NhYTVJWmJPT1VMdTMxaTNJWkh3MHYyZWltMHpzUHE3LUY3dnJkUVFCSGNH?oc=5",
+     "resumo": "Democratas e republicanos manifestam preocupação com a possibilidade de Trump atacar Cuba Valor Econômico",
+     "rel": 6,
+     "outras": [
+      "InfoMoney"
+     ]
+    }
+   ],
+   "economia": [
+    {
+     "titulo": "SK Hynix antecipa produção de nova geração de chips e acirra disputa com Samsung e Micron por memória de IA",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSEZQbWZ4ZmItaFA3NGFNX3JiOXhXbU1CTFdjM3JaeS1EdWFVU2VYaWRnNjZKcVljYUdvWDhSVEpncGFZMXlDaklpYXJmQk44WjB0N2xBZ3VxU2VsNWR1TndRZFd5a1N0NTdfcEYyRW8wcXFBZDV5QTBVX1QtRS05U2U1TEs2MHNNUFRDa3BpU3N4NXZkT3I2X1lOalpRYi1sSUpPQl93X1A1OXI3SzJ1M1Y0ZnNoRGdDamEtSXJyakdWMzlRc0psWWdyd3JjX1YwRnN3SXkxVDgybkFLcWt4Y2k3MGNGQldRaDlyVS1VVWJvRmNEMnZobNIBhwJBVV95cUxQWGZrTjFQbDZEU25SdWUyZDdZVzYzYmtUeGVSTW44emZJd1VlaVNjNnJiNlVnVUJCN2tkZDFST1FIZ0xiQjY1UlpyNWxvYVhTdVl3M09nMk9Pa3E1YlVGcnZfbFlUM3luckN2MlFpVm5KMnduMjN3cFFwUGtKWHR1NzBSRjU2OGdybHNOM3FoZ25GZW02cjNYenhLOGllMmNoOTF0WE01YXl3U2lpb3ZVWGlLdzhvem1tU21icDdlRTBOQ3gzdlhfU3REbFZCcnQ3ek1DTHRFT1A3Q0ZuRDNWT2wxNDFDM2pPR3FlLU94Zk9fbEVvYm0ycmR6STltbnk4akl2WkMtWQ?oc=5",
+     "resumo": "SK Hynix antecipa produção de nova geração de chips e acirra disputa com Samsung e Micron por memória de IA Valor Econômico",
+     "rel": 7,
+     "outras": [
+      "SpaceMoney"
+     ]
+    }
+   ]
+  }
+ }
 }
