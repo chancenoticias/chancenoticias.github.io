@@ -375,7 +375,7 @@ def build(artigos, max_home=80):
     from datetime import timedelta
     agora = now_utc()
     corte = iso(agora - timedelta(hours=12))
-    cand = [a for a in artigos if a["publicado_em"] >= corte and a.get("formato") != "fechamento" and (a.get("relevancia") or 0) >= 7]
+    cand = [a for a in artigos if a["publicado_em"] >= corte and a.get("formato") not in ("fechamento", "abertura", "giro") and (a.get("relevancia") or 0) >= 7]
     cand = sorted(cand, key=lambda a: (-(a.get("relevancia") or 0), a["publicado_em"]))[:6]
     brt = agora - timedelta(hours=3)
     turno = "manhã" if brt.hour < 12 else ("tarde" if brt.hour < 18 else "noite")
@@ -438,7 +438,7 @@ def build(artigos, max_home=80):
             for o in artigos:
                 if len(rel) >= 4:
                     break
-                if o is not a and o not in rel and o not in antes and o["tema"] == a["tema"] and (o.get("relevancia") or 0) >= 7 and o.get("formato") != "fechamento":
+                if o is not a and o not in rel and o not in antes and o["tema"] == a["tema"] and (o.get("relevancia") or 0) >= 7 and o.get("formato") not in ("fechamento", "abertura", "giro"):
                     rel.append(o)
         # chamada no meio do texto: só com ligação real (mesmo desdobramento, ou entidade/etiqueta específica em comum)
         GEN = {"economia", "mercados", "brasil", "eua", "politica", "geopolitica", "china", "juros"}

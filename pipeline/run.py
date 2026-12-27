@@ -23,6 +23,7 @@ from . import impacto
 from . import b3
 from .fontes import base_checagem
 from .related import GENERICAS, _palavras, duplicado
+from . import formatos
 from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, ampliar, triage, verificar, ler_paginas
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
@@ -223,6 +224,10 @@ def ciclo():
                 retirar(g)  # fato interno de país pequeno, sem efeito fora dele
             elif _nota_de_cotacao(g, d):
                 retirar(g)  # movimento de cotação do dia: vai para os panoramas de abertura/fechamento
+            elif d.get("decisao") == "publicar" and ((d.get("relevancia") or 0) in (5, 6) or (
+                    (d.get("relevancia") or 0) == 7 and d.get("regiao") == "mundo" and d.get("tema") != "mercados")):
+                formatos.guardar_no_giro(state, g, d)  # menor relevância (ou mundo sem efeito claro no Brasil): vai para o giro do tema
+                retirar(g)
             elif d.get("decisao") == "publicar" and (d.get("relevancia") or 0) >= 7:
                 candidatos.append((d.get("relevancia", 0), cid, g, d))
         candidatos.sort(key=lambda x: (-x[0], -x[2].get("peso", 0)))  # empate de relevância: o assunto mais quente primeiro
@@ -388,8 +393,21 @@ def ciclo():
             pn = market.painel()
             if pn["itens"]:
                 save_json("mercado.json", pn)
+        if formatos.hora_da_abertura(state) and ai.disponivel("redigir") and ai.disponivel("revisar"):
+            art = formatos.montar_abertura(ai, artigos, state)
+            if art and art["id"] not in por_id:
+                artigos.append(art)
+                publicados_ciclo.append(art)
+                state["abertura_dia"] = agora_brt.date().isoformat()
+                log("publicado:", art["pt"]["titulo"])
+        if formatos.hora_do_giro(state) and ai.disponivel("redigir"):
+            for art in formatos.montar_giros(ai, state):
+                if art["id"] not in por_id:
+                    artigos.append(art)
+                    publicados_ciclo.append(art)
+                    log("publicado:", art["pt"]["titulo"])
     except AIUnavailable as e:
-        log("fechamento sem IA neste ciclo:", e)
+        log("fechamento/abertura sem IA neste ciclo:", e)
     except Exception as e:
         log("mercado falhou neste ciclo:", repr(e)[:200])
 
