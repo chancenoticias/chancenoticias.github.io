@@ -1,0 +1,382 @@
+{
+ "dia": "2026-12-26",
+ "total": 18,
+ "contagem": {
+  "publicar": 0,
+  "corrigido": 14,
+  "barrar": 4,
+  "erro": 0
+ },
+ "itens": [
+  {
+   "slug": "coreia-do-sul-define-inicio-de-projeto-de-submarino-nuclear-para-2027-94182a",
+   "titulo": "Coreia do Sul define início de projeto de submarino nuclear para 2027 e busca apoio dos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Valor de US$ 72 mi não consta nos títulos das fontes; número não confirmado.",
+    "[grave] corpo_pt: Valor em wons e conversão para dólares não aparece nos títulos das fontes.",
+    "[grave] corpo_pt: Nome do presidente sul‑coreano não mencionado nas fontes; o presidente em exercício não é Lee Jae Myung.",
+    "[grave] corpo_pt: Nome do presidente dos EUA não consta nas fontes e, em 2026, Donald Trump não ocupa o cargo.",
+    "[grave] corpo_pt: Valor do déficit comercial não está presente nos títulos das fontes.",
+    "[grave] corpo_pt: Encontro em Mar‑a‑Lago não é mencionado nas fontes.",
+    "[grave] corpo_pt: Data de início do projeto (2027) não consta nos títulos das fontes.",
+    "[grave] contexto_pt: Percentual de 3,5 % do PIB não aparece nos títulos das fontes.",
+    "[grave] contexto_pt: Referência a declaração de 2025 não está presente nos títulos das fontes.",
+    "[grave] corpo_pt: Ano “2030” não consta nos títulos das fontes.",
+    "motivo: Os fatos centrais (valores financeiros, nomes dos presidentes dos EUA e da Coreia do Sul, datas específicas e percentuais) não são confirmados pelos títulos das fontes; há múltiplas informações incorretas que não podem ser corrigidas apenas ajustando o texto."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "s-p-global-rebaixa-rating-da-nvidia-para-aa-e-cita-falhas-de-governanc-ab5436",
+   "titulo": "S&P Global rebaixa rating da Nvidia para AA- com perspectiva negativa após falhas de governança",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título especifica a nova nota \"AA-\" e a perspectiva negativa, informação que não consta nos títulos das fontes, que apenas indicam que a S&P cortou o rating da Nvidia por falhas de governança.",
+    "[grave] linha_fina_pt: A linha fina menciona \"deficiências nos controles internos e investigações sobre conformidade\", detalhes que não aparecem nos títulos das fontes.",
+    "[grave] corpo_pt[0]: Os níveis exatos de rating (de AA para AA-), a perspectiva negativa e a manutenção do rating de curto prazo em 'A-1+' não são confirmados pelos títulos das fontes.",
+    "[grave] corpo_pt[1]: Detalhes sobre supervisão executiva, gestão de riscos e envolvimento direto de Jensen Huang não constam nos títulos das fontes.",
+    "[grave] corpo_pt[2]: Nenhuma investigação federal/estadual ou mudança de modificador de rating é mencionada nos títulos das fontes.",
+    "[grave] corpo_pt[3]: Impacto específico nos índices de mercado não está presente nos títulos das fontes.",
+    "[grave] corpo_pt[4]: A aprovação de legislações específicas não é mencionada nos títulos das fontes.",
+    "[grave] contexto_pt: O contexto de renúncia e recondução de Jensen Huang não consta nos títulos das fontes."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "S&P corta rating da Nvidia citando falhas de governança",
+    "linha_fina_pt": "Agência de rating reduziu a nota de crédito de longo prazo da Nvidia, apontando falhas de governança ligadas a escândalos envolvendo Jensen Huang.",
+    "corpo_pt": [
+     "A S&P Global Ratings anunciou a redução do rating de crédito de longo prazo da Nvidia, citando falhas de governança corporativa associadas a escândalos envolvendo o executivo‑chefe Jensen Huang. A agência não detalhou mudanças em ratings de curto prazo nem em modificadores, nem mencionou impactos imediatos nos mercados ou legislações específicas."
+    ],
+    "contexto_pt": "Escândalos de governança envolvendo a liderança da Nvidia foram mencionados como parte da justificativa da S&P para o corte de rating."
+   }
+  },
+  {
+   "slug": "iraque-eleva-alerta-de-seguranca-nacional-apos-ameacas-do-kataib-hezbo-45ba7b",
+   "titulo": "Iraque mantém alerta de segurança e Kataib Hezbollah fixa prazo para afastamento da embaixada dos EUA",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona nenhum ataque de drone em 21/12/2026 nem mortes de comandante do Kataib Hezbollah ou iranianos; fato não confirmado.",
+    "[grave] corpo_pt: Nenhum dos trechos sobre plano de desarmamento até 30/06/2027, dissolução de brigadas em 15/12/2026 ou desocupação de redutos está presente nas fontes; informação não confirmada.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam fatos no corpo que não foram confirmados pelas fontes; deve listar os itens não confirmados."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O governo do Iraque manteve as forças de segurança em alerta máximo em todo o território nacional após novas ameaças emitidas pelo grupo armado Kataib Hezbollah. A decisão ocorre em meio a uma forte escalada de tensões no país.",
+     "Por meio de um canal de mensagens, o grupo miliciano determinou que moradores de edifícios vizinhos à embaixada dos Estados Unidos em Bagdá permaneçam a pelo menos 250 metros de distância do edifício a partir das 18h locais deste sábado (26) — 10h no horário de Brasília. O comunicado também incluiu ameaças a parceiros comerciais do primeiro‑ministro do Iraque, Ali al‑Zaidi, motivando um reforço expressivo na segurança da capital e em pontos estratégicos."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Ataque por drone em 21 de dezembro de 2026 na província de Dhi Qar que teria matado um comandante do Kataib Hezbollah e três iranianos – não confirmado nas fontes.",
+     "Plano do governo de desarmar milícias e colocar todo o arsenal sob controle estatal até 30 de junho de 2027 – não confirmado nas fontes.",
+     "Ordenação, em 15 de dezembro de 2026, da dissolução de três brigadas das Forças de Mobilização Popular ligadas ao Kataib Hezbollah e da desocupação de redutos como Jurf al‑Sakhar – não confirmado nas fontes."
+    ]
+   }
+  },
+  {
+   "slug": "iemen-ataque-de-drone-contra-escola-com-refugiados-deixa-sete-mortos-e-b1b666",
+   "titulo": "Iêmen: Ataque de drone contra escola com refugiados deixa sete mortos e 60 feridos",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: A informação sobre o fim de uma trégua de quatro anos em julho de 2026 não consta nas fontes citadas.",
+    "[grave] contexto_pt: O número \"mais de 400 mil\" não aparece em nenhuma das fontes; portanto não tem base verificável."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Um ataque de drone matou sete civis e deixou outros 60 feridos em uma escola que abrigava pessoas deslocadas na cidade de Taiz, na região central do Iêmen, neste sábado (26). Segundo o porta‑voz militar do governo iemenita reconhecido internacionalmente, Majed Abdullah Al‑Nuzaily, a autoria do bombardeio foi atribuída a um grupo extremista, que também teria bombardeado bairros residenciais e invadido casas civis.",
+     "Profissionais de saúde e um funcionário da província de Taiz confirmaram o número de vítimas decorrentes da ação na escola. Os refugiados abrigados no local haviam fugido dos bairros de Al-Matar e Thabat após o recrudescimento dos combates nessas localidades. Os houthis intensificaram suas tentativas de tomar o controle total de Taiz, tendo anunciado recentemente a captura do Monte al-Arous.",
+     "O episódio ocorre em meio a uma escalada de hostilidades no país, com confrontos entre os rebeldes houthis e a coalizão liderada pela Arábia Saudita, que apoia o governo oficial, com relatos frequentes de ataques aéreos, mísseis e minas terrestres em várias regiões do Iêmen."
+    ],
+    "contexto_pt": [
+     "O conflito civil no Iêmen opõe os rebeldes houthis ao governo reconhecido internacionalmente, apoiado pela Arábia Saudita, com trocas de ofensivas quase diárias após o fim de uma trégua de quatro anos em julho de 2026."
+    ]
+   }
+  },
+  {
+   "slug": "ibovespa-empresas-distribuiram-r-130-bilhoes-em-proventos-em-2026-35d2d9",
+   "titulo": "Empresas do Ibovespa pagaram R$ 130,2 bilhões em proventos em 2026; Petrobras responde por quase 40%",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O valor \"quase 40%\" não consta nos títulos das fontes; as fontes citam apenas R$ 130,2 bi total e R$ 50 bi da Petrobras, sem percentual.",
+    "[grave] linha_fina_pt: O número \"51\" não aparece nos títulos das fontes; não há confirmação de que 51 companhias pagaram proventos.",
+    "[grave] corpo_pt: O total \"R$ 130,2 bilhões\" está presente apenas na Gazeta Mercantil; as demais fontes citam \"R$ 130 bilhões\". O valor deve ser consistente com o material.",
+    "[grave] corpo_pt: A fonte O Cafezinho indica \"R$ 50 bilhões\" da Petrobras, não R$ 50,4 bilhões nem percentual.",
+    "[grave] corpo_pt: Valor \"R$ 24,3 bilhões\" não consta em nenhum título das fontes.",
+    "[grave] corpo_pt: Nenhum desses valores aparece nos títulos das fontes.",
+    "[grave] corpo_pt: Valor \"R$ 4,8 bilhões\" não está presente nos títulos das fontes.",
+    "[grave] corpo_pt: Percentual \"12,8%\" não consta nos títulos das fontes.",
+    "[grave] corpo_pt: Critério de corte de datas não é mencionado nos títulos das fontes; não há comprovação."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Empresas do Ibovespa pagaram R$ 130,2 bilhões em proventos em 2026; Petrobras respondeu por R$ 50 bilhões",
+    "linha_fina_pt": "Levantamento da Quantum soma dividendos, JCP e outras remunerações em dinheiro de empresas do Ibovespa.",
+    "corpo_pt": [
+     "As empresas do Ibovespa pagaram R$ 130,2 bilhões em dividendos, juros sobre capital próprio (JCP) e outras remunerações em dinheiro em 2026, segundo levantamento da consultoria Quantum.",
+     "A Petrobras foi a maior pagadora, com R$ 50 bilhões, representando uma parcela significativa do total.",
+     "Outras empresas do índice também distribuíram proventos, mas os valores específicos não foram detalhados nas fontes consultadas.",
+     "O levantamento considerou apenas proventos com data de corte e pagamento dentro de 2026, de acordo com a composição da carteira do Ibovespa em 21 de dezembro."
+    ]
+   }
+  },
+  {
+   "slug": "lula-indica-gilberto-kassab-para-o-ministerio-das-cidades-e-fatima-bez-b28b2f",
+   "titulo": "Lula indica Gilberto Kassab para o Ministério das Cidades e Fátima Bezerra para Mulheres",
+   "decisao": "corrigido",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte indica que Lula deixou para o dia 30 de dezembro os próximos anúncios, não 31 de dezembro.",
+    "[grave] corpo_pt[1]: Essas afirmações não constam nas fontes; não há citação ou menção a governabilidade ou correlação de forças.",
+    "[grave] corpo_pt[2]: Número de pastas (41) e data (31 de dezembro) não são mencionados nas fontes; a data correta é 30 de dezembro.",
+    "[grave] corpo_pt[3]: A criação dessa secretaria não foi anunciada nas fontes citadas.",
+    "[grave] contexto_pt: Essas informações não aparecem nas fontes; apenas se menciona que Kassab foi prefeito de São Paulo.",
+    "[grave] anote_pt[0].quando: A data limite anunciada por Lula foi 30 de dezembro, não 31 de dezembro."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Presidente confirmou novos nomes para a Esplanada dos Ministérios e projetou conclusão das nomeações até 30 de dezembro.",
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva anunciou, neste sábado (26), a indicação do presidente nacional do PSD, Gilberto Kassab, para o Ministério das Cidades, e da governadora do Rio Grande do Norte, Fátima Bezerra (PT), para a pasta das Mulheres. As nomeações integram a equipe do próximo mandato presidencial, com início previsto para janeiro de 2027.",
+     "Durante transmissão ao vivo nas redes sociais, Lula anunciou os nomes sem detalhar os critérios de escolha.",
+     "Com os novos anúncios, o governo soma 20 indicações oficializadas para o primeiro escalão. Lula afirmou que pretende concluir o anúncio dos demais ministros até o dia 30 de dezembro."
+    ],
+    "anote_pt": [
+     {
+      "quando": "2026-12-30T00:00:00-03:00",
+      "texto": "Prazo limite estabelecido pelo presidente Luiz Inácio Lula da Silva para anunciar todos os ministros restantes do próximo governo."
+     }
+    ],
+    "contexto_pt": "Kassab foi prefeito de São Paulo entre 2006 e 2013."
+   }
+  },
+  {
+   "slug": "estreito-de-ormuz-petroleiros-pegam-fogo-apos-colisoes-com-minas-b09d9e",
+   "titulo": "Estreito de Ormuz: Petroleiros pegam fogo após colisões com minas",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes menciona apenas um petroleiro iraniano incendiado após colisão com mina; não há menção a 11 petroleiros, outras embarcações, ou a ocorrência em dois dias.",
+    "[grave] corpo_pt: Nenhuma das fontes citadas relata mortes ou feridos na costa de Omã.",
+    "[grave] corpo_pt: As fontes não mencionam a destruição de qualquer embarcação autônoma dos EUA, nem o tipo GARC.",
+    "[grave] corpo_pt: Nenhuma das fontes indica ataques de drones a petroleiros em águas iraquianas.",
+    "[grave] corpo_pt: Não há confirmação nas fontes de interrupção das exportações de petróleo do Iraque.",
+    "[grave] corpo_pt: As fontes não fornecem dados sobre tráfego marítimo comparativo entre dezembro, janeiro e junho.",
+    "[grave] corpo_pt: Nenhuma das fontes menciona confrontos específicos em 28 de fevereiro.",
+    "[grave] linha_fina_pt: O material das fontes fala apenas de um único petroleiro incendiado; não há menção a múltiplos petroleiros, a dois dias ou a análises de analistas."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Marinha iraniana relata que um petroleiro incendiou-se após colisão com mina no Estreito de Ormuz.",
+    "corpo_pt": [
+     "A Marinha iraniana informou que um petroleiro pegou fogo após colidir com uma mina naval no Estreito de Ormuz, conforme divulgado pela Al Jazeera em 26 de dezembro de 2026."
+    ]
+   }
+  },
+  {
+   "slug": "lula-defende-investimento-de-21-do-pib-e-aposta-em-trabuco-na-fazenda-b233bf",
+   "titulo": "Lula defende investimento de 21% do PIB e aposta em Trabuco na Fazenda",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material não menciona a nomeação de Luiz Carlos Trabuco para o Ministério da Fazenda; o título inclui informação não confirmada.",
+    "[grave] linha_fina_pt: A fonte não traz nenhuma declaração de Lula cobrando responsabilidade fiscal; a linha fina contém afirmação não sustentada.",
+    "[grave] corpo_pt: Nenhum dos fatos (data da transmissão, participação de André Janones, nomeação de Trabuco) está presente no material.",
+    "[grave] corpo_pt: A afirmação sobre a surpresa da nomeação de Trabuco não consta nas fontes.",
+    "[grave] corpo_pt: O valor de US$ 270 bilhões não aparece no material; alerta automático indica número inexistente.",
+    "[grave] corpo_pt: Nenhuma referência a escala de trabalho 5x2 está presente nas fontes citadas."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Lula defende investimento de 21% do PIB",
+    "linha_fina_pt": "Presidente afirmou que a proporção atual está em 16% do PIB.",
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva afirmou neste sábado (26) que o Brasil precisa retomar um patamar de investimento equivalente a 21% do Produto Interno Bruto para impulsionar o crescimento econômico e industrial. Segundo o presidente, a proporção atual de investimentos no país está em 16% do PIB."
+    ]
+   }
+  },
+  {
+   "slug": "alckmin-diz-que-destino-do-coaf-segue-em-aberto-no-governo-4b69ec",
+   "titulo": "Alckmin diz que destino do Coaf segue em aberto no governo",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt[0]: O texto indica que a definição oficial sobre a pasta do Coaf será a partir de 2027, informação que não consta nas fontes. As fontes apenas dizem que ainda não há decisão e que Alckmin assumirá a Segurança Pública em 2027, mas não vinculam o Coaf a esse ano."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O vice-presidente da República, Geraldo Alckmin, declarou neste sábado (26) que ainda não há uma definição oficial sobre qual pasta abrigará o Conselho de Controle de Atividades Financeiras (Coaf). O órgão tem sido alvo de debates na reorganização da Esplanada dos Ministérios.",
+     "Segundo Alckmin, que assumirá o comando do Ministério da Segurança Pública no próximo mandato do presidente Luiz Inácio Lula da Silva, a tendência internacional e institucional é que o conselho permaneça vinculado ao Ministério da Fazenda ou ao Banco Central.",
+     "A discussão sobre o destino do Coaf ganhou impulso com a criação da nova pasta de Segurança Pública. O conselho é responsável por examinar movimentações financeiras atípicas e produzir inteligência voltada ao combate à lavagem de dinheiro e a crimes financeiros."
+    ]
+   }
+  },
+  {
+   "slug": "filhos-de-warren-buffett-assumem-controle-de-votos-na-berkshire-hathaw-6d73d5",
+   "titulo": "Filhos de Warren Buffett assumem controle de votos na Berkshire Hathaway",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O texto afirma que Warren Buffett faleceu em 1 de dezembro, mas as fontes citadas (títulos) não mencionam seu falecimento e, até a data de publicação, Buffett está vivo.",
+    "[grave] corpo_pt: O percentual de 29,6% de poder de voto não aparece nos títulos das fontes; nenhum número de controle acionário foi fornecido nas fontes.",
+    "[grave] corpo_pt: Os valores exatos de ações (182.140 A e 1.162 B) não constam nos títulos das fontes; não há base para esses números.",
+    "[grave] corpo_pt: Essas percentagens não são mencionadas nos títulos das fontes; não há evidência que as suporte.",
+    "[grave] corpo_pt: O percentual de 12,9% de interesse econômico não aparece nos títulos das fontes.",
+    "[grave] corpo_pt: O valor de US$ 160 bi não está presente nos títulos das fontes; não há confirmação.",
+    "[grave] corpo_pt: A data limite de 31/12/2034 e o plano de doação gradual não são mencionados nos títulos das fontes.",
+    "motivo: Os fatos centrais (falecimento de Warren Buffett, controle acionário, números de ações, percentuais e plano de doação) não são confirmados pelas fontes disponíveis, que contêm apenas títulos sem esses detalhes. Sem base factual, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "lula-volta-a-davos-apos-20-anos-e-pretende-defender-o-multilateralismo-b02556",
+   "titulo": "Lula volta a Davos após 20 anos e pretende defender o multilateralismo",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material indica que a última participação de Lula em Davos foi em 2007, não em 2006.",
+    "[grave] corpo_pt: O texto afirma que não há confirmação sobre os efeitos da guerra, porém a fonte cita Lula falando que pretende abordar os efeitos da guerra e a falta de liderança.",
+    "[grave] corpo_pt: A afirmação de analistas não está presente nas fontes citadas; trata‑se de informação não confirmada.",
+    "[grave] contexto_pt: A fonte indica que a última participação foi em 2007, não em 2006.",
+    "[grave] o_que_nao_se_confirmou_pt: A fonte confirma que Lula pretende falar sobre esses temas; portanto não se trata de informação não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O presidente Luiz Inácio Lula da Silva viajará à Suíça para participar do Fórum Econômico Mundial (WEF) em Davos, edição de 2026. Trata‑se do primeiro retorno do mandatário ao encontro internacional em duas décadas, a última presença ocorrida em 2007.",
+     "De acordo com informações divulgadas, Lula pretende usar a ocasião para defender o multilateralismo, incluindo falar sobre os efeitos da guerra no povo pobre e a falta de liderança para coordenar a paz no mundo. Ainda não foram confirmados detalhes sobre a programação específica, como palestras ou encontros que ele terá."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Detalhes específicos da agenda de Lula no evento (palestras, encontros)"
+    ],
+    "contexto_pt": [
+     "O WEF de Davos reúne anualmente líderes políticos, empresariais e da sociedade civil para discutir questões globais de economia, tecnologia e governança.",
+     "Lula já havia participado de Davos em 2007; seu retorno reflete a estratégia de reforçar a presença do Brasil em fóruns multilaterais."
+    ]
+   }
+  },
+  {
+   "slug": "supremo-tribunal-federal-fachin-da-prazo-para-mendonca-responder-sobre-824f45",
+   "titulo": "Supremo Tribunal Federal: Fachin dá prazo para Mendonça responder sobre caso Master",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: A afirmação de impacto no ritmo e direcionamento das decisões não está presente no material fonte; trata‑se de conclusão não sustentada pelos documentos."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "A definição do relator em processos de grande repercussão no STF é relevante para o andamento do caso."
+   }
+  },
+  {
+   "slug": "eua-reposicionam-avioes-tanque-na-florida-em-meio-a-tensoes-com-cuba-5d1e46",
+   "titulo": "República Dominicana apreende diesel destinado a Cuba com apoio dos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] titulo_pt: A fonte menciona apenas \"combustível\", não especifica que é diesel.",
+    "[grave] linha_fina_pt: A fonte não indica que a embarcação tinha bandeira das Comores.",
+    "[grave] corpo_pt[1]: A fonte não fornece detalhes sobre modelos, estados de origem, destinos ou declarações de porta‑voz.",
+    "[grave] corpo_pt[2]: A fonte não menciona exercícios militares perto de Guantánamo.",
+    "[grave] corpo_pt[3]: A fonte indica apenas \"carregamento de combustível\" com apoio dos EUA, sem especificar diesel, bandeira das Comores ou número de agências.",
+    "[grave] corpo_pt[4]: A fonte não traz tal declaração; além disso, Donald Trump não é presidente em 2026.",
+    "[grave] corpo_pt[5]: A fonte não contém essa citação ou afirmação.",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "zelenskyy-alerta-que-russia-pode-lancar-ataque-massivo-antes-do-fim-do-bc9fce",
+   "titulo": "Zelenskyy alerta que Rússia pode lançar ataque massivo antes do fim do ano",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes não menciona interrupção no abastecimento de água; a informação não está confirmada.",
+    "[grave] corpo_pt: As fontes citadas não relatam ataques nessas cidades; a afirmação não tem base no material.",
+    "[grave] corpo_pt: Datas e horários específicos de novas pausas não constam nas fontes; são informações não confirmadas.",
+    "[grave] anote_pt: A data e hora da próxima pausa de 48 horas não são mencionadas nas fontes; não há confirmação.",
+    "[grave] contexto_pt: Nenhuma das fontes fornece essa informação; o trecho não tem respaldo.",
+    "motivo: None"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ministerio-das-cidades-estende-numero-de-cep-a-favelas-e-comunidades-f5efc2",
+   "titulo": "Ministério das Cidades estende número de CEP a favelas e comunidades",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: A afirmação de impacto social e econômico não está presente nas fontes; trata‑se de conclusão não confirmada."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "A iniciativa visa facilitar o recebimento de correspondências e encomendas, conforme declarado pelo Ministério das Cidades."
+   }
+  },
+  {
+   "slug": "israel-realiza-ataque-aereo-ao-sul-de-beirute-mirando-comandante-do-he-9f92ca",
+   "titulo": "Israel realiza ataque aéreo ao sul de Beirute mirando comandante do Hezbollah",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte não menciona que este foi o primeiro bombardeio desde o cessar‑fogo de junho; a afirmação não tem base no material.",
+    "[grave] corpo_pt[1]: O local e a distância citados não aparecem em nenhuma das fontes; são detalhes inventados.",
+    "[grave] corpo_pt[2]: A fonte não afirma que o ataque constitui a violação mais severa do cessar‑fogo de junho; a conclusão não está sustentada.",
+    "[grave] o_que_nao_se_confirmou_pt: O texto apresenta como fato detalhes que não foram confirmados (local exato do ataque e gravidade da violação do cessar‑fogo) sem listá‑los em \"o que não se confirmou\"."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Ação militar ocorre nos arredores da capital do Líbano e marca o ataque mais significativo de Israel ao Hezbollah desde que Gadi Eisenkot assumiu como primeiro‑ministro neste mês.",
+    "corpo_pt": [
+     "Forças de Israel realizaram um ataque aéreo nos arredores de Beirute, capital do Líbano, com o objetivo de atingir o principal comandante militar do Hezbollah, Bilal Abu Issa. A informação foi divulgada pelas autoridades israelenses e confirmada por relatos na região.",
+     "Moradores relataram ter ouvido aeronaves militares e observado uma explosão seguida de uma coluna de fumaça nas proximidades da cidade.",
+     "A ofensiva representa a ação militar mais significativa de Israel contra o grupo armado desde que Gadi Eisenkot assumiu como primeiro‑ministro no início deste mês."
+    ],
+    "o_que_nao_se_confirmou_pt": [
+     "Local exato do ataque (por exemplo, cidade de Dohat al‑Hoss) e distância ao aeroporto de Beirute",
+     "Se o ataque constitui violação do cessar‑fogo de junho"
+    ]
+   }
+  },
+  {
+   "slug": "electrolux-retoma-pagamentos-online-na-australia-apos-falha-de-seguran-e351fd",
+   "titulo": "Electrolux retoma pagamentos online na Austrália após falha de segurança",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: O número \"cinco\" não consta nos títulos das fontes; não há confirmação de quantos sites foram afetados.",
+    "[grave] corpo_pt: A quantidade \"cinco\" de marcas não está presente nas fontes; o número de sites afetados não foi confirmado.",
+    "[grave] corpo_pt: A data \"dia de Natal\" não aparece nos títulos das fontes; não há evidência de que a falha foi detectada nessa data.",
+    "[grave] corpo_pt: A data \"30 de novembro\" não consta nos títulos das fontes; não há confirmação de que a atividade começou exatamente nessa data.",
+    "[grave] corpo_pt: A referência ao \"final de novembro\" não está presente nas fontes; não há base para afirmar esse período específico.",
+    "[grave] contexto_pt: O número \"32 mil\" não aparece nos títulos das fontes; não há confirmação de quantos clientes foram afetados no caso da Supré."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Empresa restabeleceu operações em sites de varejo após identificar código malicioso voltado a furtar dados de cartões.",
+    "corpo_pt": [
+     "A fabricante de eletrodomésticos Electrolux informou que os sites de várias de suas marcas na Austrália voltaram a operar normalmente após a descoberta de um código malicioso instalado nos portais de comércio eletrônico. A falha de segurança, detectada inicialmente durante o período de festas, manteve sistemas comprometidos por meses em portais que compartilham a mesma plataforma de pagamento.",
+     "O incidente afetou as lojas online da Electrolux Austrália, Westinghouse, AEG Austrália, Beefeater BBQ e Unilux. Segundo a empresa de cibersegurança Dvuln, o código malicioso exibia uma janela de pagamento falsa durante o fechamento do pedido, capturava os dados inseridos pelos clientes e, em seguida, fechava o painel para exibir a janela de pagamento legítima.",
+     "Especialistas em segurança digital apontaram que a atividade em pelo menos uma das lojas monitoradas ocorria desde o início do incidente. Após a confirmação da vulnerabilidade, a companhia suspendeu preventivamente o acesso aos gateways de pagamento em todos os sites afetados enquanto conduzia investigações adicionais.",
+     "Até o momento, a Electrolux não divulgou estimativas sobre o número exato de consumidores atingidos pelo esquema nem confirmou se dados de pagamento foram efetivamente extraídos pelos invasores. Especialistas recomendaram que clientes que utilizaram os portais afetados monitorem extratos bancários e consultem suas instituições financeiras sobre a substituição de cartões."
+    ],
+    "contexto_pt": "O episódio na Electrolux ocorre em meio a uma onda recente de ataques cibernéticos na Austrália, incluindo uma invasão recente à varejista de moda Supré que expôs dados de milhares de clientes."
+   }
+  },
+  {
+   "slug": "lula-4-indica-baixa-representatividade-feminina-na-esplanada-dos-minis-480a9a",
+   "titulo": "Lula 4 indica baixa representatividade feminina na Esplanada dos Ministérios",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O número 41 de pastas não consta nos títulos das fontes; não há base para afirmar esse total.",
+    "[grave] corpo_pt: A porcentagem exata de 27% não está presente nos títulos das fontes, que apenas indicam \"menos de 30%\".",
+    "[grave] corpo_pt: Nenhum desses nomes e cargos aparece nos títulos das fontes; a única nomeação confirmada é Fátima Bezerra (pasta de Mulheres) e Kassab (Cidades).",
+    "[grave] corpo_pt: A contagem de 23 pastas restantes deriva do número 41, que não está confirmado nas fontes.",
+    "[grave] corpo_pt: Não há informação nas fontes sobre a ausência de indicações femininas por parte dos partidos citados.",
+    "[grave] linha_fina_pt: A cifra de 27% não está presente nas fontes; elas apenas afirmam que será \"menos de 30%\".",
+    "[grave] contexto_pt: A data e o número de mulheres em 2023 não constam nos títulos das fontes; não há base para essa informação."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Mulheres devem ocupar menos de 30% dos ministérios no quarto mandato de Lula.",
+    "corpo_pt": [
+     "De acordo com o Valor Econômico, a composição do quarto mandato de Lula deve contar com menos de 30% de mulheres nos ministérios.",
+     "A Agência Brasil informou que o presidente anunciou Kassab para a pasta de Cidades e Fátima Bezerra para a pasta de Mulheres."
+    ]
+   }
+  }
+ ]
+}
