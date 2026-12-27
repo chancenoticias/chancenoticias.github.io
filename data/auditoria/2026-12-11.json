@@ -1,0 +1,871 @@
+{
+ "dia": "2026-12-11",
+ "total": 78,
+ "contagem": {
+  "publicar": 20,
+  "corrigido": 26,
+  "barrar": 10,
+  "erro": 0,
+  "pendente": 22
+ },
+ "itens": [
+  {
+   "slug": "ouro-metais-registram-queda-semanal-com-dolar-forte-e-juros-nos-eua-c5aaf6",
+   "titulo": "Bolsas da Europa e Ásia recuam e ouro fecha próximo da estabilidade com foco em juros nos EUA",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt[2]: As fontes citadas falam apenas da queda nas bolsas europeias; não há menção de queda nas bolsas da Ásia. A afirmação sobre a Ásia não tem base no material.",
+    "[grave] corpo_en[2]: Nenhuma das fontes indica queda nas bolsas da Ásia; apenas as europeias são mencionadas. A afirmação sobre a Ásia não está confirmada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-fachin-devolve-relatoria-do-caso-master-a-andre-mendonca-171739",
+   "titulo": "STF: Devolução de relatoria suspende julgamento sobre prisão ligada ao Caso Master",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] titulo_pt: O título afirma que a devolução da relatoria suspendeu julgamento de prisão, mas as fontes não mencionam suspensão de julgamento nem ordem de prisão.",
+    "[grave] linha_fina_pt: A linha fina indica interrupção de análise de ordem de prisão no plenário virtual, informação que não consta nas fontes.",
+    "[grave] corpo_pt[0]: Nenhum dos materiais menciona suspensão de julgamento, ordem de prisão ou a pessoa Augusto Lima.",
+    "[grave] corpo_pt[1]: As fontes não falam de plenário virtual nem de interrupção de análise; o fato não está confirmado.",
+    "[grave] anote_pt[0].quando: A data indicada (12 de novembro de 2026) não corresponde ao calendário dos fatos descritos nas fontes, que ocorreram em 10 e 11 de dezembro de 2026, e ainda já está no passado.",
+    "[grave/código] anote_pt: evento com data já passada (2026-11-12T15:06:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-11-12T15:06:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "governo-prorroga-desoneracao-de-tributos-da-gasolina-e-do-etanol-ate-d-acbf30",
+   "titulo": "Governo prorroga desoneração de tributos da gasolina e do etanol até dezembro de 2026",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] por_que_importa_pt: A afirmação de que a medida influencia as expectativas de inflação não consta nas fontes; é uma conclusão não confirmada.",
+    "[leve] em_aberto_pt: Item repetido já presente em o_que_nao_se_confirmou_pt."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "A medida ajuda a conter o preço dos combustíveis nas refinarias e nas bombas, contribuindo para a estabilidade dos preços ao consumidor."
+   }
+  },
+  {
+   "slug": "standard-chartered-antecipa-projecao-de-alta-de-juros-pelo-banco-da-in-2a5ca8",
+   "titulo": "Standard Chartered antecipa projeção de alta de juros pelo Banco da Inglaterra",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: A motivação citada não consta nos títulos das fontes; o material disponível não confirma que o Standard Chartered tenha mencionado a proteção da credibilidade do Banco da Inglaterra como motivo.",
+    "[grave] corpo_pt: A afirmação sobre a motivação da credibilidade não está presente nos títulos das fontes, portanto não há base para incluí‑la."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Instituição financeira indica expectativa de alta de juros pelo Banco da Inglaterra na próxima semana.",
+    "corpo_pt": [
+     "O Standard Chartered revisou sua projeção para prever que o Banco da Inglaterra elevará a taxa de juros na próxima semana.",
+     "A instituição financeira revisou sua projeção para a próxima semana."
+    ]
+   }
+  },
+  {
+   "slug": "mmg-avalia-venda-de-fatia-do-negocio-de-niquel-da-anglo-american-no-br-c4d74f",
+   "titulo": "MMG avalia venda de fatia do negócio de níquel da Anglo American no Brasil",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] anote_pt[0].quando: Data/hora não corresponde ao horário de publicação da fonte (11:18:26Z = 08:18:26-03:00)"
+   ],
+   "correcoes_sugeridas": {
+    "anote_pt": [
+     {
+      "quando": "2026-12-11T08:18:00-03:00",
+      "texto": "Divulgação da informação sobre a avaliação de venda pela agência de notícias e fontes de mercado."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "petroleo-iea-aponta-superavit-global-menor-para-2027-f6195a",
+   "titulo": "Petróleo: IEA aponta superávit global menor para 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes (títulos) menciona 'riscos na oferta' (supply risks) e 'superávit menor', mas não contém a informação específica sobre 'ataques' (attacks) ou 'incidentes'. Atribuir essa causa específica sem base no texto fornecido viola a regra de não inventar fatos ou causas.",
+    "[grave] corpo_pt: O material não cita 'incidentes' nem 'ataques a embarcações'. Os títulos das fontes falam apenas em 'riscos na oferta' (supply risks) e 'riscos geopolíticos' (implícito em 'supply risks' no contexto de mercado, mas o termo específico 'ataques' não está presente). Inserir detalhes específicos de eventos (ataques) que não estão no material é grave.",
+    "[grave] em_aberto_pt: Menciona 'ataques' como fato base para a questão em aberto, mas como os ataques não estão confirmados no material, a premissa da pergunta é inválida.",
+    "[grave] contexto_pt: O material não fornece detalhes sobre 'transporte marítimo', 'logística' ou 'cadeias globais de suprimento'. Fala apenas em 'riscos na oferta' (supply risks). Detalhar a natureza do risco (marítimo/logístico) sem base no texto é inventar contexto."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Agência Internacional de Energia projeta excedente menos expressivo no mercado internacional devido a riscos na oferta.",
+    "corpo_pt": [
+     "A Agência Internacional de Energia (IEA) indicou que o mercado global de petróleo deverá registrar um superávit menor em 2027.",
+     "A revisão para baixo na estimativa de excedente da commodity decorre de crescentes riscos na oferta internacional, segundo a agência."
+    ],
+    "em_aberto_pt": [
+     "O impacto de longo prazo dos riscos na oferta global e aos preços da commodity."
+    ],
+    "contexto_pt": [
+     "Riscos na oferta de petróleo têm levado a revisões nas projeções de estoques e superávit para os próximos anos."
+    ]
+   }
+  },
+  {
+   "slug": "russia-putin-realiza-coletiva-de-fim-de-ano-e-aborda-conflito-e-arsena-aba739",
+   "titulo": "Putin afirma que Trump concordou com liberação de jornalista russo detido nos EUA",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: A fonte fornecida é o g1 Mundo, que cita um post de Trump na Truth Social e a coletiva de Putin. A agência Interfax não é mencionada no material fornecido. Atribuir a informação a uma fonte não presente no material é um erro de origem.",
+    "[grave] corpo_pt: A data da matéria é 11/12/2026. Donald Trump tomou posse em 20/01/2025. Portanto, em dezembro de 2026, ele é o 'presidente dos Estados Unidos', não 'presidente eleito'. O termo 'eleito' é factualmente incorreto para o momento da publicação.",
+    "[grave] anote_pt: O alerta automático identificou que a data 2025-12-02 é um evento passado. O campo 'anote_pt' é destinado a eventos futuros ou datas relevantes para o leitor agir/lembrar. Listar um evento que já ocorreu (há 9 dias) como item de anotação é um erro de categorização temporal. Além disso, o texto do item não indica que é um evento passado, o que pode confundir o leitor sobre a cronologia.",
+    "[grave/código] anote_pt: evento com data já passada (2025-12-02T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2025-12-02T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "fundos-globais-de-acoes-registram-novas-saidas-de-capital-190ad1",
+   "titulo": "Fundos globais de ações registram novas saídas de capital",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes menciona apenas a Coreia do Sul (Seoul) e fundos globais. A menção a Jacarta (Indonésia) não possui base no material fornecido, violando a regra de não inventar fatos ou locais.",
+    "[grave] corpo_pt: O material não fornece dados sobre a magnitude da queda ('acentuadas') nem confirma queda para Jacarta. A fonte UPI menciona 'crash over 5 pct' para Seul, mas o rascunho generaliza para dois mercados sem base para o segundo e sem o dado específico para o primeiro no contexto da frase."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "Fundos globais de ações voltaram a registrar saídas de capital, refletindo a cautela dos investidores em relação ao financiamento de projetos de inteligência artificial e às apostas de manutenção ou alta de juros pelo Federal Reserve.",
+     "O movimento de retirada de recursos afetou de forma expressiva mercados acionários regionais, como o da Coreia do Sul, onde as ações caíram mais de 5%."
+    ]
+   }
+  },
+  {
+   "slug": "camara-aprova-pec-do-ajuste-fiscal-em-1o-turno-enquanto-mercados-monit-3136fc",
+   "titulo": "Câmara aprova PEC do ajuste fiscal em 1º turno enquanto mercados monitoram IPCA",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material das fontes (Folha Poder) afirma que a PEC foi 'aprovada pelo Congresso Nacional' e que a OAB a questionou no STF. Não há menção em nenhuma fonte a uma aprovação específica em '1º turno' pela Câmara dos Deputados. Atribuir a aprovação a uma casa legislativa específica e a um turno específico sem base no material é inventar fato.",
+    "[grave] corpo_pt: Igual ao título. O material não confirma que a Câmara aprovou em 1º turno. A fonte diz apenas que a PEC foi aprovada pelo Congresso Nacional. Especificar a Câmara e o turno é um detalhe não sustentado pelas fontes fornecidas.",
+    "[leve] linha_fina_pt: Se a PEC já foi aprovada pelo Congresso (conforme a fonte Folha), a expressão 'acompanham votação' pode ser imprecisa se a votação já tiver ocorrido, mas como o título errôneo fala em 1º turno, a linha fina tenta alinhar-se a esse erro. Corrigindo o título/corpo para 'PEC aprovada', a linha fina deveria refletir o monitoramento das consequências ou da tramitação de medidas complementares, não necessariamente a 'votação' se ela já foi concluída no âmbito do Congresso (embora a OAB questione a validade, o fato legislativo citado é a aprovação)."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "PEC do ajuste fiscal aprovada pelo Congresso é questionada no STF; mercados monitoram IPCA",
+    "corpo_pt": [
+     "A Proposta de Emenda à Constituição (PEC) do ajuste fiscal foi aprovada pelo Congresso Nacional. A tramitação e os efeitos da medida estão no radar dos investidores, que também monitoram a divulgação de indicadores econômicos.",
+     "Paralelamente, os mercados financeiros acompanham a divulgação de dados como o IPCA e o IBC-Br. O cenário é influenciado pelo ambiente externo desfavorável e pela queda nas cotações do petróleo, segundo fontes de mercado."
+    ]
+   }
+  },
+  {
+   "slug": "ambev-aprova-distribuicao-de-r-6-4-bilhoes-em-proventos-04ae43",
+   "titulo": "Ambev anuncia distribuição de R$ 6,4 bilhões em JCP e dividendos",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material informa que a distribuição total de R$ 6,4 bilhões é composta por R$ 3,5 bilhões em JCP e R$ 2,9 bilhões em dividendos. Portanto, a maior parte (JCP) é correta, MAS o texto omite a composição exata e a frase 'maior parte' pode ser interpretada como uma estimativa quando os números exatos estão disponíveis. Mais grave: o rascunho afirma que o pagamento é para 'investidores com posição na companhia' sem especificar a data-com (17/12) ou a data ex-dividendos (18/12), o que é essencial para o investidor saber se tem direito. Além disso, o campo 'em_aberto_pt' afirma que 'O valor exato pago por ação e a data-com específica para elegibilidade não foram detalhados no aviso inicial', o que é FALSO, pois o material da InfoMoney detalha claramente R$ 0,227 por ação (JCP) e R$ 0,1881 por ação (dividendos), além da data-com de 17/12 e data ex de 18/12. Isso é uma omissão de informação essencial confirmada no material.",
+    "[grave] em_aberto_pt: O material da InfoMoney fornece explicitamente os valores por ação (R$ 0,227 em JCP e R$ 0,1881 em dividendos) e as datas (data-com 17/12, ex-dividendos 18/12, pagamento 30/12). Afirmar que não foram detalhados é um erro factual grave, pois a informação está presente na fonte.",
+    "[leve] corpo_pt: O texto não especifica os valores de cada tipo (R$ 3,5 bi em JCP e R$ 2,9 bi em dividendos), o que torna a informação menos útil do que o material permite. Embora não seja um erro factual por si só, a falta de detalhamento dos valores específicos quando disponíveis é uma falha de qualidade."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Ambev aprovou a distribuição de R$ 6,4 bilhões em proventos aos seus acionistas, conforme comunicado divulgado após reunião do conselho de administração.",
+     "O montante é composto por R$ 3,5 bilhões em juros sobre capital próprio (JCP), equivalentes a R$ 0,227 por ação, e R$ 2,9 bilhões em dividendos, ou R$ 0,1881 por ação. Os pagamentos serão realizados em 30 de dezembro, com base na posição acionária de 17 de dezembro para investidores na B3. Os papéis passarão a ser negociados ex-proventos em 18 de dezembro."
+    ]
+   }
+  },
+  {
+   "slug": "camara-vota-em-primeiro-turno-alteracoes-na-pec-do-ajuste-fiscal-147cfd",
+   "titulo": "Câmara vota em primeiro turno alterações na PEC do ajuste fiscal",
+   "decisao": "pendente",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petroleo-recua-apos-votacao-nos-eua-e-mudanca-em-israel-1942f3",
+   "titulo": "Petróleo recua aos menores patamares desde agosto com alívio geopolítico",
+   "decisao": "barrar",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material não contém a informação de que os preços atingiram os menores níveis desde agosto. As fontes apenas citam a queda percentual e o preço atual. Adicionar essa comparação temporal sem base nas fontes é inventar fato.",
+    "[grave] corpo_pt: Mesmo erro do título. A afirmação de que são os menores níveis desde agosto não está presente em nenhuma das fontes fornecidas (Reuters, Yahoo Finance, Money Times, InfoMoney).",
+    "[grave] corpo_pt: O material menciona a 'saída de Benjamin Netanyahu' e a 'mudança de liderança', mas não cita o nome 'Gadi Eisenkot' nem afirma que ele já formou um governo que 'encerrou' a trajetória de Netanyahu de forma definitiva e imediata. O texto da Money Times fala em 'saída', mas não detalha o sucessor específico nem a formação imediata de um novo governo liderado por ele como fato consumado no momento da cotação. Atribuir o nome específico e a ação de 'encerrar a trajetória' como fato consolidado sem base explícita no material é grave.",
+    "[grave] corpo_pt: O material não menciona o Federal Reserve, a força do dólar ou a demanda global em 2027 como fatores específicos desta queda. O texto da Money Times menciona 'prêmio de risco geopolítico' e a votação. Atribuir causas macroeconômicas específicas (Fed, dólar, demanda 2027) que não estão no material é inventar contexto.",
+    "[grave] anote_pt: O alerta automático apontou que o evento tem data passada (10/12) e está sendo apresentado como próximo passo. Além disso, o material não menciona a divulgação do CPI dos EUA em 10/12. Incluir um evento não citado nas fontes e com data já passada como 'anotar' (próximo passo) é erro grave de data e de origem.",
+    "[grave] contexto_pt: O material não menciona 'derrotas eleitorais republicanas' nem 'frustração dos eleitores'. Essa informação não está presente nas fontes fornecidas.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-10T00:00:00-03:00) apresentado como próximo passo",
+    "após correção: anote_pt: evento com data já passada (2026-12-10T00:00:00-03:00) apresentado como próximo passo"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "caixa-avalia-aporte-bilionario-para-capitalizar-o-banco-de-brasilia-588f20",
+   "titulo": "Caixa avalia aporte bilionário para capitalizar o Banco de Brasília",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "embraer-aprova-distribuicao-de-r-106-milhoes-em-jcp-5b34c5",
+   "titulo": "Embraer aprova distribuição de R$ 106 milhões em JCP",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona o Ibovespa. A fonte cita apenas a B3 e a NYSE. Atribuir a decisão a ativos 'listados no Ibovespa' é uma inferência não sustentada pelo texto fornecido.",
+    "[grave] em_aberto_pt: O material fornece explicitamente as datas: data-com (21/12/2026), data ex na B3 (22/12/2026), data ex na NYSE (23/12/2026) e data de pagamento (24/05/2027). Marcar como 'em aberto' omissões informações essenciais confirmadas no material.",
+    "[grave] anote_pt: O campo está vazio, mas o material contém datas críticas (data-com, data ex, pagamento) que devem ser registradas no quadro 'Para anotar' conforme a diretriz de incluir informações essenciais confirmadas.",
+    "[leve] contexto_pt: O material não afirma que a decisão 'integra a política de alocação de capital'. É uma interpretação genérica não presente nas fontes."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Embraer aprovou a distribuição de proventos na modalidade de Juros sobre o Capital Próprio (JCP) no valor total de R$ 106 milhões.",
+     "A decisão foi tomada pelo Conselho de Administração nesta quinta-feira (10), referente ao 4º trimestre."
+    ],
+    "anote_pt": [
+     "Data-com: 21/12/2026",
+     "Data ex (B3): 22/12/2026",
+     "Data ex (NYSE): 23/12/2026",
+     "Pagamento: 24/05/2027"
+    ],
+    "contexto_pt": [
+     "O valor por ação ordinária é de R$ 0,14891130223."
+    ]
+   }
+  },
+  {
+   "slug": "ipca-inflacao-oficial-sobe-0-36-em-novembro-e-fica-em-linha-com-a-proj-35ecb1",
+   "titulo": "IPCA: Inflação oficial sobe 0,36% em novembro com pressão climática sobre alimentos",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material cita a expectativa da Reuters (0,35%), não do Broadcast, e o valor citado no rascunho (0,37%) não aparece em nenhuma das fontes fornecidas.",
+    "[grave] corpo_pt: Os valores de 1,70% e 2,06% e a comparação com abril de 2022 não constam no material fornecido. O material apenas afirma que o grupo registrou a maior alta de preços, sem especificar o percentual nem a data de referência anterior.",
+    "[grave] corpo_pt: Nenhum desses percentuais específicos para itens individuais (tomate, carnes, cebola, leite, café) está presente no material das fontes. O material menciona apenas que houve altas expressivas em itens como tomate, mas não fornece os números.",
+    "[grave] contexto_pt: Os valores 0,22% e 4,64% não aparecem em nenhuma das fontes fornecidas. O alerta automático também flagrou esses números como não presentes no material.",
+    "[leve] linha_fina_pt: A linha fina repete a informação não confirmada no material sobre a comparação com abril de 2022."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "O índice oficial de preços avançou no penúltimo mês do ano, puxado pelo grupo de alimentação e bebidas, que registrou a maior alta de preços, elevando o acumulado em 12 meses para 4,82%.",
+    "corpo_pt": [
+     "O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, registrou alta de 0,36% em novembro, conforme divulgado nesta sexta-feira (11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado veio praticamente em linha com a expectativa em pesquisa da Reuters, que apontava para um avanço de 0,35% no mês.",
+     "No mês anterior, o índice oficial havia subido 0,14%. Com o resultado de novembro, o IPCA passou a acumular alta de 4,82% em 12 meses, mantendo-se acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN), que tem centro em 3% e tolerância de 1,5 ponto percentual para mais ou para menos. No acumulado do ano, a alta dos preços atingiu 4,47%.",
+     "Segundo o IBGE, o grupo de alimentação e bebidas registrou a maior alta de preços no mês, sendo o principal vetor de impacto, pressionado por fatores climáticos e por altas expressivas em itens como o tomate, além de carnes e cebola."
+    ]
+   }
+  },
+  {
+   "slug": "wall-street-fecha-em-queda-de-3-pressionada-por-ia-e-juros-29d81f",
+   "titulo": "Wall Street fecha em queda de 3% pressionada por IA e juros",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "japao-instala-misseis-de-longo-alcance-na-ilha-de-hokkaido-7c4aaf",
+   "titulo": "Japão instala mísseis de longo alcance na ilha de Hokkaido",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "dolar-recua-e-ibovespa-aguarda-rumos-com-foco-em-inflacao-e-ajuste-fis-ae5e37",
+   "titulo": "Dólar fecha a R$ 5,75 com foco em ajuste fiscal e petróleo em baixa",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O material das fontes (Exame e InfoMoney) indica que o dólar foi a R$ 5,78. O valor R$ 5,75 não aparece em nenhuma fonte fornecida. Além disso, o título menciona 'petróleo em baixa', fato que não está presente no material das fontes (G1, Exame, InfoMoney, UOL).",
+    "[grave] corpo_pt: O valor de fechamento (R$ 5,75) e o percentual de alta semanal (0,74%) não estão no material. As fontes citam R$ 5,78. O UOL menciona 'acumula alta na semana' mas não fornece o número. O G1 menciona 'inflação oficial' e 'prévia do PIB' como destaques da sexta, mas não fornece os valores de IPCA (0,36% e 4,82%) nem do IBC-Br. Esses números parecem ser de uma data anterior ou inventados, pois as fontes atuais focam na PEC fiscal e no fechamento do dólar em 5,78.",
+    "[grave] corpo_pt: A fonte Exame diz 'Ibovespa cai 1,51%'. O rascunho diz 'leve baixa' (vago) e 'perda de 3% na semana'. O percentual de 3% semanal não está no material. A atribuição da queda especificamente à Petrobras como principal pressão não está detalhada nas fontes fornecidas (que falam em 'pressão fiscal' e 'temor de juros').",
+    "[grave] corpo_pt: O material G1 diz que a inflação oficial seria divulgada 'nesta sexta'. Não há nenhuma fonte no material que forneça os valores de 0,36% ou 4,82%. Esses números não podem ser usados pois não estão no material de base. O alerta automático também flagrou o número 4.5 (no contexto) que não está no material, mas aqui o problema é maior: os dados do IPCA não estão nas fontes.",
+    "[grave] corpo_pt: Nenhuma das fontes fornecidas (G1, Exame, InfoMoney, UOL) menciona petróleo, queda de 6% ou tensões no Oriente Médio. Este parágrafo inteiro é inventado ou trazido de fora do material de base.",
+    "[grave] contexto_pt: O material não menciona a taxa de juros de 13,75% nem a decisão do Banco Central na quarta-feira. Este dado não está nas fontes.",
+    "[grave] contexto_pt: O valor 4,82% não está no material. O valor 4,50% (teto da meta) é um fato geral, mas a comparação com o IPCA de 4,82% é inválida porque o IPCA não está no material.",
+    "motivo: A matéria contém múltiplos fatos centrais (valores do IPCA, variação do Ibovespa semanal, cotação exata do dólar, queda do petróleo, taxa de juros) que não estão presentes no material das fontes fornecidas. As fontes indicam um fechamento do dólar em R$ 5,78 e uma queda do Ibovespa de 1,51%, mas não fornecem os dados de inflação (que estavam agendados para o dia) nem detalhes sobre petróleo. Como não é possível verificar a origem desses números no material, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-futuro-sobe-com-dados-de-inflacao-e-atividade-b2d2e5",
+   "titulo": "Ibovespa Futuro sobe com dados de inflação e manutenção da Selic no radar",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-fecha-em-queda-com-avanco-de-pec-fiscal-e-cautela-em-brasilia-3fa228",
+   "titulo": "Ibovespa fecha em queda com avanço de PEC fiscal e cautela em Brasília",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] linha_fina_pt: Os números 1,51% e 5,78 não aparecem em nenhum dos títulos das fontes fornecidos. O material apenas indica que o Ibovespa fechou aos 165 mil pontos e caiu 3% na semana (ADVFN) ou fechou em queda (Investidor10). Atribuir valores específicos de variação diária e cotação do dólar sem base no material é inventar fatos.",
+    "[grave] corpo_pt: Os valores exatos (165.566,43 pontos, 1,51%, 1,68%, R$ 5,7820) não estão presentes nos títulos das fontes. A fonte ADVFN menciona '165 mil pontos' e 'cai 3% na semana', mas não fornece o fechamento diário exato nem a variação diária. A fonte InfoMoney menciona 'sobe após tombo da véspera', o que contradiz a ideia de uma queda de 1,51% na sessão de quinta se a véspera foi de tombo e hoje subiu, ou sugere que a queda foi na véspera. Em qualquer caso, os números específicos do corpo não têm origem no material fornecido.",
+    "[grave] corpo_pt: Nenhum dos títulos das fontes confirma a aprovação da PEC no Senado, os detalhes sobre Fundeb/emendas, a aprovação de lei tributária na Câmara, a exclusão de produtores rurais ou a manutenção da Selic em 13,75%. O material fornecido contém apenas títulos genéricos sobre o Ibovespa e inflação. Atribuir esses fatos específicos como confirmados é grave, pois não há base no material.",
+    "[grave] contexto_pt: O valor de R$ 19 bilhões e a referência ao ano de 2027 não aparecem em nenhum título da fonte. É um dado inventado ou trazido de fora do material fornecido.",
+    "[grave] contexto_pt: A taxa de 13,75% não está no material. Além disso, atribuir a 'cautela' como motivo é uma interpretação que não está nos títulos fornecidos.",
+    "[grave] anote_pt: O evento não é confirmado pelos títulos das fontes. Além disso, o alerta automático aponta que a data está no passado em relação ao momento da revisão, mas o problema principal é a falta de confirmação do fato no material.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-10T14:00:00-03:00) apresentado como próximo passo",
+    "motivo: O rascunho contém uma série de fatos específicos (números exatos de fechamento, detalhes de votações no Congresso, taxa de juros, valores de economia fiscal) que não estão presentes no material das fontes fornecido (que contém apenas títulos genéricos). Como o texto completo das fontes não pôde ser lido e os títulos não sustentam os detalhes do corpo, é impossível confirmar a veracidade dos fatos centrais da matéria. Publicar com base apenas em títulos genéricos que não mencionam esses detalhes constitui invenção de fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibc-br-sobe-0-1-em-outubro-e-fica-abaixo-das-expectativas-2b182e",
+   "titulo": "IBC-Br sobe 0,1% em outubro após recuo em setembro, divulga Banco Central",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes (InfoMoney/Reuters) não fornece o detalhamento das componentes do índice (impostos, serviços, indústria, agropecuária). Esses dados específicos não estão presentes no texto fornecido, portanto, a afirmação não tem base no material.",
+    "[grave] corpo_pt: O material cita apenas a expectativa da Reuters (0,2%). Não há menção ao Broadcast nem à sua projeção específica de 0,1% no texto fornecido.",
+    "[grave] corpo_pt: O material afirma que a economia encolheu 0,4% no terceiro trimestre (comparação com os três meses anteriores). Não há menção a um 'trimestre móvel finalizado em outubro' nem à comparação com o trimestre encerrado em julho. O dado de 0,4% refere-se ao 3º trimestre (jul-set), não a um trimestre móvel até outubro.",
+    "[grave] corpo_pt: Nenhum desses dados de componentes (impostos +0,3%, serviços estável, indústria -0,2%, agropecuária -0,1%) está presente no material das fontes fornecido. É uma informação inventada ou trazida de fora do escopo do material."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Índice de atividade econômica ficou abaixo da expectativa da Reuters, após recuo em setembro.",
+    "corpo_pt": [
+     "O Índice de Atividade Econômica (IBC-Br) registrou leve expansão de 0,1% em outubro em comparação a setembro, na série com ajuste sazonal, informou o Banco Central nesta sexta-feira (11). O resultado sucedeu a retração de 0,2% apurada em setembro.",
+     "O desempenho mensal ficou abaixo da expectativa em pesquisa da Reuters, que estimava alta de 0,20% no mês.",
+     "Na comparação com outubro do ano anterior, sem dados ajustados sazonalmente, o indicador registrou contração de 0,7%. Com isso, o índice acumula expansão de 1,3% no intervalo de 12 meses."
+    ]
+   }
+  },
+  {
+   "slug": "mercados-reagem-ao-pacote-fiscal-e-a-previa-do-pib-343e51",
+   "titulo": "Mercados reagem ao pacote fiscal e à prévia do PIB",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido contém apenas os títulos das fontes. Não há nenhum dado numérico (percentuais, pontos, cotação do dólar) no material para sustentar essas afirmações específicas. Além disso, o alerta automático confirmou que esses números não aparecem no material. Afirmar fechamento de mercado com dados específicos sem base no material é grave.",
+    "[grave] corpo_pt: O material não contém informações sobre 'segunda etapa', 'R$ 300 bilhões' ou '2030'. O título da fonte Money Times menciona apenas a aprovação em 1º turno da PEC. Os detalhes financeiros específicos não estão no material.",
+    "[grave] corpo_pt: Nenhum desses valores ou percentuais (38,4 bi, 22 bi, 2,5%, 1,8%) aparece no material fornecido (apenas títulos). São dados inventados ou trazidos de fora sem base no material atual.",
+    "[grave] linha_fina_pt: A linha fina afirma fatos de mercado (recuo do Ibovespa, queda do dólar) que não estão sustentados pelo material (que só tem títulos). Além disso, atribui a causa ('após anúncio') de forma que o material não detalha (o título da Money Times fala de aprovação em 1º turno, não necessariamente de um 'anúncio de novas medidas' que causou a reação imediata descrita).",
+    "[grave] contexto_pt: Mesmo erro do corpo: números e detalhes não presentes no material.",
+    "[grave/código] texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento",
+    "motivo: O rascunho contém uma série de dados específicos (cotações, valores do pacote fiscal, percentuais de crescimento) que não estão presentes no material fornecido (que contém apenas títulos). Como não é possível verificar a veracidade desses números com base no material disponível, e a regra proíbe inventar ou completar com memória, a matéria não pode ser publicada. O fato central (reação do mercado) não está sustentado pelos dados fornecidos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-central-mantem-selic-em-13-75-e-sinaliza-cautela-12dee3",
+   "titulo": "Banco Central mantém Selic em 13,75% e sinaliza cautela",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ira-proibe-navegacao-no-estreito-de-ormuz-para-navios-com-escala-em-is-e1c130",
+   "titulo": "Irã proíbe navegação no Estreito de Ormuz para navios com escala em Israel",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "gadi-eisenkot-assume-governo-de-israel-apos-votacao-no-knesset-05c833",
+   "titulo": "Gadi Eisenkot assume governo de Israel e prioriza investigação sobre 7 de outubro",
+   "decisao": "barrar",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: O material fornecido (títulos das fontes e texto da Folha) não contém os números da votação (58 a 50). O alerta automático confirmou que esses números não aparecem no material. Não é possível confirmar esse dado específico com as fontes disponíveis.",
+    "[grave] corpo_pt: O material não contém a informação sobre a duração do governo de Netanyahu (17 anos). Embora seja um fato histórico, a regra exige que todo dado esteja no material ou seja verificável pelas fontes dadas. Como não está no texto da Folha nem nos títulos, deve ser removido ou marcado como não confirmado, mas como é um fato central de contexto, a ausência no material impede a publicação como fato confirmado sem fonte.",
+    "[grave] corpo_pt: O material não detalha a composição da coalizão (United Torah Judaism, partidos árabes). O texto da Folha menciona apenas que 'um número suficiente de israelenses entendeu...' e fala de 'parceiros extremistas' de Netanyahu, mas não descreve a base de apoio de Eisenkot. Esses detalhes específicos não estão nas fontes fornecidas.",
+    "[grave] corpo_pt: Nenhuma das fontes fornecidas (AP, NYT, Reuters, Folha) menciona uma nota do Itamaraty ou do governo brasileiro. A Folha é um editorial/opinião que comenta a mudança, mas não reporta uma ação diplomática brasileira específica. Este fato não está no material.",
+    "[grave] corpo_pt: Nenhuma das fontes fornecidas menciona Josep Borrell ou a União Europeia. Este fato não está no material.",
+    "[grave] corpo_pt: Nenhuma das fontes fornecidas menciona o mercado de petróleo, Brent, WTI, MarketWatch ou quedas de 5%. Este parágrafo inteiro é inventado em relação ao material fornecido.",
+    "[grave] corpo_pt: A fonte Al Jazeera não está na lista de materiais fornecidos. O texto da Folha não menciona ações militares imediatas após a posse, apenas a expectativa de que o novo governo enfrente tentativas de sabotagem. Este fato não está no material.",
+    "[grave] anote_pt: Baseado em informação não presente no material (ver problema anterior sobre petróleo).",
+    "[grave] contexto_pt: O material não contém informações sobre as relações diplomáticas Brasil-Israel. O texto da Folha é um editorial que compara a situação a húngaros e americanos, mas não detalha a relação bilateral Brasil-Israel.",
+    "motivo: A grande maioria dos fatos específicos no rascunho (números da votação, composição da coalizão, reação do governo brasileiro, reação da UE, impacto no petróleo, ações militares imediatas) não está presente no material fornecido. O material contém apenas títulos de agências internacionais e um editorial da Folha que confirma a troca de governo, mas não fornece os detalhes operacionais, diplomáticos e de mercado descritos no rascunho. Publicar isso seria inventar fatos."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-fachin-marca-para-segunda-feira-julgamento-da-transicao-do-fim-da-b5fbfb",
+   "titulo": "STF: Fachin marca para segunda-feira julgamento da transição do fim da escala 6x1",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "atividade-de-servicos-do-brasil-recua-0-3-em-outubro-9051b0",
+   "titulo": "Atividade de serviços do Brasil recua 0,3% em outubro",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O título afirma recuo de 0,3%, mas as fontes apenas dizem que a atividade econômica subiu menos que o esperado; não há número 0,3% no material.",
+    "[grave] linha_fina_pt: A linha fina menciona queda de 0,1% projetada, porém as fontes não fornecem esse percentual.",
+    "[grave] corpo_pt: Número 0,3% não consta nas fontes.",
+    "[grave] corpo_pt: Percentual 0,1% não está presente nas fontes.",
+    "[grave] corpo_pt: Percentual 1,3% e referência a 2025 não são confirmados pelas fontes.",
+    "[grave] corpo_pt: Referência a 2021 não tem suporte nas fontes.",
+    "[grave] corpo_pt: Valor 0,4% do PIB não consta nas fontes.",
+    "[grave] corpo_pt: Taxa de 13,75% não foi mencionada nas fontes.",
+    "motivo: Os números e detalhes apresentados no rascunho não têm respaldo nas fontes fornecidas, que apenas indicam que a atividade econômica subiu menos que o esperado; sem base factual, a matéria não pode ser publicada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-do-brasil-informa-a-cvm-nao-ter-recebido-aviso-sobre-troca-no-co-b2ef32",
+   "titulo": "Banco do Brasil informa à CVM não ter recebido aviso sobre troca no comando",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petroleo-petroleiras-registram-queda-na-bolsa-em-meio-a-recuo-da-commo-8a44f1",
+   "titulo": "Petróleo: Petroleiras registram queda na Bolsa em meio a recuo da commodity",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "stf-inicia-julgamento-de-proposta-para-barrar-pautas-bomba-ca5030",
+   "titulo": "STF inicia julgamento de proposta para barrar pautas-bomba",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "ibovespa-ensaia-recuperacao-apos-queda-mas-exterior-limita-ganhos-b8ae34",
+   "titulo": "Ibovespa ensaia recuperação após queda, mas exterior limita ganhos",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: A fonte InfoMoney atribui a recuperação à 'recuperação das bolsas americanas' e ao 'setor financeiro', não a um 'ambiente doméstico positivo'. O título da fonte TradingView menciona 'ambiente doméstico positivo', mas o texto completo fornecido (que é a base principal de dados) contradiz essa atribuição causal, citando frustração com pacote fiscal e juros dos EUA. Atribuir a causa a um fator doméstico positivo quando a fonte principal cita fatores externos e setoriais específicos é uma interpretação não sustentada pelo material textual completo.",
+    "[grave] corpo_pt: Idem acima. O texto da InfoMoney afirma que o índice 'pegou carona na recuperação das bolsas americanas' e oscilou entre 'retomada das altas no setor financeiro e a pressão dos papéis da Petrobras'. Não há menção a um 'ambiente doméstico favorável' como sustentáculo do movimento; pelo contrário, cita 'frustração do mercado com o tamanho do pacote fiscal'. Atribuir a causa a um ambiente doméstico favorável é inventar um motivo não presente na fonte principal.",
+    "[leve] corpo_pt: A fonte cita especificamente 'pressão dos papéis da Petrobras'. Embora Petrobras seja uma commodity, generalizar para 'cotações de commodities' sem que a fonte faça essa generalização é uma imprecisão leve, pois a fonte é específica sobre o papel da empresa."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "O principal índice da bolsa brasileira tenta se recuperar da forte queda da véspera, com apoio do setor financeiro, mas pressão sobre a Petrobras e cenário externo limitam os ganhos.",
+    "corpo_pt": [
+     "O Ibovespa registra alta nesta sessão, buscando uma recuperação após registrar uma forte queda na véspera. O movimento é impulsionado pela recuperação das bolsas americanas e pelas altas no setor financeiro.",
+     "No entanto, os ganhos do índice encontram barreiras com a pressão sobre os papéis da Petrobras e o cenário externo, que limita o avanço da bolsa brasileira."
+    ]
+   }
+  },
+  {
+   "slug": "inpc-acumula-alta-de-4-89-em-12-meses-ate-novembro-bbc789",
+   "titulo": "INPC acumula alta de 4,89% em 12 meses até novembro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] entenda_pt: A definição técnica do INPC (famílias de 1 a 5 salários mínimos) não consta no material fornecido. O material apenas afirma que o INPC é utilizado como parâmetro para reajuste do salário mínimo e negociações salariais. Incluir uma definição técnica específica que não está nas fontes viola a regra de não completar com conhecimento externo ou memória.",
+    "[leve] contexto_pt: A frase atribui uma interpretação causal/analítica ('refletindo de forma direta') que, embora plausível, não é uma afirmação literal das fontes. As fontes dizem que o grupo alimentício subiu e que o INPC influencia a vida dos brasileiros, mas não usam a linguagem de 'termômetro' ou 'refletir impacto' de forma analítica. É uma leve extrapolação estilística."
+   ],
+   "correcoes_sugeridas": {
+    "entenda_pt": [
+     "O INPC (Índice Nacional de Preços ao Consumidor) é um índice de preços que, segundo o IBGE, influencia diretamente a vida de muitos brasileiros, sendo seu acumulado móvel de 12 meses utilizado como parâmetro para o reajuste do salário mínimo e em negociações salariais de diversas categorias profissionais."
+    ]
+   }
+  },
+  {
+   "slug": "petroleo-russo-refino-atinge-menor-nivel-desde-o-fim-da-era-sovietica-31d42b",
+   "titulo": "Petróleo russo: Refino atinge menor nível desde o fim da era soviética",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material das fontes (Valor e Bloomberg) não menciona 'levantamentos internacionais' adicionais que corroborem os dados da AIE. A fonte Bloomberg atribui a informação à IEA (AIE). Atribuir corroboração a fontes não citadas no material é inventar fato.",
+    "[grave] contexto_pt: As fontes citam 'ataques ucranianos' (Bloomberg) ou 'ataques recentes' (Valor). O termo 'restrições operacionais e logísticas' é uma interpretação/causa específica que não está explícita no material fornecido. O material atribui a queda diretamente aos ataques, não a uma análise de restrições logísticas genéricas."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O refino de petróleo na Rússia recuou ao seu patamar mais baixo desde o término da era soviética. A contração decorre de impactos recentes provocados por ataques na região.",
+     "Os dados foram indicados pela Agência Internacional de Energia (AIE), conforme reportado pela Bloomberg e pelo Valor Econômico."
+    ],
+    "contexto_pt": [
+     "A queda no refino está associada aos impactos de ataques recentes contra a infraestrutura do setor, reduzindo a conversão de petróleo bruto em combustíveis dentro do território russo."
+    ]
+   }
+  },
+  {
+   "slug": "minerio-de-ferro-cotacao-recua-com-menor-expectativa-por-estimulos-na-8772b2",
+   "titulo": "Minério de ferro: Cotação recua com menor expectativa por estímulos na China",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material da InfoMoney/Reuters afirma que a queda de 1,5% foi na sessão do dia (sexta-feira), enquanto a perda semanal foi de 3,59%. O rascunho atribui o percentual diário ao período semanal.",
+    "[grave] linha_fina_pt: A linha fina não especifica o período, mas ao ser lida em conjunto com o corpo (que erra o período), reforça a informação incorreta. Além disso, a fonte cita que a cotação 'recuava' (indicando cotação parcial/intraday), não necessariamente o fechamento final, embora o valor seja o último citado. O erro principal é a confusão de período no corpo que a linha fina espelha implicitamente.",
+    "[leve] corpo_pt: A fonte atribui a queda à 'esperanças cada vez menores de novos estímulos' e 'desaceleração sazonal da demanda'. O rascunho simplifica para 'motivado pela diminuição das expectativas', o que é aceitável, mas a fonte menciona também a fragilidade e a sazonalidade. Não é grave, mas pode ser considerado uma simplificação excessiva se ignorar a sazonalidade. Contudo, o erro grave anterior é o principal."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Contrato para janeiro na Bolsa de Cingapura recuou 1,5% na sexta-feira, a US$ 87,7 por tonelada; queda semanal foi de 3,59%.",
+    "corpo_pt": [
+     "O contrato futuro de minério de ferro com vencimento em janeiro na Bolsa de Cingapura recuou 1,5% na sessão de sexta-feira, sendo negociado a US$ 87,7 por tonelada. Na semana, a queda foi de 3,59%.",
+     "O movimento de baixa ocorreu em meio à diminuição das expectativas por novos pacotes de estímulos econômicos da China e à desaceleração sazonal da demanda."
+    ]
+   }
+  },
+  {
+   "slug": "governo-projeta-salario-minimo-entre-r-1-741-e-r-1-744-para-2027-7e7c83",
+   "titulo": "Governo projeta salário mínimo entre R$ 1.741 e R$ 1.744 para 2027",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] titulo_pt: O material confirma que o governo DEFINIU e CONFIRMOU o valor de R$ 1.743. O número R$ 1.744 não aparece em nenhuma fonte. O uso de 'projeta' e de uma faixa de valores contradiz o fato consumado de confirmação oficial descrito nas fontes (InfoMoney, Money Times).",
+    "[grave] linha_fina_pt: As fontes afirmam que o valor foi 'definido' e 'confirmado', não que são apenas projeções. A linha fina deve refletir a confirmação do valor.",
+    "[grave] corpo_pt: O texto afirma que o governo 'projeta' uma faixa, mas as fontes confirmam que o valor foi definido em R$ 1.743. O número R$ 1.744 não existe no material. A informação é factualmente incorreta em relação ao status do fato (confirmado vs. projeção) e aos valores.",
+    "[grave] o_que_nao_se_confirmou_pt: As fontes afirmam explicitamente que o valor de R$ 1.743 foi CONFIRMADO pelo Ministério do Planejamento e Orçamento (MPO) após a divulgação do INPC. Dizer que 'ainda depende' de consolidação contradiz a confirmação oficial reportada.",
+    "[grave] sabemos_pt: O governo não está mais 'discutindo e projetando'; ele confirmou o valor de R$ 1.743. A afirmação desatualiza o status do fato.",
+    "[grave] em_aberto_pt: O valor final já foi consolidado e confirmado (R$ 1.743). Não há item em aberto sobre a definição do valor, apenas a aplicação prática a partir de janeiro."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Governo confirma salário mínimo de R$ 1.743 para 2027",
+    "linha_fina_pt": "Valor definido pelo Ministério do Planejamento e Orçamento após divulgação do INPC de novembro, com reajuste de cerca de 7,5%.",
+    "corpo_pt": [
+     "O governo federal confirmou que o salário mínimo nacional será de R$ 1.743 a partir de 1º de janeiro de 2027, conforme anúncio do Ministério do Planejamento e Orçamento (MPO).",
+     "O valor serve de referência para o reajuste de pagamentos federais, incluindo os benefícios do INSS, o seguro-desemprego, o Benefício de Prestação Continuada (BPC) e o abono salarial do PIS/Pasep."
+    ],
+    "sabemos_pt": [
+     "O governo federal confirmou o salário mínimo de 2027 em R$ 1.743.",
+     "O reajuste impacta pagamentos como INSS, seguro-desemprego, BPC e PIS/Pasep."
+    ]
+   }
+  },
+  {
+   "slug": "camara-retira-limite-de-repasses-federais-da-pec-do-ajuste-fiscal-0809c0",
+   "titulo": "Câmara conclui PEC do ajuste fiscal e retira limite a repasses para estados e municípios",
+   "decisao": "barrar",
+   "textos_lidos": 3,
+   "problemas": [
+    "[grave] linha_fina_pt: O material das fontes fornecido não contém os valores de R$ 78,4 bilhões nem R$ 70 bilhões, nem a atribuição ao 'governo' ou a 'Bruno Moretti'. O texto da Agência Brasil (única fonte com texto completo no material) não menciona esses números. Incluir dados financeiros específicos não presentes no material de referência viola a regra de origem dos dados.",
+    "[grave] corpo_pt: O nome 'Bruno Moretti', o cargo 'ministro' e os valores 'R$ 78,4 bilhões' e 'R$ 70 bilhões' não aparecem no material das fontes fornecido. O texto da Agência Brasil não cita esse ministro nem esses valores. É proibido completar com informações externas ou 'lembradas' que não estão no material base.",
+    "[grave] corpo_pt: Os placares específicos (362x121, 356x116) e as datas dos turnos (sexta 11, quinta 10) não estão no texto completo da Agência Brasil fornecido. Embora o título da CNN e do Portal da Câmara confirmem a retirada de dispositivos, os números exatos da votação não constam no material de referência. Sem base no material, esses dados não podem ser publicados.",
+    "[grave] corpo_pt: O nome 'Hugo Motta' e o partido 'Republicanos-PB' não aparecem no material das fontes fornecido. O texto da Agência Brasil menciona apenas 'Câmara dos Deputados' e 'partidos'. Atribuir a ação a um nome específico não presente no material é um erro de origem.",
+    "[grave] corpo_pt: O horário '17h' e a confirmação de que a promulgação 'estava marcada' para aquele horário não estão no material das fontes. O título do Congresso em Foco diz 'será promulgada hoje', mas não fornece o horário específico de 17h. Incluir horário específico sem base no material é um erro.",
+    "[grave] por_que_importa_pt: O valor 'R$ 8 bilhões' e a afirmação de que é a 'principal razão' não estão no material das fontes. O material não quantifica a economia nem atribui a causa principal da queda a esse fator específico. É uma inferência/interpretação não sustentada pelo texto base.",
+    "[grave] sabemos_pt: Os números do placar não estão no material das fontes fornecido. Não podem ser listados como fato confirmado se não constam na base de referência.",
+    "motivo: O rascunho contém múltiplos dados específicos (placares de votação, nomes de políticos, valores financeiros de economia, horários) que não estão presentes no material das fontes fornecido. Como o material base é insuficiente para sustentar a maioria dos fatos detalhados no rascunho, e a regra proíbe inventar ou completar com conhecimento externo, a matéria não pode ser publicada com o material atual. Seria necessário fornecer o material completo das fontes que contenham esses dados para que a checagem fosse possível."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "juros-futuros-e-dolar-sobem-com-criticas-ao-pacote-fiscal-e-exterior-8d02a8",
+   "titulo": "Juros futuros e dólar sobem com críticas ao pacote fiscal e exterior",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "federal-reserve-eleva-taxa-de-juros-e-sinaliza-novos-aumentos-9d6963",
+   "titulo": "Federal Reserve eleva taxa de juros e sinaliza novos aumentos",
+   "decisao": "corrigido",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] contexto_pt: O material fornecido contém apenas os títulos das fontes. Nenhum dos títulos menciona a duração da inflação ('mais de um ano'). Adicionar essa informação temporal específica sem base no texto completo (que não pôde ser lido) viola a regra de não inventar fatos ou detalhes não presentes no material disponível.",
+    "[leve] corpo_pt: O termo 'transbordamento' (spillover) não aparece nos títulos. Embora seja um conceito econômico plausível, a instrução exige que cada dado/motivo esteja no material. Como só temos os títulos, atribuir essa motivação específica é arriscado, mas menos grave que a data/duração. No entanto, dado o foco em 'não inventar', é melhor evitar termos técnicos específicos não citados nos títulos. Contudo, 'inflação persistente' está no título da MarketWatch ('change its tune on inflation') e AP ('despite Trump's pressure' implica contexto). O erro grave é a duração."
+   ],
+   "correcoes_sugeridas": {
+    "contexto_pt": [
+     "A atuação do banco central americano reflete o esforço para conter pressões inflacionárias, conforme destacado pelas fontes."
+    ]
+   }
+  },
+  {
+   "slug": "santander-eleva-recomendacao-da-jbs-e-destaca-brf-no-setor-de-proteina-89e594",
+   "titulo": "Santander eleva recomendação da JBS e destaca BRF no setor de proteínas",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] titulo_pt: O material identifica a empresa como MBRF (Minerva), não BRF. O ticker MBRF3 pertence à Minerva Foods. A BRF é uma empresa diferente (ticker BRF3). O rascunho confunde as duas companhias.",
+    "[grave] linha_fina_pt: O material afirma que o Santander destacou a MBRF (Minerva) como a 'principal escolha de investimento' e atualizou o preço-alvo, o que indica uma recomendação positiva (compra/outperform), não neutra. A afirmação de que a Minerva foi mantida com recomendação neutra contradiz o material, que a apresenta como favorita do setor.",
+    "[grave] corpo_pt: O texto confunde BRF e Minerva. O material diz que a MBRF (Minerva) é a principal escolha. Não há menção à BRF no material. Além disso, afirmar que a Minerva foi mantida como neutra é incorreto, pois o banco a destaca como favorita e atualiza preço-alvo, o que é incompatível com uma recomendação neutra nesse contexto de destaque.",
+    "[grave] sabemos_pt: Fatos incorretos. O material indica a MBRF (Minerva) como principal escolha, não a BRF. E a Minerva não é descrita como neutra, mas sim como destaque/favorita."
+   ],
+   "correcoes_sugeridas": {
+    "titulo_pt": "Santander eleva recomendação da JBS e destaca Minerva no setor de proteínas",
+    "linha_fina_pt": "Banco atualizou avaliações para o segmento, apontando Minerva como principal escolha.",
+    "corpo_pt": [
+     "O Santander atualizou suas recomendações para o setor de proteínas, elevando a avaliação da JBS e destacando a Minerva (MBRF) como a principal escolha de investimento no segmento.",
+     "A mudança nas perspectivas para a JBS e a Minerva reflete avaliações recentes do banco sobre a dinâmica da indústria. O banco atualizou o preço-alvo da Minerva para 2027, citando a estrutura financeira da companhia e a possível mudança de tendência no ciclo da pecuária bovina nos Estados Unidos."
+    ],
+    "sabemos_pt": [
+     "O Santander elevou a recomendação para a JBS.",
+     "O banco indicou a Minerva (MBRF) como a principal escolha no setor de proteínas.",
+     "O banco atualizou o preço-alvo da Minerva para R$ 26 por ação em 2027."
+    ]
+   }
+  },
+  {
+   "slug": "inadimplencia-spc-brasil-aponta-75-93-milhoes-de-negativados-em-novemb-641f31",
+   "titulo": "Inadimplência: SPC Brasil aponta 75,93 milhões de negativados em novembro",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: O material das fontes (Money Times e ADVFN) apresenta apenas dados estatísticos sobre o volume de negativados, o percentual da população adulta, o valor médio da dívida e a distribuição por setor credor. Não há nenhuma afirmação, análise ou citação no texto fornecido que conecte esses dados a impactos futuros no consumo, no varejo ou na atividade econômica. Atribuir essas consequências como fato ou tendência direta sem base no material viola a regra de não inventar fatos ou conclusões.",
+    "[leve] contexto_pt: A expressão 'refletindo a persistência de dificuldades financeiras' é uma interpretação causal/analítica que não está explícita no material. Embora plausível, o material apenas reporta o crescimento da inadimplência. Recomenda-se neutralizar para 'indicando o cenário de endividamento das famílias brasileiras' ou similar, mas como não altera o fato central de forma grave, é classificado como leve por ser uma inferência comum, porém não textual."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "O aumento do número de negativados e do volume de dívidas em atraso, conforme dados do SPC Brasil, indica um cenário de maior restrição no crédito para a parcela da população adulta afetada, o que pode influenciar a capacidade de consumo e a dinâmica do mercado de crédito."
+   }
+  },
+  {
+   "slug": "uber-diz-que-cide-digital-e-reforma-podem-elevar-impostos-em-95-968308",
+   "titulo": "Uber diz que Cide-Digital e reforma podem elevar impostos em 95%",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] linha_fina_pt: O material afirma que a alíquota efetiva aumentará em 95%. Um aumento de 95% não equivale a 'duplicar' (que seria um aumento de 100%). A linha fina apresenta uma conclusão matemática incorreta em relação ao dado da fonte.",
+    "[leve] corpo_pt: O material cita 'big techs' e 'grandes empresas de tecnologia', mas não usa o termo 'especificamente'. Embora seja uma inferência razoável, o adjetivo adiciona uma precisão que não está explícita no texto fornecido, podendo ser considerado um leve excesso de interpretação, mas o erro principal é a linha fina."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Empresa aponta que nova contribuição somada à reforma tributária elevará em 95% a carga efetiva."
+   }
+  },
+  {
+   "slug": "b3-aprova-nova-recompra-de-acoes-e-divulga-projecoes-financeiras-para-8b799f",
+   "titulo": "B3 anuncia recompra de ações, projeções para 2027 e plano de retorno aos acionistas",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "petroleo-cai-6-com-mudanca-politica-em-israel-e-alivio-de-tensoes-693506",
+   "titulo": "Petróleo cai 6% com mudança política em Israel e alívio de tensões",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material afirma que os desdobramentos 'elevaram as expectativas pelo fim do conflito com o Irã'. O rascunho inverte a lógica, dizendo que 'reduziram as expectativas de escalada'. Embora semanticamente próximos, a fidelidade exige que se atribua o efeito exato descrito pela fonte (expectativa de fim do conflito), e não uma reformulação que pode implicar uma mudança de percepção de risco diferente da reportada. Além disso, a fonte cita 'chegada de um novo primeiro-ministro', o que implica a saída de Netanyahu, mas o rascunho omite o nome específico no corpo, apenas mencionando 'desdobramentos'. O erro principal é a inversão da direção da expectativa (de 'fim do conflito' para 'redução de escalada'), que, embora pareça similar, altera a nuance do fato reportado. Mais grave: a fonte diz 'elevaram as expectativas pelo fim do conflito'. O rascunho diz 'reduziram as expectativas de escalada'. São coisas diferentes? Não necessariamente, mas a fonte é específica. Vamos verificar se há erro de fato. A fonte diz: 'elevaram as expectativas pelo fim do conflito'. O rascunho diz: 'reduziram as expectativas de escalada'. Isso é uma interpretação. O princípio é: 'Nunca invente... atribuir motivos... que ninguém nas fontes afirmou'. A fonte afirma a causa: 'desdobramentos políticos... elevaram as expectativas pelo fim do conflito'. O rascunho diz que 'reduziram as expectativas de escalada'. Isso é uma paráfrase aceitável? Talvez. Mas vamos olhar para o 'sabemos_pt'.",
+    "[grave] sabemos_pt: O material da fonte Money Times menciona 'chegada de um novo primeiro-ministro em Israel' e o título da Reuters menciona 'Netanyahu ouster' (destituição/saída de Netanyahu). No entanto, o texto completo da Money Times fornecido no material NÃO menciona o nome 'Benjamin Netanyahu' explicitamente, apenas 'novo primeiro-ministro'. A fonte Reuters tem o título 'Netanyahu ouster'. Como o material inclui a fonte Reuters, o nome está no material (no título). Portanto, o nome está confirmado. Mas espera, o texto completo da Money Times é o único texto extenso. O título da Reuters é 'Oil falls after US House vote to curb Iran war, Netanyahu ouster'. Logo, o nome está no material. Este item pode estar correto. Vamos revisar o 'corpo_pt' novamente. O corpo diz 'reduziram as expectativas de escalada'. A fonte diz 'elevaram as expectativas pelo fim do conflito'. Isso é uma diferença de ênfase, mas não necessariamente um erro de fato se 'fim do conflito' implica 'redução de escalada'. No entanto, o princípio de 'Fidelidade aos detalhes' é estrito. A fonte diz 'elevaram as expectativas pelo fim do conflito'. O rascunho diz 'reduziram as expectativas de escalada'. Isso é uma inferência. É grave? 'Na dúvida, é grave'. Vamos marcar como grave por falta de fidelidade à formulação da fonte sobre o efeito psicológico/mercado.",
+    "[grave] linha_fina_pt: A linha fina generaliza para 'conflitos no Oriente Médio', enquanto a fonte especifica 'conflito com o Irã'. Além disso, a fonte atribui a queda a 'desdobramentos políticos nos Estados Unidos e a chegada de um novo primeiro-ministro em Israel'. A linha fina omite a parte dos EUA e foca apenas na Nymex (que é onde o WTI é negociado, correto), mas a generalização 'Oriente Médio' pode ser imprecisa se o foco for estritamente Irã-Israel. A fonte diz 'alívio das tensões no Oriente Médio' no título, então 'Oriente Médio' está no material. O problema é que a linha fina diz 'refletiram expectativas de arrefecimento'. A fonte diz 'elevaram as expectativas pelo fim do conflito'. 'Arrefecimento' é sinônimo de 'fim'? Não exatamente. 'Arrefecimento' é diminuição de intensidade. 'Fim' é término. Isso é uma imprecisão leve ou grave? 'Na dúvida, é grave'."
+   ],
+   "correcoes_sugeridas": {
+    "linha_fina_pt": "Queda de 5,75% no WTI e 6% no Brent após votação nos EUA e mudança no governo de Israel elevarem expectativas de fim do conflito com o Irã.",
+    "corpo_pt": [
+     "Os preços internacionais do petróleo registraram forte queda nesta sexta-feira (11), após desdobramentos políticos nos Estados Unidos e a chegada de um novo primeiro-ministro em Israel elevarem as expectativas pelo fim do conflito com o Irã.",
+     "O contrato do petróleo WTI para janeiro, negociado na New York Mercantile Exchange (Nymex), fechou em baixa de 5,75%, com perda de US$ 4,71 por barril."
+    ]
+   }
+  },
+  {
+   "slug": "lucena-infraestrutura-vence-leilao-da-rota-do-pequi-com-desagio-2f4dee",
+   "titulo": "Lucena Infraestrutura vence leilão da Rota do Pequi com deságio",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "casa-branca-mantem-audiencia-de-lisa-cook-apesar-de-objecoes-f416f2",
+   "titulo": "Casa Branca mantém audiência de Lisa Cook apesar de objeções",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "taxas-dos-dis-recuam-guiadas-pelo-exterior-em-dia-de-ipca-e-ibc-br-d963a8",
+   "titulo": "Taxas dos DIs recuam guiadas pelo exterior em dia de IPCA e IBC-Br",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O texto omite os valores confirmados no material (13,7% para janeiro de 2028 e 14,355% para janeiro de 2035) e as variações em pontos-base, informação essencial que está no artigo."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "As taxas dos contratos de Depósito Interfinanceiro (DIs) registraram baixa no mercado doméstico. No fim da tarde, a taxa do DI para janeiro de 2028 estava em 13,7%, em queda de 5 pontos-base ante o ajuste de 13,745% da sessão anterior. Já a taxa do DI para janeiro de 2035 estava em 14,355%, com baixa de 6 pontos-base ante 14,41%. O recuo esteve em sintonia com a queda dos rendimentos dos Treasuries no exterior.",
+     "A movimentação ocorreu em um dia marcado pela divulgação de indicadores econômicos de peso no país, incluindo o IPCA e o IBC-Br."
+    ]
+   }
+  },
+  {
+   "slug": "tce-mg-suspende-licenciamento-de-projetos-de-terras-raras-avaliados-em-822045",
+   "titulo": "TCE-MG suspende licenciamento de projetos de terras raras avaliados em R$ 5 bilhões",
+   "decisao": "pendente",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "confianca-da-industria-sobe-em-dezembro-mas-setor-completa-dois-anos-d-f2cff1",
+   "titulo": "Confiança da indústria sobe em dezembro, mas setor completa dois anos de pessimismo",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] por_que_importa_pt: O material das fontes não afirma que o pessimismo 'tende a frear novos investimentos' ou a 'expansão da capacidade produtiva'. Trata-se de uma inferência econômica/conclusão que não está presente no texto da Agência Brasil nem nas outras fontes fornecidas. O material menciona apenas 'juros altos e desaceleração da economia' e a 'percepção negativa', mas não estabelece essa consequência causal específica sobre investimentos."
+   ],
+   "correcoes_sugeridas": {
+    "por_que_importa_pt": "O nível persistente de pessimismo na indústria ocorre em meio a um cenário de juros elevados e desaceleração econômica, segundo a CNI."
+   }
+  },
+  {
+   "slug": "fechamento-dos-mercados-2026-12-11",
+   "titulo": "Ibovespa recua com ajuste fiscal e dólar fecha a R$ 5,7518",
+   "decisao": "barrar",
+   "textos_lidos": 0,
+   "problemas": [
+    "[grave] titulo_pt: O valor R$ 5,7518 não aparece em nenhum dos títulos das fontes fornecidos. O material contém apenas títulos genéricos ('Cotações de fechamento', 'IBOVESPA fecha hoje com queda...'). Sem o texto completo, é impossível confirmar o valor exato do dólar, violando a regra de não inventar dados.",
+    "[grave] corpo_pt: Os números 164.996 e -0,34% não estão nos títulos das fontes. As fontes citam quedas de 0,43% e 0,24%, mas não o valor do índice nem a variação exata de -0,34%. O rascunho apresenta dados específicos que não podem ser verificados com o material disponível.",
+    "[grave] corpo_pt: O valor e a variação do dólar não estão confirmados no material. Além disso, a variação de -0,00% é estranha e não há base para confirmá-la.",
+    "[grave] corpo_pt: Os percentuais de alta das ações listadas não aparecem nos títulos das fontes. O material não fornece detalhes de cotações individuais.",
+    "[grave] corpo_pt: Os percentuais de baixa das ações listadas não aparecem nos títulos das fontes. O material não fornece detalhes de cotações individuais.",
+    "[grave] corpo_pt: Os valores e variações dos índices internacionais não estão nos títulos das fontes. O material não contém dados de Wall Street.",
+    "[grave] corpo_pt: Os preços e variações do petróleo e Bitcoin não estão nos títulos das fontes. O material não contém dados de commodities ou criptomoedas.",
+    "[grave] corpo_pt: A atribuição de causa ('influenciado por perdas... ajuste fiscal') não está nos títulos das fontes. Os títulos apenas informam a queda do Ibovespa, sem explicar as causas. Atribuir motivos sem base no material é grave.",
+    "motivo: O material fornecido contém apenas os títulos das fontes, sem o texto completo. O rascunho contém dezenas de números específicos (pontos do Ibovespa, cotação do dólar, variações de ações individuais, índices de Wall Street, preços de commodities) que não podem ser verificados contra o material disponível. Além disso, o rascunho atribui causas para o movimento do mercado que não estão presentes nos títulos. Como não é possível confirmar a veracidade de nenhum dos dados numéricos ou das causas atribuídas com o material em mãos, a publicação é bloqueada."
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "aneel-aprova-tarifa-hora-certa-para-grandes-consumidores-de-baixa-tens-23a87a",
+   "titulo": "Aneel aprova Tarifa Hora Certa para grandes consumidores de baixa tensão a partir de 2028",
+   "decisao": "pendente",
+   "textos_lidos": 3,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "parlamentares-do-pl-votam-a-favor-do-pacote-de-ajuste-fiscal-no-congre-75fcb6",
+   "titulo": "Parlamentares do PL votam a favor do pacote de ajuste fiscal no Congresso",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "monsanto-fecha-acordo-superior-a-us-64-milhoes-em-processo-de-pcb-no-m-c8a22a",
+   "titulo": "Monsanto fecha acordo superior a US$ 64 milhões em processo de PCB no Minnesota",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "trump-anuncia-apoio-de-putin-e-zelensky-a-cessar-fogo-de-fim-de-ano-a567b7",
+   "titulo": "Trump anuncia apoio de Putin e Zelensky a cessar-fogo de fim de ano",
+   "decisao": "pendente",
+   "textos_lidos": 2,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "kepler-weber-conselho-recomenda-rejeitar-oferta-do-mubadala-c4c82f",
+   "titulo": "Kepler Weber: conselho recomenda rejeitar oferta do Mubadala",
+   "decisao": "corrigido",
+   "textos_lidos": 2,
+   "problemas": [
+    "[grave] corpo_pt: Os percentuais de participação atual (9,32%) e futura (44,65%) não constam em nenhum dos trechos de fonte fornecidos. A fonte InfoMoney menciona apenas 'até cerca de 45%', mas não fornece o número exato de 44,65% nem a participação atual de 9,32%. Incluir dados específicos não presentes no material viola a regra de origem dos dados.",
+    "[grave] corpo_pt: A data específica do leilão (17 de dezembro) não está presente no material das fontes fornecidas. As fontes mencionam apenas a data da comunicação (11/12) e a revisão da oferta, mas não a data do leilão.",
+    "[grave] anote_pt: A data do leilão (17/12/2026) não é confirmada pelo material das fontes. Como o fato não está no material, não pode ser incluído no quadro de datas.",
+    "[grave] anote_pt: A data de liquidação (06/01/2027) não é confirmada pelo material das fontes. Não há menção a essa data nos textos fornecidos.",
+    "[grave] contexto_pt: Esta afirmação não está presente no material das fontes fornecidas. As fontes mencionam questionamentos da CVM sobre a possibilidade de aquisição de controle, mas não citam uma afirmação explícita do fundo negando essa intenção."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O conselho de administração da Kepler Weber recomendou nesta sexta-feira (11) que os acionistas rejeitem a oferta pública de aquisição de ações (OPA) apresentada pelo fundo Brazil Galáxia, gerido pela Mubadala Capital. A proposta prevê a aquisição de até 61,3 milhões de papéis ordinários pelo preço de R$ 8 cada, podendo movimentar até R$ 490,2 milhões.",
+     "Segundo o parecer do colegiado, o valor oferecido não reflete o valor intrínseco da companhia nem o preço justo de suas ações. O fundo havia elevado a proposta inicial de R$ 7,50 para R$ 8 por ação após questionamentos da Comissão de Valores Mobiliários sobre a caracterização de aquisição de controle.",
+     "A InfoMoney informa que a oferta visa elevar a participação do fundo a até cerca de 45% do capital da empresa. As datas específicas do leilão e da liquidação não foram confirmadas nas fontes fornecidas."
+    ]
+   }
+  },
+  {
+   "slug": "cemig-planeja-investir-r-40-5-bilhoes-entre-2027-e-2031-ab10e0",
+   "titulo": "Cemig planeja investir R$ 40,5 bilhões entre 2027 e 2031",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material da fonte Money Times está truncado ('O plano foi aprovado pelo…') e não contém menção ao 'conselho de administração' nem à 'revisão no primeiro trimestre de 2027'. As outras fontes (Valor e iNFRA) apenas citam o valor total. Atribuir a aprovação a um órgão específico e uma data de revisão que não estão no material é inventar fatos.",
+    "[grave] corpo_pt: O material não contém essa ressalva específica sobre 'condições de mercado', 'andamento dos projetos' ou 'diretrizes de governança'. É uma interpretação/adicion de contexto não presente nas fontes fornecidas.",
+    "[grave] contexto_pt: Nenhuma das fontes menciona 'revisão de despesas administrativas' ou 'foco em eficiência operacional' como contexto do anúncio. O texto da fonte Money Times menciona 'capturar oportunidades estruturais', 'confiabilidade' e 'transição energética', mas não o contexto de gestão administrativa descrito no rascunho.",
+    "[leve] corpo_pt: A fonte diz 'aumento de 10% em relação aos R$ 6,4 bi previstos para esse ano'. O rascunho usa 'incremento' e 'volume estimado', o que é aceitável, mas a fonte fala em 'previstos'. Não é erro grave, mas vale notar a fidelidade. Mais importante: a fonte diz 'primeiro ano do governador Cleitinho Azevedo', o rascunho diz 'primeiro ano do quinquênio'. Isso está correto (2027 é o início do plano 2027-2031). O erro principal está nos itens graves acima."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "A Cemig aprovou um plano estratégico de investimentos que totaliza R$ 40,5 bilhões para o período entre 2027 e 2031. Para o primeiro ano do quinquênio, a projeção é de um aporte de R$ 7,4 bilhões, representando um incremento de 10% sobre o volume previsto para o ano corrente.",
+     "A maior parte dos recursos previstos para 2027 será direcionada ao segmento de distribuição de energia, que deve absorver aproximadamente R$ 6 bilhões, equivalente a 80% do total. Os montantes restantes contemplam as áreas de transmissão, com R$ 778 milhões, geração, com R$ 256 milhões, gás natural, com R$ 231 milhões, e geração distribuída, com R$ 202 milhões.",
+     "Segundo o comunicado, os investimentos previstos permitirão capturar oportunidades estruturais do setor, garantir maior confiabilidade ao sistema elétrico e acelerar a transição energética."
+    ],
+    "contexto_pt": [
+     "O plano foi aprovado em meio ao novo governo estadual, com foco em capturar oportunidades estruturais do setor elétrico e acelerar a transição energética."
+    ]
+   }
+  },
+  {
+   "slug": "dfc-aprova-us-500-milhoes-em-seguro-para-gnl-na-ucrania-dff561",
+   "titulo": "DFC aprova US$ 500 milhões em seguro para GNL na Ucrânia",
+   "decisao": "pendente",
+   "textos_lidos": 0,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "banco-do-brasil-aplicativo-registra-instabilidade-e-falhas-de-acesso-b9c48f",
+   "titulo": "Banco do Brasil: Aplicativo registra instabilidade e falhas de acesso",
+   "decisao": "pendente",
+   "textos_lidos": 1,
+   "problemas": [
+    "revisor indisponível: Groq HTTP 400 (openai/gpt-oss-20b): {\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See 'failed"
+   ],
+   "correcoes_sugeridas": {}
+  },
+  {
+   "slug": "gpa-pede-registro-para-emitir-ate-r-2-63-bilhoes-em-debentures-103ca8",
+   "titulo": "GPA pede registro para emitir até R$ 2,63 bilhões em debêntures",
+   "decisao": "corrigido",
+   "textos_lidos": 1,
+   "problemas": [
+    "[grave] corpo_pt: O material não menciona 'Opção A de Pagamento'. O texto da fonte diz apenas que a distribuição será 'exclusivamente aos credores titulares' (cortado no trecho fornecido, mas sem referência a opções nomeadas). Atribuir um nome específico a uma opção que não consta no material é inventar fato.",
+    "[grave] corpo_pt: O material não afirma que há prioridade de subscrição para acionistas atuais. O texto diz apenas que a quarta série será conversível em ações. A afirmação sobre o mecanismo de oferta (prioridade para acionistas) não está sustentada pelas fontes fornecidas.",
+    "[grave] anote_pt: As datas (14/12 a 18/12/2026) e o evento (subscrição prioritária por acionistas) não constam no material das fontes. O material informa apenas o protocolo do pedido de registro e a estrutura das séries, sem cronograma de oferta ou datas de subscrição."
+   ],
+   "correcoes_sugeridas": {
+    "corpo_pt": [
+     "O GPA protocolou pedido de registro de oferta pública de debêntures no valor de até R$ 2,63 bilhões. A emissão faz parte do plano de reestruturação financeira da empresa, que teve homologação judicial em outubro de 2026.",
+     "Os papéis correspondem às 'Novas Debêntures Emissão A' previstas no plano e serão usados para substituir créditos sujeitos à reestruturação. A operação será dividida em quatro séries. Três delas serão debêntures simples, não conversíveis em ações, somando até R$ 1,5 bilhão, com distribuição destinada exclusivamente aos credores titulares.",
+     "A quarta série, de até R$ 1,13 bilhão, será conversível em ações ordinárias da companhia."
+    ]
+   }
+  }
+ ]
+}
