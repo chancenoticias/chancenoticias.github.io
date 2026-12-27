@@ -74,7 +74,7 @@ def gerar_reel(c, foto, destino):
     # 2) até três cartões com os pontos da coluna
     for cab, frase in cartoes(p):
         im, d = _camada()
-        fh, ft = F("Bold", 30), F("SemiBold", 40)
+        fh, ft = F("Bold", 30), F("Bold", 40)
         hl = _wrap(d, cab.upper(), fh, 600); tl = _wrap(d, frase, ft, 600)
         alt = len(hl) * 42 + 30 + len(tl) * 56
         y0 = H // 2 - alt // 2
@@ -89,7 +89,7 @@ def gerar_reel(c, foto, destino):
     im, d = _camada()
     logo = Image.open("static/icons/icon-192.png").convert("RGBA").resize((120, 120))
     im.paste(logo, (W // 2 - 60, H // 2 - 220), logo)
-    for txt, f, yy in (("Leia a coluna completa", F("Bold", 44), H // 2 - 50), ("chancenoticias.com.br", F("SemiBold", 34), H // 2 + 20),
+    for txt, f, yy in (("Leia a coluna completa", F("Bold", 44), H // 2 - 50), ("chancenoticias.com.br", F("Bold", 34), H // 2 + 20),
                        ("link na bio", F("Regular", 30), H // 2 + 70)):
         d.text(((W - d.textlength(txt, font=f)) // 2, yy), txt, font=f, fill="white")
     camadas.append((im, 4.0))
