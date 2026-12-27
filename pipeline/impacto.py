@@ -100,7 +100,7 @@ Devolva JSON:
                "mecanismo_pt": "1 a 2 frases: por que, em linguagem condicional", "mecanismo_en": "...", "fonte": "nome ou null"}}],
   "observar_pt": ["1 a 3 pontos a acompanhar (próximos dados, balanços, votações)"],
   "resumo_en": "...", "observar_en": ["..."]}}"""
-    r, _ = ai.ask(prompt, system=sistema)
+    r, _ = ai.ask(prompt, system=sistema, tarefa="redigir")
     if not isinstance(r, dict) or not r.get("setores"):
         return False
     setores = []

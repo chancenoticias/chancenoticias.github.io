@@ -107,7 +107,7 @@ Personalidades: se personalidade_relevante for true, relevância mínima 7, mesm
 Prioridade ao Brasil: na dúvida entre notas, dê a maior ao fato brasileiro ou ao que afeta ativos brasileiros (Ibovespa, dólar/real, DI, Petrobras, Vale, bancos).
 Descarte: esportes, celebridades, crimes sem efeito econômico, colunas de opinião, publicidade, blogs ao vivo, horóscopo, conteúdo patrocinado, e relevância abaixo de 6.
 Devolva {{"grupos": [ ... ]}}."""
-    resp, _ = ai.ask(prompt, system=SISTEMA)
+    resp, _ = ai.ask(prompt, system=SISTEMA, tarefa="triagem")
     out = {g["cid"]: g for g in resp.get("grupos", []) if isinstance(g, dict) and "cid" in g}
     return out
 
@@ -174,7 +174,7 @@ Devolva JSON:
   "origem": "quem apurou originalmente, se identificável, ou null",
   "evidencias": [{{"descricao": "...", "fonte": "...", "url": "copie EXATAMENTE uma url dos resultados acima, ou vazio"}}],
   "proxima_consulta": "consulta curta (3 a 8 palavras) para o próximo nível buscar o documento original ou o contexto, ou null"}}"""
-        resp, _ = ai.ask(prompt, system=SISTEMA)
+        resp, _ = ai.ask(prompt, system=SISTEMA, tarefa="verificar")
         resp["nivel"] = nivel
         historico.append(resp)
         resultado = resp
@@ -340,7 +340,7 @@ Devolva JSON:
   "tags": ["3 a 6 assuntos em minúsculas e sem acento, ex.: petroleo, juros, china, ucrania, copom, dolar"],
   "entidades": ["pessoas, países, empresas e órgãos citados"],
   "foto_id": "id da foto ou null"}}"""
-    resp, _ = ai.ask(prompt, system=SISTEMA)
+    resp, _ = ai.ask(prompt, system=SISTEMA, tarefa="redigir")
     resp["formato"] = formato
     resp["_material"] = itens  # o revisor confere o rascunho contra exatamente este material
     return resp
@@ -523,7 +523,7 @@ Devolva JSON:
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...",
   "em_aberto_en": ["..."], "anote_en": [{{"quando": "...", "texto": "..."}}], "entenda_en": ["..."], "contexto_en": ["..."]}}
 Se "mudou" for false, os demais campos podem ser omitidos."""
-    r, _ = ai.ask(prompt, system=SISTEMA)
+    r, _ = ai.ask(prompt, system=SISTEMA, tarefa="atualizar")
     if not isinstance(r, dict) or not r.get("mudou") or not r.get("corpo_pt"):
         return False
     # revisor também nas atualizações: a nova versão não substitui a atual se tiver erro grave
@@ -562,7 +562,7 @@ Alguma matéria publicada trata do MESMO acontecimento das notícias novas (o me
 ou um detalhe novo do mesmo evento no mesmo dia)? Desdobramento com fato novo relevante e distinto (ex.: votação
 depois da proposta, resultado depois da expectativa) NÃO é o mesmo acontecimento.
 Devolva JSON: {{"mesmo_fato": "id da matéria ou null"}}"""
-    r, _ = ai.ask(prompt, system=SISTEMA)
+    r, _ = ai.ask(prompt, system=SISTEMA, tarefa="mesmo_fato")
     mid = r.get("mesmo_fato") if isinstance(r, dict) else None
     return mid if mid in {a["id"] for a in recentes} else None
 
@@ -791,7 +791,7 @@ Devolva JSON:
 Sem erro grave: "problemas" só com os leves (ou vazio), "correcoes" vazio e "pode_publicar_apos_correcoes" true."""
     # revisor com modelo mais forte que o redator (se houver cota); senão, o padrão
     try:
-        r, _ = ai.ask(prompt, system=SISTEMA, modelo=os.environ.get("REVISOR_MODEL") or "gemini-flash-latest")
+        r, _ = ai.ask(prompt, system=SISTEMA, modelo=os.environ.get("REVISOR_MODEL") or "gemini-flash-latest", tarefa="revisar")
     except AIUnavailable as e:
         # sem revisor não se publica; a notícia fica de fora deste ciclo, sem derrubar as outras
         return "barrar", [f"revisor indisponível: {str(e)[:120]}"], texto
@@ -844,7 +844,7 @@ Matéria atual:
 
 Devolva JSON: {{"corpo_pt": [parágrafos], "corpo_en": [mesmos parágrafos em inglês]}}"""
     try:
-        r, _ = ai.ask(prompt, system=SISTEMA)
+        r, _ = ai.ask(prompt, system=SISTEMA, tarefa="ampliar")
     except AIUnavailable:
         raise
     except Exception as e:

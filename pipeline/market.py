@@ -407,7 +407,7 @@ Devolva JSON:
   "corpo_pt": ["4 a 5 parágrafos curtos"], "por_que_importa_pt": "1 frase", "amanha_pt": ["..."],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...", "amanha_en": ["..."],
   "fontes_usadas": ["títulos das manchetes usadas"]}}"""
-    texto, _ = ai.ask(prompt)
+    texto, _ = ai.ask(prompt, tarefa="atualizar")
 
     # trava: todo percentual citado no texto precisa existir nos dados
     validos = {x["pct"].lstrip("+-") for x in tabela if "%" in x["pct"]} | {x["pct"].lstrip("+-") for x in altas + baixas}

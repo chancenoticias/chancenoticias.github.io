@@ -18,7 +18,7 @@ for chave, campos in fila.items():
               "Keep exactly the same JSON keys and structure (lists stay lists, objects keep their keys; translate only text values, "
               "keep dates and 'quando' unchanged). Do not add or remove any fact.\n\n" + json.dumps(pt, ensure_ascii=False))
     try:
-        r, _ = ai.ask(prompt)
+        r, _ = ai.ask(prompt, tarefa="traducao")
     except AIUnavailable:
         restante[chave] = campos; continue
     ok = isinstance(r, dict) and all(c in r and type(r[c]) is type(pt[c]) for c in campos if pt[c] is not None)

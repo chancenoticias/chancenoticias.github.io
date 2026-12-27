@@ -43,7 +43,7 @@ Comentários:
 {json.dumps([{'id': n['id'], 'texto': n.get('text', '')} for n in novos], ensure_ascii=False)}
 
 Devolva JSON: {{"remover": [{{"id": "...", "motivo": "categoria da política, curta"}}]}}"""
-        r, _ = ai.ask(prompt)
+        r, _ = ai.ask(prompt, tarefa="moderacao")
         remover = {x["id"]: x.get("motivo", "") for x in (r or {}).get("remover", []) if isinstance(x, dict)}
         for n in novos:
             if n["id"] in remover:

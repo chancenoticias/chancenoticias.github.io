@@ -36,34 +36,98 @@ class Gemini:
         self.cf_conta = os.environ.get("CF_ACCOUNT_ID", "")
         self.cf_modelo = os.environ.get("CF_AI_MODEL", "@cf/openai/gpt-oss-120b")
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
+        self.estado_fora = state.setdefault("ia_fora", {})
 
     def remaining(self) -> int:
         return self.daily_budget - self.uso["chamadas"]
 
+    # ---------- protocolo de uso das IAs (docs/protocolo-ia.md) ----------
+    # Cada tarefa tem a sua fila de provedores, do melhor custo-benefício para o reserva.
+    # "flash" = Gemini mais forte (cota própria, reservada à revisão); "lite" = Gemini leve; "cf" = Cloudflare; "groq".
+    ROTAS = {
+        "revisar":   ["flash", "lite", "cf"],          # qualidade acima de tudo; nunca o Groq
+        "realidade": ["flash", "lite"],                # busca do Google só existe no Gemini
+        "redigir":   ["lite", "cf"],                   # texto longo e fiel ao material; nunca o Groq
+        "ampliar":   ["lite", "cf"],
+        "atualizar": ["lite", "cf"],
+        "verificar": ["lite", "cf", "groq"],
+        "triagem":   ["groq", "lite", "cf"],           # classificação curta: o Groq dá conta e poupa o Gemini
+        "mesmo_fato": ["groq", "lite", "cf"],
+        "moderacao": ["groq", "lite", "cf"],
+        "traducao":  ["cf", "lite", "groq"],
+        "geral":     ["lite", "cf", "groq"],
+    }
+
+    def _fora(self, prov):
+        """Provedor fora: neste ciclo (limite por minuto, erro) ou até a cota diária renovar (gravado no estado)."""
+        if prov in getattr(self, "_fora_ciclo", set()):
+            return True
+        ate = self.estado_fora.get(prov)
+        return bool(ate and now_utc().isoformat() < ate)
+
+    def _marcar_fora(self, prov, erro):
+        from datetime import timedelta
+        e = str(erro).lower()
+        diaria = ("exceeded your current quota" in e and "per minute" not in e and "perminute" not in e) or "per day" in e or "daily" in e or "neurons" in e
+        if diaria:
+            agora = now_utc()
+            # Gemini renova à meia-noite do Pacífico (~08h UTC); Cloudflare e Groq à meia-noite UTC
+            h = 8 if prov in ("flash", "lite") else 0
+            prox = agora.replace(hour=h, minute=0, second=0, microsecond=0)
+            if prox <= agora:
+                prox += timedelta(days=1)
+            self.estado_fora[prov] = prox.isoformat()
+            log(f"IA {prov}: cota diária esgotada; fora até {prox.strftime('%d/%m %H:%M')} UTC")
+        else:
+            self._fora_ciclo = getattr(self, "_fora_ciclo", set()) | {prov}
+            log(f"IA {prov}: indisponível no resto do ciclo: {str(erro)[:120]}")
+        if prov in ("flash", "lite") and self._fora("flash") and self._fora("lite"):
+            self._gemini_fora = True
+        if prov == "cf":
+            self._cf_fora = True
+
+    def disponivel(self, tarefa):
+        """Há algum provedor da rota desta tarefa disponível agora?"""
+        return any(not self._fora(p) and self._configurado(p) for p in self.ROTAS.get(tarefa, self.ROTAS["geral"]))
+
+    def _configurado(self, p):
+        return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta), "groq": bool(self.groq_key)}[p]
+
+    def _registrar(self, tarefa, prov, prompt, resposta):
+        por = self.uso.setdefault("por", {})
+        k = f"{tarefa}|{prov}"
+        reg = por.setdefault(k, [0, 0, 0])  # chamadas, caracteres enviados, caracteres recebidos
+        reg[0] += 1
+        reg[1] += len(prompt)
+        reg[2] += len(json.dumps(resposta, ensure_ascii=False)) if not isinstance(resposta, str) else len(resposta)
+
     def ask(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
-            temperature: float = 0.2, modelo: str = None):
-        # fila: Gemini → Cloudflare Workers AI → Groq. Quem cai fica de fora até o fim do ciclo
-        # (não perde minutos de novas tentativas a cada chamada).
-        if not getattr(self, "_gemini_fora", False):
+            temperature: float = 0.2, modelo: str = None, tarefa: str = "geral"):
+        if search:
+            tarefa = "realidade"
+        rota = self.ROTAS.get(tarefa, self.ROTAS["geral"])
+        ultimo = "nenhuma IA disponível"
+        for prov in rota:
+            if self._fora(prov) or not self._configurado(prov):
+                continue
             try:
-                return self._ask_gemini(prompt, system, search, want_json, temperature, modelo)
+                if prov in ("flash", "lite"):
+                    m = (modelo or self.reserva) if prov == "flash" else self.model
+                    r = self._ask_gemini(prompt, system, search, want_json, temperature, m)
+                elif prov == "cf":
+                    r = (self._ask_cf(prompt, system, want_json, temperature), [])
+                else:
+                    r = (self._ask_groq(prompt, system, want_json, temperature), [])  # tarefas curtas (rota já evita texto longo)
+                self._registrar(tarefa, prov, system + prompt, r[0])
+                return r
             except AIUnavailable as e:
-                if search or "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e) or not (self.cf_token or self.groq_key):
+                ultimo = f"{prov}: {e}"
+                if "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
                     raise
-                log("Gemini indisponível no resto do ciclo:", str(e)[:120])
-                self._gemini_fora = True
-        elif search:
-            raise AIUnavailable("Gemini fora neste ciclo")
-        if self.cf_token and self.cf_conta and not getattr(self, "_cf_fora", False):
-            try:
-                return self._ask_cf(prompt, system, want_json, temperature), []
-            except AIUnavailable as e:
-                log("Cloudflare indisponível no resto do ciclo:", str(e)[:160])
-                self._cf_fora = True
-        if not self.groq_key:
-            raise AIUnavailable("nenhuma IA disponível")
-        self._compacto = True  # Groq gratuito: ~8 mil tokens por minuto, material precisa ser enxuto
-        return self._ask_groq(prompt, system, want_json, temperature), []
+                if any(x in str(e) for x in ("JSON", "formato inesperado", "413", "too large", "reduce the length")):
+                    continue  # resposta ruim deste provedor nesta chamada; tenta o próximo sem tirá-lo do ciclo
+                self._marcar_fora(prov, e)
+        raise AIUnavailable(ultimo)
 
     def _ask_cf(self, prompt, system, want_json, temperature):
         """Cloudflare Workers AI (endpoint compatível com OpenAI). Grátis até 10 mil 'neurons' por dia."""
@@ -159,30 +223,22 @@ class Gemini:
         if espera > 0:
             time.sleep(espera)
         principal = modelo_pedido or self.model
-        for attempt in range(4):
+        for attempt in range(3):
             self._ultima = time.time()
-            modelo = principal if attempt < 2 else self.reserva
             try:
-                r = requests.post(API.format(model=modelo), json=body, timeout=120,
+                r = requests.post(API.format(model=principal), json=body, timeout=120,
                                   headers={"x-goog-api-key": self.key})
             except requests.exceptions.RequestException as e:
-                # tempo esgotado ou queda de conexão: trata como sobrecarga (antes derrubava o ciclo inteiro)
                 log(f"Gemini sem resposta ({e.__class__.__name__}); nova tentativa")
-                if attempt == 3:
+                if attempt == 2:
                     raise AIUnavailable(f"Gemini sem resposta: {e.__class__.__name__}")
                 time.sleep(15 * (attempt + 1))
                 continue
-            if r.status_code in (429, 404) and principal != self.model:
-                # modelo pedido (ex.: o do revisor) sem cota ou indisponível: segue com o modelo padrão
-                log(f"Gemini {r.status_code} em {principal}; usando {self.model}")
-                principal = self.model
-                continue
+            if r.status_code == 429 and "exceeded your current quota" in r.text and "PerMinute" not in r.text:
+                break  # cota do dia acabou: insistir só gasta tempo (o protocolo tira este modelo até renovar)
             if r.status_code in (429, 500, 502, 503, 504):
-                if attempt == 1 and r.status_code != 429:
-                    log(f"Gemini {r.status_code} em {self.model}; tentando o modelo reserva {self.reserva}")
-                    continue
                 wait = 15 * (attempt + 1)
-                log(f"Gemini {r.status_code}; nova tentativa em {wait}s")
+                log(f"Gemini {r.status_code} em {principal}; nova tentativa em {wait}s")
                 time.sleep(wait)
                 continue
             break
@@ -190,7 +246,9 @@ class Gemini:
         if search:
             self.uso["com_busca"] += 1
         if r.status_code != 200:
-            raise AIUnavailable(f"Gemini HTTP {r.status_code}: {r.text[:300]}")
+            q = re.findall(r'"quotaId": "([^"]+)"', r.text)
+            raise AIUnavailable(f"Gemini HTTP {r.status_code} {principal} {q[:2]}: {r.text[:200]}" +
+                                (" exceeded your current quota per day" if q and any("PerDay" in x for x in q) else ""))
         data = r.json()
         cand = (data.get("candidates") or [{}])[0]
         text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
@@ -210,7 +268,7 @@ class Gemini:
             log("JSON inválido da IA (fim:", cand.get("finishReason"), "); nova tentativa")
             self._retentando = True
             try:
-                return self._ask_gemini(prompt, system, search, want_json, max(0.0, temperature - 0.1))
+                return self._ask_gemini(prompt, system, search, want_json, max(0.0, temperature - 0.1), modelo_pedido)
             finally:
                 self._retentando = False
 
