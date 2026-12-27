@@ -1,38 +1,43 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 190,
-  "com_busca": 5,
+  "chamadas": 199,
+  "com_busca": 6,
   "por": {
    "triagem|groq": [
-    9,
-    176994,
-    28963
+    10,
+    200125,
+    34062
    ],
    "triagem|lite": [
-    1,
-    20228,
-    10546
+    2,
+    42862,
+    25746
    ],
    "atualizar|lite": [
-    2,
-    13640,
-    32
+    4,
+    27898,
+    2688
    ],
    "verificar|lite": [
-    1,
-    9025,
-    2086
+    2,
+    23867,
+    3411
    ],
    "redigir|lite": [
-    1,
-    22882,
-    4563
+    2,
+    62253,
+    9457
    ],
    "revisar|lite": [
+    2,
+    33481,
+    186
+   ],
+   "ampliar|lite": [
     1,
-    20728,
-    93
+    29710,
+    2518
    ]
   }
  },
@@ -95,38 +100,6 @@
   "offset": 196882057
  },
  "seen": {
-  "c3ee384df17f9f7b": "2026-12-23T21:17:44Z",
-  "118c3b5f0b9137ac": "2026-12-23T21:17:45Z",
-  "c4324297347e5db6": "2026-12-23T21:17:45Z",
-  "695fc8b287c05d6d": "2026-12-23T21:17:45Z",
-  "3e53bf7816fc2316": "2026-12-23T21:17:45Z",
-  "ebc97a5bb565c620": "2026-12-23T21:17:45Z",
-  "0b92bd31b882c841": "2026-12-23T21:17:46Z",
-  "5c3fb2a8635a0c18": "2026-12-23T21:17:46Z",
-  "4a277d6290913e34": "2026-12-23T21:17:46Z",
-  "9aa0d8bf7e25ea71": "2026-12-23T21:17:46Z",
-  "95855278be4af13a": "2026-12-23T21:17:46Z",
-  "e41214ca6dcaa94e": "2026-12-23T21:17:46Z",
-  "782fdaee5bf5f4a6": "2026-12-23T21:17:46Z",
-  "eb4beecdd66893a2": "2026-12-23T21:17:46Z",
-  "124a83faa50b22a8": "2026-12-23T21:17:46Z",
-  "3693371d5f253f1d": "2026-12-23T21:17:46Z",
-  "5bd274f72d95f091": "2026-12-23T21:17:46Z",
-  "2834ca99bb1d3c0a": "2026-12-23T21:17:46Z",
-  "28364988eb437b0a": "2026-12-23T21:17:46Z",
-  "e4069f96b56285a1": "2026-12-23T21:17:46Z",
-  "8b6cc66b6345c44d": "2026-12-23T21:17:46Z",
-  "87fe7ada60396065": "2026-12-23T21:17:46Z",
-  "13e931d4822c1a83": "2026-12-23T21:17:46Z",
-  "e48ca860dc76a7f9": "2026-12-23T21:17:46Z",
-  "bc0439678ed8f8a2": "2026-12-23T21:17:46Z",
-  "29285a27cd15d4bc": "2026-12-23T21:17:46Z",
-  "66262dd1880c0c31": "2026-12-23T21:17:46Z",
-  "cd919b83e562fe20": "2026-12-23T21:17:47Z",
-  "ce290c2ed6825c60": "2026-12-23T21:17:47Z",
-  "36fb87a1395f46da": "2026-12-23T21:17:47Z",
-  "4a4b164f527e432a": "2026-12-23T21:17:47Z",
-  "af21fb0ade82ea3b": "2026-12-23T21:17:48Z",
   "da5e4879e7174558": "2026-12-23T22:24:30Z",
   "65716e0f418350e6": "2026-12-23T22:24:30Z",
   "3fd9fcaf3404873f": "2026-12-23T22:24:30Z",
@@ -4546,7 +4519,49 @@
   "f9ecd9a2764d5d2b": "2026-12-27T21:17:36Z",
   "bbbedf5730ba1a30": "2026-12-27T21:17:36Z",
   "2b209582da420a65": "2026-12-27T21:17:36Z",
-  "b7850956af89382e": "2026-12-27T21:17:36Z"
+  "b7850956af89382e": "2026-12-27T21:17:36Z",
+  "55cff1f46ae97965": "2026-12-27T22:17:28Z",
+  "4344ecc6a6e51af2": "2026-12-27T22:17:30Z",
+  "9c6de16f36c6259c": "2026-12-27T22:17:30Z",
+  "1c08106021b7ec4a": "2026-12-27T22:17:31Z",
+  "2d08af70ab52f1ed": "2026-12-27T22:17:33Z",
+  "edb2eb7df855c750": "2026-12-27T22:17:34Z",
+  "c9d428ef49f726e7": "2026-12-27T22:17:34Z",
+  "adcb7a55030c0b7d": "2026-12-27T22:17:34Z",
+  "0b86a2c2fb5eded2": "2026-12-27T22:17:34Z",
+  "f24c2c14389dc769": "2026-12-27T22:17:35Z",
+  "3684230596f1bced": "2026-12-27T22:17:35Z",
+  "73aa3266abc6855f": "2026-12-27T22:17:35Z",
+  "450b461f5875c739": "2026-12-27T22:17:35Z",
+  "41c85d1ebf350faf": "2026-12-27T22:17:35Z",
+  "bac6d914360855a2": "2026-12-27T22:17:35Z",
+  "a97c3ee92a66ee0f": "2026-12-27T22:17:35Z",
+  "d5ae36febf8d254e": "2026-12-27T22:17:35Z",
+  "c804816537e7c581": "2026-12-27T22:17:35Z",
+  "de97e5d921241c37": "2026-12-27T22:17:35Z",
+  "5ab4428f7e21fb14": "2026-12-27T22:17:35Z",
+  "558b3a05858658da": "2026-12-27T22:17:35Z",
+  "57e5d7ede82dec33": "2026-12-27T22:17:35Z",
+  "953f47ac539e8691": "2026-12-27T22:17:35Z",
+  "1636c8e88ab4215d": "2026-12-27T22:17:35Z",
+  "2ec790eb8654b282": "2026-12-27T22:17:35Z",
+  "8fc58ece927b5f67": "2026-12-27T22:17:35Z",
+  "ac583d5afa5b21fc": "2026-12-27T22:17:35Z",
+  "036befbd6d935662": "2026-12-27T22:17:35Z",
+  "1b2b5ee03f77b24e": "2026-12-27T22:17:35Z",
+  "8a61a87048157f7b": "2026-12-27T22:17:35Z",
+  "0a6433d297f79aad": "2026-12-27T22:17:35Z",
+  "dd0d7a9ca8c16029": "2026-12-27T22:17:35Z",
+  "7de5c361440a88cf": "2026-12-27T22:17:36Z",
+  "b1d36c1001a83518": "2026-12-27T22:17:36Z",
+  "709c057b2d60852e": "2026-12-27T22:17:36Z",
+  "2d39b18e7dcf7751": "2026-12-27T22:17:36Z",
+  "69c5a0a254e27307": "2026-12-27T22:17:36Z",
+  "0d64cd1b0d74dd93": "2026-12-27T22:17:36Z",
+  "5ec69bdd10c99a11": "2026-12-27T22:17:36Z",
+  "6295c6ba2658e29b": "2026-12-27T22:17:36Z",
+  "5fb0a309ed8f446c": "2026-12-27T22:17:37Z",
+  "93f971a531ab2934": "2026-12-27T22:17:39Z"
  },
  "pool": [
   {
@@ -4562,30 +4577,6 @@
    "region": "brasil"
   },
   {
-   "id": "9fce2e3392d8cbe9",
-   "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-   "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as speculation grows that the Trump administration could use military force to oust Cuba’s communist government, which has ruled the island since the first days of 1959 . The regional bloc, which brings together 23 developing states and territories in the region, but not the US or Cuba, said it “stands ready to engage” with both governments as an interlocutor to head off a confrontation between the two nations. ",
-   "date": "2026-12-27T19:52:14Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "81161696459179ca",
-   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-   "date": "2026-12-27T19:20:39Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d11c815504ee353f",
    "title": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
    "link": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
@@ -4596,18 +4587,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "4245afeec91197ea",
-   "title": "Choose your Reuters membership",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOUnpWQlA4QWVTN2dFTnRKSUlLbzBvTlBGaTViNDJKcmhVLVdVMVBQd3M1d1d6V2pFYUNpZFRoem44LW56cjBLTHJjallESWJpc1Rpb0dESS1XX0J1bG95T2FTbVAzWG1XNklxUXNVQU5yQUFzR1ctVzc2MGoydUE0MXZtejVBZGI4X1JUTmg2MkVNUWdXb2FXbHJMY0FaakJWT1pJMDNDSUVOOUUzNkIzOUVIOUdMV29EZVl2b3ZmQmhIWVdWdGE0ZW9UcFlKa1F5ajJQSHc3WUlpdGlxb3hGZk5DaC1iYXUxdUhRenhmN2d0OTIxQW9md1RWZld6SjR1YkJPbDZIcFZrSC1XUzRsbkJDb3lPSmIzT1RQRlpXR1FjN2VGRFUyZXcxZlRxSXN0dTg2ZDNMYzhUYXRTOWo2MzlDRXk4cXZDOFRRNkhMM25JQWJGaWRrQkxDOXp6eXZUMXJpSHBWM2ZFanRXNEhqYk14U3pHM3M?oc=5",
-   "summary": "Choose your Reuters membership Reuters",
-   "date": "2026-12-27T18:26:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "29a851f4e558c66d",
@@ -4694,18 +4673,6 @@
    "region": "mundo"
   },
   {
-   "id": "1df7d8a0ebd33567",
-   "title": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-   "link": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-   "summary": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid asse",
-   "date": "2026-12-27T20:34:30Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "7cb8c5d1cb4eba33",
    "title": "Códigos Negros busca arte que use IA para reverter imaginário racista",
    "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
@@ -4742,18 +4709,6 @@
    "region": "brasil"
   },
   {
-   "id": "cd811709f5e8566c",
-   "title": "Saicic deve vencer eleição presidencial da Sérvia, informa instituto de pesquisa",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmd3aHdhbFhTRDhIMmJmbWMwY1A0RklGRlBicVNYSERpR2RZX1F2NV9EMnZhUDBqVWZIX2g1YkVNLVlGZklUR0FEQ3JILTdLeDFTclNUdlJyUFMtd1NaQzQxQzhsMnpDVWc5Rk5mNHduRkR6RjhaNGdiREJtTXpYRjBFaXlFMXFXbjZBVGc2cENFVHFibkhzcHZTZHpNU2FXcmJlbzgyeTQ3amxwNzZrT0pfZF83VE16SC1qaGYxNUZocjlxLU5SVTJ5Y9IB2gFBVV95cUxNaEpGYTJHSFljWXpRLVNNNGtUdjBFaEsySDI4X29aV3I3a3dGUzZiNlJiZTlXdW1lX25ZZnlxT0FoYlNCLXVLZWg2SnVqWFpkR2hBZTIyOHdndC1iUmFPS0NlVGJmeUljaEx2OVBtSC01STJvY2RSbnotNF9qQVRka09hb0dDeVB1cUhSWEY0QnlVbFlkb0VTZDQ0TXhURi1zT0d0WFJCeV9IRGI2MENKY1FveEVveUo5ak1XdEtSX21wTzZaalFveFprenVQRkhnRTVJbTNIQ0hvdw?oc=5",
-   "summary": "Saicic deve vencer eleição presidencial da Sérvia, informa instituto de pesquisa Valor Econômico",
-   "date": "2026-12-27T20:56:26Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "7021b684b6dad573",
    "title": "'Imagine losing everything': Severe floods, landslides hit South America",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjQzRDV3EyOXY3dkVRbW4xTURmRnJHQXlrWmtreWJRd194bi1ZUnRYR1JUUWNxeHotOWhOX1Fka0g3Ml94REt1TE1yVVc3RUhpX09xaVBYTXhoOXA4?oc=5",
@@ -4778,35 +4733,11 @@
    "region": "mundo"
   },
   {
-   "id": "cadaa54b611098d1",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOci1FNnJDVlJhOFUxWXVheTVxdzN3a0lkaDh3M1NZZGdnWUlqNE9RNUVOa0RjM2QtYm43bm1uME1LUXZ3V09RU3FaUF9jNjlCR3cxejNzeXI0TmpOSDh0WUV1SU1id0I4Nzh3TWpySmNpXzAzMDBxaFhFQlVvWWVEbTFDLXZJU0hMSU1sUEdRaVVNQnlRbk9kRmVDMUtxUHhrN1hPMVdtVG5MVVk1MkNma0Vtb1RTR1VERlNWZU1BMHRRSnZ4OThndGtmbUdfSVJnUnlLSExvZ0dPZnYxVlhvZFhwUkROaGNyX1RGUDI2QmRTOGRTdkk3c2dmYVZEYTVFYkNUTkZtandMRTFhSTBCVmxB?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-27T19:27:15Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "07e0907633f4c6ce",
    "title": "Aftermath of Hurricane Isaias, in Milton, Florida",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjlJRmhFS3FRaXBVVEZKSml3RThpQUtSLWsyUldTbl9ONVFLbkx0SkxYNlV2ZGQ4VUlWOV9YT29VWTJ1UVlrdk9hb1dmUkZsTDhqUnczYzBSbVhKbUNHc1dXdmI0NTFvZS16UGppeDlGZDdyYkR3TXM5SWZuVE5xTm5DN09obWduQkNfa3lZLWVkVGNBczJnZGI0SHh0cDdxdkJxUERQSllhZw?oc=5",
    "summary": "Aftermath of Hurricane Isaias, in Milton, Florida Reuters",
    "date": "2026-12-27T19:37:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7b6a3fb3fa05b9c1",
-   "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHM5TUE3cFU3VGhiYVFHVWdzWkg2ZDdWN29paktjbHlETTRUYTZtRnJjN1FlUmlLWW9pQTRVdFRFUlFndk1KSTZwN19nbzB0UmFqTVJZZF94UDdTWUcxQXJFVzhXVThLMWZ5eW1CLW5HUC1TLU0yOU1XV1BtQ1FnRnp4YmZ4OFZZNk1kbXFVQk93RGxqS3RMUHZYM21BRklwUU5tZDI1Ml81MTh2dXBoSWQ3akQ3djVZTXNkaWtSLUcwV1pxV3N1WlRsRQ?oc=5",
-   "summary": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv Reuters",
-   "date": "2026-12-27T19:19:00Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -4838,47 +4769,11 @@
    "region": "mundo"
   },
   {
-   "id": "6cc9ae1f2f21b132",
-   "title": "Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros",
-   "link": "https://www.infomoney.com.br/brasil/mega-da-virada-pode-colocar-vencedor-na-lista-dos-bilionarios-brasileiros/",
-   "summary": "Prêmio estimado em mais de R$ 1 bilhão supera o piso do ranking brasileiro de bilionários da Forbes The post Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros appeared first on InfoMoney .",
-   "date": "2026-12-27T21:10:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a67f7de882b4f9c1",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeWxHUHJtVHdmUFpDMW5VNTBkWGdVWUxqQTdDZ1JDWVB0WkZQR2pqU0g5OWhmc0E2UnExZi1UbV9BLU01WkxzNlhSYlBrUEJxNE9mOWQxM05jekIxOEZORUhXOGdTdjR5VDZGSTc1QWdNWHdhT25JSkUtYzBjeHhQdnJzWVhoNWVsOE83bXdMbTVVQmdaaGxpS0NFSmRqdjhReHk4NXNjdlpzY01jSUtzRXhDSkxKSk9ZSXdPWDRqZXRXeElud3BURFZqMncwZHNtY0M0bTRBVzZZRlRpd2FLNzBYcm13UU1pQTgyaEYxNnlxTVZvM0lZMC1wSGwzZzZ3V1hIR3F1QmE4dw?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-27T19:55:54Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "009ff4457f6beaca",
    "title": "2026 from above: Best aerial photos of the year",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFFIYXdOU29vdVRFbFE1OGx1UWpjb1RwaWhLTnhnSnd2U3F5Q0t5bjVtNExFSFdLMkUtMWQyN0ZsU054LVV1bVh4WnRuQ2pIUU9mLUlMYXJkaEg3ZmNPdjJNNGE3bFhwUU1SWS1CS2hlWWNENWVpTVhWT0RzYUk2U1dCT3JWR3V6ZmtrcmRDZFk3Q3FHX1pBNkhnU2NMbS0zX0NvRk9hZ2w?oc=5",
    "summary": "2026 from above: Best aerial photos of the year Reuters",
    "date": "2026-12-27T19:37:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8027d214aca08bdd",
-   "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHM5djViVjVxNmlZX1VwLU80dkpGZVg4RVBWVWRCay1SVUNKei1yRkcwbkhBdmJvZG9uNktXMDZESEhvQmJ5YUJRQVJ1QnAwVHVRM3VISG12UlBoTW91TGtpaVYwTFpmV3RtYmMtSTN1TmN2Ty1FeTFqZGVhVjJwRlZXZmVheE4yZWhXaXdmXzFxUXMyMW4tMXJQQ0luRTBaOXhUUmVadkZHVnBURlREV09ndXhfWU15ZFBWR3hTY3JIWEhtMVVtSEZFZw?oc=5",
-   "summary": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv Reuters",
-   "date": "2026-12-27T19:19:00Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -4898,18 +4793,6 @@
    "region": "mundo"
   },
   {
-   "id": "6aff819ecccbbf63",
-   "title": "Panthers, Predators clash following big wins",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazVMZ1YxT08tS3hUbTFaMUNBMnJWS2ZrMVFSZWlqN0lSSU9YLS12QUdEUVI1NG9tYlQyTXluM3RxNS1CWVFaSzZWUHRVRzlZM2dnNi03WDZGUUtqbTdKSkZVSTVNQ3dNaWVobElpWHBVQTZzeXBRMWM3ZW8wVktya05qOHBhemRzSjh4Y2Q1MmlqdWdaLTVldGlXdw?oc=5",
-   "summary": "Panthers, Predators clash following big wins Reuters",
-   "date": "2026-12-27T20:57:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "15f9bcab79a77aa3",
    "title": "Sabres reach for 8th straight win vs. Red Wings",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeG9ZNVc4LW9fNHR6ZVVfMHZweUNURnVrNDlTY1EtejAzcnBsSUEwWnZYVl9zZnR5U3ctbUt4YWJWVGlKc2FuQzF3YjRMYmpHSURPVWRzRmJkQTFNOTM3NVBJNG9mSGRfOXNsTTNzelBmWDFFc2hfd3RLUHBSbmxhZWQ3NmpHYkJpbEFFYkVGS2ZYX2UtM2FBbWVR?oc=5",
@@ -4922,28 +4805,200 @@
    "region": "mundo"
   },
   {
-   "id": "2b209582da420a65",
-   "title": "Serbia’s student-backed Saicic projected to win presidential election",
-   "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
-   "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
-   "date": "2026-12-27T20:50:19Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "9c6de16f36c6259c",
+   "title": "Houthis reportam 18 mortos em ataque saudita em Taiz; governo nega",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/27/ataque-taiz.ghtml",
+   "summary": "Uma van de passageiros, levando uma família e seus pertences, se prepara para partir depois que eles deixaram sua casa em busca de uma área segura, enquanto as autoridades houthis intensificam o cerco a Taiz, no Iêmen. Ahmad Al-Basha / AFP Os houthis afirmam que 18 pessoas morreram neste domingo (27) em ataques sauditas contra um mercado perto da cidade sitiada de Taiz, mas as forças do governo garantiram, por sua vez, que se tratou de um míssil disparado pelo movimento iemenita apoiado pelo Irã. A emissora de televisão dos houthis Al Masirah informou que \"um ataque aéreo saudita atingiu o mer",
+   "date": "2026-12-27T21:36:27Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "1c08106021b7ec4a",
+   "title": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml",
+   "summary": "O presidente nacional do PT , Edinho Silva, criticou o editorial da Folha deste domingo (27), que faz um balanço da política econômica do governo Lula 3 e relaciona as escolhas do presidente ao aumento do endividamento , dos juros e da inflação . Leia mais (12/27/2026 - 18h26)",
+   "date": "2026-12-27T21:26:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "edb2eb7df855c750",
+   "title": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
+   "link": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
+   "summary": "Incentivo fiscal termina em 31 de dezembro, enquanto entrada em vigor do Imposto Seletivo foi adiada para março The post Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda appeared first on InfoMoney .",
+   "date": "2026-12-27T22:03:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c9d428ef49f726e7",
+   "title": "Sem as bets, 16 dos 20 clubes da Série A estão sem patrocínio master para 2027",
+   "link": "https://www.infomoney.com.br/esportes/sem-as-bets-16-dos-20-clubes-da-serie-a-estao-sem-patrocinio-master-para-2027/",
+   "summary": "Proibição das casas de apostas deixou contratos milionários suspensos e obrigou equipes a buscar novas fontes de receita The post Sem as bets, 16 dos 20 clubes da Série A estão sem patrocínio master para 2027 appeared first on InfoMoney .",
+   "date": "2026-12-27T21:37:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "adcb7a55030c0b7d",
+   "title": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3NraFJkdjdVX3p4Y0JWNzgwUnF1b2E2cXJVNTBldjEyMTU2ZzJBZkZQc1RreklKQ1M3WTgydDhYS050NnJLZHFUXzNrRUpkaGVNUVJNV0VnV3lmVmVzVmtuTUR5TGlzVDVWaFJjNy1PdDNsY2U0cnFpVUpWMWZpMGVUc0JXYzBKaGFab2R2cmpPdDJUN2x2ZDg2MWx5Zzh3RFNTdzNma2dsWmNtX2RBcERPT1BReG9OX3JJMEFUUdIBzgFBVV95cUxOMF9PUHNxb1VzaVBOY3VOWmw3anRUcWVFTnVrakg2WXZoenhXQ2h0QlA2V05OYVQ0NUZaU0JVaXVjN29WSEpWN0xSSWVyTXpUdVZKN1F3TEE3Znk0d0JodHNvdVlwLXdLcFQ3V2N3dUhPMy1JQXZhSV9KR3lING9VbHpyWnM1U3lYNk93blNkQnpCeUQ0aFRSRTNCNWFCaEZ0U3FPZU9hZHBybzh5ZVBhYnZ4Q1BTWC1GMExFbjdQNFFDNUo3TVVyblg0R0RSQQ?oc=5",
+   "summary": "EUA pediram ao Irã negociações diretas, afirma alto funcionário iraniano Valor Econômico",
+   "date": "2026-12-27T21:26:39Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0b86a2c2fb5eded2",
+   "title": "Banco Central do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekdlb1E4R3FONDYwWVRCZWszcTBIN3lkWFc5ZF9EcFc3czJCdDFNcW55TklVSTF0OFRYUGdOR1BqMWdwa0NoU21Cb0pqbTNMYmdmaUpzQUMyeUMxam1zbXFtVk5DS1o0Q0JSUlE0NmtnUE1CNXNtdkNhbjA5VkhVSjlma2ZWdVpKUnk5UlhZTDUwWTA?oc=5",
+   "summary": "Banco Central do Brasil Banco Central do Brasil",
+   "date": "2026-12-27T20:24:35Z",
+   "publisher": "Banco Central do Brasil",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3684230596f1bced",
+   "title": "Kinea alcança R$ 150 bi e soma R$ 27 bi em FIIs",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMi1seHZMU1FaNzljVEJDNlU1VmlFUlowQUhjU1Y2OXdQZEpsbDBuYTV6dDk5V1U1dmRrVHBzRzFUTG4tek00UW1CdzZkeW5aU0pOVk5pejJaSmJ6cURiMHplRnRjeE5CME45RzhINFNYODhRUDBlS21WMFFHSk5mX2hzMWxZWFAyODRveTNQV21QUXkzaTVtcEdlSQ?oc=5",
+   "summary": "Kinea alcança R$ 150 bi e soma R$ 27 bi em FIIs SpaceMoney",
+   "date": "2026-12-27T21:31:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "450b461f5875c739",
+   "title": "China ameaça reagir após Trump sinalizar apoio a lei de chips",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaC1PeDJ5Tk5nUGpKQlVndEt5YW9rQjlxbm9ISzVoZnNhZkJSWDJiM01FU0Z3MHItbFBNekVyZm1LWE5DdUlMRTBoZGVkTzBOdkNJa2tHSmlnN0ZHT1dXbWl3emZWbXRfbjlvVDMzZzYzTVNoanpVenpDeHRHTTJLZFh4bk5KLUdEOE1iWC13?oc=5",
+   "summary": "China ameaça reagir após Trump sinalizar apoio a lei de chips SpaceMoney",
+   "date": "2026-12-27T22:04:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "41c85d1ebf350faf",
+   "title": "Elon Musk está a US$ 31 bi de voltar a US$ 1 trilhão",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnNLTmVYQi1oZ3FGOHZJbmRpTkcyUVVsY09ESGIxZmF2QkxqcFVGSk54TWw1bFAtaDY5UFBTX0dNVllMSng4dk1HY09xYk9MRzZiRkVyMDV6VDdOOHpsUVRkdUNjaEhXV0h3MTZyNlVTMXlOc3BKMnVkY1M5eGFmU2tMTG5FUQ?oc=5",
+   "summary": "Elon Musk está a US$ 31 bi de voltar a US$ 1 trilhão SpaceMoney",
+   "date": "2026-12-27T21:19:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a97c3ee92a66ee0f",
+   "title": "Boeing 777 da Air France perde decolagem em Miami",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkN0Yl9nSTVxcXFFd1BFYjFYamZCT0g4R09xVldBWkJnSHNRbEhKMjFBdURQZEFtSmtTcjBycjYwMVM3Vkd6QTd4b29rV004NzZ1V3RDbEU4X3ZOblBWeTJkOHNTZHhtRTZzZUlrYzl1bE44d3ZrVmdZQU5iY0gwSk5FbzFOMFBCMWJRUmtPZm9VWWJDdVhr?oc=5",
+   "summary": "Boeing 777 da Air France perde decolagem em Miami SpaceMoney",
+   "date": "2026-12-27T22:11:59Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d5ae36febf8d254e",
+   "title": "Onda de calor no Brasil segue até 1º de janeiro de 2027",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1lkbW10VVYwb19wYWd0SlMtcm1XejI3QVVHcXpsUDkxZm5PN3FrSXVaNGY2UDVMWElieWtlYXRrcmIzNUdYMVVXTEtTWWxwaVVCVGJpLS1mZHFHdW9EaFF6S0h1Zi00UHJad3cwckE4dXhWaFExdDJ0OHpFY3ZJczcwdw?oc=5",
+   "summary": "Onda de calor no Brasil segue até 1º de janeiro de 2027 SpaceMoney",
+   "date": "2026-12-27T21:19:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c804816537e7c581",
+   "title": "Dólar sobe e Ibovespa cai nesta quarta-feira (23)",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY2tPbUpBb2V6NDJ6VHdManNkSUx3MDNhdGZZOVJSdkZJMWN3c0lsVHdhblluQ2djeVlkUTBCOTI3SjVlbVJmcmloTXhQbVRuMUViYWU4UUllQ2dpN2l3eEFKY2xXSXc0TlJ3MlZZQ3JnYkJpV25JWTB0MElmcVN5cW9wS3NqT0FvNG1B?oc=5",
+   "summary": "Dólar sobe e Ibovespa cai nesta quarta-feira (23) Seu Crédito Digital",
+   "date": "2026-12-27T22:00:00Z",
+   "publisher": "Seu Crédito Digital",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "de97e5d921241c37",
+   "title": "Black Myth: Wukong puxa títulos AAA chineses no mercado global",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVk1TE5CcnJpSWlBdTd5NGZ0RThhMUNVTkViWWVJek5RdjhZWDZIaUFrVklvS3BuNkNJaG90Z1hEVEtBaUhnb0pYU1Q4QkRGWWI2TndfZ0V6eUFmZjZKOVhaZjJKWXU5djZZWkpoUl84djdSVzE3Um9NanVhb0hBTTZOX1U3cGRpcXVnM2g2R2swNkhQWk5pWnptYVZfQQ?oc=5",
+   "summary": "Black Myth: Wukong puxa títulos AAA chineses no mercado global SpaceMoney",
+   "date": "2026-12-27T21:45:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "709c057b2d60852e",
+   "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWM0VldNeUxQWnJzczJxYjJncm9YdTI1ODFSNk1HZUptTDV1U08yTjRsSjlhRGw5eFMxb2xId002UDBJaFAzOFQyNlNFVUVDR0NpM1pIS1Awd3I2QVplQ29OTHlRd25LeDhIUWQ2X2lLd09kb2FXX2c0dUZTdElkcFBHb1lHdXBZaHFv?oc=5",
+   "summary": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory AP News",
+   "date": "2026-12-27T21:29:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0d64cd1b0d74dd93",
+   "title": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRVdqblZaN3lZZ1ctV3ZEekRJR0ZoSEw0NGxNNnhMTGdUckVQX0lGa2J1QVdkZW5PMWstaGRnaThNbW9YUWVCdUxiTjdKalltOEdaNWdPMDRhUzREamx6dkFxSTd4MnJxc3JBU244MEdiV0xjWXZKdkg5dEFEcTNWRERuRUtWQQ?oc=5",
+   "summary": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns AP News",
+   "date": "2026-12-27T21:56:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5fb0a309ed8f446c",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+   "date": "2026-12-27T22:12:03Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T21:17:44Z",
+ "ultimo_ciclo": "2026-12-27T22:19:43Z",
  "rejeitados": [
-  {
-   "em": "2026-12-15T22:25:40Z",
-   "titulo": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-   "veredito": "Chance - Agência de Notícias",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-16T00:22:26Z",
    "titulo": "Americanas fecha acordo com Fisco e pagará R$ 1,2 bilhão de passivo tributário, 16% do total",
@@ -6662,19 +6717,32 @@
    "fontes": [
     "SpaceMoney"
    ]
+  },
+  {
+   "em": "2026-12-27T22:19:43Z",
+   "titulo": "Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
+   "veredito": "revisor",
+   "fontes": [
+    "AP News",
+    "Reuters",
+    "g1 Economia"
+   ],
+   "problemas": [
+    "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 725,
+  "total": 727,
   "dia": "2026-12-27",
-  "hoje": 27
+  "hoje": 29
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2026-12-27-12",
+ "empresas_janela": "2026-12-27-19",
  "fechamento_dia": "2026-12-23",
  "editor_conectado": true,
  "tickers_ok": {
@@ -8945,11 +9013,21 @@
    "titulo": "Brasil extradita suposto espião russo em troca de jogadora e brasileiros detidos",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2026-12-27T22:19:43Z",
+   "titulo": "Trump anuncia que não assinará lei de controle de exportação de chips",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
+   ]
   }
  ],
  "ralos": {},
  "ia_fora": {
-  "flash": "2026-12-28T08:00:00+00:00"
+  "flash": "2026-12-28T08:00:00+00:00",
+  "lite": "2026-12-28T08:00:00+00:00",
+  "cf": "2026-12-28T00:00:00+00:00"
  },
  "giro": {
   "2026-12-27": {
@@ -8975,6 +9053,14 @@
      "outras": [
       "SpaceMoney"
      ]
+    },
+    {
+     "titulo": "Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/brasil/mega-da-virada-pode-colocar-vencedor-na-lista-dos-bilionarios-brasileiros/",
+     "resumo": "Prêmio estimado em mais de R$ 1 bilhão supera o piso do ranking brasileiro de bilionários da Forbes The post Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": []
     }
    ]
   }
