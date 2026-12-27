@@ -12,18 +12,29 @@ from .market import BRT, cotacao, fmt_num, fmt_pct
 from .util import iso, log, now_utc
 
 ABERTURA = [  # símbolo, nome PT, nome EN, casas, prefixo, grupo PT, grupo EN
-    ("^N225", "Nikkei (Japão)", "Nikkei (Japan)", 0, "", "Ásia (fechamento)", "Asia (close)"),
-    ("^HSI", "Hang Seng (Hong Kong)", "Hang Seng (Hong Kong)", 0, "", "Ásia (fechamento)", "Asia (close)"),
-    ("000001.SS", "Xangai (China)", "Shanghai (China)", 0, "", "Ásia (fechamento)", "Asia (close)"),
-    ("^STOXX", "Stoxx 600", "Stoxx 600", 2, "", "Europa (em andamento)", "Europe (trading)"),
-    ("^GDAXI", "DAX (Alemanha)", "DAX (Germany)", 0, "", "Europa (em andamento)", "Europe (trading)"),
-    ("^FTSE", "FTSE 100 (Reino Unido)", "FTSE 100 (UK)", 0, "", "Europa (em andamento)", "Europe (trading)"),
+    ("^N225", "Nikkei (Japão)", "Nikkei (Japan)", 0, "", "Ásia", "Asia"),
+    ("^HSI", "Hang Seng (Hong Kong)", "Hang Seng (Hong Kong)", 0, "", "Ásia", "Asia"),
+    ("000001.SS", "Xangai (China)", "Shanghai (China)", 0, "", "Ásia", "Asia"),
+    ("^STOXX", "Stoxx 600", "Stoxx 600", 2, "", "Europa", "Europe"),
+    ("^GDAXI", "DAX (Alemanha)", "DAX (Germany)", 0, "", "Europa", "Europe"),
+    ("^FTSE", "FTSE 100 (Reino Unido)", "FTSE 100 (UK)", 0, "", "Europa", "Europe"),
     ("ES=F", "S&P 500 futuro", "S&P 500 futures", 0, "", "EUA (futuros)", "US (futures)"),
     ("NQ=F", "Nasdaq futuro", "Nasdaq futures", 0, "", "EUA (futuros)", "US (futures)"),
     ("BZ=F", "Petróleo Brent", "Brent crude", 2, "US$ ", "Commodities e juros", "Commodities and rates"),
     ("GC=F", "Ouro", "Gold", 0, "US$ ", "Commodities e juros", "Commodities and rates"),
     ("^TNX", "Juro do Tesouro dos EUA (10 anos, % a.a.)", "US 10-year Treasury yield (%)", 2, "", "Commodities e juros", "Commodities and rates"),
 ]
+
+
+def situacao(simbolo):
+    """'aberto' ou 'fechado' agora, pelo horário de pregão regular informado pela própria bolsa (Yahoo)."""
+    res = market._chart(simbolo, "1d", "5m")
+    try:
+        p = res["meta"]["currentTradingPeriod"]["regular"]
+        agora = time.time()
+        return "aberto" if p["start"] <= agora < p["end"] else "fechado"
+    except Exception:
+        return None
 
 
 def hora_da_abertura(state):
@@ -64,10 +75,16 @@ def montar_abertura(ai, artigos, state):
         if not c:
             continue
         # Ásia: só vale se o pregão for de hoje (fecha de madrugada no horário de Brasília)
-        if gpt.startswith("Ásia") and c["data"] != hoje.isoformat():
+        if gpt == "Ásia" and c["data"] != hoje.isoformat():
             continue
+        sit = situacao(sim)
+        if not sit:
+            continue  # sem saber se está aberto ou fechado, o número não entra
         valor, pct = fmt_num(c["preco"], casas, pref), fmt_pct(c["variacao_pct"])
-        tabela.append({"simbolo": sim, "nome_pt": pt, "nome_en": en, "grupo_pt": gpt, "grupo_en": gen,
+        st_pt = "fechado" if sit == "fechado" else "em negociação"
+        st_en = "closed" if sit == "fechado" else "trading"
+        pt, en = f"{pt} · {st_pt}", f"{en} · {st_en}"
+        tabela.append({"simbolo": sim, "nome_pt": pt, "nome_en": en, "grupo_pt": gpt, "grupo_en": gen, "situacao": sit,
                        "valor": valor, "pct": pct, "sobe": c["variacao_pct"] >= 0})
     if len(tabela) < 6:
         log("abertura adiada: poucas cotações disponíveis", len(tabela))
@@ -78,7 +95,8 @@ def montar_abertura(ai, artigos, state):
     if ontem:
         for r in ontem[-1].get("mercado", {}).get("tabela", []):
             if r["simbolo"] in ("^BVSP", "USDBRL"):
-                ref.append({**r, "grupo_pt": "Brasil (fechamento anterior)", "grupo_en": "Brazil (previous close)"})
+                ref.append({**r, "nome_pt": r["nome_pt"] + " · fechamento anterior", "nome_en": r["nome_en"] + " · previous close",
+                            "grupo_pt": "Brasil", "grupo_en": "Brazil", "situacao": "fechado"})
     tabela = ref + tabela
     for r in tabela:
         for v in (r["valor"], r["pct"]):
@@ -92,7 +110,7 @@ def montar_abertura(ai, artigos, state):
     noite = [a for a in artigos if a["publicado_em"] >= iso(now_utc() - timedelta(hours=14))
              and (a.get("relevancia") or 0) >= 8 and a.get("formato") not in ("fechamento", "abertura", "giro")][:8]
     destaques = [{"titulo": a["pt"]["titulo"], "linha_fina": a["pt"].get("linha_fina"), "slug": a["slug"]} for a in noite]
-    numeros = {f'{r["grupo_pt"]} | {r["nome_pt"]}': {"valor": r["valor"], "variacao": r["pct"]} for r in tabela}
+    numeros = {f'{r["grupo_pt"]} | {r["nome_pt"]}': {"valor": r["valor"], "variacao": r["pct"], "situacao": r.get("situacao")} for r in tabela}
     data_pt = f"{market.DIAS_PT[hoje.weekday()]}-feira ({hoje.day})" if hoje.weekday() < 5 else ""
     prompt = f"""Escreva a ABERTURA DO DIA do Chance para hoje, {data_pt} {hoje.strftime('%d/%m/%Y')}, em português e inglês.
 É um guia curto para quem vai começar o dia no mercado: o que aconteceu enquanto o Brasil dormia e o que está no radar hoje.
@@ -109,7 +127,9 @@ Matérias do Chance desde ontem à noite (os fatos que podem mexer com o mercado
 {json.dumps(destaques, ensure_ascii=False)}
 
 Estrutura do corpo (parágrafos curtos):
-1) "Lá fora": Ásia (fechamento de hoje), Europa (em andamento) e futuros americanos, com os números acima;
+1) "Lá fora": Ásia, Europa e futuros americanos, com os números acima. Para CADA índice citado, diga se ele já FECHOU
+   ou se está EM NEGOCIAÇÃO, conforme o campo "situacao" (fechado = fechou; aberto = em negociação, número parcial).
+   Nunca escreva "fechou" para índice em negociação;
 2) petróleo, ouro e juros americanos, se houver variação relevante;
 3) "No Brasil": Ibovespa e dólar do fechamento anterior, só como referência;
 4) "O que mexe hoje": até 4 fatos das matérias do Chance acima, um por frase, sem acrescentar detalhe que não esteja no título ou na linha fina;
