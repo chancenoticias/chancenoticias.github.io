@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 128,
+  "chamadas": 149,
   "com_busca": 3
  },
  "editorial": {
@@ -63,51 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "b8c65e57f8443f28": "2026-12-23T16:47:28Z",
-  "00384a543f17d505": "2026-12-23T16:47:28Z",
-  "8da7e2d9f1695264": "2026-12-23T16:47:29Z",
-  "1e439676452b90c7": "2026-12-23T16:47:29Z",
-  "3b601d3af78ea73c": "2026-12-23T16:47:29Z",
-  "a1f6dc542d723a42": "2026-12-23T16:47:29Z",
-  "0c2779abbdb41cd1": "2026-12-23T16:47:30Z",
-  "fe9acbf3ab70410e": "2026-12-23T16:47:31Z",
-  "17e5b0607ab5f391": "2026-12-23T16:47:33Z",
-  "861bc18d43243ca3": "2026-12-23T16:47:33Z",
-  "44ba3a691bda4875": "2026-12-23T16:47:33Z",
-  "6e5015a8f5597b81": "2026-12-23T16:47:33Z",
-  "8dfdb10463f63776": "2026-12-23T16:47:33Z",
-  "d6d9ff5add3625d0": "2026-12-23T16:47:33Z",
-  "d2bb16c03ebc655d": "2026-12-23T16:47:33Z",
-  "058eb39264ab21ff": "2026-12-23T16:47:33Z",
-  "325d20773939c03b": "2026-12-23T16:47:33Z",
-  "5f72c0d79a15f7c8": "2026-12-23T16:47:33Z",
-  "f293f17e78191df2": "2026-12-23T16:47:33Z",
-  "ebe85d8199cf453f": "2026-12-23T16:47:33Z",
-  "8c3adbc991748194": "2026-12-23T16:47:34Z",
-  "c0a2cea97fee1e76": "2026-12-23T16:47:34Z",
-  "7c401188d90bfc80": "2026-12-23T16:47:34Z",
-  "10d58b161d771b47": "2026-12-23T16:47:34Z",
-  "a46638761a4f9f92": "2026-12-23T16:47:34Z",
-  "5d8d241fa0be119f": "2026-12-23T16:47:34Z",
-  "fed1d343004ec317": "2026-12-23T16:47:34Z",
-  "3c32e8117901fb30": "2026-12-23T16:47:34Z",
-  "59141e6db0644826": "2026-12-23T16:47:34Z",
-  "5ae76a4a0bb638c1": "2026-12-23T16:47:34Z",
-  "201b525d32c94b95": "2026-12-23T16:47:34Z",
-  "6e195dc472d26206": "2026-12-23T16:47:35Z",
-  "6254f8b0400bf785": "2026-12-23T16:47:35Z",
-  "009bc79e9c4acc06": "2026-12-23T16:47:35Z",
-  "aaa659f4aacd603b": "2026-12-23T16:47:35Z",
-  "5b1f40e5392cac12": "2026-12-23T16:47:35Z",
-  "dd14d0629f4b000d": "2026-12-23T16:47:35Z",
-  "4a4e821119b446ca": "2026-12-23T16:47:39Z",
-  "86f6fc738b061807": "2026-12-23T16:47:39Z",
-  "c116284ed868a65d": "2026-12-23T16:47:39Z",
-  "717b7a7a4902c743": "2026-12-23T16:47:39Z",
-  "cd576ba723ac5d67": "2026-12-23T16:47:40Z",
-  "420bc7e9aff40f4e": "2026-12-23T16:47:40Z",
-  "3a0a8f3f7a49f21c": "2026-12-23T16:47:40Z",
-  "a81c93f7cf18c8ac": "2026-12-23T16:47:40Z",
   "671ff43285771b18": "2026-12-23T17:17:43Z",
   "d0e45795fb88f962": "2026-12-23T17:17:43Z",
   "86380ed6ce2b87b6": "2026-12-23T17:17:43Z",
@@ -4594,7 +4549,61 @@
   "eef8fcc4be880d4c": "2026-12-27T16:17:49Z",
   "73c54e41b6059b0c": "2026-12-27T16:17:49Z",
   "282bdd419118c576": "2026-12-27T16:17:49Z",
-  "63b46aa47831092e": "2026-12-27T16:17:49Z"
+  "63b46aa47831092e": "2026-12-27T16:17:49Z",
+  "cd8c0327524a8f47": "2026-12-27T17:17:23Z",
+  "c413ee765619f2ed": "2026-12-27T17:17:27Z",
+  "12bcf8977cedd7a3": "2026-12-27T17:17:27Z",
+  "caf230bd8c91cbc7": "2026-12-27T17:17:27Z",
+  "29d3a025346288f6": "2026-12-27T17:17:28Z",
+  "a22439c228dc31e4": "2026-12-27T17:17:29Z",
+  "5e6f356419e526c3": "2026-12-27T17:17:30Z",
+  "2826ff8305fcac24": "2026-12-27T17:17:30Z",
+  "5cbdd9317c5d6a19": "2026-12-27T17:17:30Z",
+  "cad6716669965759": "2026-12-27T17:17:30Z",
+  "fe2d410c65947e56": "2026-12-27T17:17:30Z",
+  "c80504880f9d234f": "2026-12-27T17:17:30Z",
+  "c5bea3432d042c7a": "2026-12-27T17:17:30Z",
+  "df6a0580f2edecce": "2026-12-27T17:17:30Z",
+  "5eb0a3b18e5a5aa7": "2026-12-27T17:17:30Z",
+  "778b18092dbaf8a2": "2026-12-27T17:17:30Z",
+  "999440e1460ba2fa": "2026-12-27T17:17:30Z",
+  "7411347a322ecedc": "2026-12-27T17:17:30Z",
+  "facd9639623c77a9": "2026-12-27T17:17:30Z",
+  "513b5f0b7047e605": "2026-12-27T17:17:31Z",
+  "df4219721877a2e7": "2026-12-27T17:17:31Z",
+  "c16cb7dcce0ca7c5": "2026-12-27T17:17:31Z",
+  "2729b4f761863448": "2026-12-27T17:17:31Z",
+  "8b8c208d87b6632f": "2026-12-27T17:17:31Z",
+  "4ebc69d7f4fb5126": "2026-12-27T17:17:31Z",
+  "6a16dcc32d6f5146": "2026-12-27T17:17:31Z",
+  "54df51b90e648729": "2026-12-27T17:17:31Z",
+  "0626dded06538972": "2026-12-27T17:17:31Z",
+  "d0a23df61c86d68c": "2026-12-27T17:17:32Z",
+  "3b87cf34cff17f5b": "2026-12-27T17:17:32Z",
+  "b72b371a2ac8e219": "2026-12-27T17:17:32Z",
+  "92ae128b2046b219": "2026-12-27T17:17:32Z",
+  "c71efdab8f939654": "2026-12-27T17:17:32Z",
+  "777ef5689972bc04": "2026-12-27T17:17:32Z",
+  "3a7ae123bc58ebf0": "2026-12-27T17:17:32Z",
+  "88c393cf074bd056": "2026-12-27T17:17:32Z",
+  "5a554e550f5267e0": "2026-12-27T17:17:32Z",
+  "0a45cb2b30fe2697": "2026-12-27T17:17:32Z",
+  "9ace9e8df1cca5a3": "2026-12-27T17:17:32Z",
+  "8f4aaa3a42fc50c4": "2026-12-27T17:17:32Z",
+  "62a6d8272032f954": "2026-12-27T17:17:32Z",
+  "eb14e1523fd15b32": "2026-12-27T17:17:32Z",
+  "42f8f8bd74be2723": "2026-12-27T17:17:34Z",
+  "9027f02aff57088a": "2026-12-27T17:17:34Z",
+  "328164314b7aefce": "2026-12-27T17:17:34Z",
+  "ec69bf38f5103e6a": "2026-12-27T17:17:34Z",
+  "28bdbc38e28dfcc5": "2026-12-27T17:17:34Z",
+  "7587f58a4d36b333": "2026-12-27T17:17:34Z",
+  "9a8b624de1995f2a": "2026-12-27T17:17:34Z",
+  "6d8f48c8eb996dfc": "2026-12-27T17:17:34Z",
+  "49eca4351e375c96": "2026-12-27T17:17:34Z",
+  "135d9442008db405": "2026-12-27T17:17:34Z",
+  "72e809ec7e993c75": "2026-12-27T17:17:34Z",
+  "3c48e3649227a051": "2026-12-27T17:17:34Z"
  },
  "pool": [
   {
@@ -4622,54 +4631,6 @@
    "region": "brasil"
   },
   {
-   "id": "60773da81a7389a1",
-   "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml",
-   "summary": "O Ministério da Fazenda encerra o governo Lula 3 com mudanças na regulação dos mercados de crédito e de capitais, mas deixa para a próxima equipe uma agenda de reformas que inclui a revisão de regras dos fundos de investimento , a modernização dos mecanismos de falência e recuperação judicial e a criação de um sistema de resolução bancária . Leia mais (12/27/2026 - 12h00)",
-   "date": "2026-12-27T15:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c07f820592abdecb",
-   "title": "Trump sugere blindar só chips avançados e liberar o resto",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZOTNIWnR0V0FvUGFkVl9IWG14cVRmb1VCX2NiY21PbWhQcUJwRGlZLUhUVEUwa2hNOHZKTWhCVXNXVHctU1hJaGlTeFBfcUJpRjNPWThLZlVmYVMteVFJVVQ3VFl5cWFXRnpTTUszd2U4UlIycTJKUS1B?oc=5",
-   "summary": "Trump sugere blindar só chips avançados e liberar o resto SpaceMoney",
-   "date": "2026-12-27T14:41:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a0f55e7cb88be3ad",
-   "title": "Dividendos da semana: Ambev, Comgas e mais 20; destaque para empresa que remunera R$ 5,20 por ação",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVF9ZMU1YOVJ2UUhxNVhBSVpWM2NMV244TTVrZjJOX1htWVpZYW5FODlQWDgzWEJuX1JrV3ZlajczNjJzZ0IwNjZ6SzNqMEFTeUhBczdBSE94VW5LMHRUSVN4Vi0xMkpJNzlCN2YxTUVHMEZ5Q040M0FBbVVveU5SMjd1VUJWZ3VHMWwwOFZPZF9rdDhkWjROR1dxTWMzQ192cFFocUZSeUdTYUFGUHpIdlF5N3NKZVdTZVNaZlkwTEhONHN1Znd3aTZCR3BFa3drdUI0S25EdW4ySnJBMGcyRDZPcjZnRUxjX3lB?oc=5",
-   "summary": "Dividendos da semana: Ambev, Comgas e mais 20; destaque para empresa que remunera R$ 5,20 por ação Estadão",
-   "date": "2026-12-27T11:37:38Z",
-   "publisher": "Estadão",
-   "feed": "Empresas (Google Notícias)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9c374bb5458e1b9c",
-   "title": "Dividendos da semana: Ambev, Comgas e mais 20; destaque para empresa que remunera R$ 5,20 por ação",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaktCOG5WdW1LdC1ZZXpvdzVpejYyUHRwb2V1bUdKTHVVS1NUQmNpVS1oWVl3blk3U0steDd3UmMydGIzOHBUVHdZcU9ZTnNSaHZaYkZIcFFjQ284b0pXcGFJZ0swRVFmQ1NmbFJYTnA1V3p3ZGVnckp0cnZla0RnQXB4ckU2R0dFcnNmZWN3dGs0WU5mRVJjeUNSNlhXYkFJalBzcWlkOWtBelZxWGZjWTVSclNEbmhRbnRaMGo2SVZfNHVEMnBVSE1ZT21VX0JuQVBrVHlkYjMyNmpfWHZEQtIB5gFBVV95cUxNbGZfN2NodmdlSWpzUE00T1VKTzMyc25paF9yN1dGSXdlU0VCVHFDMzhrNUZZNi1oMy1zTDZpRkd1c2dVQU5wWW9vU2dQS1huMGVlVlJHSTVobXdJWS04aUhqVWlrYWEyaE9TQ1BlOFhGYTZhc1puT2VPN3M4bzdjUmdZcXlrTXU3akpBZ3BuaXdfWUN5WG5FdDZ6WjQyVUNXMlRCSHEtNHU4M1Y1bzBsQjRyQjVWSlFCOGVuaFU3cEVqSEdSTnA2UHdkTHhQQjZkMUlCWFRmcE81OE5JdTlGOUdKVFpvUQ?oc=5",
-   "summary": "Dividendos da semana: Ambev, Comgas e mais 20; destaque para empresa que remunera R$ 5,20 por ação Estadão",
-   "date": "2026-12-27T11:30:00Z",
-   "publisher": "Estadão",
-   "feed": "Empresas (Google Notícias)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "262edaa21cbf3b0b",
    "title": "Vodafone sofre ciberataque no Reino Unido, mas diz que serviços de comunicação não foram afetados",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVE5oSG9JMk50aVdYU1dRSVljMWdUcXJxazgzdkN3aW1XOVg0dHdwUzlDdmJSOGpfSExoSF9fYW52UmNkajRMRFZUNzE4NE5pLW84WE0ydVpUS19yY0hwVE1OVDBqZEliUkhudGNMa2pJRU9Bb09YWl9kYXItWTd4ZWU2eC1DNXlJVjBQU1BRalFMSFNmUHdPcmFxZzF2dFI0bW0yWUZ0MGFkVE9YNkVwSnk3SkdPZ2lPQkJzcVNNVG5zV3BTN2FnVGVyV2h1NmRtZWVjNjV4U3NtUHJHU2VRNmd5R2p0YmRmNFHSAfgBQVVfeXFMTm11WGtYdmdqcVhyOUloSkF6UThzRUI0WndIUUJNTkFFNnNZblh0VElBcnZ0NmxiWVpXem5oVDNCLW1DVi1XWUVzUXZ5X3hwVTI2ZmFFU0lnWERfRW5sREZZX1dlRWdWMUlQX3ZDdUVoY2lRYlA1TVV0MERPVDV1bTFkUUpRakRncmh0RnhiZm9kLWp0dFhXYkZnVVU2OHRuNHNZOHF6SFJuUVljaTAwQzJBUkp1b0s2S1BLYmxmcnZRbTFVNnhkbWFtRWxEZEZGT3lFZE13T09ScXgtc1phNFctaU1DR1VYR3IzZV9EdnpVTTJFX0hhNGU?oc=5",
@@ -4680,42 +4641,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "73c5f616c95cd927",
-   "title": "Presidente do BC de Israel renuncia ao cargo",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHB4T2tWdWhETWxEQ0tkMjk5bGd3bmE2Q1Y5anJLUEFsZEdfOG9DNnhoWVNWUF82SEtMb0lkWjBiNDdzS1BCZTV0NmFCLXpSODVPX0tOOFI3aDQwV1F0Ulc4cTJPcVdGcVQwbHZ2VHVkY0RtRkZfNnJ0YTh2aU9UOXVoNV83WGRGbzQ5ODFQUHhMWl8yRFlrbnN4RlhoSUdyaTA2S9IBswFBVV95cUxQMEVaSlNDbnlRMVA5U0RKdVlRTnVUNWtRMmQ5eDBCTVk3VjRqZ3lKb1pLazFXWnp5MFVxZmtqSW9GQW1uelVTLU5JZEpraVJ5Mzl0WTg5SjFDSWR1eGRmVHBzSVV6ZFFWdERPekxmdjA1aE5qaEI0UHhQdXZLV2xuNFhXTUk5SVBYeU83WFdvYTViLTlBZGg2ZlJ2Q3lWdVFJaHFlendub3hIR2luOHROSEtFNA?oc=5",
-   "summary": "Presidente do BC de Israel renuncia ao cargo Valor Econômico",
-   "date": "2026-12-27T14:54:42Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7ad277352f4793d7",
-   "title": "SMFG do Japão planeja adquirir Yes Bank da Índia, segundo fontes",
-   "link": "https://www.moneytimes.com.br/smfg-do-japao-planeja-adquirir-yes-bank-da-india-segundo-fontes/",
-   "summary": "O Sumitomo Mitsui Financial Group do Japão planeja mais do que dobrar sua participação no banco privado indiano Yes Bank , alcançando uma participação majoritária de 51% por meio de sua subsidiária Sumitomo Mitsui Banking Corporation (SMBC), de acordo com duas pessoas a par do assunto. O Nikkei informou no início deste domingo que o [&#8230;]",
-   "date": "2026-12-27T15:48:42Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c94e602d01dd974e",
-   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
-   "summary": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says Reuters",
-   "date": "2026-12-27T15:35:44Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "ee9a606d5043d00f",
@@ -4754,11 +4679,71 @@
    "region": "mundo"
   },
   {
-   "id": "73c54e41b6059b0c",
-   "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-   "summary": "Families in Paraguay, Brazil and Ecuador have been evacuating their towns due to severe El Nino-linked floods.",
-   "date": "2026-12-27T15:23:21Z",
+   "id": "cad6716669965759",
+   "title": "Hackers usam IA para invadir mais de 50 instituições de pagamento na China",
+   "link": "https://www.infomoney.com.br/mundo/hackers-usam-ia-para-invadir-mais-de-50-instituicoes-de-pagamento-na-china/",
+   "summary": "Ataques levaram ao desvio de milhões de yuans e motivaram um alerta das autoridades financeiras chinesas; prejuízo total ainda é desconhecido The post Hackers usam IA para invadir mais de 50 instituições de pagamento na China appeared first on InfoMoney .",
+   "date": "2026-12-27T16:27:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "facd9639623c77a9",
+   "title": "Irã prioriza gastos militares enquanto guerra pressiona finanças",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXBZczZCb2hHM2lURWtvVHRjUkt5MWFWT3pBd3Z3Qmt0cmVRaDZnUm1MU0xsWFdOdE93R1RCUFlDX0w3RFhaczk4aWZCZG8xTjE4UkFXU2ZZa2F4YjAtRk5aRUdhVmdUNEJZSFZSTWt3UHIwMC1RYzFKT2hVQkNYdVc4YzhEQlQ0a0ptLVJid1JIX2ZRNnluWEtPd0E3VnhyTGhSTXVwb3VuWngyQ25aemYxZExlQnRI0gHHAUFVX3lxTFBTQmpCME9YXy1jZzFaRWVweE1QQWpuRnhMRlpyYWdHQ0RuS0c4Vm5tYlQwT1dPZkVxQW9Xa2hKQnNIcnhoSy1BcEJ0R2tIdVhPSlI4eTB1eFNDcTlZdjJNUWhqRURPYXFVLVlOdU1WQXRNb3BySlZBMl9MSVNHOGtwYjBMcm41UzQzaEZ0eVlxWHVCM2xSMWFNNUp0ZmJ4M2J3MlhTb2NGMC1tTVpyd1Q1NnU3SHYtZU5ubjZ4c1ZOQXp4cVZvV2c?oc=5",
+   "summary": "Irã prioriza gastos militares enquanto guerra pressiona finanças Valor Econômico",
+   "date": "2026-12-27T16:36:56Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "2729b4f761863448",
+   "title": "Mercados de previsão batem recorde e viram alvo de reguladores",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaG8xTWhCWUh6LVh1LWNGa1dQLTAtRnRibXpnX05SVnpkUFRYSkZ0dkhZMlZDZ3JlV0VsTkZyWllZSXo1ZUpuMEdpVUhkcEg0dVhqR0R2dmhBY2QwX3dIVzZna3VmMUk0bm5QNHpNMVY0Z1FKdEJ4NkNlRmVNSnBXVDBob0V5WFFDb01zaTFiVXpPeWtjVWhXWVZWRExINDFCUGIyMnVEWnEwNnM?oc=5",
+   "summary": "Mercados de previsão batem recorde e viram alvo de reguladores SpaceMoney",
+   "date": "2026-12-27T16:17:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9027f02aff57088a",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+   "date": "2026-12-27T16:40:24Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "49eca4351e375c96",
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "summary": "An anti-drone netting aimed at protecting skaters from Russian drone attacks has been installed in Kharkiv.",
+   "date": "2026-12-27T16:36:01Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "3c48e3649227a051",
+   "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+   "summary": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike.",
+   "date": "2026-12-27T16:17:30Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -4766,16 +4751,8 @@
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T16:22:49Z",
+ "ultimo_ciclo": "2026-12-27T17:25:41Z",
  "rejeitados": [
-  {
-   "em": "2026-12-15T20:55:43Z",
-   "titulo": "EXCLUSIVE: Zelenskiy says he is ready to step aside if Russia stops the war",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-15T20:56:04Z",
    "titulo": "Ibovespa oscila perto da estabilidade em sessão de baixa liquidez e cautela fiscal",
@@ -6490,6 +6467,14 @@
    "veredito": "nao_confirmado",
    "fontes": [
     "Visno Invest"
+   ]
+  },
+  {
+   "em": "2026-12-27T17:25:41Z",
+   "titulo": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
    ]
   }
  ],
@@ -8724,6 +8709,35 @@
     "[grave] por_que_importa_en: A conclusão sobre \"shifting investment strategies\" não consta da fonte; é análise não sustentada pelo material.",
     "[grave] contexto_pt: O material não menciona esse contexto; a afirmação não tem base nas fontes citadas.",
     "[grave] contexto_en: Essa contextualização não está presente nas fontes; trata‑se de informação não confirmada."
+   ]
+  },
+  {
+   "em": "2026-12-27T17:18:31Z",
+   "titulo": "Primeiro-ministro da Eslováquia viaja a Moscou para encontro com Putin",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-27T17:18:56Z",
+   "titulo": "Banco Central de Israel: Amir Yaron anuncia saída do cargo em março",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-27T17:19:16Z",
+   "titulo": "Nações do Caribe oferecem mediação em meio a tensões entre Estados Unidos e Cuba",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-27T17:25:41Z",
+   "titulo": "Ministério da Fazenda avança em reformas e deixa pendências para o próximo mandato",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O dia da semana indicado (sexta-feira) não corresponde ao dia 27/12/2026, que é segunda‑feira. O material só menciona a data, não o dia da semana.",
+    "[grave] corpo_en: O dia da semana indicado (Friday) não corresponde ao dia 27/12/2026, que é Monday. O material só menciona a data, não o dia da semana.",
+    "[grave] corpo_pt: A fonte citada no material é \"Folha Mercado\", não \"Folha de S.Paulo\". A atribuição está incorreta.",
+    "[grave] corpo_en: A fonte citada no material é \"Folha Mercado\", não \"Folha de S.Paulo\". A atribuição está incorreta."
    ]
   }
  ]
