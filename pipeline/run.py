@@ -321,6 +321,12 @@ def ciclo():
                     continue
                 if decisao_rev == "corrigido":
                     log("  revisor corrigiu:", " | ".join(probs)[:300])
+                corpo_pt = texto.get("corpo_pt") or []
+                n_pal = len(" ".join(corpo_pt if isinstance(corpo_pt, list) else [str(corpo_pt)]).split())
+                if n_pal < 70:  # nota de uma frase não informa: melhor não publicar
+                    rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "rala", "fontes": g["publishers"]})
+                    log(f"  não publicado: texto ralo ({n_pal} palavras no corpo)")
+                    continue
                 art = montar_artigo(g, d, chk, texto, fontes_busca, fotos)
                 if art["id"] in por_id:
                     continue
