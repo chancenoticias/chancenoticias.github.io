@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 186,
+  "chamadas": 188,
   "com_busca": 5,
   "por": {
    "triagem|groq": [
-    5,
-    100326,
-    18942
+    7,
+    139245,
+    26388
    ],
    "triagem|lite": [
     1,
@@ -4513,7 +4513,35 @@
   "cf16df39a0a4fe9b": "2026-12-27T20:52:45Z",
   "ea79126f464625ab": "2026-12-27T20:52:45Z",
   "1df7d8a0ebd33567": "2026-12-27T20:52:47Z",
-  "6c783cdc58165c68": "2026-12-27T20:52:47Z"
+  "6c783cdc58165c68": "2026-12-27T20:52:47Z",
+  "7cb8c5d1cb4eba33": "2026-12-27T21:07:58Z",
+  "c0db2248c861f2b3": "2026-12-27T21:07:58Z",
+  "dc3e6fcc0b79ee32": "2026-12-27T21:08:03Z",
+  "21ed80bf5edbe74f": "2026-12-27T21:08:06Z",
+  "f153ff8c58acdb99": "2026-12-27T21:08:07Z",
+  "cd811709f5e8566c": "2026-12-27T21:08:09Z",
+  "3fc1e4b8b96e2299": "2026-12-27T21:08:11Z",
+  "4c5622d75b9b3dfd": "2026-12-27T21:08:11Z",
+  "f1d95cee95f2cced": "2026-12-27T21:08:11Z",
+  "dc671081dd0d0bb0": "2026-12-27T21:08:11Z",
+  "7021b684b6dad573": "2026-12-27T21:08:11Z",
+  "df5a109fd73a0bbe": "2026-12-27T21:08:11Z",
+  "7ca9110e03618234": "2026-12-27T21:08:11Z",
+  "cadaa54b611098d1": "2026-12-27T21:08:11Z",
+  "07e0907633f4c6ce": "2026-12-27T21:08:11Z",
+  "7b6a3fb3fa05b9c1": "2026-12-27T21:08:11Z",
+  "9859e748381fd322": "2026-12-27T21:08:11Z",
+  "b3c69901a6390e5c": "2026-12-27T21:08:11Z",
+  "f671ca4cc9d4378d": "2026-12-27T21:08:11Z",
+  "daef455f566e7c05": "2026-12-27T21:08:11Z",
+  "2f3aa0539fa8eed1": "2026-12-27T21:08:11Z",
+  "0e2a3d49738f7a81": "2026-12-27T21:08:11Z",
+  "a2d7357fda7197c6": "2026-12-27T21:08:11Z",
+  "cc9db96927c81607": "2026-12-27T21:08:11Z",
+  "023820702ac3093e": "2026-12-27T21:08:11Z",
+  "cd9e7e07e278a59e": "2026-12-27T21:08:11Z",
+  "c1f81c4c703c3846": "2026-12-27T21:08:11Z",
+  "59295defa0345c15": "2026-12-27T21:08:11Z"
  },
  "pool": [
   {
@@ -4527,78 +4555,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "675cc44aadd69417",
-   "title": "2026 from above: Best aerial photos of the year",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTh2ZVlvenNZbkhBWUpOS0RzSEtzRWhqdkxxd01jSFZ3cU5DSklrSUMzM0dndzVxOW5CNXg4UkpwdFB2bVV0Tkx0RFJ2YnhSNWx2dkVRaVoyLVFCWlBBNi12amYyRGNRZVVJSml4WjlpZF9lRWVzcnR3OThCNW95czJIaTFsZw?oc=5",
-   "summary": "2026 from above: Best aerial photos of the year Reuters",
-   "date": "2026-12-27T19:37:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cfeadc47b0d2e702",
-   "title": "In pictures: Pro-Netanyahu protesters clash with Israeli police",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVzhxSkM1bDFicnZlbGpuRGEyRVMwN1FHTkR3ZFNNcUJITVBkRmJ5RnJ6czdyR3hNbUxpZUlyZ0ZOckNTRk1WdmwzbUtLb2p0MllxZVhJZFJENGtfM19uYUdJeGU2NE5vM3BEZWZYekZYUEppUDBLS1pCMVpyb2lVcTBWcGhnVXBHYlFnZTVXaC0ybzByaXRPMW1RMl83S2E3YVpDTnpuOA?oc=5",
-   "summary": "In pictures: Pro-Netanyahu protesters clash with Israeli police Reuters",
-   "date": "2026-12-27T19:19:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3fde6a20721707d0",
-   "title": "Rashford ends two-year goal drought as Man United escape relegation zone",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY1hYUXptbWxtNUVrWFdTMlQ3bXRpNy1OeklycmRzSkEwQm9sOVkzQlhsQnVrY1RxOE9jZUh6Rm5IXzBzQktUQkpYa0JpdFpZclN0LU5pUW1MTHFabU5oeEJhSWtnZGpZTlExbnB4eldsYzlMdnpVRUZfZHVPcnM1RU1jMGZ4Y1hCWFB0NGFDYVBoZDB4bjZhLTFtT1ZRUVlsYk1BckpNLWpPc2Vxa1JYcUNNdUQtV2JQR3BV?oc=5",
-   "summary": "Rashford ends two-year goal drought as Man United escape relegation zone Reuters",
-   "date": "2026-12-27T19:49:58Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "630c496e8748238a",
-   "title": "High-scoring Hurricanes welcome scuffling Lightning",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeUx2UFhxa0x1Zk9HT0VwdEYwQWR3SDY4cFBCOXpTekp3SUY5dEV4dHoyZW9SaHZzajQtbXhhYVNET3JxMFJfSXdieGwyX1FSNXZvNko3SkF0aHRkX21SV0U4UXE3bzY2ZlVrS20xNUpBcjAzWDhiUkRRN0ZsdU1HWFJ0SnI1YmlPd2hsSTdwVUtNaG0zSTA0cVVTamVTN0NITlRGZXJR?oc=5",
-   "summary": "High-scoring Hurricanes welcome scuffling Lightning Reuters",
-   "date": "2026-12-27T19:56:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fc3894ed42f378b4",
-   "title": "Falcons kicker Jake Moody sets team record with 64-yard field goal vs. Buccaneers",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWS1XWkRTWVV6ekt4U2VHX01yZnRnZzQ1ZC14c29yd2JPc1ZjV2lOV2VTTXBoU1A0TFdaSmtYbVpTdDNqUkVqNUNPUnlmcDFrcXRzTFNNbEdtbmxBdEdKRHNhMnF3QkEwNUJmQkpBeU14ZEVSZjVJZkFDUmVSWEdOTlYxbkVFQU1RWHBIaGwtOGN0c1pQSXJEMQ?oc=5",
-   "summary": "Falcons kicker Jake Moody sets team record with 64-yard field goal vs. Buccaneers AP News",
-   "date": "2026-12-27T20:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "bdba95cfcd9e446b",
-   "title": "Miami faced a slew of adversity on its way to CFP quarterfinals vs. Utah",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUFuTWI2Z2EtdTEwWEI2V3RaYzJvNzNkVGRwbFpGbDZ3c2xidFNoOWxpSGk3MHBMNUdLWjlNVnRJdlZQWWkwVUFRaEpXZkp5REluckhUdmtpUzVlazg0MEFLQUpmMlppMThhQkw1Z2p3SDlmNkhJdmpQQU44dXZ3R1FvRXZjWnVVbnhILVc5S1RQVkpIOFow?oc=5",
-   "summary": "Miami faced a slew of adversity on its way to CFP quarterfinals vs. Utah AP News",
-   "date": "2026-12-27T18:45:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "9fce2e3392d8cbe9",
@@ -4661,18 +4617,6 @@
    "region": "mundo"
   },
   {
-   "id": "ad95e43bbabf2273",
-   "title": "Jets QB Geno Smith (knee) ruled out vs. Patriots",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUy1mN1hwOGZ5THBmWnc5ZkJHMkFtWGlvX3I5andKQ09BOUJMT1RjdUtuN0ptdXA2VjdRcWpRNkpOT3YwM1dtb0hxc1RlYU1odW5oM0VGRnY2cWlOaXVNZ0RwZVZoVlh2bFFUU2xlVnNNLTBfaDVPNFZtcDlGdjhiT3RSbTRwOENyWlNMVHJfU3pKbE1vbmdsSA?oc=5",
-   "summary": "Jets QB Geno Smith (knee) ruled out vs. Patriots Reuters",
-   "date": "2026-12-27T20:05:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "29a851f4e558c66d",
    "title": "Sirens F Katelyn Roberts has suspension rescinded",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RMNXN1X054Tk12M2hURTJiQnBURmFoblE3MFVKM0Uzb1RtbEQtM2xFMWU4bmdzLVNIeF9NRzhvNExKdGl4QTF2cjlHRWRfQjhRYTNSQUNVcnhhWmxoM0FVZVl0TUxYWG15QVJ5WlpjVjNob3YxNkdaMnU5SlV4bEVIZzUtUE1jYUJmb082YVR5RjdGM0VrWmxsRUlvQQ?oc=5",
@@ -4697,36 +4641,12 @@
    "region": "mundo"
   },
   {
-   "id": "fc75ab3289841afb",
-   "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjFYbTZwdXBOQzFyS1Ywd3VIUmh5WlF4OGozMkpwZjJSUFRVYW9UOEVPVFdVa0xydDh5aFVpZ3NnWDk1MXNKRHFjNVUwdFJaQTRKYktMOWoybkJJelp5dk5QQXFSa2FBLXBaS0FYeXFhOHFLczNWYTJfdjU2ejlRVFEwRnFtMXZwU3Q0alhCMTM4Ymc?oc=5",
-   "summary": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks AP News",
-   "date": "2026-12-27T19:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "2afc498a901f8c0f",
    "title": "Investidor estrangeiro retira mais de US$ 660 milhões da B3 em uma semana",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcnR5N1o3aWp5cndWLXNEaGFvSGVZZGYydDdpeUdvYzNyYmliN09BUXlpWTBjTTJKMkxNUXhoNVYyQmtCc1BXOUp0dXFybFFlbzhVdjRGYjlTZ003TWpOMHlRa1FnMEwxSThNTkFhUnptVDdlTEJFUHItZVlxbS1FSXpCWWFDZHpMaVB1eVZWbkRHMW5qRlJxQlJ6dw?oc=5",
    "summary": "Investidor estrangeiro retira mais de US$ 660 milhões da B3 em uma semana melhorinvestimento.net",
    "date": "2026-12-27T20:46:46Z",
    "publisher": "melhorinvestimento.net",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "317ae3d777987b67",
-   "title": "ETFs de Bitcoin voltam ao positivo na semana de Natal",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNU1YSmxDWFZ6d1p6cDZOdGw0ZktaOXdhQWZ3bTBNZ2RYREJtOVhRVGVGOGYwZ2VleXF5WWhZSllOZHRydnhCUlVFYWtvRjExLVhnd0JmOC0tZlltNjhkUk8ydU4tWHlrQVZxSDFNRzEzS08tOGN4b2FmcDRkMF9aajItNlljcW9LR0NpMURTdExsY19DU1o4MFJmSWxpT2pvQkhEU2pB?oc=5",
-   "summary": "ETFs de Bitcoin voltam ao positivo na semana de Natal SpaceMoney",
-   "date": "2026-12-27T20:17:00Z",
-   "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -4745,47 +4665,11 @@
    "region": "brasil"
   },
   {
-   "id": "db22e3b046206b73",
-   "title": "Aberdeen Group PLC (ABDN.L) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JaXV2cTlmbjJTRm5VTkdYYUZrWXJhOU15V3pvT19LYlFXSUUzbVRLSmNRRHRBMm5pWDAycmhxYTNYQ1cyQUNQcExmQ1A1eGNQTTM0NDJuaFprYTB1R2c?oc=5",
-   "summary": "Aberdeen Group PLC (ABDN.L) | Stock Price & Latest News Reuters",
-   "date": "2026-12-27T19:03:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1e4b6a14a0e1ce22",
-   "title": "Corgi UUUU 2x Daily ETF (UUUC.N) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VUzd6ZXczNnVFT1FKM2dQUU1taDhkdFN1bHpFU1gtN0NENFlSX3lvWWhhLTNXdm5YbzBITl9qNS1JRXlfcTVnYmhVS25tSC1XbFVidEducEs?oc=5",
-   "summary": "Corgi UUUU 2x Daily ETF (UUUC.N) | Stock Price & Latest News Reuters",
-   "date": "2026-12-27T19:23:50Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d12c2973a197e404",
    "title": "US asked Iran for direct talks, says senior Iranian official",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
    "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
    "date": "2026-12-27T20:25:41Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "68099f5d409d2a8e",
-   "title": "Pro-Netanyahu protesters clash with Israeli police - December 27, 2026 | رويترز",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZWlRYMjZSdUsxUk9iOFlUWTUyQ3VoWFVycm4ydmE5ckU5MEVPU2NIY0lGcVBrWkpGYXQ2bXRLM045N1RVYWV0SGRCbmc4N3lMMG1qYmdMVWlDdF9oYnZXY0RmNC01ZlIwMkpKTE5QYUlqZkRYdE1kaUFLSWxEd2s?oc=5",
-   "summary": "Pro-Netanyahu protesters clash with Israeli police - December 27, 2026 | رويترز Reuters",
-   "date": "2026-12-27T19:50:48Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -4827,9 +4711,141 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "7cb8c5d1cb4eba33",
+   "title": "Códigos Negros busca arte que use IA para reverter imaginário racista",
+   "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/codigos-negros-busca-arte-que-use-ia-para-reverter-imaginario-racista",
+   "summary": "O amor entre mulheres negras e indígenas no Brasil colonial ganhou rosto na obra da artista visual e diretora criativa Mayara Ferrão. Com inteligência artificial, a artista baiana criou imagens fictícias de momentos românticos entre mulheres, contrapondo-se a registros históricos oficiais e misturando realidade e ficção. O trabalho de Mayara é uma das referências do projeto Códigos Negros, da organização não governamental Olabi, que entrou na terceira edição, que começou neste ano. Notícias relacionadas: Estudantes da Uerj denunciam racismo em grupo de WhatsApp . Negros são maioria no serviço ",
+   "date": "2026-12-27T20:03:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c0db2248c861f2b3",
+   "title": "Conheça o Fórum Econômico de Davos, em que Lula confirmou presença",
+   "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+   "summary": "O presidente Luiz Inácio Lula da Silva anunciou no último sábado (26) que vai participar do Fórum Econômico Mundial de Davos, que será realizado entre 18 e 22 de janeiro de 2027, na Suíça. A confirmação da agenda foi divulgada durante transmissão ao vivo ao lado do deputado federal André Janones (Rede-MG), no canal do presidente no YouTube. A última vez que Lula participou do evento foi em 2007, em seu segundo mandato presidencial, há quase 20 anos . Notícias relacionadas: Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres. Lula assina indulto de Natal que exclui crimes cont",
+   "date": "2026-12-27T20:00:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f153ff8c58acdb99",
+   "title": "Tarcísio poderá acomodar aliado em Brasília com saída de bolsonarista de escritório do governo",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-podera-acomodar-aliado-em-brasilia-com-saida-de-bolsonarista-de-escritorio-do-governo.shtml",
+   "summary": "O governador de São Paulo , Tarcísio de Freitas (Republicanos), terá mais um cargo para acomodar aliado em 2027. Ex-chefe do escritório de representação estadual em Brasília, o advogado bolsonarista José Vicente Santini não deverá seguir na função. Leia mais (12/27/2026 - 18h00)",
+   "date": "2026-12-27T21:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cd811709f5e8566c",
+   "title": "Saicic deve vencer eleição presidencial da Sérvia, informa instituto de pesquisa",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmd3aHdhbFhTRDhIMmJmbWMwY1A0RklGRlBicVNYSERpR2RZX1F2NV9EMnZhUDBqVWZIX2g1YkVNLVlGZklUR0FEQ3JILTdLeDFTclNUdlJyUFMtd1NaQzQxQzhsMnpDVWc5Rk5mNHduRkR6RjhaNGdiREJtTXpYRjBFaXlFMXFXbjZBVGc2cENFVHFibkhzcHZTZHpNU2FXcmJlbzgyeTQ3amxwNzZrT0pfZF83VE16SC1qaGYxNUZocjlxLU5SVTJ5Y9IB2gFBVV95cUxNaEpGYTJHSFljWXpRLVNNNGtUdjBFaEsySDI4X29aV3I3a3dGUzZiNlJiZTlXdW1lX25ZZnlxT0FoYlNCLXVLZWg2SnVqWFpkR2hBZTIyOHdndC1iUmFPS0NlVGJmeUljaEx2OVBtSC01STJvY2RSbnotNF9qQVRka09hb0dDeVB1cUhSWEY0QnlVbFlkb0VTZDQ0TXhURi1zT0d0WFJCeV9IRGI2MENKY1FveEVveUo5ak1XdEtSX21wTzZaalFveFprenVQRkhnRTVJbTNIQ0hvdw?oc=5",
+   "summary": "Saicic deve vencer eleição presidencial da Sérvia, informa instituto de pesquisa Valor Econômico",
+   "date": "2026-12-27T20:56:26Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7021b684b6dad573",
+   "title": "'Imagine losing everything': Severe floods, landslides hit South America",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjQzRDV3EyOXY3dkVRbW4xTURmRnJHQXlrWmtreWJRd194bi1ZUnRYR1JUUWNxeHotOWhOX1Fka0g3Ml94REt1TE1yVVc3RUhpX09xaVBYTXhoOXA4?oc=5",
+   "summary": "'Imagine losing everything': Severe floods, landslides hit South America Reuters",
+   "date": "2026-12-27T19:15:19Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "df5a109fd73a0bbe",
+   "title": "Russian drone hits Kyiv after Christmas truce ends",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE12M1RRdTZkdHJRVVhRQmZXcmktMWZmZGFMcHk3NUJyQ1lWQlZXQ253bUkxVmQxcUFZQktldlo1MGRjWmFabDgwNHpPbGJfelBMNFZqNjUzZjR0UEZJZFNTTTJ5Y2pMQm9ZVnJvTExLQ2NVaHBvVDc4?oc=5",
+   "summary": "Russian drone hits Kyiv after Christmas truce ends Reuters",
+   "date": "2026-12-27T19:41:15Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "cadaa54b611098d1",
+   "title": "Reuters Misinformation Monitor",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOci1FNnJDVlJhOFUxWXVheTVxdzN3a0lkaDh3M1NZZGdnWUlqNE9RNUVOa0RjM2QtYm43bm1uME1LUXZ3V09RU3FaUF9jNjlCR3cxejNzeXI0TmpOSDh0WUV1SU1id0I4Nzh3TWpySmNpXzAzMDBxaFhFQlVvWWVEbTFDLXZJU0hMSU1sUEdRaVVNQnlRbk9kRmVDMUtxUHhrN1hPMVdtVG5MVVk1MkNma0Vtb1RTR1VERlNWZU1BMHRRSnZ4OThndGtmbUdfSVJnUnlLSExvZ0dPZnYxVlhvZFhwUkROaGNyX1RGUDI2QmRTOGRTdkk3c2dmYVZEYTVFYkNUTkZtandMRTFhSTBCVmxB?oc=5",
+   "summary": "Reuters Misinformation Monitor Reuters",
+   "date": "2026-12-27T19:27:15Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "07e0907633f4c6ce",
+   "title": "Aftermath of Hurricane Isaias, in Milton, Florida",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdjlJRmhFS3FRaXBVVEZKSml3RThpQUtSLWsyUldTbl9ONVFLbkx0SkxYNlV2ZGQ4VUlWOV9YT29VWTJ1UVlrdk9hb1dmUkZsTDhqUnczYzBSbVhKbUNHc1dXdmI0NTFvZS16UGppeDlGZDdyYkR3TXM5SWZuVE5xTm5DN09obWduQkNfa3lZLWVkVGNBczJnZGI0SHh0cDdxdkJxUERQSllhZw?oc=5",
+   "summary": "Aftermath of Hurricane Isaias, in Milton, Florida Reuters",
+   "date": "2026-12-27T19:37:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "7b6a3fb3fa05b9c1",
+   "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHM5TUE3cFU3VGhiYVFHVWdzWkg2ZDdWN29paktjbHlETTRUYTZtRnJjN1FlUmlLWW9pQTRVdFRFUlFndk1KSTZwN19nbzB0UmFqTVJZZF94UDdTWUcxQXJFVzhXVThLMWZ5eW1CLW5HUC1TLU0yOU1XV1BtQ1FnRnp4YmZ4OFZZNk1kbXFVQk93RGxqS3RMUHZYM21BRklwUU5tZDI1Ml81MTh2dXBoSWQ3akQ3djVZTXNkaWtSLUcwV1pxV3N1WlRsRQ?oc=5",
+   "summary": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv Reuters",
+   "date": "2026-12-27T19:19:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b3c69901a6390e5c",
+   "title": "Report: Duke QB Walker Eget (hand) out for Holiday Bowl",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVVsQ256RHFEemhMTC1ac1NKYi04MGpRZmFXdklwT19WVjRUbHhDWVpMNjFXMDdjMmthUTktYUJTaEdVeE8tVzdUX3F5NGdMR3hJNHg1WkhOclp6ZWJnQXNGbjg5WGRueEFjY3RQb05FQ1FCMG5VN1lPd0c2Vkw2M20tSGlFZk9OUnJvREFaWU1OTElxWDlSa2s3c0Q?oc=5",
+   "summary": "Report: Duke QB Walker Eget (hand) out for Holiday Bowl Reuters",
+   "date": "2026-12-27T20:52:26Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f671ca4cc9d4378d",
+   "title": "Bengals sign veteran OLB Bud Dupree to practice squad",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZXg1dUQ3d2NVS01kUDJfUldBbEFHR2pLX3JVMm4xQ2lhTHN1cDlrUGNyWVluMVJJdjBXelo3N1RhVjV4VXV4djBEbTlJeE5Ma1NkME1LUGhtak9hZE5LcUFBd0xiVVFzQnNELWNDVC1xZVBJOHE1R3MzY0F5LTlRU1NrdGhmcjloRG8teUN6bnJHZ0pyWnJ6bndOeFlqU28?oc=5",
+   "summary": "Bengals sign veteran OLB Bud Dupree to practice squad Reuters",
+   "date": "2026-12-27T20:53:51Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T20:54:55Z",
+ "ultimo_ciclo": "2026-12-27T21:08:58Z",
  "rejeitados": [
   {
    "em": "2026-12-15T22:25:40Z",
