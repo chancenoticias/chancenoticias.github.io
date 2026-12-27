@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 52,
-  "com_busca": 1
+  "chamadas": 69,
+  "com_busca": 2
  },
  "editorial": {
   "pendentes": {
@@ -63,98 +63,6 @@
   "offset": 196882057
  },
  "seen": {
-  "fcc6bb004662b739": "2026-12-23T11:17:25Z",
-  "5710e7f59de5169f": "2026-12-23T11:17:28Z",
-  "ef681b3944e67e9c": "2026-12-23T11:17:28Z",
-  "aadb7448ab9fb057": "2026-12-23T11:17:30Z",
-  "890a8a255b363bd7": "2026-12-23T11:17:33Z",
-  "fd44ebec0148cf88": "2026-12-23T11:17:33Z",
-  "1664223010d1dba0": "2026-12-23T11:17:33Z",
-  "95af871b0f1848d5": "2026-12-23T11:17:33Z",
-  "46a9655d8f0018ab": "2026-12-23T11:17:33Z",
-  "b6bce7d0708431ab": "2026-12-23T11:17:33Z",
-  "d7133f08f1364dbb": "2026-12-23T11:17:33Z",
-  "a1726cc4a603c93c": "2026-12-23T11:17:33Z",
-  "2cd9191eef34a736": "2026-12-23T11:17:33Z",
-  "10753fbd99f03716": "2026-12-23T11:17:33Z",
-  "152c320515bebfb8": "2026-12-23T11:17:33Z",
-  "5e9675908bc441ee": "2026-12-23T11:17:33Z",
-  "2eaaa4c658efae90": "2026-12-23T11:17:33Z",
-  "df8f363763aab474": "2026-12-23T11:17:33Z",
-  "175064610cf3f6fe": "2026-12-23T11:17:33Z",
-  "889df29324a04222": "2026-12-23T11:17:33Z",
-  "ec733a39fe3ed6d3": "2026-12-23T11:17:33Z",
-  "ce2834be2a0b8b8f": "2026-12-23T11:17:34Z",
-  "e9df42e40e5ed25f": "2026-12-23T11:17:34Z",
-  "94d6ff90831603f8": "2026-12-23T11:17:34Z",
-  "340e6fab9debe565": "2026-12-23T11:17:34Z",
-  "333cdb126b5bfdcc": "2026-12-23T11:17:34Z",
-  "2aa0dbd8e28b52ec": "2026-12-23T11:17:34Z",
-  "96b630db1022ac7b": "2026-12-23T11:17:34Z",
-  "1a652aa1641c605a": "2026-12-23T11:17:34Z",
-  "35df71ed0742674b": "2026-12-23T11:17:35Z",
-  "1158dcb552b73f9e": "2026-12-23T11:17:35Z",
-  "2cb1596a57ec18fd": "2026-12-23T11:17:35Z",
-  "4d838ca98867da95": "2026-12-23T11:17:35Z",
-  "01164e93ee1fca6c": "2026-12-23T11:17:35Z",
-  "50e00e8cd8137814": "2026-12-23T11:17:35Z",
-  "3f2451efca72f7e0": "2026-12-23T11:17:35Z",
-  "c88d505cb2e176fd": "2026-12-23T11:17:35Z",
-  "91eb1499e3642bdf": "2026-12-23T11:17:35Z",
-  "01b6a863f88827ab": "2026-12-23T11:17:35Z",
-  "b74631ac8cfe77b9": "2026-12-23T11:17:35Z",
-  "1d88a38ddc5cd73c": "2026-12-23T11:17:35Z",
-  "859b75367fb44915": "2026-12-23T11:17:35Z",
-  "15f53fc807775205": "2026-12-23T11:17:35Z",
-  "18916749ebc0b09d": "2026-12-23T11:17:35Z",
-  "0e2319f3ba667a82": "2026-12-23T11:17:35Z",
-  "753b16ba2a6a2372": "2026-12-23T11:17:35Z",
-  "de452ca8d1dc2071": "2026-12-23T11:17:35Z",
-  "49204100b0ec043b": "2026-12-23T11:17:35Z",
-  "4e485b0f987e260a": "2026-12-23T11:17:35Z",
-  "34450346a09489b8": "2026-12-23T11:17:35Z",
-  "850a3aaabcff028d": "2026-12-23T11:17:35Z",
-  "35873beea881d718": "2026-12-23T11:17:35Z",
-  "902163e857114846": "2026-12-23T11:17:35Z",
-  "c5a4832475d4930c": "2026-12-23T11:17:35Z",
-  "5e146f171e624d8f": "2026-12-23T11:17:35Z",
-  "40f5398941d6874d": "2026-12-23T11:17:35Z",
-  "3f2cb6e61f95d8ea": "2026-12-23T11:17:35Z",
-  "4a1cfa5274814e30": "2026-12-23T11:17:35Z",
-  "589e988e4dc3828e": "2026-12-23T11:17:35Z",
-  "3be779f1455bc073": "2026-12-23T11:17:35Z",
-  "3b3dcf521f93fb71": "2026-12-23T11:17:35Z",
-  "d4d5da8f8f0cf27b": "2026-12-23T11:17:35Z",
-  "39179f90fdc89f75": "2026-12-23T11:17:35Z",
-  "cbc9e8380ceb5d28": "2026-12-23T11:17:35Z",
-  "be5b287f0be5f1ba": "2026-12-23T11:17:35Z",
-  "6f4ea2d1acf84ce8": "2026-12-23T11:17:35Z",
-  "9746ac53f7dc9a76": "2026-12-23T11:17:35Z",
-  "6c97f9bd1f1d5ace": "2026-12-23T11:17:35Z",
-  "1d2090bfdc0793bd": "2026-12-23T11:17:35Z",
-  "357a7be59dc460fa": "2026-12-23T11:17:35Z",
-  "df4dc5e234add3a7": "2026-12-23T11:17:35Z",
-  "b937d3e764c6a2ac": "2026-12-23T11:17:35Z",
-  "3f9b9c3ed065b9ce": "2026-12-23T11:17:35Z",
-  "13dd6e5d31fa72e0": "2026-12-23T11:17:35Z",
-  "cad3b1300310ece5": "2026-12-23T11:17:35Z",
-  "994540d974b1875b": "2026-12-23T11:17:35Z",
-  "5506080b62fae417": "2026-12-23T11:17:35Z",
-  "08ceaf3574b90a40": "2026-12-23T11:17:35Z",
-  "ffc880ae83ad13df": "2026-12-23T11:17:36Z",
-  "cb8529f90c9aa61a": "2026-12-23T11:17:36Z",
-  "3664c5095d12e83c": "2026-12-23T11:17:36Z",
-  "15041f9069358fcc": "2026-12-23T11:17:36Z",
-  "406b18d5575f8e7e": "2026-12-23T11:17:36Z",
-  "954bf28b3068aa0a": "2026-12-23T11:17:36Z",
-  "e31852d10bf7c3d3": "2026-12-23T11:17:36Z",
-  "dc80f5973bc193f2": "2026-12-23T11:17:36Z",
-  "7c38fb5addaff0c3": "2026-12-23T11:17:36Z",
-  "8063f6c120fcb2f8": "2026-12-23T11:17:36Z",
-  "524f57ac58f669d1": "2026-12-23T11:17:36Z",
-  "c4cf0e515a30b729": "2026-12-23T11:17:36Z",
-  "83f9fd2d978f3e5a": "2026-12-23T11:17:36Z",
-  "a56f41fe71812d29": "2026-12-23T11:17:36Z",
   "9cfca111a58b82d7": "2026-12-23T12:17:20Z",
   "33da2393023dddbb": "2026-12-23T12:17:20Z",
   "1667c43c1e3a7b27": "2026-12-23T12:17:21Z",
@@ -4870,7 +4778,46 @@
   "b5ee8c3a6d10e03d": "2026-12-27T10:17:31Z",
   "4fe1915883a5213e": "2026-12-27T10:17:32Z",
   "f1c14383f3462348": "2026-12-27T10:17:32Z",
-  "c95f5711f3994866": "2026-12-27T10:17:32Z"
+  "c95f5711f3994866": "2026-12-27T10:17:32Z",
+  "8df363bc9cef35d1": "2026-12-27T11:17:24Z",
+  "072e17df48f9e772": "2026-12-27T11:17:24Z",
+  "2c73243f496edcb4": "2026-12-27T11:17:24Z",
+  "16c63ea0278d5e08": "2026-12-27T11:17:27Z",
+  "348eb8482181b1d1": "2026-12-27T11:17:30Z",
+  "4e1b3a4f534ca724": "2026-12-27T11:17:30Z",
+  "7f231d6187fbb0cd": "2026-12-27T11:17:30Z",
+  "8b1682a57c5927f0": "2026-12-27T11:17:30Z",
+  "402ef8375eb5b33b": "2026-12-27T11:17:30Z",
+  "ae1ba93e5b6136bc": "2026-12-27T11:17:30Z",
+  "fa190e7ce4644444": "2026-12-27T11:17:30Z",
+  "3f2fa8b7c253f826": "2026-12-27T11:17:31Z",
+  "312941c2745f0927": "2026-12-27T11:17:31Z",
+  "e6153ce08810a579": "2026-12-27T11:17:31Z",
+  "4d8b52de3287c735": "2026-12-27T11:17:31Z",
+  "fd69b65b18c7da10": "2026-12-27T11:17:31Z",
+  "5c176d22e7ee57ea": "2026-12-27T11:17:31Z",
+  "76de08037968a50d": "2026-12-27T11:17:31Z",
+  "2bab57a148da3e70": "2026-12-27T11:17:31Z",
+  "bc3697c015a3c17d": "2026-12-27T11:17:31Z",
+  "3f7788441d8dd5bc": "2026-12-27T11:17:31Z",
+  "c8e46baff8404e70": "2026-12-27T11:17:31Z",
+  "a4a8b042abf5a02e": "2026-12-27T11:17:31Z",
+  "ac40cd9c72fb464a": "2026-12-27T11:17:32Z",
+  "96df7288cd4f68e3": "2026-12-27T11:17:32Z",
+  "67bcf72c542bd8c3": "2026-12-27T11:17:32Z",
+  "162d25f8b1168d11": "2026-12-27T11:17:32Z",
+  "8610d1979bc83ad7": "2026-12-27T11:17:32Z",
+  "ee5460841d8e2624": "2026-12-27T11:17:32Z",
+  "2310758460a48052": "2026-12-27T11:17:32Z",
+  "825b61d1b92739d6": "2026-12-27T11:17:32Z",
+  "58b7a4c201f0b176": "2026-12-27T11:17:32Z",
+  "84673816934402be": "2026-12-27T11:17:32Z",
+  "c0f26043000f9480": "2026-12-27T11:17:32Z",
+  "b12ddc84b7410e01": "2026-12-27T11:17:32Z",
+  "e4228abfbbadce7c": "2026-12-27T11:17:34Z",
+  "9805718d0a2ad6cd": "2026-12-27T11:17:34Z",
+  "b286c986a5bc3025": "2026-12-27T11:17:34Z",
+  "40b90987327a57e0": "2026-12-27T11:17:34Z"
  },
  "pool": [
   {
@@ -4886,60 +4833,44 @@
    "region": "mundo"
   },
   {
-   "id": "d02be9b98875793c",
-   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-   "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-   "summary": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
-   "date": "2026-12-27T03:11:59Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d150d31c1a6f6749",
-   "title": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml",
-   "summary": "A promulgação da PEC da Essencialidade, em maio de 2026, deu aos 33 tribunais de contas do país uma proteção constitucional contra tentativas de extinção. Leia mais (12/27/2026 - 06h00)",
-   "date": "2026-12-27T09:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
+   "id": "8b1682a57c5927f0",
+   "title": "IA representa risco maior a cargos tradicionalmente ocupados por mulheres",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb1M3bThKakQ0RzJmOTNmc1A1TkJVakt5TG8wUWlyaEo1VUVjOUlVUHF2UjZySlBJcUNZVFo1TnpKN0lHM2VkRjd6bk1aOTZnWUZpTGZqWkVEWGNyR204QXloR1J0QUxlWWp5TF9DZ2Q2UzNGaTljNUh4LUZmX1RSZmhKMTBsWlExTjNuNkdldVBaQ19hV2ZIVFRISzdTVTkwbHpWbWdhd1JWb3NQNHZyLXE1aldCcUZVSFczVFplSVY4S2YxSXNjQ3Boa9IB2gFBVV95cUxPQXlmeE41MXdNSVkwV0xxMU5OeEdObVU2bUpWOGpFdmdBeVEwMWV5eWVkSWxnUDA4NFoyTWk0aTJ2WGF3WG96QVR6eXY5cGItN1RRYnNfTjBabkUwSGJwTmt1UGJhU0lzaEZmSzhINUpFY0V0OUZOZDZyWXZMMjRrbngyUFVHa3BLU1pFVU1kM1BFVEN0aHVoR3lkdGNZLXc2aGI5TldkLWEtVHYtWFNHYTF1WEhleS1sRGh6M2pkY2V6dlg0OE9PRm93SUx6R1VlZ1BMQ3UyTUxkdw?oc=5",
+   "summary": "IA representa risco maior a cargos tradicionalmente ocupados por mulheres Valor Econômico",
+   "date": "2026-12-27T10:15:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
   {
-   "id": "567e0038c0c1ef0d",
-   "title": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ2ZMQlptQUtacjh2VEFMWll1LUViWGJPWWc4eDRmS3owLWNISWxKXzZOUGRHTWRNSjByeHpPeDVXYWZVcTc3VzBoUHZwZ2FxbHdlVjhqem1YX052eGdEVEpXdGV2cG5FYVdxTEk4N2d4Y1AtZGRneXdCRlhvTE1BZ2hTZXFycVlaQVRlMlVvUXhLZTN0cHBGWmFCOEp0VElOX0FTZkRLcTl3SWVfMThMd09WX05oUQ?oc=5",
-   "summary": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says Reuters",
-   "date": "2026-12-27T09:11:52Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
+   "id": "fa190e7ce4644444",
+   "title": "Nova norma contábil passa a valer no dia 1°; veja principais mudanças",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT3BCUEhsa2VJU2xLX211VklwQmZDeFpxdWE2VUhjWThLbnBEamZkSmVtR18yX2ZjOEZXX3JhcU5ONjNGamRiZUFMaVZTWkF0UklqSVpObTVTcGNSdkNVQjJiZFM5UTRYVWliSFlLVVZ6S3d2N3NUNFVudzN4U3FfZTZpQmxaY0FhMEtJVllmZTRPTkYyRFduSXdva2pHV0NuZXVNb1pfMGdNMmk1cXFxc2RRejdrX3hjUnhqM2NXSHZFU1dKYWfSAdQBQVVfeXFMUGxZY1RXOWl2MzE2a3RYTTFpRDFpMklXbmtkbVRCYktIaFNmeWFsb291TEVQdGxZb24zbnpUTXl3V0FvaklvcmpTb1hDTmdCakZENS1DeDZ4MmlhY2ExRGNpeDFYWllFbmo1LW1GN0ZHaFJ5YVFLUXk5Sk9wakpqeFd2RTdpQjd6SG0xZXJSWTJxR1VBcG9QSW8wQ2N4LXNoT3VCSDgtUThNMWdRbmFGZGM4dW5qT3dteXl0dWpZb3ZIdm1jR3hRYmNrUEkxcFQ2SmZFZmo?oc=5",
+   "summary": "Nova norma contábil passa a valer no dia 1°; veja principais mudanças Valor Econômico",
+   "date": "2026-12-27T11:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3f2fa8b7c253f826",
+   "title": "Retrospectiva 2026: o ano que começou sem dúvidas e terminou sem certezas",
+   "link": "https://www.moneytimes.com.br/retrospectiva-2026-ano-em-que-certezas-acabaram-primeiro-rsgp/",
+   "summary": "Parecia haver pouco espaço para dúvidas quando 2026 começou. Economistas projetavam cortes de juros nos Estados Unidos. Gestores falavam em ouro acima de US$ 5 mil por onça. Analistas enxergavam o bitcoin em direção aos US$ 150 mil, talvez US$ 200 mil. Bancos e corretoras anteviam o Ibovespa acima dos 200 mil pontos. No Brasil, [&#8230;]",
+   "date": "2026-12-27T11:00:00Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-27T10:23:14Z",
+ "ultimo_ciclo": "2026-12-27T11:28:49Z",
  "rejeitados": [
-  {
-   "em": "2026-12-14T10:21:11Z",
-   "titulo": "China adjusts collection of consumption tax on items including cars",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-14T13:23:26Z",
-   "titulo": "Ibovespa cai com piora das expectativas para inflação; 5 coisas para saber antes de investir hoje (14)",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Money Times"
-   ]
-  },
   {
    "em": "2026-12-14T15:48:40Z",
    "titulo": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
@@ -6642,19 +6573,35 @@
    "fontes": [
     "Valor Econômico"
    ]
+  },
+  {
+   "em": "2026-12-27T11:26:25Z",
+   "titulo": "Lula inicia quarto mandato com dívida a 83,7% do PIB",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "SpaceMoney"
+   ]
+  },
+  {
+   "em": "2026-12-27T11:28:29Z",
+   "titulo": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Folha Poder"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 708,
+  "total": 711,
   "dia": "2026-12-27",
-  "hoje": 10
+  "hoje": 13
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2026-12-26-19",
+ "empresas_janela": "2026-12-27-8",
  "fechamento_dia": "2026-12-23",
  "editor_conectado": true,
  "tickers_ok": {
@@ -6706,11 +6653,12 @@
   "CSMG3": true,
   "PETR3": true,
   "CSAN3": true,
-  "TEND3": true
+  "TEND3": true,
+  "ENGI11": true
  },
  "impacto_dia": {
   "dia": "2026-12-27",
-  "n": 0
+  "n": 1
  },
  "incompletos": {},
  "revisoes": [
@@ -8779,6 +8727,24 @@
    "problemas": [
     "[grave] por_que_importa_pt: O material das fontes não afirma que a decisão reduz o contencioso fiscal nem que gera recomposição de caixa; são conclusões não confirmadas.",
     "[grave] por_que_importa_en: O material das fontes não contém afirmação de redução de litígios fiscais nem de reconstrução de fluxo de caixa; são interpretações não sustentadas."
+   ]
+  },
+  {
+   "em": "2026-12-27T11:25:53Z",
+   "titulo": "Ata do Fed e dados fiscais marcam a última semana de 2026",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O IGP-M não consta em nenhuma das fontes listadas; a menção ao IGP-M não está confirmada.",
+    "[grave] corpo_en: The IGP-M is not mentioned in any of the provided sources; its inclusion is not verified."
+   ]
+  },
+  {
+   "em": "2026-12-27T11:28:09Z",
+   "titulo": "China conclui investigações sobre barreiras comerciais dos EUA e mantém resultados em sigilo",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] contexto_pt: O texto apresenta datas e valores (desde 2018, centenas de bilhões de dólares) que não constam nas fontes citadas para o fato central.",
+    "[grave] contexto_en: O texto apresenta datas e valores (since 2018, hundreds of billions of dollars) que não constam nas fontes citadas para o fato central."
    ]
   }
  ]
