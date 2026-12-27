@@ -37,6 +37,10 @@ Princípios inegociáveis:
 - Foco: política, economia e finanças do Brasil e do mundo, quando tiverem efeito direto ou indireto na economia.
 - Não somos analistas credenciados (Resolução CVM 20): nunca dê preço-alvo, preço justo, valuation, nem diga se uma ação está barata/cara ou se vale comprar, vender ou manter.
 Responda sempre apenas com JSON válido, sem texto fora dele."""
+try:  # fatos de referência e lições da auditoria, mantidos pelo editor em config/referencia.md
+    SISTEMA += "\n\n" + open(os.path.join(os.path.dirname(__file__), "..", "config", "referencia.md"), encoding="utf-8").read()
+except OSError:
+    pass
 
 
 # ---------------------------------------------------------------- triagem
@@ -594,6 +598,48 @@ def _plano(v):
     return str(v or "")
 
 
+_ERROS = None
+
+
+def _erros_conhecidos():
+    global _ERROS
+    if _ERROS is None:
+        try:
+            import yaml
+            _ERROS = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), "..", "config", "erros_conhecidos.yaml"), encoding="utf-8")) or []
+        except Exception:
+            _ERROS = []
+    return _ERROS
+
+
+def ler_paginas(cluster, n=3):
+    """Texto completo das páginas das fontes, sem custo (sem Tavily): segue o link do Google Notícias e extrai o artigo."""
+    import requests
+    out = []
+    for i in cluster["itens"][:8]:
+        if len(out) >= n:
+            break
+        url = i.get("link") or ""
+        try:
+            if "news.google.com" in url:
+                from googlenewsdecoder import gnewsdecoder
+                r = gnewsdecoder(url, interval=1)
+                url = r.get("decoded_url") if r.get("status") else ""
+            if not url:
+                continue
+            html = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ChanceNoticias/1.0)"}, timeout=15)
+            if html.status_code != 200:
+                continue
+            import trafilatura
+            t = trafilatura.extract(html.text, favor_precision=True) or ""
+            if len(t) > 400:
+                out.append({"fonte": i["publisher"], "titulo": i["title"], "texto": t[:6000]})
+        except Exception:
+            continue
+    log(f"  páginas lidas sem custo: {len(out)}")
+    return out
+
+
 def checagens_automaticas(texto, material_txt, empresa=None, agora=None):
     """Conferências feitas por código, que não dependem da IA. Devolve (graves, alertas).
     agora: momento de referência (na auditoria de matéria antiga, a data de publicação)."""
@@ -635,6 +681,10 @@ def checagens_automaticas(texto, material_txt, empresa=None, agora=None):
                  r"cotac\w+|pregao|mercados?)\b[^.]{0,80}\b(fech(ou|aram|a|am)|encerr(ou|aram)|terminou o dia)\b", rasc) and \
             not re.search(r"settle|clos(e|ed|ing)|fech|encerr|end(ed)? the (day|session)", _sem_acento(material_txt)):
         graves.append("texto diz que o mercado fechou/encerrou, mas o material não fala em fechamento")
+    # 2c. erros já conhecidos (cargos desatualizados, definições erradas): config/erros_conhecidos.yaml
+    for e in _erros_conhecidos():
+        if re.search(e["padrao"], rasc):
+            graves.append("erro conhecido: " + e["erro"])
     # 3. título com valor vago quando o corpo tem o número
     tit = texto.get("titulo_pt") or ""
     if re.search(r"\b(milh[õo]es|bilh[õo]es|trilh[õo]es)\b", tit, re.I) and not re.search(r"\d", tit):

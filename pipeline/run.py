@@ -23,7 +23,7 @@ from . import impacto
 from . import b3
 from .fontes import base_checagem
 from .related import GENERICAS, _palavras, duplicado
-from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, ampliar, triage, verificar
+from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, ampliar, triage, verificar, ler_paginas
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
@@ -288,6 +288,19 @@ def ciclo():
                     continue
                 rel = d.get("relevancia") or 0
                 extra = aprofundar(tavily, g, forte=rel >= 9) if _vale_aprofundar(tavily, rel) else []
+                if not extra:  # sem Tavily (cota ou relevância): lê as páginas das fontes de graça
+                    extra = ler_paginas(g)
+                # material mínimo: sem texto completo e com resumos curtos, o redator acaba completando de memória
+                tam = sum(len(i.get("summary") or "") for i in g["itens"][:8]) + sum(len(e.get("texto") or "") for e in extra)
+                if not extra and tam < 1500:
+                    chave = g["itens"][0]["id"]
+                    tent = state.setdefault("ralos", {})
+                    tent[chave] = tent.get(chave, 0) + 1
+                    if tent[chave] >= 3:
+                        retirar(g)
+                        rejeitados.append({"em": iso(now_utc()), "titulo": titulo, "veredito": "material_insuficiente", "fontes": g["publishers"]})
+                    log(f"  segurada: material insuficiente ({tam} caracteres, tentativa {tent[chave]}/3)")
+                    continue
                 texto = redigir(ai, g, d, chk, fotos, extra)
                 if isinstance(texto, dict) and texto.get("completo") is not False:
                     texto = ampliar(ai, texto, rel)
@@ -438,6 +451,7 @@ def ciclo():
     artigos = [a for a in artigos if a["publicado_em"] >= corte]
     state["pool"] = list(pool.values())
     state["incompletos"] = {k: v for k, v in state.get("incompletos", {}).items() if k in pool}
+    state["ralos"] = {k: v for k, v in state.get("ralos", {}).items() if k in pool}
     state["ultimo_ciclo"] = iso(now_utc())
     save_json("state.json", state)
     save_json("articles.json", artigos)

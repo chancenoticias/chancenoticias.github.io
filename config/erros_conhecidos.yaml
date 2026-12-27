@@ -1,0 +1,7 @@
+# padrões que, se aparecerem no texto, são erro grave (cargos desatualizados e afirmações erradas já vistas)
+- {padrao: "presidente (joe )?biden|biden, presidente", erro: "Biden não é o presidente dos EUA (é Donald Trump desde jan/2025)"}
+- {padrao: "presidente eleito (donald )?trump", erro: "Trump é presidente em exercício, não 'eleito'"}
+- {padrao: "(primeiro-ministro|premie|premier)[^.]{0,30}de croo|de croo[^.]{0,40}(primeiro-ministro|premie)", erro: "o primeiro-ministro da Bélgica é Bart De Wever"}
+- {padrao: "haaland[^.]{0,40}interior|interior[^.]{0,40}haaland", erro: "o secretário do Interior dos EUA é Doug Burgum"}
+- {padrao: "ibovespa[^.]{0,60}\\b30 (empresas|acoes)", erro: "o Ibovespa não tem 30 empresas"}
+- {padrao: "recompras?[^.]{0,40}(sao|como) (proventos|dividendos)", erro: "recompra de ações não é provento"}
