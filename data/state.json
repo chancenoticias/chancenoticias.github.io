@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 188,
+  "chamadas": 190,
   "com_busca": 5,
   "por": {
    "triagem|groq": [
-    7,
-    139245,
-    26388
+    9,
+    176994,
+    28963
    ],
    "triagem|lite": [
     1,
@@ -95,16 +95,6 @@
   "offset": 196882057
  },
  "seen": {
-  "5d4021bf69fb4e71": "2026-12-23T21:10:06Z",
-  "5a8b2404fccdb2ca": "2026-12-23T21:10:12Z",
-  "3d19d51824333113": "2026-12-23T21:10:15Z",
-  "8c2c5498df8a50ed": "2026-12-23T21:10:15Z",
-  "55cb2da8cd82d3ec": "2026-12-23T21:10:36Z",
-  "297dcf4d768df871": "2026-12-23T21:11:00Z",
-  "257b4ccb219094b3": "2026-12-23T21:11:00Z",
-  "7d6654d682de34f7": "2026-12-23T21:11:00Z",
-  "212924ad6ff61e54": "2026-12-23T21:11:01Z",
-  "13e1fd402bc6e96a": "2026-12-23T21:11:01Z",
   "c3ee384df17f9f7b": "2026-12-23T21:17:44Z",
   "118c3b5f0b9137ac": "2026-12-23T21:17:45Z",
   "c4324297347e5db6": "2026-12-23T21:17:45Z",
@@ -4541,7 +4531,22 @@
   "023820702ac3093e": "2026-12-27T21:08:11Z",
   "cd9e7e07e278a59e": "2026-12-27T21:08:11Z",
   "c1f81c4c703c3846": "2026-12-27T21:08:11Z",
-  "59295defa0345c15": "2026-12-27T21:08:11Z"
+  "59295defa0345c15": "2026-12-27T21:08:11Z",
+  "6cc9ae1f2f21b132": "2026-12-27T21:17:33Z",
+  "99a8a7eb075d0dad": "2026-12-27T21:17:33Z",
+  "278a9bd690951127": "2026-12-27T21:17:34Z",
+  "a67f7de882b4f9c1": "2026-12-27T21:17:34Z",
+  "009ff4457f6beaca": "2026-12-27T21:17:34Z",
+  "8027d214aca08bdd": "2026-12-27T21:17:34Z",
+  "a7ee8d1e4354dd8e": "2026-12-27T21:17:34Z",
+  "6aff819ecccbbf63": "2026-12-27T21:17:34Z",
+  "15f9bcab79a77aa3": "2026-12-27T21:17:34Z",
+  "6a04ecb1389f9397": "2026-12-27T21:17:35Z",
+  "6df533220fb80eed": "2026-12-27T21:17:35Z",
+  "f9ecd9a2764d5d2b": "2026-12-27T21:17:36Z",
+  "bbbedf5730ba1a30": "2026-12-27T21:17:36Z",
+  "2b209582da420a65": "2026-12-27T21:17:36Z",
+  "b7850956af89382e": "2026-12-27T21:17:36Z"
  },
  "pool": [
   {
@@ -4598,18 +4603,6 @@
    "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOUnpWQlA4QWVTN2dFTnRKSUlLbzBvTlBGaTViNDJKcmhVLVdVMVBQd3M1d1d6V2pFYUNpZFRoem44LW56cjBLTHJjallESWJpc1Rpb0dESS1XX0J1bG95T2FTbVAzWG1XNklxUXNVQU5yQUFzR1ctVzc2MGoydUE0MXZtejVBZGI4X1JUTmg2MkVNUWdXb2FXbHJMY0FaakJWT1pJMDNDSUVOOUUzNkIzOUVIOUdMV29EZVl2b3ZmQmhIWVdWdGE0ZW9UcFlKa1F5ajJQSHc3WUlpdGlxb3hGZk5DaC1iYXUxdUhRenhmN2d0OTIxQW9md1RWZld6SjR1YkJPbDZIcFZrSC1XUzRsbkJDb3lPSmIzT1RQRlpXR1FjN2VGRFUyZXcxZlRxSXN0dTg2ZDNMYzhUYXRTOWo2MzlDRXk4cXZDOFRRNkhMM25JQWJGaWRrQkxDOXp6eXZUMXJpSHBWM2ZFanRXNEhqYk14U3pHM3M?oc=5",
    "summary": "Choose your Reuters membership Reuters",
    "date": "2026-12-27T18:26:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "51ac8a207fea8b11",
-   "title": "Serbia's Saicic set to win presidential vote-pollster",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-   "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
-   "date": "2026-12-27T20:06:08Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -4843,9 +4836,105 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "6cc9ae1f2f21b132",
+   "title": "Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros",
+   "link": "https://www.infomoney.com.br/brasil/mega-da-virada-pode-colocar-vencedor-na-lista-dos-bilionarios-brasileiros/",
+   "summary": "Prêmio estimado em mais de R$ 1 bilhão supera o piso do ranking brasileiro de bilionários da Forbes The post Mega da Virada pode colocar vencedor na lista dos bilionários brasileiros appeared first on InfoMoney .",
+   "date": "2026-12-27T21:10:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a67f7de882b4f9c1",
+   "title": "Reuters Misinformation Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeWxHUHJtVHdmUFpDMW5VNTBkWGdVWUxqQTdDZ1JDWVB0WkZQR2pqU0g5OWhmc0E2UnExZi1UbV9BLU01WkxzNlhSYlBrUEJxNE9mOWQxM05jekIxOEZORUhXOGdTdjR5VDZGSTc1QWdNWHdhT25JSkUtYzBjeHhQdnJzWVhoNWVsOE83bXdMbTVVQmdaaGxpS0NFSmRqdjhReHk4NXNjdlpzY01jSUtzRXhDSkxKSk9ZSXdPWDRqZXRXeElud3BURFZqMncwZHNtY0M0bTRBVzZZRlRpd2FLNzBYcm13UU1pQTgyaEYxNnlxTVZvM0lZMC1wSGwzZzZ3V1hIR3F1QmE4dw?oc=5",
+   "summary": "Reuters Misinformation Monitor Reuters",
+   "date": "2026-12-27T19:55:54Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "009ff4457f6beaca",
+   "title": "2026 from above: Best aerial photos of the year",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFFIYXdOU29vdVRFbFE1OGx1UWpjb1RwaWhLTnhnSnd2U3F5Q0t5bjVtNExFSFdLMkUtMWQyN0ZsU054LVV1bVh4WnRuQ2pIUU9mLUlMYXJkaEg3ZmNPdjJNNGE3bFhwUU1SWS1CS2hlWWNENWVpTVhWT0RzYUk2U1dCT3JWR3V6ZmtrcmRDZFk3Q3FHX1pBNkhnU2NMbS0zX0NvRk9hZ2w?oc=5",
+   "summary": "2026 from above: Best aerial photos of the year Reuters",
+   "date": "2026-12-27T19:37:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8027d214aca08bdd",
+   "title": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHM5djViVjVxNmlZX1VwLU80dkpGZVg4RVBWVWRCay1SVUNKei1yRkcwbkhBdmJvZG9uNktXMDZESEhvQmJ5YUJRQVJ1QnAwVHVRM3VISG12UlBoTW91TGtpaVYwTFpmV3RtYmMtSTN1TmN2Ty1FeTFqZGVhVjJwRlZXZmVheE4yZWhXaXdmXzFxUXMyMW4tMXJQQ0luRTBaOXhUUmVadkZHVnBURlREV09ndXhfWU15ZFBWR3hTY3JIWEhtMVVtSEZFZw?oc=5",
+   "summary": "Protest against the new government led by Prime Minister Gadi Eisenkot in Tel Aviv Reuters",
+   "date": "2026-12-27T19:19:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "a7ee8d1e4354dd8e",
+   "title": "Pelicans, Raptors enter matchup eager to end losing streaks",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVk13SW1VNHgycjRVTVdrdXJ5UWlLMzRuemc2YlE0RHdOUjRodVo0MmFYcURCWDJ4XzlNVU9lbDZEZVA0Vm5XTG54VmNTcHBTbDYyRnFQNW03cHNkVmtsS3JmZldPeFR5Ym41QllLb3RUc0FWV0xxU1htdm91Y29sX0ZRTXBTSm9LUnBINVAtS3BGVVZ6bHhQbEFfVHBsNkRkY1pXNkNfOF90RGxvOHh5SkFIblc?oc=5",
+   "summary": "Pelicans, Raptors enter matchup eager to end losing streaks Reuters",
+   "date": "2026-12-27T20:29:12Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6aff819ecccbbf63",
+   "title": "Panthers, Predators clash following big wins",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPazVMZ1YxT08tS3hUbTFaMUNBMnJWS2ZrMVFSZWlqN0lSSU9YLS12QUdEUVI1NG9tYlQyTXluM3RxNS1CWVFaSzZWUHRVRzlZM2dnNi03WDZGUUtqbTdKSkZVSTVNQ3dNaWVobElpWHBVQTZzeXBRMWM3ZW8wVktya05qOHBhemRzSjh4Y2Q1MmlqdWdaLTVldGlXdw?oc=5",
+   "summary": "Panthers, Predators clash following big wins Reuters",
+   "date": "2026-12-27T20:57:39Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "15f9bcab79a77aa3",
+   "title": "Sabres reach for 8th straight win vs. Red Wings",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeG9ZNVc4LW9fNHR6ZVVfMHZweUNURnVrNDlTY1EtejAzcnBsSUEwWnZYVl9zZnR5U3ctbUt4YWJWVGlKc2FuQzF3YjRMYmpHSURPVWRzRmJkQTFNOTM3NVBJNG9mSGRfOXNsTTNzelBmWDFFc2hfd3RLUHBSbmxhZWQ3NmpHYkJpbEFFYkVGS2ZYX2UtM2FBbWVR?oc=5",
+   "summary": "Sabres reach for 8th straight win vs. Red Wings Reuters",
+   "date": "2026-12-27T21:08:40Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "2b209582da420a65",
+   "title": "Serbia’s student-backed Saicic projected to win presidential election",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+   "date": "2026-12-27T20:50:19Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T21:08:58Z",
+ "ultimo_ciclo": "2026-12-27T21:17:44Z",
  "rejeitados": [
   {
    "em": "2026-12-15T22:25:40Z",
