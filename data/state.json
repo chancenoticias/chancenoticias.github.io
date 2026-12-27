@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-27",
-  "chamadas": 176,
+  "chamadas": 178,
   "com_busca": 5,
   "por": {
    "triagem|groq": [
-    2,
-    38948,
-    8202
+    4,
+    78281,
+    14330
    ]
   }
  },
@@ -4531,7 +4531,28 @@
   "9fce2e3392d8cbe9": "2026-12-27T20:08:17Z",
   "20e93059a9b72408": "2026-12-27T20:08:17Z",
   "43e8a47252d65454": "2026-12-27T20:08:17Z",
-  "81161696459179ca": "2026-12-27T20:08:17Z"
+  "81161696459179ca": "2026-12-27T20:08:17Z",
+  "d11c815504ee353f": "2026-12-27T20:17:28Z",
+  "7d25ff6af6a88a85": "2026-12-27T20:17:29Z",
+  "645d067700466f40": "2026-12-27T20:17:29Z",
+  "7fb2708d0fe4f29f": "2026-12-27T20:17:29Z",
+  "769ae67b9461ad62": "2026-12-27T20:17:29Z",
+  "2ebfc20934f25c76": "2026-12-27T20:17:29Z",
+  "4245afeec91197ea": "2026-12-27T20:17:29Z",
+  "51ac8a207fea8b11": "2026-12-27T20:17:29Z",
+  "ad95e43bbabf2273": "2026-12-27T20:17:29Z",
+  "29a851f4e558c66d": "2026-12-27T20:17:29Z",
+  "f0f8245960274583": "2026-12-27T20:17:29Z",
+  "a257debee59b93ed": "2026-12-27T20:17:30Z",
+  "8388d94b7c1aa713": "2026-12-27T20:17:30Z",
+  "fc75ab3289841afb": "2026-12-27T20:17:30Z",
+  "057f2442302c606e": "2026-12-27T20:17:30Z",
+  "ff70a9a0e8691642": "2026-12-27T20:17:30Z",
+  "4a63b0f312017470": "2026-12-27T20:17:30Z",
+  "4a53b3cd12814b68": "2026-12-27T20:17:30Z",
+  "69f0948a23e8cc15": "2026-12-27T20:17:30Z",
+  "8250edcd94467c5f": "2026-12-27T20:17:30Z",
+  "1829b34c4596a590": "2026-12-27T20:17:31Z"
  },
  "pool": [
   {
@@ -4571,18 +4592,6 @@
    "region": "brasil"
   },
   {
-   "id": "60a1c725c19a4f9a",
-   "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
-   "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
-   "summary": "A atleta Letícia “Lelê” Villar retornou ao Brasil neste domingo (27), após ter sido expulsa com outros cinco brasileiros que estavam detidos na Rússia. Em nota, o governo brasileiro informou que extraditou um russo que cumpria pena no Brasil desde 2023. A nota diz que a decisão de expulsar os brasileiros foi tomada após análise dos casos pelas autoridades russas e tratativas entre as diplomacias dos dois países . Notícias relacionadas: Vanessa Dolce de Faria será secretária-geral do Itamaraty. Rússia bombardeia Kiev com mísseis logo após trégua de Natal. Governo e Justiça reconhecem erro na pr",
-   "date": "2026-12-27T18:56:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "843172464884bbc7",
    "title": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros",
    "link": "https://www.bbc.com/portuguese/articles/cr622qg2371xo?at_medium=RSS&at_campaign=rss",
@@ -4603,18 +4612,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fb689ef6424ba5fb",
-   "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNjZfR05KUVlKbzh6dDdkMm14SFQzbE1VMURQelFHZlRfN1NaMDBYVG1zWGxmbDhWZVlJOXJkR1VfVWV4dGZzZHdpWTJfN2FraEgzQ0tJZm9sMWVWeXhCaklyWTdJU0tVV2FudlBnOU1jU3FvMlZmYjBsb3dkZXdGamFJZU9IcFlUTVVvNmdwZTJjQnFCZHFsbWVFT1lzbE5wRnJvMW1n?oc=5",
-   "summary": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia SpaceMoney",
-   "date": "2026-12-27T19:16:59Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -4708,42 +4705,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZjZyVEZmbkxCUHVSTDJwd21HQkFmYkFWZHpuS1J3VnhfZk05WUREb21kSy1UOWIyb1BMOXVTemJLR1lZS2VQNTBHV1d1TkdodFZ3R1YzcTI5YVJmUHd3bUowM0pEVW04OWJvRnN3SC1fQ3N1UjJrX1VQdGZFY1FRODlhTm83STBs?oc=5",
    "summary": "Pequenos negócios enfrentam nova fase tributária em janeiro SpaceMoney",
    "date": "2026-12-27T19:48:06Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "40c8d05bf05b6b91",
-   "title": "RedMagic 12 Pro ou Astra 2: celular ou tablet para jogar",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3c1eFhncmpXNWU2Sm90TWRPNXU3TnA4QWRiTWFDeUJENjJZc1M4ZWJub1VKOWxBTmVTYXpIY19uWEtXT1hpOWg4SjFZSEJiRkdKZXRNVmdmVWFwMng4UC1KZjFXYWp2ZnBlXy02LUJhRnpvcnNKZlE3MDZtQjhJNHh5a21hUkVDcTNwSldlVQ?oc=5",
-   "summary": "RedMagic 12 Pro ou Astra 2: celular ou tablet para jogar SpaceMoney",
-   "date": "2026-12-27T19:51:59Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4b7264d7fabfd1f0",
-   "title": "Microsoft libera GPT-6.3 Astra e Claude Opus 5.6 a usuários",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZQkh4YkhCeHd4bjNrdGJDZkQ3cXk0VEUzY3JuZDZtTXByRTB1S19BQUREbF9NRUVqNmtJelhQT1BWWklhak9LUzVMcV9jSzNjYzMyMGNqaG9ZQnhpeEl2a0RlVjNmVFE4VndEVkJkSzNKOGY3b250XzVEdjBUcnc?oc=5",
-   "summary": "Microsoft libera GPT-6.3 Astra e Claude Opus 5.6 a usuários SpaceMoney",
-   "date": "2026-12-27T19:43:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "72d73828dfaf08b0",
-   "title": "Gemini passa a barrar pedidos para quebrar criptografia",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc0RmUFN2Wlg2blRHZURIYzRxZ04xMnJIM3pEQ2x1azBqVk1ZeTlyNnVGTThrTndQSmxRcXVBUl9HVXIyMGt4ZnZiSTlLOVFMNElZaVVWejdpaG9SWm1ydlZXY0NuQl9CeVd6SXJIOXNDRmVkWnFjRlBUN1JyVnJGNlNnVWs?oc=5",
-   "summary": "Gemini passa a barrar pedidos para quebrar criptografia SpaceMoney",
-   "date": "2026-12-27T19:42:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -4869,9 +4830,105 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "d11c815504ee353f",
+   "title": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+   "link": "https://www.infomoney.com.br/mundo/onda-global-de-ataques-ciberneticos-com-ia-coloca-bancos-em-alerta/",
+   "summary": "Invasões atingem instituições financeiras de diferentes continentes, elevam custos de segurança e preocupam bancos centrais pelo risco de interrupção de pagamentos The post Onda global de ataques cibernéticos com IA coloca bancos em alerta appeared first on InfoMoney .",
+   "date": "2026-12-27T20:13:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4245afeec91197ea",
+   "title": "Choose your Reuters membership",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOUnpWQlA4QWVTN2dFTnRKSUlLbzBvTlBGaTViNDJKcmhVLVdVMVBQd3M1d1d6V2pFYUNpZFRoem44LW56cjBLTHJjallESWJpc1Rpb0dESS1XX0J1bG95T2FTbVAzWG1XNklxUXNVQU5yQUFzR1ctVzc2MGoydUE0MXZtejVBZGI4X1JUTmg2MkVNUWdXb2FXbHJMY0FaakJWT1pJMDNDSUVOOUUzNkIzOUVIOUdMV29EZVl2b3ZmQmhIWVdWdGE0ZW9UcFlKa1F5ajJQSHc3WUlpdGlxb3hGZk5DaC1iYXUxdUhRenhmN2d0OTIxQW9md1RWZld6SjR1YkJPbDZIcFZrSC1XUzRsbkJDb3lPSmIzT1RQRlpXR1FjN2VGRFUyZXcxZlRxSXN0dTg2ZDNMYzhUYXRTOWo2MzlDRXk4cXZDOFRRNkhMM25JQWJGaWRrQkxDOXp6eXZUMXJpSHBWM2ZFanRXNEhqYk14U3pHM3M?oc=5",
+   "summary": "Choose your Reuters membership Reuters",
+   "date": "2026-12-27T18:26:23Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "51ac8a207fea8b11",
+   "title": "Serbia's Saicic set to win presidential vote-pollster",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+   "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
+   "date": "2026-12-27T20:06:08Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ad95e43bbabf2273",
+   "title": "Jets QB Geno Smith (knee) ruled out vs. Patriots",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUy1mN1hwOGZ5THBmWnc5ZkJHMkFtWGlvX3I5andKQ09BOUJMT1RjdUtuN0ptdXA2VjdRcWpRNkpOT3YwM1dtb0hxc1RlYU1odW5oM0VGRnY2cWlOaXVNZ0RwZVZoVlh2bFFUU2xlVnNNLTBfaDVPNFZtcDlGdjhiT3RSbTRwOENyWlNMVHJfU3pKbE1vbmdsSA?oc=5",
+   "summary": "Jets QB Geno Smith (knee) ruled out vs. Patriots Reuters",
+   "date": "2026-12-27T20:05:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "29a851f4e558c66d",
+   "title": "Sirens F Katelyn Roberts has suspension rescinded",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2RMNXN1X054Tk12M2hURTJiQnBURmFoblE3MFVKM0Uzb1RtbEQtM2xFMWU4bmdzLVNIeF9NRzhvNExKdGl4QTF2cjlHRWRfQjhRYTNSQUNVcnhhWmxoM0FVZVl0TUxYWG15QVJ5WlpjVjNob3YxNkdaMnU5SlV4bEVIZzUtUE1jYUJmb082YVR5RjdGM0VrWmxsRUlvQQ?oc=5",
+   "summary": "Sirens F Katelyn Roberts has suspension rescinded Reuters",
+   "date": "2026-12-27T20:04:45Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f0f8245960274583",
+   "title": "Cuba’s power struggle: Blackouts plague Havana as economic crisis deepens",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanBTOExSYjN6RzZYMERMTDRfUV9mWVR5MkVpUHNCRjVTenhjMEFhRVVhcC1KX1JmYWFESnRPSmVEbGpmRUNrLVB2QXVxWVBFLUMxLVRyNC1EcE1GQTlMUE1NSlNLZGV5SkdzbFJGMngzRkR6ai1sM2k4TmgwckR4YlZsS3Q3ZGhLekxGeW1qcHVxWVNscHZFVnhnaTJITnU5NW9tT0ctSVlIT3prMFlRNXBnMA?oc=5",
+   "summary": "Cuba’s power struggle: Blackouts plague Havana as economic crisis deepens Reuters",
+   "date": "2026-12-27T19:50:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8388d94b7c1aa713",
+   "title": "Kalani Sitake has No. 8 seed BYU dancing its way into Peach Bowl against No. 1 Georgia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeWczYXZIU3UtaTNMSHpLUllXS1pvNjBUM2d5T1cwNW83WnFibFF0RFRFQURwRVJyUmxaUl9EdzBZNmJ2M3lWT2U1dHpTbTgxeUVOMVZsUEdqQXNVdi1sRFItMG9LbWFvZHp4NnhqbThNeTlCZjVwT1ZuX2dBVm1NVjBQeENzV0R4YXYydGduWDRoNFU?oc=5",
+   "summary": "Kalani Sitake has No. 8 seed BYU dancing its way into Peach Bowl against No. 1 Georgia AP News",
+   "date": "2026-12-27T20:12:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "fc75ab3289841afb",
+   "title": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjFYbTZwdXBOQzFyS1Ywd3VIUmh5WlF4OGozMkpwZjJSUFRVYW9UOEVPVFdVa0xydDh5aFVpZ3NnWDk1MXNKRHFjNVUwdFJaQTRKYktMOWoybkJJelp5dk5QQXFSa2FBLXBaS0FYeXFhOHFLczNWYTJfdjU2ejlRVFEwRnFtMXZwU3Q0alhCMTM4Ymc?oc=5",
+   "summary": "Wembanyama ruled out of Spurs' matchup with Hawks after spraining ankle in game vs. Knicks AP News",
+   "date": "2026-12-27T19:00:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-27T20:09:02Z",
+ "ultimo_ciclo": "2026-12-27T20:18:17Z",
  "rejeitados": [
   {
    "em": "2026-12-15T22:25:40Z",
