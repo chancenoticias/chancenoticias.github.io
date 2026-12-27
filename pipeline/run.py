@@ -246,6 +246,11 @@ def ciclo():
         for _, cid, g, d in candidatos[:MAX_STORIES]:
             if ai.remaining() < RESERVA_COMENTARIOS + 4 or ai.uso["chamadas"] - inicio >= teto_ciclo:
                 break  # o que ficar no "pool" é avaliado no próximo ciclo
+            if getattr(ai, "_gemini_fora", False) and (getattr(ai, "_cf_fora", False) or not ai.cf_token):
+                # só restou o Groq (modelos menores, material cortado): redação e revisão ficam fracas demais.
+                # Melhor esperar: os candidatos continuam no pool para o próximo ciclo.
+                log("  redação adiada: só o Groq disponível; candidatos aguardam o próximo ciclo")
+                break
             try:
                 titulo = g["itens"][0]["title"]
                 log("checando:", titulo)
