@@ -97061,5 +97061,118 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "ibovespa-vive-ano-de-extremos-em-2026-co-355197",
+  "slug": "ibovespa-vive-ano-de-extremos-em-2026-com-recordes-e-circuit-breaker-355197",
+  "publicado_em": "2026-12-28T10:25:05Z",
+  "atualizado_em": "2026-12-28T10:25:05Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "juros",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "InfoMoney e SpaceMoney",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ibovespa vive ano de extremos em 2026 com recordes e circuit breaker",
+   "linha_fina": "Principal índice da Bolsa brasileira ultrapassou 200 mil pontos, mas também registrou forte tombo após as eleições presidenciais.",
+   "corpo": [
+    "O Ibovespa viveu um ano de volatilidade acentuada em 2026, marcado por recordes históricos, forte entrada de capital estrangeiro e oscilações intensas impulsionadas pelo cenário político e econômico. No início do ano, embalado pelo fluxo de investidores internacionais e expectativas de queda de juros, o principal índice da Bolsa brasileira superou pela primeira vez a marca de 200 mil pontos, alcançando recordes sucessivos.",
+    "A dinâmica mudou com a proximidade das eleições presidenciais, elevando a percepção de risco e a volatilidade. O ponto de inflexão ocorreu em outubro. No primeiro turno, realizado em 5 de outubro, o Ibovespa disparou 7,70%, aos 206.911,89 pontos, registrando sua maior alta diária desde março de 2020 após o senador Flávio Bolsonaro (PL) terminar a etapa à frente do presidente Luiz Inácio Lula da Silva (PT).",
+    "O cenário virou no segundo turno com a reeleição de Lula. No pregão de 26 de outubro, o Ibovespa despencou 13,88%, acionando o mecanismo de circuit breaker na abertura pela primeira vez desde a pandemia de Covid-19 e acumulando queda de até 17% na mínima do dia. O dólar subiu 8,21%, a maior alta diária desde 1999, fechando a R$ 5,415, enquanto os juros futuros e os títulos soberanos sofreram forte pressão.",
+    "Apesar dos tombos e das incertezas fiscais que voltaram a pesar no final do ano, o mercado passou por recuperações pontuais sustentadas por anúncios da equipe econômica e pelo comportamento externo. Em 23 de dezembro, último pregão antes do Natal, o índice encerrou em alta de 0,63%, aos 166.987,43 pontos, acumulando valorização no ano."
+   ],
+   "por_que_importa": "As oscilações extremas na Bolsa e no câmbio afetam as condições de crédito, o custo de captação para empresas e a percepção de risco fiscal do país, influenciando diretamente os investimentos estrangeiros e domésticos.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "A efetivação das diretrizes fiscais e a condução da política econômica pelo governo no novo mandato."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-28T10:00:00-03:00",
+     "texto": "Retomada das negociações na B3 em 28/12/2026 após o feriado de Natal."
+    }
+   ],
+   "entenda": [
+    "O circuit breaker é um mecanismo de segurança da Bolsa de Valores que interrompe temporariamente as negociações quando o Ibovespa cai além de um limite preestabelecido, com o objetivo de conter pânicos generalizados no mercado."
+   ],
+   "contexto": [
+    "Entre o primeiro e o segundo turno de 2026, o Ibovespa acumulou alta de 6,9%, ganhos que foram devolvidos na sessão posterior ao resultado das urnas."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian Stock Exchange experiences extreme volatility and record highs in 2026",
+   "linha_fina": "Benchmark Bovespa index crossed 200,000 points but also triggered a circuit breaker following the presidential election runoff.",
+   "corpo": [
+    "Brazil's benchmark stock index experienced a turbulent year in 2026, characterized by successive record highs, foreign capital inflows, and sharp fluctuations driven by political and economic shifts. Early in the year, the market rallied as international investors sought alternatives, pushing the Bovespa above 200,000 points for the first time.",
+    "As the presidential election approached, volatility increased. Following the first round on October 5, the Bovespa surged 7.70% to 206,911.89 points, its largest daily gain since March 2020, after Senator Flávio Bolsonaro finished ahead in the initial vote.",
+    "The outcome reversed after the runoff election of President Luiz Inácio Lula da Silva. On October 26, the Bovespa plummeted 13.88%, triggering a circuit breaker for the first time since the COVID-19 pandemic, while the Brazilian real dropped 8.1% against the US dollar in its steepest daily decline since 1999.",
+    "Despite fiscal concerns and late-year pressures, the index registered intermittent recoveries driven by announcements regarding the economic team and external market performance. By December 23, the index closed up 0.63% at 166,987.43 points ahead of the Christmas holiday."
+   ],
+   "por_que_importa": "Extreme market swings impact corporate borrowing costs, credit availability, and sovereign risk perceptions, directly shaping domestic and foreign investment flows.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The implementation of fiscal guidelines and the execution of economic policies by the administration."
+   ],
+   "anote": [
+    {
+     "quando": "2026-12-28T10:00:00-03:00",
+     "texto": "Resumption of trading sessions at B3 on December 28, 2026, following the Christmas holiday."
+    }
+   ],
+   "entenda": [
+    "A circuit breaker is a market safety mechanism that temporarily halts trading when the benchmark index drops beyond a predetermined threshold to contain widespread panic."
+   ],
+   "contexto": [
+    "Between the first and second rounds of the 2026 election, the Bovespa advanced 6.9%, gains that were entirely erased in the single session following the runoff results."
+   ]
+  },
+  "chapeu": {
+   "pt": "Mercados",
+   "en": "Markets"
+  },
+  "empresa": null,
+  "tags": [
+   "ibovespa",
+   "bolsa",
+   "mercado",
+   "eleicoes",
+   "dolar"
+  ],
+  "entidades": [
+   "Luiz Inácio Lula da Silva",
+   "Flávio Bolsonaro",
+   "B3",
+   "Banco Central"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Ibovespa em 2026: de 200 mil pontos ao circuit breaker",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTi1hLUoxbks2elhRMEJNcWFRZEVPeGd2WlBPZmFIZDNLaXcyaklyNDFVSTVKS2Q3SEVTV2hVZ3JMVVBqckw0dUZoVWd4NUpIdzM0bWRzemxQRDZOSHFES292MFkwNzJBVVBnT25mRUVCcjZHMC1vTVNVYkRhZWJaLWtUS0ZiUVRKRjkxYW95ZUV5ZHZOYkRuWnQtRHVVNUo2UldTakR0cExZa2EybWNETXJ3?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026",
+    "url": "https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Da euforia ao circuit breaker: os momentos que marcaram o Ibovespa em 2026",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX0NZeTdFYU1yd3VrN01IR2hGWFFCUDJYanFXQW5YTWlWMThOM3B5VGZ2d3dvYUZrb2VreHdaM1VueXVXOUJLbzRpd2lmd1JaTUpaQUIwNU5xV0VUNmluRk9neUJ0VjhZSUFsamtFM0hSX2ZKeFJERzEweTgzNXB2V3dQR2pDSWU0eWpTTkwxbkFhYWdpNWZadHNSMFVPTjlQZUdGRmwzNlJldndKWGYxclNR0gG3AUFVX3lxTE1FQUlINEg3clo5M3pVZzZwYVpOelp1bkJGejVHWXpNR1NucGg5Z0RnWFVHZ0hJcXBkNDk5Yy15aFhaWEQyTFBUQWRiekIxSXE0dDBMaUw0anNpSTRjdmNWVXlmTkRBSUMzbDIxdGZoWTA5NV9td1pNOU93RUNyVXNJOG1EQmgycU90Y1ROSkstcm9VOXFHU2VTaDlKOUhoYUd2RFpZckJqVE9VMW1tQXVFbHhHTEpVWQ?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
