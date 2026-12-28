@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-28",
-  "chamadas": 30,
+  "chamadas": 35,
   "com_busca": 2,
   "por": {
    "triagem|groq": [
-    17,
-    323688,
-    71325
+    21,
+    382240,
+    87305
    ],
    "verificar|lite": [
     2,
@@ -33,6 +33,11 @@
     1,
     5570,
     20
+   ],
+   "redigir|groqf": [
+    1,
+    4627,
+    1682
    ]
   }
  },
@@ -4691,7 +4696,26 @@
   "d9174d62160d549b": "2026-12-28T11:53:44Z",
   "7bcc4ba380646d88": "2026-12-28T11:53:44Z",
   "a0eabf88adb883c1": "2026-12-28T11:53:44Z",
-  "ad7814d030810135": "2026-12-28T11:53:44Z"
+  "ad7814d030810135": "2026-12-28T11:53:44Z",
+  "c20e6decb2642239": "2026-12-28T12:02:25Z",
+  "6e9065e6cd35380d": "2026-12-28T12:02:27Z",
+  "8f7073d457620234": "2026-12-28T12:02:30Z",
+  "9c1fb1b9142d504b": "2026-12-28T12:02:30Z",
+  "ffb587758d38402f": "2026-12-28T12:02:30Z",
+  "64b1614793d53459": "2026-12-28T12:02:30Z",
+  "b2e22c3e08e4d608": "2026-12-28T12:02:31Z",
+  "d5703b61f76176a9": "2026-12-28T12:02:31Z",
+  "e5d51fd366208332": "2026-12-28T12:02:32Z",
+  "6f7ed3a3280644ae": "2026-12-28T12:02:32Z",
+  "aa0ba74dafca091e": "2026-12-28T12:02:32Z",
+  "4731f2e1db51672a": "2026-12-28T12:02:32Z",
+  "5365468fe1259e3d": "2026-12-28T12:02:32Z",
+  "f0a99553583582e5": "2026-12-28T12:02:32Z",
+  "f8faccef7de1c854": "2026-12-28T12:02:32Z",
+  "3f914a5602036e5e": "2026-12-28T12:02:33Z",
+  "311b3f1f5a65f231": "2026-12-28T12:02:33Z",
+  "c8e9350f63f2dd5b": "2026-12-28T12:02:34Z",
+  "c9a771a1d374e92a": "2026-12-28T12:02:34Z"
  },
  "pool": [
   {
@@ -4729,18 +4753,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "b09bf22b9e79acca",
-   "title": "Bitcoin perde força após o Natal e ronda US$ 48,5 mil",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0N1YWhoNGtqblRIMG1lZ25FZld5YW5DcUNPNERFb2tqT2YtbmlGSDE0aUo0UTF2amhuUFB5VFd4NGFoVW5sNHl0YWVlQkRBSEp6Zm50ZlNUN1dzT0E3Zk9hdWpJVU5INm1tVDlUZ0h3RHVWaGRNNTdtSDU1LWxoWi1nUWQwd0JRaGFDdEwzZi1fSUR4MzEw?oc=5",
-   "summary": "Bitcoin perde força após o Natal e ronda US$ 48,5 mil SpaceMoney",
-   "date": "2026-12-28T03:56:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "49292be49b48640e",
@@ -5168,18 +5180,6 @@
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
    "summary": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club.",
    "date": "2026-12-28T05:19:36Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ba2a2124df203590",
-   "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
-   "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss",
-   "summary": "The US president resumes attacks on the central bank, demanding lower interest rates.",
-   "date": "2026-12-28T03:55:21Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -8629,9 +8629,237 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "c20e6decb2642239",
+   "title": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
+   "summary": "A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. Os números foram divulgados nesta segunda-feira (28) pelo Banco Central. Ao mesmo tempo, o uso do cartão de crédito rotativo atingiu a marca inédita de R$ 425 bilhões até novembro, já superando todo ano passado (recorde anterior). O aumento da inadimplência, do endividamento e do uso do cartão de crédito rotativo acontecem em meio a um patamar ainda elevado da taxa básica de juros da economia. Fixada pelo Banco Central para conter a inflação, a Selic está em 13,75% ao ano. Em t",
+   "date": "2026-12-28T11:55:20Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6e9065e6cd35380d",
+   "title": "Drones e mísseis de Cuba podem atingir os EUA? O que se sabe sobre o arsenal da ilha",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/28/o-que-se-sabe-sobre-o-programa-de-drones-e-misseis-de-cuba.ghtml",
+   "summary": "Trump afirma que 32 bombas foram lançadas em Cuba O programa de drones e mísseis de Cuba entrou na mira dos Estados Unidos. O governo de Donald Trump afirma que a ilha vinha desenvolvendo armas capazes de atingir o território americano e usou essa suposta ameaça para justificar o ataque militar realizado nesta segunda-feira (28) contra instalações no porto de Havana. Apesar das acusações, pouco se sabe sobre o tamanho e a capacidade real do arsenal cubano. Informações da inteligência americana indicam que o país adquiriu centenas de drones militares da Rússia e do Irã nos últimos anos. No enta",
+   "date": "2026-12-28T11:57:51Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "8f7073d457620234",
+   "title": "'Ameaça à paz' e 'ato de agressão'; veja reações ao ataque dos EUA a Cuba",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ameaca-a-paz-e-ato-de-agressao-veja-reacoes-ao-ataque-dos-eua-a-cuba.shtml",
+   "summary": "O presidente dos Estados Unidos , Donald Trump , disse nesta segunda-feira (28) que os Estados Unidos lançaram um \"ataque militar de precisão\" contra Cuba e destruíram uma instalação militar na capital do país, Havana. Leia mais (12/28/2026 - 08h58)",
+   "date": "2026-12-28T11:58:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "9c1fb1b9142d504b",
+   "title": "Brasil condena ataque dos EUA a Cuba e fala em 'violação do direito internacional'; veja repercussão",
+   "link": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
+   "summary": "Itamaraty pede fim imediato das hostilidades; México, Irã e Rússia também criticam ação, e na Europa há de condenações a apelos por contenção",
+   "date": "2026-12-28T11:55:59Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "ffb587758d38402f",
+   "title": "O que fazer para pedir o saque do FGTS sem pisar em uma agência?",
+   "link": "https://www.infomoney.com.br/minhas-financas/como-pedir-saque-fgts-sem-pisar-agencia/",
+   "summary": "Os trabalhadores com direito ao FGTS podem resgatar os valores pelo aplicativo The post O que fazer para pedir o saque do FGTS sem pisar em uma agência? appeared first on InfoMoney .",
+   "date": "2026-12-28T12:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "64b1614793d53459",
+   "title": "Itamaraty: Brasil condena ‘nos mais veementes termos’ ataques dos EUA a Cuba",
+   "link": "https://www.infomoney.com.br/mundo/itamaraty-brasil-condena-nos-mais-veementes-termos-ataques-dos-eua-a-cuba/",
+   "summary": "Itamaraty destaca que avanço é grave violação do direito internacional e que o Brasil rejeita qualquer tentativa de ingerência em assuntos internos The post Itamaraty: Brasil condena &#8216;nos mais veementes termos&#8217; ataques dos EUA a Cuba appeared first on InfoMoney .",
+   "date": "2026-12-28T11:59:25Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b2e22c3e08e4d608",
+   "title": "Mercado eleva projeção de alta do IPCA de 2026 para 5,21% e reduz do PIB para 1,67%, aponta Focus",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdUg2VWxwUVh0alRQX1duS2ZEUFA2NHRuUGFuRzRHTjBGV1phQ1pIeVlDV3plZVNvc2xlLVdyNTR2SFg5YWt2a3VtREM3eGNzd3ZZb3BaVXRDXzNKb280TzJ4UUZvekxUSXdBeFNFWHR2eDN4eE9CeUxId2Y5eEhkM3dQY2xqTnpGSFhKYjdvMVR1d0tvVVJoOEhCT2k5VTB2RDA3Ym54VDFNdGNVWVZ1U0tHYkRWSGZ3RVRyb1NhTlktcEtzWTJwVUUxOUNMaTFmZmdvdlhUMzNXbkpFSXJ5R1BOUm81YWF0aUItejBoU2MwRjlo0gGDAkFVX3lxTE8ySlp3dUpaZ2k1UVVGVnpILUQ4MEFLblIxVWhaV3djV2V1dmZKeVVWalhvb0lwV1F3cXNzWjVpWTBscmtqd3BRUmtfUVlkajF1Y2tSM1N1ZXZTT2htUHBGeThMOU5iX2N3ZzA2NGNSTnY2WDY1bU9Ca0N6M3N4bUVwRC00eWFaamdybHZBN3pNWEQyVUtCXzl3NDR2ZERzNndHcEtkM0w0TFE1aThrZjVZTWdabldCWkRzSzJTRG5TcG1pXzdlemFDel9VMFprak5XbmhSMEZuZUZrSlVzaV9DNlZxNlFpYWhDWWR0aEdpa0pCWnZFNDY3WmNLendDbUJUdXM?oc=5",
+   "summary": "Mercado eleva projeção de alta do IPCA de 2026 para 5,21% e reduz do PIB para 1,67%, aponta Focus Valor Econômico",
+   "date": "2026-12-28T11:49:42Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d5703b61f76176a9",
+   "title": "Startup francesa de IA Mistral sofre incidente de segurança em ambientes de teste",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMFB3ZFFkR2R0aTRvdHpEWVgtVEdsNF84RUhSSHl4U09pMnVhcmNpOGFadDJrY2tJb1ZnLURhendyZktaNXZ0b3NzS0JIVS0xSmtnc1VjdzdkQU9GN3YwdDZmMmtLYTZXcFBJWXdBQXRwSTRRU1M4dVpoOEVkUUttUFRqVUFzZm1CbFkzX3NGb0hTckxrVFM2NTd6UDU2OEs1SHBfc2FMTjlLZVlvZGUyd2NmdWZ5d1VkZmtFUk04YXV5dEc4cWFIaVNYeE9aN3FzVjgxedIB4wFBVV95cUxPeHhtVElBc2JwMEVQdkk1alNIT2RHZnlyRTZqTUhwQmFMRjFTSUR2SXRpaXROT3NZS05ERXp2ZUFQM1otMnM0c3ZaYjIzY0pKdjRNUGFraGY4Y1pjTlpxY2toNU1LY1RGN0IzNXdteEcyZnJSTDVPRnJEbGV0ZFhuMngwOFJQVjhLX3J6ZnZDdlVYNkp2LWplVWlZbEJJbjhlTnp2S2dCWXQwX3picXlJaUFnLWY5RHc2S0l2U0cxWG1heHZyTDI5UGNSRG9Qaks4bVR2MVN2QWkwdENGT1dxV1lIYw?oc=5",
+   "summary": "Startup francesa de IA Mistral sofre incidente de segurança em ambientes de teste Valor Econômico",
+   "date": "2026-12-28T11:55:17Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e5d51fd366208332",
+   "title": "Ibovespa na semana sobe 1,17% e dólar recua a R$ 5,65; veja a agenda até a virada",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pVUtrcVZ5OXdYb3ZhMTI0dDJkTlBNLVdiT011ejB2NzA4YkEwdE4tMkVaZ2EzN1BsTEhUdEQ3dlNCOG51QzUwSmpJOVJRdXgyemdXeFhkRHNuX3pydEZ1bUJyZzZzVlExZGpiODBR?oc=5",
+   "summary": "Ibovespa na semana sobe 1,17% e dólar recua a R$ 5,65; veja a agenda até a virada Paranashop",
+   "date": "2026-12-28T11:53:52Z",
+   "publisher": "Paranashop",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6f7ed3a3280644ae",
+   "title": "4980.JNF - | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oVElVbEkwRV9KZDN0SjE1dEFhZ3psekw4ekZaVEdnTzE4b3h4UmpUZmUwYzFFa1ZCeTBTT3BPSjdrcWh1bENWZUNkUDQzVDViOXpKR2gzQ1FHV1hsTHhFNDJvTjlWbGdaeHk1ZFhDaGlwanNJVVBGX2ZB?oc=5",
+   "summary": "4980.JNF - | Stock Price & Latest News Reuters",
+   "date": "2026-12-28T10:09:59Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "aa0ba74dafca091e",
+   "title": "Lara Exploration Ltd (LRA.SG) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85LWpSNGxNN2k1TGZIM2JoSHlzTFZuQ2lGdWF5bmt5R21SRzFYTk1MUHA5VkpvRjNtLUFHTmQtT0VhWURWdVhmQUdfMU5zeXVZdms2Z2pQYU5idHBwNEE?oc=5",
+   "summary": "Lara Exploration Ltd (LRA.SG) | Stock Price & Latest News Reuters",
+   "date": "2026-12-28T10:09:56Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4731f2e1db51672a",
+   "title": "Lippo Karawaci Tbk PT (LPKR.MU) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2c01PcWxlXzEzTlp2WVMydmRZa2U2TGRsVF90amFiX0sxZmcwTUFQZFhheWN3V3pQcU93MjFyb0VEcVhiWktpOEJvTmhLZGpldldOUXAxSWNyRURtSkZvU1U5b3FjekxQX05vSA?oc=5",
+   "summary": "Lippo Karawaci Tbk PT (LPKR.MU) | Stock Price & Latest News Reuters",
+   "date": "2026-12-28T10:49:50Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5365468fe1259e3d",
+   "title": "Sherritt International Corp (Toronto) (S.TO) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55Q2h1Zm9vRUdZOHdyN2RpUDJsM1U3QkZyc0xKWnJobGZlNUpsT081WTZ6T0VWS2xZMHpGMGxDUGJzVEt4UjFfcnkzM21aOWVJTWlnMUE4OWRJaFE?oc=5",
+   "summary": "Sherritt International Corp (Toronto) (S.TO) | Stock Price & Latest News Reuters",
+   "date": "2026-12-28T10:25:34Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f0a99553583582e5",
+   "title": "Reuters Misinformation Monitor",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQT1EyanIyWmlBSGRqclpSRmJvd2ZzZGdRcEp5alJBTHJLNEl1V2tzUGhZRGI5eWlmSnZyNF9GZFE2Z25wWHNYd0I1VU5PRVNDUHZ6TEYyRk1UWjA1OF9VZVh1ek44RjR0T0JDbHFwTHkta0s2YmJidUpDcmNOb05YNVZiLTFuM0RFZGtCOE13RWpLV045SVNBTTBEcnV5MEV2OHRvQ2tHZXZ1NW5WN3pBUGRKVHE1R1l4M0NBeWI0Qm9EM2UwM01JUkdvYTB0dmZUMkNJbFJzakhkMk13UWw0bmJtTFEtOFpWWWZKQjdGMjlpRjZfbnF5WTZmY2RYR01adV9iNWZra3A2WUp2cF9ZekNR?oc=5",
+   "summary": "Reuters Misinformation Monitor Reuters",
+   "date": "2026-12-28T10:45:50Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f8faccef7de1c854",
+   "title": "Lufthansa cabin crew reject proposed labour deal, union says",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0dqNm5ncHV5RWRiYU9BQmlZODNuTS1YbUxDLXpqV1lwTWVmUVotMFFPYzlDODh6RDIwQXVXN1V3ZEZYYlV4YTlLeHFwNkJLaTlxV3I2UzA0TDhkYkFIWUUwaWFiVnhEYThJTDl4eFVCMEF4aXJJZll1alRNbWxoLXB2M3pTYXo2MTROU2cta3hrZnNLNThwWl9lNXp3djNGUFRERUFON1g4T2gzY2FBZGFR?oc=5",
+   "summary": "Lufthansa cabin crew reject proposed labour deal, union says Reuters",
+   "date": "2026-12-28T11:51:25Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "3f914a5602036e5e",
+   "title": "Here’s what to know about the US military strikes on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+   "summary": "Here’s what to know about the US military strikes on Cuba AP News",
+   "date": "2026-12-28T11:48:20Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "311b3f1f5a65f231",
+   "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVzZMY3pyUVJMckhXYnJBaWxILXZQb2JLRGxxeDhfMlJ2alcxaE5NTVNkRzktaGJMbnRTdjE1VmtVVVZNd0lhVWp2M1BXWDZPMmZYNFUyYlZyNzNOY2hxc2VfWm53Ni1VN2gtVlBzYy1oQnVDSkpyS1R0bDZGR1dMZEFjcWkzYkxoRDVWd0stdDNfX2Rz?oc=5",
+   "summary": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them AP News",
+   "date": "2026-12-28T11:00:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c8e9350f63f2dd5b",
+   "title": "Google just pulled off a surprising AI comeback. Here’s how.",
+   "link": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+   "summary": "After missed deadlines and a selloff in Alphabet shares, Google’s Gemini models are back in the AI race — for now",
+   "date": "2026-12-28T12:00:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c9a771a1d374e92a",
+   "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+   "link": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+   "summary": "Lack of fuel shuts off generators at two of enclave&#039;s main hospitals, putting patients at risk.",
+   "date": "2026-12-28T11:53:44Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-28T11:58:28Z",
+ "ultimo_ciclo": "2026-12-28T12:05:09Z",
  "rejeitados": [
   {
    "em": "2026-12-16T06:18:37Z",
@@ -12682,7 +12910,8 @@
  "ia_fora": {
   "flash": "2026-12-29T08:00:00+00:00",
   "lite": "2026-12-29T08:00:00+00:00",
-  "cf": "2026-12-29T00:00:00+00:00"
+  "cf": "2026-12-29T00:00:00+00:00",
+  "groqf": "2026-12-29T00:00:00+00:00"
  },
  "giro": {
   "2026-12-27": {
