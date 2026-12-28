@@ -37,7 +37,8 @@ class Gemini:
         self.cf_modelo = os.environ.get("CF_AI_MODEL", "@cf/openai/gpt-oss-120b")
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
         self.estado_fora = state.setdefault("ia_fora", {})
-        self.gh_token = os.environ.get("GH_MODELS_TOKEN") or ""
+        # GitHub Models: em 28/12/2026 a API respondia só "OK" (sem modelo) para esta conta; fica desligado até voltar
+        self.gh_token = (os.environ.get("GH_MODELS_TOKEN") or "") if os.environ.get("GH_MODELS_ATIVO") == "1" else ""
 
     def remaining(self) -> int:
         return self.daily_budget - self.uso["chamadas"]
@@ -48,11 +49,11 @@ class Gemini:
     ROTAS = {
         # gh41 = GPT-4.1 e gh4o = GPT-4o (GitHub Models, ~50 pedidos/dia cada); gh41m = GPT-4.1 mini (~150/dia).
         # O GitHub Models é grátis pelo próprio token do GitHub Actions, mas aceita só ~8 mil tokens de entrada.
-        "revisar":   ["flash", "gh41", "lite", "gh4o", "cf"],   # qualidade acima de tudo; nunca o Groq
+        "revisar":   ["flash", "gh41", "lite", "gh4o", "cf", "groqf"],  # groqf = só modelos fortes do Groq
         "realidade": ["flash", "lite"],                         # busca do Google só existe no Gemini
-        "redigir":   ["lite", "cf", "gh41m", "gh4o"],           # nunca o Groq
-        "ampliar":   ["lite", "cf", "gh41m"],
-        "atualizar": ["lite", "cf", "gh41m", "gh4o"],
+        "redigir":   ["lite", "cf", "gh41m", "gh4o", "groqf"],
+        "ampliar":   ["lite", "cf", "gh41m"],                   # ampliar é opcional: sem IA forte, não amplia
+        "atualizar": ["lite", "cf", "gh41m", "gh4o", "groqf"],
         "verificar": ["lite", "gh41m", "cf", "groq"],
         "triagem":   ["groq", "gh41m", "lite", "cf"],           # classificação curta: poupa o Gemini
         "mesmo_fato": ["groq", "gh41m", "lite", "cf"],
@@ -95,9 +96,9 @@ class Gemini:
 
     def _configurado(self, p):
         return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta),
-                "groq": bool(self.groq_key)}.get(p, bool(self.gh_token))
+                "groq": bool(self.groq_key), "groqf": bool(self.groq_key)}.get(p, bool(self.gh_token))
 
-    PEQUENOS = ("groq", "gh41", "gh41m", "gh4o")  # aceitam pouca entrada: material precisa ir enxuto
+    PEQUENOS = ("groq", "groqf", "gh41", "gh41m", "gh4o")  # aceitam pouca entrada: material precisa ir enxuto
 
     def compacto(self, tarefa):
         """O provedor que vai atender esta tarefa agora aceita pouca entrada?"""
@@ -158,8 +159,8 @@ class Gemini:
                     r = (self._ask_cf(prompt, system, want_json, temperature), [])
                 elif prov in self.GH_MODELOS:
                     r = (self._ask_gh(prompt, system, want_json, temperature, prov), [])
-                else:
-                    r = (self._ask_groq(prompt, system, want_json, temperature), [])  # tarefas curtas (rota já evita texto longo)
+                else:  # groq (qualquer modelo, tarefas curtas) ou groqf (só os fortes, para redigir e revisar)
+                    r = (self._ask_groq(prompt, system, want_json, temperature, forte=(prov == "groqf")), [])
                 self._registrar(tarefa, prov, system + prompt, r[0])
                 return r
             except Exception as e:
@@ -216,11 +217,15 @@ class Gemini:
                 self._groq_lista = []
         return self._groq_lista
 
-    def _ask_groq(self, prompt, system, want_json, temperature):
+    FORTES_GROQ = ("gpt-oss-120b", "kimi-k2", "llama-3.3-70b", "qwen3-32b")
+
+    def _ask_groq(self, prompt, system, want_json, temperature, forte=False):
         """Tenta o modelo principal do Groq e, se o pedido passar do limite por minuto (413/429) ou o modelo
         não existir, os reservas — o plano gratuito limita tokens por minuto de forma diferente em cada modelo."""
         msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
         modelos = [self.groq_model] + [m for m in self._groq_disponiveis() if m != self.groq_model][:3]
+        if forte:  # redação e revisão: nunca os modelos pequenos de reserva
+            modelos = [m for m in dict.fromkeys([self.groq_model] + self._groq_disponiveis()) if any(f in m for f in self.FORTES_GROQ)][:3]
         ultimo = ""
         for modelo in modelos:
             body = {"model": modelo, "messages": msgs, "temperature": temperature}
@@ -234,6 +239,9 @@ class Gemini:
             if r.status_code == 429 and "per minute" in r.text and not body.get("_esperou"):
                 log("Groq: limite por minuto; esperando 30s")
                 time.sleep(30)
+                r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
+            if r.status_code == 400 and "json_validate_failed" in r.text and "response_format" in body:
+                body.pop("response_format")  # o modo JSON do Groq falha à toa: pede de novo e extrai o JSON do texto
                 r = requests.post(GROQ_API, json=body, timeout=120, headers={"Authorization": f"Bearer {self.groq_key}"})
             if r.status_code == 200:
                 break
