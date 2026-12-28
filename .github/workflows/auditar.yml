@@ -8,9 +8,8 @@ on:
       modo:
         description: "pendentes = refaz só as que o revisor não avaliou"
         default: ""
-  schedule:
-    # cron pausado em 28/12: a auditoria usa a mesma cota gratuita da revisão das matérias novas
-    # - cron: "40 5 * * *"
+  # schedule pausado em 28/12: a auditoria usa a mesma cota gratuita da revisão das matérias novas
+  #   - cron: "40 5 * * *"
 permissions:
   models: read
   contents: write
