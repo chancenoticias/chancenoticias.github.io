@@ -127,7 +127,10 @@ class Gemini:
         if r.status_code != 200:
             raise AIUnavailable(f"GitHub Models {prov} HTTP {r.status_code}: {r.text[:150]}")
         self.uso["chamadas"] += 1
-        text = r.json()["choices"][0]["message"]["content"]
+        try:
+            text = r.json()["choices"][0]["message"]["content"]
+        except Exception:
+            raise AIUnavailable(f"GitHub Models {prov}: resposta fora do formato inesperado: {r.headers.get('content-type')} {r.text[:200]!r}")
         return como_objeto(extract_json(text)) if want_json else text
 
     def _registrar(self, tarefa, prov, prompt, resposta):
@@ -159,7 +162,12 @@ class Gemini:
                     r = (self._ask_groq(prompt, system, want_json, temperature), [])  # tarefas curtas (rota já evita texto longo)
                 self._registrar(tarefa, prov, system + prompt, r[0])
                 return r
-            except AIUnavailable as e:
+            except Exception as e:
+                if not isinstance(e, AIUnavailable):  # erro inesperado de um provedor não derruba o ciclo
+                    log(f"IA {prov}: erro inesperado {e.__class__.__name__}: {str(e)[:150]}")
+                    self._fora_ciclo = getattr(self, "_fora_ciclo", set()) | {prov}
+                    ultimo = f"{prov}: {e.__class__.__name__}"
+                    continue
                 ultimo = f"{prov}: {e}"
                 if "GEMINI_API_KEY" in str(e) or "cota diária configurada" in str(e):
                     raise
@@ -237,7 +245,10 @@ class Gemini:
         else:
             raise AIUnavailable(ultimo)
         self.uso["chamadas"] += 1
-        text = r.json()["choices"][0]["message"]["content"]
+        try:
+            text = r.json()["choices"][0]["message"]["content"]
+        except Exception:
+            raise AIUnavailable(f"GitHub Models {prov}: resposta fora do formato inesperado: {r.headers.get('content-type')} {r.text[:200]!r}")
         return como_objeto(extract_json(text)) if want_json else text
 
     def _ask_gemini(self, prompt: str, system: str = "", search: bool = False, want_json: bool = True,
