@@ -37,6 +37,7 @@ class Gemini:
         self.cf_modelo = os.environ.get("CF_AI_MODEL", "@cf/openai/gpt-oss-120b")
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
         self.estado_fora = state.setdefault("ia_fora", {})
+        self.gh_token = os.environ.get("GH_MODELS_TOKEN") or ""
 
     def remaining(self) -> int:
         return self.daily_budget - self.uso["chamadas"]
@@ -45,17 +46,19 @@ class Gemini:
     # Cada tarefa tem a sua fila de provedores, do melhor custo-benefício para o reserva.
     # "flash" = Gemini mais forte (cota própria, reservada à revisão); "lite" = Gemini leve; "cf" = Cloudflare; "groq".
     ROTAS = {
-        "revisar":   ["flash", "lite", "cf"],          # qualidade acima de tudo; nunca o Groq
-        "realidade": ["flash", "lite"],                # busca do Google só existe no Gemini
-        "redigir":   ["lite", "cf"],                   # texto longo e fiel ao material; nunca o Groq
-        "ampliar":   ["lite", "cf"],
-        "atualizar": ["lite", "cf"],
-        "verificar": ["lite", "cf", "groq"],
-        "triagem":   ["groq", "lite", "cf"],           # classificação curta: o Groq dá conta e poupa o Gemini
-        "mesmo_fato": ["groq", "lite", "cf"],
-        "moderacao": ["groq", "lite", "cf"],
-        "traducao":  ["cf", "lite", "groq"],
-        "geral":     ["lite", "cf", "groq"],
+        # gh41 = GPT-4.1 e gh4o = GPT-4o (GitHub Models, ~50 pedidos/dia cada); gh41m = GPT-4.1 mini (~150/dia).
+        # O GitHub Models é grátis pelo próprio token do GitHub Actions, mas aceita só ~8 mil tokens de entrada.
+        "revisar":   ["flash", "gh41", "lite", "gh4o", "cf"],   # qualidade acima de tudo; nunca o Groq
+        "realidade": ["flash", "lite"],                         # busca do Google só existe no Gemini
+        "redigir":   ["lite", "cf", "gh41m", "gh4o"],           # nunca o Groq
+        "ampliar":   ["lite", "cf", "gh41m"],
+        "atualizar": ["lite", "cf", "gh41m", "gh4o"],
+        "verificar": ["lite", "gh41m", "cf", "groq"],
+        "triagem":   ["groq", "gh41m", "lite", "cf"],           # classificação curta: poupa o Gemini
+        "mesmo_fato": ["groq", "gh41m", "lite", "cf"],
+        "moderacao": ["groq", "gh41m", "lite", "cf"],
+        "traducao":  ["cf", "gh41m", "lite", "groq"],
+        "geral":     ["lite", "cf", "gh41m", "groq"],
     }
 
     def _fora(self, prov):
@@ -72,7 +75,7 @@ class Gemini:
         if diaria:
             agora = now_utc()
             # Gemini renova à meia-noite do Pacífico (~08h UTC); Cloudflare e Groq à meia-noite UTC
-            h = 8 if prov in ("flash", "lite") else 0
+            h = 8 if prov in ("flash", "lite") else 0  # GitHub Models: janela de 24h; marca até 0h UTC, por segurança
             prox = agora.replace(hour=h, minute=0, second=0, microsecond=0)
             if prox <= agora:
                 prox += timedelta(days=1)
@@ -91,7 +94,41 @@ class Gemini:
         return any(not self._fora(p) and self._configurado(p) for p in self.ROTAS.get(tarefa, self.ROTAS["geral"]))
 
     def _configurado(self, p):
-        return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta), "groq": bool(self.groq_key)}[p]
+        return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta),
+                "groq": bool(self.groq_key)}.get(p, bool(self.gh_token))
+
+    PEQUENOS = ("groq", "gh41", "gh41m", "gh4o")  # aceitam pouca entrada: material precisa ir enxuto
+
+    def compacto(self, tarefa):
+        """O provedor que vai atender esta tarefa agora aceita pouca entrada?"""
+        for p in self.ROTAS.get(tarefa, self.ROTAS["geral"]):
+            if not self._fora(p) and self._configurado(p):
+                return p in self.PEQUENOS
+        return False
+
+    GH_MODELOS = {"gh41": "openai/gpt-4.1", "gh4o": "openai/gpt-4o", "gh41m": "openai/gpt-4.1-mini"}
+
+    def _ask_gh(self, prompt, system, want_json, temperature, prov):
+        if len(prompt) + len(system) > 30000:
+            raise AIUnavailable("GitHub Models: pedido too large para o limite de 8 mil tokens")
+        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+        body = {"model": self.GH_MODELOS[prov], "messages": msgs, "temperature": temperature}
+        if want_json:
+            body["response_format"] = {"type": "json_object"}
+        try:
+            r = requests.post("https://models.github.ai/inference/chat/completions", json=body, timeout=120,
+                              headers={"Authorization": f"Bearer {self.gh_token}", "Content-Type": "application/json"})
+        except requests.exceptions.RequestException as e:
+            raise AIUnavailable(f"GitHub Models sem resposta: {e.__class__.__name__}")
+        if r.status_code == 429 and ("86400" in r.text or "per day" in r.text.lower() or "UserByModelByDay" in r.text):
+            raise AIUnavailable(f"GitHub Models {prov}: limite per day: {r.text[:150]}")
+        if r.status_code == 413:
+            raise AIUnavailable(f"GitHub Models {prov}: 413 too large")
+        if r.status_code != 200:
+            raise AIUnavailable(f"GitHub Models {prov} HTTP {r.status_code}: {r.text[:150]}")
+        self.uso["chamadas"] += 1
+        text = r.json()["choices"][0]["message"]["content"]
+        return como_objeto(extract_json(text)) if want_json else text
 
     def _registrar(self, tarefa, prov, prompt, resposta):
         por = self.uso.setdefault("por", {})
@@ -116,6 +153,8 @@ class Gemini:
                     r = self._ask_gemini(prompt, system, search, want_json, temperature, m)
                 elif prov == "cf":
                     r = (self._ask_cf(prompt, system, want_json, temperature), [])
+                elif prov in self.GH_MODELOS:
+                    r = (self._ask_gh(prompt, system, want_json, temperature, prov), [])
                 else:
                     r = (self._ask_groq(prompt, system, want_json, temperature), [])  # tarefas curtas (rota já evita texto longo)
                 self._registrar(tarefa, prov, system + prompt, r[0])

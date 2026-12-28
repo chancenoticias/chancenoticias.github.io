@@ -157,11 +157,11 @@ def ciclo():
         # 3. triagem
         def triar(gs):
             """Com o Gemini fora, o Groq gratuito só aceita ~8 mil tokens por minuto: divide em lotes menores."""
-            if not getattr(ai, "_compacto", False):
+            if not ai.compacto("triagem"):
                 try:
                     return triage(ai, gs, recentes)
                 except AIUnavailable as e:
-                    if not getattr(ai, "_compacto", False):
+                    if not ai.compacto("triagem"):
                         raise
                     log("triagem grande demais para o Groq; dividindo em lotes:", str(e)[:80])
             out = {}

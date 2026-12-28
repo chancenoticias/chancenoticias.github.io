@@ -228,11 +228,11 @@ def aprofundar(tavily, cluster, consulta=None, forte=False):
 
 
 def redigir(ai, cluster, decisao, checagem, fotos, extra=None):
-    groq = getattr(ai, "_compacto", False)
+    groq = ai.compacto("redigir") if hasattr(ai, "compacto") else getattr(ai, "_compacto", False)
     itens = [{"fonte": i["publisher"], "titulo": i["title"], "resumo": i["summary"][:300 if groq else 800]}
              for i in cluster["itens"][:5 if groq else 8]]
     if extra:
-        lim = 1800 if getattr(ai, "_compacto", False) else None  # Groq gratuito: ~8 mil tokens por minuto
+        lim = 1800 if groq else None  # Groq gratuito: ~8 mil tokens por minuto
         itens += [{"fonte": e["fonte"], "titulo": e["titulo"], "texto_completo": e["texto"][:lim] if lim else e["texto"]}
                   for e in (extra[:3] if lim else extra)]
     formato = "padrao"
@@ -720,7 +720,8 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
         graves_cod += [f"contradito por fontes atuais (corrija ou retire o trecho): {x}" for x in a_real if not x.startswith("SEM CONF")]
         alertas += [x for x in a_real if x.startswith("SEM CONF")]
     nomes = {e["codigo"]: e["pregao"] for e in _b3()}
-    if getattr(ai, "_compacto", False):
+    compacto = ai.compacto("revisar") if hasattr(ai, "compacto") else getattr(ai, "_compacto", False)
+    if compacto:
         # IA de reserva com limite pequeno (Groq ~8k tokens/min): material e rascunho enxutos para caber
         def _curto(m):
             m = dict(m) if isinstance(m, dict) else {"texto": str(m)}
@@ -730,7 +731,7 @@ def revisar(ai, material, checagem, texto, decisao, agora=None, nota=""):
             return m
         material = [_curto(m) for m in (material or [])[:4]]
         checagem = {k: checagem.get(k) for k in ("veredito", "motivo")} if isinstance(checagem, dict) else {}
-    rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or (k.endswith("_en") and not getattr(ai, "_compacto", False))}
+    rascunho = {k: texto.get(k) for k in texto if k.endswith("_pt") or (k.endswith("_en") and not compacto)}
     prompt = f"""Você é o REVISOR do Chance, um site de notícias que existe para publicar só o que é verdade e está
 confirmado. Outro jornalista redigiu o rascunho abaixo. Seu trabalho é encontrar erros ANTES da publicação. Não elogie,
 não reescreva por estilo: procure o que está errado. Leia o material e o rascunho com atenção, campo por campo.
@@ -820,7 +821,7 @@ def ampliar(ai, texto, rel):
     """Matéria curta com material farto: uma segunda passada para acrescentar o que agrega conhecimento (números,
     comparação, o que muda e para quem, próximo passo, contexto curto). Sem enchimento: se o material não tem mais nada
     relevante, fica como está."""
-    if getattr(ai, "_compacto", False) or getattr(ai, "_gemini_fora", False) or rel < 8:
+    if ai.compacto("ampliar") or getattr(ai, "_gemini_fora", False) or rel < 8:
         return texto  # poupa a cota gratuita: segunda passada só nas mais relevantes e com o Gemini no ar
     corpo = texto.get("corpo_pt") or []
     palavras = len(" ".join(corpo).split())
