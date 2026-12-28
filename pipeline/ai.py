@@ -38,6 +38,7 @@ class Gemini:
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
         self.estado_fora = state.setdefault("ia_fora", {})
         # GitHub Models: em 28/12/2026 a API respondia só "OK" (sem modelo) para esta conta; fica desligado até voltar
+        self.mistral_key = os.environ.get("MISTRAL_API_KEY") or ""
         self.gh_token = (os.environ.get("GH_MODELS_TOKEN") or "") if os.environ.get("GH_MODELS_ATIVO") == "1" else ""
 
     def remaining(self) -> int:
@@ -49,17 +50,18 @@ class Gemini:
     ROTAS = {
         # gh41 = GPT-4.1 e gh4o = GPT-4o (GitHub Models, ~50 pedidos/dia cada); gh41m = GPT-4.1 mini (~150/dia).
         # O GitHub Models é grátis pelo próprio token do GitHub Actions, mas aceita só ~8 mil tokens de entrada.
-        "revisar":   ["flash", "gh41", "lite", "gh4o", "cf", "groqf"],  # groqf = só modelos fortes do Groq
-        "realidade": ["flash", "lite"],                         # busca do Google só existe no Gemini
-        "redigir":   ["lite", "cf", "gh41m", "gh4o", "groqf"],
-        "ampliar":   ["lite", "cf", "gh41m"],                   # ampliar é opcional: sem IA forte, não amplia
-        "atualizar": ["lite", "cf", "gh41m", "gh4o", "groqf"],
-        "verificar": ["lite", "gh41m", "cf", "groq"],
-        "triagem":   ["groq", "gh41m", "lite", "cf"],           # classificação curta: poupa o Gemini
-        "mesmo_fato": ["groq", "gh41m", "lite", "cf"],
-        "moderacao": ["groq", "gh41m", "lite", "cf"],
-        "traducao":  ["cf", "gh41m", "lite", "groq"],
-        "geral":     ["lite", "cf", "gh41m", "groq"],
+        # ml = Mistral Large e ms = Mistral Small (plano grátis Experiment: contexto grande, ~1 pedido/s)
+        "revisar":   ["flash", "ml", "lite", "cf", "gh41", "groqf"],   # qualidade acima de tudo
+        "realidade": ["flash", "lite"],                               # busca do Google só existe no Gemini
+        "redigir":   ["lite", "ml", "cf", "gh41m", "groqf"],
+        "ampliar":   ["lite", "ml", "cf"],
+        "atualizar": ["lite", "ml", "cf", "groqf"],
+        "verificar": ["lite", "ms", "cf", "groq"],
+        "triagem":   ["ms", "groq", "lite", "cf"],                    # classificação: Mistral Small poupa os demais
+        "mesmo_fato": ["ms", "groq", "lite", "cf"],
+        "moderacao": ["ms", "groq", "lite"],
+        "traducao":  ["ms", "cf", "lite", "groq"],
+        "geral":     ["lite", "ml", "cf", "groq"],
     }
 
     def _fora(self, prov):
@@ -96,7 +98,8 @@ class Gemini:
 
     def _configurado(self, p):
         return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta),
-                "groq": bool(self.groq_key), "groqf": bool(self.groq_key)}.get(p, bool(self.gh_token))
+                "groq": bool(self.groq_key), "groqf": bool(self.groq_key),
+                "ml": bool(self.mistral_key), "ms": bool(self.mistral_key)}.get(p, bool(self.gh_token))
 
     PEQUENOS = ("groq", "groqf", "gh41", "gh41m", "gh4o")  # aceitam pouca entrada: material precisa ir enxuto
 
@@ -106,6 +109,41 @@ class Gemini:
             if not self._fora(p) and self._configurado(p):
                 return p in self.PEQUENOS
         return False
+
+    def _ask_mistral(self, prompt, system, want_json, temperature, prov):
+        modelo = os.environ.get("MISTRAL_MODEL_GRANDE" if prov == "ml" else "MISTRAL_MODEL_PEQUENO") or \
+            ("mistral-large-latest" if prov == "ml" else "mistral-small-latest")
+        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+        body = {"model": modelo, "messages": msgs, "temperature": temperature}
+        if want_json:
+            body["response_format"] = {"type": "json_object"}
+        for tentativa in range(3):
+            espera = 1.1 - (time.time() - getattr(self, "_ultima_mistral", 0))  # plano grátis: ~1 pedido por segundo
+            if espera > 0:
+                time.sleep(espera)
+            self._ultima_mistral = time.time()
+            try:
+                r = requests.post("https://api.mistral.ai/v1/chat/completions", json=body, timeout=180,
+                                  headers={"Authorization": f"Bearer {self.mistral_key}"})
+            except requests.exceptions.RequestException as e:
+                if tentativa == 2:
+                    raise AIUnavailable(f"Mistral sem resposta: {e.__class__.__name__}")
+                time.sleep(10)
+                continue
+            if r.status_code == 429 and tentativa < 2 and "month" not in r.text.lower():
+                time.sleep(20 * (tentativa + 1))  # limite por segundo/minuto: espera e tenta de novo
+                continue
+            break
+        if r.status_code == 429:
+            raise AIUnavailable(f"Mistral {prov}: limite " + ("per day" if "month" in r.text.lower() else "") + f" {r.text[:150]}")
+        if r.status_code != 200:
+            raise AIUnavailable(f"Mistral {prov} HTTP {r.status_code}: {r.text[:200]}")
+        self.uso["chamadas"] += 1
+        try:
+            text = r.json()["choices"][0]["message"]["content"]
+        except Exception:
+            raise AIUnavailable(f"Mistral {prov}: resposta em formato inesperado: {r.text[:150]}")
+        return como_objeto(extract_json(text)) if want_json else text
 
     GH_MODELOS = {"gh41": "openai/gpt-4.1", "gh4o": "openai/gpt-4o", "gh41m": "openai/gpt-4.1-mini"}
 
@@ -157,6 +195,8 @@ class Gemini:
                     r = self._ask_gemini(prompt, system, search, want_json, temperature, m)
                 elif prov == "cf":
                     r = (self._ask_cf(prompt, system, want_json, temperature), [])
+                elif prov in ("ml", "ms"):
+                    r = (self._ask_mistral(prompt, system, want_json, temperature, prov), [])
                 elif prov in self.GH_MODELOS:
                     r = (self._ask_gh(prompt, system, want_json, temperature, prov), [])
                 else:  # groq (qualquer modelo, tarefas curtas) ou groqf (só os fortes, para redigir e revisar)
