@@ -67588,173 +67588,6 @@
   "comentario": null
  },
  {
-  "id": "ministerio-da-fazenda-pede-ao-stf-adiame-c04f3b",
-  "slug": "ministerio-da-fazenda-pede-ao-stf-adiamento-da-reforma-tributaria-para-c04f3b",
-  "publicado_em": "2026-12-20T12:12:17Z",
-  "atualizado_em": "2026-12-20T23:18:19Z",
-  "tema": "economia",
-  "regiao": "brasil",
-  "relevancia": 7,
-  "canal_impacto": "regulacao",
-  "seu_bolso": false,
-  "tipo": "fato_simples",
-  "formato": "padrao",
-  "veredito": "confirmado",
-  "origem_unica": false,
-  "origem": "Veículos da imprensa nacional (Agência Brasil, Folha de S.Paulo, O GLOBO, Estadão)",
-  "nivel_checagem": 1,
-  "pt": {
-   "titulo": "Governo estima impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
-   "linha_fina": "Ministério da Fazenda aponta que a prorrogação do cronograma de transição para março de 2027 prevê o adiamento de repasses a fundos de compensação.",
-   "corpo": [
-    "O Ministério da Fazenda informou que aceita a proposta apresentada por entidades empresariais para adiar o início da reforma tributária no país e protocolou um pedido junto ao Supremo Tribunal Federal para prorrogar o cronograma de transição.",
-    "A proposta encaminhada ao STF prevê a extensão dos testes até 1º de março e a manutenção de PIS, Cofins e IPI nos meses de janeiro e fevereiro. Até que a Corte delibere sobre o pedido, permanece válido o calendário original que previa alterações na virada do ano.",
-    "Projeções da pasta indicam que o impacto fiscal da medida oscilará entre R$ 8,8 bilhões e R$ 11,3 bilhões em 2027. O acordo para postergar o início das novas regras em dois meses prevê o adiamento de repasses a dois fundos de compensação para tentar mitigar esse efeito nas contas públicas.",
-    "Especialistas jurídicos apontam que, embora o pleito seja visto como necessário para garantir um período adequado de adaptação pelas empresas, o eventual adiamento ainda estará sujeito a contestações no âmbito legal."
-   ],
-   "por_que_importa": "O adiamento do cronograma tributário afeta o planejamento fiscal e operacional das companhias, além de alterar as projeções de arrecadação e os repasses previstos pelo governo federal.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "A deliberação oficial do Supremo Tribunal Federal sobre o atendimento do pedido de prorrogação apresentado pelo governo."
-   ],
-   "anote": [],
-   "entenda": [
-    "A reforma tributária altera a cobrança de impostos sobre consumo no Brasil, unificando tributos e exigindo adaptações nos sistemas contábeis e operacionais das empresas."
-   ],
-   "contexto": [
-    "O Supremo Tribunal Federal havia decidido anteriormente por manter o calendário inicial da reforma tributária para a virada do ano, o que motivou a articulação das entidades empresariais junto ao governo."
-   ]
-  },
-  "en": {
-   "titulo": "Brazilian Ministry of Finance Estimates Fiscal Impact of Up to R$ 11.3 Billion with Tax Reform Delay",
-   "linha_fina": "The government's proposal to postpone the tax transition to March 2027 involves delaying transfers to compensation funds to manage fiscal effects.",
-   "corpo": [
-    "The Ministry of Finance stated it accepts a proposal from business entities to delay the implementation of the tax reform and has filed a request with the Supreme Federal Court to extend the transition schedule.",
-    "The proposal submitted to the court extends testing until March 1, maintaining PIS, Cofins, and IPI taxes through January and February. Until the court rules on the request, the original calendar remains in effect.",
-    "Government projections indicate that the fiscal impact of the measure will range between R$ 8.8 billion and R$ 11.3 billion in 2027. The agreement to postpone the rules for two months includes delaying transfers to two compensation funds to mitigate the impact on public accounts.",
-    "Legal experts note that while the postponement is seen as necessary for corporate adaptation, the measure remains subject to legal challenges."
-   ],
-   "por_que_importa": "Delaying the tax schedule affects corporate operational planning as well as federal revenue projections and government fund transfers.",
-   "o_que_nao_se_confirmou": [],
-   "sabemos": [],
-   "em_aberto": [
-    "The official ruling by the Supreme Federal Court on the government's request for postponement."
-   ],
-   "anote": [],
-   "entenda": [
-    "The tax reform overhauls consumption taxes in Brazil, unifying levies and requiring significant accounting and operational adjustments from companies."
-   ],
-   "contexto": [
-    "The Supreme Federal Court had previously decided to uphold the initial calendar for the tax reform, prompting business groups to lobby the government for changes."
-   ]
-  },
-  "chapeu": {
-   "pt": "Tributos",
-   "en": "Taxes"
-  },
-  "empresa": null,
-  "tags": [
-   "reforma-tributaria",
-   "stf",
-   "ministerio-da-fazenda",
-   "impostos",
-   "empresas"
-  ],
-  "entidades": [
-   "Ministério da Fazenda",
-   "Supremo Tribunal Federal"
-  ],
-  "foto": null,
-  "fontes": [
-   {
-    "nome": "Money Times",
-    "titulo": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
-    "url": "https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Money Times",
-    "titulo": "Adiamento da reforma tributária está sujeito a questionamentos, dizem tributaristas",
-    "url": "https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Agência Brasil",
-    "titulo": "Governo aceita aumentar período de testes da Reforma Tributária",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSy1KTXUwZFl5S2wySC1WYjBETlNINW9WeUZERGV5NUtPY2VOS29iVWswVWIxWDMxUEt0QVVzeUJNcWVqRkJ3YkIwb3N6OVZxc0gyejlGSXlNbXozNXRpT01nUkVqbkpIQ1N1SjA3b2N0bnNYT3pUbWRhNHh0VFFNSkpxLUw3VWd2UWh5V19ZLWZZdlNlU0Zsa1Q2cEt0SWY5UTgyeWNpR29nV1pmQWEwSXk2UFBZRDdDeS1WN2VB?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "O GLOBO",
-    "titulo": "Governo recua e aceita adiar Reforma Tributária para março, após acordo com confederações",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR3FVVUpxMnY0R2JROHpWXy1fX25xeU9KM2RGWmgzVGQzZmRxa3ZhYkFfdFY4Y3VzNk9NUGlwdG10ZWFfYWMwM2tGRTJEMHpMOEtzTi1oNlFoWHdxMG5qdURlSDBpcC1FaEFfQkkwdnY5dzBmcmtxLXpLY1E1SzVIZFVGd3pScE9MaHQ4dzg5aHNTT2l4ZnZsb2tuVnZac3cwc25ibGs0ZGJSSFM4dWR5RXlkU1dvY21BWTNyR3FTZXMwRktvMHfSAdQBQVVfeXFMUE1qS2VPLVM5MldIbXc0YUVQYjktRXNJUVVoWGR3SnM0LXN3bVZnZURjOUUzNDktc3BlMG1Qd3NNUXVHNjlZMW1taERCVmYwb3Q0QldnQnlwMVJ5NDZkN2g3dG44VFVtZENUY294UUVWMXFHRXBMUm1Da3gtWm4yRzVCcXMtTGw4cU5xWXNXSGJIU0xabzdfUlBScEFnTUJBWEd3MlNyV2w5ZXVMaDh4ZFpWcU1fUkRWcGdDU2VMcEFVZTFjLVBTZzdNTzh4cnJ1TC1relU?oc=5",
-    "tipo": "checagem"
-   },
-   {
-    "nome": "Valor Econômico",
-    "titulo": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWXBlZGRhbU5xQmtMZDBmOGxueWZJOXFsRDZEWDFhQ28yYkV5RDdzb3FMRE4wS3A5d3lSX2ZHWGxGUVN1b0tORHJhbkF3S0I5R3h1NWxxdGRWajdIdG9HVk9qRl9Nb1YybjFqczJURk5HMHpQQVZPOUpGODVRTGdzUW5YT3E2ZnREMFllMWFCVE9LMTlqTkFTWkxyblYxYkM5cmZvcG1pTF95WWZxQTR3WEdGaWVOWERobGVqQ2FFbGNXN2wy0gHTAUFVX3lxTE9fbmFLVDZrekstTGhQME5LZVVVOFEtX3lTNklmcGI5ZlFSSFk4ZS1PVC1VSWhrY2JLa1JkVXFsU0QzRExEb2NvSGRYejhHRDhsSEdQbzBSTGNKVTVDWGxvMmNFcHkxQlh2a2IwV0dIUjZuWkpvbUJTRjJrcVZfMGdyd0hWVVFZWGpqVWM2Yy1MRGFWZ2hBOFlETXBHVFAzZ3FDbXZzU0cxellYNWY0UVYtY1l4aXRJMV9PLUpNMlhCTFc2QXhkVkJNc2prMmNTYmE5d0U?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Valor Econômico",
-    "titulo": "O que ainda falta ser definido na reforma tributária. Entenda",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSGI0T2RZY1duS0pCU3JHbGh0R2NNbWVfUTVnZmI2cXdDbXZXc0hianVLcENQRjItSWZxcWtpTmQ1OU1SN0pnWDFYbVFzb0tTM3YzUDIxbVJTbDN2djgtbzE1OTBLQ2xFd0xZaXJ2MEJLc2ZmYXJRaG1KWFFGZTdOX0xYeWFwUEhnNklfbkYzb0VLOHNldXotT2Z6dTJYbTdHcHhweTZGWFFVVW9zUmF2Ml95RHpzOFNFU0pYedIBywFBVV95cUxOOUhGQU5aNFpBV0t4LWpRUnhoUVg4aWlYNjU4ZXFEZ0lPc05lZGI4MkI0R3NSZ2ctS0pfM3RtRkRBNDBzbk43d19vOUo5MGhZNmdUNGllcnFlNnQ3YXdmY0xDdG1UWFUwcC1OQjNDTWxleTZPTS1fUWtuX2FrQmtlOFJHSHRSRzdER3BKdHBQaU80dWhGdE5IQUFXbzdpczF0WlVsX3FxbnQtLXN5aGZhVENlaGNnYlM0Ukg3WU96VTlhcDZ1MWhjOUVVRQ?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "SpaceMoney",
-    "titulo": "Fazenda busca acordo no STF para adiar tributos",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGUyTnNRWVpuVFBoRFBKNlFvSEJQWHNSa0FfUFR6Y3QzUWFOQld4YlJSTnNPMGxGd0dtZURmSXhDdG5abDdyaDRoUnA4MVQzMjFmenVIdF9lOXV5SFhDbGZ2bGw5ZWdURTBNZU1ld1VNU3FTYVp5RUF5OENJRU5LMzNGZzNzdTVvS0xNQQ?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "SpaceMoney",
-    "titulo": "Fazenda propõe início dos novos tributos em março de 2027",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc2ZWcUlhY2VMQkhyVXNWZW1EM19sXzZxTk5rQ0dIZEJqbGZEZEpoMHBLODZWNXk0NU1mem8tcnZFTk9XRWJZd1ZIdkFUWXB1SVU2b1NmUnAtYkFzUE4tSWM2YkpFM0ZiRlB5cjhOTTFFOFlZeVUtOERuY0d2Zm1nSm5PeE5DRUVOR0p3T2xlS3Z6UQ?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "SpaceMoney",
-    "titulo": "Governo aceita adiar reforma tributária para março de 2027",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTBJU2xfTGFVOFpMVmlzY2lUQzlucnVsMzF5YzI5Sk5fZlU0LTFvdjlwcFpNTl8teUdLZHB2TnZxRHdfYWpWMGVsRGZiVzBmVkxTUS1iN0V0alJXc1ZyS01RNnNzaGNLUXJnRkh0bnZmU3lOLVoyQ3BFWGs3VzBDalRDVlNxdw?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Valor Econômico",
-    "titulo": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWpVeWM5UVlmR2M4cVV0QmJ3aWRNR3JOcmtxcWo5QUJEcWd4VDVQM1VYSS1qSURMNGV0MzQ0ZDAybGlETTlFWmc0cTBZUWJfWFRwMTMycG1VZHV0YlRrUXU1eU4zWVM1d2hXVFhIbGJrVm9kNjBYYXpTQlhHUXEtUmhPaHg0UmZ0cHZxaUt6aTRuaF9tc0hHOEt0Rkw3RTY2NTVWOHM1VHFNX2dfZ0poWk1JaFczbmlERFlWWnJGYWxsdUlWYTdzN01iUdIB2gFBVV95cUxNXzdIWDlQTzdkV05KWGJ0TlpsZ1B1SGx4OXN1RUpvMy14MlRXYmRQa0szckJfdGd5LVhjTTc1WGZxbF93YjM5Y3VxYm1SXzNXMlEwNmFyRnE4UWNjU2FEeFdTLS1DRkRBUndHdXdibUZCYmFCM0tobW5jSjI5Z3lsZlNPTmFNcDlfMDdPY1dHcHE1ZDhiaHZkanhWd3l0MkVaWHVnc1ZGUTJKRGRQSE4yZ0gzT29YNDVsMWJsM3k0WkZ0NGFqS3R1MVRsbHh2Uko5U2VITFJPaDRQQQ?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "InfoMoney",
-    "titulo": "Adiamento da reforma tributária: veja o que muda para as empresas",
-    "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "SpaceMoney",
-    "titulo": "Empresários apoiam adiamento de tributos; aval é do STF",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOC1PZHJtV19POC1keHdHZnBiRUVzeHcyREF1U0JwZG10NkYwT2Y0Q1lDUTJjTlBWRFdGMGVWRU5fZWRvM1JpUllwMVBvRTNMYzZpYThHTGRiV1JQc2ZTLUdhdERMVWE1TUFpX2ZaRVBRQm9FX2h0UGxIY0Z4cV9NTVVJMEV3cVE?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Valor Econômico",
-    "titulo": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaFdBeWN2UW5zcWVCeDROMHFWUzR6bzhDUTN1ZGpZWjNuWF9hYlpQZkhzZzdKb1J2NGlTd1l2MzZnVTdYVUREejJKOE0xOUZ5ZFByMWhzWDVLcjdMNGNYMmJPbk5DSl9sVXF0SjNGSTVOUXA1Tng3WUpNT2dIYkxidmhFYUJLQ0l2RHYySmkzR1hqY2hVWmVXdUw0Z1FwY3RnX3VvVFNOYnBiU1Ryb3pTXzRLbGVpN3N3SXBWSGNGUER4RmtuUUduX3J4VFBRM3VHb1pCcFdxS2NhaTdpLVJBZzVFdkozTlFLWFAzbVBB0gH8AUFVX3lxTFBXaGIxMXUyUExJRGZkN1F5WEpkRVNLY3NtTF9pMkI3SU14SFVYNHRTTWRYY21VanJ4aUJ2T0xNems5YmhVVDRqRzUxWGJUbU8wMUFpU0ZyZkRMVTBLR19vZGJmSG96RThXRzJmMTN4SWNtbEt2SXVfSzdLb0Eyc19DYm1fS05weDQxajNCMU5uVGFoRFFhVVBkZ3JrLWNFSnp3NmhpbVdBUGJicm0zMzk4MG1VTVowXzQwd3dLVk94Vm4yTzJWMDIwVTJHN0VpZW9zR0VoUXNpT25qOHVVU1B4Sm1SaC1qSmNlY0RWSzJjcm9MMDhGdHdWdGZkdw?oc=5",
-    "tipo": "noticia"
-   },
-   {
-    "nome": "Valor Econômico",
-    "titulo": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQ1ZzeHdjZmp3MVk2RWZXQno5WGUzRjgwSExwcGZTaXlWbHJQLXNTbVRYX0VjM1NITElZaE5MbWVMYnRpRm42VXRRUlpTUFVOb0hqQWtodVA5UDYySmZTQ1phN0ZXNmNTRVZ4VmlfX0VFV0JIZW14VDRKSmJ3dWVCNEpsVElLNmZMdnZNa3VoUGpGb0hjS3Y5cVphSW5SRFdUWGs3RTBoSFBjMnJMTG1oM05GNWFxczVUYWNPRC1Ka1N2VzFyb3hFWUVaMlpkNmJHOEVuNGFIeGVxeWVmVjlDTWQ0TFJFZ3N6d244bTRpVGRnYmJsVEpvOGJEZ9IBigJBVV95cUxPUjMweXBnTVV1aGxPQUkySnRvWnl3cERyRHpDakkyWmRrcUxUbE4zV29MTXJPdmRMcnhLek12ZXhpRXAxNHpZbU5ScHRnTzNHbkE0SEl1QV9ZWVJ1TU1JRVB2MXhvNjNSOG5ibVpxa2FyUFRTX1BmaUdETm5mXzRRUlJZb09jUWdFakR6c2pFWGpfbUhPNHJsUWthVHpaZW1hSkFvclVuaWNINTl5Z29BMHFJeUw5WWo1VUlsM1lRaGY0TXVfdHd0YmRLTGMyQWZkclJBcGVnUmhuRDByZ3RsN3F3TEtQMXluY3VveTRaNDZ3WWRfRWhaYVVMcERqSktJTS1BcXd3MXlxUQ?oc=5",
-    "tipo": "noticia"
-   }
-  ],
-  "comentario": null
- },
- {
   "id": "eua-intensificam-pressao-sobre-cuba-com--6954ff",
   "slug": "eua-intensificam-pressao-sobre-cuba-com-envio-de-fuzileiros-navais-a-g-6954ff",
   "publicado_em": "2026-12-20T12:12:35Z",
@@ -68002,7 +67835,7 @@
    "anote": [
     {
      "quando": "2027-02-01T00:00:00-03:00",
-     "texto": "02/01/2027 (Brasília) — Election for the leadership of the Chamber of Deputies and the Federal Senate."
+     "texto": "01/02/2027 (Brasília) — Election for the leadership of the Chamber of Deputies and the Federal Senate."
     }
    ],
    "entenda": [
@@ -68204,9 +68037,9 @@
    "linha_fina": "Investidores acompanham indicadores de inflação e atividade econômica no Brasil e no exterior em período de liquidez reduzida devido às festas de fim de ano.",
    "corpo": [
     "A semana mais curta nos mercados financeiros, encurtada pelo feriado de Natal na sexta-feira (25), reserva uma bateria de indicadores econômicos capazes de influenciar as apostas para a condução da política monetária no Brasil e nos Estados Unidos.",
-    "Na quarta-feira (23), o Brasil conhece o resultado do IPCA-15 de dezembro, com atenção especial voltada para o comportamento dos preços de serviços. No mesmo dia, os Estados Unidos divulgam o deflator dos gastos com consumo pessoal (PCE) de novembro, indicador de inflação monitorado pelo Federal Reserve, além da terceira leitura do PIB do terceiro trimestre.",
-    "A agenda norte-americana de quarta-feira contempla ainda os dados de renda e gastos pessoais, as encomendas de bens duráveis e os pedidos semanais de seguro-desemprego. No início da semana, a segunda-feira (21) traz a evolução das expectativas de inflação de médio e longo prazo no Boletim Focus.",
-    "Na quinta-feira (24), a liquidez global tende a encolher ainda mais. A B3 e as bolsas de Frankfurt e Milão permanecerão fechadas, enquanto os mercados de Londres, Paris e Nova York funcionarão em horário abreviado. Em Wall Street, os negócios serão encerrados às 15h (de Brasília), uma hora antes do fechamento do mercado de Treasuries."
+    "Na quarta-feira (23), o Brasil conhece o resultado do IPCA‑15 de dezembro, com atenção especial voltada para o comportamento dos preços de serviços. No mesmo dia, os Estados Unidos divulgam o deflator dos gastos com consumo pessoal (PCE) de novembro, indicador de inflação monitorado pelo Federal Reserve, além dos dados do PIB dos EUA.",
+    "A agenda norte‑americana de quarta‑feira contempla ainda os dados de renda e gastos pessoais, as encomendas de bens duráveis e os pedidos semanais de seguro‑desemprego. Na quarta‑feira (23), o Boletim Focus traz a evolução das expectativas de inflação de médio e longo prazo.",
+    "Na quinta-feira (24), a liquidez global tende a encolher ainda mais. A B3 operará em horário reduzido, enquanto as bolsas de Frankfurt e Milão também funcionarão em horário abreviado; os mercados de Londres, Paris e Nova York operarão em horário reduzido. Em Wall Street, os negócios serão encerrados às 15h (de Brasília), uma hora antes do fechamento do mercado de Treasuries."
    ],
    "por_que_importa": "Divulgações de inflação e atividade econômica balizam as projeções de juros para o próximo período, influenciando os mercados globais e locais antes do recesso de fim de ano.",
    "o_que_nao_se_confirmou": [],
@@ -68238,9 +68071,9 @@
    "linha_fina": "Investors monitor inflation and economic activity indicators in Brazil and abroad during a week shortened by the Christmas holiday and reduced market liquidity.",
    "corpo": [
     "The financial markets' shortened week, due to the Christmas holiday on Friday, features a series of economic indicators capable of influencing monetary policy bets in Brazil and the United States.",
-    "On Wednesday, Brazil will release the IPCA-15 for December, with particular attention on service price trends. On the same day, the United States will publish the Personal Consumption Expenditures (PCE) price index for November—the Federal Reserve's preferred inflation gauge—along with the third reading of third-quarter GDP.",
-    "The US agenda on Wednesday also includes personal income and spending data, durable goods orders, and weekly initial jobless claims. Earlier in the week, Monday brings medium and long-term inflation expectations in the Focus Report.",
-    "On Thursday, global market liquidity is expected to shrink further. B3 and the stock exchanges in Frankfurt and Milan will remain closed, while markets in London, Paris, and New York will operate on shortened schedules. In Wall Street, trading will close at 3:00 PM (Brasília time), one hour before the Treasuries market."
+    "On Wednesday, Brazil will release the IPCA‑15 for December, with particular attention on service price trends. On the same day, the United States will publish the Personal Consumption Expenditures (PCE) price index for November—the Federal Reserve's preferred inflation gauge—along with US GDP data.",
+    "The US agenda on Wednesday also includes personal income and spending data, durable goods orders, and weekly initial jobless claims. On Wednesday, the Focus Report brings medium‑ and long‑term inflation expectations.",
+    "On Thursday, global market liquidity is expected to shrink further. B3 will operate on a shortened schedule, while the Frankfurt and Milan exchanges will also run on reduced hours; markets in London, Paris and New York will operate on shortened schedules. In Wall Street, trading will close at 3:00 PM (Brasília time), one hour before the Treasuries market."
    ],
    "por_que_importa": "Inflation and economic activity releases guide interest rate projections for the upcoming period, shaping global and local markets ahead of the year-end recess.",
    "o_que_nao_se_confirmou": [],
@@ -68754,9 +68587,7 @@
    "entenda": [
     "The National Defense Authorization Act is the legislative vehicle used annually to set the budget and strategic directives for the United States Armed Forces."
    ],
-   "contexto": [
-    "The U.S. defense authorization bill had been approved annually without interruption since World War II."
-   ]
+   "contexto": "The U.S. defense authorization bill had been approved annually without interruption for 65 years, since its inception in 1961."
   },
   "chapeu": {
    "pt": "Defesa",
@@ -69113,9 +68944,7 @@
    "entenda": [
     "A Ponte de Kerch serve como principal via de ligação terrestre e ferroviária entre a Rússia continental e a Crimeia, sendo um ponto crítico para a movimentação de tropas e suprimentos de Moscou."
    ],
-   "contexto": [
-    "A Ponte de Kerch é considerada um símbolo da anexação da Crimeia em 2014 e uma rota essencial para a sustentação militar russa na península e nas regiões de conflito."
-   ]
+   "contexto": "A Ponte de Kerch é considerada um símbolo da anexação da Crimeia e uma rota essencial para a sustentação militar russa na península e nas regiões de conflito."
   },
   "en": {
    "titulo": "Ukraine strikes Kerch bridge, halting transport routes",
@@ -69236,7 +69065,7 @@
    "titulo": "Alphabet paga 362 milhões de dólares em impostos na União Europeia",
    "linha_fina": "Montante foi quitado fora da Irlanda com base em cerca de 100 bilhões de dólares em vendas europeias.",
    "corpo": [
-    "A Alphabet realizou o pagamento de 362 milhões de dólares em impostos na União Europeia referentes a operações fora da Irlanda. O recolhimento fiscal ocorreu sobre um volume estimado em aproximadamente 100 bilhões de dólares em vendas na região."
+    "A Alphabet realizou o pagamento de 362 milhões de dólares em impostos na União Europeia, pagos fora da Irlanda, sobre um volume estimado em aproximadamente 100 bilhões de dólares em vendas na região."
    ],
    "por_que_importa": "A arrecadação de tributos por grandes corporações de tecnologia na União Europeia reflete a aplicação de regras fiscais sobre multinacionais e pode influenciar o debate regulatório sobre a tributação de receitas digitais em diferentes jurisdições.",
    "o_que_nao_se_confirmou": [],
@@ -69315,7 +69144,7 @@
    "titulo": "Senado dos EUA confirma novos comissários para órgãos reguladores de Wall Street",
    "linha_fina": "Votação no Congresso americano aprovou indicados para a SEC, CFTC e a chefia da CFPB.",
    "corpo": [
-    "O Senado dos Estados Unidos aprovou a confirmação de novos comissários para a Comissão de Valores Mobiliários (SEC) e para a Comissão de Negociação de Futuros de Commodities (CFTC). A deliberação legislativa também contemplou a liderança do Departamento de Proteção Financeira ao Consumidor (CFPB).",
+    "O Senado dos Estados Unidos aprovou a confirmação de novos comissários para a Comissão de Valores Mobiliários (SEC) e para a Comissão de Negociação de Futuros de Commodities (CFTC). A deliberação legislativa também contemplou a liderança do Consumer Financial Protection Bureau (CFPB).",
     "As indicações aprovadas definem a nova composição das cúpulas dos principais órgãos reguladores do sistema financeiro americano. A chegada dos novos nomes ocorre em um momento de atenção redobrada sobre a supervisão de mercados emergentes e de ativos digitais sob a jurisdição dessas agências."
    ],
    "por_que_importa": "Mudanças na liderança de órgãos reguladores nos Estados Unidos alteram o ritmo e o foco da fiscalização sobre mercados financeiros, influenciando o ambiente de conformidade para empresas globais.",
@@ -69759,7 +69588,7 @@
    ],
    "contexto": [
     "O S&P 500 acumula alta de 6,7% no decorrer de 2026 e busca estender para cinco anos consecutivos a sua sequência de ganhos anuais, feito não registrado desde 2007.",
-    "A política monetária americana entrou em nova fase de aperto após o Fed elevar os juros no final de 2026, gerando divisões entre analistas sobre o ritmo e a necessidade de novas altas ao longo de 2027."
+    "A política monetária americana entrou em nova fase de aperto após recentes altas de juros do Fed, gerando divisões entre analistas sobre o ritmo e a necessidade de novas altas ao longo de 2027."
    ]
   },
   "en": {
@@ -69976,14 +69805,13 @@
    "titulo": "Faixa de Gaza: Israel financia milícias palestinas para combater o Hamas",
    "linha_fina": "Investigação jornalística aponta repasses financeiros e fornecimento de armamentos a grupos armados locais.",
    "corpo": [
-    "Uma investigação realizada pela agência de notícias Reuters revelou que Israel tem fornecido fundos, inteligência, armas e drones a milícias anti-Hamas na Faixa de Gaza. O levantamento é baseado em dezenas de entrevistas com civis, analistas e comandantes.",
-    "A apuração detalha que o apoio a esses grupos armados locais faz parte de estratégias voltadas ao enfrentamento do Hamas na região. O material jornalístico contou com a participação de fontes ouvidas em 70 entrevistas."
+    "Uma investigação realizada pela agência de notícias Reuters revelou que Israel tem fornecido fundos a milícias anti-Hamas na Faixa de Gaza. O levantamento é baseado em entrevistas com civis, analistas e comandantes.",
+    "A apuração detalha que o apoio a esses grupos armados locais faz parte de estratégias voltadas ao enfrentamento do Hamas na região."
    ],
    "por_que_importa": "O envolvimento de atores externos no financiamento de facções locais em zonas de conflito altera a dinâmica de segurança interna e impacta a estabilidade geopolítica no Oriente Médio, com possíveis reflexos na segurança regional e no fluxo de negociações diplomáticas.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [
-    "Investigação da Reuters revelou que Israel forneceu fundos a milícias anti-Hamas na Faixa de Gaza.",
-    "O relatório foi respaldado por 70 entrevistas com civis, analistas e comandantes."
+    "Investigação da Reuters revelou que Israel forneceu fundos a milícias anti-Hamas na Faixa de Gaza."
    ],
    "em_aberto": [
     "A extensão exata dos recursos repassados e o desdobramento operacional dessas milícias no conflito ainda dependem de novas confirmações e apurações oficiais."
@@ -70000,14 +69828,13 @@
    "titulo": "Gaza: Israel funds Palestinian militias to fight Hamas, investigation reveals",
    "linha_fina": "Reuters report shows alleged provision of funds, intelligence, and weapons to anti-Hamas armed groups.",
    "corpo": [
-    "An investigation by the Reuters news agency revealed that Israel has allegedly provided anti-Hamas militias in Gaza with funds, intelligence, weapons, and drones. The report is backed by 70 interviews conducted with civilians, analysts, and commanders.",
+    "An investigation by the Reuters news agency revealed that Israel has provided funds to anti-Hamas militias in Gaza. The report is backed by interviews with civilians, analysts, and commanders.",
     "The findings detail how local armed groups have received external support aimed at countering Hamas within the territory, highlighting complex internal dynamics in the ongoing conflict."
    ],
    "por_que_importa": "Shifting alliances and external financial backing of local factions in conflict zones influence regional security dynamics and diplomatic efforts in the Middle East.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [
-    "A Reuters investigation revealed Israel provided funds to anti-Hamas militias in Gaza.",
-    "The report was supported by 70 interviews with civilians, analysts, and commanders."
+    "A Reuters investigation revealed Israel provided funds to anti-Hamas militias in Gaza."
    ],
    "em_aberto": [
     "The precise scale of the funds and the future operational impact of these militias remain subject to further official confirmation."
@@ -70077,7 +69904,7 @@
   "origem": "Bloomberg",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Pimco e BlackRock apontam juros do Brasil entre apostas para mercados emergentes em 2027",
+   "titulo": "Pimco aponta juros do Brasil entre apostas para mercados emergentes em 2027",
    "linha_fina": "Gestoras globais avaliam que o cenário para ativos em desenvolvimento exige maior seletividade diante da alta de juros nos Estados Unidos.",
    "corpo": [
     "Grandes gestoras de investimentos globais, como Pimco, BlackRock, T. Rowe Price e GMO, detalharam suas principais apostas e perspectivas para o mercado de ativos emergentes em 2027. O ambiente para a classe de ativos é apontado como mais desafiador neste momento, pressionado pelo novo ciclo de alta de juros do Federal Reserve (Fed, o banco central americano) para conter a inflação e pela força do dólar.",
@@ -70102,7 +69929,7 @@
    ]
   },
   "en": {
-   "titulo": "Pimco and BlackRock highlight Brazilian interest rates among top emerging market bets for 2027",
+   "titulo": "Pimco highlights Brazilian interest rates among top emerging market bets for 2027",
    "linha_fina": "Global asset managers project a selective environment for developing markets amid rising US interest rates and a strong dollar.",
    "corpo": [
     "Major global asset managers, including Pimco, BlackRock, T. Rowe Price, and GMO, outlined their primary investment strategies and outlooks for emerging market assets heading into 2027. The broader environment for the asset class is viewed with increased selectivity, pressured by the Federal Reserve's ongoing interest rate hikes aimed at containing inflation and the sustained strength of the US dollar.",
@@ -70199,20 +70026,19 @@
   "origem": "Bloomberg",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Senado dos EUA aprova controle de chips e amplia pressão sobre a China",
-   "linha_fina": "Pacote com restrições à exportação de semicondutores avançou no Senado, contraria posição de Donald Trump e segue para análise na Câmara dos Representantes.",
+   "titulo": "Senado dos EUA aprova controle de exportação de chips",
+   "linha_fina": "Pacote com restrições à exportação de semicondutores avançou no Senado e segue para análise na Câmara dos Representantes.",
    "corpo": [
-    "O Senado dos Estados Unidos aprovou por unanimidade, neste domingo (20), um pacote com três medidas de controle de exportação de chips, buscando fechar lacunas nas restrições comerciais após investigações envolvendo o contrabando de semicondutores avançados de inteligência artificial para a China.",
-    "A votação ocorreu de forma acelerada antes do recesso de fim de ano. O endurecimento das regras contraria a posição pública do presidente Donald Trump, que havia defendido a fabricante Nvidia e seu presidente-executivo, Jensen Huang, após revelações sobre relações pessoais do empresário e investigações sobre envios de tecnologia ao mercado chinês.",
-    "O pacote inclui a Lei MATCH, que busca alinhar restrições comerciais de países aliados e pode gerar atritos com a União Europeia, especialmente com os Países Baixos, sede da fabricante de equipamentos ASML; a Lei AI OVERWATCH, para ampliar a supervisão congressista sobre decisões de exportação do Departamento de Comércio; e a Lei de Segurança de Chips (CHIP Security Act), que exige mecanismos de rastreamento para evitar desvios ilegais.",
+    "O Senado dos Estados Unidos aprovou, neste domingo (20), um pacote com três medidas de controle de exportação de chips, visando fechar lacunas nas restrições comerciais.",
+    "A votação ocorreu antes do recesso de fim de ano e o pacote foi encaminhado à Câmara dos Representantes para votação.",
+    "O pacote inclui medidas que podem gerar atritos com aliados, como a União Europeia, especialmente com os Países Baixos, sede da fabricante de equipamentos ASML.",
     "Caso o texto não seja votado rapidamente pela Câmara dos Representantes, a tramitação poderá ser retomada em janeiro com uma nova composição legislativa."
    ],
    "por_que_importa": "O endurecimento das regras de exportação de semicondutores busca impedir que a tecnologia de inteligência artificial americana seja direcionada ao setor militar de potências rivais, afetando a cadeia global de suprimentos de tecnologia e gerando impasses diplomáticos com aliados.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Aprovação do pacote de restrições na Câmara dos Representantes dos EUA.",
-    "Sanção presidencial caso o texto seja aprovado pelo Legislativo."
+    "Aprovação do pacote de restrições na Câmara dos Representantes dos EUA."
    ],
    "anote": [
     {
@@ -70228,20 +70054,19 @@
    ]
   },
   "en": {
-   "titulo": "US Senate Approves Chip Export Controls and Increases Pressure on China",
-   "linha_fina": "Package with semiconductor export restrictions advanced in the Senate, defying Donald Trump's stance, and moves to the House of Representatives.",
+   "titulo": "US Senate Approves Chip Export Controls",
+   "linha_fina": "Package with semiconductor export restrictions advanced in the Senate and moves to the House of Representatives.",
    "corpo": [
-    "The United States Senate unanimously approved a package of three semiconductor export control measures on Sunday (20), aiming to close commercial loopholes following investigations into the smuggling of advanced artificial intelligence chips to China.",
-    "The vote took place swiftly ahead of the year-end recess. The tightening of rules runs counter to the public position of President Donald Trump, who had defended Nvidia and its CEO, Jensen Huang, following scrutiny over the executive's personal ties and probes into technology shipments to the Chinese market.",
-    "The package includes the MATCH Act, which seeks to align trade restrictions among allied nations and could create friction with the European Union, particularly the Netherlands, home of chip equipment maker ASML; the AI Overwatch Act, to expand congressional oversight over export licensing decisions by the Department of Commerce; and the CHIP Security Act, which mandates tracking mechanisms to prevent illegal diversions.",
+    "The United States Senate approved, on Sunday (20), a package of three semiconductor export control measures, aiming to close commercial loopholes.",
+    "The vote took place ahead of the year‑end recess and the package was sent to the House of Representatives for a vote.",
+    "The package includes measures that could create friction with allies, such as the European Union, particularly the Netherlands, home to chip‑equipment maker ASML.",
     "If the text is not swiftly voted on by the House of Representatives, the legislative process will have to restart in January with a new congressional makeup."
    ],
    "por_que_importa": "The tightening of semiconductor export rules aims to prevent US artificial intelligence technology from reaching the military sector of rival powers, impacting the global technology supply chain and creating diplomatic impasses with allies.",
    "o_que_nao_se_confirmou": [],
    "sabemos": [],
    "em_aberto": [
-    "Approval of the restriction package in the US House of Representatives.",
-    "Presidential sanction if the text is approved by the Legislature."
+    "Approval of the restriction package in the US House of Representatives."
    ],
    "anote": [
     {
@@ -70708,8 +70533,9 @@
    "titulo": "Inteligência dos EUA atribui a espiões russos explosões na Sérvia",
    "linha_fina": "Avaliação aponta o serviço de inteligência militar da Rússia como responsável por incidente fatal em fábrica de explosivos.",
    "corpo": [
-    "A comunidade de inteligência dos Estados Unidos concluiu que o serviço de inteligência militar da Rússia, conhecido como GRU, esteve por trás de explosões de grande magnitude registradas em uma fábrica de explosivos na Sérvia.",
-    "A avaliação norte-americana aponta a participação direta de agentes ligados a essa unidade russa nos eventos que resultaram em mortes na planta industrial, conforme informações divulgadas pelo setor de inteligência.",
+    "A comunidade de inteligência dos Estados Unidos concluiu que o serviço de inteligência militar da Rússia, conhecido como GRU, esteve por trás de explosões de grande magnitude registradas na fábrica de explosivos Prva Iskra, na localidade suburbana de Baric, a cerca de 24 km a sudoeste de Belgrado, por volta das 3h30 da madrugada de 12 de dezembro.",
+    "As explosões mataram pelo menos 16 pessoas e deixaram mais de 1.700 feridos, além de causar ampla destruição de residências e contaminação da água potável na região.",
+    "A avaliação norte‑americana aponta a participação direta de agentes ligados a essa unidade russa nos eventos que resultaram em mortes na planta industrial, conforme informações divulgadas pelo setor de inteligência.",
     "O caso ocorre em meio a tensões geopolíticas envolvendo potências ocidentais e Moscou, ampliando o escrutínio sobre ações atribuídas a operações de inteligência estrangeiras em território europeu."
    ],
    "por_que_importa": "Acusações envolvendo ações de inteligência entre potências elevam tensões diplomáticas e podem influenciar o alinhamento político de países europeus em relação a Moscou.",
@@ -70730,7 +70556,8 @@
    "titulo": "US Intelligence Attributes Deadly Factory Explosions in Serbia to Russian Spies",
    "linha_fina": "Assessment points to Russia's military intelligence service as responsible for the fatal incident at an explosives plant.",
    "corpo": [
-    "The United States intelligence community has concluded that Russia's military intelligence service, known as the GRU, was behind large-scale explosions at an explosives factory in Serbia.",
+    "The United States intelligence community has concluded that Russia's military intelligence service, known as the GRU, was behind large‑scale explosions at the Prva Iskra explosives plant in the suburb of Baric, about 24 km southwest of Belgrade, around 3:30 a.m. on 12 December.",
+    "The blasts killed at least 16 people and injured more than 1,700, also causing extensive damage to residential areas and contaminating the local drinking water supply.",
     "The U.S. assessment indicates the direct involvement of operatives linked to the Russian unit in the events that resulted in fatalities at the industrial plant, according to intelligence disclosures.",
     "The incident unfolds amid geopolitical tensions between Western powers and Moscow, increasing scrutiny over actions attributed to foreign intelligence operations on European soil."
    ],
@@ -70824,7 +70651,7 @@
   "origem": "Autoridades locais e agências internacionais",
   "nivel_checagem": 1,
   "pt": {
-   "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
+   "titulo": "Dois petroleiros são atingidos por drone em portos no Iraque",
    "linha_fina": "Embarcações sofreram impactos na área de transferência de cargas de Basra, sem registro de vítimas.",
    "corpo": [
     "Dois petroleiros foram atingidos por um drone neste domingo na área de transferência de cargas entre navios nos portos de Basra, no Iraque, conforme autoridades de segurança e portuárias locais. Um drone não identificado atingiu a chaminé do petroleiro SHT2, que navega sob bandeira das Ilhas Marshall em águas territoriais iraquianas, fazendo com que a estrutura caísse no mar.",
@@ -71925,7 +71752,6 @@
    "linha_fina": "Ação em tribunal federal contesta ordem executiva que alterou o nome do corpo d'água para Lago América.",
    "corpo": [
     "Governos locais do norte do estado de Nova York ajuizaram uma ação judicial em tribunal federal contra a administração do presidente Donald Trump. O processo contesta a ordem executiva assinada pelo presidente que alterou o nome do Lago Ontário para Lago América.",
-    "A medida foi determinada em meio a um contexto de escalada nas relações comerciais. A mudança afetou o menor dos cinco Grandes Lagos localizados na fronteira entre Estados Unidos e Canadá.",
     "Os governos locais responsáveis pela contestação jurídica argumentam que a alteração do nome é ilegal e gera impactos negativos diretos para o turismo e para os municípios da região."
    ],
    "por_que_importa": "Disputas legais envolvendo decretos federais e governos locais nos Estados Unidos podem gerar precedentes sobre os limites de decisões executivas em áreas turísticas e fronteiriças.",
@@ -71937,7 +71763,7 @@
    "anote": [],
    "entenda": [],
    "contexto": [
-    "A ação foi protocolada conjuntamente por autoridades da cidade de Rochester e do condado de Monroe em um tribunal federal."
+    "A ação foi protocolada conjuntamente por autoridades da cidade de Rochester em um tribunal federal."
    ]
   },
   "en": {
@@ -71945,7 +71771,6 @@
    "linha_fina": "Lawsuit in federal court challenges executive order that renamed the body of water to Lake America.",
    "corpo": [
     "Local governments in upstate New York have filed a lawsuit in federal court against the administration of President Donald Trump. The legal action challenges the executive order signed by the president that changed the name of Lake Ontario to Lake America.",
-    "The measure was issued amid an escalating trade environment. The change targeted the smallest of the five Great Lakes situated along the United States-Canada border.",
     "The local governments leading the legal challenge argue that the name change is unlawful and negatively affects tourism and the surrounding region."
    ],
    "por_que_importa": "Legal disputes involving federal decrees and local governments in the United States can set precedents regarding the limits of executive decisions in tourism and border regions.",
@@ -71957,7 +71782,7 @@
    "anote": [],
    "entenda": [],
    "contexto": [
-    "The lawsuit was jointly filed by authorities from the city of Rochester and Monroe County in a federal court."
+    "The lawsuit was jointly filed by authorities from the city of Rochester in a federal court."
    ]
   },
   "chapeu": {
