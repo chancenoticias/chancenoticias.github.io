@@ -1,0 +1,228 @@
+{
+ "data": "2026-12-29",
+ "dia_semana": "terça",
+ "hora": "14:29",
+ "tabela": [
+  {
+   "simbolo": "^BVSP",
+   "nome_pt": "Ibovespa · fechamento anterior",
+   "nome_en": "Ibovespa · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "166.997",
+   "pct": "+0,01%",
+   "sobe": true,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "USDBRL",
+   "nome_pt": "Dólar à vista · fechamento anterior",
+   "nome_en": "USD/BRL (spot) · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "R$ 5,6805",
+   "pct": "+0,57%",
+   "pct_en": "+0,57%",
+   "sobe": true,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "^N225",
+   "nome_pt": "Nikkei (Japão) · fechado",
+   "nome_en": "Nikkei (Japan) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "60.756",
+   "pct": "+1,35%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^HSI",
+   "nome_pt": "Hang Seng (Hong Kong) · fechado",
+   "nome_en": "Hang Seng (Hong Kong) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "22.496",
+   "pct": "+0,50%",
+   "sobe": true
+  },
+  {
+   "simbolo": "000001.SS",
+   "nome_pt": "Xangai (China) · fechado",
+   "nome_en": "Shanghai (China) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "3.563",
+   "pct": "+0,25%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^STOXX",
+   "nome_pt": "Stoxx 600 · fechado",
+   "nome_en": "Stoxx 600 · closed",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "fechado",
+   "valor": "662,01",
+   "pct": "+0,07%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^GDAXI",
+   "nome_pt": "DAX (Alemanha) · fechado",
+   "nome_en": "DAX (Germany) · closed",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "fechado",
+   "valor": "26.494",
+   "pct": "+0,15%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^FTSE",
+   "nome_pt": "FTSE 100 (Reino Unido) · fechado",
+   "nome_en": "FTSE 100 (UK) · closed",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "fechado",
+   "valor": "10.945",
+   "pct": "+0,07%",
+   "sobe": true
+  },
+  {
+   "simbolo": "ES=F",
+   "nome_pt": "S&P 500 futuro · em negociação",
+   "nome_en": "S&P 500 futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "7.454",
+   "pct": "-0,35%",
+   "sobe": false
+  },
+  {
+   "simbolo": "NQ=F",
+   "nome_pt": "Nasdaq futuro · em negociação",
+   "nome_en": "Nasdaq futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "28.099",
+   "pct": "-0,31%",
+   "sobe": false
+  },
+  {
+   "simbolo": "BZ=F",
+   "nome_pt": "Petróleo Brent · em negociação",
+   "nome_en": "Brent crude · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 87,36",
+   "pct": "-3,09%",
+   "sobe": false
+  },
+  {
+   "simbolo": "GC=F",
+   "nome_pt": "Ouro · em negociação",
+   "nome_en": "Gold · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 3.572",
+   "pct": "-0,86%",
+   "sobe": false
+  },
+  {
+   "simbolo": "^TNX",
+   "nome_pt": "Juro do Tesouro dos EUA (10 anos, % a.a.) · em negociação",
+   "nome_en": "US 10-year Treasury yield (%) · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "5,06",
+   "pct": "+0,44%",
+   "sobe": true
+  }
+ ],
+ "agenda_oficial": [
+  "12:00 — IBGE divulga Pesquisa Nacional por Amostra de Domicílios Contínua Mensal"
+ ],
+ "manchetes_agenda": [
+  {
+   "fonte": "Money Times",
+   "titulo": "Pnad e estatísticas fiscais do Banco Central são destaque do dia; Ibovespa em dólar sobe hoje (29)",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcUhLRTdGZzhqTzhBSWlQOXQ2V0lYNnd5OWEwQ3F4aUhWTkV0aWVMamwxMG9ReTRPVUpEWVJ6cnkzXzZ0bXlfZ216WHNqYjRpbzYyekJnclNiUEpDdk5pcHd1ZXQza0paZkFGMm9mOTNGc1hyR3RnenhPODZrUWFqZFZycE5UTEgwZUhMWlc5MkNJQy00cjczZjhDVVdldzcwM2FCOUc1RldGM1B3U2NlWVppaWI4NHN6NFlxd2hmZ2h2T29xa3lLRXBJWQ?oc=5"
+  },
+  {
+   "fonte": "InfoMoney",
+   "titulo": "Mercado de trabalho e inflação no Brasil; confira os destaques desta terça-feira",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObVZUa3MzRVFkZ21GZ0lKcTVlbDlfNmVGNTY1TFphaXBRUVJ3STFJQ2xiNlJ4SkFpVkpOc01VbFN5Rll2Sk5kSUFPWlBIR2tCUmI4TjBoWnZoUW5iVE05NDZ6VzVRdldBM1JtWmcxZDRtWHQyVHo0WkpTOGpZUF9rdGI2akV5eWRwWWxNN3l5cThaNnpRaF9IQ0VkX2RaNGJiUmtLOWY1YkllcmNJRDVJTGczTVQtVnRGYWfSAb8BQVVfeXFMUHdEUXg0UHhfX3IyUnNfV1V0b1dsUFRBZ1hnQTNwRVVJazBfRWJWTWlhOVEyR0JhVXMyQmF3bC1uRlVYUko0TXZKLXpHNjFoUngzME5tekt0UGY0OFl4MG1xYllRLVBFSTZFOVJubXo1d0pfTF91NHJWZGJKaVFpWFNCT21aNk9FdVNRbHZyQ1Rxd3lhNUR5UHR5OWYya0s3ZFZXS3hIWHpMb3RTbU91TFRtLXd0M1JmSk5CY0owNjQ?oc=5"
+  },
+  {
+   "fonte": "Bom Dia Mercado",
+   "titulo": "Vai rolar: Fiscal e emprego na agenda do dia",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbE16aEtBdTVVUFV2VndYY050ZUVuWUFwQWY0dWd3b1A3WkE0bmh2LVRQdEZ1c3kyQ2R3TEIxLVZabDRZN3JpM3JTNS1XYzA3Y2ZkbGt0eFpYdlFkclJqTmltci1mS0pra09DMFhuVWkxblV1QXdlUjFQMkQ4c0EyZWNRWkdHbDZRUW9jWFhVdXZNUDNSSDBpam9TaGZwSHJjWThSa1FNaGV2OGszaVFuUjNwc0g?oc=5"
+  },
+  {
+   "fonte": "Enfoque - Informações Financeiras",
+   "titulo": "Informações Financeiras",
+   "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxQSzlYcS1zM0h0Q0ZmN2NmcnVhX1ZTSXFhLWFRME5yc3ItMnIwa0k3bzl4SU5KdzhZYlA3Vm9yMDhOSXIwV1p4d2UybWdqcml4emxaUGJzMkwzSEFGbzdOc0hqWEJWM3RuMW9hX0ZuRm41cDNaNnNYUEN3UFg0REJnQ0FvYk9BOEUyYnByZUZMVml4QV85bFJfQ3NXNjBVb3pneWpQVTFCZHo1RHF1aG1tSkI0VnliT2pGVElKYnFlSTZTMDA0bkJXVllTX3Y3MzNubWFTNl9fRnF6OWRCdXEzSXNUd0tram5DZFRQMmEtcEJ3QzhyVEF2dkRZQTEwemZiZE1sbnR6NklXMkZLMHlsdE9HbWxyNW9XWHRkSnFnb0JDRUZGM3VFWnBJeFN1ZjRhR2FvelAyWXpIN3ZTZUp0VVd1RElvT0JtaUJHTXd3anJDb212SnJCYXdGOXpwTTZfU2VwQXRPcTNtcGhYTTNKcUVEOGYwcERnYUF3eWgxRG1WYTE0ZnRSZXVvS0NyXzN1Y1FPMDBjcC1FekhvWXZ6QWhNOTJBeHpqak5CZHBGRTZhcUVqczdxTmlMWG5FZEh2b0NHVWQ1SzU4d2hVSi1PZnFlcVI5OTVQLU5KTld4R0l1VXNtdkVwZnIyaHVHZUhyakJLZWFYTEJTWWFvNHlMdFo0bWF5Z0hkN1NENDhmVEtuRllFZGc?oc=5"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Juro de quase 14% e IPCA + 7,42% estão na vitrine do Tesouro na reta final de 2026",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWtsbmNrOXE0ZG8tZHhtWFBYNUEya2dyQ2xpVjNVY0hMYzRPbXJnSFpFaTVyalowVVlDS29HcGxXeFRIeVBibXp6RjFuRWtEU2RFTlpSY2xyeFBMWFVwcmhRS1ZxT2JLd1dfZ2k0aTVsVUotVTRlU3o5WlBIZm8xdUkwR0RlRWxwMlpKVk1Uemp6WlVwaDRRUV9aS21VMVZpa0I2eWlBdlVTdWtTeHBlN0lHMHlBSXpMSVRBdm92TmFfbVRQcGNHcF8tLW5YUlc3Z2fSAdcBQVVfeXFMUHNqX0VzQ0R6TG9NUkY3MjYzeExHOEFhQnp2UEt5NHk1Y2kzcHVGemo4QVpQc1NBWTNwMzRoMWlPMG14QjZ4a19rRjlxSGdja29oY0NnU2tCZ0dzdjIzZl9NbWVtczhNeUZ4clpkX01reDZuc2l3WGhHMnk0SFFFZDFQeWczN21LYXdKeGIwWkhFeEFLYjBqcVIxeGprMlNvMHF2SEYzel9PeVVwc2hiZjhOWVFsbEhOU2VnWVF0Qks1UkZ4bERiamJJRl9Ra05VWmxCdjhzMGs?oc=5"
+  },
+  {
+   "fonte": "Exame",
+   "titulo": "Ibovespa e dólar resistem à tensão nos EUA e Cuba e fecham estáveis; Magalu salta 12%",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ockdpLWVLd2ItSjQ3TUt1NnJkVURGck5tMkN1QlZHSmpjU0RsX1VGX3dhQkFlakhabmRzOU9UN0g4OE9CQmR0UVhsU1huTlFKdHJfSFlFMFktYjNQeE1nVEE4eVprRnQwajZj?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Desemprego em 5% eleva renda média real a R$ 3.843",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRi1Yd2pISmQyX3Y2MWRPWldHM1NYeEplbWQyUnpQVW52d1ZBU2dIb3MxbEVNbHRVREo0WFA4ZTMxTjlPZi1iTzhJdHZNWkxHa3p4THdfYVlDbzJnenJHSWh1UGtpTkxwYkhpMkNqbHhwdVJiYkhERWMxTk9fY3JwSmhRaWNhRGdnaUZWMG9ONUhZNk1UREE?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Ibovespa futuro cai 0,23% com tensão EUA-Cuba e Focus",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTG5JamJWMDRKdDM3ZjNKeWFGV2hsYXNmUElKNDBIampnVTQ5a2ZSRGFpVmx0aVlDUkhjN0NCQTB2YWgwMGlud0hlaWoxaHBQWENBM0ZvRXltaGJ6dzhsamRvbjR6MU9wSzZoRkdlbk9tbWpad1BJZnUwalQwdW5mY3gtNGxKb2xKZ25UM2lkd3BBb3lDTU9vbzJucS1nS0lLRHhSMGRQalNvZnZxeEx0dmtR?oc=5"
+  },
+  {
+   "fonte": "XTB.com",
+   "titulo": "Economic Calendar: US Housing Market Data in Focus (29.12.2026)",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMEFuMHhQVUFtZGhoa2UxWm1VTHczcUNJWktjTFUtYUw3LWQzWkZpeDh4UkxjSEhGMXZyOVhock9UeDM0clRqSUtpcloyWHNJelppazF2QWNUcUNDVzBYN0VfS1Zlazl1cUR6VDR0VU1wYjBCY3VTaTNxLXUtUXp0RFM2M2NtV0pCZ2JfbENVcUVrNnZZTTFvNmYtUUdwZS1EZHhDblpjQXRCYS0wVE5oNlpPeEliQi1raHc?oc=5"
+  },
+  {
+   "fonte": "Seeking Alpha",
+   "titulo": "Tuesday’s Economic Calendar",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTkFrU0FDaUVlNGNWcG9WdkxSSGJndVhCcTl5eHBjdk9UbXo2WWhRR3BTcnd2VmZHVlNkWk5KMldqUW40ZENBQ1pLeWQ2SHBkZE9sZHVGbkJYY2NfWTFUQkNGbm9HTFJIckxNWm5MTjZ2MlE?oc=5"
+  },
+  {
+   "fonte": "Forex.com",
+   "titulo": "EUR/USD, Gold Forecast: Two trades to Watch",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNi1rZ0tOWXVCdkVHNVNJa1VaRDJNR3F1cmtXTms1V0VNOEpVN2dpbTYtWE5Ca05TU2tBZXVUamx3UE5QVlVxaFBGWjdQUlEtQVBkanlra1pORXpBc1UxWC1jbTBhN3FsS0pEc3J5cGhMdHRGQ0stY0kxdUpEY0RIWTMtV1pJSU1MclFQdTRma2JteG9NX1VR?oc=5"
+  },
+  {
+   "fonte": "investingLive",
+   "titulo": "Economic and event calendar in Asia Tuesday, December 29, 2026: all eyes on the warmonger",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRTB4dk5IdERSVkRCRVhzcmFwekNFOFYzZGN0VVRyY2cwYVNjb2laeGlOUXpiWE1aQlpIZ3FSVy0xSmZvZkdNdWMxNmxPZGZ3dzBOZlc1NExCV0VqZHlEWUJwUkxmbWt5TXo2Y2daaUpiZGZlMDk2M2hMUWpLUGl3YXdLcEc1aDdkZzNmTEVscko2aWhxOFFXZ2s5QnU1VjZCWHJpTC10Um1jeGw4a1FDTFFFWUdaTEV2SEpSQnZQNkJtS00?oc=5"
+  },
+  {
+   "fonte": "Yahoo Finance",
+   "titulo": "Economic Events Calendar for:",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcU1vdlVDYnA2U1VOQnd5VGxtTHJKQV9VNUZnS0dlckFzeVZ6cG1RN2NMRVVQel9NczJSQnNtakFwcktlcmRqbENFbVE0Q3hyZ1VFeWItREp4S3R3TXJFYkVDRVdaVUZheXVyMnF6NUtxMlJ5MFhvMDBCMXFNczgwbDFWQjk5NGJpMVRZNHhfVEZGdw?oc=5"
+  }
+ ],
+ "destaques": [
+  {
+   "titulo": "EUA lançam ataque contra Cuba; Trump enfrenta críticas internacionais e internas",
+   "linha_fina": "Após anunciar possíveis operações, o presidente Donald Trump realizou ataques ao estaleiro naval de Havana, gerando protestos cubanos e condenação de aliados como Reino Unido e França.",
+   "slug": "eua-pondera-acao-militar-contra-cuba-e-enfrenta-criticas-internas-a2bd54"
+  }
+ ]
+}
