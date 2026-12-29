@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-29",
-  "chamadas": 155,
+  "chamadas": 157,
   "com_busca": 2,
   "por": {
    "triagem|groq": [
-    63,
-    1031838,
-    224690
+    64,
+    1047797,
+    228788
    ],
    "triagem|cf": [
     2,
@@ -5403,21 +5403,10 @@
   "78f526a6bb4b36b7": "2026-12-29T23:24:43Z",
   "891fc9fc20643238": "2026-12-29T23:24:43Z",
   "3f5aa7f0fc6b14f4": "2026-12-29T23:24:43Z",
-  "d0dcd0600b4312e8": "2026-12-29T23:24:45Z"
+  "d0dcd0600b4312e8": "2026-12-29T23:24:45Z",
+  "bf9daa73e89e8fce": "2026-12-29T23:38:51Z"
  },
  "pool": [
-  {
-   "id": "c40c7324ee73eec0",
-   "title": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-planeja-retirar-gradualmente-subsidio-a-gasolina-a-partir-de-janeiro.shtml",
-   "summary": "O governo Luiz Inácio Lula da Silva (PT) planeja iniciar um processo de retirada do subsídio à gasolina , reduzindo a desoneração tributária de R$ 0,89 para R$ 0,79 por litro do combustível a partir de janeiro, disse uma pessoa da área econômica. Leia mais (12/29/2026 - 12h32)",
-   "date": "2026-12-29T15:32:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "38b2e8de7fd13c5d",
    "title": "Havana Club: o rum cubano da Pernod Ricard que virou risco geopolítico",
@@ -5431,150 +5420,6 @@
    "region": "brasil"
   },
   {
-   "id": "b5df5e0f35e6296c",
-   "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
-   "link": "https://www.infomoney.com.br/mercados/google-diz-que-hacker-roubou-codigo-de-dois-modelos-de-ia-gemini-em-violacao-de-dados/",
-   "summary": "Em uma publicação em seu blog, a empresa afirmou que ​o invasor explorou uma vulnerabilidade 'envolvendo uma credencial de funcionário' ​para obter o código. The post Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados appeared first on InfoMoney .",
-   "date": "2026-12-29T15:34:54Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f7d974edcf14cba3",
-   "title": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027",
-   "link": "https://www.infomoney.com.br/mercados/setor-de-ia-enfrenta-investidores-em-busca-de-novas-oportunidades-em-2027/",
-   "summary": "Para especialistas, identificar os vencedores pode se mostrar mais difícil, à medida que o foco dos investidores muda gradualmente das empresas que dominaram o boom da IA para aquelas que têm mais a ganhar com a adoção da tecnologia The post Setor de IA enfrenta investidores em busca de novas oportunidades em 2027 appeared first on InfoMoney .",
-   "date": "2026-12-29T15:32:16Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "bf946fdfd476076e",
-   "title": "A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular",
-   "link": "https://www.infomoney.com.br/minhas-financas/a-empresa-esta-depositando-o-seu-fgts-corretamente-veja-como-acompanhar-pelo-celular/",
-   "summary": "Pelo aplicativo FGTS, o trabalhador pode conferir os depósitos e identificar atrasos ou diferenças nos valores The post A empresa está depositando o seu FGTS corretamente? Veja como acompanhar pelo celular appeared first on InfoMoney .",
-   "date": "2026-12-29T15:30:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a5472eddd7d9034e",
-   "title": "Ações do BB avançam mais de 1% com mudança no comando do banco no foco",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeDZyRGw4UUN1N2xvZjR2dUpYbnd2RmVrci1tRHJBUWhyVFkwMU1GbXlZWTVTZFIydF9NNmpwT25tbWVTdkxubVFMWHZZVDJVM1p1ZnNVWjB4bWZsLU5lRGp0c0pZOUVPMlFYM25IQWNqZ0xyX2VrTHFRX2FFdlI0RUZybm45Z2JoTElRRjlRXzFGZjY2c0ZObjB6SnNyOE5PeXpsMENkaTFJMXJYeTAtdUV1bVQ0eVhRelBiRUV0alRDR1lycDNETUM1ZlFrOFpCMk5Denhfem93ekRvcS1YOQ?oc=5",
-   "summary": "Ações do BB avançam mais de 1% com mudança no comando do banco no foco Valor Econômico",
-   "date": "2026-12-29T15:30:53Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e59ed5271c63b184",
-   "title": "Área técnica do Cade arquiva investigação contra iFood no mercado de vales-benefício",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWkpPNFBIVmR0Q2RjTjZBU2ttSGRjaTNKeGNtSDVXS21ac2hhbk1nUjZXQlFEb0p5ajlBTVJKbHRoT1p6S1I0VjUzaks3RTN4MUQyOWkxZjVSamM2dUZndWhTV21mamVGSU1jRmJIUEZPUzI3M2lPbDBGanV4Q0UxdUVpQ2lqUjdFVXEtQ3E5S1pwdWhiNndwQjJvX0lJT3h0UUlHWGdiWmtXbTMwel9kRV8xQ19HaW9OLTVqN2FjM0c5MmFydjVTeEZabE5LX29jVXE1Wm5VZWFFQdIB6AFBVV95cUxOYklEQU9mUy1jWkJMLWJ6WkxEOGdmSU8tZUJqMXd0VTdvaXJkdVZJTEFHeGhoamNGRy1taFRXdzZVVFlvQ0RYdDFSQm95TklxNGpnOXBNRXZhY3BkMXgtUzBVdllERElDdGt6YlZqTkxsa2VNRVBYa0JBWmZ3bGFCLWhvOThkQmNnR3RNd09SdkFEaHkwZUlULTQ4c3UtZl9EZHpBZjhSRW1iRlgtcmRSaGZSVmJuMkRXcTFBMDJ6Nkx3ajZBOWlMN2o3aHNfN0RiaGw3TWpOLXFqYTZYT3M3M05RTkgzOVlo?oc=5",
-   "summary": "Área técnica do Cade arquiva investigação contra iFood no mercado de vales-benefício Valor Econômico",
-   "date": "2026-12-29T15:30:46Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d18f979e4a73a8c3",
-   "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3RmU2lLSnVNTk4yU0N5cFB1X3dYZThmN09sMWI1R053cDF4TjJkVUlGa0ZmLTdJRmJ6R1FYSTVSbUNWMk1aN2lveG52eDhUaEtjckFtWFJpQ3U5aC00ZjR1REc1NDJQZlFlaHdNXy1ySjNDSXFUcFlMZ2ZQRzJnVEw4YkY2UkJyTktUa25UYnNxOUNCREJXWDJQUHl5ZGJidWVKNkFuemEzVzJYZlk2YWZqcGFScEVGLXZMei1HcTdOUQ?oc=5",
-   "summary": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados InfoMoney",
-   "date": "2026-12-29T15:34:54Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "59213807b674d723",
-   "title": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZEZYQlljTXBCemZMQWdtS3ppU1A0cFNUX1E4bE55WnRDczFFOVBwUHF5MDZMYnZKS0NrVE9JMFYyX0V2ZHZNNWczSThBNFJkYTZFNWJnQm9Wdm9acmtTU3Jtb3N6OGw0ei1kQkFWdXlCN2dkb21vQVJvY1BQSm9TVXN4NVVJZlZlbm91VW5IckstTmNoOHhuZ0l6Ri1jWkxTX0xPYUpaMGRtajdtVGdjX01R0gG3AUFVX3lxTE5xNmZGNmxyenFpTmJQNy1JZFYtVDktcUhjWDRVRi1RbGpVY1d1WEpsdkVPYW1EdGI1SGgtM09YZ0hwbzNiT3JwR0VhMDVNWmMxYzJRQzhOaTBzZFp1V1hMdms3bl9nQVhWcjB4OFhnMWxYNHNGZVZZNkRmQVVrYjFCZDI2NFRYSm13WFp4WUQzbHJWTDdIZGl5ZzBDcnVja2ZXVThkQjR1X0Vub1RMSG5OUzNjUDJIaw?oc=5",
-   "summary": "Setor de IA enfrenta investidores em busca de novas oportunidades em 2027 InfoMoney",
-   "date": "2026-12-29T15:32:16Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "27ec5b2930965d28",
-   "title": "Wall Street oscila de olho na ata do Fed e na crise entre EUA e Cuba",
-   "link": "https://www.moneytimes.com.br/wall-street-oscila-de-olho-na-ata-do-fed-e-na-crise-entre-eua-e-cuba-davs/",
-   "summary": "Após uma sessão marcada pela pressão geopolítica na véspera, Wall Street começou a terça-feira (29) em tom misto, ainda digerindo os resultados do ataque dos EUA a Cuba. Além disso, as iminentes restrições à exportação de chips para a China e o aumento dos yields (rendimentos) dos Treasuries pesam sobre o apetite pelo risco, influenciando [&#8230;]",
-   "date": "2026-12-29T15:28:22Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "30adda90df2fc66c",
-   "title": "Banco do Brasil (BBAS3) lidera altas entre os bancos após notícia de troca de comando",
-   "link": "https://www.moneytimes.com.br/banco-do-brasil-bbas3-lidera-altas-entre-os-bancos-apos-noticia-de-troca-de-comando-mazv/",
-   "summary": "As ações do Banco do Brasil (BBAS3) têm o melhor desempenho entre os grandes bancos nesta terça-feira (29), após a Folha de S.Paulo noticiar que o presidente Luiz Inácio Lula da Silva já informou Tarciana Medeiros de que ela deixará a presidência da instituição. Por volta das 12h, os papéis subiam 1,44%, a R$ 14,76. [&#8230;]",
-   "date": "2026-12-29T15:26:31Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4a8ece9e085a4b99",
-   "title": "HAPV3 sobe 6,9% e Ibovespa avança 0,7% na bolsa hoje; MGLU3 cai 11%",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDRLa3JZc3ZseUFBVUk0eENWNktycGVPMHRLWUItSFhWWXlGNy1WM2ZKUzhRQWpLODZoaU1LaDhUTzNGQW1oVEZvVjdBRWV3RU1acVVkZE9xRDNRSVJkWkhHUzVmT1cxeUtJaFI4emltb2Z0RjM1djc0ekMxYjNBdkMxdHZpN2k1TXJpWFJUWWJySEJNZlJJYnBNZVc1bUpa?oc=5",
-   "summary": "HAPV3 sobe 6,9% e Ibovespa avança 0,7% na bolsa hoje; MGLU3 cai 11% Visno Invest",
-   "date": "2026-12-29T15:25:45Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3b3655e5912e9f39",
-   "title": "A year after Maduro's capture, Venezuelans see uneven change",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8waFY3bm42TU1qbkZFVnYyZ2l2ekNOLU1EbFhOZU92QVhXa3JGSExMOEpOLVlhRGNIWFFDVkJWYUtnMnhjYWlGdlN4ekZLRUNoNFVpWlJybjhxNG1Za05DVUJkb2dMbmxXNm9Pelk3cm1EUlJOTkdFajJn?oc=5",
-   "summary": "A year after Maduro's capture, Venezuelans see uneven change Reuters",
-   "date": "2026-12-29T15:38:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fa11fa018c9c9f72",
-   "title": "Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-   "summary": "Ukraine 'significantly reduced' Russian military use of Crimea, Kyiv says Reuters",
-   "date": "2026-12-29T15:26:20Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "38f193becc950acd",
    "title": "German police suspect deliberate blast after deadly building collapse",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFNfcGlfaW1NM2Y3dklXRWwxU3FKZEZEendNcjBSdmVVNEpzZkpBb0MzenpEb3FJcm92NmNyX1hpRTAwUzhCWTB4S0EwM0FVN1poaTZpRDdxaGNDQW8yb3BSaFZOQ3BReW9MUy1VSm5SdVN0LUdtNTB3NXAtdnc5dU5hWU1uV3MzS2luWUFKLUNaVkxMU3NISlNqcTQ5ajFvZU9ZX0VrWXVjOHd6eS1hV1ZiNlkycUxCclRtR1A4RnZ4NHFFNEhZ?oc=5",
@@ -5583,30 +5428,6 @@
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e0d1d179a784b05f",
-   "title": "Pochettino avoided league table as Man Utd battle to escape relegation zone",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZUxTTkNxaHlPS2pTRWs3X1lUSDlEWHpYMV9ob3NpU203SEJTS2l3VGR5aDR3a0lRWlhqSGozU2J2cnhoa3QtMnpqVlJwdjJYaHpBR19OVFVyUDB5X3drZmhMZ3R4TEx0WXp4d1JYNEpRWFJUdUVVbFJXWTQ1aWVKeXI3NXdEdE9YdVlhN2tZeDNjZmg1bk1lUVFuNzFHVDNLdk9SbHZFRDY0U2h6a2xCQTUwRGMwaV94ZEx3?oc=5",
-   "summary": "Pochettino avoided league table as Man Utd battle to escape relegation zone Reuters",
-   "date": "2026-12-29T15:33:31Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3ce54f376712ac0c",
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-   "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-   "date": "2026-12-29T15:32:13Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
    "lang": "en",
    "region": "mundo"
   },
@@ -5839,18 +5660,6 @@
    "region": "brasil"
   },
   {
-   "id": "2894c88b4134f653",
-   "title": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3RmU2lLSnVNTk4yU0N5cFB1X3dYZThmN09sMWI1R053cDF4TjJkVUlGa0ZmLTdJRmJ6R1FYSTVSbUNWMk1aN2lveG52eDhUaEtjckFtWFJpQ3U5aC00ZjR1REc1NDJQZlFlaHdNXy1ySjNDSXFUcFlMZ2ZQRzJnVEw4YkY2UkJyTktUa25UYnNxOUNCREJXWDJQUHl5ZGJidWVKNkFuemEzVzJYZlk2YWZqcGFScEVGLXZMei1HcTdOUdIBxwFBVV95cUxONlpjdkZwUGh1cUxSLUVCRTFPaTA1N1F2OFJGT2NJN1pOOXVMV3FFbHNkdnBKRWFEQVRzSGZoVHVvVmgwZzhTM0JhNjRLWUZ2aDFLZm1qd1VDQWFmTUx4d3pZbDlkNDI0VHMyQnphTzhIcVk3aTZSMXQ1MGZCUVkzSjFKWUZmQTl6VEd3VjlFc25WZnRnTkxiSmh6S2tlaXZtb19qMFYtWnNGU2lTZzI3eUdZdE41Wldva2ZmZ0l4TU9PZXVSbUNF?oc=5",
-   "summary": "Google diz que hacker roubou código de dois modelos de IA Gemini em violação de dados InfoMoney",
-   "date": "2026-12-29T15:34:54Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "25ff01352cdfbffd",
    "title": "Moderna wins US appeal, avoids $1.3 billion payment in Arbutus patent settlement",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcTVad1I3bEhEenNwcjRPZFVXSHpZOEhtRzlHd2VEUFlxY2xacnhxWmd1Smw0Z2MzLWN0dVF6U3VTVjNLMEJOUnZBeGlYZEU2SUZUSjZxYnBGdUtqVHNIMFowbU1zSHRzRV9GS3kyaHhwV3h5Sm5LTEE0c3RjcGlBbFZXS2hjNkRJdTRpQ2U4U2JmcWZaNTFDcTJCOWRqOF9uR3FqSS1CZ3dndXlvanpscFJWM200QlBXaHhsNDhoZWt6anhFLVExT2l2dG9PVkh1bUdqZl8taGs4YnhTUy00?oc=5",
@@ -5880,18 +5689,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSnhHNHRtYm5SbHJKWjZrVGRZZHIwelo0VWlXV1hVZWdyVDFLV2ZkdWY1VDNlMTE3bTZlVjZ1Mm40cmtZckJIQ200bE5pWnFLb0FoY3Q0dnpTLVFLenY0VlUzZVY3czZEQzU4eUZteWowZ3hnVWtMMDNocWNnWnZoU1RJT1U1QzRMcUVENWs5NXFwUkVTbVotOGZhdU10Tng5XzlkZFlmM3dfbjV3NlZTYjJyZDF5ejFPT0E?oc=5",
    "summary": "S.Africa's emphatic test victory over England hailed by captain and coach Reuters",
    "date": "2026-12-29T15:48:26Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9c85fa3c96cba1bd",
-   "title": "Alexis Lafreniere out to continue hot streak as Rangers host Red Wings",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVGhmTDBzMG9sUjNoWDRZSGFjVWxtZXR4WW04eENwY1R2eHo1THRnVHZjVUQ1M2pNWmdnbWR6b2E2c04ybDdjTnZscl9pcmVyTGY3bm0tNllOT3pPTGZjampsOW52M250MHg1SGc4dm03ZEZnZWlwVnNKVlpmTlVxdUd5YWJaMjJoeC1BZHpUSlkycDNiRi1RRTJDT0dFdVM0T3ZmS2RVXzZsOUhzbUl0NWx3eVZ3OEk?oc=5",
-   "summary": "Alexis Lafreniere out to continue hot streak as Rangers host Red Wings Reuters",
-   "date": "2026-12-29T15:33:13Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -9883,18 +9680,6 @@
    "region": "mundo"
   },
   {
-   "id": "0bbd68a3718a2000",
-   "title": "Globaltech Corp (GLTK.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0QjRBNXAzOUNYT1lmVWtOV2xHYWtUeVNQS1d2aXhNemNEN0wxVU5ZcVRCNnB5RG5BRlFRWF9hV1FiYWs4eEFrNXlaODM0M0VZTGVLdW10VnhZR2hFWGlmMEFPU0NzYWtMc0pTVjZsN2pvNDA?oc=5",
-   "summary": "Globaltech Corp (GLTK.OQ) | Stock Price & Latest News Reuters",
-   "date": "2026-12-29T15:35:40Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "0676b1a8b9239448",
    "title": "O8159O.T - | Stock Price & Latest News",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xcUIxU2tjWG5aYkRsQ3QzYWJRSnI3UzRDSUxYTDJ1S3JVY2YwZVdpZ3YxMjVNRjc1LWl4OXFVcVh2QnVtbFcxMDd5UEZSbUJoQzVmc01XLUFrZUJxR1ItdlFwTWUxemo3bnhJWm5MLTU?oc=5",
@@ -12221,9 +12006,21 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "bf9daa73e89e8fce",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "date": "2026-12-29T23:24:49Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-29T23:24:49Z",
+ "ultimo_ciclo": "2026-12-29T23:39:02Z",
  "rejeitados": [
   {
    "em": "2026-12-16T19:23:05Z",
