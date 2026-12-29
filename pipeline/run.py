@@ -27,6 +27,8 @@ from . import formatos
 from .newsroom import SISTEMA, aprofundar, atualizar, mesmo_fato, montar_artigo, redigir, revisar, ampliar, triage, verificar, ler_paginas
 from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, save_json
 
+# economia de cota (29/12): não reescreve matéria já publicada quando chega material novo
+ATUALIZAR_PUBLICADAS = False
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
 POOL_HOURS = 8
 KEEP_DAYS = 30
@@ -213,7 +215,7 @@ def ciclo():
                 brt = timezone(timedelta(hours=-3))
                 recente = parse_iso(a["publicado_em"]).astimezone(brt).date() == now_utc().astimezone(brt).date()
                 if novos_itens and recente and (a.get("relevancia") or 0) >= 7 and a.get("formato") != "fechamento" \
-                        and len(atualizacoes) < 2 and a["id"] not in {x[0]["id"] for x in atualizacoes}:
+                        and ATUALIZAR_PUBLICADAS and len(atualizacoes) < 2 and a["id"] not in {x[0]["id"] for x in atualizacoes}:
                     atualizacoes.append((a, novos_itens))
                 retirar(g)
             elif d.get("decisao") == "descartar":
@@ -251,6 +253,9 @@ def ciclo():
         for _, cid, g, d in candidatos[:MAX_STORIES]:
             if ai.remaining() < RESERVA_COMENTARIOS + 4 or ai.uso["chamadas"] - inicio >= teto_ciclo:
                 break  # o que ficar no "pool" é avaliado no próximo ciclo
+            hora = now_utc().astimezone(timezone(timedelta(hours=-3))).hour
+            if (hora >= 21 or hora < 8) and (d.get("relevancia") or 0) < 9:
+                continue  # noite e madrugada: só fato muito relevante; a cota fica para a Abertura das 8h e para o dia
             if not ai.disponivel("redigir") or not ai.disponivel("revisar"):
                 # só restou o Groq (modelos menores, material cortado): redação e revisão ficam fracas demais.
                 # Melhor esperar: os candidatos continuam no pool para o próximo ciclo.
@@ -274,7 +279,7 @@ def ciclo():
                         try:
                             fundo = aprofundar(tavily, g) if _vale_aprofundar(tavily, igual.get("relevancia") or 0) else []
                             mais = [{"publisher": e["fonte"], "title": e["titulo"], "summary": e["texto"]} for e in fundo]
-                            if atualizar(ai, igual, g["itens"] + mais):
+                            if ATUALIZAR_PUBLICADAS and atualizar(ai, igual, g["itens"] + mais):
                                 log("  matéria atualizada com o material novo")
                         except AIUnavailable:
                             raise
@@ -282,7 +287,15 @@ def ciclo():
                             log("  atualização falhou:", repr(e)[:120])
                     continue
                 max_nivel = 2 if d.get("tipo") == "fato_simples" else 3
-                chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
+                if d.get("tipo") == "fato_simples" and g.get("tem_tier_a") and len(g["publishers"]) >= 3:
+                    # economia de cota: fato simples (anúncio, dado, decisão formal) já trazido por agência ou fonte oficial
+                    # e por 3+ veículos dispensa a etapa de verificação por IA; a revisão continua obrigatória
+                    chk = {"veredito": "confirmado", "nivel": 0, "fato_central": titulo, "fatos_confirmados": [],
+                           "pontos_nao_confirmados": [], "justificativa": "fato simples de agência/fonte oficial com 3+ veículos"}
+                    fontes_busca = []
+                    log("  checagem dispensada: fato simples de agência/fonte oficial com", len(g["publishers"]), "veículos")
+                else:
+                    chk, _, fontes_busca = verificar(ai, tavily, g, d, max_nivel)
                 v = chk.get("veredito")
                 publica = v in ("confirmado", "parcialmente_confirmado") or (
                     v in ("falso", "nao_confirmado") and d.get("tipo") == "boato_circulando" and len(g["publishers"]) >= 2)
