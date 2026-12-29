@@ -29,6 +29,8 @@ from .util import strip_accents, ROOT, iso, load_json, log, now_utc, parse_iso, 
 
 # economia de cota (29/12): não reescreve matéria já publicada quando chega material novo
 ATUALIZAR_PUBLICADAS = False
+# desde 30/12 a Abertura do dia é escrita pelo Claude (tarefa agendada às 8h: tools/abertura_dados.py + publicar_abertura.py)
+ABERTURA_PELO_PIPELINE = False
 MAX_STORIES = int(os.environ.get("MAX_STORIES_PER_RUN") or "4")
 POOL_HOURS = 8
 KEEP_DAYS = 30
@@ -406,7 +408,7 @@ def ciclo():
             pn = market.painel()
             if pn["itens"]:
                 save_json("mercado.json", pn)
-        if formatos.hora_da_abertura(state) and ai.disponivel("redigir") and ai.disponivel("revisar"):
+        if ABERTURA_PELO_PIPELINE and formatos.hora_da_abertura(state) and ai.disponivel("redigir") and ai.disponivel("revisar"):
             art = formatos.montar_abertura(ai, artigos, state)
             if art and art["id"] not in por_id:
                 artigos.append(art)
