@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-29",
-  "chamadas": 147,
+  "chamadas": 150,
   "com_busca": 2,
   "por": {
    "triagem|groq": [
-    57,
-    942404,
-    204257
+    59,
+    971876,
+    208949
    ],
    "triagem|cf": [
     2,
@@ -145,11 +145,6 @@
   "offset": 196882057
  },
  "seen": {
-  "d45a5d40a96ace5a": "2026-12-25T21:17:28Z",
-  "7c57ead0b8f87d2a": "2026-12-25T21:17:29Z",
-  "3f720c311f47ecd0": "2026-12-25T21:17:29Z",
-  "1541fc13d1ada4e2": "2026-12-25T21:17:29Z",
-  "0e53ea4a3150a3e5": "2026-12-25T21:17:29Z",
   "237b871c33b4f555": "2026-12-25T22:17:27Z",
   "d662d8f56a09567d": "2026-12-25T22:17:27Z",
   "1ddbfab09583d6f5": "2026-12-25T22:17:27Z",
@@ -5300,33 +5295,18 @@
   "09c79c61a0282aaa": "2026-12-29T21:09:05Z",
   "40fb218e5fa9aaf0": "2026-12-29T21:09:08Z",
   "e61d61dab69427bf": "2026-12-29T21:09:08Z",
-  "9097b8cb49409350": "2026-12-29T21:09:08Z"
+  "9097b8cb49409350": "2026-12-29T21:09:08Z",
+  "d5682bf9722c0af4": "2026-12-29T21:17:31Z",
+  "53b037b8aea14ca2": "2026-12-29T21:17:31Z",
+  "ea0bc9a99de7ddbe": "2026-12-29T21:17:35Z",
+  "138c209b14629617": "2026-12-29T21:17:35Z",
+  "f378ac7ea5045b30": "2026-12-29T21:17:35Z",
+  "f925185a491d8de9": "2026-12-29T21:17:35Z",
+  "e6ac0a3e7626c9de": "2026-12-29T21:17:35Z",
+  "f2ff52a7d3a56605": "2026-12-29T21:17:35Z",
+  "c69911fc19621c05": "2026-12-29T21:17:35Z"
  },
  "pool": [
-  {
-   "id": "170ea00582cb6105",
-   "title": "IPOs europeus contrariam tendência global e encolhem em 2026",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ipos-europeus-contrariam-tendencia-global-e-encolhem-em-2026.shtml",
-   "summary": "As ofertas públicas iniciais na Europa tiveram desempenho pior do que em todas as outras grandes regiões neste ano, contrariando uma disparada global de novas listagens e frustrando os responsáveis pelas operações, que apostavam em uma recuperação no continente. Leia mais (12/29/2026 - 10h14)",
-   "date": "2026-12-29T13:14:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a23cffae4bd875f4",
-   "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-   "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-   "summary": "“Would allocating 1% to 5% of my portfolio to prediction markets be prudent, and could it provide a meaningful hedge against broader market risk?”",
-   "date": "2026-12-29T13:11:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "90f86d85ef6ba3c5",
    "title": "Bolsas chinesas são atingidas por forte venda de ações de tecnologia em 2026",
@@ -5472,48 +5452,12 @@
    "region": "brasil"
   },
   {
-   "id": "cc375959c4b77233",
-   "title": "Ibovespa sobe nos primeiros negócios com apoio de Petrobras",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGdzQTJodHlvNDBnLXV4ODFBNDVKRjAwc2xWdV9HTTh3WjZSUlptZmlyWTdZV2hXUjVhWjZHYjIwUkxScEtVcmxyOElfb01QQm94eHl3WThtenktX3h2anpOMVlnMTNIQUdmSXI1OVoxblh6U21TbVozYjJodzZaY01oZk95R2lYcU0yZHozVlRQdHlmWUgzdEFRa2Y3YVJIZmlsSlBoYUpfWC1lWjhXenJIMFYtTklQMWl3?oc=5",
-   "summary": "Ibovespa sobe nos primeiros negócios com apoio de Petrobras UOL Economia",
-   "date": "2026-12-29T13:11:57Z",
-   "publisher": "UOL Economia",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "72ab0355d4415876",
    "title": "Ibovespa abre em alta em meio a indicadores domésticos e a movimentações corporativas",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5penRqakh3dmdnLURURThqVmNSQWVPMjZQaExxSWpwZldyajg5OEQ1V0c5VFctOV9kdEdaSXBIY0NreXpYV0pidXFMM19nSzduaFdfeE9NR2o?oc=5",
    "summary": "Ibovespa abre em alta em meio a indicadores domésticos e a movimentações corporativas trademap.com.br",
    "date": "2026-12-29T13:33:00Z",
    "publisher": "trademap.com.br",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ee639cf1432bfae0",
-   "title": "Juros futuros sobem no Brasil com pressão fiscal e avanço dos Treasuries. DI longo supera 13,5%",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNmdiemJiWW1mQ0I0YzRXVnVmUFYzZ1Ixcmw5QmhqUzVNWEZoQTJxMnVkVy1MdVhUZ0NKcmRTcG5pRUVxZWFLdHJPWXhKMFptX0xFRlB4cUVwVkowS0xBZHZRNzVSS3E5bW1HaGZENkk3aktyaGJ4Z2RpSk1XT0hUWWQ1cDFyOWRpZ0YxNUdXOXpvOUc4ZFZScDU5dFRwWS16d0tQS0piQXJycVc2ZzBKdGpsWmVLT1dqVm9wNUpHalJfVkRBX2hiRA?oc=5",
-   "summary": "Juros futuros sobem no Brasil com pressão fiscal e avanço dos Treasuries. DI longo supera 13,5% ADVFN",
-   "date": "2026-12-29T13:17:27Z",
-   "publisher": "ADVFN",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c50c33d27da3c5ff",
-   "title": "Ibovespa abre em alta de 0,48%, aos 167.798 pontos, nesta terça-feira (29/12)",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uNnpRWC1ZTTdqb081Qi1wMGJkaFZZWUNjOHJJYmVhOTVGeHF0S05UaW5yV3ZkVmZ3S0xrUF9Lc2lFTC1Lem5TYmZ2N0ViOWdZM2FQUFQtcVFSdGxWbFJMZXFXaFNtZGl4cVE?oc=5",
-   "summary": "Ibovespa abre em alta de 0,48%, aos 167.798 pontos, nesta terça-feira (29/12) Jovem Pan",
-   "date": "2026-12-29T13:16:53Z",
-   "publisher": "Jovem Pan",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -5538,42 +5482,6 @@
    "summary": "Ibovespa sobe de olho na 'inflação do aluguel' e dados do mercado de trabalho; 5 coisas para saber antes de investir hoje (29) Money Times",
    "date": "2026-12-29T13:33:00Z",
    "publisher": "Money Times",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1fc642b0dab6afb9",
-   "title": "Ibovespa sobe nos primeiros negócios com apoio de Petrobras Por Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaVlyV25scXBtcUFVN3BkWHQ5cWlfMURrbmhIemgxNmgtb0dpalY2TXdMRjk1ZjQ3X3RsTHJRWEphLTd6b0tQUEdEMDlzcnZ3c0NRTm5DNWE2SVlob2I3UDJNdzk2TUU3R2U2QV94bE40VGc4VFZDSlZEYVRuakZvd09RSmdGcUNwUFFzeGtxV0pxTEluWUU3dnJ4eVJXU0lPZTFTaWtCVzVyM1ZONFRPYm5MZmZJUQ?oc=5",
-   "summary": "Ibovespa sobe nos primeiros negócios com apoio de Petrobras Por Reuters Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "date": "2026-12-29T13:11:00Z",
-   "publisher": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "38fa59bdd49dff93",
-   "title": "RCSL4 sobe 2,4% e Ibovespa abre em alta de 0,4% nesta terça",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnFONDRkdVJCdUU1TVZXdjhBZkRlSHluTzF3c19IQ29EVFZnV2dwUW1XbmM3NzBRNER1U2QtaHBSclE0bDlPZ0ZTTHVMRHQ2bzRhQ0MyRk10ZHUxYnR6R3BHSmNzcTVWYURiN0x4QzNBeUV2eHBtU2hSLUg1anp1TlB3eGo3bndoUmVucHU0dFRENzJYbEgxNA?oc=5",
-   "summary": "RCSL4 sobe 2,4% e Ibovespa abre em alta de 0,4% nesta terça Visno Invest",
-   "date": "2026-12-29T13:15:45Z",
-   "publisher": "Visno Invest",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e375b34ba46fd05e",
-   "title": "Bolsa abre em alta de 0,34% um dia após EUA atacar Cuba",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EdTVFTHY5WUk1R3hacVZHTzhST29fT0RiU0o1dld0d3UyYkhFSGtMdmxJVGZMRmdfMzFaV09wMzFVZG5mSGYtOVRVUmZpZnFNd1NvanFET2RweWFoSUZjLWNKeXl6c3pV?oc=5",
-   "summary": "Bolsa abre em alta de 0,34% um dia após EUA atacar Cuba Metrópoles",
-   "date": "2026-12-29T13:16:00Z",
-   "publisher": "Metrópoles",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -5621,42 +5529,6 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ4UUxySVlKdTZaY29kWVBhWTRsUHdRcGY3WFVqa19mZi0wendSTUp5Tmowb0ZyMW5ja2p6XzJXMEp0MHJLZloyM19YWGFVMFhXX3JBeFpsQklEY3Z2UGdfc1AxWDFiVWplVko4MFJ4UTVpSDczTExqaTRhZzF5TDhWaDNOWGtSN2NxT1ZtOVZ3MkdHQy1NeV9TQ0dSU3BIY3plU19sTGlRQUk?oc=5",
    "summary": "Spanish king nominates conservative Feijoo for premiership bid Reuters",
    "date": "2026-12-29T13:38:02Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "01b5ba58dbb170e5",
-   "title": "Singapore Pools, Advancer Global join growing list of cyberattack targets in city-state",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVhxRDRJZHR2UUlRNUdLUjczal9MX0V6bmVJQXRxOEptdVd6bHo0b0xqcmtoUnZ6SXdDellWUlVHVnZ3WU16THJGS1g4YWMwbHZ6OHZ1SFFmaG5uei01MEYzeU5LUF9RWTdEUkNUNWRRTXk1NlF3aFlWSTJoZ2taWW5Wb2ptLUdUMEFqdkhVUnJSU0tyOVFabjdmcDlRYTFvaEF5RkZrTHV5bGc1bGFpQTdmY0VqVW5pT0ZUQVF2MGxod2tpMUVhRVNTSERQQQ?oc=5",
-   "summary": "Singapore Pools, Advancer Global join growing list of cyberattack targets in city-state Reuters",
-   "date": "2026-12-29T13:16:09Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "db82ff6a7083ecef",
-   "title": "Iowa State brings stingy defense into clash vs. New Hampshire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHFhQTEyOXNEamNwaVV1WXVsZWhEcS1xemxrRDFzZTFveWdkYmdOa2liRjFiLUQ2XzMtTmpCXy1HR3ByWVlPSE5UdVZybUNkQkZHSTVDQnl6ZnNVbHFjdDRqOFY1aHNkdlBOd3Fkc05ldGE3N1g1Z3U3NGJhYWI5eU5taXRVUy1yZVdXQmlXdS1ueFN6Xy03X1hQbFNFRGdxRnE3ZTVtSG84UTM2bHFORTVweFFPUHlwMjBR?oc=5",
-   "summary": "Iowa State brings stingy defense into clash vs. New Hampshire Reuters",
-   "date": "2026-12-29T13:16:15Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "657350e8f57c7d5b",
-   "title": "Fact Check: No evidence Muslim migrants responsible for British church fires cited in online posts",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmZmWnM5eDRBQ3NSUVNKTkFtSnZ5czJJZ2phVWtkQVRDcUJEZ2JKSUZqVGczazg3dWtYTUJKTHNDZHZfZzFZRll4WGRKLU1ETWJJYl9YNWgxQ0d5aGFYalNNTnNZOEttYkd1aF9jcnkyOWgwTFhzdXRTMDBQUWxNN19jdXU1dHB1ekNhWmZ1WUUzazR3RFhkd1QzY0h1MjU2cFg1YUkxX25yXzNrbzk4dENKanJtb3VIenJvb0J3RllhUVdP?oc=5",
-   "summary": "Fact Check: No evidence Muslim migrants responsible for British church fires cited in online posts Reuters",
-   "date": "2026-12-29T13:10:06Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -5746,30 +5618,6 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "1e0611ec0ac5ae18",
-   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-   "link": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss",
-   "summary": "Kyiv and Moscow plan to exchange 700 prisoners each as Ukraine warns of another major attack before New Year&#039;s truce.",
-   "date": "2026-12-29T13:11:16Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2b281d361169a7ca",
-   "title": "Desemprego cai para 5%, menor taxa desde 2012",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
-   "summary": "A taxa de desemprego caiu para 5% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto percentual (p.p.) em relação ao trimestre encerrado em agosto (5,3%). Na comparação com o mesmo trimestre de 2025 (5,2%), a taxa ficou estável. As informações são da Pesquisa Nacional por Amostra de Domicílios (Pnad) Contínua, divulgada nesta terça-feira (29) pelo Instituto Brasileiro de Geografia e Estatística (IBGE) . Notícias relacionadas: Taxa de desemprego fica em 5,1% no trimestre encerrado em outubro. Desemprego em 5,2% no 3° trimestre é o menor pa",
-   "date": "2026-12-29T13:17:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "c23a20ae04576d47",
@@ -12406,9 +12254,117 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "d5682bf9722c0af4",
+   "title": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-aciona-lei-de-reciprocidade-contra-uniao-europeia-por-restricoes-ao-agro-brasileiro.shtml",
+   "summary": "O governo Luiz Inácio Lula da Silva (PT) deu início ao processo de acionamento da Lei de Reciprocidade Econômica contra a União Europeia , em resposta às restrições impostas pelo bloco às exportações brasileiras de carne de aves e mel e às exigências relacionadas ao uso de antimicrobianos na produção animal. Leia mais (12/29/2026 - 18h07)",
+   "date": "2026-12-29T21:07:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "53b037b8aea14ca2",
+   "title": "Milei eleva a R$ 2,8 milhões o preço de cidadania para quem investir na Argentina",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/milei-eleva-a-r-28-milhoes-o-preco-de-cidadania-para-quem-investir-na-argentina.shtml",
+   "summary": "A Argentina elevou para US$ 500 mil (R$ 2,8 milhões) o investimento mínimo exigido de estrangeiros que buscam obter a cidadania por meio do novo Programa de Cidadania por Investimento. O valor é superior aos US$ 350 mil (R$ 1,99 milhão) anunciados em outubro . Leia mais (12/29/2026 - 18h01)",
+   "date": "2026-12-29T21:01:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ea0bc9a99de7ddbe",
+   "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEttSUszdHZLVHhKNzk5X3Rab092cF8xaHdhRV9SOFVmUGJadzBFT1l0T0EyRlBEOEoyYnJWdXRVQTl5eWNqMzY5ajJOMmtBbXdLQVVSVlhHMGtXanNSTURXT2N2U0NFSC16V0RqNEV6T2k2QkE5bEJBM1NuZ2ZRZmE5dmJxcXdqTUxHM2puZlU4TWNsZE56eF9GTGZyYXJlMWxYc1AwVmgySGR4UmpLNUMzS09SbjVwNjlUNDJQYmtfS3M?oc=5",
+   "summary": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido UOL Economia",
+   "date": "2026-12-29T21:03:00Z",
+   "publisher": "UOL Economia",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "138c209b14629617",
+   "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvZFktc2c2ME9qamx1U3lXRElsbWNzUlptT2I4TGtKaFZGaURJS3lwZFdJV0htVmZURnFvd05ZUktXR20wakJlcUJRZlgwRWppbEdHbWFkcFpvWmNTRnQ4UVZBQkxaUW41MW5RdTZPVGpXM2daUGhv?oc=5",
+   "summary": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido TradingView",
+   "date": "2026-12-29T21:00:00Z",
+   "publisher": "TradingView",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f378ac7ea5045b30",
+   "title": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido Por Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMFZiOUpUNklTRmtFS0dWMF83WHJQck1sQS1ER2FVWFJadmxYcnBFU2wtSEw0RU9QdGRnNmxHM1ZMM1ZyU3k2TklRSWM5bFJySmYwenVnRnVnVUgtMUFxZllMaXh0VWZJd3BIbzFoUTl4b2Z6UW02TFJGREFpaEFuZFlfb09aT2lJVmRXblVoRUYySFhoY1JISmRtVWQ5SkVKVmpDQVpFbjBybzUxTXRqMmJXWjlTOUZaWm5zQnVn?oc=5",
+   "summary": "Ibovespa fecha em alta com apoio de Petrobras, mas volume reduzido Por Reuters Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "date": "2026-12-29T21:03:00Z",
+   "publisher": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f925185a491d8de9",
+   "title": "New York City backs Uber in racketeering lawsuit against law firms",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2pYNGptVGx0QlR6RnRuVFh3YnI0SzRwRjJ1MUZYdVExTVN6eGR3bjZ6UmJVbkpOd3VWT0l5OFh3Ri1pTDI5RFNFeS11a0J6Rm9keE5kdFQ0dkVuLTNPNXFEY2tPNVdocUFXN1R1VkFPUjFQWHZQd2syTTlUeTNnanJSNEVVanVYTXYtNjVaRHZhZmFnZWhUczNTQzhJQzRJbnduYnpkZHVFSTl1b1JMLXlDSkMya1U?oc=5",
+   "summary": "New York City backs Uber in racketeering lawsuit against law firms Reuters",
+   "date": "2026-12-29T21:03:44Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e6ac0a3e7626c9de",
+   "title": "New satellite images reveal damage to Port of Havana",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUkFjZTN4NDhVREJBbnFfQWprQU50MTQwV1hEN3diMFUxQmJZUWxtWEJtTjJuUGVIRkZFdzRyUDhBVENYT21EeGtCSVUtNHNCX1RWckJUQllaR1FMTXgtXzJibmxSY1ZSckEtOEVzSzVlcnktanJnRHpsOUpCelFMbzBvUDdyWVpKNVVNck9nZ21mQmpnN1E?oc=5",
+   "summary": "New satellite images reveal damage to Port of Havana Reuters",
+   "date": "2026-12-29T20:00:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f2ff52a7d3a56605",
+   "title": "Hosting the Winter Classic is a chance for the Mammoth to show how they've been embraced by Utah",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFF4Sm1wTXM2ZTM5WDNwVGdCTUE4OEU1QjBSN0Q0aC1xOVpFejVsRTJjUl91Yi10RzFOd3RIOGswRDJWbXV4SEs2Ni0ya1ZRQTliR3ppZFdBTUpsVFN5ZlVJQ25jbXYxSUlma2FpcGVST3VhdWxlMVQ0QkdtRGxwOFk5OXdUd29IazRLRVFOd0c?oc=5",
+   "summary": "Hosting the Winter Classic is a chance for the Mammoth to show how they've been embraced by Utah AP News",
+   "date": "2026-12-29T21:09:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "c69911fc19621c05",
+   "title": "Measles surges toward 10,000 US cases",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEc3LWNHa1kwcmFBUXpvaHdqaXU5SURRb0x6Sk1VOTBaSEw2Qm1mRDVCMTNHOWxuTUZsNndyY3pZX0dPVlNfd0dtako2OTUwRkdFVVh4NERSWUpfSzYza09mWkYwcnF5akctVFZGMEM2M3AyOHBNT3h0WHBXYlVGZ0ppZ1NfT0JMRDkwWDF2OWMtcUhFcmpBZ1RVZw?oc=5",
+   "summary": "Measles surges toward 10,000 US cases AP News",
+   "date": "2026-12-29T21:13:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-29T21:10:58Z",
+ "ultimo_ciclo": "2026-12-29T21:17:52Z",
  "rejeitados": [
   {
    "em": "2026-12-16T19:23:05Z",
