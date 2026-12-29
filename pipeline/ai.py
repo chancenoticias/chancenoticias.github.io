@@ -38,7 +38,8 @@ class Gemini:
         self.groq_model = os.environ.get("GROQ_MODEL") or "openai/gpt-oss-120b"
         self.estado_fora = state.setdefault("ia_fora", {})
         # GitHub Models: em 28/12/2026 a API respondia só "OK" (sem modelo) para esta conta; fica desligado até voltar
-        self.mistral_key = os.environ.get("MISTRAL_API_KEY") or ""
+        # Mistral: desde dez/2026 o modo grátis não inclui uso da API (HTTP 402); fica desligada até haver plano
+        self.mistral_key = (os.environ.get("MISTRAL_API_KEY") or "") if os.environ.get("MISTRAL_ATIVO") == "1" else ""
         self.gh_token = (os.environ.get("GH_MODELS_TOKEN") or "") if os.environ.get("GH_MODELS_ATIVO") == "1" else ""
 
     def remaining(self) -> int:
