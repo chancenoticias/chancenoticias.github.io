@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2026-12-29",
-  "chamadas": 63,
-  "com_busca": 0,
+  "chamadas": 85,
+  "com_busca": 1,
   "por": {
    "triagem|groq": [
-    18,
-    281807,
-    58954
+    21,
+    331115,
+    68118
    ],
    "triagem|cf": [
     2,
@@ -20,19 +20,19 @@
     20
    ],
    "verificar|cf": [
-    7,
-    77141,
-    14869
+    10,
+    104248,
+    20038
    ],
    "redigir|cf": [
-    7,
-    190433,
-    42384
+    10,
+    306937,
+    65858
    ],
    "revisar|cf": [
-    3,
-    104302,
-    8837
+    6,
+    221028,
+    19363
    ],
    "atualizar|cf": [
     2,
@@ -40,14 +40,14 @@
     13006
    ],
    "triagem|lite": [
-    2,
-    44289,
-    31330
+    4,
+    71929,
+    38720
    ],
    "atualizar|lite": [
-    2,
-    20171,
-    8930
+    3,
+    29661,
+    8946
    ],
    "revisar|flash": [
     6,
@@ -55,9 +55,9 @@
     17054
    ],
    "verificar|lite": [
-    4,
-    45792,
-    5930
+    5,
+    59329,
+    7331
    ],
    "redigir|lite": [
     4,
@@ -65,9 +65,9 @@
     18760
    ],
    "mesmo_fato|groq": [
-    1,
-    5167,
-    20
+    3,
+    14917,
+    201
    ],
    "revisar|lite": [
     1,
@@ -4890,7 +4890,50 @@
   "b2fcc793a918b223": "2026-12-29T11:17:35Z",
   "ac322a19f9209845": "2026-12-29T11:17:36Z",
   "ff5164ae3eb0ad1c": "2026-12-29T11:17:36Z",
-  "254079f1156ba885": "2026-12-29T11:17:37Z"
+  "254079f1156ba885": "2026-12-29T11:17:37Z",
+  "c15e1fb4d9e091fe": "2026-12-29T11:51:52Z",
+  "6f86a56755d4d770": "2026-12-29T11:51:53Z",
+  "e4ab9ff5770aa847": "2026-12-29T11:51:54Z",
+  "1a37e009c4977623": "2026-12-29T11:51:54Z",
+  "1fb19efa25a6e92a": "2026-12-29T11:51:54Z",
+  "563581c004b05a1b": "2026-12-29T11:51:54Z",
+  "ff078ba472b1aea0": "2026-12-29T11:51:54Z",
+  "7867704e934771a1": "2026-12-29T11:51:54Z",
+  "dbc49698ecfad38d": "2026-12-29T11:51:54Z",
+  "dd8d7e62b09200ed": "2026-12-29T11:51:54Z",
+  "80aba990371c9c15": "2026-12-29T11:51:55Z",
+  "457e22e54c62ab0c": "2026-12-29T11:51:55Z",
+  "736a673873f9538d": "2026-12-29T11:51:55Z",
+  "22ac36a6755c4262": "2026-12-29T11:51:55Z",
+  "f220e73b6f2298c6": "2026-12-29T11:51:56Z",
+  "5be32990dfff11bb": "2026-12-29T11:51:56Z",
+  "b5612728172ee36b": "2026-12-29T11:51:56Z",
+  "4a1a7b149da4e924": "2026-12-29T11:51:56Z",
+  "85cf0b2753b06cce": "2026-12-29T11:51:56Z",
+  "5a23ec0ea9afa692": "2026-12-29T11:51:56Z",
+  "f017ebee78aa7e32": "2026-12-29T11:51:56Z",
+  "b0c182f181f9ade1": "2026-12-29T11:51:56Z",
+  "d0aa26b00f2b899e": "2026-12-29T11:51:56Z",
+  "9a1ceb688b04faba": "2026-12-29T11:51:56Z",
+  "9a084413177450cf": "2026-12-29T11:51:56Z",
+  "12b0dc7128dcd37f": "2026-12-29T11:51:56Z",
+  "8170755d5da1677e": "2026-12-29T11:51:56Z",
+  "215a1274b5b30d39": "2026-12-29T11:51:56Z",
+  "9cd004567db01c5d": "2026-12-29T11:51:56Z",
+  "42d0ed0e37269c81": "2026-12-29T11:51:56Z",
+  "bcd49918444700d0": "2026-12-29T11:51:56Z",
+  "b73b8759a1d19e21": "2026-12-29T11:51:56Z",
+  "9f112d24a6095b9a": "2026-12-29T11:51:56Z",
+  "6904f1b065d15616": "2026-12-29T11:51:56Z",
+  "e83e96eeacaa7a9a": "2026-12-29T11:51:56Z",
+  "6460fecce2eee491": "2026-12-29T11:51:57Z",
+  "2e56dfe9abdb083a": "2026-12-29T11:51:57Z",
+  "ab9cf2b7bbb8a0a9": "2026-12-29T11:51:57Z",
+  "af428ae3a004d95a": "2026-12-29T11:51:57Z",
+  "bcbb1d68a02b01db": "2026-12-29T11:51:57Z",
+  "0d390dbc32f05dca": "2026-12-29T11:51:57Z",
+  "49bcca1c54864390": "2026-12-29T11:51:57Z",
+  "c21f1fc1a8303c59": "2026-12-29T11:51:58Z"
  },
  "pool": [
   {
@@ -4940,18 +4983,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "ba5d28a355616a44",
-   "title": "Varejistas lideram baixas, mesmo com juros futuros perto da estabilidade",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc3BZODAtSEZsUk9CaTJ1OWM4TjdNQ0picW9tQW9kNzVGTlNtVEpSQUxaVVV4bXdfX0hFcjQxMnlxbDU2NmliVENfUGw5OGJDQmRIeVNaZFVXUjhCdW54Q2hZRXB6a2djTmpsQTFmVGJPd1ljeEdITl9HRHlmWDYza1lHZTNla3JfcVNTY1prQUNid1o4T1BWb2JldkZUYU0xcUhpSmdiOEZHbGRGRWp3Zkl6V1FLdHFQNW5HNDd3a3NsNW9DRFRhSVRtSjE3dw?oc=5",
-   "summary": "Varejistas lideram baixas, mesmo com juros futuros perto da estabilidade Bom Dia Mercado",
-   "date": "2026-12-29T03:40:05Z",
-   "publisher": "Bom Dia Mercado",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "f8a59f3b989a1394",
@@ -5067,18 +5098,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRDRxWVJ1cmlNRU9sZVIwQU9FbUtRa2NPdGplN3dvcGVfZG1Bak5qWEJtWGo5cmh3dVdIekhfTEhWZlE2MG5kSnRyb0RjMWZocmpnd1Y5dTlXd2VBdWozbnBjcF9aS3MtVUhKeEFFdTB4dFZJUFFJd0FHelBFWV9DQTVkbHVmajF4X1JhYzRvd2w2d2ctME9kUFRpMEFkdmNTYlA4Q2NyampGUmMteFdWbnV3?oc=5",
    "summary": "Jahmyr Gibbs' 2-touchdown outing powers Lions to win over Giants Reuters",
    "date": "2026-12-29T05:30:38Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "66641b585467d6cd",
-   "title": "Broncos' Sean Payton: Officials have 'all the angles' showing Pat Bryant II was down",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRWtwdVpZRW1meXEwRmFhTUZ6U1pvMWhfcGQ3NEFwQjJ6TUR6ak02WWNyZ0FEZ0tGT3BkLWVuYlUyWEtocnd4TWJVZjNYTEJvLTRrLVEzYm44WWZDc29aWGU5RDF1Z3JZdG1qUk42SzZOSHhXcTZpYlFqU1ZfaHFuNjVNdWVhWGp2STJGNlR5N194djdfeDQtWWNHWTF3MG9PRUthOWhqdkZkZng2OUswaHFVUVozWm5Nb0h1Wl9IckJ6UQ?oc=5",
-   "summary": "Broncos' Sean Payton: Officials have 'all the angles' showing Pat Bryant II was down Reuters",
-   "date": "2026-12-29T05:12:01Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -5230,18 +5249,6 @@
    "region": "mundo"
   },
   {
-   "id": "46f4613a8467f8d2",
-   "title": "Britons urged to look out for heart attack and cardiac arrest symptoms amid seasonal surge",
-   "link": "https://www.theguardian.com/society/2026/dec/29/nhs-heart-attack-cardiac-arrest-symptoms-seasonal-surge",
-   "summary": "NHS data from previous years shows rises in hospital admissions for heart issues on 30 and 31 December Millions of Britons have been urged to look out for symptoms of heart attacks and cardiac arrests, as figures show a surge in cases in the last 48 hours of the year. On average, there were 275 hospital admissions for these issues on 30 and 31 December in 2024 and 2025, up 19% on the daily average for the rest of the year, according to NHS data. Continue reading...",
-   "date": "2026-12-29T06:00:42Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "546cdc2d31edc562",
    "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
    "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
@@ -5295,18 +5302,6 @@
    "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
    "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
    "date": "2026-12-29T04:38:17Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "249392dfe4d1b816",
-   "title": "At least two dead, several missing in western Germany building collapse",
-   "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-   "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-   "date": "2026-12-29T03:20:50Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -6214,18 +6209,6 @@
    "region": "mundo"
   },
   {
-   "id": "b5d7bd5da952287a",
-   "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-   "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-   "summary": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
-   "date": "2026-12-29T06:31:25Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "8deae5b76d3589e1",
    "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
    "link": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
@@ -6526,18 +6509,6 @@
    "region": "mundo"
   },
   {
-   "id": "f3c24abf98a01128",
-   "title": "AP IS THERE: AP reporter dispatches from Havana and Florida on the US airstrikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWHZhR0x0MDU5R0hYcGJJMFBtTFlYSDZFeHFsYk5DTjV6R3Y0bDM5Q0hsRXVUZk1ieS10em5xLWFNX0trMGUzZ3RHamxSTXlUajJlc2owYjkxTmd5d21tOVdRaHdoTmF1aXg1TU1nVHUzb2RsT2VTXzM3cEhkbHQxTWNMcXFZdndmOWNGMEdybVlZRVZPWjYtQlduSm9ub283aG9zLVB0Si1hc3JZTHZ6NXdQOW9ISjhPX3M2dndmY0VKaWdBTGhHNS1KZXU0U2F0VUNYamVsVlVBdTB1MFE?oc=5",
-   "summary": "AP IS THERE: AP reporter dispatches from Havana and Florida on the US airstrikes on Cuba AP News",
-   "date": "2026-12-29T09:15:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "532155888f83eba9",
    "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
@@ -6646,18 +6617,6 @@
    "region": "mundo"
   },
   {
-   "id": "af7c7736894b8363",
-   "title": "Retrospectiva: 2026, o ano dourado do Brasil na Olimpíada de Inverno",
-   "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/retrospectiva-2026-o-ano-dourado-do-brasil-na-olimpiada-de-inverno",
-   "summary": "Em fevereiro, Lucas Braathen foi campeão olímpico no slalom gigante, nos Jogos de Inverno de Milão-Cortina - Rafael Bello/COB/Direitos Reservados Acostumado a seguir a edição mais conhecida dos Jogos Olímpicos, que acontece no meio do ano sob temperaturas mais amenas, o Brasil parou em 2026 para ver um campeão em outra época e ambiente. Em fevereiro, a Olimpíada de Inverno, realizada em Milão e Cortina d'Ampezzo, na Itália, teve a bandeira verde e amarela no lugar mais alto do pódio e os acordes do hino nacional sendo executados graças à performance de Lucas Pinheiro Braathen na prova do slalo",
-   "date": "2026-12-29T10:31:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a720d0211599f25c",
    "title": "Justiça decreta prisão de homem que cobrou R$ 80 mil por amendoim",
    "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-decreta-prisao-de-homem-que-cobrou-r-80-mil-por-amendoim",
@@ -6666,30 +6625,6 @@
    "publisher": "Agência Brasil",
    "feed": "Agência Brasil",
    "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "31ec4349a00d1c4d",
-   "title": "O Brasil e o mundo em 2026: relembre 12 fatos marcantes",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes",
-   "summary": "Catástrofes ambientais, guerras, eleições, Copa do Mundo, emergências em saúde e crises institucionais. Dois mil e vinte seis foi marcado por tensões políticas, dentro e fora do Brasil, além de desafios sociais, econômicos e ambientais. No Brasil, a campanha eleitoral e um resultado histórico das urnas mobilizaram todo o país. O presidente Luiz Inácio Lula da Silva define agora as prioridades do seu quarto mandato, em meio a uma numerosa bancada de oposição no Congresso. O ano termina, ainda, com conquistas importantes, como um dia a mais de descanso para o trabalhador e uma legislação moderna",
-   "date": "2026-12-29T10:20:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "98dc2b5c82afad86",
-   "title": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/29/igp-m-alugueis-fecha-2026-em-alta.ghtml",
-   "summary": "O Índice Geral de Preços – Mercado (IGP-M), popularmente conhecido como a inflação do aluguel, encerrou 2026 em alta, após um ano marcado por oscilações nos preços. Em dezembro, o indicador avançou 0,43% e acumulou uma alta de 6,73% no ano, segundo dados da Fundação Getulio Vargas (FGV). O resultado indica que, na média, os preços acompanhados pelo índice ficaram mais altos ao longo de 2026. 📱Baixe o app do g1 para ver notícias em tempo real e de graça A alta acumulada do IGP-M em 2026 reflete um ano marcado pela desaceleração da atividade econômica global e por um ambiente de elevada incertez",
-   "date": "2026-12-29T11:08:04Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6802,30 +6737,6 @@
    "region": "brasil"
   },
   {
-   "id": "8041bd5deafdb501",
-   "title": "Lista de participantes ativos do Pix.",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPXzV0NjdRWkg2a24zS201LWpQM0NPbkl5d2J6ZUVxS2lYQVlsYkJqUjJ6UDJGZlR2MkhWRHhldzQzUkYwRXhWVHZ3YmxRbTJuTXJ1MHZXcWxYU2w1QUM5QW02YVl2QU1GN1hLLWJxam5pcGZ4eFVTWHdwOWNWcXNpTzRiNEZCa01YY3ZxRTBtWHF0OVNIWGdBWmdRb1RrNXAyd1VvUUQ2YkVIT3c4MjM3eUVCY2JfOXBQTkdZQTBMd2NpVWg5eG1rVlpRWFpXQVUx?oc=5",
-   "summary": "Lista de participantes ativos do Pix. Banco Central do Brasil",
-   "date": "2026-12-29T09:38:46Z",
-   "publisher": "Banco Central do Brasil",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f24f627114440dbc",
-   "title": "Banco Central do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxNby1RRUplQ0dxcGR0UXlEQ1N1TWIwcFdWRGRfeEtsU1ZDb2p2TGJLS0o2aHktaE9ieW41cUFXc0ZUQXVnRmo4Z2hmQlQ0VUIxYUNsalVKOVAwaENTTFBpQTJQSDdScS1JaEVNRmZjemNIN3VqVVJkcUw3U3haaWpfOTJsbVp5dTE2bFdZQjZyU2pPemtBSHRnbnBqSDQ3S0FDdDR0aFlfVTg3WmI4VjFSaFE1QUF2UlZxdndLUm04OE1tTXZ4aWI4MkVUUGtlVUpjTGZ3LWJqbTFreXBBem9ZZ0J0VkowRXVwQXNaUjFKWXAwekQ3VEVVUFdieG0zdDBmc3Jqek1LcXlKTWFiTHhuSU5pbkRsWWNEaGN0U01MeWw3N252UldzTC1UQ1NtdFphTzBnM0lFWTEyb19YY0xCb1FTaHNOemoxY2NVbUdqWEJMT3hWM1M1bHZ2MFl0RW0wRFp6NWpaSXVWcTBKMXp3THFVSVd2TnRBMi1odWVpTmtQWGVmaUg5a25Bc3hkb2FQZ0pJU3Npa3VPMGxuN20zYWJBUEtmNzZ3U2ppanlvRFh0d0NpYlRYSDZDdHdsaXNjYnBmWkhMTTFIYnJMYVJZb0gyQk96dHN6enlWTDFjcTlxVXZsM1BNWV9SOHdfQ1E3aGlfbGJ4UUUtVkpxSEwwWXhJTmVDN0xhdUFwQ0hhZGI?oc=5",
-   "summary": "Banco Central do Brasil Banco Central do Brasil",
-   "date": "2026-12-29T09:42:17Z",
-   "publisher": "Banco Central do Brasil",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5b88e82fd8076e7b",
    "title": "Totvs, Axia, Raia Drogasil, Americanas e mais ações para acompanhar hoje",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbTdoZnpZX0xHdFFEeE9yVzFrc1Qxd0ZPQUJWQmFPdnhqQWgzYVRjWnB2V25Jb014blo5NlQ0NlVaSTRRYnlsbllJcTNIWTJ1LVl3NEZyRm5LV1p1di1GeVRVTUlxTnFNVk5OSDVVS1RnMjFVSGFyanhZQkpXQW9kSkJFNFlVMzMtQ1hYcUZSUUplRE1jcURaYlpUcEtDOTF4X1dlSzQxeWV2WWtO0gGyAUFVX3lxTE5CNmtVQVB0d1BXcXlJRjR6ZklucFZFcGhYd0g3cHhnZVdlRjdlOW12b3VHdnVOeUlZRG5TSnBpRlkwbnB4a1JJaXExSjluNkNJR0Nob3hEN25FMW13SWZFWDRBWUpIcTJva3VOOXhUNlVacEJ2R2JMa3dTZ0xlU2UzMXM4U01mdmRPX19aaDFvV2NsQmRfdTlDUy1sb2ZJdDZrQkJPT2dwTzkxOWJ0Uk1QNFE?oc=5",
@@ -6862,18 +6773,6 @@
    "region": "brasil"
   },
   {
-   "id": "0d8237a69fd9f5c8",
-   "title": "Morreu, mas passa bem: Ibovespa busca recuperação em dia de números do governo central, IGP-M e dados de emprego",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTC1BT3NoWFQzSm5yZG4wQ09OZ2VkRzFfM3JqanY2c0F1UmFNLURUaHFKWGFaUFJidWdPOWpBYWFyZzhxMFRZZ21KZjh0Zm1DVE12RlJzTFNFaWFuUjJxdERRRXo2NnlQRlFzM0djOUhFQ1pyNWZHWF9xWXRsTk9tNFZ3bU9nQnFxZnd1QWF3alRDanF0eHFrMERpTmp2SHhHNC1vR0Roanp0eHQ1dmdxR0JwTkZfS3VVUjljeFBmOHM0MHdRQXBwX3NyQkFfUnFT?oc=5",
-   "summary": "Morreu, mas passa bem: Ibovespa busca recuperação em dia de números do governo central, IGP-M e dados de emprego Seu Dinheiro",
-   "date": "2026-12-29T10:43:04Z",
-   "publisher": "Seu Dinheiro",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a44b47ff3b82c6a2",
    "title": "Dólar cai a R$ 5,677 e Ibovespa fecha acima dos 165 mil pontos",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRUc0S2tLS0tsY1ZEUnR3cjZsNVh1Vl8zZzhxOTZWTUU3T08wSV9jRHQ4Q2V2UkdEbVc5Tm1nQU9XTWY3OFoyTDA4VTBoZ1Y1QzVwR1hyWEowYXpOUEVWLWlwYVlkcEktOEN3dmR2RjNRWERnNklxUUtCcGRTR2F4SzVSNnhiYVoteEh1TE5HVjFTekpwY0ZjVGF5RVVVbjNZR2pFUGtLYjh1NWFocW5WSEQxUnZxN21UYl93STdudjFEMXJQSHRzNUdnMmxkRmd2QlVqNl9MR0dtVXZuUzAyYTZNMnFPWldiT0pUcWVkQVNmcmhyZkNJ?oc=5",
@@ -6898,30 +6797,6 @@
    "region": "brasil"
   },
   {
-   "id": "8e309abb9bc99b1e",
-   "title": "Small caps: Selic a 13,75% e 2026 abaixo do Ibovespa; o que muda em 2027",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkFrZWg2cWpuRHBpam13U21DeHJSOVNtNTYweUlvSDZScy1feGRmeTlpTWhxaHFqdzBSV29lTUVMeUhYUkltSWFzYkZsNXlCUnV4aXAtVngtNDFIZXBEZU9XeGZhRGdTTkxZSVoya2JBUHpwWTBRbDVsTkZRYUlKTEVsSkRady1PUjdvZkwyZ19rMFJUS1BOeDBXdnU0WDBxQXhRbGxJWWZKbHh6ZWNXbzJIVGhPZw?oc=5",
-   "summary": "Small caps: Selic a 13,75% e 2026 abaixo do Ibovespa; o que muda em 2027 www.ativovirtual.com.br",
-   "date": "2026-12-29T10:18:46Z",
-   "publisher": "www.ativovirtual.com.br",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1c6e66d09b9c4cda",
-   "title": "Ibovespa entra na reta final de 2026 sob pressão de Trump e temor com as contas públicas",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQblFGV1p3M2NTY0o1SkZQcDVqY01qNzZBQVJtTkQtWTlCZkx6dHBLdlhGQzVxaWpzNVZTVkxCUFU3OXlQYkVsaUJ1TUF6S3dsVlBrd1lRNE40MU9HVjJmSURPVzlIb2xqWHZwM0JFZHV5cVZFdWV1VTd1R0RoQWdnWlZwQXhqTjJBSkFZZ2xyc0YweU90cVY2dTdzQnAtbmV3ZWVrVFd6UFhKYkxwd2lxWGt1Zm5xT0xFN084WEpxelY0Y1FyNWVGczFGdlotVFJsNi1rQmlYSVJORkFhc1hCTFh0b092bHZvNXd6ZG1KTDV4RWhnTnI2UlpGTlNaUmw3cXlWZUY5cmtERFZ5?oc=5",
-   "summary": "Ibovespa entra na reta final de 2026 sob pressão de Trump e temor com as contas públicas MSN",
-   "date": "2026-12-29T08:00:05Z",
-   "publisher": "MSN",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5c2879d2c4b4cd8a",
    "title": "EUA retiram CXMT de lista do Pentágono sobre empresas chinesas com vínculos militares",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNVRIUGtMQkdBNzU0ejIxdUtJekZJY0ZUZDhxUGJGRzQtT0NUZ29oQXdyQnhWUlR5b0V3aVZqa1lMOG1MTXpROFBTeHQydEYwaGpPdkh1YVJjVFFLV2lhb041SG5jemZOckRzX3JpTE9kRXo1X3k3bnNqY3Q1cjdSZlFodGNlSmxINkhOWjR3Yk5hWUhVNlU4MW85N1NJYTZ5LTB0NzlnMk1UM0phaTdFOUJxSkhqaHZ2a3kwbzRB?oc=5",
@@ -6932,18 +6807,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "dacd517d34b4047d",
-   "title": "COMMENTARY: Which key trends will define energy markets in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
-   "summary": "COMMENTARY: Which key trends will define energy markets in 2027? Reuters",
-   "date": "2026-12-29T11:01:59Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "388fa86f878829d6",
@@ -7011,18 +6874,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTU9Ya0lEbXhfX0hKTGExaEZPSE1NZ2hLQVVMUEtMX2lIeHFhZ0o3Z2dOUVE3c25Tdk1UQWVfMDAxaDhxR1J6T1UzdEFpVUxMSXVibEJIVVVuWmtDdm93anl2LVlodE52UURHR0NjVlZwNTAtbjd6QWo4N1p1MmJ3S0tPUW9Td3N6TnBvbjV4MTNIYU1pMk55a2FzeDFMOTRjbmxnRGZPdw?oc=5",
    "summary": "Inside the Trump circle’s scramble for the spoils of Venezuela Reuters",
    "date": "2026-12-29T11:06:50Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6e7f45a1990e4193",
-   "title": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEJ1cmpoMk4teEtyTEdsdlJ3Ql94TzZFUVZoWnF4UFRaYUZPQnlDRm9Yd092OElGVGQyMmJFaGJFV2VVdEdQc0EtaGdVSElsQjFGU21GVy1BNHpiR1UzX1Y1djkxR2dXLVJ2SXo3cFlMZjkxWllWdFlqNlVzUjJYUzhzYmZEb0dMY2ptSXpiVUpDNVp2TUZKLWFyWW11UUV3cjdSeHlJS2ZmM3pGamVDZFBkTVlpbTVoZ2hZMEQ2c1BrRlpa?oc=5",
-   "summary": "Stalled shareholder meet casts uncertainty over key decisions at India's Tata Sons Reuters",
-   "date": "2026-12-29T10:08:12Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -7162,18 +7013,6 @@
    "region": "mundo"
   },
   {
-   "id": "8d387e7a00056db6",
-   "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM0d5dVNLYWl5My1uNGlaWUZhaEp0eUdFZzZfZE8wUGFwMjdPZms2VFhjamdrbVpCSEh6YTVIakYzZFlkU09aQmRiY1ZVeWNFdGotdnZoWF9ERHpXbURWSXFGaDM5akZfdGJxdGtkYU1jWEpzbG1TYUp0SkJsODhtMlYyZlpaWVY1Umc4bEMtU2xvS1RDNVlBY0lMNXRPQ0s1QlJDMlZEZVlsaEZqRGJpMnZQZDFVUEJPREc1cjNIanc?oc=5",
-   "summary": "AI trade faces tougher test as investors seek winners beyond tech in 2027 Reuters",
-   "date": "2026-12-29T11:05:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4d7723559a8740ff",
    "title": "Reuters Misinformation Monitor",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQOF9xcGFlZzlnc3dWRVNKcUtYeklwNTRfa2ZSdVk3c2NxNzlLYXpkdm1MX0ZOMzJhcU15dmdQZWhiUEQwZTVlTnJ6UkRyOFFKX0hNaEpod3hrQUdjakplN1F1N092X3NOcHhPbVhxTEFhbEZKbWc4V096QWkzUWRMQlNqNzdXVHJiNG5EaWFQVkhsX2kzaWhURUg3WGJBSi1GMXJTREhTMzB2RF9RcDNKNXBRN0VwVUJnSnVrVjltOXB1QVJ6S3BDdElXU2dGVzJGblFtLW9ZSFNZMGtYdmMxckhKMEQyQUlGbTVpMElfNmFvMDJ4V2hoa1RwTXlNWVJYel9iQlBVU3FDdXJxUXlxMERSZjVZVEhZQXpDTWdwdkdjV1Rjam0zWVliNV9FOHlzS0psU2ZOMkp2MUVENkxz?oc=5",
@@ -7289,18 +7128,6 @@
    "date": "2026-12-29T10:39:33Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f829799a96c4eed7",
-   "title": "Week 16 brings 5 straight days of NFL games, plus missed calls and key decisions",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclAyVDlQYUFVSHF4NmIxYzdJTUNNRlozRkdhN213LWRkNldLSzdxeHQ2WjBDWGFQMGo4Qy1ZTm5UYk5oVG5jc3h0ZVdpTG15M0JtSlF2OVpEcTA4WmNKYzJmaTlmYlF4bnB5cnM5QTZzbmJQU0hnQzNNT1ZqYkRMWQ?oc=5",
-   "summary": "Week 16 brings 5 straight days of NFL games, plus missed calls and key decisions AP News",
-   "date": "2026-12-29T11:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -7438,46 +7265,10 @@
    "region": "mundo"
   },
   {
-   "id": "401ce02a0857b63e",
-   "title": "Cincinnati hosts Jordan and Bethune-Cookman",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaExETm82UlE1NWtLczFTMzU5aHk1dFhyVWJBdi02Q1lXbldXNkFwclh2RjBqVDZrVjhsSDlqNno0VWJSczBwSUxsOFhycERXTm1Ha3VHWkJrZEdFTGFnZVQyNDdWMjFWX0xJLVpmY3p1akZoQm9Balhod0pvNlJDckU1RUFhQUZ1TFZJX0k2LVc1Vmp5TXY5Q0ZocWNET3Q4SktnN3E2ZVB3eVhTbG43ajRCRkhtNkRUakZyb1hDemI4RDFCekhYTjdxLWhNdVo4TWVrMjJ6dDUzWmlDSVRxNjFPa1ZnWlRTMmUxMjd1M1FRdi12OVU4?oc=5",
-   "summary": "Cincinnati hosts Jordan and Bethune-Cookman AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "299c123714453481",
    "title": "SFA hosts Northwestern State following Miles’ 21-point game",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkdKa2RZZXNlREVWTzRKUGZzRW5PTFpPMTdMR0FzQW50YnVlUnlSY2tVRXJBbGs0bG9nbnpaWEQycmkxcHlST1JMRXFMVHlmM3VWLV9XLUxWQ3YzQnVWWF82RnJZOUhzMGxXM01OaU4yZklQak1FcG5SRFZwOHg4a2pta2VYRVVhdmdJUksxZ0VQU2E4OG1WTTFaTzF6dFVHaHpPMjhNdDYyNk9vUFpIbXN2YkxJM2tFVXZVZ2dUV01iQ3FyUlBz?oc=5",
    "summary": "SFA hosts Northwestern State following Miles’ 21-point game AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "47fa242bd9905826",
-   "title": "Iowa plays South Dakota, looks for 4th straight home win",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMngzNVo3bmNhcm5DRmJvVkFKREdUQ0VOWUVDamE4RlQtVGRHSUFpNUdlTlp1UF9SU1M2M29XRUJ1a1g4TGRiZjE2UmlWcjJDMng1TFRrTnQ4ZkNFMlRsMVBkRnIyYW5BR0lfZ0dXVW8xTHpFb18ySXJOV1hLSURFNEFLQW5qSEswcEtnZVRoREMxZllWdEcwaGE0ajBETWNUd1ZnUmxoWFptWWhQaGo4Z2p2S2FvWExLcS05YUZVSzBGMmdzYl8tZXIxS0luQzA?oc=5",
-   "summary": "Iowa plays South Dakota, looks for 4th straight home win AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "716bd0013b9dd209",
-   "title": "Georgetown hosts Washington and Xavier",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYUVkMDB2TEwtNEk1azlNNTBENWYwbmw4RU1UVDRyakN0Y3FQWmFJQzdubElTSnJUbE4yb3gwMWlCX1dLbGlQS21TZ003MHVGRXBTakYyRmhxd3hGZ0tnMFJQcEpuVjE2dWxhMG1PcGtibDNtQXdjS1hWVXdtX21ieVNNYktuX3RVeDk4cE1kNFR6QXF1dWdrUTFOajdYaVp1X1NDemdiTlRFNHA4RS1xeXRGNk5Cdk5qVVRQcUtIbUV4eW5XYXUxSmd4bmpocy1ndWo0V0ZSM0paa0dYWWdKWnBn?oc=5",
-   "summary": "Georgetown hosts Washington and Xavier AP News",
    "date": "2026-12-29T09:42:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
@@ -7606,18 +7397,6 @@
    "region": "mundo"
   },
   {
-   "id": "af3018e6c28c7dfc",
-   "title": "California Golden Bears face the North Carolina Tar Heels, look for 5th straight win",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNakJXTGRCUDhQcnNpck5aTkt6bzVwdm52bHAxRnVYcUYyal83TzhVMlVCT3BTZHIyM09qYmJxSlZlajJSeFZ6REVkZndzTnE1cnVrQjkyalQwU3hDOVQxMG9wQUx6UTBJdkg5U3FTU282M2JEOF85S3JkdmUyY0M5d1lwMl81VkFfRDVJNm12ZEx5Q2JwUFNTcF9Mb2ktcTBlRFN1SFlxWFZqMml6VnBRT3ZOV2NQUUdvUHl1dnNGNjBJZ2ZLOGNrNzB1MzJzeEtQSjVWYTQwTkNwMWp0dkI5ZmJFT25NTXFYc2dQM0JQRzlzM1diRklxN0x3?oc=5",
-   "summary": "California Golden Bears face the North Carolina Tar Heels, look for 5th straight win AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fa518826e828126d",
    "title": "Pendergrass leads George Mason against Richmond after 20-point showing",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORVBvMjZzZnF6TnhQQXNrSXZaa1NxWk9SUG5VdG5QX0YzTnNYWGhZeXZ0MzVQLS1jdXFjVm85T3Bfdk1aTWdweU1JN2NEMk9qMzRjZ0pCTDdJQlNzMmY5WjVkMWVPRmRKVTV6WVBSZUdQZmRDektVdnM2YkdKSVZRQU5pMFROVXg0U0NzRk1GQW10TkpMcWVKTTE5SGZzZk11eHQ0M1RmN1FzU1NUREFBdjZhR3ZwZVhCNElNQ0d1eVVSREd2VDVaQ011TktRN1ZKSlRaWmZOSlA2clhoRWVRRUc2b2cyZ1VoUUdVV28tNmI?oc=5",
@@ -7634,18 +7413,6 @@
    "title": "Entenmann leads Stetson against Little Rock after 23-point game",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ2RPVzNzQmlYaWVacXBJYlBvRzg1X1MwNjJWYTBtWXpQSG0zbTBaZ09lbkNSWUNoblFaSkszMlg4QlpPM3JQMV9mYXVZRlhpck5MOFE3TFpUc0RPeDBpSEw2emlRVEJPUURhSWNsU3RoakRhOTJycmRpZDBLdkd4TXZJZ05LTGZDMGFjRHF2dGJxSHZJS2J3X2lIV1AtYXp0VVJGdFBQZ3Uyemktd09QMHRmLV9ZdlV4bkFjWFhHSFZkMkw3bkVVd3ZnQXJWdlNzcDIxd3BCeHpaT0xrWVhj?oc=5",
    "summary": "Entenmann leads Stetson against Little Rock after 23-point game AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "85d719f8bc8ef6f3",
-   "title": "Bucknell faces Colgate, looks for 5th straight victory",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaktXemVQRGVaNDF0ZklvN2dmWWlUR2NxUkcwUGxoX01BMkpPVnVjV0xXdWYtQXUzbTB1TWkzaGFDdWRoejdRQWRsMDRibjJvQWtFMFd1ZTV2MjdNQ3JQLWRfSnVncVdjRkhqejRwMjRZZ084azdORzgzQ2hUZ3JZc3B1MGY5T08yRGdGUllMVDQ3VTlkckJmc0dVaTRVbHRvUl82RURWVk93X2xpWGZTZlRvUk1pYjIt?oc=5",
-   "summary": "Bucknell faces Colgate, looks for 5th straight victory AP News",
    "date": "2026-12-29T09:42:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
@@ -7790,18 +7557,6 @@
    "title": "Greenberg, Stonehill Skyhawks to face the Dartmouth Big Green",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVEyekowSURxdXJtTTZXbXI0bURjS3dnYzJIekhIOW9SLTAzM0tGSGQ5N08wVVBWSnVvOFktUklfM3dsbkxXOTV2V3pPVE5KelMxWGJfc3VKNnFYU055MHFZTzJzMXJRQUN3MDNsT1c3ZlJRZzBKXzJHSTBJRUZOYnJxLXMzVzFIb3htMmZvXzIxb2NQSVlaVnFXUjZRdVY4cVFjcTVwbnBBSjNBYm9KNHRLLUg4bTVHTWRlWE5wY2R5d3VxLUtlLWVVYw?oc=5",
    "summary": "Greenberg, Stonehill Skyhawks to face the Dartmouth Big Green AP News",
-   "date": "2026-12-29T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2ec9fa214d9a4480",
-   "title": "Millender and Georgia host North Florida",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSFR2dFJvQ2hYSVlEeFR5ZF9qUTZ2X05RQjkzeDVOSVYxakZSUGFhRlZzNHAydGNHaFpuV3MwRVN1bF81amhzWGswUU5KSVZwSEFqZTMwbThGdUhIYVY1UjZraF82a0ZjQmRVUXI3QXlaTlV0STM0dW9rZTV2U2dRamx2aUpaM3pqQnBhbS1ORHdLd056TUwyZ2RBLW1FQ1g2WE1OU3pYWVFKRWxkSzVkcnpfTFp5UGVBeDNaak1jd1FHTjIzOEpkSEh3X0JZdw?oc=5",
-   "summary": "Millender and Georgia host North Florida AP News",
    "date": "2026-12-29T09:42:00Z",
    "publisher": "AP News",
    "feed": "AP (via Google News)",
@@ -8074,30 +7829,6 @@
    "region": "mundo"
   },
   {
-   "id": "59e17193ab1cb298",
-   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-   "link": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-   "summary": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
-   "date": "2026-12-29T10:41:31Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9cfe0189adc039b4",
-   "title": "Cubans describe shrapnel falling on homes during US attack",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-   "summary": "Cubans describe shrapnel falling on homes during US attack",
-   "date": "2026-12-29T10:18:34Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "b2fcc793a918b223",
    "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
    "link": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
@@ -8108,35 +7839,334 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "c15e1fb4d9e091fe",
+   "title": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/inadimplencia-em-empresas-atinge-maior-nivel-em-uma-decada-em-meio-a-juros-elevados.shtml",
+   "summary": "O número de empresas brasileiras inadimplentes é o maior em qualquer momento da última década , à medida que os juros persistentemente elevados pesam sobre a maior economia da América Latina. Leia mais (12/29/2026 - 08h48)",
+   "date": "2026-12-29T11:48:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6f86a56755d4d770",
+   "title": "Chanceler da China condena ataque a Cuba, mas reafirma estabilidade com os EUA",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/chanceler-da-china-condena-ataque-a-cuba-mas-reafirma-estabilidade-com-os-eua.shtml",
+   "summary": "O chanceler da China , Wang Yi, tornou-se nesta terça-feira (29) a mais alta autoridade do país a condenar os ataques americanos contra Cuba , realizados na madrugada de segunda (28). Ao mesmo tempo, o diplomata reafirmou a estabilidade das relações entre seu país e os Estados Unidos , indicando que o apoio chinês ao aliado na América Latina será limitado. Leia mais (12/29/2026 - 08h30)",
+   "date": "2026-12-29T11:30:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "e4ab9ff5770aa847",
+   "title": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
+   "link": "https://www.infomoney.com.br/mercados/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano/",
+   "summary": "A expectativa dos economistas apontada em ​pesquisa da Reuters era de avanço de 0,38% em dezembro. Em novembro, ​o IGP-M teve alta de 1,24% The post IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano appeared first on InfoMoney .",
+   "date": "2026-12-29T11:48:14Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1a37e009c4977623",
+   "title": "Conselho de Segurança da ONU fará reunião de emergência sobre ataques dos EUA a Cuba",
+   "link": "https://www.infomoney.com.br/mundo/conselho-de-seguranca-da-onu-fara-reuniao-de-emergencia-sobre-ataques-dos-eua-a-cuba/",
+   "summary": "França, China e Rússia - três dos cinco membros permanentes do Conselho de Segurança, juntamente com os EUA e o Reino Unido - criticaram o ataque feito em Havana pelo governo Trump The post Conselho de Segurança da ONU fará reunião de emergência sobre ataques dos EUA a Cuba appeared first on InfoMoney .",
+   "date": "2026-12-29T11:33:09Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ff078ba472b1aea0",
+   "title": "Claro Brasil aumenta preço em oferta de aquisição da Desktop",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2dVdFpBZzNlWWhWVUxkMGh5VHJvS1BUSTdPUTBtSzFxb2tGOG1CVHhlS1NvcW9nVHU5UUN3c2JDU3U0VmRodEZpQ1hPZTNUcVMzQThkeU9oN3lBVldOSk9DMUxVN0FnakduNmxhNTBMczJfX05Ha2RHSDAwUFNiTjlwRElWRzlaSlI3d2ZFcWxNRExGWjYxcXdDNTI0Q2hEcFFkU0Z6NkpwSzFHaGFQZTRWSkFWUjkyVHfSAcgBQVVfeXFMTm9aY0xmRjZJbWd0bTdHZ3g5MEZWZFFDMlhhTF93aE43MXRxNVl1UV8xY0dLYWF0VVhGQ3VwYzFwWmlSWWp2MDVNMEJVNjh5bEkwMGNwelI4Y2dFN2JpRk5pR2ZuX09OOW1pV3RrMU1hdktHQW1yX2J1Vm16ZVRXNHR1bTBxUGRGalNVdFNzZUxKVF94RWVXdFFPX2MwRlJYN3YxVE5DZ3pXb3ZNVkdJXzBwMWNrcUxLSnBLNjhjcFUxRjluRWFYSTc?oc=5",
+   "summary": "Claro Brasil aumenta preço em oferta de aquisição da Desktop Valor Econômico",
+   "date": "2026-12-29T11:24:27Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7867704e934771a1",
+   "title": "IGP-M sobe 6,73% em 2026 com alta de 0,43% em dezembro, diz FGV Ibre",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUlYcTJpeGlPT191S3U2UGlkODJxZTRUSTg3NGFyY1l0dUlYSEFHeTdETnpBaGVUVlExRjY4em9FUmg1ZnJEekhPa2pCQV9vU2IzYkFwWVdUSjlESUVQcXJob2tlQjZZbE9LWmZIZWYyQzR1b0Q0a2Nnc1RKVTNmV1FzTnB4YVp1akYtUUYtamtTWnp4LVZuN2hvTTdyTU1SZUc1UEk5eFFhTWo5a1RHSmFxS2cyVVZfZThwemVjOHBvQWFVRk1OVzVmTU93QdIB3AFBVV95cUxPc3JtZW1NOWZCOHlCY1VsdnU5T2FPaVJNTFdBZ0t3ckxNbmlmTXpyeDV5aml1LXFXOHYzVlVoMWlHdXBsUkMtanpxOElNMnNDdzNKY29sbU1yUWNNajA0T2ZjMXh5bUxWYkZJQ3pKcWN5dTlYSG5TMlZoLWVuRXNzWGo1bzJSZEpGWlZtRWxVVTBGRTBrUXU4YzIxOVNKYWxRTGs2eUF4bDV3OFNqMDBBU0Vneld2a1lfTlE1Y09uX2lIbFJYQ01GZHJsM2REcDZYS18tVWxuaGZGUEda?oc=5",
+   "summary": "IGP-M sobe 6,73% em 2026 com alta de 0,43% em dezembro, diz FGV Ibre Valor Econômico",
+   "date": "2026-12-29T11:35:19Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dbc49698ecfad38d",
+   "title": "Simpar assina aditivo para venda da CS Porto Aratu à ICTSI por R$ 1,8 bi",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUFByb3dnOHlSNGFIR3VvTk5ObXpIckstNV9uTDdJaUZYZ1N4T3dUaU05alNoc1JLM1BRczBvcktVVkh6XzM1RmtTZHVWcnotOWcwYmRPY0h5dDJnbkdac2FNQjdyZ3l5djJyMlV4SHJwenZ5YVo0bEtfaG50QnlldElNa3VXY0ltRU13d0JIZFkwVmZoc0VQcEo0TkNJM095cHhzdldZX0htYV9iaXBJVVl6SDlSc25BcHVLeWVNTVFUYjlf0gHTAUFVX3lxTFB5Rjl6QnJ4cjRLNGVMYUtDQURCUFhYX0NWS2h4LVlHcnd6eWZaMG5tZWNnRkljNXZlR0ItRzY4a2pySzdnWF8xRExNZHpRTzg2WmZJaGVBazBZRHctc3c0UXZxbUIxN0NCXzdlNFoxbGx5SC04bW9ERk9VWndUUXlCRGFYWDQ3THFtc0hacWdhUUlLV2loVGxiR3ZiQk5ZeEVNMXNhMHNkTVJTaGk1VF9fUDFSQzk1VzdMSlROeHNYWDNDUHZjcmJnV0YyNnp6WjMzTHM?oc=5",
+   "summary": "Simpar assina aditivo para venda da CS Porto Aratu à ICTSI por R$ 1,8 bi Valor Econômico",
+   "date": "2026-12-29T11:28:53Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dd8d7e62b09200ed",
+   "title": "São Paulo | Tremembé | Pesquisa | Censo 2010 | Universo - Indicadores sociais municipais",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mZ3hZbk0xYUdKUTh4NUVwcWxfSVowbjd1a3p1TUFDeHpQOThDZENzdl9aRkJTUmJBR2ZFdkJpV3NELWpkWEIwM2MyOHhHWjV2cG43bGZpZW5SM01hNk9JaE5NQzZ2QmpCbXdPMmF4V1ZtQQ?oc=5",
+   "summary": "São Paulo | Tremembé | Pesquisa | Censo 2010 | Universo - Indicadores sociais municipais IBGE",
+   "date": "2026-12-29T10:50:59Z",
+   "publisher": "IBGE",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "80aba990371c9c15",
+   "title": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
+   "link": "https://www.moneytimes.com.br/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano-jcav/",
+   "summary": "O Índice Geral de Preços-Mercado (IGP-M) subiu 0,43% em dezembro, desacelerando menos do que o esperado frente ao mês anterior e acumulando alta de 6,73% no ano, mostraram dados da Fundação Getulio Vargas nesta terça-feira. Segundo a FGV, a desaceleração do indicador no mês refletiu principalmente a queda nos preços das matérias-primas brutas, com destaque [&#8230;]",
+   "date": "2026-12-29T11:46:23Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "457e22e54c62ab0c",
+   "title": "Bitcoin (BTC) caiu quase 50%, mas estas 5 criptomoedas subiram até 156% em 2026; veja as campeãs do ano",
+   "link": "https://www.moneytimes.com.br/bitcoin-btc-caiu-quase-50-mas-estas-5-criptomoedas-subiram-ate-156-em-2026-veja-as-campeas-do-ano-rens/",
+   "summary": "Enquanto o bitcoin (BTC) acumula perdas próximas de 48% em 2026, algumas criptomoedas conseguiram desafiar a tendência negativa do mercado e registrar valorizações de até 156%. De acordo com um levantamento realizado pelo Mercado Bitcoin (MB), a pedido do Money Times, e outro feito pelo time de research da Vault Capital, projetos ligados a finanças [&#8230;]",
+   "date": "2026-12-29T11:40:00Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "22ac36a6755c4262",
+   "title": "Preço do dólar fecha em alta a R$ 5,68 após ataque dos EUA a Cuba",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFNkT1MxTHRucWZwa0F2Qi1LOWk4VjN6U0drVEx2SjU0eGZBQVNob1RyNDdQMUthVk1ZTDhRZHVyOV8xc3F2U2pzQmQ5N0lDc09XLTQ1RmRmMTlDakJHTlZWdVdsSVlieFh0WEJNOVYzZWVValVGYm5RVkc3WDhQcENQQm0ydXpjWWFUTVRuRVpSclItbWFtamN3Z1dPalFPM2JCa0tNN0lKamY3MC15LW40emQ?oc=5",
+   "summary": "Preço do dólar fecha em alta a R$ 5,68 após ataque dos EUA a Cuba Conexão Itajubá",
+   "date": "2026-12-29T11:50:54Z",
+   "publisher": "Conexão Itajubá",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f220e73b6f2298c6",
+   "title": "China warns against US military escalation over Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OYjBMS3FybWE0bm5zb2xsLVRMNW50RVlqczFnOXVHU0tnNEM0RWRoUmwzRFJqUnhtcVRjRVFUczlDQnlIa3BaVE5FSWgzRURqR0JOcVJsNERaUnhCMEZadEIzcVlWRTg?oc=5",
+   "summary": "China warns against US military escalation over Cuba Reuters",
+   "date": "2026-12-29T10:07:28Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4a1a7b149da4e924",
+   "title": "PIMCO 25+ Year Zero Coupon US Treasury Index ETF (ZROZ.A) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05WDU4blBCQmthN1lUVXZTNVFyeWpFTkRuNm9tWFJXVjlzWkJNWldqcUxXcGp4X0drc1BOZ1VHb1dQZHNlNEkwS0o1bGV2b3dETWZua0o2S1h6SUx1V0poWWNkMkRuOVlPOWQzMg?oc=5",
+   "summary": "PIMCO 25+ Year Zero Coupon US Treasury Index ETF (ZROZ.A) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T10:14:40Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "85cf0b2753b06cce",
+   "title": "Micron Technology, Inc. (MU.O) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hNmZxa19nRlI5RnpfNS1ENmJ5bWRaN09Hems1c3NPUGF2RHBIa0VrcTdhMTJkSG1NSmtndEpXdVFLbEtuRU1vMm9uTmdpczlLSVVPMUQzY0J2Zlk?oc=5",
+   "summary": "Micron Technology, Inc. (MU.O) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T10:21:35Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5a23ec0ea9afa692",
+   "title": "State Street SPDR S&P Health Care Services ETF (XHS.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qcUtVdzJKZ0lkQV81OTZtUldJbnEtT240bWYybFNIR3BfREFKbURXcVZJeEZVdFBReEc2ZjNhUFJWeHhaci02djRqODlaMlB2WWJubUJDcw?oc=5",
+   "summary": "State Street SPDR S&P Health Care Services ETF (XHS.N) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T10:01:34Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f017ebee78aa7e32",
+   "title": "Integrity Dividend Harvest ETF (DIVH.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kclBpTUhUTTVoMFpDR1B1ZjU4cG1VSTh2LURKRUlJWjEzYVcwQzdzeDFoRXhETzhmY1hzdnlzdWhqUG5CM1QwY1hqRXpsbEtoVnRCc1pQMGY?oc=5",
+   "summary": "Integrity Dividend Harvest ETF (DIVH.N) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T10:30:32Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9a084413177450cf",
+   "title": "Inside the Trump circle’s scramble for the spoils of Venezuela",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFlSdjgwbzVLWEoxS3F0RW9qSzQ0TVF5akdGRHZRUW1zbFBrcUduc0hpY25lUWFuWG40MUV3SW1la3NnR1NiWkhPYmxDdVA1dUhNeVFBd2FPQ2JpamF2elI1eXY2REl3dDVpZE1XbEtnT2lBdUozUEppY21kaloxNjYtVFBtWXhSTEtOM3Z3ZnI0bjhoWUY4QnhabFpCZ2c?oc=5",
+   "summary": "Inside the Trump circle’s scramble for the spoils of Venezuela Reuters",
+   "date": "2026-12-29T11:12:46Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8170755d5da1677e",
+   "title": "Pogba urges Man Utd greats to stop criticising struggling players",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFFxUmpkMHdkcUd6WFUzLVBmOTVtdjNPNlR1MkVpR2Ric05zQ2NwNWVvVjlPbVd1ai1xM0s3ampPWXpKbHpHd2ppNGEtYXNub2p6SjIwNHk0NGlUdEptVnRKRm85X3dtNUx3MW1VUUpBbk5sYVhBOV96bEFyUGxNdThtd3BjWWlDOGlXMXFqbWMxakdTSG5mZ0QwaEFBZWJpN3BRLUpEZlA3eUdBZXJrN2J3?oc=5",
+   "summary": "Pogba urges Man Utd greats to stop criticising struggling players Reuters",
+   "date": "2026-12-29T11:20:00Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "215a1274b5b30d39",
+   "title": "76ers' LeBron James, Joel Embiid both questionable to face Kings",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1gwM05iOVhPeE55UmM1T3FxbEhCR3J4R01TWlN6bTNfMVhfM1RqYkVydmh3Zzd1SUJGYkFxNDE1VnliS3YwYXczc2E5SWw0el9HRmpkd2QzZnhDNWhGeDF5T0JQZWtvNVB4elVfaWtGOXpwNnp6ZGhVY3VMNWR6M05MWDVpcUVIYmF6MWYxZXJxbGhWRi1fc3kyQnduU212dkMtTDU1OGhjMjg?oc=5",
+   "summary": "76ers' LeBron James, Joel Embiid both questionable to face Kings Reuters",
+   "date": "2026-12-29T10:18:57Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b73b8759a1d19e21",
+   "title": "Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+   "summary": "Critics around the globe rebuke US attack on Cuba as Trump seeks to reassert American dominance AP News",
+   "date": "2026-12-29T11:41:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6460fecce2eee491",
+   "title": "Moelis & Company (MC.P) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xN1ZjeHdzMUE4QkRfai1VTjQ5SEJZVTBxY3d6WFBFSE1BeGtCZngtLTd3SGRvTFhhblpnY0VIN2JyTUVDaGJMRVlhT05yWkZQWHJLU1Z1TnhGRDZwWDlLVVZzRVIwc0kw?oc=5",
+   "summary": "Moelis & Company (MC.P) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T06:35:45Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "2e56dfe9abdb083a",
+   "title": "American Homes 4 Rent (AMH_pg.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13OWdpMDd2UG05SG1WZ3ZybExXYk9EYW9scHJuREtrMWV3WExsT2lOM0ZXWWQwWE5yaEJKeG90ZGpwZnd4YWdyaklXSzFRQTlxQWxIS0t1bWE2Y1ExWElCRlNncUN1dV9XdWtCVG1PRTk?oc=5",
+   "summary": "American Homes 4 Rent (AMH_pg.N) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T08:04:47Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ab9cf2b7bbb8a0a9",
+   "title": "Collegium Pharmaceutical, Inc. (COLL.B) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZcWVXaGlJbmdUellKd0RaZkp0dHNvNGFQbGQ3YzBBRnU1RmJkeTd6aTB3bVB2bGtFa05kZlBVbkdUcExQNVNMZktuS2VZOUM3SnBqOHBXSEwwbTI3aXVlbnA5eFU0V3prajI0eXV3?oc=5",
+   "summary": "Collegium Pharmaceutical, Inc. (COLL.B) | Stock Price & Latest News Reuters",
+   "date": "2026-12-29T09:50:35Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "af428ae3a004d95a",
+   "title": "Discounter retailer Poundstretcher on brink of administration",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "date": "2026-12-29T11:34:35Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "bcbb1d68a02b01db",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "link": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
+   "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+   "date": "2026-12-29T11:19:52Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0d390dbc32f05dca",
+   "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+   "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+   "summary": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd wearing military uniform. “Nobody here surrenders, damn it!” he said, as thousands of people took to the streets of Havana. What did Trump say yesterday? Trump said his administration was willing to talk with Cuba’s leaders to bring about what he called a “free future” for its people, and that secretary ",
+   "date": "2026-12-29T11:09:31Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "49bcca1c54864390",
+   "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+   "link": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+   "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer The budget retailer Poundstretcher has said it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of the high street retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators after failing to find a buyer. Continue reading...",
+   "date": "2026-12-29T11:27:12Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-29T11:22:35Z",
+ "ultimo_ciclo": "2026-12-29T12:04:40Z",
  "rejeitados": [
-  {
-   "em": "2026-12-16T16:19:20Z",
-   "titulo": "Tesouro IPCA+ abre em alta, mas alivia acompanhando recuo do dólar",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
-  {
-   "em": "2026-12-16T18:22:23Z",
-   "titulo": "Tesouro Nacional divulga Plano Anual de Financiamento (PAF) da Dívida Pública — Ministério da Fazenda",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Governo Federal",
-    "Valor Econômico"
-   ]
-  },
-  {
-   "em": "2026-12-16T18:24:17Z",
-   "titulo": "Saldo comercial do Brasil soma RS$ 78,5 bi até novembro; petróleo é destaque, diz FGV",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
   {
    "em": "2026-12-16T18:25:44Z",
    "titulo": "Estoques de petróleo dos EUA têm queda inesperada na semana de 11 de dezembro",
@@ -9854,13 +9884,37 @@
    "fontes": [
     "Reuters"
    ]
+  },
+  {
+   "em": "2026-12-29T11:58:20Z",
+   "titulo": "Ibovespa entra na reta final de 2026 sob pressão de Trump e temor com as contas públicas",
+   "veredito": "rala",
+   "fontes": [
+    "MSN"
+   ]
+  },
+  {
+   "em": "2026-12-29T12:01:24Z",
+   "titulo": "IGP-M fecha 2026 em alta de 6,73%; valor do aluguel vai subir?",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "g1 Economia"
+   ]
+  },
+  {
+   "em": "2026-12-29T12:01:39Z",
+   "titulo": "Small caps: Selic a 13,75% e 2026 abaixo do Ibovespa; o que muda em 2027",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "www.ativovirtual.com.br"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 744,
+  "total": 748,
   "dia": "2026-12-29",
-  "hoje": 13
+  "hoje": 17
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -9928,24 +9982,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-19T18:19:04Z",
-   "titulo": "Cibersegurança: Ataques turbinados por IA disparam e atingem marcas",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-19T19:18:29Z",
-   "titulo": "Inadimplência de empresas atinge 9,5 milhões de CNPJs em outubro",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-19T20:18:00Z",
-   "titulo": "Iêmen: Houthis ameaçam portos sauditas após operação em Ras Isa",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-19T20:18:24Z",
    "titulo": "Chile: Regulador ambiental suspende mina Los Bronces por 10 dias após vazamento",
@@ -12191,13 +12227,40 @@
     "[grave] por_que_importa_en: Afirmações sem qualquer base no material.",
     "[leve] contexto_pt: Informação não constante do material fornecido para esta matéria."
    ]
+  },
+  {
+   "em": "2026-12-29T11:58:20Z",
+   "titulo": "Ibovespa encerra 2026 sob pressão de Trump e temores fiscais, recua após recorde de 200 mil pontos",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O percentual \"quase 20%\" não corresponde ao valor apresentado nas fontes, que indicam uma desvalorização de aproximadamente 20,62%.",
+    "[grave] corpo_en: O percentual \"almost 20%\" não corresponde ao valor apresentado nas fontes, que indicam uma desvalorização de aproximadamente 20,62%."
+   ]
+  },
+  {
+   "em": "2026-12-29T12:01:24Z",
+   "titulo": "IGP-M 2026 fecha em alta de 6,73% com 0,43% em dezembro",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O valor de 0,85% corresponde à variação acumulada de 12 meses (anual) do INCC, não à variação de dezembro. Em dezembro, o INCC subiu 0,22%.",
+    "[grave] corpo_en: O valor de 0.85% refere‑se à variação anual do INCC, não à de dezembro. Em dezembro, o INCC subiu 0.22%."
+   ]
+  },
+  {
+   "em": "2026-12-29T12:04:36Z",
+   "titulo": "Futuros de ações dos EUA recuam e rendimentos do Tesouro sobem com tensões na Cuba e restrições a chips",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: Os valores de pontos e percentuais dos mini‑futuros não correspondem ao material fonte, que indica Dow E‑mini -198 pontos (-0,39%), S&P 500 E‑mini -41,25 pontos (-0,55%) e Nasdaq 100 E‑mini -285,75 pontos (-1,01%).",
+    "[grave] corpo_en: Os valores de pontos e percentuais dos mini‑futures não correspondem ao material fonte, que indica Dow E‑mini -198 points (-0.39%), S&P 500 E‑mini -41.25 points (-0.55%) e Nasdaq 100 E‑mini -285.75 points (-1.01%)."
+   ]
   }
  ],
  "ralos": {},
  "ia_fora": {
-  "flash": "2026-12-29T08:00:00+00:00",
+  "flash": "2026-12-30T08:00:00+00:00",
   "lite": "2026-12-29T08:00:00+00:00",
-  "cf": "2026-12-29T00:00:00+00:00",
+  "cf": "2026-12-30T00:00:00+00:00",
   "groqf": "2026-12-30T00:00:00+00:00"
  },
  "giro": {
@@ -12408,6 +12471,24 @@
      "fonte": "AP News",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
      "resumo": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China AP News",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Britain says it cannot support US strike on Cuba, citing lack of evidence",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ?oc=5",
+     "resumo": "Britain says it cannot support US strike on Cuba, citing lack of evidence Reuters",
+     "rel": 7,
+     "outras": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "titulo": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+     "resumo": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
      "rel": 7,
      "outras": []
     }
