@@ -47,11 +47,13 @@ def cotacao(simbolo: str):
             t = meta.get("regularMarketTime")
             if preco is None or not t:
                 return None
-            dia = datetime.fromtimestamp(t, BRT).date()
+            # datas no fuso da própria bolsa: o candle diário de Tóquio, por exemplo, começa na véspera pelo horário de Brasília
+            fuso = timezone(timedelta(seconds=meta.get("gmtoffset") or 0))
+            dia = datetime.fromtimestamp(t, fuso).date()
             closes = res.get("indicators", {}).get("quote", [{}])[0].get("close") or []
             anterior = None
             for ts, c in reversed(list(zip(res.get("timestamp") or [], closes))):
-                if c is not None and datetime.fromtimestamp(ts, BRT).date() < dia:
+                if c is not None and datetime.fromtimestamp(ts, fuso).date() < dia:
                     anterior = c
                     break
             if anterior is None:

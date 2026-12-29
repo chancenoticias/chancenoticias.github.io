@@ -126,6 +126,11 @@ Manchetes sobre a agenda (só cite evento de HOJE que apareça claramente aqui):
 Matérias do Chance desde ontem à noite (os fatos que podem mexer com o mercado hoje):
 {json.dumps(destaques, ensure_ascii=False)}
 
+Como escrever as cotações: índice com situacao "fechado" → "fechou em alta de X%" / "fechou em baixa de X%";
+"aberto" → "opera em alta de X%" / "opera em baixa de X%"; variação de 0,00% → "fechou estável" / "opera estável".
+Nunca "encerrou fechado" nem "está em negociação em". Português natural de jornal, sem repetir a mesma construção.
+Cada parágrafo começa pelo rótulo seguido de dois-pontos ("Lá fora:", "Commodities e juros:", "No Brasil:", "O que mexe hoje:", "Agenda:").
+
 Estrutura do corpo (parágrafos curtos):
 1) "Lá fora": Ásia, Europa e futuros americanos, com os números acima. Para CADA índice citado, diga se ele já FECHOU
    ou se está EM NEGOCIAÇÃO, conforme o campo "situacao" (fechado = fechou; aberto = em negociação, número parcial).
