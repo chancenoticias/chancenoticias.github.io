@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+from .ai import AIUnavailable
 from .util import iso, log, now_utc
 
 BRT = timezone(timedelta(hours=-3))
@@ -302,6 +303,39 @@ def hora_do_fechamento(state) -> bool:
     return state.get("fechamento_dia") != agora.date().isoformat()
 
 
+def texto_padrao_fechamento(tabela, altas, baixas):
+    """Texto do fechamento escrito só com os dados (sem IA): usado quando não há IA ou ela cita número fora dos dados."""
+    def frase(r, lg):
+        pct = r["pct"].lstrip("+-")
+        zero = pct.startswith("0,00")
+        if lg == "pt":
+            v = "fechou estável" if zero else f"fechou em {'alta' if r['sobe'] else 'baixa'} de {pct}"
+            return f"{r['nome_pt']} {v}, em {r['valor']}"
+        v = "closed flat" if zero else f"closed {'up' if r['sobe'] else 'down'} {pct}"
+        return f"{r['nome_en']} {v} at {r['valor']}"
+    ib = next((r for r in tabela if r.get("simbolo") == "^BVSP"), tabela[0])
+    br = [r for r in tabela if r.get("simbolo") in ("^BVSP", "USDBRL")]
+    fora = [r for r in tabela if r not in br][:6]
+    pct_ib = ib["pct"].lstrip("+-")
+    t = {"titulo_pt": f"Ibovespa {'sobe' if ib['sobe'] else 'cai'} {pct_ib} no fechamento",
+         "titulo_en": f"Ibovespa {'rises' if ib['sobe'] else 'falls'} {pct_ib} at the close",
+         "linha_fina_pt": "Os números das principais bolsas do mundo, do dólar e das ações que mais subiram e caíram.",
+         "linha_fina_en": "Figures for the world's main stock markets, the dollar and the biggest movers.",
+         "corpo_pt": ["No Brasil: " + "; ".join(frase(r, "pt") for r in br) + "."],
+         "corpo_en": ["In Brazil: " + "; ".join(frase(r, "en") for r in br) + "."],
+         "por_que_importa_pt": None, "por_que_importa_en": None, "amanha_pt": [], "amanha_en": []}
+    if fora:
+        t["corpo_pt"].append("Lá fora: " + "; ".join(frase(r, "pt") for r in fora) + ".")
+        t["corpo_en"].append("Abroad: " + "; ".join(frase(r, "en") for r in fora) + ".")
+    if altas:
+        t["corpo_pt"].append("Maiores altas do Ibovespa: " + ", ".join(f"{a['ticker']} ({a['pct']})" for a in altas[:3]) + ".")
+        t["corpo_en"].append("Top Ibovespa gainers: " + ", ".join(f"{a['ticker']} ({a['pct']})" for a in altas[:3]) + ".")
+    if baixas:
+        t["corpo_pt"].append("Maiores baixas: " + ", ".join(f"{a['ticker']} ({a['pct']})" for a in baixas[:3]) + ".")
+        t["corpo_en"].append("Top decliners: " + ", ".join(f"{a['ticker']} ({a['pct']})" for a in baixas[:3]) + ".")
+    return t
+
+
 def montar_fechamento(ai, artigos, state):
     """Cria o panorama de fechamento das bolsas, ou None se os números não estiverem consolidados e conferidos."""
     from .search import google_news
@@ -409,7 +443,11 @@ Devolva JSON:
   "corpo_pt": ["4 a 5 parágrafos curtos"], "por_que_importa_pt": "1 frase", "amanha_pt": ["..."],
   "titulo_en": "...", "linha_fina_en": "...", "corpo_en": ["..."], "por_que_importa_en": "...", "amanha_en": ["..."],
   "fontes_usadas": ["títulos das manchetes usadas"]}}"""
-    texto, _ = ai.ask(prompt, tarefa="atualizar")
+    try:
+        texto, _ = ai.ask(prompt, tarefa="atualizar")
+    except AIUnavailable:
+        log("fechamento: sem IA disponível, publica o texto montado só com os dados")
+        texto = {"_padrao": True}
 
     # trava: todo percentual citado no texto precisa existir nos dados
     validos = {x["pct"].lstrip("+-") for x in tabela if "%" in x["pct"]} | {x["pct"].lstrip("+-") for x in altas + baixas}
@@ -417,18 +455,10 @@ Devolva JSON:
         (texto.get("titulo_pt") or "") + " " + (texto.get("linha_fina_pt") or "")
     citados = {c.lstrip("+-−") for c in re.findall(r"[+\-−]?\d+,\d{1,2}%", corpo)}
     estranhos = sorted(citados - validos)
-    if estranhos:
-        log("fechamento: texto citou números fora dos dados, uso texto padrão", estranhos)
-        r_ib = tabela[0]
-        sobe = r_ib["sobe"]
-        pct = r_ib["pct"].lstrip("+-")
-        texto["titulo_pt"] = f"Bolsas no fechamento: Ibovespa {'sobe' if sobe else 'cai'} {pct}"
-        texto["titulo_en"] = f"Markets at the close: Ibovespa {'rises' if sobe else 'falls'} {pct}"
-        texto["linha_fina_pt"] = "Veja os números das principais bolsas do mundo e as ações que mais subiram e caíram."
-        texto["linha_fina_en"] = "Figures for the world's main stock markets and the biggest movers."
-        texto["corpo_pt"] = ["Os números do dia estão na tabela abaixo."]
-        texto["corpo_en"] = ["The day's figures are in the table below."]
-        texto["amanha_pt"], texto["amanha_en"] = [], []
+    if estranhos or texto.get("_padrao"):
+        if estranhos:
+            log("fechamento: texto citou números fora dos dados, uso texto montado com os dados", estranhos)
+        texto = texto_padrao_fechamento(tabela, altas, baixas)
     for lg, ab in zip(("pt", "en"), abertura_data(hoje)):
         corpo_l = texto.get("corpo_" + lg) or [""]
         texto["corpo_" + lg] = [com_data(corpo_l[0], ab)] + corpo_l[1:]
