@@ -91,12 +91,21 @@ def painel():
     return {"itens": itens, "em": iso(now_utc())}
 
 
+def _variacao_confirmada(ticker):
+    """Variação acima de 15% só entra se houver notícia do dia citando o papel (protege contra erro de dado)."""
+    try:
+        from .search import google_news
+        return bool(google_news(f"{ticker} ações", "pt", horas=24)[:1])
+    except Exception:
+        return False
+
+
 def acoes_do_dia(hoje: str):
     out = []
     for t in ACOES:
         c = cotacao(t + ".SA")
-        if c and c["data"] == hoje and abs(c["variacao_pct"]) > 15:
-            log(f"variação suspeita descartada (pode ser erro de dado): {t} {c['variacao_pct']:.2f}%")
+        if c and c["data"] == hoje and abs(c["variacao_pct"]) > 15 and not _variacao_confirmada(t):
+            log(f"variação extrema sem notícia que confirme, fica de fora: {t} {c['variacao_pct']:.2f}%")
         elif c and c["data"] == hoje:
             out.append({"ticker": t, "preco": fmt_num(c["preco"], 2, "R$ "), "pct": fmt_pct(c["variacao_pct"]),
                         "v": c["variacao_pct"]})
