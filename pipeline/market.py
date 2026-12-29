@@ -95,7 +95,9 @@ def acoes_do_dia(hoje: str):
     out = []
     for t in ACOES:
         c = cotacao(t + ".SA")
-        if c and c["data"] == hoje:
+        if c and c["data"] == hoje and abs(c["variacao_pct"]) > 15:
+            log(f"variação suspeita descartada (pode ser erro de dado): {t} {c['variacao_pct']:.2f}%")
+        elif c and c["data"] == hoje:
             out.append({"ticker": t, "preco": fmt_num(c["preco"], 2, "R$ "), "pct": fmt_pct(c["variacao_pct"]),
                         "v": c["variacao_pct"]})
         time.sleep(0.15)
@@ -310,7 +312,8 @@ def texto_padrao_fechamento(tabela, altas, baixas):
         zero = pct.startswith("0,00")
         if lg == "pt":
             v = "fechou estável" if zero else f"fechou em {'alta' if r['sobe'] else 'baixa'} de {pct}"
-            return f"{r['nome_pt']} {v}, em {r['valor']}"
+            nome = {"Ibovespa": "o Ibovespa", "Dólar à vista": "o dólar à vista"}.get(r["nome_pt"], r["nome_pt"])
+            return f"{nome} {v}, em {r['valor']}"
         v = "closed flat" if zero else f"closed {'up' if r['sobe'] else 'down'} {pct}"
         return f"{r['nome_en']} {v} at {r['valor']}"
     ib = next((r for r in tabela if r.get("simbolo") == "^BVSP"), tabela[0])
@@ -321,8 +324,8 @@ def texto_padrao_fechamento(tabela, altas, baixas):
          "titulo_en": f"Ibovespa {'rises' if ib['sobe'] else 'falls'} {pct_ib} at the close",
          "linha_fina_pt": "Os números das principais bolsas do mundo, do dólar e das ações que mais subiram e caíram.",
          "linha_fina_en": "Figures for the world's main stock markets, the dollar and the biggest movers.",
-         "corpo_pt": ["No Brasil: " + "; ".join(frase(r, "pt") for r in br) + "."],
-         "corpo_en": ["In Brazil: " + "; ".join(frase(r, "en") for r in br) + "."],
+         "corpo_pt": ["; ".join(frase(r, "pt") for r in br) + "."],
+         "corpo_en": ["; ".join(frase(r, "en") for r in br) + "."],
          "por_que_importa_pt": None, "por_que_importa_en": None, "amanha_pt": [], "amanha_en": []}
     if fora:
         t["corpo_pt"].append("Lá fora: " + "; ".join(frase(r, "pt") for r in fora) + ".")

@@ -98152,10 +98152,10 @@
    "titulo": "Ibovespa sobe 0,74% no fechamento",
    "linha_fina": "Os números das principais bolsas do mundo, do dólar e das ações que mais subiram e caíram.",
    "corpo": [
-    "Nesta terça (29/12/26), No Brasil: Ibovespa fechou em alta de 0,74%, em 168.225; Dólar à vista fechou em baixa de 0,03%, em R$ 5,6778.",
+    "Nesta terça (29/12/26), o Ibovespa fechou em alta de 0,74%, em 168.225; o dólar à vista fechou em baixa de 0,03%, em R$ 5,6778.",
     "Lá fora: S&P 500 fechou em baixa de 0,34%, em 7.393; Nasdaq fechou em baixa de 0,61%, em 24.936; Dow Jones fechou em baixa de 0,05%, em 50.456; Stoxx 600 fechou em alta de 0,07%, em 662,01; DAX (Alemanha) fechou em alta de 0,15%, em 26.494; FTSE 100 (Reino Unido) fechou em alta de 0,07%, em 10.945.",
     "Maiores altas do Ibovespa: HAPV3 (+6,71%), ASAI3 (+4,26%), VBBR3 (+3,95%).",
-    "Maiores baixas: MGLU3 (-19,76%), BEEF3 (-2,69%), BBDC4 (-2,23%)."
+    "Maiores baixas: BEEF3 (-2,69%), BBDC4 (-2,23%)."
    ],
    "por_que_importa": null,
    "o_que_nao_se_confirmou": []
@@ -98164,10 +98164,10 @@
    "titulo": "Ibovespa rises 0,74% at the close",
    "linha_fina": "Figures for the world's main stock markets, the dollar and the biggest movers.",
    "corpo": [
-    "On Tuesday (Dec 29, 2026), In Brazil: Ibovespa closed up 0,74% at 168.225; USD/BRL (spot) closed down 0,03% at R$ 5,6778.",
+    "On Tuesday (Dec 29, 2026), Ibovespa closed up 0,74% at 168.225; USD/BRL (spot) closed down 0,03% at R$ 5,6778.",
     "Abroad: S&P 500 closed down 0,34% at 7.393; Nasdaq closed down 0,61% at 24.936; Dow Jones closed down 0,05% at 50.456; Stoxx 600 closed up 0,07% at 662,01; DAX (Germany) closed up 0,15% at 26.494; FTSE 100 (UK) closed up 0,07% at 10.945.",
     "Top Ibovespa gainers: HAPV3 (+6,71%), ASAI3 (+4,26%), VBBR3 (+3,95%).",
-    "Top decliners: MGLU3 (-19,76%), BEEF3 (-2,69%), BBDC4 (-2,23%)."
+    "Top decliners: BEEF3 (-2.69%), BBDC4 (-2.23%)."
    ],
    "por_que_importa": null,
    "o_que_nao_se_confirmou": []
@@ -98437,12 +98437,6 @@
     }
    ],
    "baixas": [
-    {
-     "ticker": "MGLU3",
-     "preco": "R$ 8,08",
-     "pct": "-19,76%",
-     "v": -19.76166589008974
-    },
     {
      "ticker": "BEEF3",
      "preco": "R$ 3,62",
