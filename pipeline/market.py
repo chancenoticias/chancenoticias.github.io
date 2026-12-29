@@ -29,9 +29,9 @@ PRINCIPAIS = [
 OBRIGATORIOS = {"^BVSP", "BRL=X", "^GSPC"}
 
 # Ações mais negociadas do Ibovespa (lista fixa; as que falharem são ignoradas).
-ACOES = """PETR4 PETR3 VALE3 ITUB4 BBDC4 BBAS3 B3SA3 ABEV3 WEGE3 ITSA4 ELET3 SUZB3 RENT3 BPAC11 RDOR3 EQTL3
-PRIO3 RADL3 GGBR4 VBBR3 CSAN3 HAPV3 LREN3 MGLU3 EMBJ3 BBSE3 CMIG4 SBSP3 TIMS3 VIVT3 KLBN11 UGPA3 RAIL3
-CSNA3 USIM5 AZZA3 CMIN3 ASAI3 BRAV3 TOTS3 MULT3 SANB11 MBRF3 BEEF3 CEAB3 SMFT3 MRVE3""".split()
+# ações acompanhadas no fechamento (maiores altas e baixas): as de maior peso no Ibovespa, lista do editor (29/12/2026)
+ACOES = """ABEV3 AXIA3 B3SA3 BBAS3 BBDC3 BBDC4 BPAC11 EMBJ3 EQTL3 ITSA4 ITUB4 MBRF3 PETR3 PETR4 PRIO3 RADL3 RDOR3
+RENT3 SUZB3 VALE3 WEGE3""".split()
 
 
 def cotacao(simbolo: str):
@@ -39,7 +39,7 @@ def cotacao(simbolo: str):
     for host in HOSTS:
         try:
             r = requests.get(f"{host}/v8/finance/chart/{requests.utils.quote(simbolo)}",
-                             params={"range": "5d", "interval": "1d"}, headers=UA, timeout=15)
+                             params={"range": "5d", "interval": "1d", "events": "div"}, headers=UA, timeout=15)
             if r.status_code != 200:
                 continue
             res = r.json()["chart"]["result"][0]
@@ -61,6 +61,10 @@ def cotacao(simbolo: str):
                 anterior = meta.get("chartPreviousClose")
             if not anterior:
                 return None
+            # data ex (dividendo/JCP): a B3 desconta o provento do preço de referência; sem isso a variação sai errada
+            for ev in (res.get("events", {}).get("dividends") or {}).values():
+                if datetime.fromtimestamp(ev.get("date", 0), fuso).date() == dia and ev.get("amount"):
+                    anterior = float(anterior) - float(ev["amount"])
             return {"preco": float(preco), "anterior": float(anterior),
                     "variacao_pct": (float(preco) / float(anterior) - 1) * 100,
                     "data": dia.isoformat(), "hora": datetime.fromtimestamp(t, BRT).strftime("%H:%M")}

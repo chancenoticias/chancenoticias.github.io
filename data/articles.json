@@ -98153,9 +98153,7 @@
    "linha_fina": "Os números das principais bolsas do mundo, do dólar e das ações que mais subiram e caíram.",
    "corpo": [
     "Nesta terça (29/12/26), o Ibovespa fechou em alta de 0,74%, em 168.225; o dólar à vista fechou em baixa de 0,03%, em R$ 5,6778.",
-    "Lá fora: S&P 500 fechou em baixa de 0,34%, em 7.393; Nasdaq fechou em baixa de 0,61%, em 24.936; Dow Jones fechou em baixa de 0,05%, em 50.456; Stoxx 600 fechou em alta de 0,07%, em 662,01; DAX (Alemanha) fechou em alta de 0,15%, em 26.494; FTSE 100 (Reino Unido) fechou em alta de 0,07%, em 10.945.",
-    "Maiores altas do Ibovespa: HAPV3 (+6,71%), ASAI3 (+4,26%), VBBR3 (+3,95%).",
-    "Maiores baixas: MGLU3 (-19,76%), BEEF3 (-2,69%), BBDC4 (-2,23%)."
+    "Lá fora: S&P 500 fechou em baixa de 0,34%, em 7.393; Nasdaq fechou em baixa de 0,61%, em 24.936; Dow Jones fechou em baixa de 0,05%, em 50.456; Stoxx 600 fechou em alta de 0,07%, em 662,01; DAX (Alemanha) fechou em alta de 0,15%, em 26.494; FTSE 100 (Reino Unido) fechou em alta de 0,07%, em 10.945."
    ],
    "por_que_importa": null,
    "o_que_nao_se_confirmou": []
@@ -98165,9 +98163,7 @@
    "linha_fina": "Figures for the world's main stock markets, the dollar and the biggest movers.",
    "corpo": [
     "On Tuesday (Dec 29, 2026), Ibovespa closed up 0,74% at 168.225; USD/BRL (spot) closed down 0,03% at R$ 5,6778.",
-    "Abroad: S&P 500 closed down 0,34% at 7.393; Nasdaq closed down 0,61% at 24.936; Dow Jones closed down 0,05% at 50.456; Stoxx 600 closed up 0,07% at 662,01; DAX (Germany) closed up 0,15% at 26.494; FTSE 100 (UK) closed up 0,07% at 10.945.",
-    "Top Ibovespa gainers: HAPV3 (+6,71%), ASAI3 (+4,26%), VBBR3 (+3,95%).",
-    "Top decliners: MGLU3 (-19.76%), BEEF3 (-2.69%), BBDC4 (-2.23%)."
+    "Abroad: S&P 500 closed down 0,34% at 7.393; Nasdaq closed down 0,61% at 24.936; Dow Jones closed down 0,05% at 50.456; Stoxx 600 closed up 0,07% at 662,01; DAX (Germany) closed up 0,15% at 26.494; FTSE 100 (UK) closed up 0,07% at 10.945."
    ],
    "por_que_importa": null,
    "o_que_nao_se_confirmou": []
@@ -98404,64 +98400,8 @@
      "sobe": true
     }
    ],
-   "altas": [
-    {
-     "ticker": "HAPV3",
-     "preco": "R$ 5,25",
-     "pct": "+6,71%",
-     "v": 6.707315418471116
-    },
-    {
-     "ticker": "ASAI3",
-     "preco": "R$ 10,28",
-     "pct": "+4,26%",
-     "v": 4.259638518732878
-    },
-    {
-     "ticker": "VBBR3",
-     "preco": "R$ 33,68",
-     "pct": "+3,95%",
-     "v": 3.950612388393626
-    },
-    {
-     "ticker": "UGPA3",
-     "preco": "R$ 33,17",
-     "pct": "+3,85%",
-     "v": 3.8509688333625336
-    },
-    {
-     "ticker": "CSAN3",
-     "preco": "R$ 3,24",
-     "pct": "+3,85%",
-     "v": 3.8461576552082155
-    }
-   ],
-   "baixas": [
-    {
-     "ticker": "BEEF3",
-     "preco": "R$ 3,62",
-     "pct": "-2,69%",
-     "v": -2.6881727914284115
-    },
-    {
-     "ticker": "BBDC4",
-     "preco": "R$ 14,02",
-     "pct": "-2,23%",
-     "v": -2.2315212634787973
-    },
-    {
-     "ticker": "MULT3",
-     "preco": "R$ 27,79",
-     "pct": "-0,93%",
-     "v": -0.9269135263184958
-    },
-    {
-     "ticker": "VALE3",
-     "preco": "R$ 54,84",
-     "pct": "-0,69%",
-     "v": -0.6881586604540857
-    }
-   ],
+   "altas": [],
+   "baixas": [],
    "hora": "18:18",
    "data": "2026-12-29"
   }
