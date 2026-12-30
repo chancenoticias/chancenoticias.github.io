@@ -1,0 +1,220 @@
+{
+ "data": "2026-12-30",
+ "dia_semana": "quarta",
+ "hora": "07:51",
+ "tabela": [
+  {
+   "simbolo": "^BVSP",
+   "nome_pt": "Ibovespa · fechamento anterior",
+   "nome_en": "Ibovespa · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "168.225",
+   "pct": "+0,74%",
+   "sobe": true,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "USDBRL",
+   "nome_pt": "Dólar à vista · fechamento anterior",
+   "nome_en": "USD/BRL (spot) · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "R$ 5,6778",
+   "pct": "-0,03%",
+   "pct_en": "-0,03%",
+   "sobe": false,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "^N225",
+   "nome_pt": "Nikkei (Japão) · fechado",
+   "nome_en": "Nikkei (Japan) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "61.060",
+   "pct": "+0,50%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^HSI",
+   "nome_pt": "Hang Seng (Hong Kong) · fechado",
+   "nome_en": "Hang Seng (Hong Kong) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "22.724",
+   "pct": "+1,01%",
+   "sobe": true
+  },
+  {
+   "simbolo": "000001.SS",
+   "nome_pt": "Xangai (China) · fechado",
+   "nome_en": "Shanghai (China) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "3.584",
+   "pct": "+0,59%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^STOXX",
+   "nome_pt": "Stoxx 600 · em negociação",
+   "nome_en": "Stoxx 600 · trading",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "aberto",
+   "valor": "663,46",
+   "pct": "+0,22%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^GDAXI",
+   "nome_pt": "DAX (Alemanha) · em negociação",
+   "nome_en": "DAX (Germany) · trading",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "aberto",
+   "valor": "26.582",
+   "pct": "+0,33%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^FTSE",
+   "nome_pt": "FTSE 100 (Reino Unido) · em negociação",
+   "nome_en": "FTSE 100 (UK) · trading",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "aberto",
+   "valor": "10.965",
+   "pct": "+0,18%",
+   "sobe": true
+  },
+  {
+   "simbolo": "ES=F",
+   "nome_pt": "S&P 500 futuro · em negociação",
+   "nome_en": "S&P 500 futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "7.456",
+   "pct": "+0,01%",
+   "sobe": true
+  },
+  {
+   "simbolo": "NQ=F",
+   "nome_pt": "Nasdaq futuro · em negociação",
+   "nome_en": "Nasdaq futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "28.098",
+   "pct": "+0,27%",
+   "sobe": true
+  },
+  {
+   "simbolo": "BZ=F",
+   "nome_pt": "Petróleo Brent · em negociação",
+   "nome_en": "Brent crude · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 85,54",
+   "pct": "-4,29%",
+   "sobe": false
+  },
+  {
+   "simbolo": "GC=F",
+   "nome_pt": "Ouro · em negociação",
+   "nome_en": "Gold · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 3.560",
+   "pct": "-0,10%",
+   "sobe": false
+  },
+  {
+   "simbolo": "^TNX",
+   "nome_pt": "Juro do Tesouro dos EUA (10 anos, % a.a.) · fechado",
+   "nome_en": "US 10-year Treasury yield (%) · closed",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "fechado",
+   "valor": "5,06",
+   "pct": "+0,56%",
+   "sobe": true
+  }
+ ],
+ "agenda_oficial": [],
+ "manchetes_agenda": [
+  {
+   "fonte": "ADVFN",
+   "titulo": "Farol econômico: Agenda dos indicadores que movimentam as bolsas nesta quarta-feira (30/12/2026)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObndoWk5MUnQxQnFld2tWWkZQTzJ6RFI3bnZfNmFpdXRXbW5YQjlaTk1jcmVHT0JGdnQ0Mm4yeFNzMFQ5QWJVb28yTXZRUU1oT0FxWm94UllWS0hDSHh0WEhObzlneGZDdFJvcEowX3pGUEFlNm83THFZUVhKUWNsME8yVlE5VlEwbFZ0b2dwdHg0Y0Z5a2poVUpNZlViR0d5TmhyNjBSeHZNblo3ZlN4NmhWTzZpSTc1eFJhbXloRDdNRlp5TDhOZA?oc=5"
+  },
+  {
+   "fonte": "Investidor10",
+   "titulo": "BBAS3 - Banco Do Brasil - Resultados, Dividendos, Cotação e Indicadores",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oTDZzOFBaRmZxRFp3elFsOXoyT0xrczFPX0hZOERzNFJSYk11czNwbWJtRmQ5bjdSMGx1ajRXNktuQXlpRk1yOUIteVV6WFR6QXc?oc=5"
+  },
+  {
+   "fonte": "Exame",
+   "titulo": "Ibovespa hoje acompanha contas públicas, Caged e ata do Fed no último pregão de 2026",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWV8tUUllZ25IcnZSRzdrMXl0ZWdIOWE2VDA5YnJpbjhwNFlWQi1HcUtDR21DYlVfallZcEwxMjk1YzUwaEVqU3YwWnpLOGdCT0N0Z01RcmdnenFETmlsQ1FjUTVGclBxZ1pZRXh0dmxFb1JyTklzcXhwUmFtanVadVVKVjh6bXdadXpVZUJ4ZTZQNmJYSEhuUkhsR2N3VU9TRGlTSWVOU3RCSUdZZXdrQVVHUGN4UUhTMWc?oc=5"
+  },
+  {
+   "fonte": "Enfoque - Informações Financeiras",
+   "titulo": "Informações Financeiras",
+   "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPbmg0YU9CcXl2eEx0M3Q5ejhiTFA5dGlTMjI4RzJabVRNSm81a1luQ1B3SEx1TkNBeW1aLUt0MWdaLTFkRXhpRVlLT0h3bjZWUkQzNVZYVTA1Ty1LcDlmcC0zdGpiWkx0X09qT1ZrOUFuWkdBNldOYU9xalpEQ2ZpWGYtcEtVcGQxTDlVNDktREM1NDl0ZTF5YkN2YnZJZ0VMX095dFJiTTJ0Q05SeXZMdUdlQjQ2bHJaZnV4ZFpoM0c2SFFxOC00Qm5lQTRpMzFrMm1EYWtwVmNtNmM1dzdvNEdlTUNIWGp1a2pvQ1lwb1FVM1NoMUN3dC1GZEltQ0Q0MTJ3TEF1b1BockR4V3Fzbi1UVmRqdFdwUkw1OHZxeFQ4a3FjcVRZSTdtZlZReHRuX1JlOHpFQ3VyQkdxMWtVQkU2LS16ZGJlOGl6ZVhTVkc2UGVibUZjLTIxeWV3X3ozWHpRZ2FibnRhMzNaVVQtZ2NISjFJeXVQVVZSUHZ0dVlvMjRtVTI1MXlTYUQyWXlsa25paTRjcDBUbG9HQ2diLV93ZFFYd1NKTkFsc0N2RTFaX3pSMDBVQUlpTmt4RTliUHBWYkFqaWRXampiaUZoRFJ0cm9BUDN3eFFNeU5JclVpLXJFOFpybW5yZzRBakNTbzhMLTdrNjlidGh1cm5Rbl9B?oc=5"
+  },
+  {
+   "fonte": "Money Times",
+   "titulo": "Ibovespa fecha em alta de 0,74% com mudança de comando do Banco do Brasil (BBAS3) e indicadores econômicos",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaW1CRVk0YVhCeXJudXpySkN5LUFBZzdpcjVOcWFMdmJLc1B6ZFpCeXdlV21Ic1lCUTJPano3WUNmMkJNU1NSZVNOZEdEaXBhc2lndHZPZ053SEpWRzRPOE1XWWdlUDhWb2N2T0o2WWM1LVRBMVdoaEJoZWVTMHJrU3BmVnhJeVVTaExSd1JMcHR2eEJETk9ybFYxWFViekRFeEJGVUJoTnN5X2NkdDJLdU5HNzlPTkRLVFhLbG5MTGpTV2xsZTNPcWlINmhWaVBmSmgzcg?oc=5"
+  },
+  {
+   "fonte": "Estadão",
+   "titulo": "Juro de quase 14% e IPCA + 7,39% estão na vitrine do Tesouro na reta final de 2026",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWtsbmNrOXE0ZG8tZHhtWFBYNUEya2dyQ2xpVjNVY0hMYzRPbXJnSFpFaTVyalowVVlDS29HcGxXeFRIeVBibXp6RjFuRWtEU2RFTlpSY2xyeFBMWFVwcmhRS1ZxT2JLd1dfZ2k0aTVsVUotVTRlU3o5WlBIZm8xdUkwR0RlRWxwMlpKVk1Uemp6WlVwaDRRUV9aS21VMVZpa0I2eWlBdlVTdWtTeHBlN0lHMHlBSXpMSVRBdm92TmFfbVRQcGNHcF8tLW5YUlc3Z2fSAdcBQVVfeXFMUHNqX0VzQ0R6TG9NUkY3MjYzeExHOEFhQnp2UEt5NHk1Y2kzcHVGemo4QVpQc1NBWTNwMzRoMWlPMG14QjZ4a19rRjlxSGdja29oY0NnU2tCZ0dzdjIzZl9NbWVtczhNeUZ4clpkX01reDZuc2l3WGhHMnk0SFFFZDFQeWczN21LYXdKeGIwWkhFeEFLYjBqcVIxeGprMlNvMHF2SEYzel9PeVVwc2hiZjhOWVFsbEhOU2VnWVF0Qks1UkZ4bERiamJJRl9Ra05VWmxCdjhzMGs?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Wall Street sem direção antes da ata do Fed",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzJNLVhqVDc0SVNHRS1lYmp5NFdfUDRrZ01aRzJROEpHamt4N1NPUU5jMm1WWUo4RWZpbTZiLThReExtei1iYnVKY3VYeFVVMG9pTDZKY2pTekhoU1pKdmI5ZkVkb0ttQlB4NVRTZFotMWd1cGxNTGhncmpXYjhjT0FFdHhZV1pHOWo0N2VpRXdWV2s?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Quem paga dividendos hoje (30/12): veja a lista",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlhmazhBUnVubmw5V3dtYTYtcVlDMlJ2S2JERlFaS0ZiVTF3YWplLVFYWFBKLWM4WUJMRFUxVzdIX1hIZDZhc29CVTVaQ2ZPaXdoM0tVSzIwVjhhNlpmS1ZmOEZXYzFTVjk0dnRtbzNHTTlGakZUS2ZvWjRBMWw1TS1UTFU1SjdoVHBraUtfbk4yN3RHUFV6ZDBoNzhzTWg4aXZzUzQwQjhIX3pZ?oc=5"
+  },
+  {
+   "fonte": "Seeking Alpha",
+   "titulo": "Wednesday's Economic Calendar",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VWnZNM3cyTG0wanRGWjdYVUFJUWpPc25uZU45S25TSkhYelAxdjZGZ1FKUTQ1NmFCZWdURjlmRW9WUGNPbVQwYlNNSzB1enVyWmo4cHdBV2MwVzBjdUI1QlFVNnRJdkhiQTdHNDRZRUpmUzh5?oc=5"
+  },
+  {
+   "fonte": "XTB.com",
+   "titulo": "Economic calendar: December FOMC Meeting Minutes in the Spotlight (30.12.2026",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNzdZV1pJcjhzM2lmS0NvWGU0ZWNRQ0p1V2dxdHM2VXFZODZHZnJyVHJKMm15eXRUZGVxWFJfOUpvYXVOeUtOZUhxY3Q2QXNQaDdXcGdzWEx1dkp5dXBkRmRrNjFOaVU4UVY0N0RGb012bF9Jd3hOLVloc0lUWUF0UjdRaU51ejRhd2tlaWhBdFZvbVdQTE5xS0VGR3lJd3NtZWhYeFY5QW54Rjk2czFFZ0tnNV8?oc=5"
+  },
+  {
+   "fonte": "Forex.com",
+   "titulo": "Stock Market Today, Nov 24: NVIDIA Rally, Hormuz Risk",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNzhLQ3ZKdlZiSjFFcHlaVFBSbXlLQVRtVllYMExSRW14WER6NlNzRE03MFQ4NVl4R1IzS0E5bE9lUmpmLS1JRmZSQ18tREZ6U1VsWkt0LV9pOVhyQ21vM3dGdDNxZkhqQnJLQnNnMVBESHdfOFNmZnJkMUxlNWxEX29pOFozZUhiMTJiaDE2aTlaVWZyb2NULWVQQjFFUQ?oc=5"
+  },
+  {
+   "fonte": "Yahoo! Finance Canada",
+   "titulo": "Economic Events Calendar for:",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN3NDdlhrNmhQd0NuZGMtY2JCYmNTazV5T1hlRjRBdUs2bkNhaFZ6cXdHbmluZ3NaUlpPa2ZpQ2o3YkJpRUgyOGZ6S2owd3YzTU9fOXlhbXFtRG5XaE5vZWprZXJxcEs2bktQb3hSOExjbkloWUpPZWwwUzRHUVF0OUswSGtNNU9PcjlGYmZudnpadDVsZWc?oc=5"
+  },
+  {
+   "fonte": "www.stonex.com",
+   "titulo": "GBP/USD, DAX Forecast: Two trades to watch",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5"
+  }
+ ],
+ "destaques": []
+}
