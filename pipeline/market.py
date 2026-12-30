@@ -65,7 +65,7 @@ def brapi(ticker: str, hoje: str = None):
     except Exception as e:
         log("brapi falhou:", ticker, repr(e)[:120])
         return None
-    if out["data"] == hoje and out["hora"] >= "18:10":  # final do dia: guarda e não pergunta de novo
+    if out["data"] == hoje and now_utc().astimezone(BRT).strftime("%H:%M") >= "18:30":  # pregão encerrado: guarda
         cache = {k: v for k, v in cache.items() if k.startswith(hoje)}
         cache[chave] = out
         os.makedirs("data", exist_ok=True)
@@ -106,11 +106,11 @@ def cotacao(simbolo: str):
                 anterior = meta.get("chartPreviousClose")
             if not anterior:
                 return None
-            # data ex (dividendo/JCP): a B3 desconta o provento do preço de referência; sem isso a variação sai errada
-            for ev in (res.get("events", {}).get("dividends") or {}).values():
-                if datetime.fromtimestamp(ev.get("date", 0), fuso).date() == dia and ev.get("amount"):
-                    anterior = float(anterior) - float(ev["amount"])
-            return {"preco": float(preco), "anterior": float(anterior),
+            # data ex (dividendo/JCP): a B3 desconta o provento do preço de referência e nenhuma fonte grátis
+            # reproduz esse ajuste com exatidão; a ação é marcada para ficar fora das maiores altas e baixas
+            ex_hoje = any(datetime.fromtimestamp(ev.get("date", 0), fuso).date() == dia
+                          for ev in (res.get("events", {}).get("dividends") or {}).values())
+            return {"ex_hoje": ex_hoje, "preco": float(preco), "anterior": float(anterior),
                     "variacao_pct": (float(preco) / float(anterior) - 1) * 100,
                     "data": dia.isoformat(), "hora": datetime.fromtimestamp(t, BRT).strftime("%H:%M")}
         except Exception as e:
@@ -157,7 +157,9 @@ def acoes_do_dia(hoje: str):
         if b3 and b3["data"] == hoje:
             _confere(t, c, b3)
             c = {**(c or {}), **b3}
-        if c and c["data"] == hoje and abs(c["variacao_pct"]) > 15 and not _variacao_confirmada(t):
+        if c and c.get("ex_hoje"):
+            log(f"{t} em data ex de provento: fora das maiores altas e baixas (variação sem ajuste confiável)")
+        elif c and c["data"] == hoje and abs(c["variacao_pct"]) > 15 and not _variacao_confirmada(t):
             log(f"variação extrema sem notícia que confirme, fica de fora: {t} {c['variacao_pct']:.2f}%")
         elif c and c["data"] == hoje:
             out.append({"ticker": t, "preco": fmt_num(c["preco"], 2, "R$ "), "pct": fmt_pct(c["variacao_pct"]),
@@ -417,7 +419,7 @@ def montar_fechamento(ai, artigos, state):
         time.sleep(0.2)
     if (dados.get("^BVSP") or {}).get("final"):
         b3 = brapi("^BVSP", hoje)
-        if b3 and b3["data"] == hoje and b3["hora"] >= "18:10":
+        if b3 and b3["data"] == hoje and now_utc().astimezone(BRT).strftime("%H:%M") >= "18:30":
             _confere("Ibovespa", dados["^BVSP"], b3)
             dados["^BVSP"] = {**dados["^BVSP"], "preco": b3["preco"], "variacao_pct": b3["variacao_pct"]}
     pendentes = [s for s in OBRIG_FECH if not (dados.get(s) or {}).get("final")]

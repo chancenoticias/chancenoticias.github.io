@@ -9,6 +9,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
-      - run: python -c "import sys;sys.path.insert(0,'.');from pipeline.market import brapi,cotacao;[print(t, brapi(t,'2026-12-29'), (cotacao(t+'.SA') or {}).get('variacao_pct') if t!='^BVSP' else '') for t in ('^BVSP','BBDC4','MGLU3','PETR4')]"
+      - run: python -c "import sys;sys.path.insert(0,'.');from pipeline.market import cotacao;[print(t, cotacao(t+'.SA')) for t in ('BBDC4','PETR4')]"
         env:
           BRAPI_TOKEN: ${{ secrets.BRAPI_TOKEN }}
