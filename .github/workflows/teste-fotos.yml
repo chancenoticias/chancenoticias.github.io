@@ -1,0 +1,12 @@
+name: Teste fotos
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pyyaml pillow
+      - run: cd tools && python -c "import instagram as i;[print(q, i._commons(q)) for q in ('Havana Malecon skyline','United States Capitol building')]"

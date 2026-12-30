@@ -2,7 +2,7 @@
 Gera a imagem (1080x1350) e a legenda, sobe a imagem para o repositório (URL pública), e publica pela API da Meta.
 Uso: python tools/instagram.py gerar   -> só gera imagem/legenda (static/ig/)
      python tools/instagram.py publicar -> publica a imagem já enviada ao repositório e registra em data/instagram.json"""
-import json, os, sys, time, re
+import io, json, os, sys, time, re
 import requests, yaml
 from PIL import Image, ImageDraw, ImageFont, ImageEnhance
 
@@ -33,6 +33,84 @@ FOTO_TEMA = {  # foto -> padrões; vence a que mais casa com o texto da coluna, 
 }
 
 
+# Lugares citados nas colunas -> busca de foto no Wikimedia Commons (só paisagens e prédios, nunca pessoas).
+LUGARES = {
+    "cuba": (r"\bcuba|havana|cuban", "Havana Malecon skyline"),
+    "caribe": (r"caribe|caribbean", "Caribbean sea coast aerial"),
+    "venezuela": (r"venezuel|caracas|maduro", "Caracas skyline"),
+    "eua": (r"\beua\b|estados unidos|washington|casa branca|trump|americano", "United States Capitol building"),
+    "japao": (r"jap[ãa]o|t[óo]quio|japon", "Tokyo skyline"),
+    "golfo": (r"golfo|ormuz|ir[ãa]\b|iraniano|ar[áa]bia", "Strait of Hormuz satellite"),
+    "israel": (r"israel|gaza|jerusal[ée]m", "Jerusalem old city skyline"),
+    "ucrania": (r"ucr[âa]ni|kiev|kyiv", "Kyiv skyline"),
+    "india": (r"\b[íi]ndia\b|nova d[ée]li", "New Delhi skyline"),
+    "argentina": (r"argentin|buenos aires|milei", "Buenos Aires Casa Rosada"),
+    "coreia": (r"coreia|seul|pyongyang", "Seoul skyline"),
+    "taiwan": (r"taiwan|taip[ée]", "Taipei skyline"),
+    "mexico": (r"m[ée]xico|mexican", "Mexico City skyline"),
+    "europa": (r"\bue\b|uni[ãa]o europeia|bruxelas|comiss[ãa]o europeia", "Berlaymont building Brussels"),
+    "reino-unido": (r"reino unido|londres|brit[âa]nic", "Westminster London skyline"),
+    "franca": (r"fran[çc]a|paris|franc[êe]s", "Paris skyline Seine"),
+    "alemanha": (r"alemanha|berlim|alem[ãa]", "Reichstag building Berlin"),
+    "canada": (r"canad[áa]|ottawa", "Parliament Hill Ottawa"),
+    "africa": (r"[áa]frica|nig[ée]ria|[áa]frica do sul", "Johannesburg skyline"),
+}
+LICENCAS_OK = ("cc0", "public domain", "pd", "cc by", "cc-by")
+
+
+def _commons(consulta, n=3):
+    """Até n fotos de licença livre do Wikimedia Commons, largas o bastante para 1080 px."""
+    import html as H
+    r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=30, headers={"User-Agent": "ChanceNoticias/1.0 (contato@chancenoticias.com.br)"},
+                     params={"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
+                             "gsrsearch": consulta + " filetype:bitmap", "gsrlimit": 25, "prop": "imageinfo",
+                             "iiprop": "url|size|extmetadata", "iiurlwidth": 1600})
+    out = []
+    for pg in sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+        ii = (pg.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = (meta.get("LicenseShortName", {}).get("value") or "").lower()
+        nome = pg.get("title", "").lower()
+        if ii.get("width", 0) < 1600 or ii.get("width", 0) < ii.get("height", 1) or not any(l in lic for l in LICENCAS_OK):
+            continue
+        if any(x in nome for x in ("portrait", "retrato", "president", "minister", "meeting", "crowd", "protest")):
+            continue  # nada de pessoas identificáveis nem de evento específico
+        autor = re.sub(r"<[^>]+>", "", H.unescape(meta.get("Artist", {}).get("value") or "autor desconhecido")).strip()[:60]
+        out.append({"url": ii.get("thumburl") or ii["url"], "credito": f"Foto: {autor} / Wikimedia Commons ({meta['LicenseShortName']['value']})",
+                    "fonte": ii.get("descriptionurl")})
+        if len(out) >= n:
+            break
+    return out
+
+
+def fotos_do_lugar(chave):
+    """Fotos já baixadas para o lugar; se ainda não há, baixa 3 do Commons (o acervo cresce aos poucos)."""
+    os.makedirs("static/fotos/ig", exist_ok=True)
+    reg = yaml.safe_load(open(REG_IG)) if os.path.exists(REG_IG) else {"fotos": []}
+    tem = [f["arquivo"] for f in reg["fotos"] if f.get("lugar") == chave]
+    if tem:
+        return tem
+    try:
+        achadas = _commons(LUGARES[chave][1])
+    except Exception as e:
+        print("busca de foto falhou:", repr(e)[:120]); return []
+    for n, f in enumerate(achadas, 1):
+        try:
+            img = requests.get(f["url"], timeout=60, headers={"User-Agent": "ChanceNoticias/1.0"}).content
+            arq = f"ig/{chave}-{n}.jpg"
+            Image.open(io.BytesIO(img)).convert("RGB").save("static/fotos/" + arq, quality=88)
+            reg["fotos"].append({"arquivo": arq, "lugar": chave, "credito": f["credito"], "fonte": f["fonte"]})
+            tem.append(arq)
+        except Exception as e:
+            print("download de foto falhou:", repr(e)[:120])
+    yaml.safe_dump(reg, open(REG_IG, "w"), allow_unicode=True, sort_keys=False)
+    print(f"fotos novas para '{chave}':", len(tem))
+    return tem
+
+
+REG_IG = "config/fotos_ig.yaml"
+
+
 def carregar():
     colunas = [c for c in json.load(open("data/colunas.json")) if c.get("status") == "publicada"]
     feitos = json.load(open(LOG)) if os.path.exists(LOG) else []
@@ -46,6 +124,13 @@ def escolher_foto(c, feitos=()):
     corpo = json.dumps({k: v for k, v in p.items() if k not in ("titulo", "linha_fina")}, ensure_ascii=False)
     texto = (p["titulo"] + " " + p.get("linha_fina", "")).lower()
     recentes = [f.get("foto") for f in list(feitos)[-6:]]
+    # 1º: o lugar mais citado no título e na linha fina, com foto buscada na hora (acervo cresce aos poucos)
+    notas = {k: 3 * len(re.findall(pad, texto)) + len(re.findall(pad, corpo.lower())) for k, (pad, _) in LUGARES.items()}
+    lugar = max(notas, key=notas.get)
+    if notas[lugar] >= 3:
+        opcoes = [f for f in fotos_do_lugar(lugar) if f not in recentes] or fotos_do_lugar(lugar)
+        if opcoes:
+            return opcoes[0]
     def nota(item):
         f, pad = item
         return 3 * len(re.findall(pad, texto)) + len(re.findall(pad, corpo.lower()))
@@ -62,6 +147,8 @@ def escolher_foto(c, feitos=()):
 def gerar(c):
     p = c["pt"]
     fotos = {f["arquivo"]: f for f in yaml.safe_load(open("config/fotos_aprovadas.yaml"))["fotos"]}
+    if os.path.exists(REG_IG):
+        fotos.update({f["arquivo"]: f for f in yaml.safe_load(open(REG_IG))["fotos"]})
     foto = escolher_foto(c, json.load(open(LOG)) if os.path.exists(LOG) else [])
     c["_foto"] = foto
     cred = fotos.get(foto, {}).get("credito", "")

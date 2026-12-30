@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "chance-bot"; git config user.email "chance-bot@users.noreply.github.com"
           old=$(git ls-files "static/ig/*.mp4"); [ -n "$old" ] && git rm -q $old  # vídeos já publicados saem do repositório
-          git add static/ig && git commit -m "instagram: imagem e vídeo da coluna" && git pull --rebase -X theirs && git push
+          git add static/ig static/fotos/ig config/fotos_ig.yaml 2>/dev/null; git add static/ig && git commit -m "instagram: imagem e vídeo da coluna" && git pull --rebase -X theirs && git push
       - name: Publicar
         if: steps.gerar.outputs.novo == '1'
         run: python tools/instagram.py publicar
