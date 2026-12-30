@@ -89,8 +89,8 @@ def gerar_reel(c, foto, destino):
     im, d = _camada()
     logo = Image.open("static/icons/icon-192.png").convert("RGBA").resize((120, 120))
     im.paste(logo, (W // 2 - 60, H // 2 - 220), logo)
-    for txt, f, yy in (("Leia a coluna completa", F("Bold", 44), H // 2 - 50), ("chancenoticias.com.br", F("Bold", 34), H // 2 + 20),
-                       ("link na bio", F("Regular", 30), H // 2 + 70)):
+    for txt, f, yy in (("Siga @chancenoticias", F("Bold", 46), H // 2 - 50), ("Análise geopolítica todo dia", F("Bold", 32), H // 2 + 20),
+                       ("Coluna completa: link na bio", F("Regular", 28), H // 2 + 70)):
         d.text(((W - d.textlength(txt, font=f)) // 2, yy), txt, font=f, fill="white")
     camadas.append((im, 4.0))
 
