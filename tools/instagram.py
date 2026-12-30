@@ -73,6 +73,8 @@ def _commons(consulta, n=3):
         nome = pg.get("title", "").lower()
         if ii.get("width", 0) < 1600 or ii.get("width", 0) < ii.get("height", 1) or not any(l in lic for l in LICENCAS_OK):
             continue
+        if re.search(r"\b1[89]\d\d\b|map|mapa|drawing|engraving|painting", nome):
+            continue  # foto histórica, mapa ou ilustração não serve
         if any(x in nome for x in ("portrait", "retrato", "president", "minister", "meeting", "crowd", "protest")):
             continue  # nada de pessoas identificáveis nem de evento específico
         autor = re.sub(r"<[^>]+>", "", H.unescape(meta.get("Artist", {}).get("value") or "autor desconhecido")).strip()[:60]
@@ -93,7 +95,7 @@ def fotos_do_lugar(chave):
     try:
         q = LUGARES[chave][1]
         achadas = []
-        for consulta in (q, q.split()[0] + " city", q.split()[0]):  # da busca mais precisa para a mais ampla
+        for consulta in (q, q.split()[0] + " skyline", q.split()[0] + " city", q.split()[0]):  # da busca mais precisa para a mais ampla
             for f in _commons(consulta, 3 - len(achadas)):
                 if f["fonte"] not in {a["fonte"] for a in achadas}:
                     achadas.append(f)
