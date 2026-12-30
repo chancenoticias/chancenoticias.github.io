@@ -98614,5 +98614,319 @@
    "titulo_pt": "Cotações às",
    "titulo_en": "Prices at"
   }
+ },
+ {
+  "id": "fechamento-2026-12-30",
+  "slug": "fechamento-dos-mercados-2026-12-30",
+  "publicado_em": "2026-12-30T22:17:58Z",
+  "atualizado_em": "2026-12-30T22:17:58Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "tipo": "fato_simples",
+  "formato": "fechamento",
+  "veredito": "dados",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Ibovespa cai 0,07% no fechamento",
+   "linha_fina": "Os números das principais bolsas do mundo, do dólar e das ações que mais subiram e caíram.",
+   "corpo": [
+    "Nesta quarta (30/12/26), o Ibovespa fechou em baixa de 0,07%, em 168.104; o dólar à vista fechou em alta de alta, em ≈ R$ 5,72.",
+    "Lá fora: S&P 500 fechou em baixa de 0,84%, em 7.331; Dow Jones fechou em baixa de 0,98%, em 49.963; Stoxx 600 fechou em alta de 0,16%, em 663,04; DAX (Alemanha) fechou em alta de 0,35%, em 26.585; FTSE 100 (Reino Unido) fechou em alta de 0,03%, em 10.949; CAC 40 (França) fechou em alta de 0,11%, em 8.405.",
+    "Maiores altas do Ibovespa: MBRF3 (+7,93%), RDOR3 (+1,14%), B3SA3 (+0,59%).",
+    "Maiores baixas: VALE3 (-1,42%), PETR3 (-0,92%), PETR4 (-0,74%)."
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": []
+  },
+  "en": {
+   "titulo": "Ibovespa falls 0,07% at the close",
+   "linha_fina": "Figures for the world's main stock markets, the dollar and the biggest movers.",
+   "corpo": [
+    "On Wednesday (Dec 30, 2026), Ibovespa closed down 0,07% at 168.104; USD/BRL (spot) closed up alta at ≈ R$ 5,72.",
+    "Abroad: S&P 500 closed down 0,84% at 7.331; Dow Jones closed down 0,98% at 49.963; Stoxx 600 closed up 0,16% at 663,04; DAX (Germany) closed up 0,35% at 26.585; FTSE 100 (UK) closed up 0,03% at 10.949; CAC 40 (France) closed up 0,11% at 8.405.",
+    "Top Ibovespa gainers: MBRF3 (+7,93%), RDOR3 (+1,14%), B3SA3 (+0,59%).",
+    "Top decliners: VALE3 (-1,42%), PETR3 (-0,92%), PETR4 (-0,74%)."
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": []
+  },
+  "chapeu": {
+   "pt": "Fechamento",
+   "en": "Market close"
+  },
+  "tags": [
+   "ibovespa",
+   "dolar",
+   "bolsas",
+   "wall-street",
+   "europa",
+   "asia"
+  ],
+  "entidades": [
+   "Ibovespa",
+   "B3"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Yahoo Finanças (cotações, dados não oficiais)",
+    "titulo": "Cotações de fechamento",
+    "url": "https://finance.yahoo.com/quote/%5EBVSP/",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null,
+  "mercado": {
+   "tabela": [
+    {
+     "simbolo": "^BVSP",
+     "nome_pt": "Ibovespa",
+     "nome_en": "Ibovespa",
+     "grupo_pt": "Brasil",
+     "grupo_en": "Brazil",
+     "valor": "168.104",
+     "pct": "-0,07%",
+     "sobe": false
+    },
+    {
+     "simbolo": "USDBRL",
+     "nome_pt": "Dólar à vista",
+     "nome_en": "USD/BRL (spot)",
+     "grupo_pt": "Brasil",
+     "grupo_en": "Brazil",
+     "valor": "≈ R$ 5,72",
+     "pct": "alta",
+     "pct_en": "up",
+     "sobe": true
+    },
+    {
+     "simbolo": "^GSPC",
+     "nome_pt": "S&P 500",
+     "nome_en": "S&P 500",
+     "grupo_pt": "Estados Unidos",
+     "grupo_en": "United States",
+     "valor": "7.331",
+     "pct": "-0,84%",
+     "sobe": false
+    },
+    {
+     "simbolo": "^DJI",
+     "nome_pt": "Dow Jones",
+     "nome_en": "Dow Jones",
+     "grupo_pt": "Estados Unidos",
+     "grupo_en": "United States",
+     "valor": "49.963",
+     "pct": "-0,98%",
+     "sobe": false
+    },
+    {
+     "simbolo": "^STOXX",
+     "nome_pt": "Stoxx 600",
+     "nome_en": "Stoxx 600",
+     "grupo_pt": "Europa",
+     "grupo_en": "Europe",
+     "valor": "663,04",
+     "pct": "+0,16%",
+     "sobe": true
+    },
+    {
+     "simbolo": "^GDAXI",
+     "nome_pt": "DAX (Alemanha)",
+     "nome_en": "DAX (Germany)",
+     "grupo_pt": "Europa",
+     "grupo_en": "Europe",
+     "valor": "26.585",
+     "pct": "+0,35%",
+     "sobe": true
+    },
+    {
+     "simbolo": "^FTSE",
+     "nome_pt": "FTSE 100 (Reino Unido)",
+     "nome_en": "FTSE 100 (UK)",
+     "grupo_pt": "Europa",
+     "grupo_en": "Europe",
+     "valor": "10.949",
+     "pct": "+0,03%",
+     "sobe": true
+    },
+    {
+     "simbolo": "^FCHI",
+     "nome_pt": "CAC 40 (França)",
+     "nome_en": "CAC 40 (France)",
+     "grupo_pt": "Europa",
+     "grupo_en": "Europe",
+     "valor": "8.405",
+     "pct": "+0,11%",
+     "sobe": true
+    },
+    {
+     "simbolo": "^N225",
+     "nome_pt": "Nikkei (Japão)",
+     "nome_en": "Nikkei (Japan)",
+     "grupo_pt": "Ásia",
+     "grupo_en": "Asia",
+     "valor": "61.060",
+     "pct": "+0,50%",
+     "sobe": true
+    },
+    {
+     "simbolo": "^HSI",
+     "nome_pt": "Hang Seng (Hong Kong)",
+     "nome_en": "Hang Seng (Hong Kong)",
+     "grupo_pt": "Ásia",
+     "grupo_en": "Asia",
+     "valor": "22.724",
+     "pct": "+1,01%",
+     "sobe": true
+    },
+    {
+     "simbolo": "000001.SS",
+     "nome_pt": "Xangai (China)",
+     "nome_en": "Shanghai (China)",
+     "grupo_pt": "Ásia",
+     "grupo_en": "Asia",
+     "valor": "3.584",
+     "pct": "+0,59%",
+     "sobe": true
+    },
+    {
+     "simbolo": "SMLL.SA",
+     "nome_pt": "Small Caps (SMLL)",
+     "nome_en": "Small caps (SMLL)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "2.016,95",
+     "pct": "+0,20%",
+     "sobe": true
+    },
+    {
+     "simbolo": "IFNC.SA",
+     "nome_pt": "Financeiro (IFNC)",
+     "nome_en": "Financials (IFNC)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "16.818,97",
+     "pct": "-0,02%",
+     "sobe": false
+    },
+    {
+     "simbolo": "IMAT.SA",
+     "nome_pt": "Materiais básicos (IMAT)",
+     "nome_en": "Basic materials (IMAT)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "5.777,19",
+     "pct": "-0,34%",
+     "sobe": false
+    },
+    {
+     "simbolo": "INDX.SA",
+     "nome_pt": "Industrial (INDX)",
+     "nome_en": "Industrials (INDX)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "30.230,56",
+     "pct": "+0,41%",
+     "sobe": true
+    },
+    {
+     "simbolo": "ICON.SA",
+     "nome_pt": "Consumo (ICON)",
+     "nome_en": "Consumer (ICON)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "2.690,19",
+     "pct": "+0,60%",
+     "sobe": true
+    },
+    {
+     "simbolo": "IMOB.SA",
+     "nome_pt": "Imobiliário (IMOB)",
+     "nome_en": "Real estate (IMOB)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "1.155,55",
+     "pct": "+0,40%",
+     "sobe": true
+    },
+    {
+     "simbolo": "UTIL.SA",
+     "nome_pt": "Utilidade pública (UTIL)",
+     "nome_en": "Utilities (UTIL)",
+     "grupo_pt": "Setores da B3",
+     "grupo_en": "B3 sectors",
+     "valor": "18.058,15",
+     "pct": "+0,29%",
+     "sobe": true
+    }
+   ],
+   "altas": [
+    {
+     "ticker": "MBRF3",
+     "preco": "R$ 20,01",
+     "pct": "+7,93%",
+     "v": 7.93
+    },
+    {
+     "ticker": "RDOR3",
+     "preco": "R$ 37,15",
+     "pct": "+1,14%",
+     "v": 1.14
+    },
+    {
+     "ticker": "B3SA3",
+     "preco": "R$ 15,45",
+     "pct": "+0,59%",
+     "v": 0.59
+    },
+    {
+     "ticker": "BBDC3",
+     "preco": "R$ 12,96",
+     "pct": "+0,47%",
+     "v": 0.47
+    },
+    {
+     "ticker": "EMBJ3",
+     "preco": "R$ 114,98",
+     "pct": "+0,41%",
+     "v": 0.41
+    }
+   ],
+   "baixas": [
+    {
+     "ticker": "VALE3",
+     "preco": "R$ 54,06",
+     "pct": "-1,42%",
+     "v": -1.42
+    },
+    {
+     "ticker": "PETR3",
+     "preco": "R$ 47,13",
+     "pct": "-0,92%",
+     "v": -0.92
+    },
+    {
+     "ticker": "PETR4",
+     "preco": "R$ 41,80",
+     "pct": "-0,74%",
+     "v": -0.74
+    },
+    {
+     "ticker": "BBAS3",
+     "preco": "R$ 14,82",
+     "pct": "-0,67%",
+     "v": -0.67
+    },
+    {
+     "ticker": "BPAC11",
+     "preco": "R$ 54,80",
+     "pct": "-0,65%",
+     "v": -0.65
+    }
+   ],
+   "hora": "18:20",
+   "data": "2026-12-30"
+  }
  }
 ]
