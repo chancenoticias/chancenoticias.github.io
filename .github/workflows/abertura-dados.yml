@@ -15,6 +15,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
       - run: python tools/abertura_dados.py
+        env:
+          BRAPI_TOKEN: ${{ secrets.BRAPI_TOKEN }}
       - run: |
           git config user.name "chance-bot"; git config user.email "chance-bot@users.noreply.github.com"
           git add data/abertura && (git diff --cached --quiet || (git commit -m "abertura: dados" && git pull --rebase -X theirs && git push))

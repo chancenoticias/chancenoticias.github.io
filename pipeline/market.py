@@ -34,6 +34,51 @@ ACOES = """ABEV3 AXIA3 B3SA3 BBAS3 BBDC3 BBDC4 BPAC11 EMBJ3 EQTL3 ITSA4 ITUB4 MB
 RENT3 SUZB3 VALE3 WEGE3""".split()
 
 
+_BRAPI_CACHE = "data/brapi_cache.json"
+
+
+def brapi(ticker: str, hoje: str = None):
+    """Cotação da B3 pela brapi (dados da própria bolsa, variação com proventos descontados). Plano grátis: ~1.000
+    pedidos/mês, por isso guarda em cache o resultado final de cada dia (depois das 18h10, o pregão já fechou)."""
+    import json, os
+    token = os.environ.get("BRAPI_TOKEN")
+    if not token:
+        return None
+    hoje = hoje or now_utc().astimezone(BRT).date().isoformat()
+    try:
+        cache = json.load(open(_BRAPI_CACHE)) if os.path.exists(_BRAPI_CACHE) else {}
+    except Exception:
+        cache = {}
+    chave = f"{hoje}|{ticker}"
+    if chave in cache:
+        return cache[chave]
+    try:
+        r = requests.get(f"https://brapi.dev/api/quote/{requests.utils.quote(ticker)}", timeout=20,
+                         headers={"Authorization": f"Bearer {token}"})
+        if r.status_code != 200:
+            log("brapi falhou:", ticker, r.status_code, r.text[:120])
+            return None
+        q = r.json()["results"][0]
+        t = datetime.fromisoformat(str(q["regularMarketTime"]).replace("Z", "+00:00")).astimezone(BRT)
+        out = {"preco": float(q["regularMarketPrice"]), "variacao_pct": float(q["regularMarketChangePercent"]),
+               "data": t.date().isoformat(), "hora": t.strftime("%H:%M")}
+    except Exception as e:
+        log("brapi falhou:", ticker, repr(e)[:120])
+        return None
+    if out["data"] == hoje and out["hora"] >= "18:10":  # final do dia: guarda e não pergunta de novo
+        cache = {k: v for k, v in cache.items() if k.startswith(hoje)}
+        cache[chave] = out
+        os.makedirs("data", exist_ok=True)
+        json.dump(cache, open(_BRAPI_CACHE, "w"))
+    return out
+
+
+def _confere(nome, yahoo, b3):
+    """Registra divergência entre Yahoo e brapi; a brapi (dados da B3) prevalece."""
+    if yahoo and b3 and abs(yahoo["variacao_pct"] - b3["variacao_pct"]) > 0.15:
+        log(f"divergência {nome}: Yahoo {yahoo['variacao_pct']:+.2f}% x B3/brapi {b3['variacao_pct']:+.2f}% — vale a B3")
+
+
 def cotacao(simbolo: str):
     """Retorna dict com preco, anterior, variacao_pct, data (BRT) e hora, ou None."""
     for host in HOSTS:
@@ -108,6 +153,10 @@ def acoes_do_dia(hoje: str):
     out = []
     for t in ACOES:
         c = cotacao(t + ".SA")
+        b3 = brapi(t, hoje)
+        if b3 and b3["data"] == hoje:
+            _confere(t, c, b3)
+            c = {**(c or {}), **b3}
         if c and c["data"] == hoje and abs(c["variacao_pct"]) > 15 and not _variacao_confirmada(t):
             log(f"variação extrema sem notícia que confirme, fica de fora: {t} {c['variacao_pct']:.2f}%")
         elif c and c["data"] == hoje:
@@ -366,6 +415,11 @@ def montar_fechamento(ai, artigos, state):
         if c:
             dados[sim] = c
         time.sleep(0.2)
+    if (dados.get("^BVSP") or {}).get("final"):
+        b3 = brapi("^BVSP", hoje)
+        if b3 and b3["data"] == hoje and b3["hora"] >= "18:10":
+            _confere("Ibovespa", dados["^BVSP"], b3)
+            dados["^BVSP"] = {**dados["^BVSP"], "preco": b3["preco"], "variacao_pct": b3["variacao_pct"]}
     pendentes = [s for s in OBRIG_FECH if not (dados.get(s) or {}).get("final")]
     if pendentes:
         log("fechamento adiado, números ainda não consolidados:", pendentes)
