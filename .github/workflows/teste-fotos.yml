@@ -9,4 +9,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests pyyaml pillow
-      - run: cd tools && python -c "import instagram as i;[print(q, i._commons(q)) for q in ('Havana Malecon skyline','United States Capitol building')]"
+      - run: cd tools && python -c "import instagram as i;[print(q, i._commons(q)) for q in ('Havana city','Havana')]"

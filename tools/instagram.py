@@ -91,7 +91,14 @@ def fotos_do_lugar(chave):
     if tem:
         return tem
     try:
-        achadas = _commons(LUGARES[chave][1])
+        q = LUGARES[chave][1]
+        achadas = []
+        for consulta in (q, q.split()[0] + " city", q.split()[0]):  # da busca mais precisa para a mais ampla
+            for f in _commons(consulta, 3 - len(achadas)):
+                if f["fonte"] not in {a["fonte"] for a in achadas}:
+                    achadas.append(f)
+            if len(achadas) >= 3:
+                break
     except Exception as e:
         print("busca de foto falhou:", repr(e)[:120]); return []
     for n, f in enumerate(achadas, 1):
