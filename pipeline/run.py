@@ -169,8 +169,13 @@ def ciclo():
                         raise
                     log("triagem grande demais para o Groq; dividindo em lotes:", str(e)[:80])
             out = {}
-            for i in range(0, len(gs), 8):
-                out.update(triage(ai, gs[i:i + 8], recentes[:20]))
+            for i in range(0, len(gs), 6):
+                try:
+                    out.update(triage(ai, gs[i:i + 6], recentes[:20]))
+                except AIUnavailable as e:
+                    if "JSON" not in str(e):
+                        raise
+                    log("lote da triagem com resposta inválida; segue com os demais:", str(e)[:80])
             return out
 
         dec = triar(grupos[:30])

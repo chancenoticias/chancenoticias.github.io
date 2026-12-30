@@ -84,7 +84,7 @@ class Gemini:
             if prox <= agora:
                 prox += timedelta(days=1)
             self.estado_fora[prov] = prox.isoformat()
-            log(f"IA {prov}: cota diária esgotada; fora até {prox.strftime('%d/%m %H:%M')} UTC")
+            log(f"IA {prov}: cota diária esgotada; fora até {prox.strftime('%d/%m %H:%M')} UTC — {str(erro)[:300]}")
         else:
             self._fora_ciclo = getattr(self, "_fora_ciclo", set()) | {prov}
             log(f"IA {prov}: indisponível no resto do ciclo: {str(erro)[:120]}")
@@ -269,7 +269,7 @@ class Gemini:
             modelos = [m for m in dict.fromkeys([self.groq_model] + self._groq_disponiveis()) if any(f in m for f in self.FORTES_GROQ)][:3]
         ultimo = ""
         for modelo in modelos:
-            body = {"model": modelo, "messages": msgs, "temperature": temperature}
+            body = {"model": modelo, "messages": msgs, "temperature": temperature, "max_completion_tokens": 8192}
             if want_json:
                 body["response_format"] = {"type": "json_object"}
             try:
