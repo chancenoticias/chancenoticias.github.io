@@ -210,7 +210,11 @@ def gerar(c):
             if sum(len(s) + 1 for s in partes) + len(bloco) > 1850:
                 break
             partes += [bloco, ""]
-    partes += ["Matéria completa: link na bio 👆", "", "#geopolitica #economia #mercado #brasil"]
+    # hashtags específicas: lugares citados na coluna ajudam a busca do Instagram
+    txt = (p["titulo"] + " " + p.get("linha_fina", "") + " " + " ".join(p["corpo"])).lower()
+    tags = ["#geopolitica", "#tabuleirogeopolitico"] + ["#" + k.replace("-", "") for k, (pad, _) in LUGARES.items()
+                                                          if re.search(pad, txt)][:4] + ["#economia", "#mercadofinanceiro"]
+    partes += ["Matéria completa: link na bio 👆", "", " ".join(dict.fromkeys(tags))]
     legenda = "\n".join(partes)
     open(f"static/ig/{c['slug']}.txt", "w").write(legenda)
     try:
