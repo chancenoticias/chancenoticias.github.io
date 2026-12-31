@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 163,
-  "com_busca": 22,
+  "chamadas": 173,
+  "com_busca": 24,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    33,
-    637322,
-    426244
+    34,
+    656895,
+    437991
    ],
    "verificar|lite": [
-    19,
-    206564,
-    31741
+    21,
+    226433,
+    35481
    ],
    "redigir|lite": [
-    19,
-    731458,
-    97006
+    21,
+    795304,
+    105297
    ],
    "ampliar|lite": [
-    7,
-    183090,
-    20285
+    9,
+    226673,
+    25459
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    9,
-    126825,
-    28855
+    10,
+    141101,
+    31274
    ],
    "redigir|groqf": [
     2,
@@ -140,56 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "1a2457cbeb1669d9": "2026-12-27T19:17:18Z",
-  "db7888fd364cf64d": "2026-12-27T19:17:18Z",
-  "b8eab9e71cd1b915": "2026-12-27T19:17:18Z",
-  "d2d4b3dfcab43f25": "2026-12-27T19:17:22Z",
-  "8442f90bb650c7da": "2026-12-27T19:17:23Z",
-  "66cc47afa0195a6b": "2026-12-27T19:17:23Z",
-  "9e38a397a7d26284": "2026-12-27T19:17:25Z",
-  "1b3e9defb163aa4b": "2026-12-27T19:17:26Z",
-  "c1cf4c1d3f69bf1c": "2026-12-27T19:17:26Z",
-  "dae4e1bccf315268": "2026-12-27T19:17:26Z",
-  "45f069225ef0d9e1": "2026-12-27T19:17:26Z",
-  "5c00de81e0a8211f": "2026-12-27T19:17:26Z",
-  "1299d5c7538acdfa": "2026-12-27T19:17:26Z",
-  "22909e3341642bef": "2026-12-27T19:17:26Z",
-  "8f5d4496c725c548": "2026-12-27T19:17:26Z",
-  "8d422bdb86ec746c": "2026-12-27T19:17:26Z",
-  "c28f626c7f5f83fe": "2026-12-27T19:17:26Z",
-  "5a547628f336a1cf": "2026-12-27T19:17:26Z",
-  "e4f81569336c4bc2": "2026-12-27T19:17:27Z",
-  "44bfcf57a0acdf8a": "2026-12-27T19:17:27Z",
-  "7c77d375163eef6e": "2026-12-27T19:17:27Z",
-  "50f812b90b249db7": "2026-12-27T19:17:27Z",
-  "76c15ab79ba1517f": "2026-12-27T19:17:27Z",
-  "b7b924e2cb5420ef": "2026-12-27T19:17:27Z",
-  "f1fcd2b65ce8993c": "2026-12-27T19:17:27Z",
-  "364fd43c9724bb6b": "2026-12-27T19:17:28Z",
-  "10f6288179d00142": "2026-12-27T19:17:28Z",
-  "743b2f30e21ce7a4": "2026-12-27T19:17:28Z",
-  "cf1bdcedf1780095": "2026-12-27T19:17:28Z",
-  "9f94305aa731e1e0": "2026-12-27T19:17:28Z",
-  "5897654ca3e14fe9": "2026-12-27T19:17:28Z",
-  "7badf4ec564888d5": "2026-12-27T19:17:28Z",
-  "abe8c15c4f7566b1": "2026-12-27T19:17:28Z",
-  "9ee37110702d204b": "2026-12-27T19:17:28Z",
-  "e4470d340be170a5": "2026-12-27T19:17:28Z",
-  "dd81f953f726d4e2": "2026-12-27T19:17:28Z",
-  "939d441786352ce7": "2026-12-27T19:17:28Z",
-  "d2f853a3176e3595": "2026-12-27T19:17:28Z",
-  "823179e7a71ba033": "2026-12-27T19:17:30Z",
-  "1e43075247db05fc": "2026-12-27T19:17:30Z",
-  "780f65a01f5136b9": "2026-12-27T19:17:30Z",
-  "d2a11d8dc79d9705": "2026-12-27T19:17:30Z",
-  "f2658e0cf2f0e55d": "2026-12-27T19:17:30Z",
-  "26e1249889ffaf92": "2026-12-27T19:17:31Z",
-  "c57dc94e028c5781": "2026-12-27T19:17:31Z",
-  "6931c4df3f2a79e0": "2026-12-27T19:17:31Z",
-  "33c7c6815726b16b": "2026-12-27T19:17:31Z",
-  "06e7932c5a51bf95": "2026-12-27T19:17:31Z",
-  "93c4d5ec1fb5e015": "2026-12-27T19:17:31Z",
-  "213c9ae9c087a2aa": "2026-12-27T19:17:31Z",
   "60a1c725c19a4f9a": "2026-12-27T19:31:41Z",
   "69ab8dac52dfd186": "2026-12-27T19:31:45Z",
   "7ecd7f90b9233b8b": "2026-12-27T19:31:48Z",
@@ -6472,21 +6422,26 @@
   "25980d20115ca0bb": "2026-12-31T18:47:42Z",
   "e6705c51dd2c47c3": "2026-12-31T18:47:42Z",
   "1988623706f06419": "2026-12-31T18:47:42Z",
-  "5d77c1a74368770b": "2026-12-31T18:47:42Z"
+  "5d77c1a74368770b": "2026-12-31T18:47:42Z",
+  "587a8daaae38f40a": "2026-12-31T19:17:19Z",
+  "102be6d96d4c6bd5": "2026-12-31T19:17:26Z",
+  "16979845a0f2e734": "2026-12-31T19:17:28Z",
+  "753e1a4db491b8e4": "2026-12-31T19:17:28Z",
+  "0b35b05d8a4336e8": "2026-12-31T19:17:28Z",
+  "89050a28e891eb9b": "2026-12-31T19:17:28Z",
+  "4087b30be90fb0b2": "2026-12-31T19:17:30Z",
+  "78b44ad29cd4ef78": "2026-12-31T19:17:30Z",
+  "f07a19c4936bbe69": "2026-12-31T19:17:30Z",
+  "06588232353aed05": "2026-12-31T19:17:30Z",
+  "3c39119a9cde548f": "2026-12-31T19:17:30Z",
+  "3adc9442180725ba": "2026-12-31T19:17:30Z",
+  "738625f9a7425796": "2026-12-31T19:17:30Z",
+  "ab3eb96eb540b416": "2026-12-31T19:17:30Z",
+  "e30f2e3cf11cdfe4": "2026-12-31T19:17:30Z",
+  "238117c6bd4c7fa9": "2026-12-31T19:17:30Z",
+  "42f8f1aa3a4e2d56": "2026-12-31T19:17:30Z"
  },
  "pool": [
-  {
-   "id": "5b08b90b5111d7ad",
-   "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0NwTXBRY0ppZ1d4QjMwR3JlX2RnUF9Jd0tUMnBScm5HZXF6Z2ZXM0hzZ1dSVXZDV3I2U2prSmdiUlVnczIzMnd4eHhLWnBTQUVpQnZyTGJtOWU1azNTN3NiWDQyV1lFNmdaRTJCYk9id2ZIVHlxTS1PMGFUMzFVNEVBSVpZWHBnNlFGRkxLZTF1UHJ3b01VeEhMUXZBNTNsRUpmTUtR?oc=5",
-   "summary": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73 Poder360",
-   "date": "2026-12-31T11:10:24Z",
-   "publisher": "Poder360",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "78d0f8af25c2ca3e",
    "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
@@ -6572,18 +6527,6 @@
    "region": "brasil"
   },
   {
-   "id": "485a184fdd16fe1f",
-   "title": "Ao menos 60 fundos com R$ 38 bi foram usados em esquemas criminosos, diz Receita",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ao-menos-60-fundos-com-r-38-bi-foram-usados-em-esquemas-criminosos-diz-receita.shtml",
-   "summary": "Ao menos 60 fundos de investimento, com patrimônio de R$ 38,3 bilhões, aparecem em esquemas de lavagem de dinheiro identificados pela Receita Federal a partir de quatro operações desde 2025: Carbono Oculto, Poço de Lobato, Fluxo Oculto e Crédito Oculto. Parte deles, segundo as investigações, servia até ao crime organizado . Leia mais (12/31/2026 - 15h07)",
-   "date": "2026-12-31T18:07:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "fd409f0026b9f3b4",
    "title": "B3 fecha nesta quinta e pregão só volta em 4 de janeiro",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzB4cERlQjZXdWVUZER2MldFaEpEYUctQW9Ha0VLUzY0UmJSYUhjMGRfaU9scXpGQlQ1UTdyX0VxcTNxdGE3NDl4NDhoNjR5cHZsUGR5dnhGaWFCWExWX19MdGg2d0tXV1JwTFNkYjEtYlFvQ2FEVllBdnhoU1Iyb3lR?oc=5",
@@ -6603,18 +6546,6 @@
    "date": "2026-12-31T14:07:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e5528fda63d7a4c6",
-   "title": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com conselhos de ex-ministra",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
-   "summary": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente e Mudança do Clima no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e disse esperar contar com os conselhos da ex-ministra à frente da pasta. Em publicação no X, Viana declarou estar \"muito feliz e honrado\" com o convite e buscou afastar temores de mudança de rumo na agenda socioambiental do governo. \"À frente do Ministério do Meio Ambiente, posso assegurar que não haverá retrocessos na polí",
-   "date": "2026-12-31T18:39:08Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -6644,18 +6575,6 @@
    "region": "brasil"
   },
   {
-   "id": "8f17dcca29aee18a",
-   "title": "Home security footage captures US strike on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORFN1SGVlcjZnNFZNYzlzZ2NkVXMxeEkxRXJLYU1XRGRXU0Z4U29DV1F2eFVIRFRmVXUwVXFwTVVWWWNMekwxMUxhRkFvMW1hVkRacVpUZ0prWkFaNjhxRXpYTmIzTzEzUzJSVE15YXV2Rm5ubHJ1SklfSFpnbTR5MVh5bDV4N0t3VmlOQ0o0QVdpM3NjajkzTDIxUUpVUTg3a2MxUHp3UmdOWVk4b0tuX3RxZVh0X3hsZUhFckY4Y3RDREVPODFKeG1lOEZ1TzFJS2V6XzNyelA?oc=5",
-   "summary": "Home security footage captures US strike on Cuba AP News",
-   "date": "2026-12-31T18:17:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d4971d3afe8c5818",
    "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
    "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
@@ -6678,9 +6597,33 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "102be6d96d4c6bd5",
+   "title": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+   "summary": "A deputada federal Gleisi Hoffmann ( PT ), futura ministra do Desenvolvimento Social, disse nas redes sociais nesta quinta-feira (31) que retirou um tumor do intestino e que encerrou uma sequência de quimioterapia. Leia mais (12/31/2026 - 16h12)",
+   "date": "2026-12-31T19:12:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0b35b05d8a4336e8",
+   "title": "Juros dos títulos da dívida pública caem em novembro — Ministério da Fazenda",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHQxSHRud203dUNLcHgwWHpVbFZqSjBOT1A2WnZGaUd5c0FKekRGTUMzYjd1a3J0M0tuUFh5amNaYk5jVmd3ZE50WlVaSHZkZHdBb2hFUzlyclhZRlFLRkt5SW9NTkQyZmxybG03bHhhbVhSOFJESEg2NXRjd2ZiQmw2RXVjV3BuaGZ6NGdSMkdBREtDaTlsd2ZUandZTWZTWWJmeFlOc3V1VTNyeUxZeVo5dkdLZ1dI?oc=5",
+   "summary": "Juros dos títulos da dívida pública caem em novembro — Ministério da Fazenda www.gov.br",
+   "date": "2026-12-31T18:14:03Z",
+   "publisher": "www.gov.br",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-31T18:48:34Z",
+ "ultimo_ciclo": "2026-12-31T19:18:28Z",
  "rejeitados": [
   {
    "em": "2026-12-17T13:23:44Z",
@@ -8464,13 +8407,21 @@
     "[grave] anote_pt[0]: A data já passou (31/12/2026) e o alerta indica que o evento está sendo apresentado como futuro, violando a regra de não listar eventos já ocorridos.",
     "[grave/código] anote_pt: evento com data já passada (2026-12-31T03:00:00-03:00) apresentado como próximo passo"
    ]
+  },
+  {
+   "em": "2026-12-31T19:17:55Z",
+   "titulo": "Home security footage captures US strike on Cuba",
+   "veredito": "assunto_trocado",
+   "fontes": [
+    "AP News"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 783,
+  "total": 786,
   "dia": "2026-12-31",
-  "hoje": 32
+  "hoje": 35
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8539,12 +8490,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T18:18:30Z",
-   "titulo": "Faixa de Gaza: Israel financia milícias palestinas para combater o Hamas",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T18:19:16Z",
    "titulo": "Pimco e BlackRock apontam juros do Brasil entre apostas para mercados emergentes em 2027",
@@ -10911,6 +10856,17 @@
     "[grave/código] anote_pt: evento com data já passada (2026-12-31T03:00:00-03:00) apresentado como próximo passo",
     "motivo: Mesmo após correções, o texto ainda contém afirmações não sustentadas (ex.: projeções detalhadas de membros do FOMC, números exatos de faixas de juros) que não podem ser confirmadas pelas fontes disponíveis. Seria necessário reescrever o conteúdo com base apenas nas informações confirmadas."
    ]
+  },
+  {
+   "em": "2026-12-31T19:18:27Z",
+   "titulo": "Receita identifica 60 fundos de R$ 38,3 bi em lavagem de dinheiro",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt[2]: A afirmação não consta nas fontes; não há menção a capacidade limitada de fiscalização, fragmentação de sistemas ou barreiras jurídicas.",
+    "[grave] corpo_pt[3]: Dados de simulação, número de classes de fundos e percentuais não são mencionados nas fontes; são informações inventadas.",
+    "[grave] corpo_pt[4]: Flávio Dino não é ministro do STF; a fonte não menciona tal determinação nem prazo. Informação incorreta.",
+    "[grave] contexto_pt: A atribuição ao ministro Flávio Dino e ao STF não está presente nas fontes; está incorreta."
+   ]
   }
  ],
  "ralos": {},
@@ -11738,6 +11694,22 @@
      "resumo": "Domingos Neto, do PSD, substituirá o correligionário André de Paula à frente da pasta The post Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura appeared first on InfoMoney .",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com conselhos de ex-ministra",
+     "fonte": "g1 Política",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+     "resumo": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente e Mudança do Clima no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e disse esperar contar com",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Lula deixa de fora do governo chapa de ex-ministros que foi para o ‘sacrifício’ em SP",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTFaYlRLa2Q3MzVZWnNReTV1TnVrY0JGNHlCVlZVQzQta1htMGU5TjdUQVZpRndMYmg1dTM2elBhTEUzOFEyY2tyS05FTHU4azUycWVqTHN3X0dnNWE2LVJiN29QaHphV2NaZ1BMeVB4Z0dZWERkS2U0US1YQmI3R2JJdkx5NkdRVjk3cVV3bVJOc2RiTnZKRjFLZ0pVNHlYNURGVGV5ZHlNVTJQMjhDT3BfMzJUeGYzOHpLdGhDQ2RSQVAwWThhN2x3azZrdHVIMURLTzRzd9IB5gFBVV95cUxQMXhITVJlREN5VlJXekMwaE9ORndzOWxNS01NVlExQTdQNUlUMF9pRHgwM0ZJZy16alhXeWhRRnlEejkyam1aNGhlcjR4OVBhU2ZoSHlvYkFTLXo3NGJ1d1Q3ODJGUWFMSnRXYjItMWpxWGMyUFV1cXFVVXBER2VkT1NqSlpLaXItLWxLOVhQa2Jsak1BOVBuaE04WTJpMEl2OHozSnhtNFVIMXRQTzZJeGxCaVd2dkFlQktkMWZlVHBFdURSSG11NjNFZjFjc1diQjlQU1NNWGg0VU1TY0VtcTRXXzd4UQ?oc=5",
+     "resumo": "Lula deixa de fora do governo chapa de ex-ministros que foi para o ‘sacrifício’ em SP Valor Econômico",
+     "rel": 6,
+     "outras": []
     }
    ],
    "geopolitica": [
@@ -11907,6 +11879,22 @@
      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
      "resumo": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
      "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Trump says administration is working to get Americans out of Cuba, NBC News reports",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+     "resumo": "Trump says administration is working to get Americans out of Cuba, NBC News reports Reuters",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M?oc=5",
+     "resumo": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters",
+     "rel": 6,
      "outras": []
     }
    ],

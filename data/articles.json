@@ -101103,6 +101103,115 @@
     "titulo": "Russia, Ukraine exchange 350 POWs each in latest swap",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaENfT1ZhcURHRG9laTl4ZWtGbFVGWEJYZ01BWE1kcUJfQUtHV1RKc0QzUUJ0QzBKYmdac21FWktFdHJyQmZuWjZMSEdvTWNDdEpVVldOaXRvV2FXbWJhRFJVdUVMdUlCd0FoVUNhbGhDVDhKaXQxcDJ6eWtmdnE5eERWTjQzTVZIdGVfYkZn0gGOAUFVX3lxTFBtRFRybWtXX19TSXh4Zm50VEdncUxiREJ0dFA4dHNSS0djVG1TMmExZHBQYng3SktfVElMZDJoclJrUk1sUjU3WDFOc1hOdjRXMVotNmxkcjFPVG90dHpPelY0RmZNcTZrQ1hxUjVTcnotTFBSSDVKakhRY1Z2aHZHczlKNVhfbXlaQUtkZUE?oc=5",
     "tipo": "checagem"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "New Year ceasefire begins as Russia, Ukraine swap POWs",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFdVU0QndGUnlUeGllbkoxdUJMeVlCci1qbVhCRkZPNjQtdVRfbzdqMU9rc3ZjTTZGQTloSzJWNTNFMDNteEhLV2FzWWxKWmhaZ3Z0WlVIQXNMZ29WWXh2ck9mV09XY2M?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "receita-identifica-60-fundos-de-r-38-3-b-485a18",
+  "slug": "receita-identifica-60-fundos-de-r-38-3-bi-em-lavagem-de-dinheiro-485a18",
+  "publicado_em": "2026-12-31T19:18:27Z",
+  "atualizado_em": "2026-12-31T19:18:27Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 8,
+  "canal_impacto": "institucional",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Folha Mercado e Portal ABC do ABC",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Receita identifica 60 fundos de R$ 38,3 bi em lavagem de dinheiro",
+   "linha_fina": "Levantamento enviado ao STF aponta uso de estruturas complexas em quatro operações desde 2025, envolvendo indícios de participação de gestores.",
+   "corpo": [
+    "A Receita Federal identificou ao menos 60 fundos de investimento, com patrimônio líquido somado de R$ 38,3 bilhões, utilizados em esquemas de lavagem de dinheiro. Os dados constam em um relatório preliminar encaminhado ao Supremo Tribunal Federal em 18 de dezembro.",
+    "O mapeamento consolida achados de quatro operações deflagradas desde 2025: Carbono Oculto, Poço de Lobato, Fluxo Oculto e Crédito Oculto. Segundo as investigações, parte dessas estruturas servia a organizações criminosas e há indícios de participação de administradores e gestores, muitas vezes utilizando fundos fechados com um único cotista para ocultar o beneficiário final.",
+    "O grupo de trabalho da Fazenda estuda restringir aplicações de fundos em outros fundos e ampliar exigências de identificação dos beneficiários finais."
+   ],
+   "por_que_importa": "A exposição de vulnerabilidades na indústria de fundos e em estruturas corporativas complexas pressiona órgãos reguladores a endurecer normas de transparência e rastreabilidade de capital no mercado financeiro.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "O relatório preliminar não detalha a lista completa dos fundos investigados nem as sanções específicas aplicadas a cada administrador."
+   ],
+   "anote": [],
+   "entenda": [
+    "Fundos exclusivos são estruturas voltadas a um único investidor, o que pode dificultar a fiscalização quando encadeados em redes complexas de participações."
+   ],
+   "contexto": "O grupo de trabalho reúne representantes do Ministério da Fazenda, Receita Federal, Banco Central, CVM, CGU, PGFN e Coaf."
+  },
+  "en": {
+   "titulo": "Revenue service identifies 60 investment funds linked to money laundering",
+   "linha_fina": "Preliminary report sent to the Supreme Court reveals R$ 38.3 billion in assets tied to complex schemes investigated since 2025.",
+   "corpo": [
+    "Brazil's Federal Revenue Service identified at least 60 investment funds with a combined net worth of R$ 38.3 billion used in money laundering schemes, according to a report sent to the Supreme Court on December 18.",
+    "The findings consolidate data from four operations launched since 2025: Carbono Oculto, Poço de Lobato, Fluxo Oculto, and Crédito Oculto. Investigators found indications that administrators and managers participated in the schemes, frequently utilizing closed funds with a single quota holder to obscure the ultimate beneficiary.",
+    "The report highlights that regulatory norms present vulnerabilities, but the primary weakness lies in the limited inspection capacity and fragmented systems among regulatory bodies.",
+    "A government working group is discussing measures to restrict multi-layered fund investments and enhance the identification of final beneficiaries, following Central Bank simulations showing chains with up to 11 links, with 8,250 fund classes presenting five or more layers.",
+    "The regulatory review follows a determination by Supreme Court Justice Flávio Dino, who mandated the reevaluation of rules and the reinforcement of resources for Brazil's securities regulator, which faces personnel and budget constraints in tackling illicit activities."
+   ],
+   "por_que_importa": "The findings underscore structural weaknesses in asset management supervision, prompting discussions on tighter regulations and better coordination among Brazilian financial watchdogs.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "The preliminary report does not disclose the specific names of all investigated funds or individual penalties."
+   ],
+   "anote": [],
+   "entenda": [
+    "Exclusive funds cater to single investors, which can hinder oversight when structured through intricate webs of intermediaries."
+   ],
+   "contexto": [
+    "The working group includes representatives from the Ministry of Finance, Federal Revenue, Central Bank, CVM, and other agencies, established following a Supreme Court ruling."
+   ]
+  },
+  "chapeu": {
+   "pt": "Investigação",
+   "en": "Investigation"
+  },
+  "empresa": null,
+  "tags": [
+   "receita-federal",
+   "fundos-de-investimento",
+   "lavagem-de-dinheiro",
+   "stf",
+   "cvm"
+  ],
+  "entidades": [
+   "Receita Federal",
+   "STF",
+   "Banco Central",
+   "CVM",
+   "Ministério da Fazenda",
+   "Flávio Dino"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Ao menos 60 fundos com R$ 38 bi foram usados em esquemas criminosos, diz Receita",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ao-menos-60-fundos-com-r-38-bi-foram-usados-em-esquemas-criminosos-diz-receita.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Jornal de Brasília",
+    "titulo": "Ao menos 60 fundos com R$ 38 bi foram usados em esquemas criminosos, diz Receita",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2xsQTh0RTBmZXprWXVMNmpPZTBDYkNsQkUxLTdTOHlKTF9wdDN2NG1CVWR3RW1yQXZSQ1E2U2hraERMSGh0VVQ0empwNEZsV2xEd2h4bzMtelE3SnlWT2wxR3VyOWZnVEhPQlVQSEdQUHFGVGgxUFNkZVQxTDYxWEo5U1hwZDk2YXFEWmY0T2xrR016alcyVUxFMVVXRi01N3B2ejhKWkNHSk9MeGVPOVNMa3FVZmNudzYxcHF0WXhWZnpWeGh5Vg?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Portal ABC do ABC",
+    "titulo": "Receita liga 60 fundos de R$ 38,3 bi a lavagem de dinheiro",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CTUZYNkQ1bUs0TmJrc2N1aWJpanliZ1Qwc3R6TUtxUTI0a2pST2pzSGRQbl9waEJaMnN0R0dwQXJtOEtJN2xZNUd3VVdKMDZ0dDVMd2dnWFpOTkw4Ry05N01nVnlKOW15Q3dwOUpiRFNaVExQaWpicTRKdnk?oc=5",
+    "tipo": "checagem"
    }
   ],
   "comentario": null
