@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 217,
-  "com_busca": 26,
+  "chamadas": 229,
+  "com_busca": 28,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    42,
-    814234,
-    530570
+    44,
+    857059,
+    560632
    ],
    "verificar|lite": [
-    32,
-    335772,
-    49916
+    33,
+    342519,
+    51372
    ],
    "redigir|lite": [
-    30,
-    1120555,
-    151639
+    31,
+    1164408,
+    156251
    ],
    "ampliar|lite": [
-    10,
-    252145,
-    28758
+    11,
+    286018,
+    31857
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,14 +55,14 @@
     20
    ],
    "revisar|groqf": [
-    11,
-    155609,
-    33428
+    12,
+    169644,
+    36057
    ],
    "redigir|groqf": [
-    2,
-    26592,
-    4669
+    6,
+    52830,
+    13778
    ],
    "mesmo_fato|lite": [
     8,
@@ -140,7 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "4abdeacc835cded5": "2026-12-27T23:17:27Z",
   "0f76d6e6fd6ccd5b": "2026-12-27T23:17:29Z",
   "814a41d342f2f7ee": "2026-12-27T23:17:29Z",
   "497643855f6b4da4": "2026-12-27T23:17:29Z",
@@ -6454,7 +6453,71 @@
   "a2e4cbb0e9f92dff": "2026-12-31T22:17:54Z",
   "0481d45d231fbeaf": "2026-12-31T22:17:54Z",
   "09a05b91faa1def8": "2026-12-31T22:17:54Z",
-  "a0f55e7cb88be3ad": "2026-12-31T22:17:55Z"
+  "a0f55e7cb88be3ad": "2026-12-31T22:17:55Z",
+  "6723c5976f6da296": "2026-12-31T23:17:24Z",
+  "4028e7d93c92fac7": "2026-12-31T23:17:24Z",
+  "cd71af4238c71950": "2026-12-31T23:17:24Z",
+  "0105263b2182b4ff": "2026-12-31T23:17:24Z",
+  "62cad29d5815e386": "2026-12-31T23:17:24Z",
+  "04efe9b595258bb0": "2026-12-31T23:17:24Z",
+  "bd2c438c02fceb4c": "2026-12-31T23:17:24Z",
+  "54f13fcf169a0277": "2026-12-31T23:17:24Z",
+  "3aa5a5dde572bc6a": "2026-12-31T23:17:24Z",
+  "6e33a20bc9713008": "2026-12-31T23:17:24Z",
+  "b83b401c8f354911": "2026-12-31T23:17:25Z",
+  "3cc453b00712b7d2": "2026-12-31T23:17:25Z",
+  "b35a7fec65b7389a": "2026-12-31T23:17:25Z",
+  "fcca286fa116f2a2": "2026-12-31T23:17:25Z",
+  "f63b3f5006e51b40": "2026-12-31T23:17:25Z",
+  "fce719f7978d5591": "2026-12-31T23:17:25Z",
+  "37fce53e7e33e451": "2026-12-31T23:17:25Z",
+  "8c0e85fd8c7c1c09": "2026-12-31T23:17:25Z",
+  "1de6c9f24c86214f": "2026-12-31T23:17:25Z",
+  "30d13027ef6f08cd": "2026-12-31T23:17:25Z",
+  "9233f97ff69e637f": "2026-12-31T23:17:25Z",
+  "4a087da77864a3f6": "2026-12-31T23:17:25Z",
+  "2777263ebde262e5": "2026-12-31T23:17:25Z",
+  "cd667d7b13216b7d": "2026-12-31T23:17:25Z",
+  "a96bc5234d2dbca1": "2026-12-31T23:17:25Z",
+  "3fbe82fb72885b4b": "2026-12-31T23:17:25Z",
+  "1d9ddb7d4693479a": "2026-12-31T23:17:25Z",
+  "4807fdec3f89f988": "2026-12-31T23:17:25Z",
+  "077a9e97b3c01137": "2026-12-31T23:17:25Z",
+  "4d069acc63c4c676": "2026-12-31T23:17:25Z",
+  "63168be24cc3a0b1": "2026-12-31T23:17:25Z",
+  "6081e07a9a361d65": "2026-12-31T23:17:25Z",
+  "a2067713096a899a": "2026-12-31T23:17:25Z",
+  "2a8c277ce58f58b7": "2026-12-31T23:17:25Z",
+  "8698a49daf080e10": "2026-12-31T23:17:25Z",
+  "7a3227b29df67b44": "2026-12-31T23:17:25Z",
+  "4a3e8485ab6309a5": "2026-12-31T23:17:25Z",
+  "319a93b65288f725": "2026-12-31T23:17:25Z",
+  "c2d05566c1273c08": "2026-12-31T23:17:25Z",
+  "b50dce9a2a29300a": "2026-12-31T23:17:25Z",
+  "c95c60e8ca6de837": "2026-12-31T23:17:25Z",
+  "8bb3abc0dd5f8f73": "2026-12-31T23:17:25Z",
+  "e995832e0b7bbd05": "2026-12-31T23:17:25Z",
+  "a7372c32ca484436": "2026-12-31T23:17:25Z",
+  "a52cad99d076115e": "2026-12-31T23:17:25Z",
+  "aa19b53d7e3d831c": "2026-12-31T23:17:25Z",
+  "625bb2306ea1c350": "2026-12-31T23:17:25Z",
+  "66e6022cecb3d939": "2026-12-31T23:17:25Z",
+  "395c73cf45bc1f10": "2026-12-31T23:17:25Z",
+  "fa1ab957576b8743": "2026-12-31T23:17:25Z",
+  "dc691204c4d8abcd": "2026-12-31T23:17:25Z",
+  "3b078f898da90a96": "2026-12-31T23:17:25Z",
+  "f2fc84db9c2231d0": "2026-12-31T23:17:25Z",
+  "2ac34b4e8d8835ef": "2026-12-31T23:17:25Z",
+  "3248eba56f33a451": "2026-12-31T23:17:25Z",
+  "8451486990b0ad3c": "2026-12-31T23:17:25Z",
+  "5e8305b19015a446": "2026-12-31T23:17:25Z",
+  "ccbd8db83ac4aac6": "2026-12-31T23:17:25Z",
+  "04f232a7e5317e77": "2026-12-31T23:17:25Z",
+  "6c16179faa9f6aff": "2026-12-31T23:17:25Z",
+  "b363f7157ff9ce8d": "2026-12-31T23:17:25Z",
+  "089220222a3be604": "2026-12-31T23:17:25Z",
+  "647a591401b88a26": "2026-12-31T23:17:27Z",
+  "b1ff2501edfc2a10": "2026-12-31T23:17:27Z"
  },
  "pool": [
   {
@@ -6490,42 +6553,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2d26534f4f3d8aef",
-   "title": "Ibovespa 2026: como a bolsa fechou o último dia do ano",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHAyNnBLSmtZalU1WkU3QVZRaWN0OXR4MTJRVXFkT3JJNTd6M2l1c1ByamZFcS1oOXNQLUhvc25SSk8yU0lKWEtUU2V6VjA3Njg0ZHdwVlh0RG9sZTB2WDNULTEwb2VyTFRzVTBzTGhWdG9mNFZub3RUWlM3MXdTQzZBQlJUb1Q3OVE?oc=5",
-   "summary": "Ibovespa 2026: como a bolsa fechou o último dia do ano EBC Financial Group",
-   "date": "2026-12-31T21:17:00Z",
-   "publisher": "EBC Financial Group",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7f19f2b2b69a2bcb",
-   "title": "SAP e Capgemini puxam alta modesta das bolsas europeias",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMm1ac1JYUDlkY1lnOGlBWVJyWktXLWFqcGZUNVNVYWx4LUNlV2d6NERydjRKV2ZoRU9iS2FMLWNIc0VISXdxcVgtQzVoTlpzcWdYVTdkNWRka1djbUc4RjdRWXR0akV5X2o0Z09xVTYzTWdOZnJyV29HYWFpTk9DeVZ2WVI4bDlaTkE?oc=5",
-   "summary": "SAP e Capgemini puxam alta modesta das bolsas europeias SpaceMoney",
-   "date": "2026-12-31T22:06:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9ff0298451a45c8d",
-   "title": "Ouro cai 17,14% em 2026, pior ano desde 2013",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEo4LUhNNkFjQTcxN3hBeFJOdEJvOV8xYmk4NkdQb0czLVItNWZMU2d1MElmdVJCNWRPd3ZuS2R0QzNfY2UzVWIzMUdBa2kzMHUyLUxJcDc2dkZXV3ZFQjFiSnFXLTQ0WEJEaU9ZWkU1SHltVjd6RFU4dGxCX0dCTkZveUJ4bzhIc0Qw?oc=5",
-   "summary": "Ouro cai 17,14% em 2026, pior ano desde 2013 SpaceMoney",
-   "date": "2026-12-31T21:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6578,30 +6605,6 @@
    "region": "brasil"
   },
   {
-   "id": "5faffe1258f8ddbc",
-   "title": "Infinix Hot 70 traz tela de 120 Hz e é listado por R$ 1.583",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVE5zMWN0Z0g3aHhBR0dZeUNHXzliaTdWa1ZhdjBBRTlvVnhZdTNGazRLa1lfVmJGVEhTbFlsUFZMLVpDWllxbzhzaDdGM3lhWEJwb25NSWl1Ukgzd1BMVHhYUWJjUmZ1bF9paURlYw?oc=5",
-   "summary": "Infinix Hot 70 traz tela de 120 Hz e é listado por R$ 1.583 SpaceMoney",
-   "date": "2026-12-31T21:46:06Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "90a6279c7b7ec91c",
-   "title": "Split payment recolhe imposto na transação a partir de 2028",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXFkMWY3dWhybkhlVlBBZWJFX3JURmhTQlhqZnhWWmtDVmJsQ3Fxd2pCM2N4cWNyTGZOd1pOS1lKeG1lZjlOdGtMbnkwS1JoNGROYWFSYjlPQkhhLW9uc1cxczBVaE52NHFiN1ZzQkRucWUyZkhXbVozaUJ2YnpPVWRHbVdkdw?oc=5",
-   "summary": "Split payment recolhe imposto na transação a partir de 2028 SpaceMoney",
-   "date": "2026-12-31T21:05:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "ee160a478d4529b7",
    "title": "BC exigirá relatório mensal de risco a partir de julho",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmh4a1NFVzhGVWJlWDlvanRIWVU0VUlRamNlalBVX0VHcXhrU0xnOHlBWElQNy0wSkJCbVZBR3Awd1VRWlY4eTF5bVIyTVB0elZ4aG9CZU55cHNnVVdSeGJ0TXQxQTN3cjFaX3lCbjJmaFFBLWwxbzNlY2l2NGs5NVhB?oc=5",
@@ -6612,18 +6615,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "4a6f352648143412",
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "date": "2026-12-31T21:09:02Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "a2e4cbb0e9f92dff",
@@ -6638,31 +6629,223 @@
    "region": "mundo"
   },
   {
-   "id": "0481d45d231fbeaf",
-   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
-   "summary": "Killer found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle, was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
-   "date": "2026-12-31T21:27:09Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
+   "id": "4028e7d93c92fac7",
+   "title": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaGR4V1lMdUxQRS1aYlN2Y0dLRy1mOXdHNmdSYjZ1LTg4RFN2WWhIVzBOZG10Y0QwTW9TYUFPRzdwaldxSklwS2lSTEZabGNjYkd6QWYyMnphdnBkMU13aEU0SkRlYXhzRE5wZWZ0R1Bua3lzN2tOenNkNnhXcG9tSlVGVXc4RnJlaFN1RWR0VnRYUnczMWlUeG9ic3hoRml0MnNUM2ltR19wRXVPdVViMm9sM3J1YzVEbkZWeldTaFR5NXlxcTVKOGUzMETSAdsBQVVfeXFMT3ZyQ29JYUpZMHFOT1c0ek1vd2RsLXJMOV9KTDd4cS1FNnIwa3NVZ0s5VWxfNzZmTjdKLWczTFR4REQxYThaX0RiSE1fakJ6eHlnckwyQVJUV1ktS1F3RnZYVmVTSGd6d05kcF9qN2tfdXBhSU1JbEs0VDNLamdxV0NhSnpELVdLTW1yQlptVW5VNUR1aV9PZ1hIdG9EeG52U2FUbm1MWnZld3lVNThuV1RxNllPUmgyb25oQ2ZlNWVyTHk0eEtmMzJrZW9wSnIyS09tcWJ6MzNjSGdj?oc=5",
+   "summary": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental Valor Econômico",
+   "date": "2026-12-31T22:42:44Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
   },
   {
-   "id": "09a05b91faa1def8",
-   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
-   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-   "date": "2026-12-31T21:17:56Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "cd71af4238c71950",
+   "title": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm9tdmJmaXMwdTFNTDBvdW5vVFJFd2JJRjFKZzBEUGpULTlzQmZ3WTI2RG5Jd3ZpcmFOUFAyV2hrR2ZrWGFPd21MQlMtWHpKWUZ6NmtFMl9HSXJJMjJiMUtJMDNUazZ0a2loM0VCTGhaUDV0SWJTWmtRcHdmWldUeTFjdmF4cERpZkRuc1kwWnFXSm9jUjFwSFcwUzk1dXlaalFGT19oUGhXQTVzTFNGUFJ3eEY3QQ?oc=5",
+   "summary": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036 www.gov.br",
+   "date": "2026-12-31T22:16:39Z",
+   "publisher": "www.gov.br",
+   "feed": "Governo federal/BC/IBGE (via Google News)",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "fcca286fa116f2a2",
+   "title": "LiuGong leva ao BC nomes para banco em Campinas",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90Q1BHSjJSSXZ6bkVQQkZuNDdrWmsxdVhzLXh6YzdRalQ0N2xtMFF3UmpESWFUaEdqSjhNRlBPdjY5RXI1UEJBUmptSmJEMndLM04ydjQzOEhPMmJjUGxISFJfemQtcVU1WWNGUk1Rc0hINUFmbWotUE93?oc=5",
+   "summary": "LiuGong leva ao BC nomes para banco em Campinas SpaceMoney",
+   "date": "2026-12-31T22:39:02Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "37fce53e7e33e451",
+   "title": "São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkNwc0hRckpTRWNxcFVKYkFseDlJODBCSUNHMlM2UTNDU2dCNGhIYXdicGRKRVNWbnZtTFdIQnhMS1lVVUZhRFVmUFJIeHBZbjBfMGpNSkYwNjk4SDcxbmVzM3lCbTJ5eE1pVzdhc2ViM19ibmtBYW85dkVvNlpOemFVYXFDenBxTTNNd0NfaTc?oc=5",
+   "summary": "São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027 SpaceMoney",
+   "date": "2026-12-31T21:24:03Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8c0e85fd8c7c1c09",
+   "title": "Olfar capta R$ 100 milhões com debêntures incentivadas",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ181encwZ1I1azFyVkItendwV1dwc2xSTUxiOU9NbWlRZ28xcll1Ylo0Y2ZWVW53VkJ1TzRJWEY2alZtS0tvRVQ4UnZtNEE2UkFSVWN5TDBGYzBhZm1TVFpLeFVBTDBCRmZaNDZmTVcxT2xDSUQ4cTE0Y191T3ZJQkJ3eVZsTmxBal9vag?oc=5",
+   "summary": "Olfar capta R$ 100 milhões com debêntures incentivadas SpaceMoney",
+   "date": "2026-12-31T19:31:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1de6c9f24c86214f",
+   "title": "Iochpe-Maxion compra 15% que faltam na Índia por R$ 145,7 mi",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjRFpCMUhiTlFJMnJaSVlFQVZxZ2RPYVVIamREdXlsVXRHSXQwSnFDMDJmVTRSV1J1cDFuWUJHdEtzc2UwNWlrWnpUNHdRQkdvczVVQ3gzUGJSZFNXazJHbjNiQ0xxRGZhOFVpTnhiT3hrUm1Db0lVODFTaGZfTEU?oc=5",
+   "summary": "Iochpe-Maxion compra 15% que faltam na Índia por R$ 145,7 mi SpaceMoney",
+   "date": "2026-12-31T20:13:50Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "30d13027ef6f08cd",
+   "title": "GENIUS Act fixa limite de 200% para stablecoin em transição",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlBSTXVfYXB3YlplYlRaRGtpdGhwYzRCcGpoN1QwQmlVdDluNlhpdGlSTGxuX0V6elBrSm1IWlgyMjZpQUtPR1lyOEJhWjhwNWViczBIN3hZcXRxc2VGR01UZDlWUzNIRXlCVzlfZkRBckVFQklidXlwRVFQNk5FUUM1YXVNY0ZKbGZkbnZFTUh2eGdUQTJpUg?oc=5",
+   "summary": "GENIUS Act fixa limite de 200% para stablecoin em transição SpaceMoney",
+   "date": "2026-12-31T19:05:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9233f97ff69e637f",
+   "title": "Eldorado FIDC oferta cotas seniores de até R$ 30 milhões",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZno4SEZrTmRtNXFiU293TEljRVVzQm44TGpxZ01FSk5GRXphV2E2TmhtRnZBN2lHNzYtdU1kdHhnbnVqbWg5bWd2RG9YZmMtbGZWaXRYbGxRX1ozZkxMdGZITWVxRzVmMXdZbXFqbTRtZjdJWm5taXU1ekhxNFRSWjR4cHAtd0wtNXJEZEhnOTJjWTRRNFM4QmxhWFQyT3N1eXhRVE1aOFMzY0NyaXJv?oc=5",
+   "summary": "Eldorado FIDC oferta cotas seniores de até R$ 30 milhões SpaceMoney",
+   "date": "2026-12-31T20:31:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4a087da77864a3f6",
+   "title": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91%",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnFCVVdiWnpuUFIySjZDcldjQjRkXzdGXzJ5eGlTLTBqcEtDT1BKT1AwN25Dd1VyZW0wVHdrVEN2YktfNGd4dUsyMXMwc3VKZGF1NmpZOE5DX2o5MGhsN1FpV1pyTnlDMTBRbzVKLTdXazd2S181bzBxcVlpYk1JY1pNRXc2anlOaUozQk5KZzBoSXdUSTd3Y2Y1aGVMRTRmRkE?oc=5",
+   "summary": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91% SpaceMoney",
+   "date": "2026-12-31T18:07:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1d9ddb7d4693479a",
+   "title": "Viúva de Lito Sousa grava vídeo sobre saudade no fim de ano",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnpHSlBkeHhnUllKZE1INHlkNVl0T0ZoZFZZU1hLM1c3Z2tUaWZOY1Nxek1NRWhQcHRtZkpwekFwQzRrQ2EtYUhtaDRfRXYwOHViUDlpaE02YVFZLXZvdVA1VldzdFNac2pZekNXelhvMXQtZkQ0ZTFMMmNMMmJOb045UFl5aFZoQXhITll3?oc=5",
+   "summary": "Viúva de Lito Sousa grava vídeo sobre saudade no fim de ano SpaceMoney",
+   "date": "2026-12-31T22:09:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4807fdec3f89f988",
+   "title": "iPhone Duo encara 1,425 milhão de dobras e a máquina falha",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZZ0hMZkFVRGVWNmI1M01JZFlCRUkwaVhnNHQyMW5jQzRtVUl2VmtJVHN3ejJYY3FRVGEzZTJ5c0JBTFR5eWI2clpCSUdBR0wtRDJoUm1IS1lTSmx0bG9yLVVSajJ2dXEwZ2MxV0RSUEluZ1pwZ3BN?oc=5",
+   "summary": "iPhone Duo encara 1,425 milhão de dobras e a máquina falha SpaceMoney",
+   "date": "2026-12-31T20:41:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "077a9e97b3c01137",
+   "title": "Segundo pode mudar em 2030 com relógios ópticos",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2tLTzFZNy1pblo2alZzckdFbXJyVFFHNEJYOG8zTzV3RXN1TjFLTTZLdmdMNURRWDlkVWg3WkRvWjF2aC1BX3otc0dpMndYSk0wU0xwVzY3SmMyOGgwNDY1cmtuRXk0cVA0UVJoR3hjUEpySGFEMjNLSXhZWXN6UU5DNzIxWWtSb3c?oc=5",
+   "summary": "Segundo pode mudar em 2030 com relógios ópticos SpaceMoney",
+   "date": "2026-12-31T20:48:45Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4d069acc63c4c676",
+   "title": "Abiec apresenta prioridades para o novo comando do Mapa",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLW1uZjBBeTUyMWFSNE1nY0F5UGVQWjhWLUY2eWdUSmN4YUVXcFlCb1NSNEh1Qi1mQTVqb0Zqa1FNSm1kMVh0UnF5UmVLWHVOdnlzQzU0ZGc5UUxzMk95R1JRcUZ6SFJCbWFveDYwWFlUejA4d1YyYm9KUE9nSlRyQlYtbnNtUQ?oc=5",
+   "summary": "Abiec apresenta prioridades para o novo comando do Mapa SpaceMoney",
+   "date": "2026-12-31T19:26:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "63168be24cc3a0b1",
+   "title": "Google Assistente e ChatGPT Atlas: apps encerrados em 2026",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TNEtfYzVTUERSWjdzYV83WWFLaTdhRWNocC1YbzhuUVUzcGJtaHNYUU1Ta1QtTWJXRk85N2hBOTF0clZyY3ZNaVlYYUpGTjc4X255NnlsQkFvLVpRNW9oNlZidzkyMzl4Uk1yY3JzVGdKb1kxWjJVQ08xUQ?oc=5",
+   "summary": "Google Assistente e ChatGPT Atlas: apps encerrados em 2026 SpaceMoney",
+   "date": "2026-12-31T22:45:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6081e07a9a361d65",
+   "title": "Restrições da UE ao agro levam Abag a pedir reciprocidade",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BLTMycU9ELWhuOUZZMzJBcUVGS3E2dEViOU5Md0JPYlFPTHZiOGN4ODVLSE0xZnRMM0hhV2pqWDRkTHJIcGtNaEZPZldhSHpCcEIzVGRaSmxObngwN0NSc3lvUkFKOFpFRGI4RnJGcDh2Zw?oc=5",
+   "summary": "Restrições da UE ao agro levam Abag a pedir reciprocidade SpaceMoney",
+   "date": "2026-12-31T19:26:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a2067713096a899a",
+   "title": "Portaria operacionaliza certificação para bonificação rural",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmdJcWZMSWl4aDJfdV9yZUxoRHlNM0FYRVI3V053R094WnN5YmZZWDZrYWJ4OGIzMUJjSEk4aGNpcWtBYTlxSmFBOEpaU2M5X1Fjd2IzYXpkSm82U2ktQWIxZkRuLVVCaDh5X0w4Q3FNdUt3VFM3bXVUOHNiMVVRZzNrYUp6LVhlRjZ1ajZsOA?oc=5",
+   "summary": "Portaria operacionaliza certificação para bonificação rural SpaceMoney",
+   "date": "2026-12-31T17:53:34Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "2a8c277ce58f58b7",
+   "title": "Caixa: apostas da Mega da Virada sofrem com instabilidade",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzY1QkE4NGIxTmlZSm1LN25vTkFZRkNmX0ZQVVVfZWFoOHVrWlNxOTE2enRkVjdsdkRPQVhsRzVBbUt2QXExLXVvU1N4YXM3bXpyeG9KUUtyZEdsR0ZjaGEyREFjY3l4UWY3d3QtOU81MXJ6WURzR2cyQ3g3dTBCTkVpNl9yM05EMENrZg?oc=5",
+   "summary": "Caixa: apostas da Mega da Virada sofrem com instabilidade SpaceMoney",
+   "date": "2026-12-31T19:47:39Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3b078f898da90a96",
+   "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5",
+   "summary": "Chief Justice Roberts says risks for judges have spiked but security needs have been met AP News",
+   "date": "2026-12-31T23:07:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T22:20:16Z",
+ "ultimo_ciclo": "2026-12-31T23:20:30Z",
  "rejeitados": [
   {
    "em": "2026-12-17T21:25:00Z",
@@ -8446,13 +8629,21 @@
    "fontes": [
     "AP News"
    ]
+  },
+  {
+   "em": "2026-12-31T23:18:13Z",
+   "titulo": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "veredito": "rala",
+   "fontes": [
+    "AP News"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 799,
+  "total": 800,
   "dia": "2026-12-31",
-  "hoje": 48
+  "hoje": 49
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8521,12 +8712,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T23:18:41Z",
-   "titulo": "Arábia Saudita: Coalizão relata ataque Houthi em píer industrial de Jazan",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T23:18:59Z",
    "titulo": "Índia: Número de mortos em explosão de mina sobe para 50",
@@ -10926,6 +11111,19 @@
     "[grave] corpo_pt: Hoje é 31/12/2026. O dia 4 de janeiro de 2027 ainda é uma data futura. O rascunho utilizou o verbo no passado ('reabriu'), enquanto a fonte informa que a Receita 'retomará, em 4 de janeiro, o acesso'.",
     "[grave] corpo_en: O texto em inglês também colocou a ação no passado ('reopened') para uma data futura (4 de janeiro de 2027)."
    ]
+  },
+  {
+   "em": "2026-12-31T23:18:13Z",
+   "titulo": "EUA elevam para 35% tarifa sobre automóveis vindos do Canadá",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: A justificativa de combate ao tráfico de drogas não consta nas fontes citadas.",
+    "[grave] corpo_pt: A alegação de falta de cooperação canadense no controle de fentanil não está presente nas fontes.",
+    "[grave] corpo_pt: Os números de produção e participação de mercado não são mencionados nas fontes.",
+    "[grave] corpo_pt: Essas declarações não têm fonte confirmada nas matérias fornecidas.",
+    "[grave] corpo_pt: A data exata de entrada em vigor (sexta‑feira) não é confirmada nas fontes.",
+    "[grave] contexto_pt: O detalhamento de etapas e datas de 2025 não consta nas fontes."
+   ]
   }
  ],
  "ralos": {},
@@ -12067,6 +12265,6 @@
    ]
   }
  },
- "giro_feito": "2026-12-30",
+ "giro_feito": "2026-12-31",
  "abertura_dia": "2026-12-31"
 }
