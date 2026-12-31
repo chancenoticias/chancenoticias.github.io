@@ -75,7 +75,7 @@ class Gemini:
     def _marcar_fora(self, prov, erro):
         from datetime import timedelta
         e = str(erro).lower()
-        diaria = ("exceeded your current quota" in e and "per minute" not in e and "perminute" not in e) or "per day" in e or "daily" in e or "neurons" in e
+        diaria = ("exceeded your current quota" in e and "per minute" not in e and "perminute" not in e and "[cota por minuto]" not in e) or "per day" in e or "daily" in e or "neurons" in e
         if diaria:
             agora = now_utc()
             # Gemini renova à meia-noite do Pacífico (~08h UTC); Cloudflare e Groq à meia-noite UTC
@@ -346,8 +346,14 @@ class Gemini:
             self.uso["com_busca"] += 1
         if r.status_code != 200:
             q = re.findall(r'"quotaId": "([^"]+)"', r.text)
-            raise AIUnavailable(f"Gemini HTTP {r.status_code} {principal} {q[:2]}: {r.text[:200]}" +
-                                (" exceeded your current quota per day" if q and any("PerDay" in x for x in q) else ""))
+            try:
+                msg = r.json().get("error", {}).get("message", "")
+            except Exception:
+                msg = r.text[:300]
+            msg = " ".join(msg.split())[:400]
+            # Sem quotaId PerDay, não dá para afirmar que é cota diária: trata como limite do ciclo.
+            sufixo = " exceeded your current quota per day" if q and any("PerDay" in x for x in q) else (" [cota por minuto]" if r.status_code == 429 else "")
+            raise AIUnavailable(f"Gemini HTTP {r.status_code} {principal} {q[:3]}: {msg}{sufixo}")
         data = r.json()
         cand = (data.get("candidates") or [{}])[0]
         text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
