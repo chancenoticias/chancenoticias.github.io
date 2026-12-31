@@ -87,7 +87,7 @@ class Gemini:
             log(f"IA {prov}: cota diária esgotada; fora até {prox.strftime('%d/%m %H:%M')} UTC — {str(erro)[:300]}")
         else:
             self._fora_ciclo = getattr(self, "_fora_ciclo", set()) | {prov}
-            log(f"IA {prov}: indisponível no resto do ciclo: {str(erro)[:120]}")
+            log(f"IA {prov}: indisponível no resto do ciclo: {str(erro)[:500]}")
         if prov in ("flash", "lite") and self._fora("flash") and self._fora("lite"):
             self._gemini_fora = True
         if prov == "cf":
