@@ -98928,5 +98928,289 @@
    "hora": "18:20",
    "data": "2026-12-30"
   }
+ },
+ {
+  "id": "giro-geopolitica-2026-12-30",
+  "slug": "giro-de-geopolitica-2026-12-30",
+  "publicado_em": "2026-12-31T00:22:42Z",
+  "atualizado_em": "2026-12-31T00:22:42Z",
+  "tema": "geopolitica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de geopolítica: o que mais foi notícia hoje (30/12)",
+   "linha_fina": "Hoje o cenário geopolítico gira em torno de tensões entre Estados Unidos, Cuba e aliados, com repercussões na ONU e nas relações China‑Taiwan.",
+   "corpo": [
+    "Trump afirmou que Rubio está conduzindo conversas diárias com Cuba após os ataques dos EUA. (Al Jazeera)",
+    "Os EUA ficaram isolados na reunião da ONU sobre o ataque a Cuba. (Valor Econômico)",
+    "A ONU ainda não decidiu sobre Cuba, mas aumenta a pressão sobre Trump. (Valor Econômico)",
+    "Lula ligou ao presidente cubano para prestar solidariedade após o ataque dos EUA. (Money Times)",
+    "A China culpa Taiwan de trair seus próprios interesses por causa da lei de chips dos EUA. (Reuters)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Geopolitics roundup: other stories of the day (Dec 30)",
+   "linha_fina": "Today's geopolitical landscape centers on US‑Cuba tensions and their fallout at the UN, alongside China‑Taiwan frictions over a US chip bill.",
+   "corpo": [
+    "Trump said Rubio is holding daily talks with Cuba after US strikes. (Al Jazeera)",
+    "The US were isolated at the UN meeting on the attack against Cuba. (Valor Econômico)",
+    "The UN has not closed a decision on Cuba, but it is aiding pressure on Trump. (Valor Econômico)",
+    "Lula called the Cuban president to express solidarity after the US attack. (Money Times)",
+    "China blames Taiwan for betraying its own interests over the US chip bill. (Reuters)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "geopolitica",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Trump says Rubio holding daily talks with Cuba after US strikes",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "EUA ficam isolados em reunião na ONU sobre ataque contra Cuba",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORHpkcHZzWDlGcm5JY01qTkZRSVlxV1JjUXI2MlhQU0dVS053ekpRc012WVdscmxoNERlN1hfVk1mcE4tdmZyWE53QTljSnJfVjVoUlFQcDhqbVJEb3BvZW1RNy1fRngzWDV2Yl9tVGtoRmZBYk02OGRSN1ZQckhkaml0UHhQbjFPUmk5b0NreklCd2VNZXJzZDMyQUJHcnoxZEFMellsWkEzUGFPVF9oMGxlRTlSZWdyVl9Z0gHKAUFVX3lxTE9QQzVDUHEwaWhlQVZrWEkxSUI5SVJ0d0VONVJUS29DRmlOVFp2ZlREWExCMER0R0FUdnJnWTNDa1pucndXekEzNXhYaHBOUGd1YTVlV1E5Zk5CekxhNzdUOFRFYkRGZkd2OXk4XzhrQzAwNXBjZlZBNWJlZExaSkhRRkZERnpZX3prS3hrLWt0LVY2WFFla1JnUjQtUy04ZDBzNmFjcnM5dG1wTUg3djQ5dmFoYUJGUWZIbGlmRVdzNU9QY3k2T2phLUE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "ONU não fecha decisão sobre Cuba, mas ajuda em pressão sobre Trump",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVFJ2QU9SQktmM3Z3cklPNVd2WTJnei1iYmUxWjZyQnBGRTJiTTRfSWl6b3ZlRkQwdV9pTlEwbUU5SnlEVWxJMlFVMFJLV3A1Tm1VY0xZUEFkS2F0aUJxcEhFWXlBX2hQU0xGNTlHT1hqWlAxdkJxWVpfREdEc0RPWC1wb00xMUpKZF9valhZZkdwY25wWXdRdUI3RlZSdmdIa1UtTVk4OUFKdkJtVU1KNlhLTHUwWHIzcFlfT9IBywFBVV95cUxPNkdORVh5dEppb3V6c2lRdTFBRllKc2dkSHdsOHVxX1Q4UHRIN0VmTFFDZHE0WUQ2QjFaRjJ6dWNRaGFJcGRNRElLTmxHdzZtSndhMkd3NC11VzZwc1RyS2RvV1BLTjdUMjNGNjV4dkszNW8xRi04M0ZQT3lJSVFvel9KRG5mZjVScHRIdU1Oa1JJT1d1X2ZhTHl4d1I5TXpodXdjNmZzOEtlbnpELUZuWE96WUpKNFJOZmsza25OVTBSZS1rMjBPLXNTTQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "Lula telefona ao presidente de Cuba e presta solidariedade após ataque dos EUA",
+    "url": "https://www.moneytimes.com.br/lula-telefona-ao-presidente-de-cuba-e-presta-solidariedade-apos-ataque-dos-eua-fets/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "China blames Taiwan for betraying its own interests over US chip bill",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "giro-economia-2026-12-30",
+  "slug": "giro-de-economia-2026-12-30",
+  "publicado_em": "2026-12-31T00:23:21Z",
+  "atualizado_em": "2026-12-31T00:23:21Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de economia: o que mais foi notícia hoje (30/12)",
+   "linha_fina": "Confira as principais notícias econômicas de hoje, com destaque para mudanças regulatórias e movimentos de mercado.",
+   "corpo": [
+    "Lei antidesmatamento da UE entra em vigor e afeta exportações do Brasil; carne, soja e café terão de comprovar origem sem desmatamento. (InfoMoney)",
+    "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say. (Reuters)",
+    "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida. (Valor Econômico)",
+    "ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel; óleo combustível marítimo conhecido como “bunker” terá limite seis pontos percentuais maior. (InfoMoney)",
+    "Petrobras recebe R$ 14,86 bi em subvenção ao diesel; estatal recebeu R$ 42,6 bilhões em subvenções neste ano. (InfoMoney)",
+    "China's diesel exports to surge in January, gasoline to dip, sources say. (Reuters)",
+    "China's factory sector expected to extend declines in December: Reuters poll. (Reuters)",
+    "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump. (Valor Econômico)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Economy roundup: other stories of the day (Dec 30)",
+   "linha_fina": "Check out today’s key economic news, highlighting regulatory shifts and market moves.",
+   "corpo": [
+    "The post appeared first on InfoMoney: Lei antidesmatamento da UE entra em vigor e afeta exportações do Brasil. (InfoMoney)",
+    "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say. (Reuters)",
+    "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida. (Valor Econômico)",
+    "The post appeared first on InfoMoney: ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel. (InfoMoney)",
+    "The post appeared first on InfoMoney: Petrobras recebe R$ 14,86 bi em subvenção ao diesel. (InfoMoney)",
+    "China's diesel exports to surge in January, gasoline to dip, sources say. (Reuters)",
+    "China's factory sector expected to extend declines in December: Reuters poll. (Reuters)",
+    "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump. (Valor Econômico)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "economia",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lei antidesmatamento da UE entra em vigor e afeta exportações do Brasil",
+    "url": "https://www.infomoney.com.br/economia/lei-antidesmatamento-da-ue-entra-em-vigor-e-afeta-exportacoes-do-brasil/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "CMN reduz juros do Fundo Social para parte das famílias da Faixa 3 do Minha Casa, Minha Vida",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQnBDbER6RXJJUy1MMHdTNFJBcUF1ck9NYXZlYTZpLVk2TG02SkNHbmZRZlkzUEZCa0ZKQnF1Q2dwMUFBYVFXbHdqczQ2OVdDM2gzYUVURnU0UzBCdnpHbVQ5ZVNJMVY5Ti1tWTdPYUEyblNHdWZIVjlHSVhhcGs3R2ZWZENzX2xXOVBqMVhhYXlHSzNzakYtOGJCbW81WFQ1aVZOTXN2d3RJUGVsOU1zTl9heERma1NDS3JobzN6Nm8wZm5mWjlDSkkxTXBPZk0tWEd2M0RWLTdQRERPYWR30gHuAUFVX3lxTFBJTUVXSzk5NXdjZ0lraWd1bDdTQ0tXMDFiSFJHLUpUa2xNQk8xc2NYeUt1NFhmbVA3Umo3OUhLbkdJQ1lHVFluNHprUm94NG1BaVJycUV1OExjYTNMb2ZFTHhpSFQxVFI0R251NGh0a1V1UzA2bkFrN21xSUZ4aW5qMWxPUlIwblJPS1ZxT3VPbzY1ajJXVVZjbmZsWkNzMHprSFQ5ZnI3WndDTGpNVUhvV0M1NC1pU1hzdDJKaXlhRDk1aUhsNDJxR2x6SWk1N1U3M1VOYU9QUGh2enlpWTFpZzNJSW9ieWFEQ2dPM1E?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "ANP autoriza Petrobras a vender combustível de navio com até 30% de biodiesel",
+    "url": "https://www.infomoney.com.br/mercados/anp-autoriza-petrobras-a-vender-combustivel-de-navio-com-ate-30-de-biodiesel/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Petrobras recebe R$ 14,86 bi em subvenção ao diesel",
+    "url": "https://www.infomoney.com.br/mercados/petrobras-recebe-r-1486-bi-em-subvencao-ao-diesel/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "China's diesel exports to surge in January, gasoline to dip, sources say",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdE03QU5oa00wNzZtWFpGTkFrZnVjWXB0dV9Ca2s4TS1UMFB5Z0RSbGNLZHE1Z1pxX0owNC01ZkVNeTlNZ1BPRUNtOXVWSmFDejByVko1TzdpTzFfME55QXFHX0FEbmZDN1JUdFNCc0h2SHVTOE1SZFh5SEhMSEtJMGRDR0RXcWtHZFdCcHFoUmttbUxtRUxOOUcwY2pyWmVvVGZKWjJ5VkpLMkhEZmtYUm1n?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "China's factory sector expected to extend declines in December: Reuters poll",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzEtbEFzS0tydlQ1ZkZKMzhWMkJOb0hSWnItX0psQV9oYTlJbm9sYW4wekpXeVV0dkRmU1ZpbUdxM1ZMUWpqaWlLOW1fLWhBVEljVkVrUlp5bUV4dWRtd2dGR1B3TWhyeEIyazVyaHROZURwSFlVVThSc0E3eHI0aXhGa3lJOVZMdER5YUM5QWNFWGZQNmxrU2JOakpHbUJNTDdTeHY3aw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Brasil refuta tarifas sobre aviões e açúcar e cobra negociações do governo Trump",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeTlCN2FxLUI4bUd5dzltRUx0NlZpekR5SlZ4QXh5bjc4eG95dFozNXBCd0lmcXg4Nk1nYnBCUWlRQnBKTWxtd3BiMUctb0dXR21tWUpuTUJxSlhFWDZwV1NLaURDdC1MdHZJZkc0M0M4M2VDLVRCd2xnMDRfWmZSSk0tQlJRcnJqd1dFNjlFN3VtdmZXRFRad3o2UGNqLTMxRHBtMzJtWlp0OU5SRXlRTHRGcDViT1FjTXZhYlF5U1Y3Wm1iYU1QcmpIbFZzaEJfbnfSAeABQVVfeXFMTW5oMUlROUdxNFVWMGR4dkJleG9XSnpmcWZiVlZWUEsyWVJQRWRzUXBNcmFLUktBai1RU3cwOEtjUElsWFlxMjBiQlN3ZDVyU0p5M3lrX2Y1bFN2WC1kUmM3ckRwZGdBTjdzUlhDS29QOFBHNFpEalcxbW5Ic25rcy1GcjRlUzFzdDRRb1pVeXJZb3l6R1ZuTzZoZ2lrTzlwZENKSGlnUmdCUFJkS1JCOU53cU5DRjZIMUV5dVBvOUJpMVdPSGtpT1c2MmxxbnZ4QzF3YS02Mm5BeU1KR3pDNV8?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "giro-politica-2026-12-30",
+  "slug": "giro-de-politica-2026-12-30",
+  "publicado_em": "2026-12-31T00:23:48Z",
+  "atualizado_em": "2026-12-31T00:23:48Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de política: o que mais foi notícia hoje (30/12)",
+   "linha_fina": "Lula revelou a composição final de seu governo, deixando fora alguns aliados importantes.",
+   "corpo": [
+    "Lula anuncia os 41 ministros do novo governo e completa o primeiro escalão. (InfoMoney)",
+    "Lula conclui formação de governo sem Haddad, Marina e outros aliados. (Folha Poder)",
+    "Lula anuncia mais 21 nomes para compor o ministério, confirmando 41 ministérios. (Agência Brasil)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Politics roundup: other stories of the day (Dec 30)",
+   "linha_fina": "Lula unveiled the final composition of his government, excluding key allies.",
+   "corpo": [
+    "Lula announces the 41 ministers of the new government, completing the first tier. (InfoMoney)",
+    "Lula concludes the formation of his government without Haddad, Marina and other allies. (Folha Poder)",
+    "Lula announces 21 more names to fill the ministry, confirming 41 ministries. (Agência Brasil)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "politica",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Lula anuncia os 41 ministros do novo governo; veja a lista completa",
+    "url": "https://www.infomoney.com.br/politica/lula-anuncia-os-41-ministros-do-novo-governo-veja-a-lista-completa/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
