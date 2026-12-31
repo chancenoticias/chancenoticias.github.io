@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-31",
+ "dia_semana": "quinta",
+ "hora": "07:50",
+ "tabela": [
+  {
+   "simbolo": "^BVSP",
+   "nome_pt": "Ibovespa · fechamento anterior",
+   "nome_en": "Ibovespa · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "168.104",
+   "pct": "-0,07%",
+   "sobe": false,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "USDBRL",
+   "nome_pt": "Dólar à vista · fechamento anterior",
+   "nome_en": "USD/BRL (spot) · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "≈ R$ 5,72",
+   "pct": "alta",
+   "pct_en": "up",
+   "sobe": true,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "^HSI",
+   "nome_pt": "Hang Seng (Hong Kong) · fechado",
+   "nome_en": "Hang Seng (Hong Kong) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "22.773",
+   "pct": "+0,22%",
+   "sobe": true
+  },
+  {
+   "simbolo": "000001.SS",
+   "nome_pt": "Xangai (China) · fechado",
+   "nome_en": "Shanghai (China) · closed",
+   "grupo_pt": "Ásia",
+   "grupo_en": "Asia",
+   "situacao": "fechado",
+   "valor": "3.611",
+   "pct": "+0,76%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^STOXX",
+   "nome_pt": "Stoxx 600 · fechado",
+   "nome_en": "Stoxx 600 · closed",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "fechado",
+   "valor": "663,04",
+   "pct": "+0,00%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^GDAXI",
+   "nome_pt": "DAX (Alemanha) · fechado",
+   "nome_en": "DAX (Germany) · closed",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "fechado",
+   "valor": "26.585",
+   "pct": "+0,35%",
+   "sobe": true
+  },
+  {
+   "simbolo": "^FTSE",
+   "nome_pt": "FTSE 100 (Reino Unido) · em negociação",
+   "nome_en": "FTSE 100 (UK) · trading",
+   "grupo_pt": "Europa",
+   "grupo_en": "Europe",
+   "situacao": "aberto",
+   "valor": "10.950",
+   "pct": "+0,02%",
+   "sobe": true
+  },
+  {
+   "simbolo": "ES=F",
+   "nome_pt": "S&P 500 futuro · em negociação",
+   "nome_en": "S&P 500 futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "7.367",
+   "pct": "-1,51%",
+   "sobe": false
+  },
+  {
+   "simbolo": "NQ=F",
+   "nome_pt": "Nasdaq futuro · em negociação",
+   "nome_en": "Nasdaq futures · trading",
+   "grupo_pt": "EUA (futuros)",
+   "grupo_en": "US (futures)",
+   "situacao": "aberto",
+   "valor": "27.741",
+   "pct": "-1,57%",
+   "sobe": false
+  },
+  {
+   "simbolo": "BZ=F",
+   "nome_pt": "Petróleo Brent · em negociação",
+   "nome_en": "Brent crude · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 88,90",
+   "pct": "-1,39%",
+   "sobe": false
+  },
+  {
+   "simbolo": "GC=F",
+   "nome_pt": "Ouro · em negociação",
+   "nome_en": "Gold · trading",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "aberto",
+   "valor": "US$ 3.575",
+   "pct": "-0,78%",
+   "sobe": false
+  },
+  {
+   "simbolo": "^TNX",
+   "nome_pt": "Juro do Tesouro dos EUA (10 anos, % a.a.) · fechado",
+   "nome_en": "US 10-year Treasury yield (%) · closed",
+   "grupo_pt": "Commodities e juros",
+   "grupo_en": "Commodities and rates",
+   "situacao": "fechado",
+   "valor": "5,06",
+   "pct": "-0,16%",
+   "sobe": false
+  }
+ ],
+ "agenda_oficial": [],
+ "manchetes_agenda": [
+  {
+   "fonte": "OREPORTER.COM",
+   "titulo": "Dólar sobe 0,91% e fecha a R$ 5,73; Ibovespa cai no último pregão de 2026",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYjA2cWs2ekgtaW5oRlNNNDc0VU9LTTZ5a1BzYzZVUTlURDZrb2t2R2Y0cHVKczVMTVpzc2VpR0JZYmd4dDJ1Zm1uQlZKamNtbmF2bGRfeTM5SE93d0JYNVlfWWtsQW81Rkg1dGE2dTNuQ2xRcF9XMzVrQkROb0tnU1ZjV0hTMWQ0a1Rxc1pxY2JGNF85bEE?oc=5"
+  },
+  {
+   "fonte": "BitNotícias",
+   "titulo": "Preço do Bitcoin hoje, 31 de dezembro de 2026: BTC explode em alta de 6% e sobe para US$ 51 mil",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRm85WlNYWWtlTjhxRWp3TGo5OGI3MHdnNEpZbkE0VFpQVEVjZjQ0YzFUempYTTY1ei1YeXNubEw1X1A4YXB6cHYzR1dBbGZEN05acXpBMnFoaE1lWjNFZ3U5ZG5GQ1NvVzh1OE5vbWZwRmhqX1JPSkZaLVpFSFRTYmdtTWxWbmpy?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Ibovespa fecha 2026 em alta de 4,33%; dezembro cai 5,74%",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOejVSSlA0aHdJVEk1dEtORGctWnh6cXFJUDRwNklqbGRnN1ZXall5X0hsOFJLbzZBRUQ1ZmliaV8xek9WY1JrSUhiTmxRb2RJa25jQm83SndzWm1md3htSkpPRWlNeC1HMEV1R09GaklpVmk5c2R0dDlWZXdUX1hIOFlNbEc1SXJyTmJsX2UxMmlpcUdwUlBULVAzc3Zta0otX0UwMWpOUQ?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Ibovespa recua 0,07% aos 168.104 pontos e dólar sobe a R$ 5,70",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcUpIT2R6LXJRSW5tUnlOZmR0VnFMaUJ2SklTdzBiWEpHOW1tajVnVm9wVWRYckktUkVIOGU2VVpUa3pVYW12ZzhfWTZBRFdqNzNtY1ZRT3VUOUxvMUIzQXhCVGhxMlZSQ3oxbHdYczJiVWFrdXB1Y1l1aC0wTTE0RHplOXd6LUtFN3IzalBfYw?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Indústria da China encolhe pelo terceiro mês seguido",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUdHMlBZTWU4M2k2WFdJZ0lFOHBLRDBqQ2tLdHBvR25LUXdzSjEtVlZlbVBKTURidzNuYy1LQW1BS0lpaWJxYlVzSTJGYWRjLU93dExvcVQ4MlpmXzVhRUQzMWxIbS15TDJuZVJWZ0N3QUFyYWo0RVVxOGt4LWw3UzF4elAxZ2FRWHRBNUhaeE9idURrMlRuUlBwTmRuVThqbTI0?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Itaú Asset amplia posição em preferenciais da ISA Energia",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWVpsN011Y0REWkJsSzVGTzBBNThGa1JMMkg4TmlIWDJTUHcxTHUtVnRmOUZyUGtSZ1Z2UG54dVRRZy1vNkVwbVZSbDBYSUQyOXlKQnNCNUlzYng0enlJSi01V1dRVkxybzNINWlVcXpQSkM3M0F4WFRmNzJqWWM4S2VNQjdPMTBzMmhRNXVZejY3T09sNEE5TXdkcXZsd254dTc1NGNHa3JXVUE?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Ibovespa Futuro sobe 0,28% com emprego e ata do Fed no radar",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2hJeUxEd25MRjZteVJDbGxOaDE5dDI1VnhjYktUZjNkUDNpZnIwbjRjZXNoeVNveU44dy1pQVdSWVl3bWhmTVhkbnl1dGR3ZWdZQ21hbDF4ZklpYkJvZG1kaUxsSXd3Qy1tT3J6eERJdUVlMVZvSktoeEVFUVVQUUlJVGZaUF9jTktCUzY3bTlDcDZHSi10RDRpNGw1ZVVQV3NEalI0UmdhN0hi?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Dólar recua 0,56% à espera da ata do Fed e do Caged",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGdfUWdEMWoxdzNyVTEwOGV0Ym9RVk9CVjRKRVFJR1Q4cjZJNlNZNmgyMk5OR09wZzlYTkN6T2pQa1I4eEpfbXJDQUZfWG8zS3RFZGtLNUJiUm5qVFF3RWc1WlFJSDdWT3BCTGJ4Q3ZqeERUdkMxNktjRW53V1RqRWtR?oc=5"
+  },
+  {
+   "fonte": "Seeking Alpha",
+   "titulo": "Thursday's Economic Calendar",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNOHJRV0hsVGozVFUxdENCZFY5RzF1NkJtRi04OFY0anFiUUVBcy1aa0djRXMwY2M0emlNaHYyRnBnLUZQRWZaME56eEFrbFllZzVPeG5tTFpXLU02NGV2VTNaVk9SbG9IU25HNXBVRHZwZEk?oc=5"
+  },
+  {
+   "fonte": "XTB.com",
+   "titulo": "Economic Calendar: The Last Releases of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXgteHBNTmJVMklSZTNiX1NKWXpSVnc5ME5mWWd3WXoyMTBSX21VR2h5QkFxQTB3ZDMzT1FCeUtwUWZzdXRXSWU3djB1UHA0TW5DN0RYTXFoRkgtUzlWQjVNOE1jWk1jcHZBWS1IRHc2R0o5SEdLcUh5YjcyNFlIYjBmMmlUaFlLdHc?oc=5"
+  },
+  {
+   "fonte": "Investing.com",
+   "titulo": "Initial jobless claims headline Thursday’s economic calendar on New Year’s Eve",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbFNUaEZWd1hfQVJDSFFIT2ZaYjRjdDgxNmR5Skg3b01kTHRJTE5PM0Q3b0lydTVQNWpOa3Vtb0E0MkxZZ1NqMVIyaFZYdE9iWTgtWnU0ekFEd3hfbkJxZXdLNGE0OUc1S1NMR2lqTjRlUjBiRzktTTNXX3BJMlp5S01ta3doYlFOam84d2tSbGZSUmh2TjFzd2Jaa1hha1djNmZEY2dWVGpHWHFJdXZSSTloYXZuVFBTWS1DcG1IQWUtekJjYjFMdmNjM09pMENHRGpqNA?oc=5"
+  },
+  {
+   "fonte": "www.stonex.com",
+   "titulo": "GBP/USD, DAX Forecast: Two trades to watch",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktNb1J0SHg5bFpmTUhDdGM0OGtsY1M4d3lBMnFiempENGJlNnl3QTdSZkhvMnlENW1kTGVhQU5PWHZfSXVSOFBhYmtGZXZFSE5uekYwSklGeDVHaEtMREdiN0kzUEYtd1BGY1M1Vlk1YWg3eWZwQUxwaGZMbC1TNjR3MFhkcV8yLWJoOG1vLW1sZ3ZpQnpVck04OA?oc=5"
+  },
+  {
+   "fonte": "Yahoo! Finance Canada",
+   "titulo": "Economic Events Calendar for:",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTYyQ2ZrSEZnSXhucldUYUc5UEZkSGw5a0xrX0JCRW81NEpMazR2dFg5dVJpQUV2NlMxaV9HSkE0VzZseWtLUFhOdEYtWlRuYWtRMmRWNEYyNXJYRkp4WVZtd2E2TzFvYUJFUnpQSV9WeVF4bkRZZjJqaUlROWxNamRtb0hUR1l2MGtfRmZ6MWY5UUdzOUE?oc=5"
+  }
+ ],
+ "destaques": [
+  {
+   "titulo": "Ibovespa acumula alta de 4,33% em 2026 e dólar fecha em R$ 5,73",
+   "linha_fina": "Mercado brasileiro registra recuperação ao fim do ano, enquanto a moeda americana avança após ataque dos EUA a Cuba.",
+   "slug": "ibovespa-acumula-alta-de-4-33-em-2026-e-dolar-fecha-em-r-5-73-8f7696"
+  }
+ ]
+}
