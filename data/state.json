@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 197,
+  "chamadas": 200,
   "com_busca": 26,
   "por": {
    "triagem|groq": [
@@ -30,14 +30,14 @@
     10842
    ],
    "triagem|lite": [
-    38,
-    731985,
-    480667
+    39,
+    749490,
+    487289
    ],
    "verificar|lite": [
-    26,
-    275655,
-    42911
+    27,
+    281623,
+    43319
    ],
    "redigir|lite": [
     26,
@@ -65,9 +65,9 @@
     4669
    ],
    "mesmo_fato|lite": [
-    6,
-    29904,
-    120
+    7,
+    35091,
+    140
    ],
    "revisar|flash": [
     8,
@@ -140,57 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "3bab3656116cba32": "2026-12-27T20:52:43Z",
-  "3878e23547671797": "2026-12-27T20:52:43Z",
-  "dd5db7eb314d404e": "2026-12-27T20:52:44Z",
-  "3f69c13466f078f4": "2026-12-27T20:52:45Z",
-  "2afc498a901f8c0f": "2026-12-27T20:52:45Z",
-  "317ae3d777987b67": "2026-12-27T20:52:45Z",
-  "8c242cd9aff08fe7": "2026-12-27T20:52:45Z",
-  "a018eb87e3151b43": "2026-12-27T20:52:45Z",
-  "117677835a6b78d1": "2026-12-27T20:52:45Z",
-  "39600d014f4c18d4": "2026-12-27T20:52:45Z",
-  "7656800f6decf9af": "2026-12-27T20:52:45Z",
-  "28b79c492c5938aa": "2026-12-27T20:52:45Z",
-  "07090781671d599d": "2026-12-27T20:52:45Z",
-  "db22e3b046206b73": "2026-12-27T20:52:45Z",
-  "1e4b6a14a0e1ce22": "2026-12-27T20:52:45Z",
-  "d12c2973a197e404": "2026-12-27T20:52:45Z",
-  "3c965a92daf0f627": "2026-12-27T20:52:45Z",
-  "68099f5d409d2a8e": "2026-12-27T20:52:45Z",
-  "91c8b33593a05f5c": "2026-12-27T20:52:45Z",
-  "cf16df39a0a4fe9b": "2026-12-27T20:52:45Z",
-  "ea79126f464625ab": "2026-12-27T20:52:45Z",
-  "1df7d8a0ebd33567": "2026-12-27T20:52:47Z",
-  "6c783cdc58165c68": "2026-12-27T20:52:47Z",
-  "7cb8c5d1cb4eba33": "2026-12-27T21:07:58Z",
-  "c0db2248c861f2b3": "2026-12-27T21:07:58Z",
-  "dc3e6fcc0b79ee32": "2026-12-27T21:08:03Z",
-  "21ed80bf5edbe74f": "2026-12-27T21:08:06Z",
-  "f153ff8c58acdb99": "2026-12-27T21:08:07Z",
-  "cd811709f5e8566c": "2026-12-27T21:08:09Z",
-  "3fc1e4b8b96e2299": "2026-12-27T21:08:11Z",
-  "4c5622d75b9b3dfd": "2026-12-27T21:08:11Z",
-  "f1d95cee95f2cced": "2026-12-27T21:08:11Z",
-  "dc671081dd0d0bb0": "2026-12-27T21:08:11Z",
-  "7021b684b6dad573": "2026-12-27T21:08:11Z",
-  "df5a109fd73a0bbe": "2026-12-27T21:08:11Z",
-  "7ca9110e03618234": "2026-12-27T21:08:11Z",
-  "cadaa54b611098d1": "2026-12-27T21:08:11Z",
-  "07e0907633f4c6ce": "2026-12-27T21:08:11Z",
-  "7b6a3fb3fa05b9c1": "2026-12-27T21:08:11Z",
-  "9859e748381fd322": "2026-12-27T21:08:11Z",
-  "b3c69901a6390e5c": "2026-12-27T21:08:11Z",
-  "f671ca4cc9d4378d": "2026-12-27T21:08:11Z",
-  "daef455f566e7c05": "2026-12-27T21:08:11Z",
-  "2f3aa0539fa8eed1": "2026-12-27T21:08:11Z",
-  "0e2a3d49738f7a81": "2026-12-27T21:08:11Z",
-  "a2d7357fda7197c6": "2026-12-27T21:08:11Z",
-  "cc9db96927c81607": "2026-12-27T21:08:11Z",
-  "023820702ac3093e": "2026-12-27T21:08:11Z",
-  "cd9e7e07e278a59e": "2026-12-27T21:08:11Z",
-  "c1f81c4c703c3846": "2026-12-27T21:08:11Z",
-  "59295defa0345c15": "2026-12-27T21:08:11Z",
   "6cc9ae1f2f21b132": "2026-12-27T21:17:33Z",
   "99a8a7eb075d0dad": "2026-12-27T21:17:33Z",
   "278a9bd690951127": "2026-12-27T21:17:34Z",
@@ -6433,45 +6382,18 @@
   "0e2e53af4af7c6d2": "2026-12-31T20:47:28Z",
   "8dd571177b26fe39": "2026-12-31T20:47:30Z",
   "02f2f3cc44695d26": "2026-12-31T20:47:30Z",
-  "57d80cd7b7ef727c": "2026-12-31T20:47:30Z"
+  "57d80cd7b7ef727c": "2026-12-31T20:47:30Z",
+  "624ed294367bb64c": "2026-12-31T21:09:43Z",
+  "15a50e03f10ad25b": "2026-12-31T21:09:43Z",
+  "c5dba2d6a8a64e26": "2026-12-31T21:09:44Z",
+  "6cd9d6dabccacf22": "2026-12-31T21:09:45Z",
+  "48f02f4c4bc3c9fa": "2026-12-31T21:09:45Z",
+  "1906333cda67673f": "2026-12-31T21:10:34Z",
+  "10912b6190cfe944": "2026-12-31T21:10:34Z",
+  "b87586cefccdabb6": "2026-12-31T21:10:34Z",
+  "f58aa5c8e53a9aa8": "2026-12-31T21:10:34Z"
  },
  "pool": [
-  {
-   "id": "0a62ea0c09f1933b",
-   "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
-   "summary": "A Agência Nacional de Aviação Civil (Anac) informou que aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). Com isso, ficou estabelecido o dia 30 de abril de 2027 como novo prazo para a conclusão dos serviços na pista de pouso e decolagem. Anteriormente, a previsão de conclusão era em 31 de dezembro de 2026. A decisão está na Portaria nº 20.606, publicada no Diário Oficial da União (DOU) desta quinta-feira (31). A Anac considerou a evolução das obras e as questões climáticas, logísticas e técnicas apresentadas pelo governo do estado d",
-   "date": "2026-12-31T19:44:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "17bd683d63893414",
-   "title": "Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDFFMHM2WFZ0WEtCWVpJZno1NkRuSThuZ0xvenVZRGN5WGpJSVFuckx4WWtuVU5DOTYySkFhdkpaR0ZUbWJNZFUwMTdRUFotdklxVjlfdWdJQVJFODZkeUN5ek93enRjc0RRUVB2YllRSWNsNHlhbnRpM3pENXZKaDltWS12N2R6cmIyV0pfMXJwVWxmNVlGV05zYVloWm4wRzhlNlJsc0stQ2ZQLThLTTNoenk3c25mMHFNSTRnY0VoWFpSUGlVT9IB1wFBVV95cUxQUkRMRGV2TlZLRlhXTjBQQXk5S2hGZHl3akI1SXkzQ3FQRERQRUpGdThhMlI0dG9jZmVkWE5VYTR2elZnaDNLRGlRS3Fiel9SdEJTYXc2NlA2NGM0RVdSbV9WSXYzR19pc2RSVWRES0R2dlVoQTd5aktEZ2pKaEJGNlJQX1hMbmpscmJKYy1nOHlLanRfbzRORUlEcHpVbWxJa1gxaHNJQUZUNmpZNkhfWjQ5dHlJSTlPdmlPZng2ZWVyZlJsTFY4THRaSnMxSlpVU3V2MzVlRQ?oc=5",
-   "summary": "Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’ Valor Econômico",
-   "date": "2026-12-31T20:12:24Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "83ab9e7b24bcf797",
-   "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDY0YXNHM2ZncW5DdzdKWHpaNjJPZkVCaElfY09GQUdXWUV0Q04wUmFsTGZOWkJfVFRCeExlWDFfLUNrMDdVcW81VExQNkRuQTV2UnRJbk9jcVAtQmFFTms2WDR1V1ZvUlZ6VFBQZGZodlFYZVJBamJtZS0xbXpnT3FremRhMmZiSWREc1ZNU01QRkFaQ205LVc2MmtTWDh6akVUdnp4aHV5ejNk0gGyAUFVX3lxTE5pYWg4MjB5Wm5hMGNMVVZKaWY1cEFxR1p2ZURUYzdRQzFLM1hrc3UwU1Fzd0xfbWhZcFN5NWl3WU9wS3BhY2QxNDUybU9OUWZWLURTRTh0WlB3UUh2UUVIWE02dEkxbUdiUEZIZUx0V1V4MFdURURFcXBuVmtESmxSSDlITzczMVd6dDZfbkJ0WUhqYXhsUVNad0RRQjZ3dnpGbGtxb2JjeEx6UmhVUUZ4elE?oc=5",
-   "summary": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas InfoMoney",
-   "date": "2026-12-31T20:17:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "8dd571177b26fe39",
    "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -6485,28 +6407,56 @@
    "region": "mundo"
   },
   {
-   "id": "02f2f3cc44695d26",
-   "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
-   "date": "2026-12-31T20:35:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
+   "id": "624ed294367bb64c",
+   "title": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
+   "summary": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, disse à NBC News nesta quinta-feira (31) que foi informado, com base na inteligência israelense, de que drones vindos de Cuba poderiam ter como alvo sua propriedade no sul da Flórida, mas minimizou o perigo potencial. “Não é perigoso, desde que saibamos disso”, afirmou. “Temos uma excelente defesa. Se não soubéssemos disso, teria sido perigoso. Mas nós sabíamos”, acrescentou Trump. A reportagem da NBC News não forneceu detalhes sobre a informação recebida. A Reuters notici",
+   "date": "2026-12-31T20:44:03Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "c5dba2d6a8a64e26",
+   "title": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+   "summary": "O presidente do PSD , Gilberto Kassab , agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes ( PL -TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/2026 - 18h00)",
+   "date": "2026-12-31T21:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "6cd9d6dabccacf22",
+   "title": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
+   "summary": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência adquirido por Israel. Leia mais (12/31/2026 - 18h03)",
+   "date": "2026-12-31T21:03:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "1906333cda67673f",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+   "summary": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
+   "date": "2026-12-31T20:56:00Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T20:47:40Z",
+ "ultimo_ciclo": "2026-12-31T21:10:47Z",
  "rejeitados": [
-  {
-   "em": "2026-12-17T18:49:13Z",
-   "titulo": "Projeto que favorece produtor rural pode elevar alíquota da CBS em 0,5 ponto percentual, diz Durigan",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
   {
    "em": "2026-12-17T20:18:59Z",
    "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
@@ -8280,6 +8230,14 @@
     "[grave] corpo_pt[4]: O ano \"2027\" não aparece nas fontes; elas apenas mencionam a elevação a partir de janeiro, sem especificar o ano.",
     "[grave] anote_pt[0]: A fonte indica apenas \"até o dia 10 de janeiro\" sem definir o ano; o ano 2027 não está confirmado.",
     "após correção: anote_pt: evento com data já passada (2026-01-10T00:00:00-03:00) apresentado como próximo passo"
+   ]
+  },
+  {
+   "em": "2026-12-31T21:10:47Z",
+   "titulo": "Governo de São Paulo sanciona orçamento de R$ 411,2 bilhões para 2027",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "InfoMoney"
    ]
   }
  ],
