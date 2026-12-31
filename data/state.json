@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 200,
+  "chamadas": 204,
   "com_busca": 26,
   "por": {
    "triagem|groq": [
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    39,
-    749490,
-    487289
+    40,
+    770796,
+    500918
    ],
    "verificar|lite": [
-    27,
-    281623,
-    43319
+    28,
+    293327,
+    44792
    ],
    "redigir|lite": [
-    26,
-    965425,
-    133516
+    27,
+    1010085,
+    136352
    ],
    "ampliar|lite": [
     10,
@@ -70,9 +70,9 @@
     140
    ],
    "revisar|flash": [
-    8,
-    267934,
-    11904
+    9,
+    307767,
+    12726
    ],
    "revisar|lite": [
     3,
@@ -140,21 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "6cc9ae1f2f21b132": "2026-12-27T21:17:33Z",
-  "99a8a7eb075d0dad": "2026-12-27T21:17:33Z",
-  "278a9bd690951127": "2026-12-27T21:17:34Z",
-  "a67f7de882b4f9c1": "2026-12-27T21:17:34Z",
-  "009ff4457f6beaca": "2026-12-27T21:17:34Z",
-  "8027d214aca08bdd": "2026-12-27T21:17:34Z",
-  "a7ee8d1e4354dd8e": "2026-12-27T21:17:34Z",
-  "6aff819ecccbbf63": "2026-12-27T21:17:34Z",
-  "15f9bcab79a77aa3": "2026-12-27T21:17:34Z",
-  "6a04ecb1389f9397": "2026-12-27T21:17:35Z",
-  "6df533220fb80eed": "2026-12-27T21:17:35Z",
-  "f9ecd9a2764d5d2b": "2026-12-27T21:17:36Z",
-  "bbbedf5730ba1a30": "2026-12-27T21:17:36Z",
-  "2b209582da420a65": "2026-12-27T21:17:36Z",
-  "b7850956af89382e": "2026-12-27T21:17:36Z",
   "55cff1f46ae97965": "2026-12-27T22:17:28Z",
   "4344ecc6a6e51af2": "2026-12-27T22:17:30Z",
   "9c6de16f36c6259c": "2026-12-27T22:17:30Z",
@@ -6391,7 +6376,39 @@
   "1906333cda67673f": "2026-12-31T21:10:34Z",
   "10912b6190cfe944": "2026-12-31T21:10:34Z",
   "b87586cefccdabb6": "2026-12-31T21:10:34Z",
-  "f58aa5c8e53a9aa8": "2026-12-31T21:10:34Z"
+  "f58aa5c8e53a9aa8": "2026-12-31T21:10:34Z",
+  "19c9035eb5a39a0c": "2026-12-31T21:17:29Z",
+  "2f96f4cd041b860a": "2026-12-31T21:17:32Z",
+  "13f3eff7ee1df158": "2026-12-31T21:17:32Z",
+  "9ded6ef64b9cc3fb": "2026-12-31T21:17:32Z",
+  "0c1c11903dd0c1ac": "2026-12-31T21:17:32Z",
+  "979ac1eb856ab548": "2026-12-31T21:17:32Z",
+  "cd06e22f164fe39d": "2026-12-31T21:17:32Z",
+  "68439d16fca03fce": "2026-12-31T21:17:32Z",
+  "f05eb405aec0e48e": "2026-12-31T21:17:33Z",
+  "7cb3b8268f8483f5": "2026-12-31T21:17:33Z",
+  "9955c65b9811c1a7": "2026-12-31T21:17:33Z",
+  "bc3fc2a896df1976": "2026-12-31T21:17:33Z",
+  "a235820a9af71b82": "2026-12-31T21:17:33Z",
+  "cbf9d66422499a8c": "2026-12-31T21:17:33Z",
+  "fdb2d9ba41d10761": "2026-12-31T21:17:33Z",
+  "3b1e7b42b9df46a0": "2026-12-31T21:17:33Z",
+  "8fd1aad9d6d8126a": "2026-12-31T21:17:34Z",
+  "c2eb7c0c174bba71": "2026-12-31T21:17:34Z",
+  "3707d18742e9ef73": "2026-12-31T21:17:34Z",
+  "ecd3323a8b89661c": "2026-12-31T21:17:34Z",
+  "296460ba8ed6deab": "2026-12-31T21:17:34Z",
+  "7bfb1f63b664c66f": "2026-12-31T21:17:34Z",
+  "9f5f00420c522e82": "2026-12-31T21:17:34Z",
+  "7d681e281f049c25": "2026-12-31T21:17:34Z",
+  "ed79a3581b25879b": "2026-12-31T21:17:34Z",
+  "f1f52a702b282f51": "2026-12-31T21:17:34Z",
+  "2b7ad56d43e15f6f": "2026-12-31T21:17:34Z",
+  "2642f72495c35dfb": "2026-12-31T21:17:34Z",
+  "5627bd72d54d8f82": "2026-12-31T21:17:34Z",
+  "5b8c38b764757c49": "2026-12-31T21:17:34Z",
+  "f37c5cb98853e215": "2026-12-31T21:17:34Z",
+  "a0fcd6975eeffbd9": "2026-12-31T21:17:34Z"
  },
  "pool": [
   {
@@ -6419,18 +6436,6 @@
    "region": "mundo"
   },
   {
-   "id": "c5dba2d6a8a64e26",
-   "title": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
-   "summary": "O presidente do PSD , Gilberto Kassab , agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes ( PL -TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/2026 - 18h00)",
-   "date": "2026-12-31T21:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6cd9d6dabccacf22",
    "title": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
@@ -6443,19 +6448,19 @@
    "region": "mundo"
   },
   {
-   "id": "1906333cda67673f",
-   "title": "Lula excludes former environment minister from new cabinet",
-   "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
-   "summary": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
-   "date": "2026-12-31T20:56:00Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
+   "id": "fdb2d9ba41d10761",
+   "title": "'History shall judge': Macron defends his record in last New Year speech",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN051ZGxCWUluc3pjWmhFeEZQb1FsZTdaOUNjVC1IQ2pLR21PQ09KRGhCUUlWNnI0YjJHWHVYM1VxeVVSUXhaMWhZam43M2NSSGVjcF9MeFZZSHowR09SNEplSnI0YXZUeTJ4S05kMGxSUXgyRXlhb3JvbDJ1WGxiemRPMjFPVUdwS29PYWlpV2hDcEl2STBSbXZWTXFWWUN4dk9VNzBRYm1FM2lG?oc=5",
+   "summary": "'History shall judge': Macron defends his record in last New Year speech Reuters",
+   "date": "2026-12-31T20:49:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T21:10:47Z",
+ "ultimo_ciclo": "2026-12-31T21:18:09Z",
  "rejeitados": [
   {
    "em": "2026-12-17T20:18:59Z",
@@ -8243,9 +8248,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 793,
+  "total": 794,
   "dia": "2026-12-31",
-  "hoje": 42
+  "hoje": 43
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8314,12 +8319,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T20:19:17Z",
-   "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T21:09:26Z",
    "titulo": "Canadá aprova suporte de US$ 3,15 bi para orçamento ucraniano em 2027",
@@ -10709,6 +10708,15 @@
     "[leve] corpo_en: Uso de vírgula decimal em texto em língua inglesa em vez de ponto decimal (0.4246, 0.2124, 0.2122).",
     "[leve] corpo_pt: O material indica a data-limite precisa estabelecida pela companhia (29 de dezembro de 2027)."
    ]
+  },
+  {
+   "em": "2026-12-31T21:18:09Z",
+   "titulo": "Morre Maurício Schulman, ex-presidente da Eletrobras, aos 94 anos em Curitiba",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: A profissão/formação de engenheiro não consta no material fornecido nem nos fatos confirmados da checagem para Maurício Schulman (o termo aparecia na matéria sobre Altino Ventura Filho).",
+    "[grave] linha_fina_en: A menção a engenheiro (engineer) não possui respaldo no material fornecido sobre Maurício Schulman."
+   ]
   }
  ],
  "ralos": {},
@@ -11550,6 +11558,30 @@
      "fonte": "Valor Econômico",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRTFaYlRLa2Q3MzVZWnNReTV1TnVrY0JGNHlCVlZVQzQta1htMGU5TjdUQVZpRndMYmg1dTM2elBhTEUzOFEyY2tyS05FTHU4azUycWVqTHN3X0dnNWE2LVJiN29QaHphV2NaZ1BMeVB4Z0dZWERkS2U0US1YQmI3R2JJdkx5NkdRVjk3cVV3bVJOc2RiTnZKRjFLZ0pVNHlYNURGVGV5ZHlNVTJQMjhDT3BfMzJUeGYzOHpLdGhDQ2RSQVAwWThhN2x3azZrdHVIMURLTzRzd9IB5gFBVV95cUxQMXhITVJlREN5VlJXekMwaE9ORndzOWxNS01NVlExQTdQNUlUMF9pRHgwM0ZJZy16alhXeWhRRnlEejkyam1aNGhlcjR4OVBhU2ZoSHlvYkFTLXo3NGJ1d1Q3ODJGUWFMSnRXYjItMWpxWGMyUFV1cXFVVXBER2VkT1NqSlpLaXItLWxLOVhQa2Jsak1BOVBuaE04WTJpMEl2OHozSnhtNFVIMXRQTzZJeGxCaVd2dkFlQktkMWZlVHBFdURSSG11NjNFZjFjc1diQjlQU1NNWGg0VU1TY0VtcTRXXzd4UQ?oc=5",
      "resumo": "Lula deixa de fora do governo chapa de ex-ministros que foi para o ‘sacrifício’ em SP Valor Econômico",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
+     "fonte": "Folha Poder",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+     "resumo": "O presidente do PSD , Gilberto Kassab , agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes ( PL -TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/2026 - 18h00)",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Lula excludes former environment minister from new cabinet",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+     "resumo": "The Brazilian president said environmentalist Marina Silva was &#039;tired&#039;, an assessment she disputes.",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkxZOU5TRmV2OE0zRTYwQlZ0SGItSmhSc1lyeU1UTVV6Yi1ybElBLWp4RzVMeGxSUDhDdlN3TzE3a1V2dmdtU2hWeXVKZHhWQURZam93SHp2ZmtKZ1hQVDZDR1ZCLVBNWUpsOTJCXzhqU3pDc2lQa0tHU3RWRFp1dUdYX216dzRUaVFqcDQ4eU5yMU8tTllmOHdSZElFdEZ5ejNDUWhyeWFHZFMtRkZkRnRTUWpIOGxwWERuaTkyLWQtZ9IB0AFBVV95cUxNOWZMX3VOY1FnT0hYWWctTUNOUzFVLUVGR1dsSElNNGRjbWswQ3V5M1o5clBabmpCM3c1WjhGeG9rZVRnVVNRelF2Z2RYZTBlQVAtX2FuYW9Zb3g4LVFyaVJKVnctbzBsdVVEMkpsaUtKUGdJUXdIblNNS3NOamhiQ2EyNWNOOVNJZTFqSHl6dEdUeTdsMkRnSXd4NG9VTEY5VVpBRHVySXhVeFRMVVFPMHA4bDhVQ25uTUdQbHczM3pLV2F1emZ4Wk95R2EyMlIx?oc=5",
+     "resumo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília Valor Econômico",
      "rel": 6,
      "outras": []
     }
