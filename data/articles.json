@@ -98420,6 +98420,12 @@
     "titulo": "Cotações de fechamento",
     "url": "https://finance.yahoo.com/quote/%5EBVSP/",
     "tipo": "checagem"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "B3 fecha nesta quinta e pregão só volta em 4 de janeiro",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzB4cERlQjZXdWVUZER2MldFaEpEYUctQW9Ha0VLUzY0UmJSYUhjMGRfaU9scXpGQlQ1UTdyX0VxcTNxdGE3NDl4NDhoNjR5cHZsUGR5dnhGaWFCWExWX19MdGg2d0tXV1JwTFNkYjEtYlFvQ2FEVllBdnhoU1Iyb3lR?oc=5",
+    "tipo": "noticia"
    }
   ],
   "comentario": null,
@@ -101235,6 +101241,488 @@
     "nome": "Portal ABC do ABC",
     "titulo": "Receita liga 60 fundos de R$ 38,3 bi a lavagem de dinheiro",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CTUZYNkQ1bUs0TmJrc2N1aWJpanliZ1Qwc3R6TUtxUTI0a2pST2pzSGRQbl9waEJaMnN0R0dwQXJtOEtJN2xZNUd3VVdKMDZ0dDVMd2dnWFpOTkw4Ry05N01nVnlKOW15Q3dwOUpiRFNaVExQaWpicTRKdnk?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "divida-publica-federal-sobe-para-r-9-67--0b35b0",
+  "slug": "divida-publica-federal-sobe-para-r-9-67-trilhoes-e-avanca-1-82-em-nove-0b35b0",
+  "publicado_em": "2026-12-31T20:20:15Z",
+  "atualizado_em": "2026-12-31T20:20:15Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "juros",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Brasil e Tesouro Nacional",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Dívida pública federal sobe para R$ 9,67 trilhões e avança 1,82% em novembro",
+   "linha_fina": "O endividamento do setor público consolidado atingiu 83,6% do Produto Interno Bruto no mesmo mês, segundo dados oficiais.",
+   "corpo": [
+    "A dívida pública federal registrou alta de 1,82% em novembro, alcançando R$ 9,67 trilhões, impulsionada por novas emissões de títulos e pela incidência de juros, conforme informou o Tesouro Nacional.",
+    "De acordo com dados divulgados pelo Banco Central, o endividamento do setor público consolidado subiu para 83,6% do Produto Interno Bruto (PIB) no penúltimo mês do ano, o que equivale a R$ 13,11 trilhões. O patamar representa o maior nível registrado desde março de 2021, quando o indicador somava 85,1% do PIB.",
+    "O setor público consolidado apresentou um déficit primário de R$ 12,4 bilhões em novembro. Na desagregação do resultado, o governo federal registrou saldo negativo de R$ 10,16 bilhões, enquanto as empresas estatais apresentaram déficit de R$ 2,39 bilhões. Na direção oposta, estados e municípios registraram saldo superavitário de R$ 148 milhões."
+   ],
+   "por_que_importa": "O crescimento da dívida pública e os déficits fiscais elevados pressionam os prêmios de risco no mercado financeiro e encarecem o custo de financiamento do governo. Esse cenário eleva as taxas de juros de longo prazo e reduz a margem de manobra para investimentos públicos e estabilidade econômica.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "O déficit primário ocorre quando as receitas do governo com tributos e impostos ficam abaixo das despesas, sem contabilizar o pagamento dos juros da dívida pública."
+   ],
+   "contexto": [
+    "A dívida bruta do governo geral acumula alta de 11,9 pontos percentuais desde dezembro de 2022.",
+    "O Fundo Monetário Internacional (FMI), utilizando metodologia internacional que engloba títulos públicos na carteira do Banco Central, estimou o endividamento brasileiro em 96,3% do PIB em novembro."
+   ]
+  },
+  "en": {
+   "titulo": "Federal public debt rises to R$ 9.67 trillion and grows 1.82% in November",
+   "linha_fina": "Consolidated public sector indebtedness reached 83.6% of Gross Domestic Product in the same month, according to official data.",
+   "corpo": [
+    "The federal public debt increased by 1.82% in November, reaching R$ 9.67 trillion, driven by new debt issuances and interest expenses, according to the National Treasury.",
+    "According to data released by the Central Bank, the consolidated public sector indebtedness rose to 83.6% of the Gross Domestic Product (GDP) in November, equivalent to R$ 13.11 trillion. This level represents the highest reading since March 2021, when the indicator stood at 85.1% of GDP.",
+    "The consolidated public sector posted a primary deficit of R$ 12.4 billion in November. The federal government registered a negative balance of R$ 10.16 billion, while state-owned enterprises posted a deficit of R$ 2.39 billion. Conversely, states and municipalities recorded a surplus of R$ 148 million."
+   ],
+   "por_que_importa": "The growth of public debt and high fiscal deficits increase risk premiums in financial markets and raise the government's financing costs. This environment drives up long-term interest rates and reduces the fiscal space for public investments and economic stability.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "The primary deficit occurs when government revenues from taxes fall short of expenditures, excluding the payment of public debt interest."
+   ],
+   "contexto": [
+    "General government gross debt has accumulated an increase of 11.9 percentage points since December 2022.",
+    "The International Monetary Fund (IMF), using an international methodology that includes public bonds in the Central Bank's portfolio, estimated Brazil's indebtedness at 96.3% of GDP in November."
+   ]
+  },
+  "chapeu": {
+   "pt": "Contas Públicas",
+   "en": "Public Accounts"
+  },
+  "empresa": null,
+  "tags": [
+   "divida-publica",
+   "contas-publicas",
+   "tesouro-nacional",
+   "banco-central",
+   "deficit-primario"
+  ],
+  "entidades": [
+   "Tesouro Nacional",
+   "Banco Central",
+   "FMI"
+  ],
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "www.gov.br",
+    "titulo": "Juros dos títulos da dívida pública caem em novembro — Ministério da Fazenda",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHQxSHRud203dUNLcHgwWHpVbFZqSjBOT1A2WnZGaUd5c0FKekRGTUMzYjd1a3J0M0tuUFh5amNaYk5jVmd3ZE50WlVaSHZkZHdBb2hFUzlyclhZRlFLRkt5SW9NTkQyZmxybG03bHhhbVhSOFJESEg2NXRjd2ZiQmw2RXVjV3BuaGZ6NGdSMkdBREtDaTlsd2ZUandZTWZTWWJmeFlOc3V1VTNyeUxZeVo5dkdLZ1dI?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Tribuna do Sertão",
+    "titulo": "Dívida pública federal sobe 1,82% em novembro e chega a R$ 9,67 trilhões",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMXo0RUhIclJ2R2s3WDFzT3RMc1A1WVZMN3hsMlN3bDgybk1VUC1sZndnNWZrOVlnM05vOUh3UTFhN1lDOENtQUZ0bzVncmtOckV2UmV0OWtHTkR5TFEtZFI1LUJaWWpOWmFLTHQ2UUlXbzNMRE9jaDI5VnBkSDlpSFNxYVljSGlWMVJWOFBSWmxvWjlXSGJqdzhhbWhkeGNiSlpkU1RKdFQ1dUFJSXNOZGNoamlOelR0aGllb1dOZC13WEtjZjRv?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Portal Terra da Luz",
+    "titulo": "Economia: Dívida federal sobe a R$ 9,67 trilhões Alta de 1,82% em novembro foi puxada por novas emissões e juros, segundo o Tesouro Nacional",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnNfdm8tdDZyc2wyOGZvOXBpUk1hS1lUZnJ4dy1HSGdWYVNVMl85OEpJSnA0RXRhb0dtZjJrSnIzcV9uVWZvOXhzMHJ0NkpKYVJGWTF3aGU4UFZsQUwweG40WGFBN3VWVmItUGp1d1VfTTAtMWd1UEtsd3JSU0JIY1ZZVDFWREhnLW1IMWVKN1JXN3FJQ0swNTZaTlE?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "governo-brasileiro-abre-mercados-na-arge-5de7c3",
+  "slug": "governo-brasileiro-abre-mercados-na-argelia-namibia-gabao-e-costa-rica-5de7c3",
+  "publicado_em": "2026-12-31T20:20:45Z",
+  "atualizado_em": "2026-12-31T20:20:45Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "cadeia_global",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Governo brasileiro abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
+   "linha_fina": "Negociações sanitárias e fitossanitárias permitem que o agronegócio nacional exporte novos produtos agropecuários para os quatro países.",
+   "corpo": [
+    "O governo brasileiro concluiu negociações sanitárias e fitossanitárias com autoridades da Argélia, da Namíbia, do Gabão e da Costa Rica, viabilizando a exportação de novos produtos agropecuários para esses mercados, segundo nota conjunta do Ministério da Agricultura e Pecuária e do Ministério das Relações Exteriores.",
+    "A Argélia autorizou a importação de feno do Brasil, somando-se à recente liberação de grãos secos de destilaria de milho para alimentação animal. O país africano, com população de cerca de 48 milhões de habitantes, importou US$ 2 bilhões em produtos agropecuários brasileiros em 2025, com ênfase em proteínas animais, açúcar, milho e soja.",
+    "Para a Namíbia, o governo brasileiro obteve aval para embarcar malte de cevada, inserindo fornecedores nacionais na cadeia produtiva da indústria cervejeira local. Com cerca de 3 milhões de habitantes, o mercado namibiano importou mais de US$ 17,9 milhões em produtos agropecuários do Brasil no ano anterior, destacando proteínas animais, produtos florestais e algodão.",
+    "O Gabão permitiu a entrada de ovos férteis e pintos de um dia, criando oportunidades para o setor de genética avícola brasileiro em um mercado de 2,6 milhões de habitantes. O país africano comprou mais de US$ 105 milhões em produtos agropecuários do Brasil em 2025, com foco em proteínas animais, pescados e produtos florestais.",
+    "A Costa Rica abriu espaço para a importação de uvas frescas, medida que visa diversificar as exportações brasileiras de frutas para a América Central. O país costarriquenho, com aproximadamente 5,2 milhões de habitantes, importou mais de US$ 137 milhões em produtos agropecuários brasileiros no ano passado, englobando cereais, farinhas, preparações, produtos florestais e rações para animais."
+   ],
+   "por_que_importa": "A abertura de novos mercados amplia as opções de destino para os produtos do agronegócio brasileiro, reduzindo a dependência de compradores tradicionais e oferecendo rotas alternativas de escoamento em caso de oscilações na demanda global.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Acordos sanitários e fitossanitários são negociações técnicas entre governos para garantir que os produtos agropecuários atendam às normas de saúde animal, vegetal e de segurança alimentar exigidas pelo país importador."
+   ],
+   "contexto": [
+    "Com as novas autorizações, o agronegócio brasileiro acumula 742 aberturas de mercado desde o início de 2023, no terceiro mandato do governo Lula."
+   ]
+  },
+  "en": {
+   "titulo": "Brazilian government opens markets in Algeria, Namibia, Gabon, and Costa Rica",
+   "linha_fina": "Sanitary and phytosanitary negotiations allow the national agribusiness sector to export new agricultural products to the four countries.",
+   "corpo": [
+    "The Brazilian government concluded sanitary and phytosanitary negotiations with authorities from Algeria, Namibia, Gabon, and Costa Rica, enabling the export of new agricultural products to these markets, according to a joint statement from the Ministry of Agriculture and Livestock and the Ministry of Foreign Affairs.",
+    "Algeria authorized the import of hay from Brazil, adding to the recent clearance of dried distillers grains from corn for animal feed. The African nation, with a population of about 48 million, imported $2 billion in Brazilian agricultural products in 2025, with an emphasis on animal proteins, sugar, corn, and soy.",
+    "For Namibia, the Brazilian government secured approval to ship barley malt, inserting national suppliers into the local brewing industry's supply chain. With roughly 3 million inhabitants, the Namibian market imported over $17.9 million in agricultural goods from Brazil the previous year, highlighting animal proteins, forestry products, and cotton.",
+    "Gabon permitted the entry of hatching eggs and day-old chicks, creating opportunities for the Brazilian poultry genetics sector in a market of 2.6 million people. The African country purchased more than $105 million in agricultural products from Brazil in 2025, focusing on animal proteins, fish, and forestry products.",
+    "Costa Rica opened its market to the import of fresh grapes, a measure aimed at diversifying Brazilian fruit exports to Central America. The Costa Rican nation, with approximately 5.2 million inhabitants, imported over $137 million in Brazilian agricultural products last year, encompassing cereals, flours, preparations, forestry products, and animal feed."
+   ],
+   "por_que_importa": "The opening of new markets expands destination options for Brazilian agribusiness products, reducing reliance on traditional buyers and offering alternative distribution routes during shifts in global demand.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Sanitary and phytosanitary agreements are technical negotiations between governments to ensure that agricultural products meet the animal, plant health, and food safety standards required by the importing country."
+   ],
+   "contexto": [
+    "With the new authorizations, Brazilian agribusiness has accumulated 742 market openings since the beginning of 2023, under the third term of the Lula administration."
+   ]
+  },
+  "chapeu": {
+   "pt": "Agronegócio",
+   "en": "Agribusiness"
+  },
+  "empresa": null,
+  "tags": [
+   "agro",
+   "exportacao",
+   "agricultura",
+   "algeria",
+   "namibia",
+   "gabao"
+  ],
+  "entidades": [
+   "Ministério da Agricultura e Pecuária",
+   "Ministério das Relações Exteriores",
+   "Argélia",
+   "Namíbia",
+   "Gabão",
+   "Costa Rica",
+   "Luiz Inácio Lula da Silva"
+  ],
+  "foto": {
+   "id": "porto-conteineres",
+   "arquivo": "porto-conteineres.jpg",
+   "temas": [
+    "economia",
+    "mercados",
+    "geopolitica"
+   ],
+   "descricao": "Porto com guindastes e contêineres (comércio exterior, exportações)",
+   "credito": "Foto: Claus Bunks aka Afrobrasil on flickr / Wikimedia Commons (CC BY 3.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Port_Santos.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+    "url": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHFHX0hxaGVIUHUtYm0ydC1ZS1R6QXhGdGg5SmpMNXM3aW90WjVDTUIxV1R6ckp1UHhRc01VeC16ZUNTcUtEWkZFZDY3N2czTllqQVdVQ3JvbWZWN3NWWFdneTdmSWlVS3BPTTNOTUI0TnVmeVZKaXBYQ0tzc0pjOTdhekR1TkE5NTNxZUtrSktzcFhQUWNxaXZaZkxwTlpJUmYwVERlWU4zVlVaSjVZLXp30gG3AUFVX3lxTE1fYUtFbkx3aGFmY0RoTkhDTDU1aVlaQXNPQ2ZCbENsN0hkZlRTWUNMN1QyTWstZlk4Q25DN3BHWWlUSzNKSE1hTGhuM2FpV3p2ZlpneWFlWktFWnJDMXhaQTRFSkZiNE9PZ09vNmNQZks5S3hRM2xuSGVyUEx4YjRvVEItOFV1WE8wZDV5T3dyaUtuZzdBSlZJaV9DQVl1SVY5WVNCaVdCNm1xYTZkQWpXZTVpN0hqZw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Canal Rural",
+    "titulo": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUg5NGlNbHpjckpNMDZsOXo0LXRybW5QTnlJS0o4VmxSVlA3ZlM0NXF5NURsZTVVNnJrdXlFcG1jNlF6TnJReW1TdkpnV3FsTko3anJYbzBpMFQ0U19ET0o3Mm1EdXU2T3FYT1hqbjZYczZXcHBaeTlvek5NbzZZZ3hIVW9faVNQd1cwVVdMRnpGbDJIamxweUoxcU1fQ1E?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "raizen-tem-notas-de-credito-elevadas-pel-d2e3cc",
+  "slug": "raizen-tem-notas-de-credito-elevadas-pela-s-p-e-programa-pagamento-ant-d2e3cc",
+  "publicado_em": "2026-12-31T20:21:32Z",
+  "atualizado_em": "2026-12-31T20:21:32Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "SpaceMoney e Guia do Investidor",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Raízen tem notas de crédito elevadas pela S&P e programa pagamento antecipado de dívida",
+   "linha_fina": "Classificações foram elevadas após saída da recuperação extrajudicial; companhia também comunicou quitação de R$ 3 bilhões.",
+   "corpo": [
+    "A Raízen informou ao mercado a elevação de suas classificações de risco pela S&P Global Ratings, após a conclusão do processo de recuperação extrajudicial e a renegociação de passivos. Na escala global, a nota corporativa da companhia avançou de 'SD' para 'BB-', enquanto na escala nacional o rating passou para 'brAA', ambos com perspectiva estável.",
+    "Em fato relevante divulgado, a empresa também detalhou o pagamento antecipado de R$ 3 bilhões da dívida financeira reestruturada da Raízen Energia, agendado para o dia 7 de janeiro de 2027. O montante será distribuído de forma proporcional entre os papéis com vencimento em 2033, sem a incidência de prêmio de resgate ou multa adicional para a companhia.",
+    "A S&P atribuiu ainda a nota 'BB-' aos novos títulos de dívida sênior emitidos pela empresa com vencimento previsto para 2034. As classificações refletem a reestruturação financeira recente do grupo, que envolveu um montante expressivo de obrigações e alterou a estrutura de capital e o perfil de endividamento de longo prazo.",
+    "O comunicado não detalhou a origem exata dos recursos utilizados para a quitação antecipada nem o impacto contábil específico no resultado da companhia. Antes da conclusão da reestruturação, a dívida líquida consolidada da empresa somava R$ 58,65 bilhões no encerramento de setembro."
+   ],
+   "por_que_importa": "A melhora nas notas de crédito e a antecipação de passivos alteram o perfil de risco financeiro de grandes empresas do setor sucroenergético, influenciando a percepção de credores e as condições futuras de captação de recursos no mercado de capitais.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Origem exata dos recursos utilizados para realizar o pagamento antecipado de R$ 3 bilhões.",
+    "Efeito contábil detalhado da operação no resultado financeiro da companhia."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-07T00:00:00-03:00",
+     "texto": "Pagamento antecipado de R$ 3 bilhões da dívida reestruturada da Raízen Energia, sem incidência de prêmio."
+    }
+   ],
+   "entenda": [
+    "Inadimplência seletiva ('SD'): Categoria utilizada por agências de classificação para indicar que uma empresa entrou em default em parte de suas obrigações, mas continuou honrando outras.",
+    "Rating ('classificação de risco'): Avaliação emitida por agências especializadas sobre a capacidade e a disposição de uma empresa ou governo de honrar seus compromissos financeiros."
+   ],
+   "contexto": [
+    "O plano de recuperação extrajudicial concluído em dezembro envolveu a renegociação de cerca de R$ 65 bilhões em obrigações financeiras da companhia.",
+    "As classificações de risco corporativo servem como parâmetros para investidores e instituições financeiras avaliarem a capacidade de pagamento e a solidez de emissores no mercado."
+   ]
+  },
+  "en": {
+   "titulo": "Raízen Sees Credit Ratings Upgraded by S&P and Schedules Debt Prepayment",
+   "linha_fina": "Ratings were upgraded following exit from extrajudicial recovery; company also announced early debt payment of R$ 3 billion.",
+   "corpo": [
+    "Raízen announced that S&P Global Ratings has upgraded its corporate credit ratings following the conclusion of its extrajudicial recovery process and debt renegotiation. On the global scale, the company's rating moved from 'SD' to 'BB-', while on the national scale it advanced to 'brAA', both with a stable outlook.",
+    "In a material fact filing, the company also detailed the early prepayment of R$ 3 billion in restructured financial debt of Raízen Energia, scheduled for January 7, 2027. The funds will be distributed proportionally among debt instruments maturing in 2033, without any prepayment penalty or additional fees for the company.",
+    "S&P also assigned a 'BB-' rating to the company's newly issued senior debt securities maturing in 2034. These ratings reflect the recent financial restructuring, which involved a significant volume of liabilities and altered the corporate capital structure and long-term debt profile.",
+    "The filing did not disclose the exact origin of the funds used for the early prepayment nor the specific accounting impact on the company's earnings. Prior to the restructuring rollout, the consolidated net debt stood at R$ 58.65 billion as of September."
+   ],
+   "por_que_importa": "Credit rating upgrades and liability management alter the financial risk profile of major energy and agricultural firms, influencing creditor perceptions and future funding terms.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Exact origin of the funds utilized for the R$ 3 billion early debt prepayment.",
+    "Detailed accounting impact of the transaction on the company's financial results."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-07T00:00:00-03:00",
+     "texto": "Early prepayment of R$ 3 billion in restructured debt by Raízen Energia, without penalties."
+    }
+   ],
+   "entenda": [
+    "Selective Default ('SD'): A rating category used by agencies to indicate that an issuer has selectively defaulted on specific obligations while continuing to service others.",
+    "Credit Rating: An evaluation by specialized agencies regarding the creditworthiness and capacity of a borrower to meet financial obligations."
+   ],
+   "contexto": [
+    "The extrajudicial recovery plan finalized in December involved the renegotiation of approximately R$ 65 billion in financial obligations.",
+    "Corporate credit ratings serve as benchmarks for investors and financial institutions to assess repayment capacity and credit risk."
+   ]
+  },
+  "chapeu": {
+   "pt": "RAIZ4 · Fato relevante",
+   "en": "RAIZ4 · Material Fact"
+  },
+  "empresa": "RAIZ4",
+  "tags": [
+   "raizen",
+   "mercado",
+   "divida",
+   "credito",
+   "energia"
+  ],
+  "entidades": [
+   "Raízen",
+   "S&P Global Ratings",
+   "Raízen Energia",
+   "Lorival Nogueira Luz Jr."
+  ],
+  "foto": {
+   "id": "usina-itaipu",
+   "arquivo": "usina-itaipu.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Usina hidrelétrica de Itaipu vista do alto (energia)",
+   "credito": "Foto: Jonas de Carvalho / Wikimedia Commons (CC BY-SA 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Itaipu_geral.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Guia do Investidor",
+    "titulo": "Raízen (RAIZ4) recebe notas B3 e BB.br após corte da dívida",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0ZUczMwUEdyamJUcjkzSklCUGdjN3g5dTJqLTRNMjd3YnI0OXBPd3dkSHFTNFpMcDJkWkR3Ymd0U21KaU1laWljMElQZXNVYjV5dTVuMmQxY3pSZUljckgxaDlxXzNId3pzTldoLUtqY2UtWVpYdmpXQ29DUTMwR05kYm81RWV1WGc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Moody’s eleva Raízen Energia a BB.br com perspectiva estável",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUm1NRzJMa3praEJmZ0NvWFVoY195aVpxUDVybm9od2tRT2JMdk5qYm1rREZ6Vm1LOFZhU2pERXZTN2xNYU5kRWxibFVlYllOTDQ4ZVZiTEF1b2IzS3FBaUZ2VzNHSUl1MVdxTnViaWNERXZyekYzeXVHclQ3VHBVQW5Vem03bTc1RGh0N1VfY0taNDIxQ2tZTVZR?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "santander-brasil-detalha-leilao-de-troca-a224d9",
+  "slug": "santander-brasil-detalha-leilao-de-troca-de-acoes-e-prio-aprova-divide-a224d9",
+  "publicado_em": "2026-12-31T20:22:30Z",
+  "atualizado_em": "2026-12-31T20:22:30Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Santander Brasil detalha leilão de troca de ações e PRIO aprova dividendos",
+   "linha_fina": "Banco espanhol marca leilão para permuta de ações de minoritários por BDRs em janeiro, enquanto petroleira define distribuição bilionária.",
+   "corpo": [
+    "O Santander Brasil informou os detalhes da oferta pública voluntária voltada aos acionistas minoritários, que representam cerca de 10% do capital da instituição. A operação prevê a troca de ações e units por certificados de depósito de ações lastreados em papéis do grupo controlador espanhol. O leilão na B3 está marcado para o dia 28 de janeiro de 2027, às 15h, sem exigência de um nível mínimo de aceitação.",
+    "De acordo com o edital, a relação de troca estabelece 0,4246 BDR por unit, 0,2124 BDR por ação ordinária e 0,2122 BDR por ação preferencial do banco brasileiro. Os acionistas interessados devem se habilitar por meio de suas corretoras até as 18h do dia 27 de janeiro de 2027, sendo que quem optar por não participar ou perder o prazo terá um período adicional de até 1º de março de 2027 para aderir.",
+    "No mesmo período, o mercado corporativo registrou movimentações de outras companhias listadas na B3. O conselho de administração da PRIO aprovou a distribuição de R$ 1,15 bilhão em dividendos brutos, com base em lucros acumulados e reservas, com pagamento programado em parcela única para o dia 21 de janeiro de 2027. A definição dos acionistas com direito ao provento ocorreu no pregão de 30 de dezembro de 2026.",
+    "A Equatorial também comunicou a aprovação da distribuição de juros sobre o capital próprio no montante total de R$ 98,91 milhões, o equivalente a R$ 0,07873102585 por ação ordinária, com exclusão das ações em tesouraria e prazo de pagamento estipulado até o final de dezembro de 2027. Já a Cosan realizou o pagamento de juros de debêntures da sua décima emissão, totalizando R$ 105,71 milhões para os títulos de duas séries.",
+    "No setor de infraestrutura e siderurgia, a CSN e sua subsidiária CSN Steel firmaram contrato para a venda de todas as ações da siderúrgica alemã Stahlwerk Thüringen para a controladora do grupo espanhol Megasa. A operação atribui à empresa um valor de negócio de 550 milhões de euros e aguarda apenas a última aprovação regulatória para ser concluída."
+   ],
+   "por_que_importa": "Operações societárias e pagamentos de proventos alteram a alocação de capital e a liquidez dos acionistas em companhias de capital aberto.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Aprovação regulatória final para a conclusão da venda da siderúrgica alemã Stahlwerk Thüringen pela CSN.",
+    "Ajustes eventuais no valor final dos ativos da transação da CSN e na distribuição da PRIO conforme o programa de recompra."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-21T00:00:00-03:00",
+     "texto": "Pagamento de dividendos da PRIO aos acionistas elegíveis."
+    },
+    {
+     "quando": "2027-01-27T18:00:00-03:00",
+     "texto": "Limite para habilitação de acionistas do Santander Brasil nas corretoras para o leilão."
+    },
+    {
+     "quando": "2027-01-28T15:00:00-03:00",
+     "texto": "Leilão de troca de ações e units do Santander Brasil na B3 (São Paulo)."
+    }
+   ],
+   "entenda": [
+    "BDR (Brazilian Depositary Receipt): certificado emitido no Brasil que representa ações de empresas estrangeiras.",
+    "Juros sobre o Capital Próprio (JCP): forma de remuneração aos acionistas que possui tratamento tributário específico para a companhia e para o investidor."
+   ],
+   "contexto": [
+    "A oferta do Santander mira os acionistas minoritários que detêm aproximadamente 10% do capital do banco no Brasil, oferecendo títulos negociados no exterior por meio da B3."
+   ]
+  },
+  "en": {
+   "titulo": "Santander Brasil Details Share Exchange Auction and PRIO Approves Dividends",
+   "linha_fina": "Spanish banking group schedules exchange auction for minority shares into BDRs in January, while oil company sets multibillion payout.",
+   "corpo": [
+    "Santander Brasil detailed its voluntary public offering aimed at minority shareholders, who account for about 10% of the institution's capital. The operation involves exchanging shares and units for depositary receipts backed by the Spanish parent group. The auction on the B3 stock exchange is scheduled for January 28, 2027, at 3:00 PM, with no minimum acceptance threshold required.",
+    "According to the prospectus, the exchange ratio sets 0.4246 BDR per unit, 0.2124 BDR per common share, and 0.2122 BDR per preferred share of the Brazilian bank. Interested shareholders must register through their brokers until 6:00 PM on January 27, 2027, while those who choose not to participate or miss the deadline will have an additional window until March 1, 2027, to join.",
+    "During the same period, other listed companies announced corporate updates. PRIO's board of directors approved the distribution of R$ 1.15 billion in gross dividends based on retained earnings and reserves, with payment scheduled in a single installment for January 21, 2027. Shareholders entitled to the dividend were determined by the trading session on December 30, 2026.",
+    "Equatorial also announced the approval of interest on capital totaling R$ 98.91 million, equivalent to R$ 0.07873102585 per common share, excluding treasury shares, with a payment deadline set through December 2027. Meanwhile, Cosan executed the interest payment on debentures from its tenth issuance, totaling R$ 105.71 million across two series.",
+    "In the infrastructure and steel sector, CSN and its subsidiary CSN Steel signed an agreement to sell all shares of German steelmaker Stahlwerk Thüringen to the parent company of Spain's Megasa group. The transaction values the business at € 550 million and awaits final regulatory approval."
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [
+    "Final regulatory approval for the completion of the sale of German steelmaker Stahlwerk Thüringen by CSN.",
+    "Potential adjustments to the final asset values in CSN's transaction and PRIO's distribution based on the share buyback program."
+   ],
+   "anote": [
+    {
+     "quando": "2027-01-21T00:00:00-03:00",
+     "texto": "PRIO dividend payment to eligible shareholders."
+    },
+    {
+     "quando": "2027-01-27T18:00:00-03:00",
+     "texto": "Deadline for Santander Brasil shareholders to register through brokers for the auction."
+    },
+    {
+     "quando": "2027-01-28T15:00:00-03:00",
+     "texto": "Santander Brasil share and unit exchange auction on B3 (São Paulo)."
+    }
+   ],
+   "entenda": [
+    "BDR (Brazilian Depositary Receipt): certificate issued in Brazil representing shares of foreign companies.",
+    "Interest on Capital (JCP): a form of shareholder remuneration with specific tax treatment for both the company and the investor."
+   ],
+   "contexto": [
+    "Santander's offer targets minority shareholders holding approximately 10% of the bank's capital in Brazil, offering foreign-traded instruments via B3."
+   ]
+  },
+  "chapeu": {
+   "pt": "SANB11 · Fato relevante",
+   "en": "SANB11 · Corporate Action"
+  },
+  "empresa": "SANB11",
+  "tags": [
+   "santander",
+   "prio",
+   "equatorial",
+   "cosan",
+   "csn",
+   "b3"
+  ],
+  "entidades": [
+   "Santander",
+   "Santander Brasil",
+   "PRIO",
+   "Equatorial",
+   "Cosan",
+   "CSN",
+   "Stahlwerk Thüringen",
+   "Megasa",
+   "B3"
+  ],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Santander (SANB11) paga R$ 1,25 bilhão em JCP; limite 11/01",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUhUR2E0dlg2dTVxTC0wNld0TVlyczRwcW01eHNreTBEazRzY3pEVl9wZUY1cmxaTGFHa19FN2lJQjJ0dlBzQ3BTUzVnSUczSVJ5NHZDVFJNS0oydlp6eXRKcEtSYXFmM2hGVmx5UjBmdEttV0tmSkZ1bXdfWHlGelFCYjhTUldt?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Suno - Investimentos Inteligentes",
+    "titulo": "Santander (SANB11) vai pagar R$ 1,25 bilhão em JCP; veja quem recebe e quando",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTRPQUR3Ynk1V0RUWVhMWmxWWGwwYzRXenp5RUVRTURlejFEcXowZUpLMUNnbklXUVJJdHJ6LUtRUzdHR0JPNW1zNERqangyOXpMS3M5QnZDVVVTVTFJODZrcEVSZzRnd0lXMVhHdl9KMVJfMENvRFJjQ19Uay1YdE5EV3HSAYoBQVVfeXFMUHVmYVF6N0hzczl3bmo2M3FXRXEyQjB0aUxobzZzTnI5Zm5mSEhVSUppak5rQUs0THBFenhESzd1NW1RX3lvNW05QUhTbUFUWW1KcEtFTUpVXzJCX3VhTENxbmZRZFVTcThnWUNhS2dHRl9WamtwN19DUjgtM0pMU0FlY0NpT3FPY0pn?oc=5",
     "tipo": "checagem"
    }
   ],

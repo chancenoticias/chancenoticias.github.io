@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 180,
+  "chamadas": 196,
   "com_busca": 26,
   "por": {
    "triagem|groq": [
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    35,
-    678286,
-    453185
+    37,
+    712094,
+    468858
    ],
    "verificar|lite": [
-    22,
-    238837,
-    37051
+    26,
+    275655,
+    42911
    ],
    "redigir|lite": [
-    22,
-    830624,
-    110349
+    26,
+    965425,
+    133516
    ],
    "ampliar|lite": [
     10,
@@ -65,14 +65,14 @@
     4669
    ],
    "mesmo_fato|lite": [
-    4,
-    19798,
-    80
+    6,
+    29904,
+    120
    ],
    "revisar|flash": [
-    4,
-    142769,
-    4471
+    8,
+    267934,
+    11904
    ],
    "revisar|lite": [
     3,
@@ -140,60 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "d22d6b3fe8d8e62e": "2026-12-27T20:08:08Z",
-  "dcd29ba99fcfa91b": "2026-12-27T20:08:11Z",
-  "1f775d2e0c86a8a1": "2026-12-27T20:08:14Z",
-  "5e169395658dc7be": "2026-12-27T20:08:14Z",
-  "93643147bcb8ea8d": "2026-12-27T20:08:14Z",
-  "7a61b68b30857b92": "2026-12-27T20:08:14Z",
-  "dafbcdd4010f6e4b": "2026-12-27T20:08:14Z",
-  "13071ad68209f582": "2026-12-27T20:08:15Z",
-  "7ba1e2ed340424e0": "2026-12-27T20:08:15Z",
-  "40c8d05bf05b6b91": "2026-12-27T20:08:15Z",
-  "4b7264d7fabfd1f0": "2026-12-27T20:08:15Z",
-  "72d73828dfaf08b0": "2026-12-27T20:08:15Z",
-  "580f2951fa886bdf": "2026-12-27T20:08:15Z",
-  "a6c080d07251b70d": "2026-12-27T20:08:15Z",
-  "6a4baa2055c1d7f2": "2026-12-27T20:08:15Z",
-  "e502741cf89e0695": "2026-12-27T20:08:15Z",
-  "675cc44aadd69417": "2026-12-27T20:08:15Z",
-  "cfeadc47b0d2e702": "2026-12-27T20:08:15Z",
-  "3fde6a20721707d0": "2026-12-27T20:08:15Z",
-  "630c496e8748238a": "2026-12-27T20:08:15Z",
-  "abe61b84ae67d32f": "2026-12-27T20:08:16Z",
-  "ae5cf882da27e88e": "2026-12-27T20:08:16Z",
-  "fc3894ed42f378b4": "2026-12-27T20:08:16Z",
-  "5ef64387257b89a3": "2026-12-27T20:08:16Z",
-  "bdba95cfcd9e446b": "2026-12-27T20:08:16Z",
-  "b8743be995f6a0c1": "2026-12-27T20:08:16Z",
-  "28a84607e3a9056b": "2026-12-27T20:08:16Z",
-  "d381469f22870633": "2026-12-27T20:08:16Z",
-  "86716a5390270ded": "2026-12-27T20:08:16Z",
-  "9fce2e3392d8cbe9": "2026-12-27T20:08:17Z",
-  "20e93059a9b72408": "2026-12-27T20:08:17Z",
-  "43e8a47252d65454": "2026-12-27T20:08:17Z",
-  "81161696459179ca": "2026-12-27T20:08:17Z",
-  "d11c815504ee353f": "2026-12-27T20:17:28Z",
-  "7d25ff6af6a88a85": "2026-12-27T20:17:29Z",
-  "645d067700466f40": "2026-12-27T20:17:29Z",
-  "7fb2708d0fe4f29f": "2026-12-27T20:17:29Z",
-  "769ae67b9461ad62": "2026-12-27T20:17:29Z",
-  "2ebfc20934f25c76": "2026-12-27T20:17:29Z",
-  "4245afeec91197ea": "2026-12-27T20:17:29Z",
-  "51ac8a207fea8b11": "2026-12-27T20:17:29Z",
-  "ad95e43bbabf2273": "2026-12-27T20:17:29Z",
-  "29a851f4e558c66d": "2026-12-27T20:17:29Z",
-  "f0f8245960274583": "2026-12-27T20:17:29Z",
-  "a257debee59b93ed": "2026-12-27T20:17:30Z",
-  "8388d94b7c1aa713": "2026-12-27T20:17:30Z",
-  "fc75ab3289841afb": "2026-12-27T20:17:30Z",
-  "057f2442302c606e": "2026-12-27T20:17:30Z",
-  "ff70a9a0e8691642": "2026-12-27T20:17:30Z",
-  "4a63b0f312017470": "2026-12-27T20:17:30Z",
-  "4a53b3cd12814b68": "2026-12-27T20:17:30Z",
-  "69f0948a23e8cc15": "2026-12-27T20:17:30Z",
-  "8250edcd94467c5f": "2026-12-27T20:17:30Z",
-  "1829b34c4596a590": "2026-12-27T20:17:31Z",
   "3bab3656116cba32": "2026-12-27T20:52:43Z",
   "3878e23547671797": "2026-12-27T20:52:43Z",
   "dd5db7eb314d404e": "2026-12-27T20:52:44Z",
@@ -6430,156 +6376,37 @@
   "91393f87ac70a696": "2026-12-31T19:47:38Z",
   "49be52e8c478229e": "2026-12-31T19:47:38Z",
   "34c030b3d1b9d5fa": "2026-12-31T19:47:38Z",
-  "80a2e92fbdc3121e": "2026-12-31T19:47:38Z"
+  "80a2e92fbdc3121e": "2026-12-31T19:47:38Z",
+  "67efc753131537b4": "2026-12-31T20:17:21Z",
+  "081f8a7688c3641c": "2026-12-31T20:17:29Z",
+  "7feb5dff05883b59": "2026-12-31T20:17:30Z",
+  "9b661ba620274c90": "2026-12-31T20:17:30Z",
+  "c4221e0e282e1992": "2026-12-31T20:17:30Z",
+  "c2f43cc65aeebe9f": "2026-12-31T20:17:30Z",
+  "9e691b1afd5485f1": "2026-12-31T20:17:30Z",
+  "68c593b01d746bff": "2026-12-31T20:17:31Z",
+  "41a677eec600f9ae": "2026-12-31T20:17:31Z",
+  "3a5d872f7a26b9ed": "2026-12-31T20:17:31Z",
+  "441607a446b25e4f": "2026-12-31T20:17:31Z",
+  "4373a5cbc28571da": "2026-12-31T20:17:31Z",
+  "29fc706b4d66a047": "2026-12-31T20:17:31Z",
+  "403814442bf3acb2": "2026-12-31T20:17:31Z",
+  "f7dfcf94f8155842": "2026-12-31T20:17:31Z",
+  "1292b383dcf15976": "2026-12-31T20:17:31Z",
+  "399ac1767d0f62a2": "2026-12-31T20:17:31Z",
+  "493ba0b3a5a27d47": "2026-12-31T20:17:31Z",
+  "b7e9f75819076d92": "2026-12-31T20:17:31Z",
+  "5567db0bcb17cd77": "2026-12-31T20:17:31Z",
+  "d5c5fc47eebc812e": "2026-12-31T20:17:31Z",
+  "e14096adbab7987c": "2026-12-31T20:17:31Z",
+  "f26959263aafd550": "2026-12-31T20:17:31Z",
+  "4def5fc81944b427": "2026-12-31T20:17:31Z",
+  "32b7b6336c3f191a": "2026-12-31T20:17:33Z",
+  "03d054c8497b2ae5": "2026-12-31T20:17:33Z"
  },
- "pool": [
-  {
-   "id": "fd409f0026b9f3b4",
-   "title": "B3 fecha nesta quinta e pregão só volta em 4 de janeiro",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdzB4cERlQjZXdWVUZER2MldFaEpEYUctQW9Ha0VLUzY0UmJSYUhjMGRfaU9scXpGQlQ1UTdyX0VxcTNxdGE3NDl4NDhoNjR5cHZsUGR5dnhGaWFCWExWX19MdGg2d0tXV1JwTFNkYjEtYlFvQ2FEVllBdnhoU1Iyb3lR?oc=5",
-   "summary": "B3 fecha nesta quinta e pregão só volta em 4 de janeiro SpaceMoney",
-   "date": "2026-12-31T13:33:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a224d9e83ee273f3",
-   "title": "Santander (SANB11) paga R$ 1,25 bilhão em JCP; limite 11/01",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUhUR2E0dlg2dTVxTC0wNld0TVlyczRwcW01eHNreTBEazRzY3pEVl9wZUY1cmxaTGFHa19FN2lJQjJ0dlBzQ3BTUzVnSUczSVJ5NHZDVFJNS0oydlp6eXRKcEtSYXFmM2hGVmx5UjBmdEttV0tmSkZ1bXdfWHlGelFCYjhTUldt?oc=5",
-   "summary": "Santander (SANB11) paga R$ 1,25 bilhão em JCP; limite 11/01 SpaceMoney",
-   "date": "2026-12-31T14:07:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5de7c35c3262c835",
-   "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-   "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
-   "summary": "Aberturas ocorrem após a conclusão das negociações sanitárias e fitossanitárias pelo governo brasileiro The post Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil appeared first on InfoMoney .",
-   "date": "2026-12-31T18:27:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "eb2e41eba50b7824",
-   "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHFHX0hxaGVIUHUtYm0ydC1ZS1R6QXhGdGg5SmpMNXM3aW90WjVDTUIxV1R6ckp1UHhRc01VeC16ZUNTcUtEWkZFZDY3N2czTllqQVdVQ3JvbWZWN3NWWFdneTdmSWlVS3BPTTNOTUI0TnVmeVZKaXBYQ0tzc0pjOTdhekR1TkE5NTNxZUtrSktzcFhQUWNxaXZaZkxwTlpJUmYwVERlWU4zVlVaSjVZLXp30gG3AUFVX3lxTE1fYUtFbkx3aGFmY0RoTkhDTDU1aVlaQXNPQ2ZCbENsN0hkZlRTWUNMN1QyTWstZlk4Q25DN3BHWWlUSzNKSE1hTGhuM2FpV3p2ZlpneWFlWktFWnJDMXhaQTRFSkZiNE9PZ09vNmNQZks5S3hRM2xuSGVyUEx4YjRvVEItOFV1WE8wZDV5T3dyaUtuZzdBSlZJaV9DQVl1SVY5WVNCaVdCNm1xYTZkQWpXZTVpN0hqZw?oc=5",
-   "summary": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil InfoMoney",
-   "date": "2026-12-31T18:27:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d4971d3afe8c5818",
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-   "date": "2026-12-31T18:43:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "102be6d96d4c6bd5",
-   "title": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
-   "summary": "A deputada federal Gleisi Hoffmann ( PT ), futura ministra do Desenvolvimento Social, disse nas redes sociais nesta quinta-feira (31) que retirou um tumor do intestino e que encerrou uma sequência de quimioterapia. Leia mais (12/31/2026 - 16h12)",
-   "date": "2026-12-31T19:12:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "0b35b05d8a4336e8",
-   "title": "Juros dos títulos da dívida pública caem em novembro — Ministério da Fazenda",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHQxSHRud203dUNLcHgwWHpVbFZqSjBOT1A2WnZGaUd5c0FKekRGTUMzYjd1a3J0M0tuUFh5amNaYk5jVmd3ZE50WlVaSHZkZHdBb2hFUzlyclhZRlFLRkt5SW9NTkQyZmxybG03bHhhbVhSOFJESEg2NXRjd2ZiQmw2RXVjV3BuaGZ6NGdSMkdBREtDaTlsd2ZUandZTWZTWWJmeFlOc3V1VTNyeUxZeVo5dkdLZ1dI?oc=5",
-   "summary": "Juros dos títulos da dívida pública caem em novembro — Ministério da Fazenda www.gov.br",
-   "date": "2026-12-31T18:14:03Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "727b3a31b66ee478",
-   "title": "Prazo para exigência de biometria em benefícios sociais é ampliado",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
-   "summary": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) informou que a medida contempla pessoas que solicitarem salário-maternidade, salário-paternidade, benefício de afastamento protetivo previsto na Lei Maria da Penha, benefício por incapacidade, pensão por morte e seguro-desemprego, além daquelas que se enquadrem em critérios de concessão do abono salarial. Também estão contempladas famíli",
-   "date": "2026-12-31T18:47:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ab1a208993880b59",
-   "title": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
-   "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
-   "summary": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o Ministério do Desenvolvimento Social, ela contou em vídeo que a operação não deixou vestígios da doença e que a última sessão ocorreu em dezembro. O tumor era pequeno, mas agressivo, e o médico indicou a quimioterapia por precaução, segundo a deputada. Ela não informou o estágio da doença, a parte do intestino atingida nem a data da cirurgia. Po",
-   "date": "2026-12-31T19:37:09Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d2e3cc32b10beea3",
-   "title": "Raízen (RAIZ4) recebe notas B3 e BB.br após corte da dívida",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0ZUczMwUEdyamJUcjkzSklCUGdjN3g5dTJqLTRNMjd3YnI0OXBPd3dkSHFTNFpMcDJkWkR3Ymd0U21KaU1laWljMElQZXNVYjV5dTVuMmQxY3pSZUljckgxaDlxXzNId3pzTldoLUtqY2UtWVpYdmpXQ29DUTMwR05kYm81RWV1WGc?oc=5",
-   "summary": "Raízen (RAIZ4) recebe notas B3 e BB.br após corte da dívida Guia do Investidor",
-   "date": "2026-12-31T19:29:25Z",
-   "publisher": "Guia do Investidor",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  }
- ],
- "ultimo_ciclo": "2026-12-31T19:48:15Z",
+ "pool": [],
+ "ultimo_ciclo": "2026-12-31T20:22:30Z",
  "rejeitados": [
-  {
-   "em": "2026-12-17T13:23:44Z",
-   "titulo": "Banco da Inglaterra mantém taxa de juros inalterada em 4% ao ano",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
-  {
-   "em": "2026-12-17T17:19:35Z",
-   "titulo": "Brazil's Galipolo welcomes fiscal package but warns of structural challenges",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-17T18:19:56Z",
-   "titulo": "Subir juros não vai sensibilizar Trump a abrir estreito de Hormuz e não vai resolver El Niño, diz Galípolo",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
   {
    "em": "2026-12-17T18:49:13Z",
    "titulo": "Projeto que favorece produtor rural pode elevar alíquota da CBS em 0,5 ponto percentual, diz Durigan",
@@ -8366,9 +8193,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 788,
+  "total": 793,
   "dia": "2026-12-31",
-  "hoje": 37
+  "hoje": 42
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8437,30 +8264,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T18:19:40Z",
-   "titulo": "Senado dos EUA aprova controle de chips após escândalo de contrabando",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T18:19:58Z",
-   "titulo": "Lula indica Audo Faleiro para o Itamaraty e mantém três ministros",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T19:18:19Z",
-   "titulo": "Nvidia apoia criação de centro de pesquisa de saúde em Israel",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T19:19:11Z",
-   "titulo": "Inteligência dos EUA atribui a espiões russos explosões na Sérvia",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T20:19:17Z",
    "titulo": "Dois petroleiros são atingidos por drones em portos no Iraque",
@@ -10821,6 +10624,41 @@
     "[grave] anote_pt[0]: A fonte indica apenas \"até o dia 10 de janeiro\" sem definir o ano; o ano 2027 não está confirmado.",
     "após correção: anote_pt: evento com data já passada (2026-01-10T00:00:00-03:00) apresentado como próximo passo"
    ]
+  },
+  {
+   "em": "2026-12-31T20:20:15Z",
+   "titulo": "Dívida pública federal sobe para R$ 9,67 trilhões e avança 1,82% em novembro",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-31T20:20:45Z",
+   "titulo": "Governo brasileiro abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-31T20:21:32Z",
+   "titulo": "Raízen tem notas de crédito elevadas pela S&P e programa pagamento antecipado de dívida",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] titulo_pt: Quem eleva ou altera as notas de crédito é a agência de classificação de risco (S&P Global Ratings), e não a empresa avaliada.",
+    "[grave] titulo_en: Atribui a ação de elevar a nota de crédito à Raízen, e não à agência de classificação de risco.",
+    "[grave] linha_fina_pt: O material indica que a S&P elevou os ratings após a saída da recuperação extrajudicial; a quitação parcial de R$ 3 bilhões foi anunciada em fato relevante posterior e não é citada como motivo da decisão da agência.",
+    "[grave] linha_fina_en: Afirma incorretamente que a agência elevou as notas em decorrência do anúncio de quitação parcial da dívida."
+   ]
+  },
+  {
+   "em": "2026-12-31T20:22:30Z",
+   "titulo": "Santander Brasil detalha leilão de troca de ações e PRIO aprova dividendos",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] por_que_importa_pt: O campo está preenchido integralmente em inglês em vez de português.",
+    "[grave] corpo_pt: Considerando a data de hoje (31/12/2026), o pregão de 30 de dezembro de 2026 ocorreu ontem. O verbo no presente ('ocorre') trata indevidamente um evento já passado como presente ou futuro.",
+    "[grave] corpo_en: Trata no presente ('are determined') a data de corte de 30 de dezembro de 2026, que já ocorreu na véspera da data de publicação (31/12/2026).",
+    "[leve] corpo_en: Uso de vírgula decimal em texto em língua inglesa em vez de ponto decimal (0.4246, 0.2124, 0.2122).",
+    "[leve] corpo_pt: O material indica a data-limite precisa estabelecida pela companhia (29 de dezembro de 2027)."
+   ]
   }
  ],
  "ralos": {},
@@ -11858,6 +11696,22 @@
      "resumo": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
      "rel": 7,
      "outras": []
+    },
+    {
+     "titulo": "Relatório secreto conclui que Força Aérea dos EUA não estava preparada para guerra no Irã",
+     "fonte": "Folha Mundo",
+     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-para-guerra-no-ira.shtml",
+     "resumo": "Um estudo secreto encomendado pela Força Aérea dos Estados Unidos identificou uma série contundente de falhas de planejamento, definição de alvos e comunicação na fase inicial da guerra no Irã. Segundo o relatório, os problemas deixariam o país vulnerável diante de um adversário mais capaz, como a C",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Cuba: Veículos militares e soldados ocupam ruas da capital dias após ataque dos EUA",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/cuba-veiculos-militares-e-soldados-ocupam-ruas-da-capital-dias-apos-ataque-dos-eua/",
+     "resumo": "Ação dos EUA na segunda-feira atingiu instalações militares próximas ao porto de Havana The post Cuba: Veículos militares e soldados ocupam ruas da capital dias após ataque dos EUA appeared first on InfoMoney .",
+     "rel": 7,
+     "outras": []
     }
    ],
    "mercados": [
@@ -11900,6 +11754,22 @@
      "fonte": "MarketWatch",
      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
      "resumo": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+     "fonte": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+     "resumo": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
+     "resumo": "Embora se espere que cripto se recupere no próximo ano, metas otimistas de preço para 2027 foram reduzidas drasticamente The post Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas appeared first on InfoMoney .",
      "rel": 6,
      "outras": []
     }
