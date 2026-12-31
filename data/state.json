@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 107,
+  "chamadas": 123,
   "com_busca": 16,
   "por": {
    "triagem|groq": [
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    22,
-    446560,
-    329111
+    24,
+    480747,
+    346209
    ],
    "verificar|lite": [
-    8,
-    92108,
-    14006
+    12,
+    134645,
+    20379
    ],
    "redigir|lite": [
-    8,
-    294858,
-    41483
+    12,
+    447177,
+    60834
    ],
    "ampliar|lite": [
     5,
@@ -65,9 +65,14 @@
     4669
    ],
    "mesmo_fato|lite": [
-    1,
-    4993,
-    20
+    3,
+    14885,
+    60
+   ],
+   "revisar|flash": [
+    4,
+    142769,
+    4471
    ]
   }
  },
@@ -130,14 +135,6 @@
   "offset": 196882057
  },
  "seen": {
-  "b3649096efc4323e": "2026-12-27T16:17:40Z",
-  "0862843e8283440c": "2026-12-27T16:17:40Z",
-  "4ca1c868219019b8": "2026-12-27T16:17:46Z",
-  "e4eed1e3423090ec": "2026-12-27T16:17:46Z",
-  "ffd9cce48d48e391": "2026-12-27T16:17:46Z",
-  "40de2d5934e3454b": "2026-12-27T16:17:46Z",
-  "4586827b96819411": "2026-12-27T16:17:46Z",
-  "a7bdcd2035859d81": "2026-12-27T16:17:46Z",
   "0d019568d8da2182": "2026-12-27T16:17:47Z",
   "7d34b767664388df": "2026-12-27T16:17:47Z",
   "262edaa21cbf3b0b": "2026-12-27T16:17:47Z",
@@ -6449,33 +6446,41 @@
   "0182f53980f8de8f": "2026-12-31T15:47:31Z",
   "29fa3088b94264d8": "2026-12-31T15:47:31Z",
   "badc2bed23158537": "2026-12-31T15:47:32Z",
-  "754d3ce54265897a": "2026-12-31T15:47:32Z"
+  "754d3ce54265897a": "2026-12-31T15:47:32Z",
+  "667a38bb66a005f7": "2026-12-31T16:17:39Z",
+  "faed72e9691eb7fc": "2026-12-31T16:17:41Z",
+  "7ddda6b31c9790f8": "2026-12-31T16:17:41Z",
+  "0786155c3441d14b": "2026-12-31T16:17:43Z",
+  "1c47f98de43908d3": "2026-12-31T16:17:43Z",
+  "08725a6a70e5e33a": "2026-12-31T16:17:44Z",
+  "87982acf9b566244": "2026-12-31T16:17:44Z",
+  "c05a8181d7321408": "2026-12-31T16:17:44Z",
+  "45d9d4ea4cc54bba": "2026-12-31T16:17:44Z",
+  "ccf284ee8054ec5e": "2026-12-31T16:17:44Z",
+  "d1e889a56f37b38c": "2026-12-31T16:17:44Z",
+  "216b47751b694551": "2026-12-31T16:17:44Z",
+  "632e06270b09d694": "2026-12-31T16:17:44Z",
+  "e3a2004e8959f24f": "2026-12-31T16:17:44Z",
+  "b9b46014bc9eec26": "2026-12-31T16:17:44Z",
+  "d6b4a85880733bab": "2026-12-31T16:17:44Z",
+  "4bc13160598c8b10": "2026-12-31T16:17:44Z",
+  "41b332269e2be751": "2026-12-31T16:17:44Z",
+  "68a66ba47305a618": "2026-12-31T16:17:45Z",
+  "e6bbace3d74f770c": "2026-12-31T16:17:45Z",
+  "b0b58cd7c1bf0b56": "2026-12-31T16:17:45Z",
+  "f8fcf850151cd7a2": "2026-12-31T16:17:45Z",
+  "f413a48ac32c5cba": "2026-12-31T16:17:45Z",
+  "473b508b9ed1259d": "2026-12-31T16:17:45Z",
+  "d871e144f1e2d7b5": "2026-12-31T16:17:45Z",
+  "71590ce3ea7fc40d": "2026-12-31T16:17:45Z",
+  "50efb8bd9a6db6fc": "2026-12-31T16:17:46Z",
+  "1cca43c4871365f1": "2026-12-31T16:17:46Z",
+  "77436cbec9908fa6": "2026-12-31T16:17:46Z",
+  "e6dfd82bb15b7c29": "2026-12-31T16:17:47Z",
+  "0785d8557a1e4c2a": "2026-12-31T16:17:47Z",
+  "dd041fd1ce5a3ae3": "2026-12-31T16:17:47Z"
  },
  "pool": [
-  {
-   "id": "4fcf0f807c49e175",
-   "title": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
-   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
-   "summary": "Perdão de dívidas, aumento do teto e mais funcionários no MEI: veja novas regras A contribuição mensal do microempreendedor individual (MEI) será reajustada a partir de janeiro de 2027, acompanhando o aumento do salário mínimo para R$ 1.743. A contribuição previdenciária corresponde a 5% do salário mínimo para o MEI em geral e a 12% para o MEI caminhoneiro. Com o reajuste do piso nacional, os valores serão os seguintes: MEI em geral: a contribuição mensal sobe de R$ 81,05 para R$ 87,15; MEI caminhoneiro: a contribuição mensal sobe de R$ 194,52 para R$ 209,16. Além da contribuição ao Instituto ",
-   "date": "2026-12-31T08:00:00Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "78b98d347d2f45ae",
-   "title": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
-   "link": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/",
-   "summary": "Metal caiu mais de 19% em dólar após subir 65% em 2025; petróleo liderou o levantamento da Elos Ayta, seguido pelo CDI, e Bitcoin ficou em último The post Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026 appeared first on InfoMoney .",
-   "date": "2026-12-31T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "c05cfd6c7c86d6f6",
    "title": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
@@ -6633,18 +6638,6 @@
    "region": "brasil"
   },
   {
-   "id": "09a03ee7401877ae",
-   "title": "Fabricante chinesa de maquinário deve abrir banco no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOVVTdkVyYlVkZ1hjQlZHM3B2U21Za2E1SXYtZTFuSG4wR0FLMnRlVXRKTDJtMXZtcUZ0amVSSnZpUWhOckpYTXc0eGJLYnQ4UWp5UHIxZFVoYzdfbzlmUjlpazVTYnNtakFBZXd1cnMyaHV3OVkxc1otYjV3a2JhUUwyN1dfaGsxS21hRHlFbW5QLTczRzRHUTh3SkhDRjRxYm91dHhQa1hSUjhkNHRYRDZ2X0VfTmto0gHHAUFVX3lxTE9SY3FGek9XRGFBcUc1bXJYRTBKRlgxNGFMNmZSQTRsX0RPbGRJNXBwZGUtZlZPd3luODdhRW1DdFRZa1dKaThIMjNlVWVfYkI3alB2ay01YXpLWnVNLXhickJXWXNZajhmdTNtbUVCOHBETWE4N1FNaEpzcE8zZmEwQzFoTjBLekFMU3FQZWdXcmxTRGtVX2xlZ2U3Ry1EVnhSdlpFUnlFd0psc202OWFQQkZodWNybmgwVjJxOUt5cTROOHNSc0k?oc=5",
-   "summary": "Fabricante chinesa de maquinário deve abrir banco no Brasil Valor Econômico",
-   "date": "2026-12-31T13:59:07Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "d294add31a13c75f",
    "title": "Dólar fecha a R$ 5,73 e euro termina o ano cotado a R$ 6,07",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW1RVzlVb1FIYUZnVTBBMjBVMmJfVHd6YVpoQUxkWkg3NnFneUlnR29sZFdla2hwX3luSWoyV2xJbm1ZNURDODFidENHWkl1a2duMWVVZERpLUdrVFZ2U0toU1llenZJN2RDd1JvUHRfUkRNdEJFVWtrdlNJSEdiOG03amZmYWlKb293VkFB?oc=5",
@@ -6652,18 +6645,6 @@
    "date": "2026-12-31T12:34:45Z",
    "publisher": "Rádio Grande FM",
    "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c9807b95cc1caa42",
-   "title": "Fachin diz que confiança do povo no Judiciário 'depende da conduta' de magistrados, defende ética e regras claras de remuneração",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
-   "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\". No texto, divulgado nesta quinta (31), no encerramento de 2026, o magistrado coloca a ética no centro da agenda do Judiciário e defende a aprovação de uma lei federal para padronizar os salários da categoria, além de reforçar a necessidade de contenção e respeito aos limites constitucionais de cada Poder. Para Fachin, a independência da magistra",
-   "date": "2026-12-31T14:45:45Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -6681,30 +6662,6 @@
    "region": "brasil"
   },
   {
-   "id": "bc60b00154575af0",
-   "title": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
-   "summary": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , divulgou uma mensagem de fim de ano em que afirma que o Brasil precisa de um \"choque republicano\" e diz que a \"ética\" e o fortalecimento da colegialidade devem estar no centro da agenda da corte. Leia mais (12/31/2026 - 12h21)",
-   "date": "2026-12-31T15:21:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b00c411efecfdace",
-   "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-   "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
-   "summary": "Empresas alertaram taxa elevaria custos e poderia comprometer as entregas de aeronaves da Embraer The post Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras appeared first on InfoMoney .",
-   "date": "2026-12-31T15:35:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "9ba476a75302cebb",
    "title": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQXNPTmE0cU1QblNSNW81WlRNLTFETHVaN2NwbkE5Q0g3UVRacmx3Y0NYTWJJNDhxRTg3TU4wSUxaakJjVWItRWVvNENtU3R3OGVobXhOTGtmNFdFVGlWQUc0T0JWRC1xZk5oaGJGOWFKOFBZUVV0bWVQMVdqTmd2b3h1YUUzZTFwSkJUQTVRNW9PWHUxem1ta3hsSHFrS19mbU1rVUNkUnFtdXNXNW9uTTMxekthcExVS0ttTEN2OVo5NHd4THhISTRyNG81M2V1TXlNSXdUbGt3Vy1xUTZyLUhPLWR2M3BDSU82OHh6ckRKWHFJdEM5N3JCM3pUNWQ5Nzc4WVltc2lEZ9IBmAJBVV95cUxPWlkyRlRHUHUyZjlYeEdDRXRzSEZVSTF3d2ktRDVjNFVfZWJhbkhBSU1sMDc4UEtBYnl6WjBqUUxJQzl1MHo0SkVkUnE1TFNEREhWOUVJQWMzOTZoTXhqZlZpQVB6ZXB4SG8yYjRlOURtTDdhTEgyd3FzMDdvdEtiV2pCS0xhQUV1ckxUY1gyU0pzcDZraUI0cHFxR2phYjh5UVRmTXBXYTlvTzl1UTg0NVdLdTBPMGQxcVczM25sTVNIOU0zLUlPUEdxOExpMklPTV9tdVFYMkJNWXl4M1NSTHBrd0xlOEp0aXFkd3VGUGRqVWR5Q2FEWXB3aXpiSFNkQWtfQldHczZrbjdjM0Y0bGhDVnl3WXRj?oc=5",
@@ -6717,68 +6674,32 @@
    "region": "brasil"
   },
   {
-   "id": "84333c889077f21a",
-   "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVy1HckVXeTQ1Wkg1SGp2UlJtTGJCSy1Wc0xLU2hxV28xT0Q3a1NjUXZjTXR5NFc0b0JSSV9VV1VxOWVwbGYxUWphYXVGUHU1QmZRdTNsdHhma1MxRi1JMGdHcUJpd09mLWZOUHJsM2FGNmdpVUd2ZDVabGdCMFVQTVBjRVBrMU5qM2NiU29wb0xzY0RUcFFFbnowZ1ZlZzRORkVKNXhjX3B4clExZkd6aWF4OTBfaGoyZG51T2JiUdIBxAFBVV95cUxQMmpCX1E4bS1Qd0dZWnotZDI3LVBTWjhqZWM1bXlYeVNSZkZTWkNDWXdmNXpCOHY2RzhRT1hmVnBGR29rdnd2VG54RTgyaXNBbEhLZkZqQ3lteDVsYUFCQnItZnJWUjZHMmNKUHMxSkZBU2RWZHphaDdCMmlNaDB4RkdsdUFwdDZCd3FhLWRoenNZUkNmSDVKZ3UzbDlQZ2lLQlN3LUVLcnpYdmxMQ3FwSjRyTmNPR3c2MmFUSVU3aTNhMU9S?oc=5",
-   "summary": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras InfoMoney",
-   "date": "2026-12-31T15:35:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
+   "id": "7ddda6b31c9790f8",
+   "title": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
+   "summary": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tamanho dos petistas no Congresso Nacional já é motivo de reclamações nos bastidores e ameaças de rebelião na votação de matérias mais polêmicas. Leia mais (12/31/2026 - 13h00)",
+   "date": "2026-12-31T16:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
   {
-   "id": "29fa3088b94264d8",
-   "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-   "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-   "date": "2026-12-31T15:37:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "754d3ce54265897a",
-   "title": "US unemployment claims rise slightly as states recover from system breaches",
-   "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
-   "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
-   "date": "2026-12-31T15:36:57Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "dd041fd1ce5a3ae3",
+   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
+   "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
+   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
+   "date": "2026-12-31T15:45:21Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T15:49:14Z",
+ "ultimo_ciclo": "2026-12-31T16:22:56Z",
  "rejeitados": [
-  {
-   "em": "2026-12-16T20:21:57Z",
-   "titulo": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
-  {
-   "em": "2026-12-16T21:28:09Z",
-   "titulo": "Petróleo fecha em alta em meio a tensões no Oriente Médio",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Money Times"
-   ]
-  },
-  {
-   "em": "2026-12-16T21:28:29Z",
-   "titulo": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-17T00:18:42Z",
    "titulo": "DF pede que Fux obrigue União e FGC a destravar empréstimo de R$ 6,6 bilhões para salvar BRB",
@@ -8529,13 +8450,21 @@
     "[grave] corpo_pt[2]: Nenhum dos percentuais está presente nas fontes. As fontes citam apenas que Petrobras foi destaque, sem números.",
     "[grave] corpo_pt[2]: Nenhum dado sobre Fleury aparece nas fontes."
    ]
+  },
+  {
+   "em": "2026-12-31T16:21:32Z",
+   "titulo": "Fabricante chinesa de maquinário deve abrir banco no Brasil",
+   "veredito": "rala",
+   "fontes": [
+    "Valor Econômico"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 768,
+  "total": 774,
   "dia": "2026-12-31",
-  "hoje": 17
+  "hoje": 23
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8604,32 +8533,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T14:19:15Z",
-   "titulo": "Irã: Parlamento aprova Hamid Bovard para o Ministério do Petróleo",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T15:18:55Z",
-   "titulo": "Ucrânia ataca Ponte de Kerch e paralisa o tráfego de transporte",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T15:19:21Z",
-   "titulo": "Ponte da Crimeia: Novos ataques paralisam tráfego ferroviário, diz Ucrânia",
-   "decisao": "publicar",
-   "problemas": [
-    "[leve] corpo_pt: Uso misto de português e inglês no nome da instituição (Institute for the Study of War traduzido parcialmente como 'Instituto para o Estudo de War')."
-   ]
-  },
-  {
-   "em": "2026-12-20T15:19:40Z",
-   "titulo": "Alphabet paga 362 milhões de dólares em impostos na União Europeia",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T16:18:38Z",
    "titulo": "Senado dos EUA confirma novos comissários para órgãos reguladores de Wall Street",
@@ -10937,6 +10840,43 @@
     "[grave] por_que_importa_pt: A conclusão de que \"fatores setoriais\" explicam o desempenho não é sustentada pelas fontes; elas apenas listam ganhos e perdas sem analisar causas.",
     "[grave] contexto_pt[0]: Nenhuma fonte cita especialistas nem faz essa avaliação; é uma conclusão não confirmada."
    ]
+  },
+  {
+   "em": "2026-12-31T16:20:10Z",
+   "titulo": "Fachin defende ética e colegialidade no STF em mensagem de fim de ano",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] corpo_en: O termo 'spending ceiling' remete a teto de gastos fiscais/orçamentários, enquanto o material e o texto em português referem-se ao teto remuneratório constitucional de servidores ('constitutional compensation ceiling' ou 'pay ceiling')."
+   ]
+  },
+  {
+   "em": "2026-12-31T16:21:32Z",
+   "titulo": "Fabricante chinesa de maquinário LiuGong busca licença para abrir banco no Brasil",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O Chance não realiza reportagem ou apuração própria conforme seus princípios institucionais ('Não somos reportagem própria: resumimos, cruzamos e creditamos as fontes'). A informação deve ser atribuída aos veículos que a publicaram (Valor Econômico).",
+    "[grave] corpo_en: Atribui a apuração a uma checagem própria do veículo, contrariando o princípio de creditar as fontes originais da notícia.",
+    "[leve] contexto_pt: O material fornecido aborda máquinas, bens de capital, aço e comércio exterior, sem menção a projetos específicos de energia ou transportes.",
+    "[leve] contexto_en: Menção a setores de energia e infraestrutura de transporte que não constam nas fontes anexadas."
+   ]
+  },
+  {
+   "em": "2026-12-31T16:22:14Z",
+   "titulo": "Rafael Fonteles aceita convite de Lula para assumir Ministério da Educação",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] anote_pt: O corpo da matéria afirma que Rafael Fonteles renunciará antes mesmo da posse marcada para 6 de janeiro, momento em que o vice-governador eleito Washington Bandeira assumirá o governo estadual. Dizer no quadro que haverá 'posse e renúncia prevista do governador Rafael Fonteles' contradiz o texto e o material da Folha, segundo o qual Fonteles renuncia antes da posse e Bandeira toma posse em 6 de janeiro.",
+    "[grave] anote_en: Contradiz o corpo da matéria em inglês, que registra a renúncia prévia de Fonteles antes da data da posse oficial, quando Washington Bandeira assume o governo do Piauí."
+   ]
+  },
+  {
+   "em": "2026-12-31T16:22:56Z",
+   "titulo": "Aéreas dos EUA pedem que Trump retire tarifa de 10% sobre jatos da Embraer",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] titulo_pt: A tarifa de 10% ainda não está em vigor, mas sim em fase de proposta pelo USTR. A formulação mais precisa seria 'não imponha tarifa' ou 'descarte proposta de tarifa', conforme as fontes.",
+    "[leve] titulo_en: Assim como na versão em português, a tarifa ainda não foi implementada; trata-se de um pedido para que a proposta de tarifa não seja imposta."
+   ]
   }
  ],
  "ralos": {},
@@ -11738,6 +11678,30 @@
      "fonte": "Folha Poder",
      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
      "resumo": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21)",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Murilo Galdino: ‘meta é transformar vocação do Brasil para pesca em desenvolvimento’",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/murilo-galdino-meta-e-transformar-vocacao-do-brasil-para-pesca-em-desenvolvimento/",
+     "resumo": "Deputado do Republicanos será o ministro da Pesca e Aquicultura no governo Lula 4 The post Murilo Galdino: &#8216;meta é transformar vocação do Brasil para pesca em desenvolvimento&#8217; appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Marina rebate Lula: ‘Concordar que estou cansada seria concordar que cansei de viver’",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/marina-rebate-lula-concordar-que-estou-cansada-seria-concordar-que-cansei-de-viver/",
+     "resumo": "Manifestação, feita em uma rede social, ocorreu após ex-ministra ficar de fora da equipe do quarto governo Lula The post Marina rebate Lula: &#8216;Concordar que estou cansada seria concordar que cansei de viver&#8217; appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/",
+     "resumo": "Domingos Neto, do PSD, substituirá o correligionário André de Paula à frente da pasta The post Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura appeared first on InfoMoney .",
      "rel": 6,
      "outras": []
     }
