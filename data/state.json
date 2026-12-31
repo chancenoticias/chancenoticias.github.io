@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 204,
+  "chamadas": 217,
   "com_busca": 26,
   "por": {
    "triagem|groq": [
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    40,
-    770796,
-    500918
+    42,
+    814234,
+    530570
    ],
    "verificar|lite": [
-    28,
-    293327,
-    44792
+    32,
+    335772,
+    49916
    ],
    "redigir|lite": [
-    27,
-    1010085,
-    136352
+    30,
+    1120555,
+    151639
    ],
    "ampliar|lite": [
     10,
@@ -65,14 +65,14 @@
     4669
    ],
    "mesmo_fato|lite": [
-    7,
-    35091,
-    140
+    8,
+    39961,
+    160
    ],
    "revisar|flash": [
-    9,
-    307767,
-    12726
+    12,
+    410208,
+    16849
    ],
    "revisar|lite": [
     3,
@@ -140,48 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "55cff1f46ae97965": "2026-12-27T22:17:28Z",
-  "4344ecc6a6e51af2": "2026-12-27T22:17:30Z",
-  "9c6de16f36c6259c": "2026-12-27T22:17:30Z",
-  "1c08106021b7ec4a": "2026-12-27T22:17:31Z",
-  "2d08af70ab52f1ed": "2026-12-27T22:17:33Z",
-  "edb2eb7df855c750": "2026-12-27T22:17:34Z",
-  "c9d428ef49f726e7": "2026-12-27T22:17:34Z",
-  "adcb7a55030c0b7d": "2026-12-27T22:17:34Z",
-  "0b86a2c2fb5eded2": "2026-12-27T22:17:34Z",
-  "f24c2c14389dc769": "2026-12-27T22:17:35Z",
-  "3684230596f1bced": "2026-12-27T22:17:35Z",
-  "73aa3266abc6855f": "2026-12-27T22:17:35Z",
-  "450b461f5875c739": "2026-12-27T22:17:35Z",
-  "41c85d1ebf350faf": "2026-12-27T22:17:35Z",
-  "bac6d914360855a2": "2026-12-27T22:17:35Z",
-  "a97c3ee92a66ee0f": "2026-12-27T22:17:35Z",
-  "d5ae36febf8d254e": "2026-12-27T22:17:35Z",
-  "c804816537e7c581": "2026-12-27T22:17:35Z",
-  "de97e5d921241c37": "2026-12-27T22:17:35Z",
-  "5ab4428f7e21fb14": "2026-12-27T22:17:35Z",
-  "558b3a05858658da": "2026-12-27T22:17:35Z",
-  "57e5d7ede82dec33": "2026-12-27T22:17:35Z",
-  "953f47ac539e8691": "2026-12-27T22:17:35Z",
-  "1636c8e88ab4215d": "2026-12-27T22:17:35Z",
-  "2ec790eb8654b282": "2026-12-27T22:17:35Z",
-  "8fc58ece927b5f67": "2026-12-27T22:17:35Z",
-  "ac583d5afa5b21fc": "2026-12-27T22:17:35Z",
-  "036befbd6d935662": "2026-12-27T22:17:35Z",
-  "1b2b5ee03f77b24e": "2026-12-27T22:17:35Z",
-  "8a61a87048157f7b": "2026-12-27T22:17:35Z",
-  "0a6433d297f79aad": "2026-12-27T22:17:35Z",
-  "dd0d7a9ca8c16029": "2026-12-27T22:17:35Z",
-  "7de5c361440a88cf": "2026-12-27T22:17:36Z",
-  "b1d36c1001a83518": "2026-12-27T22:17:36Z",
-  "709c057b2d60852e": "2026-12-27T22:17:36Z",
-  "2d39b18e7dcf7751": "2026-12-27T22:17:36Z",
-  "69c5a0a254e27307": "2026-12-27T22:17:36Z",
-  "0d64cd1b0d74dd93": "2026-12-27T22:17:36Z",
-  "5ec69bdd10c99a11": "2026-12-27T22:17:36Z",
-  "6295c6ba2658e29b": "2026-12-27T22:17:36Z",
-  "5fb0a309ed8f446c": "2026-12-27T22:17:37Z",
-  "93f971a531ab2934": "2026-12-27T22:17:39Z",
   "4abdeacc835cded5": "2026-12-27T23:17:27Z",
   "0f76d6e6fd6ccd5b": "2026-12-27T23:17:29Z",
   "814a41d342f2f7ee": "2026-12-27T23:17:29Z",
@@ -6408,7 +6366,95 @@
   "5627bd72d54d8f82": "2026-12-31T21:17:34Z",
   "5b8c38b764757c49": "2026-12-31T21:17:34Z",
   "f37c5cb98853e215": "2026-12-31T21:17:34Z",
-  "a0fcd6975eeffbd9": "2026-12-31T21:17:34Z"
+  "a0fcd6975eeffbd9": "2026-12-31T21:17:34Z",
+  "7780ee5afad2ac1f": "2026-12-31T22:17:48Z",
+  "e15eb4b685dd6b30": "2026-12-31T22:17:51Z",
+  "7246340e0d832eb7": "2026-12-31T22:17:51Z",
+  "6bd68036809038a1": "2026-12-31T22:17:51Z",
+  "da71da705ce23ca0": "2026-12-31T22:17:51Z",
+  "80f9a0905a45b300": "2026-12-31T22:17:51Z",
+  "0c9c545d2097f244": "2026-12-31T22:17:51Z",
+  "d8e97af4b58304a8": "2026-12-31T22:17:51Z",
+  "289fff84244396d3": "2026-12-31T22:17:51Z",
+  "708852e2664d0f5a": "2026-12-31T22:17:51Z",
+  "2f54fde8a7879347": "2026-12-31T22:17:51Z",
+  "4b467e85df8b6c61": "2026-12-31T22:17:51Z",
+  "6f5965906098b1d5": "2026-12-31T22:17:51Z",
+  "1b686d85f694d828": "2026-12-31T22:17:51Z",
+  "360a97bb05d490c0": "2026-12-31T22:17:51Z",
+  "c221f83b02fbc909": "2026-12-31T22:17:51Z",
+  "99a8a7eb075d0dad": "2026-12-31T22:17:51Z",
+  "8b8548e093fe28c7": "2026-12-31T22:17:51Z",
+  "6797874f5d634bc7": "2026-12-31T22:17:51Z",
+  "a3842fa6cce4bf41": "2026-12-31T22:17:51Z",
+  "a1aefe3af3c24172": "2026-12-31T22:17:51Z",
+  "eba43cdb7dd96e1c": "2026-12-31T22:17:51Z",
+  "5700dd3a6988dd9e": "2026-12-31T22:17:51Z",
+  "0cbd1251dbafee94": "2026-12-31T22:17:51Z",
+  "aeea4dfc6d942ab2": "2026-12-31T22:17:51Z",
+  "998ebbf1c9a5382d": "2026-12-31T22:17:52Z",
+  "2d26534f4f3d8aef": "2026-12-31T22:17:52Z",
+  "978a693529cffda0": "2026-12-31T22:17:52Z",
+  "8afd645d4c0bda1a": "2026-12-31T22:17:52Z",
+  "7f19f2b2b69a2bcb": "2026-12-31T22:17:52Z",
+  "9ff0298451a45c8d": "2026-12-31T22:17:52Z",
+  "973422404a694697": "2026-12-31T22:17:52Z",
+  "f34e47253eb32774": "2026-12-31T22:17:52Z",
+  "7b8ff6d19eec892a": "2026-12-31T22:17:52Z",
+  "108773c42ef381b2": "2026-12-31T22:17:52Z",
+  "c535e593578569e4": "2026-12-31T22:17:52Z",
+  "8e58d6fadc7668b3": "2026-12-31T22:17:52Z",
+  "5faffe1258f8ddbc": "2026-12-31T22:17:52Z",
+  "90a6279c7b7ec91c": "2026-12-31T22:17:52Z",
+  "ee160a478d4529b7": "2026-12-31T22:17:52Z",
+  "74309335e174d27b": "2026-12-31T22:17:52Z",
+  "ca187405807cf2a2": "2026-12-31T22:17:52Z",
+  "c66433d62fee86cf": "2026-12-31T22:17:52Z",
+  "1f138723102ae8cd": "2026-12-31T22:17:52Z",
+  "ae14e5a4db438aa8": "2026-12-31T22:17:52Z",
+  "2a84347830925b84": "2026-12-31T22:17:52Z",
+  "3b8cbebe1e7f96c5": "2026-12-31T22:17:52Z",
+  "6e9b72e8aa6331a7": "2026-12-31T22:17:52Z",
+  "565f46daf3a0bcec": "2026-12-31T22:17:52Z",
+  "27f6819b9fa6a07f": "2026-12-31T22:17:52Z",
+  "c80600b4fb6927f7": "2026-12-31T22:17:52Z",
+  "cebcc9e3a127b921": "2026-12-31T22:17:52Z",
+  "95c796a6bf0de43f": "2026-12-31T22:17:52Z",
+  "77667beb587055b2": "2026-12-31T22:17:52Z",
+  "3310ff53defa8367": "2026-12-31T22:17:52Z",
+  "b06d94ea17bfc7e9": "2026-12-31T22:17:52Z",
+  "c0ba811519c0aaea": "2026-12-31T22:17:52Z",
+  "eba98ecd523fd1fa": "2026-12-31T22:17:52Z",
+  "870c6b0f56fc9e7f": "2026-12-31T22:17:52Z",
+  "ecb65a3188303c15": "2026-12-31T22:17:52Z",
+  "a264879007d16856": "2026-12-31T22:17:52Z",
+  "6fb8c48cf44324fd": "2026-12-31T22:17:52Z",
+  "cf7365378e680a87": "2026-12-31T22:17:52Z",
+  "6c8fe75c8c830e6b": "2026-12-31T22:17:52Z",
+  "7cf0e3dabc427bce": "2026-12-31T22:17:52Z",
+  "3b328a6e77c5ca3d": "2026-12-31T22:17:52Z",
+  "6958e85d0813ea14": "2026-12-31T22:17:52Z",
+  "ca8663a44f3333ed": "2026-12-31T22:17:52Z",
+  "8cf88cf9912533ca": "2026-12-31T22:17:52Z",
+  "a0e13dd649121b07": "2026-12-31T22:17:52Z",
+  "a1ffe3df06d3e23d": "2026-12-31T22:17:52Z",
+  "b2352e0859642f36": "2026-12-31T22:17:52Z",
+  "a07a34ed6505a431": "2026-12-31T22:17:52Z",
+  "a321ca39c09380f0": "2026-12-31T22:17:52Z",
+  "6e0c6df5c3ddcc31": "2026-12-31T22:17:52Z",
+  "f07ccf01a77a48aa": "2026-12-31T22:17:52Z",
+  "45bce94e7804065c": "2026-12-31T22:17:52Z",
+  "7bb294c09571eca6": "2026-12-31T22:17:52Z",
+  "c8cb3186417fc035": "2026-12-31T22:17:52Z",
+  "fea7b9f460238569": "2026-12-31T22:17:52Z",
+  "ad896b41adabcb5e": "2026-12-31T22:17:52Z",
+  "4a6f352648143412": "2026-12-31T22:17:54Z",
+  "3ccf670547e94763": "2026-12-31T22:17:54Z",
+  "3a5b7fcc36773d0c": "2026-12-31T22:17:54Z",
+  "a2e4cbb0e9f92dff": "2026-12-31T22:17:54Z",
+  "0481d45d231fbeaf": "2026-12-31T22:17:54Z",
+  "09a05b91faa1def8": "2026-12-31T22:17:54Z",
+  "a0f55e7cb88be3ad": "2026-12-31T22:17:55Z"
  },
  "pool": [
   {
@@ -6424,30 +6470,6 @@
    "region": "mundo"
   },
   {
-   "id": "624ed294367bb64c",
-   "title": "Trump diz ter sido informado de que drones de Cuba poderiam ter como alvo sua propriedade, afirma TV",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-diz-ter-sido-informado-de-que-drones-de-cuba-poderiam-ter-como-alvo-sua-propriedade-afirma-nbc.ghtml",
-   "summary": "Trump defende ataque a Cuba em discurso para aliados no Escudo das Américas O presidente dos Estados Unidos, Donald Trump, disse à NBC News nesta quinta-feira (31) que foi informado, com base na inteligência israelense, de que drones vindos de Cuba poderiam ter como alvo sua propriedade no sul da Flórida, mas minimizou o perigo potencial. “Não é perigoso, desde que saibamos disso”, afirmou. “Temos uma excelente defesa. Se não soubéssemos disso, teria sido perigoso. Mas nós sabíamos”, acrescentou Trump. A reportagem da NBC News não forneceu detalhes sobre a informação recebida. A Reuters notici",
-   "date": "2026-12-31T20:44:03Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "6cd9d6dabccacf22",
-   "title": "Trump diz a TV que foi informado de risco de drones de Cuba atingirem seu resort em Mar-a-Lago",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-tv-que-foi-informado-de-risco-de-drones-de-cuba-atingirem-seu-resort-em-mar-a-lago.shtml",
-   "summary": "O presidente dos Estados Unidos , Donald Trump , disse em entrevista à emissora americana NBC News nesta quinta-feira (31) ter sido informado de que drones de Cuba poderiam ter como alvo sua residência em Mar-a-Lago, na Flórida. As informações teriam vindo, segundo ele, de inteligência adquirido por Israel. Leia mais (12/31/2026 - 18h03)",
-   "date": "2026-12-31T21:03:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "fdb2d9ba41d10761",
    "title": "'History shall judge': Macron defends his record in last New Year speech",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN051ZGxCWUluc3pjWmhFeEZQb1FsZTdaOUNjVC1IQ2pLR21PQ09KRGhCUUlWNnI0YjJHWHVYM1VxeVVSUXhaMWhZam43M2NSSGVjcF9MeFZZSHowR09SNEplSnI0YXZUeTJ4S05kMGxSUXgyRXlhb3JvbDJ1WGxiemRPMjFPVUdwS29PYWlpV2hDcEl2STBSbXZWTXFWWUN4dk9VNzBRYm1FM2lG?oc=5",
@@ -6458,18 +6480,190 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "e15eb4b685dd6b30",
+   "title": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
+   "link": "https://www.infomoney.com.br/mundo/inteligencia-dos-eua-nao-constatou-que-cuba-tenha-misseis-citados-por-trump/",
+   "summary": "Fontes confiáveis do próprio governo dos EUA apontam para a falta de evidências The post Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump appeared first on InfoMoney .",
+   "date": "2026-12-31T22:09:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "2d26534f4f3d8aef",
+   "title": "Ibovespa 2026: como a bolsa fechou o último dia do ano",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHAyNnBLSmtZalU1WkU3QVZRaWN0OXR4MTJRVXFkT3JJNTd6M2l1c1ByamZFcS1oOXNQLUhvc25SSk8yU0lKWEtUU2V6VjA3Njg0ZHdwVlh0RG9sZTB2WDNULTEwb2VyTFRzVTBzTGhWdG9mNFZub3RUWlM3MXdTQzZBQlJUb1Q3OVE?oc=5",
+   "summary": "Ibovespa 2026: como a bolsa fechou o último dia do ano EBC Financial Group",
+   "date": "2026-12-31T21:17:00Z",
+   "publisher": "EBC Financial Group",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7f19f2b2b69a2bcb",
+   "title": "SAP e Capgemini puxam alta modesta das bolsas europeias",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMm1ac1JYUDlkY1lnOGlBWVJyWktXLWFqcGZUNVNVYWx4LUNlV2d6NERydjRKV2ZoRU9iS2FMLWNIc0VISXdxcVgtQzVoTlpzcWdYVTdkNWRka1djbUc4RjdRWXR0akV5X2o0Z09xVTYzTWdOZnJyV29HYWFpTk9DeVZ2WVI4bDlaTkE?oc=5",
+   "summary": "SAP e Capgemini puxam alta modesta das bolsas europeias SpaceMoney",
+   "date": "2026-12-31T22:06:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9ff0298451a45c8d",
+   "title": "Ouro cai 17,14% em 2026, pior ano desde 2013",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWEo4LUhNNkFjQTcxN3hBeFJOdEJvOV8xYmk4NkdQb0czLVItNWZMU2d1MElmdVJCNWRPd3ZuS2R0QzNfY2UzVWIzMUdBa2kzMHUyLUxJcDc2dkZXV3ZFQjFiSnFXLTQ0WEJEaU9ZWkU1SHltVjd6RFU4dGxCX0dCTkZveUJ4bzhIc0Qw?oc=5",
+   "summary": "Ouro cai 17,14% em 2026, pior ano desde 2013 SpaceMoney",
+   "date": "2026-12-31T21:19:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f34e47253eb32774",
+   "title": "COPAPA tem segunda emissão de debêntures de R$ 145 milhões",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnROYjRqZjZJTnhXLUVOMTJiMWtLaTJBb2lqOW93blQ0eE56UnFRQVNXT2FBY2ZnU2EtSEV2cnE0STNha2lGVU5PS0JaSEh3WWhRbUNhdWxuSTljR013T1ZPRW5YX2ZQWkdiVG9UT21INnY2VTJUTkl6YjVoUXA0Wl9NbW1qR2dwV3lvMGxYX1VYRVdHQnp5Vg?oc=5",
+   "summary": "COPAPA tem segunda emissão de debêntures de R$ 145 milhões SpaceMoney",
+   "date": "2026-12-31T20:31:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7b8ff6d19eec892a",
+   "title": "HGRU11 pagará R$ 0,95 por cota a cotistas em 15 de janeiro",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkZmYVhrNEZJT1ozTnpmczZzdGNCckhlTno3Zmo3R2JGbVl6RG5jWGt5X045N0xXV3ZNR3kwTHI1UEV0cGc4RmotVS1vM050S2wxaDBlSFpjcElqSTlDWHlMbzBxTE5GN3BvMHM0VTZvb3hxSHhXUkNZeWZMZDBmOURod3ZKVHZVNFplNkdESVdnV0xnRTJmRm8yekxpbFdwRUhBaQ?oc=5",
+   "summary": "HGRU11 pagará R$ 0,95 por cota a cotistas em 15 de janeiro SpaceMoney",
+   "date": "2026-12-31T22:13:46Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "108773c42ef381b2",
+   "title": "Anthropic perde US$ 144 bilhões em valor de mercado",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRW9oRUFwWkpYc3UyT2lyY0NBWnBRenZfZ0luc1dSUGY3Mk5zM1hhektKNXJVcm1KQmFWOW9OZFVpWGQxVkRDRUs2S2RULVJtaTY0U1dZUlNtZmUtYWJQNmpiUEROby1wSk9HX1IxaFhSMVY5Z3NMQTNTLUYzbWE5SWpHb1FIUmQxUE9wTjFLalU?oc=5",
+   "summary": "Anthropic perde US$ 144 bilhões em valor de mercado SpaceMoney",
+   "date": "2026-12-31T20:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c535e593578569e4",
+   "title": "Iguatemi capta R$ 500 milhões em CRI a 98,5% do DI",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXRzNFN2S1g1QVdzUUNsMmdjZncxWFNCR2FZd3BPdnZlMy1pZ21IcXZidHAzclRaQ2Q0cWZJRWViMnNmbTNhdXUtNl8yUnRpYXNGWjh0SXVaZ0VHMzFRRk5jTkh1QXRUQXRNTWZja18ySmhscUJrRk9WWlZuam5Ja05kMA?oc=5",
+   "summary": "Iguatemi capta R$ 500 milhões em CRI a 98,5% do DI SpaceMoney",
+   "date": "2026-12-31T19:13:36Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5faffe1258f8ddbc",
+   "title": "Infinix Hot 70 traz tela de 120 Hz e é listado por R$ 1.583",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVE5zMWN0Z0g3aHhBR0dZeUNHXzliaTdWa1ZhdjBBRTlvVnhZdTNGazRLa1lfVmJGVEhTbFlsUFZMLVpDWllxbzhzaDdGM3lhWEJwb25NSWl1Ukgzd1BMVHhYUWJjUmZ1bF9paURlYw?oc=5",
+   "summary": "Infinix Hot 70 traz tela de 120 Hz e é listado por R$ 1.583 SpaceMoney",
+   "date": "2026-12-31T21:46:06Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "90a6279c7b7ec91c",
+   "title": "Split payment recolhe imposto na transação a partir de 2028",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXFkMWY3dWhybkhlVlBBZWJFX3JURmhTQlhqZnhWWmtDVmJsQ3Fxd2pCM2N4cWNyTGZOd1pOS1lKeG1lZjlOdGtMbnkwS1JoNGROYWFSYjlPQkhhLW9uc1cxczBVaE52NHFiN1ZzQkRucWUyZkhXbVozaUJ2YnpPVWRHbVdkdw?oc=5",
+   "summary": "Split payment recolhe imposto na transação a partir de 2028 SpaceMoney",
+   "date": "2026-12-31T21:05:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ee160a478d4529b7",
+   "title": "BC exigirá relatório mensal de risco a partir de julho",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmh4a1NFVzhGVWJlWDlvanRIWVU0VUlRamNlalBVX0VHcXhrU0xnOHlBWElQNy0wSkJCbVZBR3Awd1VRWlY4eTF5bVIyTVB0elZ4aG9CZU55cHNnVVdSeGJ0TXQxQTN3cjFaX3lCbjJmaFFBLWwxbzNlY2l2NGs5NVhB?oc=5",
+   "summary": "BC exigirá relatório mensal de risco a partir de julho SpaceMoney",
+   "date": "2026-12-31T18:31:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4a6f352648143412",
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "date": "2026-12-31T21:09:02Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "a2e4cbb0e9f92dff",
+   "title": "'This is no way to live': Cubans call for change after US strikes",
+   "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+   "date": "2026-12-31T17:51:20Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0481d45d231fbeaf",
+   "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+   "summary": "Killer found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle, was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell was 11 when she was found guilty in December 1968 of the manslaughter of Martin Brown, four, and Brian Howe , three, in Newcastle upon Tyne. Continue reading...",
+   "date": "2026-12-31T21:27:09Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "09a05b91faa1def8",
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+   "date": "2026-12-31T21:17:56Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T21:18:09Z",
+ "ultimo_ciclo": "2026-12-31T22:20:16Z",
  "rejeitados": [
-  {
-   "em": "2026-12-17T20:18:59Z",
-   "titulo": "Galípolo vê risco em punir bancos por recusar serviços a políticos",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Agência Brasil"
-   ]
-  },
   {
    "em": "2026-12-17T21:25:00Z",
    "titulo": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior | Finanças",
@@ -8244,19 +8438,27 @@
    "fontes": [
     "InfoMoney"
    ]
+  },
+  {
+   "em": "2026-12-31T22:18:20Z",
+   "titulo": "How major US stock indexes fared Thursday 12/31/2026",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "AP News"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 794,
+  "total": 799,
   "dia": "2026-12-31",
-  "hoje": 43
+  "hoje": 48
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2026-12-31-12",
+ "empresas_janela": "2026-12-31-19",
  "fechamento_dia": "2026-12-30",
  "editor_conectado": true,
  "tickers_ok": {
@@ -8319,24 +8521,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T21:09:26Z",
-   "titulo": "Canadá aprova suporte de US$ 3,15 bi para orçamento ucraniano em 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T21:09:50Z",
-   "titulo": "Congresso dos EUA articula endurecimento em controles de exportação de chips",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T21:10:14Z",
-   "titulo": "Gestoras globais direcionam foco para juros do Brasil e dívida em dólar",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T23:18:41Z",
    "titulo": "Arábia Saudita: Coalizão relata ataque Houthi em píer industrial de Jazan",
@@ -10716,6 +10900,31 @@
    "problemas": [
     "[grave] linha_fina_pt: A profissão/formação de engenheiro não consta no material fornecido nem nos fatos confirmados da checagem para Maurício Schulman (o termo aparecia na matéria sobre Altino Ventura Filho).",
     "[grave] linha_fina_en: A menção a engenheiro (engineer) não possui respaldo no material fornecido sobre Maurício Schulman."
+   ]
+  },
+  {
+   "em": "2026-12-31T22:19:05Z",
+   "titulo": "Daniel Vorcaro recebe alta hospitalar em Brasília e retorna à prisão",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] corpo_pt: Erro de digitação ('estavavel' em vez de 'estável' ou 'estava bem'). Além disso, o boletim médico citado no material registrou que ele 'se encontrava bem clinicamente', sem a expressão 'estável no momento da alta'."
+   ]
+  },
+  {
+   "em": "2026-12-31T22:19:38Z",
+   "titulo": "Kering despenca na bolsa após CEO chamar clientes da Gucci de loucos",
+   "decisao": "publicar",
+   "problemas": [
+    "[leve] titulo_pt: O termo 'despenca' é exagerado e impreciso para a oscilação reportada nas fontes (queda de 3% a 4% na quarta-feira e 1,1% na quinta-feira), além de destoar do título em inglês ('Kering Shares Fall')."
+   ]
+  },
+  {
+   "em": "2026-12-31T22:20:13Z",
+   "titulo": "Receita Federal e CGIBS divulgam orientações sobre transição da reforma tributária",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: Hoje é 31/12/2026. O dia 4 de janeiro de 2027 ainda é uma data futura. O rascunho utilizou o verbo no passado ('reabriu'), enquanto a fonte informa que a Receita 'retomará, em 4 de janeiro, o acesso'.",
+    "[grave] corpo_en: O texto em inglês também colocou a ação no passado ('reopened') para uma data futura (4 de janeiro de 2027)."
    ]
   }
  ],
