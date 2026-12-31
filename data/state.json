@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 92,
-  "com_busca": 12,
+  "chamadas": 100,
+  "com_busca": 14,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    18,
-    365770,
-    275022
+    20,
+    406416,
+    302724
    ],
    "verificar|lite": [
-    6,
-    72159,
-    10296
+    7,
+    83761,
+    12413
    ],
    "redigir|lite": [
-    6,
-    212473,
-    30918
+    7,
+    250636,
+    35539
    ],
    "ampliar|lite": [
-    4,
-    92995,
-    10499
+    5,
+    120682,
+    13609
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    4,
-    54265,
-    10918
+    5,
+    68597,
+    13948
    ],
    "redigir|groqf": [
     2,
@@ -130,74 +130,6 @@
   "offset": 196882057
  },
  "seen": {
-  "4ebffc764cfe576f": "2026-12-27T15:17:20Z",
-  "7665ad44e4492ce1": "2026-12-27T15:17:20Z",
-  "527a42283f320b2e": "2026-12-27T15:17:29Z",
-  "60773da81a7389a1": "2026-12-27T15:17:29Z",
-  "21c73c814f4f3b7a": "2026-12-27T15:17:30Z",
-  "3faea9b7360ef0cf": "2026-12-27T15:17:31Z",
-  "ca8a8607269450a6": "2026-12-27T15:17:31Z",
-  "306d337aa0901af4": "2026-12-27T15:17:31Z",
-  "7d02eaafc2aa1ca0": "2026-12-27T15:17:31Z",
-  "191d3faed8206269": "2026-12-27T15:17:31Z",
-  "077339c81df3ace4": "2026-12-27T15:17:31Z",
-  "04f48e138070cdb5": "2026-12-27T15:17:31Z",
-  "2edb06d39c22569c": "2026-12-27T15:17:31Z",
-  "23cbb3e2ad401932": "2026-12-27T15:17:31Z",
-  "e76e945c835b2c1f": "2026-12-27T15:17:31Z",
-  "6eba0657517bb25d": "2026-12-27T15:17:31Z",
-  "61df080bb1901ec3": "2026-12-27T15:17:31Z",
-  "0dc3d34f0c697163": "2026-12-27T15:17:31Z",
-  "e905a849500aeef8": "2026-12-27T15:17:31Z",
-  "042f96f381bc0966": "2026-12-27T15:17:32Z",
-  "55c0285276275900": "2026-12-27T15:17:32Z",
-  "948178b46a02292c": "2026-12-27T15:17:32Z",
-  "bf5b10088501402e": "2026-12-27T15:17:32Z",
-  "3856cdeb83aa89ab": "2026-12-27T15:17:32Z",
-  "08bb0fe7a5d79896": "2026-12-27T15:17:32Z",
-  "1d828c04b3fe71ef": "2026-12-27T15:17:32Z",
-  "c07f820592abdecb": "2026-12-27T15:17:32Z",
-  "1f4bb4984c550b4f": "2026-12-27T15:17:32Z",
-  "0b55575f4766fe6f": "2026-12-27T15:17:32Z",
-  "a0da59da88662d43": "2026-12-27T15:17:32Z",
-  "2ec527acc0e02d5b": "2026-12-27T15:17:32Z",
-  "908fe92f6e1ead99": "2026-12-27T15:17:32Z",
-  "52639684c45597e3": "2026-12-27T15:17:33Z",
-  "5fc9ea76688d64f3": "2026-12-27T15:17:33Z",
-  "6d0555dc8a3c04bc": "2026-12-27T15:17:33Z",
-  "25230e95e2d39bac": "2026-12-27T15:17:33Z",
-  "8cfac90cecbbaa17": "2026-12-27T15:17:33Z",
-  "7e52a7505c18a82c": "2026-12-27T15:17:33Z",
-  "2779e098601575fe": "2026-12-27T15:17:33Z",
-  "aba55c6141f96b27": "2026-12-27T15:17:33Z",
-  "4520881fdf50bdc8": "2026-12-27T15:17:33Z",
-  "6d48578881f6d084": "2026-12-27T15:17:33Z",
-  "bf4f3846b4c67fcd": "2026-12-27T15:17:33Z",
-  "19ab23683a2a9fd5": "2026-12-27T15:17:33Z",
-  "c69662ff4fe6fa47": "2026-12-27T15:17:33Z",
-  "397e69c4bbe0677f": "2026-12-27T15:17:33Z",
-  "fa5e9ea070967fc0": "2026-12-27T15:17:33Z",
-  "40f04ef013b7927d": "2026-12-27T15:17:33Z",
-  "9e6167b8a90a035c": "2026-12-27T15:17:33Z",
-  "a4513edc762d31d2": "2026-12-27T15:17:33Z",
-  "71875d8da7b5e46e": "2026-12-27T15:17:33Z",
-  "ff06f81368478e61": "2026-12-27T15:17:33Z",
-  "d2a9c40b6fe3a179": "2026-12-27T15:17:33Z",
-  "261bec626fbe9d04": "2026-12-27T15:17:33Z",
-  "c3bbaf4a5d7af0a2": "2026-12-27T15:17:33Z",
-  "9588cac087ed4ae0": "2026-12-27T15:17:33Z",
-  "347a4716232c59cf": "2026-12-27T15:17:33Z",
-  "a1786a9c5461d4e3": "2026-12-27T15:17:33Z",
-  "851e7e2ca2627feb": "2026-12-27T15:17:33Z",
-  "124d5cf1b907d1c9": "2026-12-27T15:17:33Z",
-  "f904532cbb4872fb": "2026-12-27T15:17:34Z",
-  "a067c715208b68ae": "2026-12-27T15:17:35Z",
-  "eb0486088e42a353": "2026-12-27T15:17:35Z",
-  "89d465f948175e17": "2026-12-27T15:17:35Z",
-  "01c9332982035580": "2026-12-27T15:17:35Z",
-  "98c27c9a23287a37": "2026-12-27T15:17:35Z",
-  "19d46ec234a7360a": "2026-12-27T15:17:35Z",
-  "663d7c8841170611": "2026-12-27T15:17:35Z",
   "a0f55e7cb88be3ad": "2026-12-27T15:17:37Z",
   "9c374bb5458e1b9c": "2026-12-27T15:17:37Z",
   "ecaa526d60c5b287": "2026-12-27T15:17:37Z",
@@ -6415,7 +6347,67 @@
   "877e17efdd51ce48": "2026-12-31T14:47:48Z",
   "d977900e99fe8fae": "2026-12-31T14:47:49Z",
   "d03fdc5c998cec2f": "2026-12-31T14:47:49Z",
-  "9355f5b98a1c8679": "2026-12-31T14:47:49Z"
+  "9355f5b98a1c8679": "2026-12-31T14:47:49Z",
+  "f58cf031b3358332": "2026-12-31T15:17:21Z",
+  "c9807b95cc1caa42": "2026-12-31T15:17:24Z",
+  "b60e7b0eedb5bece": "2026-12-31T15:17:25Z",
+  "aa2581b9b59f9ef1": "2026-12-31T15:17:28Z",
+  "769bf7de53f40c13": "2026-12-31T15:17:28Z",
+  "157bfab33397c55c": "2026-12-31T15:17:28Z",
+  "aba81cdb95d435b1": "2026-12-31T15:17:29Z",
+  "9ed81948bb35feb1": "2026-12-31T15:17:29Z",
+  "a2cd5bcc445b0793": "2026-12-31T15:17:29Z",
+  "e1218554fa3076d9": "2026-12-31T15:17:29Z",
+  "1af7d431a24b7a15": "2026-12-31T15:17:29Z",
+  "7ca4d2bfbc4be8c0": "2026-12-31T15:17:29Z",
+  "e526bd4b0ff88a18": "2026-12-31T15:17:29Z",
+  "796bd124056c7be5": "2026-12-31T15:17:29Z",
+  "43d8e37bfa252969": "2026-12-31T15:17:29Z",
+  "312ccf55c0f33d41": "2026-12-31T15:17:30Z",
+  "dede63ee4235ba97": "2026-12-31T15:17:30Z",
+  "019e98d9f592f88f": "2026-12-31T15:17:30Z",
+  "de3fd3c216da93ae": "2026-12-31T15:17:30Z",
+  "028bf9d06c9bf98a": "2026-12-31T15:17:30Z",
+  "bb92a255d72e5b09": "2026-12-31T15:17:30Z",
+  "d15130a1e3a38b77": "2026-12-31T15:17:30Z",
+  "0f918364ccbc2ca0": "2026-12-31T15:17:30Z",
+  "424f59e14788b489": "2026-12-31T15:17:30Z",
+  "0a4b73586e3f3321": "2026-12-31T15:17:30Z",
+  "aa4e63606c3d2b54": "2026-12-31T15:17:30Z",
+  "921d1db37edc3bab": "2026-12-31T15:17:30Z",
+  "7ac393489dfdd05f": "2026-12-31T15:17:30Z",
+  "6bec021c1a7140e8": "2026-12-31T15:17:30Z",
+  "7775ea39487dad95": "2026-12-31T15:17:30Z",
+  "e65f8394d8472732": "2026-12-31T15:17:30Z",
+  "50042336debe4f26": "2026-12-31T15:17:30Z",
+  "80b1f359ef25a079": "2026-12-31T15:17:30Z",
+  "85ab75f53076fa7c": "2026-12-31T15:17:30Z",
+  "4e48af8b8da7f5a9": "2026-12-31T15:17:30Z",
+  "da8a37c2c21031ee": "2026-12-31T15:17:31Z",
+  "78ba6ddab22edc96": "2026-12-31T15:17:31Z",
+  "cc417c23c026d47c": "2026-12-31T15:17:31Z",
+  "0056c35088d4847f": "2026-12-31T15:17:31Z",
+  "ca8a924724d2d85a": "2026-12-31T15:17:31Z",
+  "1dc1ee4fa9e96e04": "2026-12-31T15:17:31Z",
+  "8c49639fc3bc119a": "2026-12-31T15:17:31Z",
+  "f752c621994cce42": "2026-12-31T15:17:31Z",
+  "0a2f5a48ebb85cef": "2026-12-31T15:17:31Z",
+  "26e9547756ee66d0": "2026-12-31T15:17:31Z",
+  "909ed49080c45aab": "2026-12-31T15:17:31Z",
+  "71f6a2d4f2162b41": "2026-12-31T15:17:31Z",
+  "10ff87bb6884e6e3": "2026-12-31T15:17:31Z",
+  "99ebb8915a8e538b": "2026-12-31T15:17:31Z",
+  "af90a018a4471c19": "2026-12-31T15:17:31Z",
+  "ac90b71fe1f2c093": "2026-12-31T15:17:31Z",
+  "b51e3ed1e7fee513": "2026-12-31T15:17:31Z",
+  "ca5c3f17b56a42dd": "2026-12-31T15:17:31Z",
+  "faff3361944533d5": "2026-12-31T15:17:31Z",
+  "187c5ebd98feea50": "2026-12-31T15:17:31Z",
+  "d06feae0bb2eaaf5": "2026-12-31T15:17:31Z",
+  "770f3a03487f03e3": "2026-12-31T15:17:33Z",
+  "d3f19b8789ec0f7e": "2026-12-31T15:17:33Z",
+  "173bb274e8a27bcd": "2026-12-31T15:17:33Z",
+  "1facc841d5585dc2": "2026-12-31T15:17:33Z"
  },
  "pool": [
   {
@@ -6431,18 +6423,6 @@
    "region": "brasil"
   },
   {
-   "id": "998f45865e903de3",
-   "title": "Irã diz estar 'mais pronto que nunca' para guerra e que novo ataque dos EUA ameaçaria todo o Oriente Médio",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
-   "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba Qualquer novo ataque dos Estados Unidos contra o Irã colocaria todo o Oriente Médio em risco e comprometeria os esforços para encerrar a guerra, afirmou nesta quinta-feira (31) o ministro das Relações Exteriores iraniano, Abbas Araqchi, após o jornal \"The New York Times\" noticiar que o presidente dos EUA, Donald Trump, estava considerando uma nova rodada de ataques contra o país. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O jornal norte-americano, citando autoridades americanas e israelenses, in",
-   "date": "2026-12-31T09:08:55Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "c71ced3515b2e9ab",
    "title": "Davi x Golias: como o poderio militar de Cuba e EUA se comparam",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/31/davi-x-golias-como-o-poderio-militar-de-cuba-e-eua-se-comparam.ghtml",
@@ -6453,18 +6433,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "5291350b508445c8",
-   "title": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
-   "summary": "Microempreendedores individuais (MEIs) começam 2027 com novas regras. A partir desta sexta-feira (1º), o teto de faturamento anual sobe de R$ 81 mil para R$ 110 mil. Além disso, as dívidas com a União serão perdoadas e o governo prepara o Pix MEI: um auxílio de até R$ 5.000 para a categoria sem necessidade de devolução. Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "78b98d347d2f45ae",
@@ -6491,95 +6459,11 @@
    "region": "brasil"
   },
   {
-   "id": "d16f68aadb2df2ff",
-   "title": "Scientists taking ingenious steps in search for aliens",
-   "link": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-   "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Staring at a tree stump surrounded by litter, a small boy and his stuffed tiger contemplate the possibility of alien beings. “Sometimes I think the surest sign that intelligent life exists elsewhere in the universe is that none of it has tried to contact us,” the boy says. Continue reading...",
-   "date": "2026-12-31T08:00:45Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f67c61625a5cee77",
-   "title": "Wildcats breed in English countryside for first time in more than a century",
-   "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-   "summary": "Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild Wildcats have bred freely in the English countryside for the first time since they were driven to extinction in England more than a century ago. The wildcats, which were quietly released by a group of landowners near Bruton in Somerset from the end of 2025, produced kittens this summer and appear to be thriving in woods within the ancient hunting Forest of Selwood, with images captured on trailcams. Continue reading...",
-   "date": "2026-12-31T07:00:45Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e6bd45fcbad1c67d",
-   "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-   "link": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-   "summary": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP system Pharmaceutical companies are routinely using patents and legal challenges to delay cheaper medicines reaching the market, potentially costing the NHS hundreds of millions of pounds, generic drugmakers have claimed. With a wave of patent expiries on big-selling drugs approaching, cheaper generic versions could bring substantial savings for the health service, according to Medicines UK, which represents the generics industry. Continue reading...",
-   "date": "2026-12-31T07:00:45Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "813f5664078fceea",
-   "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-   "link": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
-   "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-   "date": "2026-12-31T07:55:36Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d2276d4b9455470f",
    "title": "Who can hold the US accountable for the Havana strike?",
    "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
    "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
    "date": "2026-12-31T07:24:23Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "3d27d261fa2c3e1f",
-   "title": "Man United end year on a high as confidence returns with back-to-back wins",
-   "link": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-   "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-   "date": "2026-12-31T07:10:20Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "bd554ab7be2d0902",
-   "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-   "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-   "date": "2026-12-31T07:07:48Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f13af7b9f2a00f6f",
-   "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-   "link": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-   "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
-   "date": "2026-12-31T06:56:22Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -6767,18 +6651,6 @@
    "region": "brasil"
   },
   {
-   "id": "fffb5287ed1eb848",
-   "title": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml",
-   "summary": "O Irã afirmou nesta quinta-feira (31) que estava pronto para uma volta à guerra aberta, após relatos de que o presidente dos Estados Unidos , Donald Trump , teria se reunido com altos funcionários da área de segurança para discutir os próximos passos no conflito, incluindo uma possível retomada da ação militar. Leia mais (12/31/2026 - 10h53)",
-   "date": "2026-12-31T13:53:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "91669131cb8452a2",
    "title": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejU0c1lRSHJYaEZ2UnA4RlJTT0o2OGttc3pvby16UUNNV2NoVTlZNEdKNGVaVDA3cmUyMlRnX0dkamVURTJoVDBCSVkxcG9WRzktSFFLcDZ4dG1IbnJoblZOb0JybTNSblFaNFRqNERrc3F1Yy1iU3J1aTlsVmVzcWVuZ21iQUdGWnBvcUJERjhnczFEcXV3WndmOElQdzVYSU9lOWVTNUVNNmhDMm5FVmtvbmwzVEhJYmtCUkhpSklLUTRiUHZoSEpn0gHYAUFVX3lxTE5rUDhaanFFa2Z2OWRVVFB0WjJGQjlIQVY4WnZrUjZnTGtpeUpHUXFhR0xLRVZMbUkzSXB2UVJnRDc2aEN2S2MzekRUeFpDVGpnUW4yMzlHUmhxZTJUaUdfMjM2QjljMkhjTWo3NklST1c5VUc1ZVNXX2IwbGprazNDQkZLVF9mYTR0UXowaHI0bjFKN2pEVU5TRUlSN2ZPd2pJZUx6YnBpUFFQSDF3Rzd5OFhIX2V4clFBRENFbFM0RGptNWxsMzN6MUtMMnI1ZVZRMXpqVXlWeA?oc=5",
@@ -6815,19 +6687,103 @@
    "region": "brasil"
   },
   {
-   "id": "aa687a5b9f289a06",
-   "title": "Samsung Galaxy Note 5 vs Blu B3",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qTGgzbjlpaXhvZ080dWlNVUNPUVF1NWVsODdpMGVKSlZHQWRmVHZSSGRVTlJpSVhFaGktWUNpZ0MtMmo5YjhuVzhIQWZ4U0NnYlZfeElLZXhJWDljd2pB?oc=5",
-   "summary": "Samsung Galaxy Note 5 vs Blu B3 TudoCelular.com",
-   "date": "2026-12-31T08:42:01Z",
-   "publisher": "TudoCelular.com",
+   "id": "c9807b95cc1caa42",
+   "title": "Fachin diz que confiança do povo no Judiciário 'depende da conduta' de magistrados, defende ética e regras claras de remuneração",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
+   "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\". No texto, divulgado nesta quinta (31), no encerramento de 2026, o magistrado coloca a ética no centro da agenda do Judiciário e defende a aprovação de uma lei federal para padronizar os salários da categoria, além de reforçar a necessidade de contenção e respeito aos limites constitucionais de cada Poder. Para Fachin, a independência da magistra",
+   "date": "2026-12-31T14:45:45Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "769bf7de53f40c13",
+   "title": "Liderança da minoria na Câmara dos Deputados gera impasse no PL",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
+   "summary": "Um impasse no PL adiou a definição sobre a liderança da minoria na Câmara dos Deputados a partir do ano que vem. Leia mais (12/31/2026 - 12h00)",
+   "date": "2026-12-31T15:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "157bfab33397c55c",
+   "title": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
+   "summary": "Lideranças do PT e do PSOL comemoraram nas redes sociais a decisão do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), de negar a redução da pena do ex-presidente Jair Bolsonaro ( PL ) com base na Lei da Dosimetria . Leia mais (12/31/2026 - 11h49)",
+   "date": "2026-12-31T14:49:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a2cd5bcc445b0793",
+   "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
+   "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
+   "summary": "Comissão de Infraestrutura do Senado aprova regras que obriga empresas de petróleo e gás natural a proporcionarem novas formas de uso para suas estruturas The post Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração appeared first on InfoMoney .",
+   "date": "2026-12-31T15:06:01Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e526bd4b0ff88a18",
+   "title": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk16UkVWVzZGUlVvUGtPX2dUUkE0cVR4Z19zb055dV9oUEN1bVBqV0FzdUExampPRi1uYVR2WnpxNlFfaXNLNzFKUmpjNTBxS05GLWhteEpDLW5LZ2d5TUR2WjhMdWZ3dVlRbVZxSVB4YVVvdWh1SHpSa2RPMkdQbHo0M2FEVWlBUkF6LVhFRENMRG1yYVJXSUNBVGNJMHNuQ1NnTk5fVVdjY2RWT3R5NWdpVGRMRmxWR2FyRTdoSGZxSEtQVV9KMzYtNFRkSV9NYzRlbmhLNllQZ9IB6AFBVV95cUxPNGVKTVhWVEFERFVRdW5UUVJJZEFGRlI0dF9LdWFlMmVOTnRhODBxWDBLWkMySk41TjBjNm1jUll4YkVpMTJiNXlURVRZcWRRemJSR2huMms4OTJRcmRXeXNMbzlYcHdiOTlMX010WXNRZ2lfOWdKemFaRVpKY25hUlVaQ1RmNTlpWnRPYTZZQTJJQTFwN1ByMzJsbTBiSl9Yb2ZtM1JXTms1VUxHN05QdGNob0Z2TXl1bzBOTUVTczhXSXdYVXFuTnNQd0RYQ3E5R1hiYWdfUm5Ib2RPNTBIbXZRc0ZTS2N6?oc=5",
+   "summary": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027 Valor Econômico",
+   "date": "2026-12-31T14:59:35Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "85ab75f53076fa7c",
+   "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMG5tNTlQQUU0LTJKdXF6SXJXQ3VNRU1YVGp2T01kbm9rQWtpa1R6UlprY0o4UjBLUEZOOHhFR1FtZ2VRbUpuRXNoeFhSTmRVYXI1YXZuUGpobkNnUkc2cExpVWxYTktkaGNlVXkyNEMxa1lsT1J1em5oRlFzRHFxY0JOTEVGLVY5Qi1ZVk1KSFVacXJWN1VLYW1WekZ5bU9raHROLWRzMXNlYjg5alE1a3hGM21IekXSAbwBQVVfeXFMT3pGdUpiY0dzS05FRkdIbkQ2ZExVYWZlVjdJdG5qNFJUUDdhSmkzREtjeGFnUEkyVF9qb2poVWZMZDNKTDNEdXpYMURpazZWSG42bnZIdWh1QWVUMnFrSkxKZ0ZPbjNnSFZFZmFNWWJXNi1Ic1p6a1BwYm1FQWx4SF9YcDhxbjFwR0QzTlVZeTAyU1pCd0l4U01mZFhFbjlKSDVES2RibXVnb0ZheWZlTV9RVW1YUEFrU0wwdFA?oc=5",
+   "summary": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração InfoMoney",
+   "date": "2026-12-31T15:06:01Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4e48af8b8da7f5a9",
+   "title": "Preço do boi gordo rompe R$400 e futuros fecham 2026 nas máximas",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0xITjZKUmVBXzdNQ0ZXaFRTS0dBYkpmNHJ2WElwblBTcVJtYXFKSy1GbDVsVnhUMDI4UkhqNHlGV0FPWXlPb3JMalRiWm9uUGZHN3NfUTgzR21YdnluVlQzckFCVTcydmlzbkdFVGVSaGtiSFdTdGJUWGlHUmlWZk13RFl5M3Y3cEdnY0RxbU91NzU4YUpnQ0VUN1o?oc=5",
+   "summary": "Preço do boi gordo rompe R$400 e futuros fecham 2026 nas máximas Farmnews",
+   "date": "2026-12-31T10:00:33Z",
+   "publisher": "Farmnews",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "da8a37c2c21031ee",
+   "title": "Dollar may wrong-foot bears again in 2027, investors say",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+   "summary": "Dollar may wrong-foot bears again in 2027, investors say Reuters",
+   "date": "2026-12-31T14:52:36Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T14:48:38Z",
+ "ultimo_ciclo": "2026-12-31T15:18:45Z",
  "rejeitados": [
   {
    "em": "2026-12-16T20:21:57Z",
@@ -8591,15 +8547,15 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 764,
+  "total": 766,
   "dia": "2026-12-31",
-  "hoje": 13
+  "hoje": 15
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2026-12-31-8",
+ "empresas_janela": "2026-12-31-12",
  "fechamento_dia": "2026-12-30",
  "editor_conectado": true,
  "tickers_ok": {
@@ -8662,12 +8618,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T14:18:28Z",
-   "titulo": "Congresso dos EUA rejeita lei anual de defesa no valor de US$ 1 trilhão",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T14:18:55Z",
    "titulo": "Ucrânia ataca Ponte da Crimeia novamente com drones e mísseis",
@@ -10975,6 +10925,19 @@
     "[grave] corpo_pt[3]: Nenhuma declaração pública de Trump foi mencionada nas fontes.",
     "[grave] corpo_pt[3]: O bloqueio naval não é mencionado nas fontes."
    ]
+  },
+  {
+   "em": "2026-12-31T15:18:44Z",
+   "titulo": "Conselho Monetário Nacional reduz juros do Minha Casa, Minha Vida para Faixa 3",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: O texto atribui a decisão ao FGTS, mas a fonte indica que a redução foi decidida pelo CMN, não pelo FGTS.",
+    "[grave] corpo_pt: A afirmação de que a medida estende condições aprovadas em 17/12 pelo Conselho Curador do FGTS e o objetivo de diminuir o custo do crédito não constam na fonte.",
+    "[grave] corpo_pt: Informações sobre tetos de imóveis e valores (até R$ 290 mil) não aparecem na fonte sobre a decisão do CMN.",
+    "[grave] corpo_pt: A composição citada, especialmente a menção ao ministro Bruno Moretti, não está presente nas fontes fornecidas.",
+    "[grave] por_que_importa_pt: A conclusão de que a medida diminui o custo total do financiamento não é afirmada nas fontes; trata‑se de interpretação não confirmada.",
+    "[grave] contexto_pt: A ideia de harmonização com decisões do Conselho Curador do FGTS não consta nas fontes sobre a decisão do CMN."
+   ]
   }
  ],
  "ralos": {},
@@ -11698,6 +11661,14 @@
      "resumo": "A tendência ligada à boa forma e à alimentação rica em proteína transformou um ingrediente lácteo antes considerado sem graça em uma das commodities agrícolas mais disputadas. Leia mais (12/31/2026 - 04h00)",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "Dependência de máquinas e suporte estrangeiros expõe vulnerabilidade de chips chineses a novas regras dos EUA",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSm0wVGdmLWpHTGJrVjlPOXV1RzB1U2hHbVU1cmZDRHhYbm5WS1dTVmxlblZGMUZTRy1UZjlwU3BtcERZX1B4UHJPT25ESlZyOWRyUkdQS0NyN3h2WEtKU3FzQjlIYjlkUlRmaFRzOTZYcXczSzZSbFAyM1VtMk8ycmc0ZW5PdmlvWmZYLW5YcEs1ODdVTEl1b0hVT0hLRzNqSHhHdVgwbTlPQURYb0pjU1hEOXVKQXRNclBUMUhWSGZqZEpYVWV1d0ZpeEFFSkt0WTY1MjgtYlFyR1ZabTczbE5tYTd4MzAycWE4RnhRRWpQakc2Y1930gGGAkFVX3lxTE5OemVUUmxYNU1mSGE5OFg1OGJzNWsycWVYTFB2YzQ4UGtRbWhmTF85S2p3bHZqM1paX0VEU3UzaVVkQy1kNU5yS2w0eE5mZ0poUVc3LWhYYUhfdl90dk03TkVIUnpIRkR2cXlUQlp6Z0tIVHNidEJIN3h6LWh6cDlTMS1McXB4eFRLZzd6bUYwLVE5VjhHOVc5QXczckxCOTNUTGQxa0xzZ1hTTHFrZkhkUUhzNk4wNl9VQVotQ0tuVElIUmNCTnhtZm9wLW8xdlNPNHR6UWxSZ3JyVEJfMUJJeVRDem1XSUxLbHh4ZjRxemdtSjFxb2ZHbEJqc3JoSVNZZWhjN2c?oc=5",
+     "resumo": "Dependência de máquinas e suporte estrangeiros expõe vulnerabilidade de chips chineses a novas regras dos EUA Valor Econômico",
+     "rel": 7,
+     "outras": []
     }
    ],
    "politica": [
@@ -11845,6 +11816,16 @@
      "rel": 7,
      "outras": [
       "BBC News Brasil"
+     ]
+    },
+    {
+     "titulo": "Armed military vehicles, soldiers, posted in Cuba's capital - Reuters witness",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5",
+     "resumo": "Armed military vehicles, soldiers, posted in Cuba's capital - Reuters witness Reuters",
+     "rel": 7,
+     "outras": [
+      "g1 Mundo"
      ]
     }
    ],
