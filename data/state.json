@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 59,
-  "com_busca": 4,
+  "chamadas": 68,
+  "com_busca": 6,
   "por": {
    "triagem|groq": [
     15,
@@ -30,29 +30,39 @@
     10842
    ],
    "triagem|lite": [
-    10,
-    198585,
-    152345
+    12,
+    239739,
+    182421
    ],
    "verificar|lite": [
-    2,
-    19804,
-    2920
+    3,
+    33221,
+    4944
    ],
    "redigir|lite": [
-    2,
-    65259,
-    7657
+    3,
+    101029,
+    12927
    ],
    "ampliar|lite": [
-    2,
-    44565,
-    4945
+    3,
+    69980,
+    7420
    ],
    "mesmo_fato|cf": [
     1,
     5155,
     20
+   ],
+   "revisar|groqf": [
+    1,
+    12479,
+    2092
+   ],
+   "redigir|groqf": [
+    1,
+    13296,
+    2145
    ]
   }
  },
@@ -6355,7 +6365,18 @@
   "8253e7c0a9ec932c": "2026-12-31T13:32:04Z",
   "25b09a2bd3acdb1b": "2026-12-31T13:32:04Z",
   "28858f802e791426": "2026-12-31T13:32:04Z",
-  "8a2a7ea265703d58": "2026-12-31T13:32:04Z"
+  "8a2a7ea265703d58": "2026-12-31T13:32:04Z",
+  "3de71fb4dcb002d7": "2026-12-31T13:34:17Z",
+  "43c81e0072833400": "2026-12-31T13:34:18Z",
+  "5b05c991b303df8f": "2026-12-31T13:34:18Z",
+  "fa5fb3a59251e0e0": "2026-12-31T13:34:19Z",
+  "131722f988c32f21": "2026-12-31T13:34:19Z",
+  "6257120f7e27dab5": "2026-12-31T13:34:19Z",
+  "2dd8d44c5f8995e6": "2026-12-31T13:34:19Z",
+  "406a02de7d9287f7": "2026-12-31T13:34:19Z",
+  "8a55c6ddf1e8cfcd": "2026-12-31T13:34:21Z",
+  "5cfc569d352c029b": "2026-12-31T13:34:21Z",
+  "9768d9f23619afee": "2026-12-31T13:34:21Z"
  },
  "pool": [
   {
@@ -6899,18 +6920,6 @@
    "region": "mundo"
   },
   {
-   "id": "f505ac64680fd0d8",
-   "title": "Após renunciar, cardeal espanhol acusado de abuso sexual contra mulheres pede desculpas por seus 'atos e palavras'",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/cardeal-espanhol-abuso-sexual-mulheres-pede-desculpas-por-atos-e-palavras.ghtml",
-   "summary": "O cardeal Cristóbal López Romero, da Espanha, caminha após a morte do Papa Francisco, em Roma, Itália, em 22 de abril de 2025 Reuters/Claudia Greco O cardeal espanhol Cristóbal López Romero, ex-arcebispo de Rabat, no Marrocos, pediu perdão nesta quinta-feira (31) \"àqueles que sofreram por minhas palavras e meus atos\", um dia após o Vaticano ter anunciado sua renúncia. Ele é acusado de abuso sexual por ao menos cinco mulheres. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Também quero pedir perdão àqueles que não soube ouvir, compreender ou acompanhar como precisavam, e àqueles q",
-   "date": "2026-12-31T11:04:05Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "daf02bf4597bf6d4",
    "title": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
    "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
@@ -6919,66 +6928,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e416c880213385d4",
-   "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
-   "link": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
-   "summary": "Os gestores de FIIs terão de lidar com um cenário em que a disponibilidade de capital em 2027 pode fazer diferença na capacidade de aproveitar oportunidades e preservar o valor dos portfólios The post FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio appeared first on InfoMoney .",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "121d39f5a5dc5b53",
-   "title": "Tatiana Salem Levy: O líder exposto",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemwwaVRlcnd1eFBwVkhZdV80Q0EyNG03SkpBcTlWekFENkY2Vkl5OWcwdnNGdV9LZHBNb3dHSFo5dmVELUNMZ0VIR1J2ZENxUzNQWG4yVU5tbUtOMURSaTlTVldQdExEcml0MEVTalNOUVBiYlExWWs4MFV2YXB4ZE130gGQAUFVX3lxTFBvS2NlRV9wRG5GNHBBblZac21FamFMQXk4cmtZRHJzQUhPa3lxdzIzOUMtOUcyWUx3bW1RMmtiaVdzamREYkJhcXNWWEF0SFZWVUpQNzNqR1ZjNllTVWJGVzY2bTR1VXRrdHpqcU1OTzlTd1JBS0stMVpiamk3YTVEQmhsTm05QVRJSHlZNEpSdA?oc=5",
-   "summary": "Tatiana Salem Levy: O líder exposto Valor Econômico",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ea209bff0b0a7203",
-   "title": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFINnZ1RG00dVlsY2ZzdTNWTXBiUTdBZmtIVE9JeW9IRzctdGRvdk1pSGNHdjVDTXNTb25ReGVrMWxJYXdDLXgxZE1zSjljYm1QaE1pWkdRQzdadFVrSjE4aVdoZFlMSHFUX280RFA4ZmM2Qnp2cDJYbWRMOG53TUdpWVdNU3FNdmowMUlKUWZWZlRaZHBLZF9vREpGQXI3STJOQnh2NVMyU1Y1NWE1SGQxUTI1eHJGeTJpeWZRY3JNMU1YZjhoedIB1wFBVV95cUxQWDJ2SFQ3ZjJFdlNkM0g3RmZHRDd2WFZSdnNTX29OS1dYTzBlQTJ3dHltS1RUMkN4UVc5WFZkcVFDelZ2WnBOOUJVYS1uMDYwMXEzc20yR05nOW9vanl3b1dIVlpRNUd1QXp0ZVZKb1BIbFNPbnhiUUdQX1puNEVGdDdPQVM0MDFxY3luVVZsVk5aeUxjREVYeEdkcGZOMDBIVkFwUXN2ZU84R0VPRmRmY2NCcHdtZ0NlSnd5b1c3azV6bjVJazlDaVk3MUxQWm9OWE9vX0JBSQ?oc=5",
-   "summary": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos Valor Econômico",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f679413f6c8fc0fc",
-   "title": "Por que colecionadores de vinho têm cada vez mais recorrido a leilões em suas compras",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVh5Q3NvbXpweWRCTHlpSnVmNVM2LXpXaENmNGRjelFlcUdUYVhSZE90Vno4andNcFlyeWlCU0h1QUhEUFlYZnEzcGZNeUk4cU1GZnNrSjJjeW9fSDhiRDVTS3pKNWVaQnZESFBxTG1tbmtNWFdJbk5NZEtfOUNNZ1V5RFlJUmxMV1NoYmxrVkc2R2ttMGdxLTVaRWVjcEotZXpjd1pOX3BwQWpmckI4b1dSb1JjTFViXzFPUnpZNXl6UlZxaW15TlVWTTFubWxkSnByZDNR0gHkAUFVX3lxTE1hQjkwc3dzOGF2b3VsMXdmbFZZZjN1eE1IUG9oa3FWT3BFa0psUjhVMXRXV2dJMDlIaGtYNjItVnpuRzJpcHh2d0RKSkk0MHQ3b2RVQmlSUS01cjVMSFpOTUh0Yl9NdkcwMVo2ZkNfMURZT2s0WThudEtaU1lNMGVuSjZtWkxXTVFyX2VuUVhJZHdnV0JyOXQtWlllSmVjWGttNlpSVWdiSE1KdXNpSmZGVk14b0h1ck1idWdkcFBYcXZrSHFpOG85S1NSZUhiT1gzVWtORkNWSFRxNVdvQTQxU2xFQg?oc=5",
-   "summary": "Por que colecionadores de vinho têm cada vez mais recorrido a leilões em suas compras Valor Econômico",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f652e4b7973adcf9",
-   "title": "Bolsas da Ásia têm sinal misto no último pregão do ano, com cautela em relação à IA",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSjljZW9oNDhEZjQ0dGIxM1pLWVVQX0VhR2lSUUYzbDhpSUFCTURwSG1oVl8xdzBnX29qWDJkSUNOOEwteFpqWXdNLUZ5RXpELVJhQ2EtT25iMnFiZWU0RlNHOEp0eGtqRGpSNzMxTm03NXp5VmJzcG9hOTBGbUxoVy1VNDBwOVJicGlLMWhWYmE5WnJmenRvVHlzdXQ5Nng4b1NKNDV1TVZ2ZWZYQzE3bjUzWmZfQTlvd0RpUEZQeVZ2R1AteGc4aE1LSXdsQjVBUjhWWFhLSdIB5gFBVV95cUxNTjQ3OEJLTnYwcDZTSkZRUVM2VmtPamtnWDNLaFVmWUI1bmdwSVdXM3lVVlpZY3VRaUNzZjlhUWVNUjcwbWpVVlhEejlOVEVuV1ZwRDBpUVRBdk9QOUZiMGpjNEF1dHdjakUzclZLX1ZRMERBY3hyWFlxZ2Jqc1J3ZkNYX2hpcnRUTnc3MUYwRDEtTm1IYlhHNkdaSGc4dzBnR3FheXNOLUlfTmEtdEpTYmVhTGhramd2YTZvcmZkT3JFc3g4VHNzYkk3Wk5aT3Q5TU5HS0RhRktBdkk5NE5aa3RjTjBiQQ?oc=5",
-   "summary": "Bolsas da Ásia têm sinal misto no último pregão do ano, com cautela em relação à IA Valor Econômico",
-   "date": "2026-12-31T11:05:53Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -7019,30 +6968,6 @@
    "region": "mundo"
   },
   {
-   "id": "b4221301dabdf9cf",
-   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-   "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading...",
-   "date": "2026-12-31T11:00:48Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ae9aff54ee945dd9",
-   "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
-   "summary": "O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,89 por litro, será de R$ 0,79 por litro a partir do início de 2027. A decisão foi formalizada por meio de decreto presidencial publicado no \"Diário Oficial da União\". \"O desconto passa a ser R$ 0,79 por litro. É esperado que o impacto fiscal desta mudança seja de R$1,78 bi, ante aos R$ 2 bilhões anteriores\", informou o Ministério da Fazenda, por meio de nota. O",
-   "date": "2026-12-31T11:27:39Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "bcdf2477eb269218",
    "title": "Aéreas dos EUA pedem a Trump que não imponha tarifa de 10% sobre aviões brasileiros",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aereas-dos-eua-pedem-a-trump-que-nao-imponha-tarifa-de-10-sobre-avioes-brasileiros.shtml",
@@ -7063,78 +6988,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3be4775211a61740",
-   "title": "2027 já começou: veja imagens da chegada do Ano-Novo pelo mundo",
-   "link": "https://www.infomoney.com.br/mundo/2027-ja-comecou-veja-imagens-da-chegada-do-ano-novo-pelo-mundo/",
-   "summary": "Kiribati abriu a sequência de celebrações às 7h de Brasília; ao longo desta quinta-feira (31), festas e espetáculos marcam a chegada do novo ano em diferentes países The post 2027 já começou: veja imagens da chegada do Ano-Novo pelo mundo appeared first on InfoMoney .",
-   "date": "2026-12-31T11:20:29Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "859bd09ab4efbefe",
-   "title": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYmRCdzIwWkxmdlBqSXh1bjZCamlXcWF6Sm50OGhrMG90RWtXcG51QUI0NmRaRlp3MEExTDhkQ0xuNkJLalRmOWZtN082S3NfSFJtaTJRcktRb19yZnFuMUtUR1JqSG9ZcVZPckNYRmp4bXI4eE9ORTg2VXBPODAyckhQNk9YUkcxZTBUQzVHVFhISjg1enAwUk5xcmlTbFBIcVAzNFhIODZRTEpIZ3NkTU5HeGt3MWFGWUtSZWZLU2pRMTdSMnBXbS1RSzBDT05MVXFLaVpUMU9uaWctMGo5T2530gHwAUFVX3lxTE5wdUY1NkNtMzFrOTRzLU1NZG13a09kX3JPSkRHSEFiNmJtUWxKcjdURUVDWXpSLWtQV3pUYTcxRUhhZS1Zbi1zLW1SUFVPenhneGxZYjdkUHdEbGtrSDJ1dzVvLWlHaXd1aWs2blVuaW9iSmNETDBIZ01iTmlnZzNqTUlrYjMweXFwb3hVVVM3d0t1NmJwUkZsLVpSUUlTN3pfVU1ZUV9ucnVyREZ0bmN0eTdlRXhyLUpJZ2VaUnQ1U2JJQUR1ZXVZREV2SG1CeGdib2FISlBROHg0WHV3SlRwWnVacml0RGVHR3BKc2Q4VQ?oc=5",
-   "summary": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural Valor Econômico",
-   "date": "2026-12-31T11:30:38Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "356483cc22cd46e5",
-   "title": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos | Eu",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFINnZ1RG00dVlsY2ZzdTNWTXBiUTdBZmtIVE9JeW9IRzctdGRvdk1pSGNHdjVDTXNTb25ReGVrMWxJYXdDLXgxZE1zSjljYm1QaE1pWkdRQzdadFVrSjE4aVdoZFlMSHFUX280RFA4ZmM2Qnp2cDJYbWRMOG53TUdpWVdNU3FNdmowMUlKUWZWZlRaZHBLZF9vREpGQXI3STJOQnh2NVMyU1Y1NWE1SGQxUTI1eHJGeTJpeWZRY3JNMU1YZjhoeQ?oc=5",
-   "summary": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos | Eu Valor Econômico",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d758cc0891e9a2e1",
-   "title": "De saída da Susep, Octaviani defende expansão do seguro e fortalecimento da fiscalização",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHlPdnFHUl8tUXcxSWhoSVZtWmV3VkFreUU2THJWM09Gck1naHdwOEJfZXB2RjdKZUs2X0h6RWRaclJmNVc5a19mSTNySHU2cXRjSGgzNVNsQWNhcTZZMlprRUhaNTZ1a2hoTGZXLVdCMi1pUkh3SEVIdzNHcFJwYkJwT1cxVU1IUTVZaXVyTHdXZEVfZmNaaTFfVjJjVHZZdzRNWXlLRGpCTFYtNnVWNzJnb0NqV2RfM2ZuN2tJNlRjS3JGQVg5d1VVcUprWldGd2Rzd194eGrSAecBQVVfeXFMTzlhMnVNSHN6Z0NpclNJZ1hZcE5nZ0tiOWJKS3ZISGkzYnpPWHBQVHZZempDUHlrRjdfMWlEdlJEVVJiM3JTUEtyaEFjV3Nqc1RPQjRKSkZJS1FLN1hPNVM3dmUteVdtNzByRlRaUWVyd2wyaElRWWFIcXc3RXBFUGM2Vk85UG9Fd25pYmFlcTktZTduUkFhMmJUcWQ2UlpQaGROZUI3dDlJQW9IR09mU1ZSSTB5Yk9DWk5jLWJRbEx5OHVJYl9HTnoybDZSLVBjektFRG1mTG5yNTlRMEhibml1eFoxRFZj?oc=5",
-   "summary": "De saída da Susep, Octaviani defende expansão do seguro e fortalecimento da fiscalização Valor Econômico",
-   "date": "2026-12-31T11:18:31Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ec7a283aa9f3a6ba",
-   "title": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas altera valor da redução",
-   "link": "https://www.moneytimes.com.br/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-mas-altera-valor/",
-   "summary": "O Governo Federal prorrogará até 31 de janeiro a desoneração dos tributos federais sobre a gasolina, informou o Ministério da Fazenda nesta quinta-feira (31). A prorrogação, no entanto, terá alteração no valor: o desconto passará a ser R$ 0,79 por litro. De acordo com a pasta, o impacto fiscal com a mudança é projetado em [&#8230;]",
-   "date": "2026-12-31T11:31:17Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a4018bfdfad47c79",
-   "title": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRTNGNWdaRUVLRGNNQUFIYkJJR0NyUlU5WWdLUmgzS09ib2NaMXZwelUzdnFIZ0Z4V0w0cE1teWtfd3lBLWZrYkxJN3k4TUgzaUk1UTNoVGdmZzYyVEs3X0Q3ZkFsM1N0dm1zSERWSzdfenV2ak5TbkdqelVvdGUwT2pETGdpaG52ZFQxYlBOeWFtX3Jaa3pmWk5tbHJtcnFNekpISnN6ZWtPLWdXb09PZFhLMXN0OWdUWDhVRDMxSkhGR0VO?oc=5",
-   "summary": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais Money Times",
-   "date": "2026-12-31T09:30:00Z",
-   "publisher": "Money Times",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -7175,18 +7028,6 @@
    "region": "mundo"
   },
   {
-   "id": "1c94997e392cf04c",
-   "title": "'Offensive' : Shoppers in Asia call out Kering CEO's 'crazies' comments",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9td1pBS3o4bjV4SV95Q0dYX2h6SE42YW9oTUgxZEZMRmRTZGhrMFdhTGRxdXlhWDFZWm5GSDZBZkllbkV2ZVZQMzdENWJuVjVVbGhZWS14dnJXeDEzVS1xSkpiZ1ZabDQ?oc=5",
-   "summary": "'Offensive' : Shoppers in Asia call out Kering CEO's 'crazies' comments Reuters",
-   "date": "2026-12-31T11:34:15Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "dec76740338d9910",
    "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
@@ -7216,18 +7057,6 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52aEtBekdfNHRZcnU4ZWNubTNiWHMzMHlrOEVsMlBMd0V6V3BWSEt1T0hLV2pNdTY2djZFbFVwOC1vYnlkVWNENlpiLWphbzFDdXV5OGVTV05LbGJBQXRrVlNraWFKZm1IWFN4ejA4ZE9lSC1q?oc=5",
    "summary": "Chipone Technology Beijing Co Ltd Reuters",
    "date": "2026-12-31T10:13:25Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d6557135d56a688f",
-   "title": "NZ's Williamson to receive knighthood, says he mistook email for spam",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWFByYkVQeWp1cGxwMFRnWVExMHU5a2VZMVM3TFgxbkhaSjJOYlJNRVRrNkY2cDN6eEtudUhfbklLdXdOcmhiY3Vlb0pSS2Nna0ZTd2lBLXAxSWYxWWhZNGVnNG94MjBKc05IN2dtX3lnVDU2b1dsSU42VUk2MG45QjJ4Q2hKQlprV2dpSEVJSVowMC1QOVVmRWZYQkNNUkFsWUhuZ3liT29RMXpuT0ZfRA?oc=5",
-   "summary": "NZ's Williamson to receive knighthood, says he mistook email for spam Reuters",
-   "date": "2026-12-31T11:28:28Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -7319,18 +7148,6 @@
    "region": "mundo"
   },
   {
-   "id": "99e0733908beae06",
-   "title": "Férias exigem atenção à alimentação de crianças e adolescentes",
-   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ferias-exigem-atencao-alimentacao-de-criancas-e-adolescentes",
-   "summary": "Manter uma alimentação equilibrada para crianças e adolescentes durante o período de férias escolares pode se tornar um desafio para muitos pais e cuidadores. São mais de 30 dias ouvindo, em looping , a frase “Estou com fome”. Criar uma rotina leve, manter opções saudáveis à mão e incluir os pequenos no preparo dos alimentos pode tornar o processo menos complexo. Notícias relacionadas: Férias escolares de 2027 coincidirão com Copa Feminina: de 24/6 a 25/7. Em entrevista à Agência Brasil , o pediatra Cláudio Tortori, do Hospital Universitário dos Servidores do Estado do Rio de Janeiro, explicou",
-   "date": "2026-12-31T11:23:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3afaa4d49ad9de5c",
    "title": "Irã diz que 13 navios atingiram minas navais e 'pegaram fogo' em Ormuz nas últimas 48h",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-diz-que-13-navios-atingiram-minas-nas-ultimas-duas-noites-perto-de-ormuz.ghtml",
@@ -7343,18 +7160,6 @@
    "region": "mundo"
   },
   {
-   "id": "e51fda327972442b",
-   "title": "Governo prorroga desoneração da gasolina até 31 de janeiro com custo de R$ 1,8 bi",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-prorroga-desoneracao-da-gasolina-ate-31-de-janeiro-com-custo-de-r-18-bi.shtml",
-   "summary": "O Governo Federal prorrogou até 31 de janeiro a desoneração dos tributos federais sobre a gasolina , mas agora, com outro valor. O desconto passa a ser R$ 0,79 por litro. O comunicado da nova desoneração foi feito na manhã desta quinta-feira (31) pelo Ministério da Fazenda. Leia mais (12/31/2026 - 09h03)",
-   "date": "2026-12-31T12:03:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "ecd69b578c9b55be",
    "title": "'Concordar que estou cansada seria concordar que estou cansada de viver', diz Marina após ser preterida por Lula",
    "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
@@ -7365,18 +7170,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
-  },
-  {
-   "id": "a8147a354acfbe69",
-   "title": "Que horas é o sorteio da Mega da Virada 2026? Saiba como assistir",
-   "link": "https://www.infomoney.com.br/consumo/sorteio-mega-da-virada-2026-onde-assistir/",
-   "summary": "Caixa programou o sorteio para 1º de janeiro de 2027 e ampliou o prazo para as apostas The post Que horas é o sorteio da Mega da Virada 2026? Saiba como assistir appeared first on InfoMoney .",
-   "date": "2026-12-31T12:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "ad6807370a4f2610",
@@ -7422,18 +7215,6 @@
    "date": "2026-12-31T11:33:23Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "69650012321b756a",
-   "title": "New Zealand welcomes in 2027 with fireworks over the Sky Tower and Auckland Harbour Bridge",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUzU0Tjl6ZGlOLWFCUVhYMkxpaGNDOERxR3FhRlFUTnRldXVFNm1OaWVVaGZob3hXWFdad2ZwdWtTNXdUU3pGdXZIMGdqUHJtZC1BeHBZVGN4czNqNVZhNVJldUd6T0p5YnJmNHJ5V0FtMlV3RFAwclpxXzJDMjNEbmFrVUxLX2JJT2VyWnhabkw5VG8yalg2dTFKd3ZmQzRwWkhEVU5XX05aVDd5cVpheDhpOWgzR2pySTBJWG5SN0p4N0tlYUFrVTNLdExTdEdiVjYxZ2E0QzltS1liOW5tWEt3?oc=5",
-   "summary": "New Zealand welcomes in 2027 with fireworks over the Sky Tower and Auckland Harbour Bridge AP News",
-   "date": "2026-12-31T11:49:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
@@ -7499,18 +7280,6 @@
    "region": "mundo"
   },
   {
-   "id": "1b1e83d600426800",
-   "title": "Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/novo-modelo-da-cvm-para-empresas-menores-movimentou-r-225-milhoes-na-bolsa-em-2026.shtml",
-   "summary": "O Regime Fácil -modelo da CVM para facilitar o acesso de empresas menores ao mercado de capitais- movimentou R$ 225 milhões em sete operações na B3 em seu primeiro ano. Leia mais (12/31/2026 - 09h38)",
-   "date": "2026-12-31T12:38:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a54c60df22e4e048",
    "title": "Varejo repete aumento nas vendas de produtos para corrida em 2026",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/varejo-repete-aumento-nas-vendas-de-produtos-para-corrida-em-2026.shtml",
@@ -7531,30 +7300,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "67377aaff550e5df",
-   "title": "Governo federal prorroga desoneração da gasolina até 31 de janeiro",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWV4Yi1DajhWaWtkdjM1SkxLN29ySkp2OTJHX0N1M2tjQTk0MzRUOWVhRFZOWWtIdGlwcXVNN0tPZmZ3RWZ5MC0yWm9zZTM1ZFNEWUo3ZVJMcWhYdFVTRWVxamNXOFdrczRFeGhRUExlZDVtRkNfOVBLdGNGRENMYUtWMkFrMFlQNFdtdUg5aGV5TGM4OEt1b2pwOUd6Ti1GWGhwTUZBWlBxSVBvRUxpb1JTa2xWeXF5QXl3MW5Bd9IBzgFBVV95cUxPVGJYekljWjhrbURXRG5VMTBJTFFJajdyWVdiTlBTaUFIX1czal9jVDNBYmFySlF3SGdGcU1LN09GSUpjTVJoLXRfZnVZUFY0RWhRc3VYdmstNENQS2dDc2ItQklPZUVRSFFCcjNHckJMXzdqQmNSZFZoenNuR1JPU19tTDc2Z2dVMHZHS2JCWHF2R1VjZWhrSXJtcWg2RmFrUUR0NG4zOHVlNURueExHM0N4MWF2YTMxVjFmMjB5R3NnMHBUSmg4SEtTWFVyQQ?oc=5",
-   "summary": "Governo federal prorroga desoneração da gasolina até 31 de janeiro Valor Econômico",
-   "date": "2026-12-31T12:16:05Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "cee9d8023731ef08",
-   "title": "Erro na matéria \"Pesquisa revela retrato inédito do mercado de trabalho do interior do país\", divulgada na Agência IBGE Notícias",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZU9adjNEalNlTHF3X042N19FeFZDNmw4Uk95Q21WS1U2bzRLVC01WjI2akNkM242dHEyTVVodGNOdUZNVnJEQWVxUng5MElEdVZaOEIxeEFrSnI1clpsTjBZUzQyTU5BMVBLR1dPRWxkWlRXZmJSRk4xdDZ5cUFRaFdYYUZvMmNLQ3AtN25YSUZDMWR1aWt1Y3lCZWlCb3AxTzdQMWFNZS1hRVNmMDRrbS1ncW56eU4zcmdDNWFKdUJQN3lzMUV5SnB0emF2S1FZTTNrYU1famotU195anY2Q2pmRWl0em5RZFU3RnlreDBtX3ZqaUxveFFDSU8?oc=5",
-   "summary": "Erro na matéria \"Pesquisa revela retrato inédito do mercado de trabalho do interior do país\", divulgada na Agência IBGE Notícias IBGE",
-   "date": "2026-12-31T11:30:40Z",
-   "publisher": "IBGE",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
    "lang": "pt",
    "region": "brasil"
   },
@@ -7607,18 +7352,6 @@
    "region": "mundo"
   },
   {
-   "id": "80b8d80c85adc5a4",
-   "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5uejZWYXFHcEhuaTZyaGZSQmxfeEVST0dtNjVJLTNxa0dSdW1JZUJMLW8yaEo4QWVnZ1lqMjNWdmducnhjYllzQXpwOWFzellVVVNnbGlMUmJKNzVod05Xa2tsczBCLXJOSzBIQWxsNks4MW12NEgtNm93dnFZOE1VZEZZYUowblBPekliQ253YzBsZ0RsdmIwTVlQbWxSRFAyYS05U0U3NEtKMTBtN2RmSlU3U2RDN3BCemFSOHN1amFxQmhCZDZIVlY?oc=5",
-   "summary": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025 Reuters",
-   "date": "2026-12-31T12:38:04Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "fea2c35370b9a461",
    "title": "Iran 'locked and loaded', FM warns, as Trump reportedly weighs major US strikes",
    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -7653,54 +7386,6 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "73184533d77342f6",
-   "title": "Mega da Virada recebe apostas até às 22h de hoje; prêmio é R$ 1 bilhão",
-   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-da-virada-recebe-apostas-ate-22h-de-hoje-premio-e-r-1-bilhao",
-   "summary": "As apostas na Mega-Sena da Virada (concurso 3.100) podem ser feitas até às 22h desta quinta-feira (31), horário de Brasília, nas casas lotéricas credenciadas em todo o país, nos canais digitais oficiais da Caixa e pelo Internet Banking , exclusivo para clientes do banco público. Haverá ainda um período extra para aquisição exclusiva de cotas de bolões pelos canais digitais oficiais (Portal Loterias Caixa, aplicativo Loterias Caixa e Internet Banking Caixa). As vendas inéditas estarão disponíveis até às 9h desta sexta-feira, 1º de janeiro de 2027. Como apostar Notícias relacionadas: Mega da Vir",
-   "date": "2026-12-31T12:17:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a010564479ece4e4",
-   "title": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo mundo",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/ano-novo-2027-fotos-e-videos.ghtml",
-   "summary": "Agora no g1 As comemorações do Ano Novo 2027 acontecem pelo mundo todo. A virada teve início às 7h pelo horário de Brasília, em Kiribati, no Pacífico. Às 8h, a Nova Zelândia deu as boas-vindas a 2027 com uma impressionante queima de fogos na Sky Tower. Duas horas depois, às 10h, a Austrália celebrou a chegada do novo ano com uma festa grandiosa no Porto de Sydney, onde os fogos chamaram atenção pela sincronização ao longo de sete quilômetros do porto. Abaixo, veja fotos e vídeos das comemorações em cada país. Austrália Austrália comemora chegada de 2027 com show de fogos de artifício Sydney we",
-   "date": "2026-12-31T13:06:50Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "d52f7d065b47f8d2",
-   "title": "Shows, horários e fogos: o que você precisa saber sobre o réveillon no Rio e SP",
-   "link": "https://www.infomoney.com.br/brasil/shows-horarios-e-fogos-o-que-voce-precisa-saber-sobre-o-reveillon-no-rio-e-sp/",
-   "summary": "Avenida Paulista receberá apresentações de Joelma, Jão, Alcione e Péricles, enquanto Copacabana terá três palcos simultâneos e show de drones The post Shows, horários e fogos: o que você precisa saber sobre o réveillon no Rio e SP appeared first on InfoMoney .",
-   "date": "2026-12-31T13:12:43Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3b255544d9009765",
-   "title": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQak9wOUNEYUVPZXlrSWsyS1lwX3Z2X1NnUGVYTVdiWXpHOElfaUg5OUo1NXRaWmRuczhDenVKWnFsM251RF8ybl9LY3RaTlVSdDNXT1Z6NWtsUGFveGw3ckNVOXFNRGZvTzRvajNVN0ZOUm1FYThVcURRWDdUdmFtaFVmWTFYb3JSVVdVQVZhd0hsb215NVNqTHExUkJFTkJsZS1qTldKWWt5VkZ4VjhrYm9LWEt1RHpYOEtyb2pwQlRuY2ZST1BDUHdzWUE1QVJrVVZzeEljdmjSAecBQVVfeXFMUDdlZUJ3NlQ5MmFFX0pzX0RYZzRvLVo5eTcyRUZlVWFKRmRuVHd2ZTIwS2xDeDJJWlpyektjazlBZGF6amhjckJPS1p2UWR6ckZxaTg5cDFlX1lpdHkwakpsWDZTMHltVTRaZXR5bTAyLU9uUVRiVGxIelJTVEhKeEhGNm1Pb0pudFVrVk9SQkFYc2hVZzUydFVVU2xOQWN4VnlwMlRILTJKaG5SelhOWjA5Y255YWppVk53N3dIR0tsZmZVT3dhMTdVZl9ZMkZsbnM5dEkxTldncDlrdjQ0N0tsZVIyUjhj?oc=5",
-   "summary": "Bolsa Família e BPC: governo prorroga até junho de 2027 prazo para cadastro de biometria Valor Econômico",
-   "date": "2026-12-31T12:58:06Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "5d749e7e6e33dd03",
@@ -7739,30 +7424,6 @@
    "region": "brasil"
   },
   {
-   "id": "715e94c0e4bb32f4",
-   "title": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGpmRlRfQk8zOXJaR01TSDhBaG4yaEtyMlZnbE5QcEdWaTNqRV93LTY2SzcyUkV5Znoxc3htY1habnIza0RRc010bEJwNlN6V0pvc29oUHVwRjlmZkl0VlBSS0ZIQl90aERiRG1xZXhYejVBM0tHbkNyLVhvRGI1RzljeHVuMmZlZW5Sd2ZuN29hcl9raWYyWVpDYThJalVNZXFaRHZ0NGJHcHJrYXFLWmZRU3dXYXg1VGxKeUJzaFNsVE5XN3Y4UkYtUdIB2gFBVV95cUxQNmhXNFlhbWx0THF0TkFENnI5NVdtaEpSV1F6Wi14TmF0dFpCTXpfQmtYRkpWc3RMTlV1c0cxMGlGeGhvTW1CRkpzY1FQTWNBZ25FXzRsUmREaVFWME9SWWR3RE1maHJVaGtCZHhMOFBYSEhGdmpsc2pSaXJPaWxCdDhlN1ZTVGFoOHdqR1JSWjdTSG5qQTVFei1UNndodmFPcXFlTWNtSjlxZWhfb1B2eUp4SkdrV3hscEV6Q1hNVFQyNnFUX2ViWTQxU2Z2aGRIZGlOS0xNb0pUZw?oc=5",
-   "summary": "Brasil segue atrativo para o ‘carry’ apesar do ‘risco Lula’, diz gestora alemã Valor Econômico",
-   "date": "2026-12-31T13:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "973b0c6729a75601",
-   "title": "Banco Central do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEwtcmlGTXNmY2NvVDY0SmUwNjhLVnp4ckpYSlZGNzJaVEpYUlFkOHFfZUZiTFRVc2VpQmthV2tIaWZRREhUbGh3aW9MMkJPc25sODNaUHh6MnpEWnBPc0EyMmFOanJfYjJSSEpPRllhOUNnYmp6NHI1ZGhhdU9sOVI3YnlFRjRQOG1xb3VyY3pXSGM?oc=5",
-   "summary": "Banco Central do Brasil Banco Central do Brasil",
-   "date": "2026-12-31T12:15:22Z",
-   "publisher": "Banco Central do Brasil",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3b37863da85cacbb",
    "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV25wdXN4a0xGMWRnRFJ1LU53aDhjcWVUVkQxb0F5QUFWZW0tTmxHUEVITFFGWmJ1b3dWMjhuVGY4SkY4RkJpWW5CMGlOUXNfRTZ4UDRBQ2tGS3Nqd1J0WVl3VGFlUGRFOExSU3I0TmtBLXQ5a1BZVjVwSHVEeEVXS1drVmxTRzNaY2ZDSU10ZDBuZVpvb3BkeS1IT0o3Ujd4Vi1XWU1NSWVnclpVdkxn?oc=5",
@@ -7773,126 +7434,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "00b39794935999ee",
-   "title": "US Critical Materials to go public with $750 million SPAC deal",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFNxWVlHT3Z6N2Q4UGpKc2tzaUxRMlNZeGpsWHFNY29FU3VkWjBnNHBDUjJmaWw4TC1oNnJfYlpBQlRYTlRkbGNWY2RhWTRKSmNCM1BoMnhhbnVRWWpHVFhiMEZPNlN2MDFtZU84R2EtTE9xdUVMcVAxV3JMWW5oT3RLdG1KVUtGOVNQZG8xek5ORzFFVjkybVJ1RjdzalEtQklfWHpvUnNWWllORlhsb28ycVc?oc=5",
-   "summary": "US Critical Materials to go public with $750 million SPAC deal Reuters",
-   "date": "2026-12-31T13:01:24Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "92bfcde0bd210d08",
-   "title": "Deadly avalanches in the Himalayas",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObU0xTTBaSzRuVWFlZmpuWUJpa3pJb1ZQWVJXQ284enpPazAyVnVUVl84MG41ckppVzgwVDYtdlQ4VXBQOGdQcFpBb21ST3VGSldKYk9BQlZ2NHFvMGN6TlEtRjVsaFhyQnhHYVlLek1UaGFoX1Zidk81a3JoTjVsX2pIOUxrMDdYQ1E?oc=5",
-   "summary": "Deadly avalanches in the Himalayas Reuters",
-   "date": "2026-12-31T12:39:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0fb060b9acead57c",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNU2NNUENmLU51NzdaVXpTVUhfVlhrRV8zYlZ6YXFLelVpbjRlcC1ScFdEYXNEdF9sR08wT3NxaEM1WThBZXNZaHE2dXRBazgtUUJvZ3d5enN4TTRENlNfYW1GN0xvX01mQUstSkVTbjdGRThwM2xTTDVsODhHaXUxc0NOVkZPN0ZIcFlLQW0wNFFFLWEzUWhVekI0OXhpc0dMY29Sbjg5Q01rZ0k4VVAxOUltWFlZQ3lDZDBhaktleFl6VEZfbzgwcHVoSjFwM19VaEUzUnBTV3NOenczVHlwY085Sm5ULVM2R2E5WUQ3YmY2OWlkX29tQ3JSZjlaaF9VUlhBMTJFQllsWXFaSU5Wdy11clhJSVJFYkxyNzJkSE4zMk5ic1NVQTZDMm45WE5rOXZzaDVFLWNVaDlzS2tNX21R?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-31T11:55:16Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e2f3925631f3cf8e",
-   "title": "Man Utd should not have been awarded penalty against Arsenal, says panel",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWJnTWhaTGxILURwODNTbFpTdWRwbXBBVGFnM3VyRkxod0hxUFRTTUsyRi1CRy1FTGRjSTVqTzNPeHZ0U2tKZWgzalhINTFDQVhsTFJ3dXdoNUxvYnFsc1hFdWxYbHZFSW10V2hVaXptTVhZcjFsZk0yQ0wzY3ZBM1NtQkQ3ZTVwdnY3bDZvcGU5X0xibzZodFYycnJfYnQ5eDlLaUVnRjdJWHVjcm85dkJlazVoRmJsMEhRak93?oc=5",
-   "summary": "Man Utd should not have been awarded penalty against Arsenal, says panel Reuters",
-   "date": "2026-12-31T12:47:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7642fe4c38a5be3a",
-   "title": "Small boat migrant arrivals in UK fall to six-year low, government says",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQ2UzVrYXc2bU1iM1V3M0lKU0xsZnZ0NExLTjJIWnFIa284UVluNWp6X09zYkQxa1FGYTlVVWx0TkQ3Tm83UlhNZUVzZXdEQmd1N01IS3I5bHdPMjRDLXF5czlvMVBDaFJoUFQtQ0tFTEs5dVBwSE9iR1J1cjdsSkhrMWxGeHJuOWozR3ZEamZicV9yalBNZFh4SGRENjJYQ2plWG5aUVUwdw?oc=5",
-   "summary": "Small boat migrant arrivals in UK fall to six-year low, government says Reuters",
-   "date": "2026-12-31T12:44:20Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "66276628d22161fd",
-   "title": "Former Australia boss Popovic named Ulsan HD coach",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0ZtMkRwWmZlTDJtaVdDZFB1TDNRUlo3OVNaZnNKaWJQVXFkYllhd1BZdUV0bTI4TGluY3RTOTB2aVhwR2dJNUx0X0hxNHV2cHg3cGZVVThRbTl3aEh5LU1WSUYwM0xaQzRoMjBEY3hYaEpvZTM5RTVZQXNTWm9mRnVnM3FBcHJKd0k3ZjBwOEVqMndhMDRmdk84a1hwN1JoU3c?oc=5",
-   "summary": "Former Australia boss Popovic named Ulsan HD coach Reuters",
-   "date": "2026-12-31T13:07:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0f754778b04175d8",
-   "title": "Trapped in a Cambodian scam compound, he could think of only one place to turn for help: ChatGPT",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMlhnWFpMSDZJS1NRcV9uMlNpVnN2dGFMaDlKS0xZY25ZNE50UEVhSGJ3TG5pdEluUHdxWkticWI3bGZMZC1GQjJBSV8xUVlyMFhJbTBlX0ZuY3UyaUR5ekFPdHp5Z3ZOWkFnWW82R0JVYWtKZjdzV3lPN1l0bmxYc2wyQ3RrNm9POFozbUVEenlqZHB4b2RTYjJkNUVZM1FQeEg3clhR?oc=5",
-   "summary": "Trapped in a Cambodian scam compound, he could think of only one place to turn for help: ChatGPT AP News",
-   "date": "2026-12-31T13:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "74c50b8927061f01",
-   "title": "Rapsody chose to control her own destiny, and was rewarded with a Grammy nomination",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXBJZXduLVJBcTdjdmNWRWNUNHplNE9YMldWb2l4Si12UWlRZFBHZ0xQeUtyMUw4MjFxZlItNFJDaXcyUGFPLUN4ODJMbHprTklmWWxWbUstNWh1cWdYdDNZUmxibGdOQmo3OXNZcGhhNGVla3JoMElCWC1SMjNCNU1KRTlUc0l5VGxzR19CcktJWFpVclktblVHbE9QMEF2c0c2c1dR?oc=5",
-   "summary": "Rapsody chose to control her own destiny, and was rewarded with a Grammy nomination AP News",
-   "date": "2026-12-31T13:00:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e385b7e762bd0ed7",
-   "title": "We got a copy of a scammer’s computer drive. This is what it revealed",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXozUlh3RkZhZ0E4MVM2Wko0ZGxWOFM5OXNwM2cwaXktT2pVMFRIUENka3I3Z3A1MXhhcjZ0dm02LU5hYnlMRDJBcGlsWDlwdnJqVGM2SVJIVUVDY2puTmtKNUg0ZGMyeWFFY1JGc2IzSlVqMGNRaTJpSDFudUxXMVRYSjR2Zm9BcmFPSUc2RTNjZkUtV2hwVDVJNE0wYkJFN0phUUdxTHhaWjNKRVV5YlVoZw?oc=5",
-   "summary": "We got a copy of a scammer’s computer drive. This is what it revealed AP News",
-   "date": "2026-12-31T13:06:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2616cc122896c85f",
-   "title": "Xi calls on more people in Taiwan to join the ‘reunification’ cause in New Year message",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT25wQU9WczMyZ2Y1U0NPaGJLeDNiNzdRdTJQRmZfQUpFdmJ4Nk9LUnFmTFlha29iQkxKaUJ2b09oN2VtUkZUSGRUYk03aDEyQXc3aHJMSEpOY1dkengwSVZOTGJiRWptaWtxenJhUUdPOUFkdnJ4MHJWR1hxSlRIWDA2T3NMVTJPZF9DdXV3?oc=5",
-   "summary": "Xi calls on more people in Taiwan to join the ‘reunification’ cause in New Year message AP News",
-   "date": "2026-12-31T13:04:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "7dcc7f92c1b31e84",
@@ -7943,18 +7484,6 @@
    "region": "brasil"
   },
   {
-   "id": "1b09970d02618a16",
-   "title": "'Dinner for one', o filme que é tradição do réveillon na Alemanha",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/dinner-for-one-filme-tradicao-reveillon-alemanha.ghtml",
-   "summary": "Reprisada há décadas pela televisão, sempre no dia 31 de dezembro, a comédia britânica é um sucesso de audiência na Alemanha. Picture alliance/dpa via DW Como sempre acontece no último dia do ano na Alemanha, milhões de pessoas vão se reunir na frente da televisão para ver o sketch britânico Dinner for One. A peça cômica em inglês costuma ser exibida em diversas emissoras alemãs ao longo do dia. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O quadro humorístico, filmado originalmente em preto e branco e com pouco mais de 15 minutos de duração, tornou-se cult e virou uma tradição ",
-   "date": "2026-12-31T13:25:26Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "34a60609f38b8d38",
    "title": "Em mensagem de Ano Novo, Xi Jinping cita Taiwan para defender 'grande reunificação nacional'",
    "link": "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml",
@@ -7979,18 +7508,6 @@
    "region": "brasil"
   },
   {
-   "id": "f4ed625646d53c1a",
-   "title": "SC Histórico: A REGIÃO foi habitada pelos índios Caigangs, da tribo dos Tupi-Guaranis. Campo Erê",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SZ0lscmd4Um1ObzFRMWI1eVRORFN0YzFoLXp3Q2RGbHkwYlJHY1lVUXZLR0JTR1VVS2pVTkh6NDI2RXRCZVZTQzdrSGFIRTJhWmdiZndURGxfQVhxQ1hxLTljbGVFQzhtTWNqV18xZmpVWl9xdEY5b1BzakkwYzg?oc=5",
-   "summary": "SC Histórico: A REGIÃO foi habitada pelos índios Caigangs, da tribo dos Tupi-Guaranis. Campo Erê IBGE | Biblioteca",
-   "date": "2026-12-31T12:11:06Z",
-   "publisher": "IBGE | Biblioteca",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "e9261df6ed515127",
    "title": "FÁCIL movimenta R$ 225 milhões e amplia captações na B3",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLU45VU5SU3F2U1lOZHRjNEpkQ0drazNTMGJQV1pqSTY1Q2cyTUNKSFFuQmJVbURvMzdESm1jQmN1Mkl6LUgxMlpzS0xYbThLT2VxTUZYU2dJTVRvUUl3dWp6OThGRUxVaW1oUExlSlBLdWJ4MG00Z1Z6MmVHZDZSTDVfOGNpWlFfMDYtdU1B?oc=5",
@@ -8001,78 +7518,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "8500307e532c5f6e",
-   "title": "Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFNGZlVhSXRnNjhZVlctNGxKbDBmQ1VCQV9xd2VNUHgtMlpHZzN1d29FMXJtYTZ2TFBfSWlBNnFpeWZjWEo4OEMzbEhmbFVBa1o4eEx4WlNTNUxsSUJVeEZGN000UklfTjJaXzNpQld2d3RKaHpRRGRxUVAwSm14LVo0ZU5hd2h6MlRN?oc=5",
-   "summary": "Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters Reuters",
-   "date": "2026-12-31T11:46:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "577ca8ae880992c7",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxORXJ3d3JzbzVFb0FNYXhpcWNOT01uaExNTTg0Nzdsdncxd291UWVadWtHWjB6QVBxRlN6R0Q0ZUl5UU9BNjZBUGtnSjJ3c1Bha09zU2xzZi1mTF9OSm50bk85c2hKU2NMOVV2aTR3TkY4YWR1QWQ0cThJc0E4NlM0REZRTjZIbUFBTjcyZldubU5jZXBpSDJXeldaS2szRXFrTFpFcjdMYVhhYTVGUWwySHZSdXZMRWliVm14cEdKX3RHanR1ZlVzWDVzNkZVaXYzRWtXY0FKSTBTUDYyWlJGc01WR1lnWGhGLUozcVBqeWJ4UG9MUEE1Q25kR1lQR0dWTEhZNkdTTy14U3YzZzZLYXVma2JiNmlrVTJJLXdqUk1vVWlwOWVjY1Fua3U5NVRSaVlha19B?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-31T11:52:07Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6bf75247522c8fbe",
-   "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
-   "summary": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Get our breaking news email , free app or daily news podcast The Howard government lobbied the UN for Australia to lead military and policing operations in Timor-Leste during its 2006 political crisis , despite opposition from the country’s prime minister, as Asia’s youngest democracy struggled with a looming civil war. The unfolding crisis during John Howard’s final years in office came just months after Australia si",
-   "date": "2026-12-31T13:05:51Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f7ccd8e15f38fa2a",
-   "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-   "summary": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ The former Howard government minister Nick Minchin has cast doubt on whether a hijacked plane hit the Pentagon in the 9/11 terrorist attacks. After planes crashed into the World Trade Center towers in New York on 11 September 2001, hijacked American Airlines Flight 77 hit the western facade of the Pentagon , home to the US defense department. Continue reading...",
-   "date": "2026-12-31T13:05:51Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "714003aa1d72ccd1",
-   "title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
-   "summary": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Get our daily political email , free app or daily news podcast Nick Minchin has revealed he confronted John Howard and Peter Costello over the Liberal leadership crisis in a fiery 2006 cabinet meeting, furious the pair had not discussed sensational leaks about a secret succession deal. Claims Howard had secretly agreed to step down as prime minister and hand over to Costello, the treasurer, after one and a half terms in office plunged the government into turmoi",
-   "date": "2026-12-31T13:05:50Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "63df174ddedd3088",
-   "title": "Howard government considered forcing Queensland to introduce daylight saving, cabinet papers show",
-   "link": "https://www.theguardian.com/australia-news/2027/jan/01/howard-government-considered-forcing-queensland-to-introduce-daylight-saving-cabinet-papers-show",
-   "summary": "Ministers in 2006 also considered ‘more radical’ options including streamlining of time zones across eastern and central states The Howard government considered using federal law to force holdout states including Queensland to introduce daylight saving , in a bid to improve consistency of time zones around Australia. Newly released cabinet documents from 2006 reveal ministers were concerned about the “inconsistent application” of daylight saving time around the country, and considered ways to streamline time zones and coordinate start and end dates. Continue reading...",
-   "date": "2026-12-31T13:05:50Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "8253e7c0a9ec932c",
@@ -8121,9 +7566,45 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "3de71fb4dcb002d7",
+   "title": "Vai beber na festa de Ano Novo? O que comer antes (e depois) para evitar a ressaca",
+   "link": "https://www.bbc.com/portuguese/articles/crx22y42ljx3o?at_medium=RSS&at_campaign=rss",
+   "summary": "A principal recomendação para evitar a ressaca é beber menos álcool. Mas, se houver exagero, uma alimentação adequada pode ajudar a reduzir os sintomas no dia seguinte.",
+   "date": "2026-12-31T13:29:22Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "5cfc569d352c029b",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "link": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot with a beret and probably a broken foot. An hour ago, he limped to the tarmac, wincing from a recent motorcycle accident. Now he cannot stop beaming as he points out a volcano and rep",
+   "date": "2026-12-31T12:00:50Z",
+   "publisher": "The Guardian Business",
+   "feed": "The Guardian Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9768d9f23619afee",
+   "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
+   "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
+   "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025. “I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall. “The tenant then refused to leave … despite me telling him this was my plan when he moved in. Continue reading...",
+   "date": "2026-12-31T09:00:46Z",
+   "publisher": "The Guardian Business",
+   "feed": "The Guardian Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T13:32:51Z",
+ "ultimo_ciclo": "2026-12-31T13:35:45Z",
  "rejeitados": [
   {
    "em": "2026-12-16T20:21:57Z",
@@ -9887,9 +9368,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 756,
+  "total": 758,
   "dia": "2026-12-31",
-  "hoje": 5
+  "hoje": 7
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -9953,16 +9434,10 @@
  },
  "impacto_dia": {
   "dia": "2026-12-31",
-  "n": 0
+  "n": 1
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T12:20:31Z",
-   "titulo": "Mercados: IPCA-15 e PIB dos EUA marcam última semana antes do Natal",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T12:20:55Z",
    "titulo": "J&F e Amil firmam patrocínio de R$ 15 milhões para festival da posse presidencial",
@@ -12245,6 +11720,17 @@
    "problemas": [
     "revisor indisponível: groqf: Groq HTTP 413 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in or"
    ]
+  },
+  {
+   "em": "2026-12-31T13:35:11Z",
+   "titulo": "Governo prorroga desoneração de combustíveis até janeiro, mas reduz subsídio da gasolina",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: A afirmação de que as alíquotas de PIS e Cofins permanecem zeradas não consta nas fontes.",
+    "[grave] corpo_pt: Não há menção nas fontes sobre subvenção ao diesel nem sobre renovação por 30 dias.",
+    "[grave] contexto_pt: O valor de R$ 75 bilhões não aparece em nenhuma das fontes.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam fatos apresentados como confirmados que não têm base nas fontes."
+   ]
   }
  ],
  "ralos": {},
@@ -12885,6 +12371,22 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXJiaGtRSV9kMFhJWjA2SkRnSVZ5dDZoNzNQY1FXSDNPbkEzVUxjeEVrRERwY2ZGMmhSMU9mWEN0dFVocWFEYnFNclEyTGxFUVFLV3BYWWZKUVN1ZUJZTEMwM2xpZ05KOC03MlltTENTb1lSbDdDSThjLUpyMUNlMklMSDhSTGNFZDdlcVFTRjZFeGExM3dtZmQ0Q09FTWRBMWlGeElhMUtzVnJKbFJieGVTWmQ?oc=5",
      "resumo": "Uganda to start crude oil production on January 22, first shipment in April Reuters",
      "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYmRCdzIwWkxmdlBqSXh1bjZCamlXcWF6Sm50OGhrMG90RWtXcG51QUI0NmRaRlp3MEExTDhkQ0xuNkJLalRmOWZtN082S3NfSFJtaTJRcktRb19yZnFuMUtUR1JqSG9ZcVZPckNYRmp4bXI4eE9ORTg2VXBPODAyckhQNk9YUkcxZTBUQzVHVFhISjg1enAwUk5xcmlTbFBIcVAzNFhIODZRTEpIZ3NkTU5HeGt3MWFGWUtSZWZLU2pRMTdSMnBXbS1RSzBDT05MVXFLaVpUMU9uaWctMGo5T2530gHwAUFVX3lxTE5wdUY1NkNtMzFrOTRzLU1NZG13a09kX3JPSkRHSEFiNmJtUWxKcjdURUVDWXpSLWtQV3pUYTcxRUhhZS1Zbi1zLW1SUFVPenhneGxZYjdkUHdEbGtrSDJ1dzVvLWlHaXd1aWs2blVuaW9iSmNETDBIZ01iTmlnZzNqTUlrYjMweXFwb3hVVVM3d0t1NmJwUkZsLVpSUUlTN3pfVU1ZUV9ucnVyREZ0bmN0eTdlRXhyLUpJZ2VaUnQ1U2JJQUR1ZXVZREV2SG1CeGdib2FISlBROHg0WHV3SlRwWnVacml0RGVHR3BKc2Q4VQ?oc=5",
+     "resumo": "BC autoriza SPC Grafeno e Quick Soft a atuarem como escrituradoras de duplicata escritural Valor Econômico",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "De saída da Susep, Octaviani defende expansão do seguro e fortalecimento da fiscalização",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZHlPdnFHUl8tUXcxSWhoSVZtWmV3VkFreUU2THJWM09Gck1naHdwOEJfZXB2RjdKZUs2X0h6RWRaclJmNVc5a19mSTNySHU2cXRjSGgzNVNsQWNhcTZZMlprRUhaNTZ1a2hoTGZXLVdCMi1pUkh3SEVIdzNHcFJwYkJwT1cxVU1IUTVZaXVyTHdXZEVfZmNaaTFfVjJjVHZZdzRNWXlLRGpCTFYtNnVWNzJnb0NqV2RfM2ZuN2tJNlRjS3JGQVg5d1VVcUprWldGd2Rzd194eGrSAecBQVVfeXFMTzlhMnVNSHN6Z0NpclNJZ1hZcE5nZ0tiOWJKS3ZISGkzYnpPWHBQVHZZempDUHlrRjdfMWlEdlJEVVJiM3JTUEtyaEFjV3Nqc1RPQjRKSkZJS1FLN1hPNVM3dmUteVdtNzByRlRaUWVyd2wyaElRWWFIcXc3RXBFUGM2Vk85UG9Fd25pYmFlcTktZTduUkFhMmJUcWQ2UlpQaGROZUI3dDlJQW9IR09mU1ZSSTB5Yk9DWk5jLWJRbEx5OHVJYl9HTnoybDZSLVBjektFRG1mTG5yNTlRMEhibml1eFoxRFZj?oc=5",
+     "resumo": "De saída da Susep, Octaviani defende expansão do seguro e fortalecimento da fiscalização Valor Econômico",
+     "rel": 6,
      "outras": []
     }
    ],
