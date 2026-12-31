@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 34,
-  "com_busca": 0,
+  "chamadas": 48,
+  "com_busca": 2,
   "por": {
    "triagem|groq": [
     15,
@@ -10,9 +10,9 @@
     45897
    ],
    "redigir|cf": [
-    5,
-    66273,
-    14277
+    6,
+    113067,
+    22130
    ],
    "triagem|cf": [
     5,
@@ -20,19 +20,39 @@
     14991
    ],
    "verificar|cf": [
-    1,
-    11842,
-    2386
+    4,
+    37712,
+    7799
    ],
    "revisar|cf": [
-    1,
-    38350,
-    6172
+    3,
+    114094,
+    10842
    ],
    "triagem|lite": [
-    6,
-    117552,
-    90915
+    8,
+    157394,
+    121165
+   ],
+   "verificar|lite": [
+    1,
+    7338,
+    1001
+   ],
+   "redigir|lite": [
+    1,
+    31815,
+    3667
+   ],
+   "ampliar|lite": [
+    1,
+    21766,
+    2866
+   ],
+   "mesmo_fato|cf": [
+    1,
+    5155,
+    20
    ]
   }
  },
@@ -95,45 +115,6 @@
   "offset": 196882057
  },
  "seen": {
-  "8df363bc9cef35d1": "2026-12-27T11:17:24Z",
-  "072e17df48f9e772": "2026-12-27T11:17:24Z",
-  "2c73243f496edcb4": "2026-12-27T11:17:24Z",
-  "16c63ea0278d5e08": "2026-12-27T11:17:27Z",
-  "348eb8482181b1d1": "2026-12-27T11:17:30Z",
-  "4e1b3a4f534ca724": "2026-12-27T11:17:30Z",
-  "7f231d6187fbb0cd": "2026-12-27T11:17:30Z",
-  "8b1682a57c5927f0": "2026-12-27T11:17:30Z",
-  "402ef8375eb5b33b": "2026-12-27T11:17:30Z",
-  "ae1ba93e5b6136bc": "2026-12-27T11:17:30Z",
-  "fa190e7ce4644444": "2026-12-27T11:17:30Z",
-  "3f2fa8b7c253f826": "2026-12-27T11:17:31Z",
-  "312941c2745f0927": "2026-12-27T11:17:31Z",
-  "e6153ce08810a579": "2026-12-27T11:17:31Z",
-  "4d8b52de3287c735": "2026-12-27T11:17:31Z",
-  "fd69b65b18c7da10": "2026-12-27T11:17:31Z",
-  "5c176d22e7ee57ea": "2026-12-27T11:17:31Z",
-  "76de08037968a50d": "2026-12-27T11:17:31Z",
-  "2bab57a148da3e70": "2026-12-27T11:17:31Z",
-  "bc3697c015a3c17d": "2026-12-27T11:17:31Z",
-  "3f7788441d8dd5bc": "2026-12-27T11:17:31Z",
-  "c8e46baff8404e70": "2026-12-27T11:17:31Z",
-  "a4a8b042abf5a02e": "2026-12-27T11:17:31Z",
-  "ac40cd9c72fb464a": "2026-12-27T11:17:32Z",
-  "96df7288cd4f68e3": "2026-12-27T11:17:32Z",
-  "67bcf72c542bd8c3": "2026-12-27T11:17:32Z",
-  "162d25f8b1168d11": "2026-12-27T11:17:32Z",
-  "8610d1979bc83ad7": "2026-12-27T11:17:32Z",
-  "ee5460841d8e2624": "2026-12-27T11:17:32Z",
-  "2310758460a48052": "2026-12-27T11:17:32Z",
-  "825b61d1b92739d6": "2026-12-27T11:17:32Z",
-  "58b7a4c201f0b176": "2026-12-27T11:17:32Z",
-  "84673816934402be": "2026-12-27T11:17:32Z",
-  "c0f26043000f9480": "2026-12-27T11:17:32Z",
-  "b12ddc84b7410e01": "2026-12-27T11:17:32Z",
-  "e4228abfbbadce7c": "2026-12-27T11:17:34Z",
-  "9805718d0a2ad6cd": "2026-12-27T11:17:34Z",
-  "b286c986a5bc3025": "2026-12-27T11:17:34Z",
-  "40b90987327a57e0": "2026-12-27T11:17:34Z",
   "b2243c4daacba026": "2026-12-27T12:28:27Z",
   "9414af03ff043145": "2026-12-27T12:28:30Z",
   "dd5593fd12710608": "2026-12-27T12:28:33Z",
@@ -6277,33 +6258,45 @@
   "7a930ec922c12e1c": "2026-12-31T10:53:41Z",
   "39a0e7262fa72796": "2026-12-31T10:53:41Z",
   "95d2cbd54fe97722": "2026-12-31T10:53:41Z",
-  "a01619abe43b1e24": "2026-12-31T10:53:41Z"
+  "a01619abe43b1e24": "2026-12-31T10:53:41Z",
+  "6eb279928d268ece": "2026-12-31T11:17:46Z",
+  "0a035b5c34c234d9": "2026-12-31T11:17:46Z",
+  "f505ac64680fd0d8": "2026-12-31T11:17:51Z",
+  "daf02bf4597bf6d4": "2026-12-31T11:17:55Z",
+  "e416c880213385d4": "2026-12-31T11:17:55Z",
+  "121d39f5a5dc5b53": "2026-12-31T11:17:55Z",
+  "ea209bff0b0a7203": "2026-12-31T11:17:55Z",
+  "12011f5f40d9eda5": "2026-12-31T11:17:55Z",
+  "f679413f6c8fc0fc": "2026-12-31T11:17:55Z",
+  "f652e4b7973adcf9": "2026-12-31T11:17:55Z",
+  "1ef9526d142dc10c": "2026-12-31T11:17:55Z",
+  "cab0ea4ee6bcd252": "2026-12-31T11:17:55Z",
+  "98ac0f2190bd666b": "2026-12-31T11:17:55Z",
+  "06a37500467bc990": "2026-12-31T11:17:55Z",
+  "c14e555ab099ff17": "2026-12-31T11:17:55Z",
+  "5b08b90b5111d7ad": "2026-12-31T11:17:56Z",
+  "34123115f3c9efcc": "2026-12-31T11:17:56Z",
+  "09ce85f0b93f7ea1": "2026-12-31T11:17:56Z",
+  "7aa1b6463cb775d5": "2026-12-31T11:17:56Z",
+  "0ac99ca518eb4079": "2026-12-31T11:17:56Z",
+  "fd5b40963742f657": "2026-12-31T11:17:56Z",
+  "c1071607d86c94fa": "2026-12-31T11:17:56Z",
+  "f0e8c21e4098ee4e": "2026-12-31T11:17:56Z",
+  "cfb2bd2d6bd168dd": "2026-12-31T11:17:56Z",
+  "931c14afa2451478": "2026-12-31T11:17:56Z",
+  "4c007aa154f631e8": "2026-12-31T11:17:56Z",
+  "10c83715f190030b": "2026-12-31T11:17:56Z",
+  "96de24adc4aa749d": "2026-12-31T11:17:56Z",
+  "4b0f043650ab23e7": "2026-12-31T11:17:56Z",
+  "da13c6935fcaa2c8": "2026-12-31T11:17:57Z",
+  "74aa5d77c12e228f": "2026-12-31T11:17:57Z",
+  "b4221301dabdf9cf": "2026-12-31T11:17:57Z",
+  "74a1fed2a8e901c2": "2026-12-31T11:17:59Z",
+  "a37c237888c378c5": "2026-12-31T11:17:59Z",
+  "f6607c265e9ae7e1": "2026-12-31T11:17:59Z",
+  "d3488ae923c1ccc4": "2026-12-31T11:17:59Z"
  },
  "pool": [
-  {
-   "id": "6610fd25528771d2",
-   "title": "Quando será o quinto dia útil de janeiro de 2027? Veja data para pagamentos dos salários",
-   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/31/quando-sera-o-quinto-dia-util-de-janeiro-de-2027-veja-data-para-pagamentos-dos-salarios.ghtml",
-   "summary": "Quando será o quinto dia útil de janeiro de 2027 Rafa Neddermeyer/Agência Brasil O primeiro mês de 2027 está chegando e, com ele, o pagamento referente a dezembro de 2026. Para trabalhadores com carteira assinada, o quinto dia útil de janeiro será quinta-feira, 7 de janeiro. Para o cálculo do prazo de pagamento dos salários, o sábado é considerado dia útil, enquanto domingos e feriados não entram na contagem. 📱Baixe o app do g1 para ver notícias em tempo real e de graça A regra está prevista no artigo 459 da Consolidação das Leis do Trabalho (CLT), que determina que o salário deve ser pago, no",
-   "date": "2026-12-31T03:00:00Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e9b5692862ddfdd0",
-   "title": "Lula dá maior número de ministérios ao PT no próximo governo e inclui Centrão no cálculo para garantir governabilidade",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/31/lula-da-maior-numero-de-ministerios-ao-pt-no-proximo-governo-e-inclui-centrao-no-calculo-para-garantir-governabilidade.ghtml",
-   "summary": "Lula anuncia 21 nomes de novos ministros O presidente Luiz Inácio Lula da Silva (PT) concluiu nesta quarta-feira (30) a montagem dos ministérios do próximo governo. Lula reservou ao próprio partido a maior fatia dos ministérios de seu quarto mandato, que começa em janeiro de 2027. Dos 41 cargos do primeiro escalão, 19 serão ocupados por integrantes do PT. LISTA: veja quem são os 41 ministros do 4º mandato de Lula Ao mesmo tempo, Lula ampliou o espaço de partidos do Centrão na Esplanada dos Ministérios. A estratégia busca fortalecer a base de apoio do governo no Congresso Nacional e garantir vo",
-   "date": "2026-12-31T03:00:00Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "38f8dc88ce817df0",
    "title": "Ex-presidente do Panamá é condenado a 10 anos de prisão no caso Odebrecht",
@@ -6341,18 +6334,6 @@
    "region": "mundo"
   },
   {
-   "id": "a757b29768a457a0",
-   "title": "'Ninguém quer uma guerra': cubano relata noite de bombardeio dos EUA e diz ter esperança de mudança",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/ninguem-quer-uma-guerra-cubano-relata-noite-de-bombardeio-dos-eua-e-diz-ter-esperanca-de-mudanca.ghtml",
-   "summary": "Cubano registrou ataques dos EUA O produtor musical cubano Yunior Sanchez estava em casa com a esposa, em Havana, quando ouviu os primeiros estrondos na madrugada de segunda-feira (28). ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Lembro-me de dizer à minha esposa: 'Será que são trovões ou bombas?'\", contou. Yunior gravou um vídeo no momento das explosões. Naquela hora, aviões-caça norte-americanos bombardeavam instalações militares no porto de Havana. Segundo o governo de Donald Trump, o objetivo era destruir drones e outros equipamentos militares que poderiam ser uma ameaça a",
-   "date": "2026-12-31T03:00:02Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "cad7e195c06d24f5",
    "title": "Ano novo, tributos novos; só não se sabe quando",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/ano-novo-tributos-novos-so-nao-se-sabe-quando.shtml",
@@ -6363,30 +6344,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "80c88aeec8d2b011",
-   "title": "É ano novo para o escândalo do Master",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/e-ano-novo-para-o-escandalo-do-master.shtml",
-   "summary": "É ano novo para o escândalo do Master. No dia 30 de dezembro de 2025, há exato um ano, o ruidoso caso financeiro-político chegava ao ápice de uma crise institucional em Brasília. Leia mais (12/31/2026 - 00h10)",
-   "date": "2026-12-31T03:10:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3f99c5c60de1d3aa",
-   "title": "Trump avalia retomar ataques de grande escala contra Irã",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-avalia-retomar-ataques-de-grande-escala-contra-ira.shtml",
-   "summary": "O presidente dos Estados Unidos , Donald Trump , está ponderando retomar grandes ataques militares contra o Irã , disseram autoridades americanas e de Israel , após semanas de frustração com as ofensivas iranianas no estreito de Hormuz e a ausência de resposta de Teerã para negociações diplomáticas. Leia mais (12/31/2026 - 00h10)",
-   "date": "2026-12-31T03:10:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "20ed6ef775f00e4e",
@@ -6485,18 +6442,6 @@
    "region": "mundo"
   },
   {
-   "id": "e414d5883d1d82b1",
-   "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-   "link": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-   "summary": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-   "date": "2026-12-31T03:03:33Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4fcf0f807c49e175",
    "title": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
    "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
@@ -6514,18 +6459,6 @@
    "link": "https://g1.globo.com/mundo/noticia/2026/12/31/ira-mais-pronto-que-nunca-para-guerra-novo-ataque-dos-eua-ameacaria-oriente-medio.ghtml",
    "summary": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba Qualquer novo ataque dos Estados Unidos contra o Irã colocaria todo o Oriente Médio em risco e comprometeria os esforços para encerrar a guerra, afirmou nesta quinta-feira (31) o ministro das Relações Exteriores iraniano, Abbas Araqchi, após o jornal \"The New York Times\" noticiar que o presidente dos EUA, Donald Trump, estava considerando uma nova rodada de ataques contra o país. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp O jornal norte-americano, citando autoridades americanas e israelenses, in",
    "date": "2026-12-31T09:08:55Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "531a7305f3be77eb",
-   "title": "Da captura de Maduro a Paris em chamas: os 6 fatos que abalaram a geopolítica em 2026",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/da-captura-de-maduro-a-paris-em-chamas-os-6-fatos-que-abalaram-a-geopolitica-em-2026.ghtml",
-   "summary": "Maduro capturado; post de Trump sobre a Groenlândia; painel de Ali Khamenei; António Guterres (secretário-geral da ONU); protestos em Paris; Donald Trump fala sobre ataque a Cuba. Reprodução e Reuters Novas guerras, invasões, disputas de poder e uma onda de protestos. O ano de 2026 chacoalhou a geopolítica e reconfigurou a ordem mundial. O ano começou com a surpreendente captura de Nicolás Maduro, em 3 de janeiro, e terminou sob o impacto de um ataque dos Estados Unidos a Cuba, na reta final de dezembro. Entre esses dois episódios, o mundo acompanhou uma prolongada guerra no Irã, ondas massiva",
-   "date": "2026-12-31T08:50:34Z",
    "publisher": "g1 Mundo",
    "feed": "g1 Mundo",
    "tier": "B",
@@ -6653,18 +6586,6 @@
    "region": "brasil"
   },
   {
-   "id": "9f1e07e92519468a",
-   "title": "Ônibus cai de penhasco e deixa ao menos 23 mortos na Turquia",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml",
-   "summary": "Ao menos 23 pessoas morreram e outras 25 ficaram feridas após um ônibus de turismo sair da pista e cair de um penhasco de cerca de 50 metros na província de Erzurum, no leste da Turquia , nesta quinta-feira (31). Leia mais (12/31/2026 - 05h59)",
-   "date": "2026-12-31T08:59:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "a05a0111f298f2d5",
    "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
    "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
@@ -6713,48 +6634,12 @@
    "region": "brasil"
   },
   {
-   "id": "7c06115e4153c613",
-   "title": "Novas vacinas, medicamento contra o câncer de pâncreas e volta à Lua: 7 boas notícias da ciência em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVFJoX3I1M3hJM1h2YTFOeUdRVk1YaGY3Xzg2SFpDeUJRcFRuNlVkaGtUSXdVVkdidF9OeGJKampKVEVDcGxvbG1QMDRVQUhNbllXN0xYV3pOeVRzTVpuQTJHOUFmb1RDRS1GdHAwRWFmMlc4b1lYSU5PenZibUVuOHVPRGVuaUozYWlmUUZ3ZUU4bFVLVDEyYTRuUDFuajRBYjRXdkVjVW9HVkFLYlRneHIxaG1JakdDZ0R3Q0FDQ3BIZF9SZ184QkJVa05pYmRHNEM0bkh2d3NEWE5aV3MzbE81VGtvekJhanh6eUJfUGtPUdIBgAJBVV95cUxOLUJZT2pKRndwWlY1bWY3azdzNUVnRENDUWhIdnMyM3ljellqek9mNi1KdWcwdVZYeVUyTEtTQ3NKbUp1ZmJqUkhLT2Vwck9hLW0tNFhIRVU0NFFWOFl2N3VCZjJwUUozbms2TTIxYXQxMlczV0JjQWlVVzJheHFlQncxdEpxQ1d3VTBBeUVaNzRHbWhFblFiWmhqWS10cGFhZGc4UEZkVWJKUmx6U3NSczVsaGpSOEVuN1FKWGNtQ0oxTUVjLUgtSGdobWJUOXA2RHNUTTA3OUxYVm1Dc2pzTUtQSXJVbENFQ2dWZFI0NDFWWW1XZk1FYXJJNWtCdkJN?oc=5",
-   "summary": "Novas vacinas, medicamento contra o câncer de pâncreas e volta à Lua: 7 boas notícias da ciência em 2026 Valor Econômico",
-   "date": "2026-12-31T09:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "83875d2a33212ec5",
-   "title": "Os principais acontecimentos de IA em 2026, mês a mês, segundo especialista",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ3JyQjFHbVZheXdkU2NYY1dLS0pyZ2RZcklGZTNSZW5EdC1WRzJQanFZSGJjWC10Q1dYczVadzJiME9KY3ItV2I1WkNWN1hxcEVqcFU0Q0s1aUhkQ0U0WFJEb1Jna3kxWk5oZ05MMllnNnlRd0dqVnA4cjFsdmZVb2J4QWdCWGlIbm1fQkpmeFpUZWJBbWtkTE9xYXZ2NXA2Zy16ZExHZzNpWUMwX0J6VHhjYWg1Z3UzOEFCSDA5TWVrN0pIb2Nnb09hZ9IB2gFBVV95cUxNR1NKVjIyTWllemxBWDd6Ry1KR0laUEtrckExeG5hY25yMnloTkdPREgxM2JvQ2lSX1V6TUQ2czdUeU5rRDBQVnRNX3ZLWFB2dzhmeFRRNlE4TDRPdFlIVkdsMDhuUzZPSzA3V05ocFZSa3FjZ0lWT3paNWFCeFgyMmt1MXJpTTNEMVhSMGNyNHZBbTZodjFUWEJMd2NoTUlmWHVfbnZ4NnNlMmNpM2otSmdrTDZzQXMzWE1rOXZ6cDM4dXZuSUNQSlltbUp0WHJONzloVjFqZW9DQQ?oc=5",
-   "summary": "Os principais acontecimentos de IA em 2026, mês a mês, segundo especialista Valor Econômico",
-   "date": "2026-12-31T09:00:01Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5312a1b73fb31d22",
    "title": "Dólar comercial fecha 2026 a R$ 5,72 e Ibovespa termina o ano aos 168.104 pontos",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5wMzZNT1BYT0s3enVCZXVScHU0RjNoeUhNR3I4RXNDV2FYQVFHUkFvcGpRVzl6Sy1FVk9OTmNDYnNPZE81cDExU0ROMzV5dk82LXZTWFdzZ0tSUFFjR1FKcU5WalIwV2R5UUE0?oc=5",
    "summary": "Dólar comercial fecha 2026 a R$ 5,72 e Ibovespa termina o ano aos 168.104 pontos Espaço do Povo",
    "date": "2026-12-31T04:10:48Z",
    "publisher": "Espaço do Povo",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "722308b6fac31ac9",
-   "title": "Ibovespa encolhe em 2026 com saída de 7 empresas; 3 perdas foram por recuperação extrajudicial",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbllpM0Q1WXNrSG1BTV9sRGd5Z1hsbl8wRzkxV196WTRyNEFBbTlQNm5ZWDZkbE5KUHZENG1ONXhaQ2R0d2Rmd2NmcW1iOUczYV83UWdnTGVjckkyaUpNU0JfWU10T0Zjd2pqNjU0NWJ5SE5JMlFfTUJKd21FbHQwbmpHX1NYUDh4a2ZBUWxNeXY5alFTck1ybGNLNGdYTnNOSWNmLU9GZEhDMERQM1pMYll0cHNkUXZob2YwMVhvcVRrOVFfOEZHdjFuenNfcG16ZVlmY19RTFlyRndlWHh2YVg4V0lkMWo3NFpmYXQ5VS00XzlzXzlOd29KT2Ffdw?oc=5",
-   "summary": "Ibovespa encolhe em 2026 com saída de 7 empresas; 3 perdas foram por recuperação extrajudicial CNN Brasil",
-   "date": "2026-12-31T04:10:57Z",
-   "publisher": "CNN Brasil",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
@@ -6797,18 +6682,6 @@
    "region": "mundo"
   },
   {
-   "id": "a4067c87fb634388",
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "date": "2026-12-31T08:58:57Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c5f17a58665f09fa",
    "title": "Former Liberia vice-president ordered back to prison over drug charges",
    "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
@@ -6826,18 +6699,6 @@
    "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
    "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
    "date": "2026-12-31T06:57:46Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "87b7955f920b5a3a",
-   "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
-   "link": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
-   "summary": "The market for spirits may be shrinking, but brands such Buzzballz, Au Vodka and Moth are flying off the shelves Making cocktails was once an expensive faff involving ebottles of spirits, syrups and fruit juices – but this New Year’s Eve, you are just as likely to hear the sound of cans popping as the rattle of a shaker. Sales of spirits such as vodka, gin and rum are falling, but canned cocktails and other premixed drinks are flying off supermarket shelves. Continue reading...",
-   "date": "2026-12-31T09:00:47Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
@@ -7013,30 +6874,6 @@
    "region": "mundo"
   },
   {
-   "id": "a70d25e448f7841a",
-   "title": "As minhas dez previsões para 2027",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/rodrigo-tavares/2026/12/as-minhas-dez-previsoes-para-2027.shtml",
-   "summary": "A semana passada, depois de algumas horas dissipadas no Google, continuava sem restaurante para a noite de réveillon. Entreguei, por isso, a minha fortuna a um agente de IA ( inteligência artificial ). Em escassos minutos, descobriu naquela cidade espanhola um belíssimo restaurante com uma vista soberba. Entabulou, por WhatsApp, uma conversa com o gerente, num castelhano que me envergonharia, reservou a melhor mesa da sala, deu conta das minhas inclinações pescetarianas, acertou a hora do jantar e pagou o sinal. Eu estava distante do computador e do celular, fazendo não sei o quê. Leia mais (1",
-   "date": "2026-12-31T10:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "41301775acb09307",
-   "title": "A química que fornece as cores dos fogos de artifício do Ano Novo",
-   "link": "https://www.bbc.com/portuguese/articles/c68jj0zx41x0o?at_medium=RSS&at_campaign=rss",
-   "summary": "Os sons, cores e formas dos fogos de artifício são criados por reações químicas cuidadosamente planejadas. Mas, apesar do nosso apego emocional, os fogos já não são os únicos a iluminar os céus na noite de Ano Novo.",
-   "date": "2026-12-31T09:40:29Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "c05cfd6c7c86d6f6",
    "title": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTBkRHJLaFhJMGU1T25PdEVtckZQRFp3Sm95QlBtQnZ0X2pFUkVoa0pnM3czaVlHa200Vk9xLUJMbUxBUHNGbmJhTmEwSjAwY2llQkktVkU0Vm1BSXJFRldlam1LeDhWX3p1ZjE3aXpvU2dYNlJaWHJHVmM5N2g4MlNWdjZCWDNjWUZ6bW9BNy1BejBDYURLbV9US3lMblVCX29fT1lxQVVvS0l3dGkzaDE5R1lmbmRrT28wWDkteFd1MC1nX3lpVFMxT1FfZ9IB3AFBVV95cUxQb0FNZFlWTjYxelZPVkhRUkJCMHdhVUc3SUczSGVSd1dfV29NWm5KVzRsckZZQXlJemowTUhCTlczYnE1SlRoeXBidzUzVUMxS19wOFJqU2NFajRMZHl1dkJRVmdtdDhGdE1UQUFRWkIwbGpvY1d1ZkNveGJBeUVSUEVRVEZvMGx4cm1KZVRmNnM3WkFQb3JmbnlxTDFzX0RRZmIyV0k4c1BUQjY5REJqV0JFNXVvRFJ3UEFwRE1tQmpfZHVIMlFUV3BvOXo2VDgwWU9pdjBEazNXc1pF?oc=5",
@@ -7054,18 +6891,6 @@
    "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
    "summary": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a saltar quase 60%, outras viram seus valores de mercado encolherem pela metade. No acumulado do ano, a liderança entre as performances positivas da bolsa ficou [&#8230;]",
    "date": "2026-12-31T10:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5a85294f7cee3898",
-   "title": "B3 abre no Ano-Novo? Saiba como ficam as negociações na Bolsa, atendimento dos bancos e mais",
-   "link": "https://www.moneytimes.com.br/b3-abre-no-ano-novo-saiba-como-ficam-as-negociacoes-na-bolsa-atendimento-dos-bancos-e-mais-mlem/",
-   "summary": "O Ano-Novo altera o funcionamento de bancos, Bolsa de Valores (B3), Correios, Instituto Nacional do Seguro Social (INSS) e outros serviços em todo o Brasil. Enquanto algumas atividades serão suspensas, outras, como o Pix, operam normalmente. Confira como será o atendimento dos principais serviços brasileiros. Bancos funcionam? Correios fazem entregas? Segundo a Federação Brasileira de [&#8230;]",
-   "date": "2026-12-31T09:30:00Z",
    "publisher": "Money Times",
    "feed": "Money Times",
    "tier": "C",
@@ -7097,59 +6922,11 @@
    "region": "brasil"
   },
   {
-   "id": "ec9385e9ef60220f",
-   "title": "Households warned energy bills will not drop much in April due to cost of grid upgrades",
-   "link": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
-   "summary": "Consultancy says millions in Great Britain facing steeper rises from 1 January may only see 1% fall in spring Business live – latest updates Millions of people who are already bracing for a steep rise in energy costs from New Year’s Day have been warned not to bank on significant relief at the next price cap review in the spring because of the cost of upgrading Great Britain’s energy grid. Gas and electricity prices will rise by 26% from 1 January, after the steepest increase in wholesale prices since the winter that followed Russia’s invasion of Ukraine. Continue reading...",
-   "date": "2026-12-31T09:14:13Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c371456ac87dd093",
-   "title": "7 celebrities who celebrated their success by buying homes for their parents",
-   "link": "https://www.marketwatch.com/story/7-celebrities-who-celebrated-their-success-by-buying-homes-for-their-parents-0f94b6fc?mod=mw_rss_topstories",
-   "summary": "For some of the world’s biggest celebrities, the most meaningful real estate purchases of their careers haven’t been the multimillion-dollar mansions they bought for themselves—but the properties they gifted to their parents.",
-   "date": "2026-12-31T10:02:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "71a6bc4fbf0e35e8",
-   "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
-   "summary": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
-   "date": "2026-12-31T09:56:24Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "b5c05be538b621c4",
    "title": "What’s next for the global economy in 2027?",
    "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
    "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
    "date": "2026-12-31T09:56:11Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c9b6a98dc12d4b49",
-   "title": "Guatemala receives final US deportees as 73,000 return in 2026",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-   "summary": "Guatemala receives final US deportees as 73,000 return in 2026",
-   "date": "2026-12-31T09:14:17Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -7169,119 +6946,11 @@
    "region": "mundo"
   },
   {
-   "id": "1c43c9008866bc54",
-   "title": "Fim do mundo? Por que alguns especialistas estão preocupados — e outros não",
-   "link": "https://www.bbc.com/portuguese/articles/crgqq9xz2zpeo?at_medium=RSS&at_campaign=rss",
-   "summary": "2026 foi marcado por previsões apocalípticas sobre o fim do mundo. Mas por quê?E quais são as ameaças reais?",
-   "date": "2026-12-31T10:31:49Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "19f770d1d12c5be8",
-   "title": "Estatísticas do nome Jhoao",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnZIYjQ1UE9STWx4OEVrRzhFZnAxS1ZWZ19nZFV1VTlvSWZSN3RRN1J0MUduWDFsbFJOX2hOeVp0T2dWSWh5Y3dkS3NFVzh0R21EbWRZYmI3VmtRNk9sbHpsbm43RktNWG00dnhqUEsyU3RuaURObHJXemE5NHY3dA?oc=5",
-   "summary": "Estatísticas do nome Jhoao IBGE",
-   "date": "2026-12-31T09:18:14Z",
-   "publisher": "IBGE",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6b76a8be3b776fa2",
-   "title": "Riachuelo Rio Grande do Norte - RN Histórico Foi nos idos de 1866, com o início de um povoamento, numa rica fazenda de criaç",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbWRVQnJRakM1STRYYk11Z0FHbnNZcERVaHozWXlwNjJXRmRDNzVqTk9CdnA2SWFDdjNUV2FvdG9IUzRtcEd3bXZSWkxMNDRpdDIweHdVdjlIN1hTbFJuT3paaHZIdFN2QXFVQTAtSG5nc2Jkb3U4RUZPLWRENnRubjBQR2k?oc=5",
-   "summary": "Riachuelo Rio Grande do Norte - RN Histórico Foi nos idos de 1866, com o início de um povoamento, numa rica fazenda de criaç IBGE | Biblioteca",
-   "date": "2026-12-31T09:05:30Z",
-   "publisher": "IBGE | Biblioteca",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5dbfb7256bc9d86c",
-   "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
-   "summary": "Indian rupee falls for ninth year as oil, outflows test RBI defences Reuters",
-   "date": "2026-12-31T10:14:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "021414d36eb3c779",
-   "title": "Singapore PM says economy grew faster than expected despite challenges",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0t2UWhrWkdCRmNUSEZPdkdnMk9HRFo1RHFZU3B3YXpCdW9fTUdSQmEyOHpqX0dNbWUxMk9EcHBCYUwyM05nVWxkM1VNUHBESHZLdEVhTDdaZXhyN0JjWFhZcEh0VnRMY1U4QkJ6dkd0ZjRyY2syM1hieGJQUGZjRm9tdmpEN3YwRkNXZFFrZF9GLU00eWhmeXFoM0NPczNrbjZGaVFqU2haTkJkNU9YMGhqTW1PT2NqekdIUkpxbUhQajg?oc=5",
-   "summary": "Singapore PM says economy grew faster than expected despite challenges Reuters",
-   "date": "2026-12-31T10:04:01Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "466b56afbf55d747",
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-   "summary": "Copper miners rise as Trump announces tariffs on refined copper imports Reuters",
-   "date": "2026-12-31T10:34:08Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "b6ec62de4adff0fd",
-   "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
-   "summary": "Xi says China attains year's major economic goals, expects growth of about 4.6% Reuters",
-   "date": "2026-12-31T10:31:08Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c81d4431dd56de4b",
-   "title": "Brand Engagement Network Equity Warrant Exp 15th Mar 2029 (BNAIW.OQ) | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15NXp3UzdiVmtoaXVXM1RXWFFHRnBzb2V1ZkZ4VVhvV0MxVWo3Ykx2R1ZYUnBuRTdBR2ZkQmUzdGNsNmkzeGxlY3I1VVJsS3dmN0Jlb00tcVhQaFZZa2NQOHQwbXNqNkdCRGhTUzYwVQ?oc=5",
-   "summary": "Brand Engagement Network Equity Warrant Exp 15th Mar 2029 (BNAIW.OQ) | Stock Price & Latest News Reuters",
-   "date": "2026-12-31T09:51:33Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c3cf08da823a5ead",
    "title": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
    "summary": "Russia accuses Ukraine of violating New Year truce as 700 POWs are exchanged Reuters",
    "date": "2026-12-31T10:36:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5a963745cec3294f",
-   "title": "Reuters Misinformation Monitor",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPcGdFQV9LOGE3QjNfWTk4b0RXaDlaNmhsa2Z3RTZ0dGg5b1ZDcXRLSlB2dnp4SVhuMWZCQ21EMV9JOFBOclhQNWtNLUptcU1ybzFPdFlPb3g5VjFTU08tTUt4dThldHF4cEUyaFkyaUFYcFJIT1pIRDdZZmRLdUd6X0hSS2xyaGNVOTZQejVETFh5QWgyZzhpNVZFRzljMU54djdOc0MxMmhDeDlKS1J5RzNqeUtnVTJVWWIzanp5b1dSV0RiWmNuQnB3ZGhTejZqRnB5eHFGNVFJdDZqSHNtRHJxS1g3N09QajgwWFU1cUNjOVNtQ0NsZ29BMEtmWndLU1J1ZzM0SUpES2ZOaFhQMUZXU21McXpxdVZVbzZHMFdYMGt4VVE?oc=5",
-   "summary": "Reuters Misinformation Monitor Reuters",
-   "date": "2026-12-31T09:43:38Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -7301,102 +6970,6 @@
    "region": "mundo"
   },
   {
-   "id": "60156a935c9db100",
-   "title": "‘The weapons will remain’ Hezbollah supporters continue protests in Beirut’s banking district",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmRUQkF3V3gzOWx3UnQ1LVNXTzNEZTR1MC10NWVPYmhSYmhWaC1FaVhJcmhDWVBYOXl4eWRnTjFLQVRPOXhvRV9rZGhXNHRTeC1tMUN4c2V5ZDUwOHc5R2kyei1ZU0c3ci1ERjlKLWlzN1A0QXlfU3BzUGduVS1Pa0RQMlpuMEhqRHFFajAyaUlEZDVYZ3dQWjkwX1ZmMTNGQ2h5aWlhSVJlUkQ5YnNfQnNBZWRTNm4xeGhGbGVWUWlkbGFuaWJhUUx3b2Rndkt5UENoR3FMRjNiVE1mM0JwMjF3?oc=5",
-   "summary": "‘The weapons will remain’ Hezbollah supporters continue protests in Beirut’s banking district AP News",
-   "date": "2026-12-31T10:40:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ff2b4e837e317173",
-   "title": "Iran's foreign minister says his country is ready for war, and other Mideast developments.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
-   "summary": "Iran's foreign minister says his country is ready for war, and other Mideast developments. AP News",
-   "date": "2026-12-31T10:38:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1e15d2a2344e2262",
-   "title": "Sacred Heart Pioneers face the Niagara Purple Eagles on 6-game slide",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTFwQ3JRNzZzWUYzVlVYbTZBMHBzeXRJYWtJN2gtQWNUOWI2VGN2RnJwZzhyT1BFZFdJWVpsNnZHc2tYUXc5cmNmeEh3QjFCOXRpbGVuZFpnOGE0TndtOVNnQWQ0ekpUcWE3THh6RHRYbUxXRzFCVllOYVk3ZVdXU25BcnhFb0ZCcExWdzQ1d2xIUEdwc0FOYnFDOEg2Vmd2bGttenZlTnhmQ09yTVp2MlZnRGdyNUll?oc=5",
-   "summary": "Sacred Heart Pioneers face the Niagara Purple Eagles on 6-game slide AP News",
-   "date": "2026-12-31T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c6f8002305ff7d17",
-   "title": "Wiggins and Old Dominion host UL Monroe",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ3doQVh0ZXg1d1lsODA0X0lieDZEVzdHTENnc01LWVRiQnB4LThNMFNiSFp3SDFJbjV2aUZuTkhRU25vdWxaV0NxLVA2YURXeW1HNGRyblA3TmN3Qzl5THo0XzhKVW00aHYxRndlWlJRMWo5bi1EWnhpRVZPZURMQTM5R3JEcVM5d1d0WmRzdlpWM1dmcGkyeDJNN292RVM2NlVqZmZXQnVybWZZOVd2ZTN2WmU0UnhraGZlYjFjbDhwN3hPYTc3TkViZl82S0dMS0J1NGR5bTBmOTU0eWFQeFFzYTRBdS1kMU1vNW1YUVo?oc=5",
-   "summary": "Wiggins and Old Dominion host UL Monroe AP News",
-   "date": "2026-12-31T09:42:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "52e128e9b662738a",
-   "title": "Capitals visit the Blue Jackets after Dubois’ 2-goal game",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQV05QWWJFdVZocFVmVk1Mb0JrMGdFRkVnZml4NmJaRVRFaTl5WWZvcDY3elVBU0QzcEFadGFzNnVWVDZaWFlzTllMYW95MEZpaFFEdHFoUmo1SjBOWEhNTGhZY25IWXdyX2xrZjhtb095TnprMHRwc1E3RXQyaU03eGxoZlJEdl9LTkxIQTI2bl9tSUs5Z1JEZGJPZExvOVJtMk55WVF6RzF6S3R0b2hVMU5LdzNjYkFxVWFHTVhVY0VCSU9tbEhhNXhlMUVsQXpiYzZIWEc1LXE1ZUw2TUZNeW5n?oc=5",
-   "summary": "Capitals visit the Blue Jackets after Dubois’ 2-goal game AP News",
-   "date": "2026-12-31T09:10:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e9221f4ea05fc505",
-   "title": "4356.ODX - | Stock Price & Latest News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX002Z3ptbWpiVmNPSFFOdUJNc2FITUtUSVI4UDlRZ2NIX0FsNU56SmYta3FCckh2MW1fU1pZVHFGY2dadkRBVmg3Y3QtNnlSVUZsWXFURk14Rk5zTGRaUFdrckVVQXBULWdZLW1OcmplclVtZmZzSDNvWTNCXzJMU1dXTGV2N3pNTi1jQ0NWSXJOQQ?oc=5",
-   "summary": "4356.ODX - | Stock Price & Latest News Reuters",
-   "date": "2026-12-31T04:59:51Z",
-   "publisher": "Reuters",
-   "feed": "Reuters Markets (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "7a930ec922c12e1c",
-   "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-   "summary": "Early display paying tribute to First Nations history lights up city while 500,000 are expected in Melbourne Crowds have gathered around Sydney Harbour to see the early New Year’s Eve fireworks display ahead of the main event at midnight. A dazzling display lit up the Harbour Bridge as other wowns and cities across Australia counted down to their own celebrations. Continue reading...",
-   "date": "2026-12-31T10:45:23Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "95d2cbd54fe97722",
-   "title": "Photos: New Year 2027 celebrations around the world",
-   "link": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
-   "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
-   "date": "2026-12-31T10:38:07Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "a01619abe43b1e24",
    "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
@@ -7407,27 +6980,142 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "f505ac64680fd0d8",
+   "title": "Após renunciar, cardeal espanhol acusado de abuso sexual contra mulheres pede desculpas por seus 'atos e palavras'",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/cardeal-espanhol-abuso-sexual-mulheres-pede-desculpas-por-atos-e-palavras.ghtml",
+   "summary": "O cardeal Cristóbal López Romero, da Espanha, caminha após a morte do Papa Francisco, em Roma, Itália, em 22 de abril de 2025 Reuters/Claudia Greco O cardeal espanhol Cristóbal López Romero, ex-arcebispo de Rabat, no Marrocos, pediu perdão nesta quinta-feira (31) \"àqueles que sofreram por minhas palavras e meus atos\", um dia após o Vaticano ter anunciado sua renúncia. Ele é acusado de abuso sexual por ao menos cinco mulheres. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Também quero pedir perdão àqueles que não soube ouvir, compreender ou acompanhar como precisavam, e àqueles q",
+   "date": "2026-12-31T11:04:05Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "daf02bf4597bf6d4",
+   "title": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
+   "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
+   "summary": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só os FIIs de &#8220;papel&#8221; fecharam 2026 no azul — e dois gigantes explicam parte da alta appeared first on InfoMoney .",
+   "date": "2026-12-31T11:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e416c880213385d4",
+   "title": "FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio",
+   "link": "https://www.infomoney.com.br/mercados/fiis-em-2027-logistica-e-escritorios-atraem-atencao-mas-liquidez-sera-desafio/",
+   "summary": "Os gestores de FIIs terão de lidar com um cenário em que a disponibilidade de capital em 2027 pode fazer diferença na capacidade de aproveitar oportunidades e preservar o valor dos portfólios The post FIIs em 2027: logística e escritórios atraem atenção, mas liquidez será desafio appeared first on InfoMoney .",
+   "date": "2026-12-31T11:00:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "121d39f5a5dc5b53",
+   "title": "Tatiana Salem Levy: O líder exposto",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQemwwaVRlcnd1eFBwVkhZdV80Q0EyNG03SkpBcTlWekFENkY2Vkl5OWcwdnNGdV9LZHBNb3dHSFo5dmVELUNMZ0VIR1J2ZENxUzNQWG4yVU5tbUtOMURSaTlTVldQdExEcml0MEVTalNOUVBiYlExWWs4MFV2YXB4ZE130gGQAUFVX3lxTFBvS2NlRV9wRG5GNHBBblZac21FamFMQXk4cmtZRHJzQUhPa3lxdzIzOUMtOUcyWUx3bW1RMmtiaVdzamREYkJhcXNWWEF0SFZWVUpQNzNqR1ZjNllTVWJGVzY2bTR1VXRrdHpqcU1OTzlTd1JBS0stMVpiamk3YTVEQmhsTm05QVRJSHlZNEpSdA?oc=5",
+   "summary": "Tatiana Salem Levy: O líder exposto Valor Econômico",
+   "date": "2026-12-31T11:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ea209bff0b0a7203",
+   "title": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFINnZ1RG00dVlsY2ZzdTNWTXBiUTdBZmtIVE9JeW9IRzctdGRvdk1pSGNHdjVDTXNTb25ReGVrMWxJYXdDLXgxZE1zSjljYm1QaE1pWkdRQzdadFVrSjE4aVdoZFlMSHFUX280RFA4ZmM2Qnp2cDJYbWRMOG53TUdpWVdNU3FNdmowMUlKUWZWZlRaZHBLZF9vREpGQXI3STJOQnh2NVMyU1Y1NWE1SGQxUTI1eHJGeTJpeWZRY3JNMU1YZjhoedIB1wFBVV95cUxQWDJ2SFQ3ZjJFdlNkM0g3RmZHRDd2WFZSdnNTX29OS1dYTzBlQTJ3dHltS1RUMkN4UVc5WFZkcVFDelZ2WnBOOUJVYS1uMDYwMXEzc20yR05nOW9vanl3b1dIVlpRNUd1QXp0ZVZKb1BIbFNPbnhiUUdQX1puNEVGdDdPQVM0MDFxY3luVVZsVk5aeUxjREVYeEdkcGZOMDBIVkFwUXN2ZU84R0VPRmRmY2NCcHdtZ0NlSnd5b1c3azV6bjVJazlDaVk3MUxQWm9OWE9vX0JBSQ?oc=5",
+   "summary": "Amir Labaki: ‘Metrópolis’, um dos maiores clássicos do cinema silencioso, chega aos 100 anos Valor Econômico",
+   "date": "2026-12-31T11:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f679413f6c8fc0fc",
+   "title": "Por que colecionadores de vinho têm cada vez mais recorrido a leilões em suas compras",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMVh5Q3NvbXpweWRCTHlpSnVmNVM2LXpXaENmNGRjelFlcUdUYVhSZE90Vno4andNcFlyeWlCU0h1QUhEUFlYZnEzcGZNeUk4cU1GZnNrSjJjeW9fSDhiRDVTS3pKNWVaQnZESFBxTG1tbmtNWFdJbk5NZEtfOUNNZ1V5RFlJUmxMV1NoYmxrVkc2R2ttMGdxLTVaRWVjcEotZXpjd1pOX3BwQWpmckI4b1dSb1JjTFViXzFPUnpZNXl6UlZxaW15TlVWTTFubWxkSnByZDNR0gHkAUFVX3lxTE1hQjkwc3dzOGF2b3VsMXdmbFZZZjN1eE1IUG9oa3FWT3BFa0psUjhVMXRXV2dJMDlIaGtYNjItVnpuRzJpcHh2d0RKSkk0MHQ3b2RVQmlSUS01cjVMSFpOTUh0Yl9NdkcwMVo2ZkNfMURZT2s0WThudEtaU1lNMGVuSjZtWkxXTVFyX2VuUVhJZHdnV0JyOXQtWlllSmVjWGttNlpSVWdiSE1KdXNpSmZGVk14b0h1ck1idWdkcFBYcXZrSHFpOG85S1NSZUhiT1gzVWtORkNWSFRxNVdvQTQxU2xFQg?oc=5",
+   "summary": "Por que colecionadores de vinho têm cada vez mais recorrido a leilões em suas compras Valor Econômico",
+   "date": "2026-12-31T11:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f652e4b7973adcf9",
+   "title": "Bolsas da Ásia têm sinal misto no último pregão do ano, com cautela em relação à IA",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSjljZW9oNDhEZjQ0dGIxM1pLWVVQX0VhR2lSUUYzbDhpSUFCTURwSG1oVl8xdzBnX29qWDJkSUNOOEwteFpqWXdNLUZ5RXpELVJhQ2EtT25iMnFiZWU0RlNHOEp0eGtqRGpSNzMxTm03NXp5VmJzcG9hOTBGbUxoVy1VNDBwOVJicGlLMWhWYmE5WnJmenRvVHlzdXQ5Nng4b1NKNDV1TVZ2ZWZYQzE3bjUzWmZfQTlvd0RpUEZQeVZ2R1AteGc4aE1LSXdsQjVBUjhWWFhLSdIB5gFBVV95cUxNTjQ3OEJLTnYwcDZTSkZRUVM2VmtPamtnWDNLaFVmWUI1bmdwSVdXM3lVVlpZY3VRaUNzZjlhUWVNUjcwbWpVVlhEejlOVEVuV1ZwRDBpUVRBdk9QOUZiMGpjNEF1dHdjakUzclZLX1ZRMERBY3hyWFlxZ2Jqc1J3ZkNYX2hpcnRUTnc3MUYwRDEtTm1IYlhHNkdaSGc4dzBnR3FheXNOLUlfTmEtdEpTYmVhTGhramd2YTZvcmZkT3JFc3g4VHNzYkk3Wk5aT3Q5TU5HS0RhRktBdkk5NE5aa3RjTjBiQQ?oc=5",
+   "summary": "Bolsas da Ásia têm sinal misto no último pregão do ano, com cautela em relação à IA Valor Econômico",
+   "date": "2026-12-31T11:05:53Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5b08b90b5111d7ad",
+   "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0NwTXBRY0ppZ1d4QjMwR3JlX2RnUF9Jd0tUMnBScm5HZXF6Z2ZXM0hzZ1dSVXZDV3I2U2prSmdiUlVnczIzMnd4eHhLWnBTQUVpQnZyTGJtOWU1azNTN3NiWDQyV1lFNmdaRTJCYk9id2ZIVHlxTS1PMGFUMzFVNEVBSVpZWHBnNlFGRkxLZTF1UHJ3b01VeEhMUXZBNTNsRUpmTUtR?oc=5",
+   "summary": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73 Poder360",
+   "date": "2026-12-31T11:10:24Z",
+   "publisher": "Poder360",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "7aa1b6463cb775d5",
+   "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+   "summary": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks Reuters",
+   "date": "2026-12-31T11:02:19Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "cfb2bd2d6bd168dd",
+   "title": "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcS1weFlmWTA2eEFDVC1XRUl3WE9vLVZQd0MtVnR1a2ZneWZ2elQ5ZlRmTEZZcmgyZFRSa0k2SFdmY2NnREFSREt2M0tGZUlybVhXTFdUVFpLMXktLTI5Z09XdlFpbFRPWmUzRW9pMFNyUkQ1V3owN2dvcUViVWFzODFBRlBnd2o5RTZGQmpHbHhyZFFGNG9uT1MyWUF3OXFoUGNLbVQ5WEV6NmdQYW1zZ3RsNDBGTUNJQWpJbFdKRTJsbmxIT3c?oc=5",
+   "summary": "India's Petronet renews force majeure on LNG supplies as Qatar disruption persists Reuters",
+   "date": "2026-12-31T11:01:48Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b4221301dabdf9cf",
+   "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+   "summary": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of the 20th century, mostly for their plumage, with their long pink feathers in great demand for women’s hats. Continue reading...",
+   "date": "2026-12-31T11:00:48Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T10:53:57Z",
+ "ultimo_ciclo": "2026-12-31T11:21:51Z",
  "rejeitados": [
-  {
-   "em": "2026-12-16T19:26:16Z",
-   "titulo": "Cade aprova compra da Medley pela EMS com restrições",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado",
-    "g1 Economia"
-   ]
-  },
-  {
-   "em": "2026-12-16T20:21:47Z",
-   "titulo": "Cade aprova compra da Medley pela Novamed com restrições",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
   {
    "em": "2026-12-16T20:21:57Z",
    "titulo": "JPMorgan vê risco subestimado do El Niño e aponta ações brasileiras afetadas",
@@ -9159,19 +8847,35 @@
    "problemas": [
     "revisor indisponível: nenhuma IA disponível"
    ]
+  },
+  {
+   "em": "2026-12-31T11:21:35Z",
+   "titulo": "Iran's foreign minister says his country is ready for war, and other Mideast developments.",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "AP News"
+   ]
+  },
+  {
+   "em": "2026-12-31T11:21:51Z",
+   "titulo": "Ibovespa encolhe em 2026 com saída de 7 empresas; 3 perdas foram por recuperação extrajudicial",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "CNN Brasil"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 753,
+  "total": 755,
   "dia": "2026-12-31",
-  "hoje": 2
+  "hoje": 4
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2026-12-30-19",
+ "empresas_janela": "2026-12-31-8",
  "fechamento_dia": "2026-12-30",
  "editor_conectado": true,
  "tickers_ok": {
@@ -9233,20 +8937,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T12:12:35Z",
-   "titulo": "EUA intensificam pressão sobre Cuba com envio de fuzileiros navais a Guantánamo",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T12:13:00Z",
-   "titulo": "Congresso define prioridades legislativas com novas bancadas em fevereiro",
-   "decisao": "corrigido",
-   "problemas": [
-    "[grave] anote_en: Erro na data em inglês: consta 02/01/2027 (fevereiro trocado por janeiro), divergindo da data correta e da versão em português (01/02/2027)."
-   ]
-  },
   {
    "em": "2026-12-20T12:13:32Z",
    "titulo": "Ashmore aponta atratividade em semicondutores na Ásia e dívida emergente",
@@ -11516,12 +11206,29 @@
     "[grave] contexto_pt: Nenhuma das fontes citadas menciona que o Ibovespa está 20 % abaixo do recorde histórico. A afirmação está sem suporte.",
     "[grave] contexto_en: Nenhuma das fontes fornece o dado de que o Ibovespa está 20 % abaixo do recorde histórico. A informação não está confirmada."
    ]
+  },
+  {
+   "em": "2026-12-31T11:19:13Z",
+   "titulo": "China atinge metas econômicas de 2026 e projeta crescimento de 4,6%",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-31T11:21:19Z",
+   "titulo": "Tarifa de 15% sobre cobre refinado é anunciada pelo presidente Trump",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: A fonte Reuters não menciona aumento para 30% em 2028; esse detalhe vem de outras fontes (Newsbreak, Benzinga). O texto atribui incorretamente a informação à Reuters.",
+    "[grave] corpo_en: A fonte Reuters não traz o aumento para 30% em 2028; essa informação provém de outras fontes. O texto atribui erroneamente a Reuters.",
+    "[leve] linha_fina_pt: O termo correto usado nas fontes é \"tarifa\", não \"imposto\".",
+    "[leve] linha_fina_en: Embora \"duty\" seja sinônimo, nas fontes o termo usado é \"tariff\"; a diferença é menor, mas pode ser ajustada para manter consistência."
+   ]
   }
  ],
  "ralos": {},
  "ia_fora": {
-  "flash": "2026-12-31T08:00:00+00:00",
-  "lite": "2026-12-31T08:00:00+00:00",
+  "flash": "2027-01-01T08:00:00+00:00",
+  "lite": "2027-01-01T08:00:00+00:00",
   "cf": "2026-12-31T00:00:00+00:00",
   "groqf": "2026-12-31T00:00:00+00:00",
   "groq": "2027-01-01T00:00:00+00:00"
@@ -12118,6 +11825,14 @@
      "url": "https://g1.globo.com/economia/noticia/2026/12/31/split-payment-alvo-de-criticas-no-brasil-sistema-semelhante-ja-funciona-em-outros-paises-veja-exemplos.ghtml",
      "resumo": "drazen_zigic/Freepik Contestado por empresários no Brasil, o chamado \"split payment\", em criação para viabilizar o recolhimento de tributos sobre o consumo em tempo real para o governo, estados e municípios nas operações entre empresas e reduzir a sonegação fiscal, já é realidade em outros países, e",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Singapore PM says economy grew faster than expected despite challenges",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM0t2UWhrWkdCRmNUSEZPdkdnMk9HRFo1RHFZU3B3YXpCdW9fTUdSQmEyOHpqX0dNbWUxMk9EcHBCYUwyM05nVWxkM1VNUHBESHZLdEVhTDdaZXhyN0JjWFhZcEh0VnRMY1U4QkJ6dkd0ZjRyY2syM1hieGJQUGZjRm9tdmpEN3YwRkNXZFFrZF9GLU00eWhmeXFoM0NPczNrbjZGaVFqU2haTkJkNU9YMGhqTW1PT2NqekdIUkpxbUhQajg?oc=5",
+     "resumo": "Singapore PM says economy grew faster than expected despite challenges Reuters",
+     "rel": 7,
      "outras": []
     }
    ],
