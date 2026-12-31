@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 84,
-  "com_busca": 10,
+  "chamadas": 92,
+  "com_busca": 12,
   "por": {
    "triagem|groq": [
     15,
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    16,
-    322828,
-    245139
+    18,
+    365770,
+    275022
    ],
    "verificar|lite": [
-    5,
-    57754,
-    7909
+    6,
+    72159,
+    10296
    ],
    "redigir|lite": [
-    5,
-    177370,
-    24969
+    6,
+    212473,
+    30918
    ],
    "ampliar|lite": [
     4,
@@ -55,14 +55,19 @@
     20
    ],
    "revisar|groqf": [
-    3,
-    40888,
-    7467
+    4,
+    54265,
+    10918
    ],
    "redigir|groqf": [
     2,
     26592,
     4669
+   ],
+   "mesmo_fato|lite": [
+    1,
+    4993,
+    20
    ]
   }
  },
@@ -125,67 +130,6 @@
   "offset": 196882057
  },
  "seen": {
-  "7e6019dd89cd1216": "2026-12-27T14:17:35Z",
-  "7bdf94ebee781c26": "2026-12-27T14:17:36Z",
-  "97c171fec89301f9": "2026-12-27T14:17:36Z",
-  "f2f7303d2b6188b4": "2026-12-27T14:17:37Z",
-  "002d15c01f2bd120": "2026-12-27T14:17:39Z",
-  "57393ab3d85bf53a": "2026-12-27T14:17:39Z",
-  "11f6b6b7e991f576": "2026-12-27T14:17:39Z",
-  "3a41fd3edb6dd94b": "2026-12-27T14:17:39Z",
-  "ee919fa53d97fe28": "2026-12-27T14:17:39Z",
-  "e5745b3a888e5214": "2026-12-27T14:17:39Z",
-  "2dc0d4927ad66c49": "2026-12-27T14:17:39Z",
-  "e8f22cb1b6e01c82": "2026-12-27T14:17:39Z",
-  "21b14e4fe84cb12c": "2026-12-27T14:17:39Z",
-  "b097bcf8a0500f31": "2026-12-27T14:17:39Z",
-  "465de86ebf60d1d0": "2026-12-27T14:17:39Z",
-  "dcc279df4a0da6ef": "2026-12-27T14:17:40Z",
-  "fc01e72093831ce6": "2026-12-27T14:17:40Z",
-  "54d0825ce606f2c5": "2026-12-27T14:17:40Z",
-  "4b4d5070980e7573": "2026-12-27T14:17:40Z",
-  "048da397cc4cc206": "2026-12-27T14:17:40Z",
-  "982fb38ba551c2e6": "2026-12-27T14:17:40Z",
-  "cc2432a4c32df7b5": "2026-12-27T14:17:40Z",
-  "a6bd1873fc61e461": "2026-12-27T14:17:40Z",
-  "89189fdd72b4ffc3": "2026-12-27T14:17:40Z",
-  "014d837284a6a1da": "2026-12-27T14:17:40Z",
-  "a84f436afbfbd7ff": "2026-12-27T14:17:40Z",
-  "b076f74fad3ad929": "2026-12-27T14:17:40Z",
-  "740162e75d848737": "2026-12-27T14:17:40Z",
-  "eaa6a074f8850d61": "2026-12-27T14:17:40Z",
-  "f8140e7317392b01": "2026-12-27T14:17:40Z",
-  "f8f23958b5deb7ae": "2026-12-27T14:17:40Z",
-  "61e3ffa1dbf1e6f4": "2026-12-27T14:17:40Z",
-  "8857cf50014a3140": "2026-12-27T14:17:40Z",
-  "35562400e2109d74": "2026-12-27T14:17:40Z",
-  "a4adeaec663d08d3": "2026-12-27T14:17:40Z",
-  "5b1e22658e23cd18": "2026-12-27T14:17:40Z",
-  "d3517b88c91284c1": "2026-12-27T14:17:40Z",
-  "8691ec5ccc331c87": "2026-12-27T14:17:40Z",
-  "7e2e966d34a3eb6b": "2026-12-27T14:17:40Z",
-  "b2c815c4b057a527": "2026-12-27T14:17:40Z",
-  "a362f307228774b6": "2026-12-27T14:17:40Z",
-  "ea12f8f3a8a279ad": "2026-12-27T14:17:40Z",
-  "239e46ef0b6d66d3": "2026-12-27T14:17:40Z",
-  "1d1c22c437c016d2": "2026-12-27T14:17:40Z",
-  "ee1d52310d839036": "2026-12-27T14:17:40Z",
-  "94d19d4de7feddac": "2026-12-27T14:17:40Z",
-  "19b9c95bcf5e43a0": "2026-12-27T14:17:40Z",
-  "06e7e7bcfe3c44fd": "2026-12-27T14:17:40Z",
-  "fb5f88e6c372c265": "2026-12-27T14:17:40Z",
-  "16889f5f0d914c0a": "2026-12-27T14:17:41Z",
-  "592a876d217e282f": "2026-12-27T14:17:41Z",
-  "c432fd0ca6663f7d": "2026-12-27T14:17:41Z",
-  "ac12d22512f90b5e": "2026-12-27T14:17:41Z",
-  "be1ae3ed7f75b9e0": "2026-12-27T14:17:41Z",
-  "334695eaefcba41f": "2026-12-27T14:17:41Z",
-  "437d1477ae41cd14": "2026-12-27T14:17:41Z",
-  "658d7a55f4e20036": "2026-12-27T14:17:41Z",
-  "30e08324d10df08b": "2026-12-27T14:17:41Z",
-  "c02386f180e7535a": "2026-12-27T14:17:41Z",
-  "e6e93b2529317045": "2026-12-27T14:17:41Z",
-  "c18c72016a2097b4": "2026-12-27T14:17:41Z",
   "4ebffc764cfe576f": "2026-12-27T15:17:20Z",
   "7665ad44e4492ce1": "2026-12-27T15:17:20Z",
   "527a42283f320b2e": "2026-12-27T15:17:29Z",
@@ -6435,7 +6379,43 @@
   "0fe143c7181eb2b7": "2026-12-31T14:17:33Z",
   "a794d30b137dbfa1": "2026-12-31T14:17:33Z",
   "c2774e20d121e654": "2026-12-31T14:17:33Z",
-  "2e86033ab1c85e3b": "2026-12-31T14:17:33Z"
+  "2e86033ab1c85e3b": "2026-12-31T14:17:33Z",
+  "de5bda08192b845f": "2026-12-31T14:47:46Z",
+  "6b2bb85f933ce26f": "2026-12-31T14:47:46Z",
+  "319c974930a71258": "2026-12-31T14:47:46Z",
+  "e13a11b2cd9be3f6": "2026-12-31T14:47:46Z",
+  "bd393027dab79bf2": "2026-12-31T14:47:46Z",
+  "623cf907c4dd408f": "2026-12-31T14:47:46Z",
+  "d42f2d0bcf718943": "2026-12-31T14:47:46Z",
+  "2a6613bb36ba497f": "2026-12-31T14:47:46Z",
+  "9221f15cadcb7b04": "2026-12-31T14:47:46Z",
+  "cea8b1a660f7202d": "2026-12-31T14:47:46Z",
+  "65167edf5539c9d3": "2026-12-31T14:47:46Z",
+  "4e56d78f4a163406": "2026-12-31T14:47:46Z",
+  "b6d07d78cfa2f858": "2026-12-31T14:47:46Z",
+  "9bd862a0bb0a3bd9": "2026-12-31T14:47:46Z",
+  "f5d293e3efc207d9": "2026-12-31T14:47:46Z",
+  "65759a5aacb94d24": "2026-12-31T14:47:46Z",
+  "9abdd7fbe3ad1ff5": "2026-12-31T14:47:46Z",
+  "fd45a1be78c1012e": "2026-12-31T14:47:46Z",
+  "8da202ba5962ab39": "2026-12-31T14:47:46Z",
+  "8a85ad71942e7af6": "2026-12-31T14:47:47Z",
+  "5b48c5ff05f010cb": "2026-12-31T14:47:47Z",
+  "5e20ce554bf243b8": "2026-12-31T14:47:47Z",
+  "414943fec7deca9b": "2026-12-31T14:47:47Z",
+  "3f83b84f739bd409": "2026-12-31T14:47:47Z",
+  "1cd636990db4aa0d": "2026-12-31T14:47:47Z",
+  "41f607cbf32e5c87": "2026-12-31T14:47:47Z",
+  "7938ced6e4ff4c8a": "2026-12-31T14:47:47Z",
+  "9aa35df73cccfd82": "2026-12-31T14:47:47Z",
+  "22a7838b66cccdb3": "2026-12-31T14:47:47Z",
+  "853c4236f4ef764a": "2026-12-31T14:47:47Z",
+  "95f89a17bd3f5951": "2026-12-31T14:47:48Z",
+  "162421688f11d180": "2026-12-31T14:47:48Z",
+  "877e17efdd51ce48": "2026-12-31T14:47:48Z",
+  "d977900e99fe8fae": "2026-12-31T14:47:49Z",
+  "d03fdc5c998cec2f": "2026-12-31T14:47:49Z",
+  "9355f5b98a1c8679": "2026-12-31T14:47:49Z"
  },
  "pool": [
   {
@@ -6475,42 +6455,6 @@
    "region": "mundo"
   },
   {
-   "id": "cebc8d26f31429c6",
-   "title": "Ônibus cai de penhasco de 50 metros e deixa ao menos 23 mortos na Turquia",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/onibus-cai-de-penhasco-na-turquia.ghtml",
-   "summary": "Uma imagem feita por drone mostra um ônibus turístico após ele ter caído de um penhasco na província de Erzurum, no leste da Turquia. Agência de Notícias Ihlas (IHA) via REUTERS A imprensa estatal turca informou que 23 pessoas morreram e 26 ficaram feridas depois que um ônibus de turismo saiu da pista na rodovia de Tortum, perto da cidade de Erzurum, no nordeste da Turquia, na madrugada desta quinta-feira. O ônibus era um dos sete veículos que partiram da cidade de Diyarbakir, no sudeste do país, com destino a Tbilisi, capital da Geórgia, segundo o canal estatal de notícias TRT. A emissora inf",
-   "date": "2026-12-31T06:47:33Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "efe31ac1882e346b",
-   "title": "Mutirões do INSS crescem em 2026 em estratégia para reduzir fila de pedidos",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mutiroes-do-inss-crescem-em-2026-em-estrategia-para-reduzir-fila-de-pedidos.shtml",
-   "summary": "Os mutirões realizados pelo INSS (Instituto Nacional do Seguro Social) e pelo Ministério da Previdência Social integraram uma das principais estratégias dos órgãos para reduzir a fila de pedidos de benefícios neste ano, que passou dos 3 milhões no início de 2026 para 1,2 milhão ao final. Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5cb55b762d1b5e2c",
-   "title": "'Apagão das canetas' ajuda a explicar por que 19% das obras estão paradas, diz pesquisador",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/apagao-das-canetas-ajuda-a-explicar-por-que-19-das-obras-estao-paradas-diz-pesquisador.shtml",
-   "summary": "De 22,5 mil obras com recursos federais acompanhadas pelo TCU (Tribunal de Contas da União), 4.200 estavam paralisadas em abril de 2026 , o equivalente a 18,8%, segundo um relatório do tribunal aprovado em outubro. Obras paradas são um indício do chamado \"apagão das canetas\" , afirma Augusto Sales, professor da FGV Ebape que estuda liderança no setor público. Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "5291350b508445c8",
    "title": "Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml",
@@ -6521,66 +6465,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "afa3ed19335514a0",
-   "title": "Na tabelinha entre Scarpa e 'Doutor Cria', o futuro da inovação no Brasil",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/politicas-e-justica/2026/12/na-tabelinha-entre-scarpa-e-doutor-cria-o-futuro-da-inovacao-no-brasil.shtml",
-   "summary": "Na comunicação, pequenos gestos têm o poder de movimentar multidões. Nos últimos dois dias de novembro de 2026, um jogador de futebol e um cientista nascido na periferia deram pistas de como o Brasil pode construir uma cultura de inovação. No dia 29 de novembro, inspirado por um hábito do meio-campista Gustavo Scarpa, o Atlético Mineiro entrou em campo com uma mensagem diferente: livros . Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a7e3bd68916e7081",
-   "title": "EUA pedem que empresas acelerem troca de criptografia diante de avanços da IA",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/eua-pedem-que-empresas-acelerem-troca-de-criptografia-diante-de-avancos-da-ia.shtml",
-   "summary": "A NSA (Agência de Segurança Nacional dos Estados Unidos) pediu às empresas que acelerem seus esforços para atualizar a criptografia, no mais recente sinal da preocupação com os riscos que os avanços da inteligência artificial representam para a tecnologia que sustenta a segurança da internet. Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "148bb3b2578cf8e5",
-   "title": "Febre da proteína impulsiona demanda por leite em pó desnatado, produto lácteo antes pouco valorizado",
-   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/febre-da-proteina-impulsiona-demanda-por-leite-em-po-desnatado-produto-lacteo-antes-pouco-valorizado.shtml",
-   "summary": "A tendência ligada à boa forma e à alimentação rica em proteína transformou um ingrediente lácteo antes considerado sem graça em uma das commodities agrícolas mais disputadas. Leia mais (12/31/2026 - 04h00)",
-   "date": "2026-12-31T07:00:00Z",
-   "publisher": "Folha Mercado",
-   "feed": "Folha Mercado",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b080ff416d552228",
-   "title": "Debate sobre a economia de Lula e Trabuco pode melhorar",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/debate-sobre-a-economia-de-lula-e-trabuco-pode-melhorar.shtml",
-   "summary": "A vitória de Lula nas eleições presidenciais foi recebida com frustração e contrariedade por amplos setores do mercado financeiro , que haviam apostado no triunfo de Flávio Bolsonaro. As reações de decepção logo passaram a soar trombetas de exigências intempestivas e irascíveis. Leia mais (12/31/2026 - 04h02)",
-   "date": "2026-12-31T07:02:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a05a0111f298f2d5",
-   "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-   "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
-   "summary": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário. Poder no país é constituído por aliança institucional entre o Partido Comunista, a cúpula militar e a família Castro.",
-   "date": "2026-12-31T09:00:20Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "78b98d347d2f45ae",
@@ -6605,42 +6489,6 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "c5f17a58665f09fa",
-   "title": "Former Liberia vice-president ordered back to prison over drug charges",
-   "link": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "date": "2026-12-31T06:48:52Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "d299b0234e43f90d",
-   "title": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
-   "link": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
-   "summary": "Crash occurred as coach bound for Georgia to celebrate New Year lost control on icy road and fell about 50 metres, governor says A coach carrying tourists from eastern Turkey to Georgia to celebrate New Year skidded off an icy roadside early on Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” the interior minister, Mustafa Ciftci, said on X of the accident, which occurred in wintry conditions. Continue reading...",
-   "date": "2026-12-31T06:57:46Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2d30f3aa64508add",
-   "title": "Cold health alert for all England as Storm Eric to bring snow and high winds to UK",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
-   "summary": "Met Office issues yellow weather warnings for snow across large parts of England, Wales and Scotland A cold-health alert has come into force for all of England, as Storm Eric is forecast to bring snow and winds of more than 80mph to parts of the UK on New Year’s Day. The UK Health Security Agency issued the yellow health alert and said it would be in place until 8am on Monday. Continue reading...",
-   "date": "2026-12-31T08:11:47Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "d16f68aadb2df2ff",
@@ -6739,30 +6587,6 @@
    "region": "mundo"
   },
   {
-   "id": "01c23240da130275",
-   "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-   "link": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-   "summary": "The world is at war. But that’s not the whole story.",
-   "date": "2026-12-31T06:35:08Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c74071aca5d6f64e",
-   "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
-   "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-   "date": "2026-12-31T06:24:18Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c05cfd6c7c86d6f6",
    "title": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTBkRHJLaFhJMGU1T25PdEVtckZQRFp3Sm95QlBtQnZ0X2pFUkVoa0pnM3czaVlHa200Vk9xLUJMbUxBUHNGbmJhTmEwSjAwY2llQkktVkU0Vm1BSXJFRldlam1LeDhWX3p1ZjE3aXpvU2dYNlJaWHJHVmM5N2g4MlNWdjZCWDNjWUZ6bW9BNy1BejBDYURLbV9US3lMblVCX29fT1lxQVVvS0l3dGkzaDE5R1lmbmRrT28wWDkteFd1MC1nX3lpVFMxT1FfZ9IB3AFBVV95cUxQb0FNZFlWTjYxelZPVkhRUkJCMHdhVUc3SUczSGVSd1dfV29NWm5KVzRsckZZQXlJemowTUhCTlczYnE1SlRoeXBidzUzVUMxS19wOFJqU2NFajRMZHl1dkJRVmdtdDhGdE1UQUFRWkIwbGpvY1d1ZkNveGJBeUVSUEVRVEZvMGx4cm1KZVRmNnM3WkFQb3JmbnlxTDFzX0RRZmIyV0k4c1BUQjY5REJqV0JFNXVvRFJ3UEFwRE1tQmpfZHVIMlFUV3BvOXo2VDgwWU9pdjBEazNXc1pF?oc=5",
@@ -6787,18 +6611,6 @@
    "region": "brasil"
   },
   {
-   "id": "aba5217b4f90806d",
-   "title": "Cinco ações caem até 64% na B3 em 2026: o cálculo de risco muda",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3l1TzN5U3FTU1lqb3MwYWNWQmt1aHdJazJzS3VCd0lkd0lJb0RiRjFfWUQwSE9JaFRHVk5PRjh1Wmlock1Bd1paRURZV1NLcDR5bGQ1OHJPdkEteXdvdERzTVZ3V2N0UmpuY1pwaE5QYjE4V3hBWUxZdGZZcVRDa1dWSkZJTWstM2JDTnFtVlBROGlneGM4TjlFV3pWRHpfSWxrZmJ6Umx6c1Rq?oc=5",
-   "summary": "Cinco ações caem até 64% na B3 em 2026: o cálculo de risco muda ativovirtual.com.br",
-   "date": "2026-12-31T10:05:20Z",
-   "publisher": "ativovirtual.com.br",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a2b04dc7fd8b981c",
    "title": "Dólar fecha a R$ 5,73 e Ibovespa encerra 2026 estável",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcHlaVmZjalZWVVlTenhWNU9CNklYZ3F0NXRGQWV5aWtDNk04Q29rX3B1dW5XM3dKazBwMW1scE5COHBoUjVZdWVXMGRobDJxaHJUNHlackZkajk4Tkl5bkZNYmhzTnpsMjVtNzMwYlpYU0s3aFEwUlFSVmNwT19FSG1FcFc?oc=5",
@@ -6809,30 +6621,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "b5c05be538b621c4",
-   "title": "What’s next for the global economy in 2027?",
-   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-   "date": "2026-12-31T09:56:11Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c8215b6e0ff32f2a",
-   "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/em-cuba-quem-manda-nao-e-um-homem-so-partido-militares-e-familia-castro-sob-pressao-maxima-dos-eua.ghtml",
-   "summary": "Embora seja o presidente Miguel Díaz-Canel (ao centro) tem sua autonomia questionada. Norlys Perez/Reuters via BBC O ataque dos Estados Unidos contra Cuba na segunda-feira (28/12) levantou várias dúvidas sobre o futuro da ilha, que passa por um período de deterioração de suas Forças Armadas, além de uma profunda crise econômica. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Donald Trump justificou a ofensiva com base em supostas ameaças cubanas aos EUA, assim como fez ao intervir na Venezuela há quase um ano, culminando com a captura do presidente Nicolás Maduro. Mas o objetivo r",
-   "date": "2026-12-31T10:19:21Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
   },
   {
    "id": "daf02bf4597bf6d4",
@@ -6943,18 +6731,6 @@
    "region": "mundo"
   },
   {
-   "id": "3f2365cf0fe05261",
-   "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-   "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-   "summary": "Wall Street sees SpaceX as more an AI infrastructure company than a rocket-launch company — and that’s a good thing for the stock.",
-   "date": "2026-12-31T12:00:00Z",
-   "publisher": "MarketWatch",
-   "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "82d250d14a44b504",
    "title": "CDI lidera ranking de investimentos de 2026",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFBBSUVHNkNKVkxmRkxWaGtUYjliaFdjSW0tZ3ZMazNVNnQwSjR0SlFXNTdkOElpRkxaVVpFV1V1NkFSM0Z5UFZYVTJzZlBBOVdYaWlTOU9aYVdBOVNlR0ZoTG9WRUtkd0YwbTlPQUxZOVdOb2lxdDRUU1V6YU9qX1ppdVR6MGtDd3ZaRW9fM25DSmE5VTA5RzE0WG4wT3BXbmsyOQ?oc=5",
@@ -6962,42 +6738,6 @@
    "date": "2026-12-31T12:30:09Z",
    "publisher": "Portal Terra da Luz",
    "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "913a09bcd2c5e922",
-   "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-   "summary": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
-   "date": "2026-12-31T11:58:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "fea2c35370b9a461",
-   "title": "Iran 'locked and loaded', FM warns, as Trump reportedly weighs major US strikes",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "date": "2026-12-31T12:33:17Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5d749e7e6e33dd03",
-   "title": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTU1JV21iV2N2aUZqSHhyMGFCaTNJcV9IdkpqNjIyRnhIOVh0MkVXTV8zQ21VT00yZnpIUXZ5TC1QOXVkeDhBMFIya1ZQUmM4ZkZ2Q2MweXlMQ05oRHcwTFc0Q3B6RDdXaDFIUnptVFV4MG9XZHJrR0Z6SVAtZVJsdW1ZOVZOUVY4bkJ5MWFMTDZJN0k4RVM3cnM2ZVVjdVQzUUdjSUlpNXM4TVZqam54TWtUaXBTczQ3VlUtQU9hS09KUdIB0AFBVV95cUxPSkxXY0VhWkh0N1hvOTVjXzRLN19kNlRwY3FGelg1aWdSZDMwbzRXQWZVQVJPZXI2cEFCVGtHY1dBU29CMlh5MV92LVpEUk14ejFGUUc1ai1Eb0pvYjdLVEswNHZBVzQtMmZDQmE1eEpwZ05tOUd6ZWlmT0JpNkhOVlg4VmV0WG9yVDJGcTJMNEwyRFoxV0hqdTdRNnNTd21QLXBtVDZyX3FLT1FDX3VMUDk5dXhHcGlpQy1fZFZtaDdPVi02VExISWQ2dHJNLVJn?oc=5",
-   "summary": "EUA avaliam retomar ataques e Irã ameaça retaliar países do Oriente Médio Valor Econômico",
-   "date": "2026-12-31T12:45:04Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -7013,18 +6753,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "9768d9f23619afee",
-   "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
-   "link": "https://www.theguardian.com/business/2026/dec/31/buyers-uk-housing-market-interest-rates",
-   "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025. “I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall. “The tenant then refused to leave … despite me telling him this was my plan when he moved in. Continue reading...",
-   "date": "2026-12-31T09:00:46Z",
-   "publisher": "The Guardian Business",
-   "feed": "The Guardian Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "d6b1b58bfcaf3ea8",
@@ -7051,18 +6779,6 @@
    "region": "mundo"
   },
   {
-   "id": "61e917459ade7c96",
-   "title": "Pequim condena veto a venda de veículos chineses nos EUA e avisa que se defenderá",
-   "link": "https://www.infomoney.com.br/mundo/china-condena-veto-a-venda-de-veiculos-chineses-nos-eua-e-promete-defender-interesses/",
-   "summary": "Medida impõe novas pressões sobre as relações comerciais entre as duas maiores economias do mundo The post Pequim condena veto a venda de veículos chineses nos EUA e avisa que se defenderá appeared first on InfoMoney .",
-   "date": "2026-12-31T14:09:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "91669131cb8452a2",
    "title": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejU0c1lRSHJYaEZ2UnA4RlJTT0o2OGttc3pvby16UUNNV2NoVTlZNEdKNGVaVDA3cmUyMlRnX0dkamVURTJoVDBCSVkxcG9WRzktSFFLcDZ4dG1IbnJoblZOb0JybTNSblFaNFRqNERrc3F1Yy1iU3J1aTlsVmVzcWVuZ21iQUdGWnBvcUJERjhnczFEcXV3WndmOElQdzVYSU9lOWVTNUVNNmhDMm5FVmtvbmwzVEhJYmtCUkhpSklLUTRiUHZoSEpn0gHYAUFVX3lxTE5rUDhaanFFa2Z2OWRVVFB0WjJGQjlIQVY4WnZrUjZnTGtpeUpHUXFhR0xLRVZMbUkzSXB2UVJnRDc2aEN2S2MzekRUeFpDVGpnUW4yMzlHUmhxZTJUaUdfMjM2QjljMkhjTWo3NklST1c5VUc1ZVNXX2IwbGprazNDQkZLVF9mYTR0UXowaHI0bjFKN2pEVU5TRUlSN2ZPd2pJZUx6YnBpUFFQSDF3Rzd5OFhIX2V4clFBRENFbFM0RGptNWxsMzN6MUtMMnI1ZVZRMXpqVXlWeA?oc=5",
@@ -7082,18 +6798,6 @@
    "date": "2026-12-31T13:59:07Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "57766654c60124b7",
-   "title": "Painel S.A.: Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPajZKUmgtcTE3S01TVF9SdnNncWlUQy0xUzI5SUxaSFJPVXpQR3lXalhmVG5kbFhSRkpnMmVtS280VnVrYXhnWXZwYmZMT2hXMXJUaXZOSTJfbGJhTmxFYjZra1pDTjNzRjFfcnZnMkNXRGM3bVJLN04xUHZhQlVqYXV1Z3pLMHhJWVRYMUlfek1aQmFKQTA0S0pOb1BZWG9mN0J6bXZPZ3gzam1aRWFZZEZTUXNVRUtEbVVNVUJQZGlaYlQ5V2d6Nm4xSmJiWE5fcjZkeFE5V29JalE?oc=5",
-   "summary": "Painel S.A.: Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026 Folha de S.Paulo",
-   "date": "2026-12-31T12:38:00Z",
-   "publisher": "Folha de S.Paulo",
-   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -7121,45 +6825,9 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "5007b31c7b15e638",
-   "title": "US weekly jobless claims edged up last week",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
-   "summary": "US weekly jobless claims edged up last week Reuters",
-   "date": "2026-12-31T14:09:52Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "297f6020d2776c65",
-   "title": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NGQkF1QjBCS2dxVnFVUmxzSXhDMjVtb0dyQi1aTXBrS1ZnNmxmdTkxcGJmTXpVOVZOMHFya1RBMjFoX1dSQmRqbVctQzRjT2hzUm5nYWlidnFVYkVCMnpUM0t4MU0wVExhZTIyaFZKZTFvSm1XdGhtSVhUaHlvNWxGWjN5bjBuY1lXcUVUa3ZoUngtZzR6TnBVZEpwaktuVmp5Yw?oc=5",
-   "summary": "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011 AP News",
-   "date": "2026-12-31T13:52:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0a1999b5ffb2588e",
-   "title": "Unemployment benefit applications rise slightly, yet remain near historic lows",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWhzUG5wemtuaHpQRlpvSGZQVm9pQkhaY2VMZFVmb0xhVGxGdHhMb2RtM2N2b1VRX193Y2hFMTRlcTNSa3FuUHVMdzlTYURmZWNoMWlsWG1sR3MwTGtNd1lUdzVYWlBHVkF5WkJjR1FyUG5mUElNcVVQY0lYc3BiVmtzR3JsYVc0UnIydUkxdWFBNkRkNEhITw?oc=5",
-   "summary": "Unemployment benefit applications rise slightly, yet remain near historic lows AP News",
-   "date": "2026-12-31T13:56:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T14:18:16Z",
+ "ultimo_ciclo": "2026-12-31T14:48:38Z",
  "rejeitados": [
   {
    "em": "2026-12-16T20:21:57Z",
@@ -8923,9 +8591,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 762,
+  "total": 764,
   "dia": "2026-12-31",
-  "hoje": 11
+  "hoje": 13
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8994,12 +8662,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T13:18:46Z",
-   "titulo": "Ministério das Comunicações firma contrato para repasse de até R$ 213,1 milhões ao BNDES",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T14:18:28Z",
    "titulo": "Congresso dos EUA rejeita lei anual de defesa no valor de US$ 1 trilhão",
@@ -11297,6 +10959,22 @@
     "[grave] contexto_pt[1]: A fonte não indica que o retorno à alta de juros não ocorria desde 2023; a afirmação não tem base nas fontes.",
     "[grave] anote_pt: Quadro \"Para anotar\" deve conter apenas eventos futuros com data confirmada; aqui a data está nula e o evento não está presente nas fontes."
    ]
+  },
+  {
+   "em": "2026-12-31T14:48:37Z",
+   "titulo": "EUA avaliam retomar ataques ao Irã; Irã ameaça retaliação regional",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] titulo_pt: O título afirma que há \"nova ofensiva\", enquanto as fontes indicam apenas avaliação de retomar ataques, sem decisão de ofensiva.",
+    "[grave] corpo_pt[0]: Local da reunião (Mar-a-Lago, Flórida) não consta em nenhuma das fontes.",
+    "[grave] corpo_pt[0]: Nenhum dos elementos (impasses, ataques a embarcações no Estreito de Ormuz) está presente nas fontes.",
+    "[grave] corpo_pt[1]: A fonte cita apenas que o Irã está \"pronto para qualquer nova agressão\", não que as forças armadas estejam \"totalmente preparadas\".",
+    "[grave] corpo_pt[1]: A ameaça de destruir \"investimentos de empresas americanas no Golfo\" e \"navios‑aeródromos\" não consta nas fontes; a fonte menciona apenas infraestrutura de IA.",
+    "[grave] corpo_pt[2]: Os valores exatos de preço não são citados nas fontes; estas apenas relatam alta superior a 6%.",
+    "[grave] corpo_pt[2]: A fonte indica alta \"mais de 6%\", não \"superior a 5%\".",
+    "[grave] corpo_pt[3]: Nenhuma declaração pública de Trump foi mencionada nas fontes.",
+    "[grave] corpo_pt[3]: O bloqueio naval não é mencionado nas fontes."
+   ]
   }
  ],
  "ralos": {},
@@ -11970,6 +11648,56 @@
      "resumo": "O copresidente-executivo da QTS, desenvolvedora de data centers controlada pela Blackstone, percebeu a dimensão da reação contrária à expansão da infraestrutura de inteligência artificial quando sua mãe, de 87 anos, começou a fazer perguntas sobre o uso de água em seus projetos. Leia mais (12/31/202",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA ao menos até 2042",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQXdJWElPczhiXzlueG9YMzZ6M3Z0UlhnaERMdzZDNVd0RWtQbkxGcm44b2ZNZ3owZXQ0c2d0cmg3M21QN0Q4TWJOTTl6MGZlLUUzVGJ0ajZtM3JsdHhQcjZ1LTh3dHQxMDNYc0J1NjA1T2tKWEZOWlZzcFRNdVlHdV95cU4wcHlhdkRUMzVac2hWOFRIUFl1ZV9ZTXFoaVQ2YkFlVmNzd21LdWtwX0V3cWpadlRwNnpqSDQ5SFFZSFFxQWdHX1HSAdQBQVVfeXFMT3FGclVPbWx4ZTVYTkUyT0JWNWMxQnNkSTBNZjdkZ1VXUE5pYlVzM2pHaElEbTU0S2U4TTdSNGtuQjNsM2xBZE11WVlGVUIxUzRVTU9vcmdyNkJITmRUYVZBX19WcFg5dEd3UTlJQ3NKbE1CdFFWOVJZQVZjNE9PVU8tdEl1cGFvV3pmb05vNW12Snl6X2QtSW9tS2p1QmNaOFU2OU9MMGdGOUxpb2NSWVdFNGxXSUxIWnI5S0Y5VHNlODM1LTZOd1RQWkNkUU9mNHAxM2c?oc=5",
+     "resumo": "Trump sanciona lei que proíbe carros chineses nos EUA ao menos até 2042 Valor Econômico",
+     "rel": 7,
+     "outras": [
+      "InfoMoney"
+     ]
+    },
+    {
+     "titulo": "EUA pedem que empresas acelerem troca de criptografia diante de avanços da IA",
+     "fonte": "Folha Mercado",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/eua-pedem-que-empresas-acelerem-troca-de-criptografia-diante-de-avancos-da-ia.shtml",
+     "resumo": "A NSA (Agência de Segurança Nacional dos Estados Unidos) pediu às empresas que acelerem seus esforços para atualizar a criptografia, no mais recente sinal da preocupação com os riscos que os avanços da inteligência artificial representam para a tecnologia que sustenta a segurança da internet. Leia m",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "What’s next for the global economy in 2027?",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+     "resumo": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Mutirões do INSS crescem em 2026 em estratégia para reduzir fila de pedidos",
+     "fonte": "Folha Mercado",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mutiroes-do-inss-crescem-em-2026-em-estrategia-para-reduzir-fila-de-pedidos.shtml",
+     "resumo": "Os mutirões realizados pelo INSS (Instituto Nacional do Seguro Social) e pelo Ministério da Previdência Social integraram uma das principais estratégias dos órgãos para reduzir a fila de pedidos de benefícios neste ano, que passou dos 3 milhões no início de 2026 para 1,2 milhão ao final. Leia mais (",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "'Apagão das canetas' ajuda a explicar por que 19% das obras estão paradas, diz pesquisador",
+     "fonte": "Folha Mercado",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/apagao-das-canetas-ajuda-a-explicar-por-que-19-das-obras-estao-paradas-diz-pesquisador.shtml",
+     "resumo": "De 22,5 mil obras com recursos federais acompanhadas pelo TCU (Tribunal de Contas da União), 4.200 estavam paralisadas em abril de 2026 , o equivalente a 18,8%, segundo um relatório do tribunal aprovado em outubro. Obras paradas são um indício do chamado \"apagão das canetas\" , afirma Augusto Sales, ",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Febre da proteína impulsiona demanda por leite em pó desnatado, produto lácteo antes pouco valorizado",
+     "fonte": "Folha Mercado",
+     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/febre-da-proteina-impulsiona-demanda-por-leite-em-po-desnatado-produto-lacteo-antes-pouco-valorizado.shtml",
+     "resumo": "A tendência ligada à boa forma e à alimentação rica em proteína transformou um ingrediente lácteo antes considerado sem graça em uma das commodities agrícolas mais disputadas. Leia mais (12/31/2026 - 04h00)",
+     "rel": 6,
+     "outras": []
     }
    ],
    "politica": [
@@ -12098,6 +11826,34 @@
      "fonte": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
      "resumo": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia&#039;s S-400 systems left the country.",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Rússia e Ucrânia iniciam trégua de Ano-Novo e trocam mais 700 prisioneiros",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/russia-e-ucrania-iniciam-tregua-de-ano-novo-e-trocam-mais-700-prisioneiros/",
+     "resumo": "Um novo cessar-fogo está previsto entre 6 e 8 de janeiro, durante o Natal ortodoxo The post Rússia e Ucrânia iniciam trégua de Ano-Novo e trocam mais 700 prisioneiros appeared first on InfoMoney .",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
+     "fonte": "g1 Mundo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/31/em-cuba-quem-manda-nao-e-um-homem-so-partido-militares-e-familia-castro-sob-pressao-maxima-dos-eua.ghtml",
+     "resumo": "Embora seja o presidente Miguel Díaz-Canel (ao centro) tem sua autonomia questionada. Norlys Perez/Reuters via BBC O ataque dos Estados Unidos contra Cuba na segunda-feira (28/12) levantou várias dúvidas sobre o futuro da ilha, que passa por um período de deterioração de suas Forças Armadas, além de",
+     "rel": 7,
+     "outras": [
+      "BBC News Brasil"
+     ]
+    }
+   ],
+   "mercados": [
+    {
+     "titulo": "Cinco ações caem até 64% na B3 em 2026: o cálculo de risco muda",
+     "fonte": "ativovirtual.com.br",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3l1TzN5U3FTU1lqb3MwYWNWQmt1aHdJazJzS3VCd0lkd0lJb0RiRjFfWUQwSE9JaFRHVk5PRjh1Wmlock1Bd1paRURZV1NLcDR5bGQ1OHJPdkEteXdvdERzTVZ3V2N0UmpuY1pwaE5QYjE4V3hBWUxZdGZZcVRDa1dWSkZJTWstM2JDTnFtVlBROGlneGM4TjlFV3pWRHpfSWxrZmJ6Umx6c1Rq?oc=5",
+     "resumo": "Cinco ações caem até 64% na B3 em 2026: o cálculo de risco muda ativovirtual.com.br",
      "rel": 6,
      "outras": []
     }
