@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 145,
-  "com_busca": 18,
+  "chamadas": 152,
+  "com_busca": 20,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    28,
-    550312,
-    383063
+    29,
+    569676,
+    395194
    ],
    "verificar|lite": [
-    17,
-    183315,
-    28299
+    18,
+    195166,
+    30223
    ],
    "redigir|lite": [
-    17,
-    650888,
-    85718
+    18,
+    690367,
+    91192
    ],
    "ampliar|lite": [
-    5,
-    120682,
-    13609
+    6,
+    151139,
+    16726
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    7,
-    97878,
-    22338
+    8,
+    112195,
+    26269
    ],
    "redigir|groqf": [
     2,
@@ -6439,7 +6439,29 @@
   "363b7a1b5bbe94fc": "2026-12-31T17:17:35Z",
   "adc4e1c4a316af66": "2026-12-31T17:17:35Z",
   "2be14665fe191b06": "2026-12-31T17:17:35Z",
-  "4f88a98238ab9500": "2026-12-31T17:17:35Z"
+  "4f88a98238ab9500": "2026-12-31T17:17:35Z",
+  "7d27dacb0315c975": "2026-12-31T17:47:19Z",
+  "20ac402456ce6e53": "2026-12-31T17:47:26Z",
+  "b134bdcfdb40af2d": "2026-12-31T17:47:28Z",
+  "ebdbe93b4b7e2a79": "2026-12-31T17:47:29Z",
+  "a7628a64cb15cbb0": "2026-12-31T17:47:29Z",
+  "955b4309ccc16842": "2026-12-31T17:47:29Z",
+  "9d00df1783614813": "2026-12-31T17:47:30Z",
+  "35a586e897b8d0ef": "2026-12-31T17:47:30Z",
+  "61b4b9bf40a53f69": "2026-12-31T17:47:30Z",
+  "266be6074f2d77a9": "2026-12-31T17:47:30Z",
+  "de3d69b3eca25fca": "2026-12-31T17:47:30Z",
+  "17553d32b1939bf2": "2026-12-31T17:47:30Z",
+  "b3732655ee67a680": "2026-12-31T17:47:30Z",
+  "5d0449ba12389675": "2026-12-31T17:47:30Z",
+  "1a66101701083360": "2026-12-31T17:47:30Z",
+  "22f1c887b4617fcb": "2026-12-31T17:47:30Z",
+  "d17c2d1c61eab97a": "2026-12-31T17:47:30Z",
+  "42a27792071ff8e6": "2026-12-31T17:47:30Z",
+  "873b0d0f7a0ca53e": "2026-12-31T17:47:30Z",
+  "483c0f100502cf38": "2026-12-31T17:47:30Z",
+  "aa9833e9fc083a80": "2026-12-31T17:47:30Z",
+  "615828b5cfec99a5": "2026-12-31T17:47:30Z"
  },
  "pool": [
   {
@@ -6611,19 +6633,19 @@
    "region": "brasil"
   },
   {
-   "id": "98dc9a94794aa019",
-   "title": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm95ZEFOSm1McWc2NWNRQnZyM3JXNUM1UWdvVlF5dTVuYS1vN3ZZVTFXOHZLaU5FNlphcDY0bGV0OUR2YUxCQWlNX0NhUm9zRk1sSTZhZkkyemRKV3JaU1lNdTMwLW9qbXpTcjN6NmIzczRIcmJLZ05jNDYzdC05SUx2M2ZBaGczdHRXanA0a1N4Zw?oc=5",
-   "summary": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks AP News",
-   "date": "2026-12-31T17:01:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
+   "id": "7d27dacb0315c975",
+   "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
+   "summary": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado , a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício. Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual. A ampliação do teto também consta da lei complementar do pacote de ajuda à cat",
+   "date": "2026-12-31T17:06:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
    "tier": "A",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-31T17:18:14Z",
+ "ultimo_ciclo": "2026-12-31T17:48:13Z",
  "rejeitados": [
   {
    "em": "2026-12-17T01:20:28Z",
@@ -8403,9 +8425,9 @@
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 781,
+  "total": 782,
   "dia": "2026-12-31",
-  "hoje": 30
+  "hoje": 31
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8474,12 +8496,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T17:19:05Z",
-   "titulo": "Estrategistas projetam S&P 500 em 8.250 pontos para o fim de 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T17:19:35Z",
    "titulo": "Norma contábil IFRS 18 exige adaptações em sistemas e dados de bancos",
@@ -10826,6 +10842,23 @@
     "[grave] anote_pt[0].quando: A fonte indica apenas a data (6 de janeiro) da divulgação da ata, sem horário; o horário especificado não tem base nas fontes.",
     "[grave] anote_pt[1].quando: A fonte indica 14:30 horário de Berlim; o horário de Brasília (10:30) não foi mencionado nas fontes.",
     "motivo: Mesmo após remoção dos trechos não confirmados, o corpo ainda contém informações que não podem ser verificadas nas fontes fornecidas (por exemplo, ausência de dados de fechamento do S&P 500, rendimento do Treasury e detalhes de política monetária). Como o material disponível não sustenta esses pontos, a matéria não pode ser publicada sem fontes adicionais."
+   ]
+  },
+  {
+   "em": "2026-12-31T17:48:13Z",
+   "titulo": "Rússia e Ucrânia realizam troca de 1.400 prisioneiros e iniciam cessar-fogo",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt[1]: Nenhuma fonte menciona acordo em Abu Dhabi nem o número de 1.702 prisioneiros por lado; o material fala apenas de troca de 700 prisioneiros de cada lado.",
+    "[grave] corpo_pt[1]: As fontes não citam Jared Kushner nem Steve Witkoff como participantes da negociação.",
+    "[grave] corpo_pt[2]: Vladimir Medinsky não é mencionado nas fontes como assessor ou negociador da troca.",
+    "[grave] corpo_pt[3]: As fontes não especificam horários exatos para o início e término do cessar‑fogo; apenas indicam um período de 48 horas.",
+    "[grave] corpo_pt[3]: Nenhuma fonte relata alerta de Zelenskyy sobre 70 mísseis russos.",
+    "[grave] corpo_pt[3]: A declaração de Lavrov não consta nas fontes citadas.",
+    "[grave] linha_fina_pt: As fontes não qualificam a troca como a \"maior permuta da guerra\".",
+    "[grave] anote_pt: Datas e horários exatos não são confirmados nas fontes; o quadro \"Para anotar\" deve conter apenas eventos futuros com data confirmada.",
+    "[grave] anote_pt: Não há menção nas fontes a um terceiro cessar‑fogo em 5 de janeiro; o evento não está confirmado.",
+    "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam várias informações no corpo que não foram confirmadas nas fontes."
    ]
   }
  ],
