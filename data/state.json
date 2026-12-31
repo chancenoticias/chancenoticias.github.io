@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 100,
-  "com_busca": 14,
+  "chamadas": 107,
+  "com_busca": 16,
   "por": {
    "triagem|groq": [
     15,
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    20,
-    406416,
-    302724
+    22,
+    446560,
+    329111
    ],
    "verificar|lite": [
-    7,
-    83761,
-    12413
+    8,
+    92108,
+    14006
    ],
    "redigir|lite": [
-    7,
-    250636,
-    35539
+    8,
+    294858,
+    41483
    ],
    "ampliar|lite": [
     5,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    5,
-    68597,
-    13948
+    6,
+    83357,
+    18428
    ],
    "redigir|groqf": [
     2,
@@ -130,9 +130,6 @@
   "offset": 196882057
  },
  "seen": {
-  "a0f55e7cb88be3ad": "2026-12-27T15:17:37Z",
-  "9c374bb5458e1b9c": "2026-12-27T15:17:37Z",
-  "ecaa526d60c5b287": "2026-12-27T15:17:37Z",
   "b3649096efc4323e": "2026-12-27T16:17:40Z",
   "0862843e8283440c": "2026-12-27T16:17:40Z",
   "4ca1c868219019b8": "2026-12-27T16:17:46Z",
@@ -6407,7 +6404,52 @@
   "770f3a03487f03e3": "2026-12-31T15:17:33Z",
   "d3f19b8789ec0f7e": "2026-12-31T15:17:33Z",
   "173bb274e8a27bcd": "2026-12-31T15:17:33Z",
-  "1facc841d5585dc2": "2026-12-31T15:17:33Z"
+  "1facc841d5585dc2": "2026-12-31T15:17:33Z",
+  "3e51fee7e74d6c2d": "2026-12-31T15:47:19Z",
+  "e3ba4e104b5afe02": "2026-12-31T15:47:19Z",
+  "e1a662306988f981": "2026-12-31T15:47:19Z",
+  "85942b62d898894e": "2026-12-31T15:47:24Z",
+  "ab28f6866309266e": "2026-12-31T15:47:25Z",
+  "5438f516c937226f": "2026-12-31T15:47:26Z",
+  "bc60b00154575af0": "2026-12-31T15:47:26Z",
+  "f9f866f9e165f701": "2026-12-31T15:47:27Z",
+  "7a69fae7a81daef6": "2026-12-31T15:47:27Z",
+  "b00c411efecfdace": "2026-12-31T15:47:27Z",
+  "393d2ca8cf40c0c9": "2026-12-31T15:47:27Z",
+  "9ba476a75302cebb": "2026-12-31T15:47:28Z",
+  "6269b415b3fc1613": "2026-12-31T15:47:28Z",
+  "a64143872ca13751": "2026-12-31T15:47:28Z",
+  "f5643812c3fe6adc": "2026-12-31T15:47:28Z",
+  "daa32aa019165e4b": "2026-12-31T15:47:28Z",
+  "10376adb70398df9": "2026-12-31T15:47:28Z",
+  "d83d156ebec8a833": "2026-12-31T15:47:28Z",
+  "79037283d5f48ade": "2026-12-31T15:47:28Z",
+  "d951b17553069f59": "2026-12-31T15:47:28Z",
+  "adf6b9b26f7617c7": "2026-12-31T15:47:28Z",
+  "d381e78e7b6235fb": "2026-12-31T15:47:28Z",
+  "a4ea81a0f279178a": "2026-12-31T15:47:28Z",
+  "0cbbe044b943301a": "2026-12-31T15:47:28Z",
+  "6199990582fde486": "2026-12-31T15:47:28Z",
+  "84333c889077f21a": "2026-12-31T15:47:28Z",
+  "d3da8a738c07b17c": "2026-12-31T15:47:29Z",
+  "d5fc83944169d5a6": "2026-12-31T15:47:29Z",
+  "8ce173e5b069a378": "2026-12-31T15:47:29Z",
+  "c33f19d2ba78b2f3": "2026-12-31T15:47:29Z",
+  "66303015172ed66e": "2026-12-31T15:47:29Z",
+  "1586272f0f4222d0": "2026-12-31T15:47:29Z",
+  "2c1add7d5c9ef22b": "2026-12-31T15:47:29Z",
+  "ca033cb443a42b5a": "2026-12-31T15:47:29Z",
+  "e6ebcff036c473da": "2026-12-31T15:47:29Z",
+  "e4dde0e49d2499cb": "2026-12-31T15:47:29Z",
+  "5af8c9e0d928dc02": "2026-12-31T15:47:29Z",
+  "1bdaedc55f4d123d": "2026-12-31T15:47:29Z",
+  "fdcfd46bd61d1807": "2026-12-31T15:47:29Z",
+  "228565cdf83c6002": "2026-12-31T15:47:31Z",
+  "74399899060a6ca3": "2026-12-31T15:47:31Z",
+  "0182f53980f8de8f": "2026-12-31T15:47:31Z",
+  "29fa3088b94264d8": "2026-12-31T15:47:31Z",
+  "badc2bed23158537": "2026-12-31T15:47:32Z",
+  "754d3ce54265897a": "2026-12-31T15:47:32Z"
  },
  "pool": [
   {
@@ -6423,18 +6465,6 @@
    "region": "brasil"
   },
   {
-   "id": "c71ced3515b2e9ab",
-   "title": "Davi x Golias: como o poderio militar de Cuba e EUA se comparam",
-   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/davi-x-golias-como-o-poderio-militar-de-cuba-e-eua-se-comparam.ghtml",
-   "summary": "Díaz-Canel diz que Cuba não vai se render jamais Ao justificar o ataque dos EUA a instalações militares no porto de Havana, em Cuba, o presidente Donald Trump citou um \"grande acúmulo\" de armas ofensivas por parte do regime cubano e a possibilidade de um ataque contra o território americano. \"Por decisão minha, as Forças Armadas dos Estados Unidos e o Comando Sul lançaram um ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos. (...) Cuba não pode acumular e armazenar armas poderosas sem sofrer retaliações ou consequências\", afirmou Trump em sua rede social T",
-   "date": "2026-12-31T08:00:00Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "78b98d347d2f45ae",
    "title": "Ouro de campeão a vice-lanterna: veja o ranking dos investimentos em 2026",
    "link": "https://www.infomoney.com.br/onde-investir/ouro-de-campeao-a-vice-lanterna-veja-o-ranking-dos-investimentos-em-2026/",
@@ -6447,30 +6477,6 @@
    "region": "brasil"
   },
   {
-   "id": "f9347e80ca4ff211",
-   "title": "Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027",
-   "link": "https://www.infomoney.com.br/business/global/juros-ia-e-petroleo-as-grandes-perguntas-que-vao-mover-os-mercados-em-2027/",
-   "summary": "Até onde os juros vão subir? A inteligência artificial vai virar de cabeça para baixo o mercado de trabalho e a segurança digital? Eis o que o DealBook estará observando The post Juros, IA e petróleo: as grandes perguntas que vão mover os mercados em 2027 appeared first on InfoMoney .",
-   "date": "2026-12-31T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d2276d4b9455470f",
-   "title": "Who can hold the US accountable for the Havana strike?",
-   "link": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
-   "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-   "date": "2026-12-31T07:24:23Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "c05cfd6c7c86d6f6",
    "title": "Juro alto atrai estrangeiros à renda fixa brasileira na virada para 2027",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTBkRHJLaFhJMGU1T25PdEVtckZQRFp3Sm95QlBtQnZ0X2pFUkVoa0pnM3czaVlHa200Vk9xLUJMbUxBUHNGbmJhTmEwSjAwY2llQkktVkU0Vm1BSXJFRldlam1LeDhWX3p1ZjE3aXpvU2dYNlJaWHJHVmM5N2g4MlNWdjZCWDNjWUZ6bW9BNy1BejBDYURLbV9US3lMblVCX29fT1lxQVVvS0l3dGkzaDE5R1lmbmRrT28wWDkteFd1MC1nX3lpVFMxT1FfZ9IB3AFBVV95cUxQb0FNZFlWTjYxelZPVkhRUkJCMHdhVUc3SUczSGVSd1dfV29NWm5KVzRsckZZQXlJemowTUhCTlczYnE1SlRoeXBidzUzVUMxS19wOFJqU2NFajRMZHl1dkJRVmdtdDhGdE1UQUFRWkIwbGpvY1d1ZkNveGJBeUVSUEVRVEZvMGx4cm1KZVRmNnM3WkFQb3JmbnlxTDFzX0RRZmIyV0k4c1BUQjY5REJqV0JFNXVvRFJ3UEFwRE1tQmpfZHVIMlFUV3BvOXo2VDgwWU9pdjBEazNXc1pF?oc=5",
@@ -6479,18 +6485,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "71f1d56ff0b0d79a",
-   "title": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
-   "link": "https://www.moneytimes.com.br/as-melhores-e-piores-acoes-de-2026-petrobras-aparece-na-ponta-positiva-mas-nao-esta-sozinha-csn-e-hapvida-afundam-miql/",
-   "summary": "O Ibovespa caminha para fechar 2026 em alta, mas o saldo positivo da bolsa brasileira esconde trajetórias bem diferentes entre as empresas listadas na B3. Enquanto algumas ações chegaram a saltar quase 60%, outras viram seus valores de mercado encolherem pela metade. No acumulado do ano, a liderança entre as performances positivas da bolsa ficou [&#8230;]",
-   "date": "2026-12-31T10:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6615,18 +6609,6 @@
    "region": "mundo"
   },
   {
-   "id": "82d250d14a44b504",
-   "title": "CDI lidera ranking de investimentos de 2026",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFBBSUVHNkNKVkxmRkxWaGtUYjliaFdjSW0tZ3ZMazNVNnQwSjR0SlFXNTdkOElpRkxaVVpFV1V1NkFSM0Z5UFZYVTJzZlBBOVdYaWlTOU9aYVdBOVNlR0ZoTG9WRUtkd0YwbTlPQUxZOVdOb2lxdDRUU1V6YU9qX1ppdVR6MGtDd3ZaRW9fM25DSmE5VTA5RzE0WG4wT3BXbmsyOQ?oc=5",
-   "summary": "CDI lidera ranking de investimentos de 2026 Portal Terra da Luz",
-   "date": "2026-12-31T12:30:09Z",
-   "publisher": "Portal Terra da Luz",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "3b37863da85cacbb",
    "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV25wdXN4a0xGMWRnRFJ1LU53aDhjcWVUVkQxb0F5QUFWZW0tTmxHUEVITFFGWmJ1b3dWMjhuVGY4SkY4RkJpWW5CMGlOUXNfRTZ4UDRBQ2tGS3Nqd1J0WVl3VGFlUGRFOExSU3I0TmtBLXQ5a1BZVjVwSHVEeEVXS1drVmxTRzNaY2ZDSU10ZDBuZVpvb3BkeS1IT0o3Ujd4Vi1XWU1NSWVnclpVdkxn?oc=5",
@@ -6646,18 +6628,6 @@
    "date": "2026-12-31T13:37:19Z",
    "publisher": "UOL",
    "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "91669131cb8452a2",
-   "title": "BC divulga nova norma sobre open finance, que facilita adesão por empresas",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejU0c1lRSHJYaEZ2UnA4RlJTT0o2OGttc3pvby16UUNNV2NoVTlZNEdKNGVaVDA3cmUyMlRnX0dkamVURTJoVDBCSVkxcG9WRzktSFFLcDZ4dG1IbnJoblZOb0JybTNSblFaNFRqNERrc3F1Yy1iU3J1aTlsVmVzcWVuZ21iQUdGWnBvcUJERjhnczFEcXV3WndmOElQdzVYSU9lOWVTNUVNNmhDMm5FVmtvbmwzVEhJYmtCUkhpSklLUTRiUHZoSEpn0gHYAUFVX3lxTE5rUDhaanFFa2Z2OWRVVFB0WjJGQjlIQVY4WnZrUjZnTGtpeUpHUXFhR0xLRVZMbUkzSXB2UVJnRDc2aEN2S2MzekRUeFpDVGpnUW4yMzlHUmhxZTJUaUdfMjM2QjljMkhjTWo3NklST1c5VUc1ZVNXX2IwbGprazNDQkZLVF9mYTR0UXowaHI0bjFKN2pEVU5TRUlSN2ZPd2pJZUx6YnBpUFFQSDF3Rzd5OFhIX2V4clFBRENFbFM0RGptNWxsMzN6MUtMMnI1ZVZRMXpqVXlWeA?oc=5",
-   "summary": "BC divulga nova norma sobre open finance, que facilita adesão por empresas Valor Econômico",
-   "date": "2026-12-31T13:51:51Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -6699,66 +6669,6 @@
    "region": "brasil"
   },
   {
-   "id": "769bf7de53f40c13",
-   "title": "Liderança da minoria na Câmara dos Deputados gera impasse no PL",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
-   "summary": "Um impasse no PL adiou a definição sobre a liderança da minoria na Câmara dos Deputados a partir do ano que vem. Leia mais (12/31/2026 - 12h00)",
-   "date": "2026-12-31T15:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "157bfab33397c55c",
-   "title": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
-   "summary": "Lideranças do PT e do PSOL comemoraram nas redes sociais a decisão do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), de negar a redução da pena do ex-presidente Jair Bolsonaro ( PL ) com base na Lei da Dosimetria . Leia mais (12/31/2026 - 11h49)",
-   "date": "2026-12-31T14:49:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a2cd5bcc445b0793",
-   "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
-   "link": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
-   "summary": "Comissão de Infraestrutura do Senado aprova regras que obriga empresas de petróleo e gás natural a proporcionarem novas formas de uso para suas estruturas The post Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração appeared first on InfoMoney .",
-   "date": "2026-12-31T15:06:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e526bd4b0ff88a18",
-   "title": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk16UkVWVzZGUlVvUGtPX2dUUkE0cVR4Z19zb055dV9oUEN1bVBqV0FzdUExampPRi1uYVR2WnpxNlFfaXNLNzFKUmpjNTBxS05GLWhteEpDLW5LZ2d5TUR2WjhMdWZ3dVlRbVZxSVB4YVVvdWh1SHpSa2RPMkdQbHo0M2FEVWlBUkF6LVhFRENMRG1yYVJXSUNBVGNJMHNuQ1NnTk5fVVdjY2RWT3R5NWdpVGRMRmxWR2FyRTdoSGZxSEtQVV9KMzYtNFRkSV9NYzRlbmhLNllQZ9IB6AFBVV95cUxPNGVKTVhWVEFERFVRdW5UUVJJZEFGRlI0dF9LdWFlMmVOTnRhODBxWDBLWkMySk41TjBjNm1jUll4YkVpMTJiNXlURVRZcWRRemJSR2huMms4OTJRcmRXeXNMbzlYcHdiOTlMX010WXNRZ2lfOWdKemFaRVpKY25hUlVaQ1RmNTlpWnRPYTZZQTJJQTFwN1ByMzJsbTBiSl9Yb2ZtM1JXTms1VUxHN05QdGNob0Z2TXl1bzBOTUVTczhXSXdYVXFuTnNQd0RYQ3E5R1hiYWdfUm5Ib2RPNTBIbXZRc0ZTS2N6?oc=5",
-   "summary": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027 Valor Econômico",
-   "date": "2026-12-31T14:59:35Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "85ab75f53076fa7c",
-   "title": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMG5tNTlQQUU0LTJKdXF6SXJXQ3VNRU1YVGp2T01kbm9rQWtpa1R6UlprY0o4UjBLUEZOOHhFR1FtZ2VRbUpuRXNoeFhSTmRVYXI1YXZuUGpobkNnUkc2cExpVWxYTktkaGNlVXkyNEMxa1lsT1J1em5oRlFzRHFxY0JOTEVGLVY5Qi1ZVk1KSFVacXJWN1VLYW1WekZ5bU9raHROLWRzMXNlYjg5alE1a3hGM21IekXSAbwBQVVfeXFMT3pGdUpiY0dzS05FRkdIbkQ2ZExVYWZlVjdJdG5qNFJUUDdhSmkzREtjeGFnUEkyVF9qb2poVWZMZDNKTDNEdXpYMURpazZWSG42bnZIdWh1QWVUMnFrSkxKZ0ZPbjNnSFZFZmFNWWJXNi1Ic1p6a1BwYm1FQWx4SF9YcDhxbjFwR0QzTlVZeTAyU1pCd0l4U01mZFhFbjlKSDVES2RibXVnb0ZheWZlTV9RVW1YUEFrU0wwdFA?oc=5",
-   "summary": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração InfoMoney",
-   "date": "2026-12-31T15:06:01Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4e48af8b8da7f5a9",
    "title": "Preço do boi gordo rompe R$400 e futuros fecham 2026 nas máximas",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc0xITjZKUmVBXzdNQ0ZXaFRTS0dBYkpmNHJ2WElwblBTcVJtYXFKSy1GbDVsVnhUMDI4UkhqNHlGV0FPWXlPb3JMalRiWm9uUGZHN3NfUTgzR21YdnluVlQzckFCVTcydmlzbkdFVGVSaGtiSFdTdGJUWGlHUmlWZk13RFl5M3Y3cEdnY0RxbU91NzU4YUpnQ0VUN1o?oc=5",
@@ -6771,19 +6681,79 @@
    "region": "brasil"
   },
   {
-   "id": "da8a37c2c21031ee",
-   "title": "Dollar may wrong-foot bears again in 2027, investors say",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
-   "summary": "Dollar may wrong-foot bears again in 2027, investors say Reuters",
-   "date": "2026-12-31T14:52:36Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
+   "id": "bc60b00154575af0",
+   "title": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
+   "summary": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin , divulgou uma mensagem de fim de ano em que afirma que o Brasil precisa de um \"choque republicano\" e diz que a \"ética\" e o fortalecimento da colegialidade devem estar no centro da agenda da corte. Leia mais (12/31/2026 - 12h21)",
+   "date": "2026-12-31T15:21:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b00c411efecfdace",
+   "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+   "link": "https://www.infomoney.com.br/mercados/aereas-dos-eua-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
+   "summary": "Empresas alertaram taxa elevaria custos e poderia comprometer as entregas de aeronaves da Embraer The post Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras appeared first on InfoMoney .",
+   "date": "2026-12-31T15:35:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9ba476a75302cebb",
+   "title": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQXNPTmE0cU1QblNSNW81WlRNLTFETHVaN2NwbkE5Q0g3UVRacmx3Y0NYTWJJNDhxRTg3TU4wSUxaakJjVWItRWVvNENtU3R3OGVobXhOTGtmNFdFVGlWQUc0T0JWRC1xZk5oaGJGOWFKOFBZUVV0bWVQMVdqTmd2b3h1YUUzZTFwSkJUQTVRNW9PWHUxem1ta3hsSHFrS19mbU1rVUNkUnFtdXNXNW9uTTMxekthcExVS0ttTEN2OVo5NHd4THhISTRyNG81M2V1TXlNSXdUbGt3Vy1xUTZyLUhPLWR2M3BDSU82OHh6ckRKWHFJdEM5N3JCM3pUNWQ5Nzc4WVltc2lEZ9IBmAJBVV95cUxPWlkyRlRHUHUyZjlYeEdDRXRzSEZVSTF3d2ktRDVjNFVfZWJhbkhBSU1sMDc4UEtBYnl6WjBqUUxJQzl1MHo0SkVkUnE1TFNEREhWOUVJQWMzOTZoTXhqZlZpQVB6ZXB4SG8yYjRlOURtTDdhTEgyd3FzMDdvdEtiV2pCS0xhQUV1ckxUY1gyU0pzcDZraUI0cHFxR2phYjh5UVRmTXBXYTlvTzl1UTg0NVdLdTBPMGQxcVczM25sTVNIOU0zLUlPUEdxOExpMklPTV9tdVFYMkJNWXl4M1NSTHBrd0xlOEp0aXFkd3VGUGRqVWR5Q2FEWXB3aXpiSFNkQWtfQldHczZrbjdjM0Y0bGhDVnl3WXRj?oc=5",
+   "summary": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos Valor Econômico",
+   "date": "2026-12-31T15:34:54Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "84333c889077f21a",
+   "title": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVy1HckVXeTQ1Wkg1SGp2UlJtTGJCSy1Wc0xLU2hxV28xT0Q3a1NjUXZjTXR5NFc0b0JSSV9VV1VxOWVwbGYxUWphYXVGUHU1QmZRdTNsdHhma1MxRi1JMGdHcUJpd09mLWZOUHJsM2FGNmdpVUd2ZDVabGdCMFVQTVBjRVBrMU5qM2NiU29wb0xzY0RUcFFFbnowZ1ZlZzRORkVKNXhjX3B4clExZkd6aWF4OTBfaGoyZG51T2JiUdIBxAFBVV95cUxQMmpCX1E4bS1Qd0dZWnotZDI3LVBTWjhqZWM1bXlYeVNSZkZTWkNDWXdmNXpCOHY2RzhRT1hmVnBGR29rdnd2VG54RTgyaXNBbEhLZkZqQ3lteDVsYUFCQnItZnJWUjZHMmNKUHMxSkZBU2RWZHphaDdCMmlNaDB4RkdsdUFwdDZCd3FhLWRoenNZUkNmSDVKZ3UzbDlQZ2lLQlN3LUVLcnpYdmxMQ3FwSjRyTmNPR3c2MmFUSVU3aTNhMU9S?oc=5",
+   "summary": "Aéreas dos EUA pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras InfoMoney",
+   "date": "2026-12-31T15:35:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "29fa3088b94264d8",
+   "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+   "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+   "summary": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
+   "date": "2026-12-31T15:37:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "754d3ce54265897a",
+   "title": "US unemployment claims rise slightly as states recover from system breaches",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+   "summary": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+   "date": "2026-12-31T15:36:57Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T15:18:45Z",
+ "ultimo_ciclo": "2026-12-31T15:49:14Z",
  "rejeitados": [
   {
    "em": "2026-12-16T20:21:57Z",
@@ -8543,13 +8513,29 @@
    "problemas": [
     "revisor indisponível: groqf: Groq HTTP 413 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Request too large for model `openai/gpt-oss-120b` in or"
    ]
+  },
+  {
+   "em": "2026-12-31T15:49:14Z",
+   "titulo": "As melhores e piores ações de 2026: Petrobras aparece na ponta positiva, mas não está sozinha; CSN e Hapvida afundam",
+   "veredito": "revisor",
+   "fontes": [
+    "Money Times"
+   ],
+   "problemas": [
+    "[grave] titulo_pt: O título afirma que o Ibovespa \"caminha para alta em 2026\"; nenhuma das fontes confirma essa tendência geral, apenas citam desempenho de algumas ações e um fechamento de 0,74% em 29/06/2026.",
+    "[grave] linha_fina_pt: A linha fina menciona ganhos específicos de Ultrapar e Petrobras e perdas de Hapvida e CSN com percentuais que não aparecem nas fontes. As fontes só falam de \"melhores\" e \"piores\" ações, sem detalhar esses quatro papéis nem os percentuais.",
+    "[grave] corpo_pt[0]: A frase usa percentuais \"próximas a 60%\" e \"encolherem de forma acentuada\" sem base nas fontes; as fontes apenas dizem \"quase 60%\" e \"metade\" de valor de mercado, mas não quantificam para todas as ações.",
+    "[grave] corpo_pt[1]: Os percentuais 68,36% e 61% não constam das fontes. A fonte Money Times não fornece número exato para Ultrapar; apenas indica que foi a líder de ganhos.",
+    "[grave] corpo_pt[2]: Nenhum dos percentuais está presente nas fontes. As fontes citam apenas que Petrobras foi destaque, sem números.",
+    "[grave] corpo_pt[2]: Nenhum dado sobre Fleury aparece nas fontes."
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 766,
+  "total": 768,
   "dia": "2026-12-31",
-  "hoje": 15
+  "hoje": 17
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8618,12 +8604,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T14:18:55Z",
-   "titulo": "Ucrânia ataca Ponte da Crimeia novamente com drones e mísseis",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T14:19:15Z",
    "titulo": "Irã: Parlamento aprova Hamid Bovard para o Ministério do Petróleo",
@@ -10938,6 +10918,25 @@
     "[grave] por_que_importa_pt: A conclusão de que a medida diminui o custo total do financiamento não é afirmada nas fontes; trata‑se de interpretação não confirmada.",
     "[grave] contexto_pt: A ideia de harmonização com decisões do Conselho Curador do FGTS não consta nas fontes sobre a decisão do CMN."
    ]
+  },
+  {
+   "em": "2026-12-31T15:49:14Z",
+   "titulo": "Ibovespa caminha para alta em 2026 com disparidade entre ações líderes e perdedoras",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] titulo_pt: O título afirma que o Ibovespa \"caminha para alta em 2026\"; nenhuma das fontes confirma essa tendência geral, apenas citam desempenho de algumas ações e um fechamento de 0,74% em 29/06/2026.",
+    "[grave] linha_fina_pt: A linha fina menciona ganhos específicos de Ultrapar e Petrobras e perdas de Hapvida e CSN com percentuais que não aparecem nas fontes. As fontes só falam de \"melhores\" e \"piores\" ações, sem detalhar esses quatro papéis nem os percentuais.",
+    "[grave] corpo_pt[0]: A frase usa percentuais \"próximas a 60%\" e \"encolherem de forma acentuada\" sem base nas fontes; as fontes apenas dizem \"quase 60%\" e \"metade\" de valor de mercado, mas não quantificam para todas as ações.",
+    "[grave] corpo_pt[1]: Os percentuais 68,36% e 61% não constam das fontes. A fonte Money Times não fornece número exato para Ultrapar; apenas indica que foi a líder de ganhos.",
+    "[grave] corpo_pt[2]: Nenhum dos percentuais está presente nas fontes. As fontes citam apenas que Petrobras foi destaque, sem números.",
+    "[grave] corpo_pt[2]: Nenhum dado sobre Fleury aparece nas fontes.",
+    "[grave] corpo_pt[2]: Nenhum dado sobre Assaí aparece nas fontes.",
+    "[grave] corpo_pt[2]: Nenhum dado sobre Prio aparece nas fontes.",
+    "[grave] corpo_pt[3]: Os percentuais de queda não são confirmados pelas fontes; a fonte Estadão menciona a pior ação com queda \"mais de 66%\", mas não identifica Hapvida nem fornece percentuais exatos.",
+    "[grave] corpo_pt[4]: Nenhum desses números ou detalhes de acordo está presente nas fontes fornecidas.",
+    "[grave] por_que_importa_pt: A conclusão de que \"fatores setoriais\" explicam o desempenho não é sustentada pelas fontes; elas apenas listam ganhos e perdas sem analisar causas.",
+    "[grave] contexto_pt[0]: Nenhuma fonte cita especialistas nem faz essa avaliação; é uma conclusão não confirmada."
+   ]
   }
  ],
  "ralos": {},
@@ -11669,6 +11668,16 @@
      "resumo": "Dependência de máquinas e suporte estrangeiros expõe vulnerabilidade de chips chineses a novas regras dos EUA Valor Econômico",
      "rel": 7,
      "outras": []
+    },
+    {
+     "titulo": "Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mercados/plataformas-de-petroleo-desativadas-poderao-ser-reaproveitadas-para-mineracao/",
+     "resumo": "Comissão de Infraestrutura do Senado aprova regras que obriga empresas de petróleo e gás natural a proporcionarem novas formas de uso para suas estruturas The post Plataformas de petróleo desativadas poderão ser reaproveitadas para mineração appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": [
+      "InfoMoney"
+     ]
     }
    ],
    "politica": [
@@ -11705,6 +11714,30 @@
      "fonte": "BBC News Brasil",
      "url": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
      "resumo": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Liderança da minoria na Câmara dos Deputados gera impasse no PL",
+     "fonte": "Folha Poder",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lideranca-da-minoria-na-camara-dos-deputados-gera-impasse-no-pl.shtml",
+     "resumo": "Um impasse no PL adiou a definição sobre a liderança da minoria na Câmara dos Deputados a partir do ano que vem. Leia mais (12/31/2026 - 12h00)",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
+     "fonte": "Folha Poder",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
+     "resumo": "Lideranças do PT e do PSOL comemoraram nas redes sociais a decisão do ministro Alexandre de Moraes , do STF (Supremo Tribunal Federal), de negar a redução da pena do ex-presidente Jair Bolsonaro ( PL ) com base na Lei da Dosimetria . Leia mais (12/31/2026 - 11h49)",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Motta e Alcolumbre abusam do poder para se reeleger",
+     "fonte": "Folha Poder",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
+     "resumo": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21)",
      "rel": 6,
      "outras": []
     }
@@ -11827,6 +11860,14 @@
      "outras": [
       "g1 Mundo"
      ]
+    },
+    {
+     "titulo": "Ukraine touts 2026 battlefield gains as Russian advance stalls",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1d3UVpVZzBESDlqQXc3eFY4Wm1YZV9sa3pFU1pKbEh1RlBzeXBOWktwVjg4T2t6bjBTRmZINU81dG5Ud3J3Y0dkTFhQejBWSXpuY3RwZnhzZGdZQjZTdldvV3BZYkVKZjZOdGNyVFBYOHhRc2dsZU1RclNnSFVBYk04ZHE4cTNUTWdURHFWNnFzQ2tpVUtLUWRhWkFUX25vRVlVUXdPN0Vla0Ja?oc=5",
+     "resumo": "Ukraine touts 2026 battlefield gains as Russian advance stalls Reuters",
+     "rel": 5,
+     "outras": []
     }
    ],
    "mercados": [
@@ -11835,6 +11876,32 @@
      "fonte": "ativovirtual.com.br",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3l1TzN5U3FTU1lqb3MwYWNWQmt1aHdJazJzS3VCd0lkd0lJb0RiRjFfWUQwSE9JaFRHVk5PRjh1Wmlock1Bd1paRURZV1NLcDR5bGQ1OHJPdkEteXdvdERzTVZ3V2N0UmpuY1pwaE5QYjE4V3hBWUxZdGZZcVRDa1dWSkZJTWstM2JDTnFtVlBROGlneGM4TjlFV3pWRHpfSWxrZmJ6Umx6c1Rq?oc=5",
      "resumo": "Cinco ações caem até 64% na B3 em 2026: o cálculo de risco muda ativovirtual.com.br",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUk16UkVWVzZGUlVvUGtPX2dUUkE0cVR4Z19zb055dV9oUEN1bVBqV0FzdUExampPRi1uYVR2WnpxNlFfaXNLNzFKUmpjNTBxS05GLWhteEpDLW5LZ2d5TUR2WjhMdWZ3dVlRbVZxSVB4YVVvdWh1SHpSa2RPMkdQbHo0M2FEVWlBUkF6LVhFRENMRG1yYVJXSUNBVGNJMHNuQ1NnTk5fVVdjY2RWT3R5NWdpVGRMRmxWR2FyRTdoSGZxSEtQVV9KMzYtNFRkSV9NYzRlbmhLNllQZ9IB6AFBVV95cUxPNGVKTVhWVEFERFVRdW5UUVJJZEFGRlI0dF9LdWFlMmVOTnRhODBxWDBLWkMySk41TjBjNm1jUll4YkVpMTJiNXlURVRZcWRRemJSR2huMms4OTJRcmRXeXNMbzlYcHdiOTlMX010WXNRZ2lfOWdKemFaRVpKY25hUlVaQ1RmNTlpWnRPYTZZQTJJQTFwN1ByMzJsbTBiSl9Yb2ZtM1JXTms1VUxHN05QdGNob0Z2TXl1bzBOTUVTczhXSXdYVXFuTnNQd0RYQ3E5R1hiYWdfUm5Ib2RPNTBIbXZRc0ZTS2N6?oc=5",
+     "resumo": "Indústria química brasileira adia investimentos e prevê margens pressionadas em 2027 Valor Econômico",
+     "rel": 6,
+     "outras": [
+      "Valor Econômico"
+     ]
+    },
+    {
+     "titulo": "Dollar may wrong-foot bears again in 2027, investors say",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+     "resumo": "Dollar may wrong-foot bears again in 2027, investors say Reuters",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "CDI lidera ranking de investimentos de 2026",
+     "fonte": "Portal Terra da Luz",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFBBSUVHNkNKVkxmRkxWaGtUYjliaFdjSW0tZ3ZMazNVNnQwSjR0SlFXNTdkOElpRkxaVVpFV1V1NkFSM0Z5UFZYVTJzZlBBOVdYaWlTOU9aYVdBOVNlR0ZoTG9WRUtkd0YwbTlPQUxZOVdOb2lxdDRUU1V6YU9qX1ppdVR6MGtDd3ZaRW9fM25DSmE5VTA5RzE0WG4wT3BXbmsyOQ?oc=5",
+     "resumo": "CDI lidera ranking de investimentos de 2026 Portal Terra da Luz",
      "rel": 6,
      "outras": []
     }
