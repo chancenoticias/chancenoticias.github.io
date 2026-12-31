@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 154,
-  "com_busca": 20,
+  "chamadas": 163,
+  "com_busca": 22,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    31,
-    602950,
-    410429
+    33,
+    637322,
+    426244
    ],
    "verificar|lite": [
-    18,
-    195166,
-    30223
+    19,
+    206564,
+    31741
    ],
    "redigir|lite": [
-    18,
-    690367,
-    91192
+    19,
+    731458,
+    97006
    ],
    "ampliar|lite": [
-    6,
-    151139,
-    16726
+    7,
+    183090,
+    20285
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    8,
-    112195,
-    26269
+    9,
+    126825,
+    28855
    ],
    "redigir|groqf": [
     2,
@@ -140,8 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "daf5b8e3bc62c206": "2026-12-27T18:17:34Z",
-  "03ca60da57cc1239": "2026-12-27T18:17:34Z",
   "1a2457cbeb1669d9": "2026-12-27T19:17:18Z",
   "db7888fd364cf64d": "2026-12-27T19:17:18Z",
   "b8eab9e71cd1b915": "2026-12-27T19:17:18Z",
@@ -6446,21 +6444,37 @@
   "dac3751a40fb767f": "2026-12-31T18:17:31Z",
   "6297362da930e800": "2026-12-31T18:17:31Z",
   "778fef444f4c7447": "2026-12-31T18:17:32Z",
-  "cdb9b4da288c762d": "2026-12-31T18:17:33Z"
+  "cdb9b4da288c762d": "2026-12-31T18:17:33Z",
+  "bd6a3065a9d4dd4a": "2026-12-31T18:47:30Z",
+  "e5528fda63d7a4c6": "2026-12-31T18:47:33Z",
+  "1d3f3d0394a89e7c": "2026-12-31T18:47:33Z",
+  "3bfd937b637c0ee8": "2026-12-31T18:47:36Z",
+  "5de7c35c3262c835": "2026-12-31T18:47:39Z",
+  "99f3baba1d5f5452": "2026-12-31T18:47:39Z",
+  "93857920752c1ac1": "2026-12-31T18:47:39Z",
+  "eb2e41eba50b7824": "2026-12-31T18:47:39Z",
+  "06d0eb3ed657b311": "2026-12-31T18:47:40Z",
+  "c7ad6d84f2c6010e": "2026-12-31T18:47:40Z",
+  "3af421bb093587e6": "2026-12-31T18:47:40Z",
+  "3c92b97935211720": "2026-12-31T18:47:40Z",
+  "8367dda1d68d4e89": "2026-12-31T18:47:40Z",
+  "798816f8c97f99a1": "2026-12-31T18:47:40Z",
+  "3dcfeb7fa8655f65": "2026-12-31T18:47:40Z",
+  "a75446b769e1b6fb": "2026-12-31T18:47:40Z",
+  "e9261c18e33df19a": "2026-12-31T18:47:40Z",
+  "59eabb5ce0f51253": "2026-12-31T18:47:40Z",
+  "99eb3e371b270fe5": "2026-12-31T18:47:40Z",
+  "8f17dcca29aee18a": "2026-12-31T18:47:40Z",
+  "917879f5e6147035": "2026-12-31T18:47:42Z",
+  "62572db98bfa5d04": "2026-12-31T18:47:42Z",
+  "c47f7fcfe210022a": "2026-12-31T18:47:42Z",
+  "d4971d3afe8c5818": "2026-12-31T18:47:42Z",
+  "25980d20115ca0bb": "2026-12-31T18:47:42Z",
+  "e6705c51dd2c47c3": "2026-12-31T18:47:42Z",
+  "1988623706f06419": "2026-12-31T18:47:42Z",
+  "5d77c1a74368770b": "2026-12-31T18:47:42Z"
  },
  "pool": [
-  {
-   "id": "daf02bf4597bf6d4",
-   "title": "Só os FIIs de “papel” fecharam 2026 no azul — e dois gigantes explicam parte da alta",
-   "link": "https://www.infomoney.com.br/onde-investir/desempenho-fiis-setores-2026-papel-tijolo/",
-   "summary": "KNCR11 e KNIP11, que somam quase 15% do Ifix, ajudam a sustentar o resultado positivo; mediana dos fundos de \"papel\" ficou negativa em 3,33%, enquanto nenhum segmento de \"tijolo\" avançou The post Só os FIIs de &#8220;papel&#8221; fecharam 2026 no azul — e dois gigantes explicam parte da alta appeared first on InfoMoney .",
-   "date": "2026-12-31T11:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "5b08b90b5111d7ad",
    "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra a R$ 5,73",
@@ -6558,18 +6572,6 @@
    "region": "brasil"
   },
   {
-   "id": "62e50b4faaccb47c",
-   "title": "ONS prepara novas medidas para controlar excedente de energia",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ons-prepara-novas-medidas-para-controlar-excedente-de-energia",
-   "summary": "O crescimento da geração solar e eólica tem exigido novas medidas para evitar desequilíbrios no sistema elétrico brasileiro. Em 2027, o Operador Nacional do Sistema Elétrico (ONS) pretende avançar na implantação do Esquema Regional de Alívio de Geração (ERAG), mecanismo automático que permitirá reduzir a geração em situações excepcionais de excesso de energia. Notícias relacionadas: Aneel aprova tarifa por horário para unidades com alto consumo. Com bandeira tarifária verde, energia não terá custo extra em janeiro. Entenda como o leilão de baterias pode beneficiar a energia renovável. Com isso",
-   "date": "2026-12-31T17:12:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "485a184fdd16fe1f",
    "title": "Ao menos 60 fundos com R$ 38 bi foram usados em esquemas criminosos, diz Receita",
    "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ao-menos-60-fundos-com-r-38-bi-foram-usados-em-esquemas-criminosos-diz-receita.shtml",
@@ -6594,18 +6596,6 @@
    "region": "brasil"
   },
   {
-   "id": "d3be98ed7f38bf6f",
-   "title": "B3 terá 12 dias sem pregão em 2027 e bancos mudam rotina",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEdmhCcFNDV2IxS2ZWWlZqLVZnRDNVQXE4dEZqZ2pTQTQ4LXYzek5zTkF2aTdGdW83QVZ0WW5Ub0xzdzdRbFF4YlZxYTMyaGpwRGR4dWV2aUQ1ajFTNDl0bFMzdEVSSDRwT1JpWkdqWDBkUVpjSE1GWGlIRUc?oc=5",
-   "summary": "B3 terá 12 dias sem pregão em 2027 e bancos mudam rotina SpaceMoney",
-   "date": "2026-12-31T14:33:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a224d9e83ee273f3",
    "title": "Santander (SANB11) paga R$ 1,25 bilhão em JCP; limite 11/01",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSUhUR2E0dlg2dTVxTC0wNld0TVlyczRwcW01eHNreTBEazRzY3pEVl9wZUY1cmxaTGFHa19FN2lJQjJ0dlBzQ3BTUzVnSUczSVJ5NHZDVFJNS0oydlp6eXRKcEtSYXFmM2hGVmx5UjBmdEttV0tmSkZ1bXdfWHlGelFCYjhTUldt?oc=5",
@@ -6616,9 +6606,81 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "e5528fda63d7a4c6",
+   "title": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com conselhos de ex-ministra",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+   "summary": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente e Mudança do Clima no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e disse esperar contar com os conselhos da ex-ministra à frente da pasta. Em publicação no X, Viana declarou estar \"muito feliz e honrado\" com o convite e buscou afastar temores de mudança de rumo na agenda socioambiental do governo. \"À frente do Ministério do Meio Ambiente, posso assegurar que não haverá retrocessos na polí",
+   "date": "2026-12-31T18:39:08Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5de7c35c3262c835",
+   "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+   "link": "https://www.infomoney.com.br/mercados/argelia-namibia-gabao-e-costa-rica-abrem-mercados-para-produtos-do-brasil/",
+   "summary": "Aberturas ocorrem após a conclusão das negociações sanitárias e fitossanitárias pelo governo brasileiro The post Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil appeared first on InfoMoney .",
+   "date": "2026-12-31T18:27:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "eb2e41eba50b7824",
+   "title": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONHFHX0hxaGVIUHUtYm0ydC1ZS1R6QXhGdGg5SmpMNXM3aW90WjVDTUIxV1R6ckp1UHhRc01VeC16ZUNTcUtEWkZFZDY3N2czTllqQVdVQ3JvbWZWN3NWWFdneTdmSWlVS3BPTTNOTUI0TnVmeVZKaXBYQ0tzc0pjOTdhekR1TkE5NTNxZUtrSktzcFhQUWNxaXZaZkxwTlpJUmYwVERlWU4zVlVaSjVZLXp30gG3AUFVX3lxTE1fYUtFbkx3aGFmY0RoTkhDTDU1aVlaQXNPQ2ZCbENsN0hkZlRTWUNMN1QyTWstZlk4Q25DN3BHWWlUSzNKSE1hTGhuM2FpV3p2ZlpneWFlWktFWnJDMXhaQTRFSkZiNE9PZ09vNmNQZks5S3hRM2xuSGVyUEx4YjRvVEItOFV1WE8wZDV5T3dyaUtuZzdBSlZJaV9DQVl1SVY5WVNCaVdCNm1xYTZkQWpXZTVpN0hqZw?oc=5",
+   "summary": "Argélia, Namíbia, Gabão e Costa Rica abrem mercados para produtos do Brasil InfoMoney",
+   "date": "2026-12-31T18:27:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8f17dcca29aee18a",
+   "title": "Home security footage captures US strike on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORFN1SGVlcjZnNFZNYzlzZ2NkVXMxeEkxRXJLYU1XRGRXU0Z4U29DV1F2eFVIRFRmVXUwVXFwTVVWWWNMekwxMUxhRkFvMW1hVkRacVpUZ0prWkFaNjhxRXpYTmIzTzEzUzJSVE15YXV2Rm5ubHJ1SklfSFpnbTR5MVh5bDV4N0t3VmlOQ0o0QVdpM3NjajkzTDIxUUpVUTg3a2MxUHp3UmdOWVk4b0tuX3RxZVh0X3hsZUhFckY4Y3RDREVPODFKeG1lOEZ1TzFJS2V6XzNyelA?oc=5",
+   "summary": "Home security footage captures US strike on Cuba AP News",
+   "date": "2026-12-31T18:17:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d4971d3afe8c5818",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
+   "date": "2026-12-31T18:43:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "25980d20115ca0bb",
+   "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+   "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+   "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+   "date": "2026-12-31T18:20:35Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T18:17:43Z",
+ "ultimo_ciclo": "2026-12-31T18:48:34Z",
  "rejeitados": [
   {
    "em": "2026-12-17T13:23:44Z",
@@ -8386,13 +8448,29 @@
     "[grave] contexto_pt[0]: A fonte não traz dados de PIB nem comparações trimestrais.",
     "[grave] anote_pt[0].quando: A fonte indica apenas a data (6 de janeiro) da divulgação da ata, sem horário; o horário especificado não tem base nas fontes."
    ]
+  },
+  {
+   "em": "2026-12-31T18:48:34Z",
+   "titulo": "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "veredito": "revisor",
+   "fontes": [
+    "Reuters"
+   ],
+   "problemas": [
+    "[grave] corpo_pt[1]: O material não indica a faixa 4,00%‑4,25%; apenas menciona que o Fed elevou a taxa em 25 pontos‑base em dezembro. O valor da faixa não está confirmado.",
+    "[grave] corpo_pt[1]: Nenhum dos números (9, 8, 1, 4,625%, 4,875%) aparece nas fontes fornecidas. São afirmações sem base.",
+    "[grave] corpo_pt[3]: O material não menciona Goldman Sachs nem a faixa 4,25%‑4,50% nem cortes a partir de novembro. Informação não confirmada.",
+    "[grave] corpo_pt[0]: As fontes indicam expectativa de três aumentos até junho, mas não especificam “nos primeiros meses do ano”. A frase extrapola o que foi informado.",
+    "[grave] anote_pt[0]: A data já passou (31/12/2026) e o alerta indica que o evento está sendo apresentado como futuro, violando a regra de não listar eventos já ocorridos.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-31T03:00:00-03:00) apresentado como próximo passo"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 782,
+  "total": 783,
   "dia": "2026-12-31",
-  "hoje": 31
+  "hoje": 32
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8461,12 +8539,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T17:19:35Z",
-   "titulo": "Norma contábil IFRS 18 exige adaptações em sistemas e dados de bancos",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T18:18:30Z",
    "titulo": "Faixa de Gaza: Israel financia milícias palestinas para combater o Hamas",
@@ -10825,6 +10897,20 @@
     "[grave] anote_pt: Não há menção nas fontes a um terceiro cessar‑fogo em 5 de janeiro; o evento não está confirmado.",
     "[grave] o_que_nao_se_confirmou_pt: O campo está vazio, embora existam várias informações no corpo que não foram confirmadas nas fontes."
    ]
+  },
+  {
+   "em": "2026-12-31T18:48:34Z",
+   "titulo": "Mercado debate novos rumos do Fed diante de expectativas de inflação",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] corpo_pt[1]: O material não indica a faixa 4,00%‑4,25%; apenas menciona que o Fed elevou a taxa em 25 pontos‑base em dezembro. O valor da faixa não está confirmado.",
+    "[grave] corpo_pt[1]: Nenhum dos números (9, 8, 1, 4,625%, 4,875%) aparece nas fontes fornecidas. São afirmações sem base.",
+    "[grave] corpo_pt[3]: O material não menciona Goldman Sachs nem a faixa 4,25%‑4,50% nem cortes a partir de novembro. Informação não confirmada.",
+    "[grave] corpo_pt[0]: As fontes indicam expectativa de três aumentos até junho, mas não especificam “nos primeiros meses do ano”. A frase extrapola o que foi informado.",
+    "[grave] anote_pt[0]: A data já passou (31/12/2026) e o alerta indica que o evento está sendo apresentado como futuro, violando a regra de não listar eventos já ocorridos.",
+    "[grave/código] anote_pt: evento com data já passada (2026-12-31T03:00:00-03:00) apresentado como próximo passo",
+    "motivo: Mesmo após correções, o texto ainda contém afirmações não sustentadas (ex.: projeções detalhadas de membros do FOMC, números exatos de faixas de juros) que não podem ser confirmadas pelas fontes disponíveis. Seria necessário reescrever o conteúdo com base apenas nas informações confirmadas."
+   ]
   }
  ],
  "ralos": {},
@@ -11805,6 +11891,22 @@
      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
      "resumo": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Cuba deploys military vehicle in Havana after US strike",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+     "resumo": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+     "resumo": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+     "rel": 7,
      "outras": []
     }
    ],
