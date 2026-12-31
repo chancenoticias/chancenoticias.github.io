@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 196,
+  "chamadas": 197,
   "com_busca": 26,
   "por": {
    "triagem|groq": [
@@ -30,9 +30,9 @@
     10842
    ],
    "triagem|lite": [
-    37,
-    712094,
-    468858
+    38,
+    731985,
+    480667
    ],
    "verificar|lite": [
     26,
@@ -6402,10 +6402,102 @@
   "f26959263aafd550": "2026-12-31T20:17:31Z",
   "4def5fc81944b427": "2026-12-31T20:17:31Z",
   "32b7b6336c3f191a": "2026-12-31T20:17:33Z",
-  "03d054c8497b2ae5": "2026-12-31T20:17:33Z"
+  "03d054c8497b2ae5": "2026-12-31T20:17:33Z",
+  "0a62ea0c09f1933b": "2026-12-31T20:47:21Z",
+  "96b940815dc08e20": "2026-12-31T20:47:27Z",
+  "17bd683d63893414": "2026-12-31T20:47:27Z",
+  "49b0a87762d165df": "2026-12-31T20:47:27Z",
+  "c804c56840ebc87b": "2026-12-31T20:47:27Z",
+  "048ea1b87b044b62": "2026-12-31T20:47:27Z",
+  "3db48d62dd743014": "2026-12-31T20:47:27Z",
+  "6f68fa37a8625fe0": "2026-12-31T20:47:27Z",
+  "cfed115055d811aa": "2026-12-31T20:47:27Z",
+  "83ab9e7b24bcf797": "2026-12-31T20:47:27Z",
+  "f5a7506363365c10": "2026-12-31T20:47:28Z",
+  "c40fc68d0d987344": "2026-12-31T20:47:28Z",
+  "2c0b1d795d71dacd": "2026-12-31T20:47:28Z",
+  "35ffac2593ab389f": "2026-12-31T20:47:28Z",
+  "3825b3ef42f6c798": "2026-12-31T20:47:28Z",
+  "8176a1bdc46cbb8e": "2026-12-31T20:47:28Z",
+  "bc5e6b7919c4c784": "2026-12-31T20:47:28Z",
+  "ae44a0e1f8a23907": "2026-12-31T20:47:28Z",
+  "90ce3b511d56b693": "2026-12-31T20:47:28Z",
+  "3690a393b35f7da4": "2026-12-31T20:47:28Z",
+  "47d7360f9de80bc3": "2026-12-31T20:47:28Z",
+  "5148fe5839cff6a4": "2026-12-31T20:47:28Z",
+  "c6555894b106c3b9": "2026-12-31T20:47:28Z",
+  "dcae33d798305b32": "2026-12-31T20:47:28Z",
+  "bd5bceca7ec3aa86": "2026-12-31T20:47:28Z",
+  "6824680243e33fa7": "2026-12-31T20:47:28Z",
+  "7ff01b7cc9842e0c": "2026-12-31T20:47:28Z",
+  "0e2e53af4af7c6d2": "2026-12-31T20:47:28Z",
+  "8dd571177b26fe39": "2026-12-31T20:47:30Z",
+  "02f2f3cc44695d26": "2026-12-31T20:47:30Z",
+  "57d80cd7b7ef727c": "2026-12-31T20:47:30Z"
  },
- "pool": [],
- "ultimo_ciclo": "2026-12-31T20:22:30Z",
+ "pool": [
+  {
+   "id": "0a62ea0c09f1933b",
+   "title": "Anac prorroga prazo para obras no Aeroporto de Fernando de Noronha",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/anac-prorroga-prazo-para-obras-no-aeroporto-de-fernando-de-noronha",
+   "summary": "A Agência Nacional de Aviação Civil (Anac) informou que aprovou a revisão do cronograma das obras de recuperação do pavimento do Aeroporto de Fernando de Noronha (PE). Com isso, ficou estabelecido o dia 30 de abril de 2027 como novo prazo para a conclusão dos serviços na pista de pouso e decolagem. Anteriormente, a previsão de conclusão era em 31 de dezembro de 2026. A decisão está na Portaria nº 20.606, publicada no Diário Oficial da União (DOU) desta quinta-feira (31). A Anac considerou a evolução das obras e as questões climáticas, logísticas e técnicas apresentadas pelo governo do estado d",
+   "date": "2026-12-31T19:44:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "17bd683d63893414",
+   "title": "Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDFFMHM2WFZ0WEtCWVpJZno1NkRuSThuZ0xvenVZRGN5WGpJSVFuckx4WWtuVU5DOTYySkFhdkpaR0ZUbWJNZFUwMTdRUFotdklxVjlfdWdJQVJFODZkeUN5ek93enRjc0RRUVB2YllRSWNsNHlhbnRpM3pENXZKaDltWS12N2R6cmIyV0pfMXJwVWxmNVlGV05zYVloWm4wRzhlNlJsc0stQ2ZQLThLTTNoenk3c25mMHFNSTRnY0VoWFpSUGlVT9IB1wFBVV95cUxQUkRMRGV2TlZLRlhXTjBQQXk5S2hGZHl3akI1SXkzQ3FQRERQRUpGdThhMlI0dG9jZmVkWE5VYTR2elZnaDNLRGlRS3Fiel9SdEJTYXc2NlA2NGM0RVdSbV9WSXYzR19pc2RSVWRES0R2dlVoQTd5aktEZ2pKaEJGNlJQX1hMbmpscmJKYy1nOHlLanRfbzRORUlEcHpVbWxJa1gxaHNJQUZUNmpZNkhfWjQ5dHlJSTlPdmlPZng2ZWVyZlJsTFY4THRaSnMxSlpVU3V2MzVlRQ?oc=5",
+   "summary": "Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’ Valor Econômico",
+   "date": "2026-12-31T20:12:24Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "83ab9e7b24bcf797",
+   "title": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDY0YXNHM2ZncW5DdzdKWHpaNjJPZkVCaElfY09GQUdXWUV0Q04wUmFsTGZOWkJfVFRCeExlWDFfLUNrMDdVcW81VExQNkRuQTV2UnRJbk9jcVAtQmFFTms2WDR1V1ZvUlZ6VFBQZGZodlFYZVJBamJtZS0xbXpnT3FremRhMmZiSWREc1ZNU01QRkFaQ205LVc2MmtTWDh6akVUdnp4aHV5ejNk0gGyAUFVX3lxTE5pYWg4MjB5Wm5hMGNMVVZKaWY1cEFxR1p2ZURUYzdRQzFLM1hrc3UwU1Fzd0xfbWhZcFN5NWl3WU9wS3BhY2QxNDUybU9OUWZWLURTRTh0WlB3UUh2UUVIWE02dEkxbUdiUEZIZUx0V1V4MFdURURFcXBuVmtESmxSSDlITzczMVd6dDZfbkJ0WUhqYXhsUVNad0RRQjZ3dnpGbGtxb2JjeEx6UmhVUUZ4elE?oc=5",
+   "summary": "Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas InfoMoney",
+   "date": "2026-12-31T20:17:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney Mercados (via Google News)",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8dd571177b26fe39",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
+   "date": "2026-12-31T20:27:00Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "02f2f3cc44695d26",
+   "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+   "summary": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+   "date": "2026-12-31T20:35:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  }
+ ],
+ "ultimo_ciclo": "2026-12-31T20:47:40Z",
  "rejeitados": [
   {
    "em": "2026-12-17T18:49:13Z",
