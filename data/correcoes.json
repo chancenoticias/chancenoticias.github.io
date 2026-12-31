@@ -892,5 +892,11 @@
   "em": "2026-12-30T13:00:00Z",
   "pt": "Revisão posterior: foram retiradas ou ajustadas afirmações que não constam nas fontes.",
   "en": "Later review: claims not found in the sources were removed or adjusted."
+ },
+ {
+  "id": "abertura-2026-12-31",
+  "em": "2026-12-31T12:00:00Z",
+  "pt": "Foram retirados DAX, Stoxx 600 e juro de 10 anos dos EUA, cujos números eram da sessão anterior (as bolsas europeias não abrem em 31/12), e incluído o aviso de que a B3 não tem pregão hoje.",
+  "en": "DAX, Stoxx 600 and the US 10-year yield, whose figures were from the previous session, were removed, and a note that B3 is closed today was added."
  }
 ]

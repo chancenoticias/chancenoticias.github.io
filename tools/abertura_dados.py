@@ -20,6 +20,8 @@ for sim, pt, en, casas, pref, gpt, gen in F.ABERTURA:
     sit = F.situacao(sim)
     if not sit:
         continue
+    if sit == "fechado" and c["data"] != hoje.isoformat():
+        continue  # fechado e sem negócio hoje (feriado ou ainda não abriu): o número é da sessão anterior
     st_pt, st_en = ("fechado", "closed") if sit == "fechado" else ("em negociação", "trading")
     tabela.append({"simbolo": sim, "nome_pt": f"{pt} · {st_pt}", "nome_en": f"{en} · {st_en}", "grupo_pt": gpt, "grupo_en": gen,
                    "situacao": sit, "valor": fmt_num(c["preco"], casas, pref), "pct": fmt_pct(c["variacao_pct"]),
