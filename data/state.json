@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 123,
+  "chamadas": 138,
   "com_busca": 16,
   "por": {
    "triagem|groq": [
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    24,
-    480747,
-    346209
+    26,
+    514683,
+    363735
    ],
    "verificar|lite": [
-    12,
-    134645,
-    20379
+    16,
+    172039,
+    26804
    ],
    "redigir|lite": [
-    12,
-    447177,
-    60834
+    16,
+    605337,
+    79632
    ],
    "ampliar|lite": [
     5,
@@ -65,14 +65,19 @@
     4669
    ],
    "mesmo_fato|lite": [
-    3,
-    14885,
-    60
+    4,
+    19798,
+    80
    ],
    "revisar|flash": [
     4,
     142769,
     4471
+   ],
+   "revisar|lite": [
+    3,
+    107949,
+    279
    ]
   }
  },
@@ -135,62 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "0d019568d8da2182": "2026-12-27T16:17:47Z",
-  "7d34b767664388df": "2026-12-27T16:17:47Z",
-  "262edaa21cbf3b0b": "2026-12-27T16:17:47Z",
-  "73c5f616c95cd927": "2026-12-27T16:17:47Z",
-  "1dd9f10f74fa73a6": "2026-12-27T16:17:47Z",
-  "7ad277352f4793d7": "2026-12-27T16:17:47Z",
-  "59d411b0b79d746c": "2026-12-27T16:17:48Z",
-  "f322a3c30a7d0d4b": "2026-12-27T16:17:48Z",
-  "67bcd90a6358a1b8": "2026-12-27T16:17:48Z",
-  "04230ca4edd2e0e8": "2026-12-27T16:17:48Z",
-  "4fc1e0a6fa245349": "2026-12-27T16:17:48Z",
-  "98c7d63c08c66e2c": "2026-12-27T16:17:48Z",
-  "b4ac4c774e3519ac": "2026-12-27T16:17:48Z",
-  "fb2fcf13b597fd05": "2026-12-27T16:17:48Z",
-  "b3814b9ebf9faf1d": "2026-12-27T16:17:48Z",
-  "6e39ff3137b4434d": "2026-12-27T16:17:48Z",
-  "00aed1bd4265a2ef": "2026-12-27T16:17:48Z",
-  "9ffa815af0d726e0": "2026-12-27T16:17:48Z",
-  "f97e62d9a146b36d": "2026-12-27T16:17:48Z",
-  "fd308349f3ef36b5": "2026-12-27T16:17:48Z",
-  "d2ed9c99604212ef": "2026-12-27T16:17:48Z",
-  "b06867ec69cfee93": "2026-12-27T16:17:48Z",
-  "bc790b1b6e583db8": "2026-12-27T16:17:48Z",
-  "bf6962b914061ae8": "2026-12-27T16:17:48Z",
-  "65c160aa3caa1885": "2026-12-27T16:17:48Z",
-  "4721d5740d12297d": "2026-12-27T16:17:48Z",
-  "b5664858e7332f8d": "2026-12-27T16:17:48Z",
-  "34dbc5760417bab4": "2026-12-27T16:17:48Z",
-  "004d52e4b77898ce": "2026-12-27T16:17:48Z",
-  "424b9a85d1e3de75": "2026-12-27T16:17:48Z",
-  "8cc9062db93b6d83": "2026-12-27T16:17:48Z",
-  "62fe24d35c93b3d8": "2026-12-27T16:17:48Z",
-  "a3895efeaa7a9566": "2026-12-27T16:17:48Z",
-  "ddc189e7441705b9": "2026-12-27T16:17:48Z",
-  "7d99c8e46913191f": "2026-12-27T16:17:48Z",
-  "771a9935ee4fe38c": "2026-12-27T16:17:48Z",
-  "a992a043733d1819": "2026-12-27T16:17:48Z",
-  "c94e602d01dd974e": "2026-12-27T16:17:48Z",
-  "ee9a606d5043d00f": "2026-12-27T16:17:48Z",
-  "1bf56f4379e7a97b": "2026-12-27T16:17:48Z",
-  "b0a4c0942c3b2741": "2026-12-27T16:17:48Z",
-  "3b7c8aa48d7ba1b4": "2026-12-27T16:17:48Z",
-  "1cfcf99474a44a75": "2026-12-27T16:17:48Z",
-  "1bb7fe97cb5f02d8": "2026-12-27T16:17:48Z",
-  "7b01b9d7f6fc45fc": "2026-12-27T16:17:48Z",
-  "72759e136b5763e4": "2026-12-27T16:17:48Z",
-  "a9cfda6558d78f0d": "2026-12-27T16:17:48Z",
-  "f555843aa5b1ab96": "2026-12-27T16:17:48Z",
-  "25cf67965e6730ea": "2026-12-27T16:17:48Z",
-  "e8d54bf4c37d7583": "2026-12-27T16:17:48Z",
-  "8ae5fcfaad7c3da1": "2026-12-27T16:17:49Z",
-  "970eeb54f8fc1e6b": "2026-12-27T16:17:49Z",
-  "eef8fcc4be880d4c": "2026-12-27T16:17:49Z",
-  "73c54e41b6059b0c": "2026-12-27T16:17:49Z",
-  "282bdd419118c576": "2026-12-27T16:17:49Z",
-  "63b46aa47831092e": "2026-12-27T16:17:49Z",
   "cd8c0327524a8f47": "2026-12-27T17:17:23Z",
   "c413ee765619f2ed": "2026-12-27T17:17:27Z",
   "12bcf8977cedd7a3": "2026-12-27T17:17:27Z",
@@ -6478,7 +6427,36 @@
   "77436cbec9908fa6": "2026-12-31T16:17:46Z",
   "e6dfd82bb15b7c29": "2026-12-31T16:17:47Z",
   "0785d8557a1e4c2a": "2026-12-31T16:17:47Z",
-  "dd041fd1ce5a3ae3": "2026-12-31T16:17:47Z"
+  "dd041fd1ce5a3ae3": "2026-12-31T16:17:47Z",
+  "a84826c8aa0baf54": "2026-12-31T16:47:25Z",
+  "71f35f6803a5c858": "2026-12-31T16:47:25Z",
+  "60a9d85717359572": "2026-12-31T16:47:25Z",
+  "82ffaa8905613b81": "2026-12-31T16:47:31Z",
+  "3d3843ec8f07a807": "2026-12-31T16:47:33Z",
+  "942d844daceae24b": "2026-12-31T16:47:33Z",
+  "e4220149e7d1b833": "2026-12-31T16:47:34Z",
+  "441fde92b8448024": "2026-12-31T16:47:34Z",
+  "ef8f30ef2cfd7d84": "2026-12-31T16:47:34Z",
+  "c0e006bad271772f": "2026-12-31T16:47:34Z",
+  "f5e8c7bc6abc0d2a": "2026-12-31T16:47:34Z",
+  "a43bcf60f523ded1": "2026-12-31T16:47:34Z",
+  "aa70a7dda9d285be": "2026-12-31T16:47:34Z",
+  "acb575b94bf8e62b": "2026-12-31T16:47:35Z",
+  "9d9586df08f5aeb2": "2026-12-31T16:47:35Z",
+  "0093e8766b50ee48": "2026-12-31T16:47:35Z",
+  "df37c045c253eea8": "2026-12-31T16:47:35Z",
+  "0e68a2261f31aa84": "2026-12-31T16:47:35Z",
+  "66019d92ad79e6ae": "2026-12-31T16:47:35Z",
+  "0e187e24b942f771": "2026-12-31T16:47:35Z",
+  "dfa54216b9399c66": "2026-12-31T16:47:35Z",
+  "41d73b23a8de0874": "2026-12-31T16:47:35Z",
+  "58fb315d9da0ce01": "2026-12-31T16:47:35Z",
+  "036fb219052b5871": "2026-12-31T16:47:37Z",
+  "5955bfb85151e753": "2026-12-31T16:47:37Z",
+  "7b9ad0ea3679c011": "2026-12-31T16:47:37Z",
+  "fd6efd7998f27157": "2026-12-31T16:47:37Z",
+  "2c1593c82207e67f": "2026-12-31T16:47:37Z",
+  "c3def43dd99e1c3b": "2026-12-31T16:47:37Z"
  },
  "pool": [
   {
@@ -6554,18 +6532,6 @@
    "region": "brasil"
   },
   {
-   "id": "58a71b44c805122c",
-   "title": "Oil prices seen easing in 2027 as supply set to grow",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ?oc=5",
-   "summary": "Oil prices seen easing in 2027 as supply set to grow Reuters",
-   "date": "2026-12-31T11:15:07Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "ad6807370a4f2610",
    "title": "Novas regras da aposentadoria pelo INSS começam a valer em 2027. Veja o que mudou",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONXRlbWhoMUlZbDY2RktWZzRqZldzcXFiNnBENS1pb2hWWWpDTEFIc3laTTAwWjVkQzVOVUYtMzRoTWNpSEwwSGM0dktwRFd1UHpPbEdyTVZVQXlEWWt4ZzVkSGY2RVNLVmJJYXU1V1d1Q0lKdUpXR09yUEdIcG5iNXo4Q1FkS2ZBdWxkcHlHT2dhbFlRRFlDTTFpQzhOQjZhSVBVc2ZhR1dheVVLM182OGE1eVVuVXBVaW0wQ1JkeEo1YXNLa081UkI3YUFxeVlleTFuTlBVQdIB5gFBVV95cUxNSWljbURoUndnZ3V5UmV2cUlZVm1yZ2pQWEtUNlV6c2haNlREOE5hRWNKcXIxRzJxUmRtUUc4TzM2MmVFbW1LdkRfS3htQmJsc0s1cXlOM2lfdjYxTXg0MkdfRWUzNGQ4djZyQ3QzejA4WHJlNURxb0dOLUpPUGRxaXpjV1B3WTNPYkxRSV9EenJpSnAyRWFtaHlQQ3N1LS1kc3R3LVFpdmtxa0RJbEF2VGtoSjBEdTR1eHZZZGtsdDdjbm9GZFo5WF9ZYzE3Y2VGQnotaGZVUV9CX0FfYkc2eWc2YTRRZw?oc=5",
@@ -6600,18 +6566,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "a92025a74220b2e6",
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
-   "date": "2026-12-31T11:33:23Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "3b37863da85cacbb",
@@ -6662,11 +6616,11 @@
    "region": "brasil"
   },
   {
-   "id": "9ba476a75302cebb",
-   "title": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQXNPTmE0cU1QblNSNW81WlRNLTFETHVaN2NwbkE5Q0g3UVRacmx3Y0NYTWJJNDhxRTg3TU4wSUxaakJjVWItRWVvNENtU3R3OGVobXhOTGtmNFdFVGlWQUc0T0JWRC1xZk5oaGJGOWFKOFBZUVV0bWVQMVdqTmd2b3h1YUUzZTFwSkJUQTVRNW9PWHUxem1ta3hsSHFrS19mbU1rVUNkUnFtdXNXNW9uTTMxekthcExVS0ttTEN2OVo5NHd4THhISTRyNG81M2V1TXlNSXdUbGt3Vy1xUTZyLUhPLWR2M3BDSU82OHh6ckRKWHFJdEM5N3JCM3pUNWQ5Nzc4WVltc2lEZ9IBmAJBVV95cUxPWlkyRlRHUHUyZjlYeEdDRXRzSEZVSTF3d2ktRDVjNFVfZWJhbkhBSU1sMDc4UEtBYnl6WjBqUUxJQzl1MHo0SkVkUnE1TFNEREhWOUVJQWMzOTZoTXhqZlZpQVB6ZXB4SG8yYjRlOURtTDdhTEgyd3FzMDdvdEtiV2pCS0xhQUV1ckxUY1gyU0pzcDZraUI0cHFxR2phYjh5UVRmTXBXYTlvTzl1UTg0NVdLdTBPMGQxcVczM25sTVNIOU0zLUlPUEdxOExpMklPTV9tdVFYMkJNWXl4M1NSTHBrd0xlOEp0aXFkd3VGUGRqVWR5Q2FEWXB3aXpiSFNkQWtfQldHczZrbjdjM0Y0bGhDVnl3WXRj?oc=5",
-   "summary": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos Valor Econômico",
-   "date": "2026-12-31T15:34:54Z",
+   "id": "e4220149e7d1b833",
+   "title": "Caixa participa das negociações para demolição do Estádio Olímpico, do Grêmio, e construção de prédio residencial",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRSZ0lNMWxxb2hSLTRENHFGT1l1MHp6WTRuZWg0a2xaQTBXSG5wTVlaNThvd0x2TkdINGwzZHNqUTUzaFh5bVJwWUswaWRZS2UzMTk5Mm9OanEtakp1bktUTEhyZVk5azFqWnV0UVYtOFJXVEg1V0J5Y1dHdTFxTWtMRG9HNE5oV0s2V1JJYzF5UFN4Vm1mMGlodkhrUEg0cHNqV056Rlc3UWhaazlKSC1ZY1lOaFNRVzZ3c09jOGxIRVU3M3NmN3VINy13b1dzYnZJNThvQ2pfb2V0UU43Rlg3WFA0dFA4RHN4RS1VTGfSAf8BQVVfeXFMUEU3aWRUZ3BNUkhmODlzbXREQnRGb3NUWkFzZzczUEVrVU5uY1pWamwyU0tQSzJONmVtMHlBVUZra1B4NXl3Q3l6SkV2Nkt2bXY4dW1pTHZDMUVMTHV6QnRRcUdPOS1SbGxFd09JYVNnQUVHU0tEcDZGbFVaOXdxcUROUmJxZ2VnclBpdmcxS0pzUllLMFJKczFBZ3NJOHpDQVYyN2JXUEFmaTZwQ3NPWnRqSnBHS2N2ZlplUUdQdlk3SzdzWm1DSnBxX0dZVDBZQnE5R2dhRUtYbjE3VHRWcVcyU29PSlR0ZlNGWmt2Vl9Sc0ZseVpObWVUZk13Z3Jj?oc=5",
+   "summary": "Caixa participa das negociações para demolição do Estádio Olímpico, do Grêmio, e construção de prédio residencial Valor Econômico",
+   "date": "2026-12-31T16:10:32Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -6674,40 +6628,44 @@
    "region": "brasil"
   },
   {
-   "id": "7ddda6b31c9790f8",
-   "title": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
-   "summary": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tamanho dos petistas no Congresso Nacional já é motivo de reclamações nos bastidores e ameaças de rebelião na votação de matérias mais polêmicas. Leia mais (12/31/2026 - 13h00)",
-   "date": "2026-12-31T16:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
+   "id": "acb575b94bf8e62b",
+   "title": "Fed injects $20.5B in repo facility ahead of year-end",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+   "summary": "Fed injects $20.5B in repo facility ahead of year-end Reuters",
+   "date": "2026-12-31T16:12:09Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   },
   {
-   "id": "dd041fd1ce5a3ae3",
-   "title": "FTSE 100 ends the year 10% up despite war and rising interest rates",
-   "link": "https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates",
-   "summary": "UK’s blue-chip share index extends its winning streak to a record-equalling six years in a row Business live – latest updates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Continue reading...",
-   "date": "2026-12-31T15:45:21Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
+   "id": "fd6efd7998f27157",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
+   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+   "date": "2026-12-31T16:05:31Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "2c1593c82207e67f",
+   "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+   "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+   "date": "2026-12-31T16:03:24Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T16:22:56Z",
+ "ultimo_ciclo": "2026-12-31T16:53:48Z",
  "rejeitados": [
-  {
-   "em": "2026-12-17T00:18:42Z",
-   "titulo": "DF pede que Fux obrigue União e FGC a destravar empréstimo de R$ 6,6 bilhões para salvar BRB",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-17T01:20:28Z",
    "titulo": "Senado aprova manutenção de créditos tributários para Santas Casas e Apaes, em derrota para governo",
@@ -8458,13 +8416,21 @@
    "fontes": [
     "Valor Econômico"
    ]
+  },
+  {
+   "em": "2026-12-31T16:48:27Z",
+   "titulo": "CVM restringe operações de fundo de investimento por suspeita de uso de recursos de terceiros em transações com criptoativos",
+   "veredito": "assunto_trocado",
+   "fontes": [
+    "Valor Econômico"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 774,
+  "total": 780,
   "dia": "2026-12-31",
-  "hoje": 23
+  "hoje": 29
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8533,24 +8499,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T16:18:38Z",
-   "titulo": "Senado dos EUA confirma novos comissários para órgãos reguladores de Wall Street",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T16:19:19Z",
-   "titulo": "Lula diz ter evitado jantar de Trump devido a empresários de big techs",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-20T17:18:15Z",
-   "titulo": "Congresso aprova Orçamento de R$ 7,5 trilhões para 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T17:18:37Z",
    "titulo": "Indústria de transformação projeta cenário desafiador para 2027",
@@ -10877,6 +10825,24 @@
     "[leve] titulo_pt: A tarifa de 10% ainda não está em vigor, mas sim em fase de proposta pelo USTR. A formulação mais precisa seria 'não imponha tarifa' ou 'descarte proposta de tarifa', conforme as fontes.",
     "[leve] titulo_en: Assim como na versão em português, a tarifa ainda não foi implementada; trata-se de um pedido para que a proposta de tarifa não seja imposta."
    ]
+  },
+  {
+   "em": "2026-12-31T16:52:10Z",
+   "titulo": "Orçamento de 2027 para o centrão gera atrito e ameaça de rebelião",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-31T16:53:14Z",
+   "titulo": "EUA: Pedidos de auxílio-desemprego sobem para 188 mil",
+   "decisao": "publicar",
+   "problemas": []
+  },
+  {
+   "em": "2026-12-31T16:53:48Z",
+   "titulo": "Petróleo lidera ganhos em 2026 enquanto metais preciosos despencam",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
  "ralos": {},
