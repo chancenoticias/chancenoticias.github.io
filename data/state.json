@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 173,
-  "com_busca": 24,
+  "chamadas": 180,
+  "com_busca": 26,
   "por": {
    "triagem|groq": [
     15,
@@ -30,24 +30,24 @@
     10842
    ],
    "triagem|lite": [
-    34,
-    656895,
-    437991
+    35,
+    678286,
+    453185
    ],
    "verificar|lite": [
-    21,
-    226433,
-    35481
+    22,
+    238837,
+    37051
    ],
    "redigir|lite": [
-    21,
-    795304,
-    105297
+    22,
+    830624,
+    110349
    ],
    "ampliar|lite": [
-    9,
-    226673,
-    25459
+    10,
+    252145,
+    28758
    ],
    "mesmo_fato|cf": [
     1,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    10,
-    141101,
-    31274
+    11,
+    155609,
+    33428
    ],
    "redigir|groqf": [
     2,
@@ -140,43 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "60a1c725c19a4f9a": "2026-12-27T19:31:41Z",
-  "69ab8dac52dfd186": "2026-12-27T19:31:45Z",
-  "7ecd7f90b9233b8b": "2026-12-27T19:31:48Z",
-  "843172464884bbc7": "2026-12-27T19:31:48Z",
-  "cabc1ce69940f668": "2026-12-27T19:31:48Z",
-  "1cd66b4a15e8cc1e": "2026-12-27T19:31:49Z",
-  "457ebc024980e554": "2026-12-27T19:31:49Z",
-  "cacbdafd6dcaf29d": "2026-12-27T19:31:49Z",
-  "6093d87816d437a0": "2026-12-27T19:31:49Z",
-  "fb689ef6424ba5fb": "2026-12-27T19:31:49Z",
-  "05a218442389b3c7": "2026-12-27T19:31:49Z",
-  "6fe0e8b92d4f157e": "2026-12-27T19:31:50Z",
-  "ea36d0825e8e9ead": "2026-12-27T19:31:50Z",
-  "c87502ed068c9be8": "2026-12-27T19:31:50Z",
-  "73935f9076b9e805": "2026-12-27T19:31:50Z",
-  "29d45d50d9679f16": "2026-12-27T19:31:50Z",
-  "bfb006fc1e68b723": "2026-12-27T19:31:50Z",
-  "7e746440ec6fabc8": "2026-12-27T19:31:50Z",
-  "fe68592cc653d424": "2026-12-27T19:31:50Z",
-  "f9be243564944462": "2026-12-27T19:31:50Z",
-  "f4b40d69e1228935": "2026-12-27T19:31:50Z",
-  "2f9f87a328b41383": "2026-12-27T19:31:50Z",
-  "a9167656891c2b74": "2026-12-27T19:40:05Z",
-  "674466866db96457": "2026-12-27T19:40:05Z",
-  "7c6919fba3ef9d6a": "2026-12-27T19:40:07Z",
-  "f94bbacae8a4a134": "2026-12-27T19:40:09Z",
-  "da23d02f0402c2e7": "2026-12-27T19:40:09Z",
-  "78e6c51ec1087082": "2026-12-27T19:40:10Z",
-  "1dab49a7fb9fee1c": "2026-12-27T19:40:10Z",
-  "a956bfcde1ee3f1f": "2026-12-27T19:40:10Z",
-  "8f95fac54123abaa": "2026-12-27T19:40:10Z",
-  "7202b898b825a3b9": "2026-12-27T19:40:10Z",
-  "d5e1301aa873d30a": "2026-12-27T19:40:10Z",
-  "20b6168e20ab1788": "2026-12-27T19:40:10Z",
-  "2b9299f26f32be18": "2026-12-27T19:40:10Z",
-  "3310ff53defa8367": "2026-12-27T19:40:10Z",
-  "61c02dfa6e653d20": "2026-12-27T19:40:12Z",
   "d22d6b3fe8d8e62e": "2026-12-27T20:08:08Z",
   "dcd29ba99fcfa91b": "2026-12-27T20:08:11Z",
   "1f775d2e0c86a8a1": "2026-12-27T20:08:14Z",
@@ -6439,93 +6402,37 @@
   "ab3eb96eb540b416": "2026-12-31T19:17:30Z",
   "e30f2e3cf11cdfe4": "2026-12-31T19:17:30Z",
   "238117c6bd4c7fa9": "2026-12-31T19:17:30Z",
-  "42f8f1aa3a4e2d56": "2026-12-31T19:17:30Z"
+  "42f8f1aa3a4e2d56": "2026-12-31T19:17:30Z",
+  "727b3a31b66ee478": "2026-12-31T19:47:27Z",
+  "ab1a208993880b59": "2026-12-31T19:47:30Z",
+  "25669ab41403c610": "2026-12-31T19:47:35Z",
+  "d9ca5aa836adc965": "2026-12-31T19:47:36Z",
+  "d2e3cc32b10beea3": "2026-12-31T19:47:36Z",
+  "6b6da91d6ecabb83": "2026-12-31T19:47:36Z",
+  "8f7642026806a2a4": "2026-12-31T19:47:36Z",
+  "bda3f39416ea7f5b": "2026-12-31T19:47:36Z",
+  "8284e63808487236": "2026-12-31T19:47:36Z",
+  "6469583416dac6a8": "2026-12-31T19:47:36Z",
+  "6013e1e5f91e726f": "2026-12-31T19:47:36Z",
+  "b7e73fb739fedb65": "2026-12-31T19:47:37Z",
+  "a880987c022aae0c": "2026-12-31T19:47:37Z",
+  "9e2233304d25dd61": "2026-12-31T19:47:37Z",
+  "ef914de9510af233": "2026-12-31T19:47:37Z",
+  "7b463384ffe9b43d": "2026-12-31T19:47:37Z",
+  "14e56c09549ff7d7": "2026-12-31T19:47:37Z",
+  "f1e73e701232bae5": "2026-12-31T19:47:37Z",
+  "0ecf689a1c58fc0e": "2026-12-31T19:47:37Z",
+  "248be24139e0a063": "2026-12-31T19:47:37Z",
+  "4fcd6cec238c3db4": "2026-12-31T19:47:37Z",
+  "c4dcf2387eb528ac": "2026-12-31T19:47:37Z",
+  "315309bb47a29757": "2026-12-31T19:47:37Z",
+  "b68b44ed08bd2142": "2026-12-31T19:47:38Z",
+  "91393f87ac70a696": "2026-12-31T19:47:38Z",
+  "49be52e8c478229e": "2026-12-31T19:47:38Z",
+  "34c030b3d1b9d5fa": "2026-12-31T19:47:38Z",
+  "80a2e92fbdc3121e": "2026-12-31T19:47:38Z"
  },
  "pool": [
-  {
-   "id": "78d0f8af25c2ca3e",
-   "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
-   "link": "https://www.infomoney.com.br/mercados/bolsas-da-asia-e-do-pacifico-fecham-sem-direcao-unica-na-ultima-sessao-de-2026/",
-   "summary": "As ações asiáticas tiveram como referência negativa o desempenho de Wall Street, onde papéis ligados à inteligência artificial voltaram a ficar pressionados The post Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026 appeared first on InfoMoney .",
-   "date": "2026-12-31T11:47:09Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "404090bd8ac643f1",
-   "title": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdjJUUzc4Tm03Zm9mLU5TSFFMQzllX3Rzb3BUWjVtRUhRZzVibzJJbzNTd3dhY1pUZUlYbzEzYjllMXFrdkpSX2g4NkdteWgyQVdRV2pKaGhEVE5MTkhkWE92NjBjdlBabG92RGlLd3BRQjVhTlkyTDh3LW9HakppMy1rT1ZiTDlLWmRmNFhKQmlRWUxzaEIxdFB2clpuWS1oQ0o4TUZ3X2hzZmhiT2Utb2ZzTndSbFpS0gG-AUFVX3lxTE9pSEpNYzNFY3d4SmhCNE82R003eFhROGdyb2pISEVBTGtmYVhtSVBKdUhBSEZVNXZtMF9IVmZfbTRMVlplZWxyNGZpcGJDMmwtWV9FaXE3LWExWEpVSHlNS1E4TERNalJRRkRESTJpNndvaW15emNDMGQ0WU9KOXdEMlNwQy0tWGpUV3dZSUc3RVpGU2JhSXUzTlZKUDRzbV9acGlic1FHNV9ibTRGVkk1U01uREFHRVE5VzJJRHc?oc=5",
-   "summary": "Bolsas da Ásia e do Pacífico fecham sem direção única na última sessão de 2026 InfoMoney",
-   "date": "2026-12-31T11:47:09Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney Mercados (via Google News)",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "41462451a0789797",
-   "title": "Ibovespa fecha 2026 aos 168 mil pontos; dólar vai a R$ 5,73",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSS18wZklHRWtQUi1zRXB0SGRYSk5aNC01VnlCNTlkSFFGclNGS2MzMDJqdzVjcGxxVy1DeURKOFVnaHpEckY2bkprVFJwNHFFVW1KVnI2S0pMM1Jud1BDSXRJaFViWEJ0VlNaTXVB?oc=5",
-   "summary": "Ibovespa fecha 2026 aos 168 mil pontos; dólar vai a R$ 5,73 Paranashop",
-   "date": "2026-12-31T11:52:52Z",
-   "publisher": "Paranashop",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3b37863da85cacbb",
-   "title": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV25wdXN4a0xGMWRnRFJ1LU53aDhjcWVUVkQxb0F5QUFWZW0tTmxHUEVITFFGWmJ1b3dWMjhuVGY4SkY4RkJpWW5CMGlOUXNfRTZ4UDRBQ2tGS3Nqd1J0WVl3VGFlUGRFOExSU3I0TmtBLXQ5a1BZVjVwSHVEeEVXS1drVmxTRzNaY2ZDSU10ZDBuZVpvb3BkeS1IT0o3Ujd4Vi1XWU1NSWVnclpVdkxn?oc=5",
-   "summary": "Ibovespa fecha 2026 com alta de 4,33% e dólar encerra o ano a R$ 5,73 Conexão Política",
-   "date": "2026-12-31T12:59:50Z",
-   "publisher": "Conexão Política",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d6b1b58bfcaf3ea8",
-   "title": "Após cair abaixo de R$ 5 em maio, dólar fecha 2026 com alta, a R$ 5,73",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuR3M2U3VGYjNqclNHcThTb0NEQmh3TGRmNHNKU21FRElBckpmb2toVXZ1UVZvY1diNVVrcWdTenJaRmwyUGlRSWZSbmZIYVJGWGg0LUlELWo0MzFPQ3dzVHNrZ3ZiWEk?oc=5",
-   "summary": "Após cair abaixo de R$ 5 em maio, dólar fecha 2026 com alta, a R$ 5,73 UOL",
-   "date": "2026-12-31T13:37:19Z",
-   "publisher": "UOL",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "d294add31a13c75f",
-   "title": "Dólar fecha a R$ 5,73 e euro termina o ano cotado a R$ 6,07",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdW1RVzlVb1FIYUZnVTBBMjBVMmJfVHd6YVpoQUxkWkg3NnFneUlnR29sZFdla2hwX3luSWoyV2xJbm1ZNURDODFidENHWkl1a2duMWVVZERpLUdrVFZ2U0toU1llenZJN2RDd1JvUHRfUkRNdEJFVWtrdlNJSEdiOG03amZmYWlKb293VkFB?oc=5",
-   "summary": "Dólar fecha a R$ 5,73 e euro termina o ano cotado a R$ 6,07 Rádio Grande FM",
-   "date": "2026-12-31T12:34:45Z",
-   "publisher": "Rádio Grande FM",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7d27dacb0315c975",
-   "title": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dividas-do-mei-serao-perdoadas-automaticamente-partir-desta-sexta",
-   "summary": "Microempreendedores Individuais (MEIs) com dívidas de Previdência com a União poderão ter os débitos perdoados automaticamente a partir desta sexta-feira, 1º de janeiro. Prevista em lei complementar sancionada em outubro do ano passado , a medida dispensa qualquer pedido, pagamento de taxas ou contratação de profissionais para garantir o benefício. Nesta sexta, também entra em vigor a elevação, de R$ 81 mil para R$ 110 mil, do teto de enquadramento no MEI. Em 2028, o limite sobe para R$ 140 mil de faturamento anual. A ampliação do teto também consta da lei complementar do pacote de ajuda à cat",
-   "date": "2026-12-31T17:06:00Z",
-   "publisher": "Agência Brasil",
-   "feed": "Agência Brasil",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "fd409f0026b9f3b4",
    "title": "B3 fecha nesta quinta e pregão só volta em 4 de janeiro",
@@ -6587,18 +6494,6 @@
    "region": "mundo"
   },
   {
-   "id": "25980d20115ca0bb",
-   "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-   "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-   "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-   "date": "2026-12-31T18:20:35Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "102be6d96d4c6bd5",
    "title": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
    "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
@@ -6621,9 +6516,45 @@
    "tier": "A",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "727b3a31b66ee478",
+   "title": "Prazo para exigência de biometria em benefícios sociais é ampliado",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-exigencia-de-biometria-em-beneficios-sociais-e-ampliado",
+   "summary": "O governo federal ampliou até 30 de junho de 2027 o prazo de dispensa da exigência de cadastro biométrico para a concessão, manutenção e renovação de benefícios sociais e previdenciários. Em nota, o Ministério da Gestão e da Inovação em Serviços Públicos (MGI) informou que a medida contempla pessoas que solicitarem salário-maternidade, salário-paternidade, benefício de afastamento protetivo previsto na Lei Maria da Penha, benefício por incapacidade, pensão por morte e seguro-desemprego, além daquelas que se enquadrem em critérios de concessão do abono salarial. Também estão contempladas famíli",
+   "date": "2026-12-31T18:47:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ab1a208993880b59",
+   "title": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+   "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+   "summary": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o Ministério do Desenvolvimento Social, ela contou em vídeo que a operação não deixou vestígios da doença e que a última sessão ocorreu em dezembro. O tumor era pequeno, mas agressivo, e o médico indicou a quimioterapia por precaução, segundo a deputada. Ela não informou o estágio da doença, a parte do intestino atingida nem a data da cirurgia. Po",
+   "date": "2026-12-31T19:37:09Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d2e3cc32b10beea3",
+   "title": "Raízen (RAIZ4) recebe notas B3 e BB.br após corte da dívida",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0ZUczMwUEdyamJUcjkzSklCUGdjN3g5dTJqLTRNMjd3YnI0OXBPd3dkSHFTNFpMcDJkWkR3Ymd0U21KaU1laWljMElQZXNVYjV5dTVuMmQxY3pSZUljckgxaDlxXzNId3pzTldoLUtqY2UtWVpYdmpXQ29DUTMwR05kYm81RWV1WGc?oc=5",
+   "summary": "Raízen (RAIZ4) recebe notas B3 e BB.br após corte da dívida Guia do Investidor",
+   "date": "2026-12-31T19:29:25Z",
+   "publisher": "Guia do Investidor",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2026-12-31T19:18:28Z",
+ "ultimo_ciclo": "2026-12-31T19:48:15Z",
  "rejeitados": [
   {
    "em": "2026-12-17T13:23:44Z",
@@ -8415,13 +8346,29 @@
    "fontes": [
     "AP News"
    ]
+  },
+  {
+   "em": "2026-12-31T19:48:15Z",
+   "titulo": "Dívidas do MEI serão perdoadas automaticamente a partir desta sexta",
+   "veredito": "revisor",
+   "fontes": [
+    "Agência Brasil"
+   ],
+   "problemas": [
+    "[grave] corpo_pt[0]: O material não indica o ano; as fontes citam apenas \"1º de janeiro\" sem especificar 2027.",
+    "[grave] corpo_pt[2]: Esses valores não constam em nenhuma das fontes fornecidas.",
+    "[grave] corpo_pt[3]: A exigência de pagamento das guias DAS‑MEI não está presente nas fontes.",
+    "[grave] corpo_pt[4]: O ano \"2027\" não aparece nas fontes; elas apenas mencionam a elevação a partir de janeiro, sem especificar o ano.",
+    "[grave] anote_pt[0]: A fonte indica apenas \"até o dia 10 de janeiro\" sem definir o ano; o ano 2027 não está confirmado.",
+    "após correção: anote_pt: evento com data já passada (2026-01-10T00:00:00-03:00) apresentado como próximo passo"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 786,
+  "total": 788,
   "dia": "2026-12-31",
-  "hoje": 35
+  "hoje": 37
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8490,12 +8437,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T18:19:16Z",
-   "titulo": "Pimco e BlackRock apontam juros do Brasil entre apostas para mercados emergentes em 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T18:19:40Z",
    "titulo": "Senado dos EUA aprova controle de chips após escândalo de contrabando",
@@ -10867,6 +10808,19 @@
     "[grave] corpo_pt[4]: Flávio Dino não é ministro do STF; a fonte não menciona tal determinação nem prazo. Informação incorreta.",
     "[grave] contexto_pt: A atribuição ao ministro Flávio Dino e ao STF não está presente nas fontes; está incorreta."
    ]
+  },
+  {
+   "em": "2026-12-31T19:48:15Z",
+   "titulo": "Governo inicia perdão automático de dívidas previdenciárias de MEIs",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] corpo_pt[0]: O material não indica o ano; as fontes citam apenas \"1º de janeiro\" sem especificar 2027.",
+    "[grave] corpo_pt[2]: Esses valores não constam em nenhuma das fontes fornecidas.",
+    "[grave] corpo_pt[3]: A exigência de pagamento das guias DAS‑MEI não está presente nas fontes.",
+    "[grave] corpo_pt[4]: O ano \"2027\" não aparece nas fontes; elas apenas mencionam a elevação a partir de janeiro, sem especificar o ano.",
+    "[grave] anote_pt[0]: A fonte indica apenas \"até o dia 10 de janeiro\" sem definir o ano; o ano 2027 não está confirmado.",
+    "após correção: anote_pt: evento com data já passada (2026-01-10T00:00:00-03:00) apresentado como próximo passo"
+   ]
   }
  ],
  "ralos": {},
@@ -11896,6 +11850,14 @@
      "resumo": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain Reuters",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "Trump signs law targeting Chinese vehicle technology over US security fears",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+     "resumo": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+     "rel": 7,
+     "outras": []
     }
    ],
    "mercados": [
@@ -11930,6 +11892,14 @@
      "fonte": "Portal Terra da Luz",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFBBSUVHNkNKVkxmRkxWaGtUYjliaFdjSW0tZ3ZMazNVNnQwSjR0SlFXNTdkOElpRkxaVVpFV1V1NkFSM0Z5UFZYVTJzZlBBOVdYaWlTOU9aYVdBOVNlR0ZoTG9WRUtkd0YwbTlPQUxZOVdOb2lxdDRUU1V6YU9qX1ppdVR6MGtDd3ZaRW9fM25DSmE5VTA5RzE0WG4wT3BXbmsyOQ?oc=5",
      "resumo": "CDI lidera ranking de investimentos de 2026 Portal Terra da Luz",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+     "fonte": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+     "resumo": "2026 was supposed to be a reset for the housing market. It wasn’t.",
      "rel": 6,
      "outras": []
     }
