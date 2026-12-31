@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2026-12-31",
-  "chamadas": 138,
-  "com_busca": 16,
+  "chamadas": 145,
+  "com_busca": 18,
   "por": {
    "triagem|groq": [
     15,
@@ -30,19 +30,19 @@
     10842
    ],
    "triagem|lite": [
-    26,
-    514683,
-    363735
+    28,
+    550312,
+    383063
    ],
    "verificar|lite": [
-    16,
-    172039,
-    26804
+    17,
+    183315,
+    28299
    ],
    "redigir|lite": [
-    16,
-    605337,
-    79632
+    17,
+    650888,
+    85718
    ],
    "ampliar|lite": [
     5,
@@ -55,9 +55,9 @@
     20
    ],
    "revisar|groqf": [
-    6,
-    83357,
-    18428
+    7,
+    97878,
+    22338
    ],
    "redigir|groqf": [
     2,
@@ -140,60 +140,6 @@
   "offset": 196882057
  },
  "seen": {
-  "cd8c0327524a8f47": "2026-12-27T17:17:23Z",
-  "c413ee765619f2ed": "2026-12-27T17:17:27Z",
-  "12bcf8977cedd7a3": "2026-12-27T17:17:27Z",
-  "caf230bd8c91cbc7": "2026-12-27T17:17:27Z",
-  "29d3a025346288f6": "2026-12-27T17:17:28Z",
-  "a22439c228dc31e4": "2026-12-27T17:17:29Z",
-  "5e6f356419e526c3": "2026-12-27T17:17:30Z",
-  "2826ff8305fcac24": "2026-12-27T17:17:30Z",
-  "5cbdd9317c5d6a19": "2026-12-27T17:17:30Z",
-  "cad6716669965759": "2026-12-27T17:17:30Z",
-  "fe2d410c65947e56": "2026-12-27T17:17:30Z",
-  "c80504880f9d234f": "2026-12-27T17:17:30Z",
-  "c5bea3432d042c7a": "2026-12-27T17:17:30Z",
-  "df6a0580f2edecce": "2026-12-27T17:17:30Z",
-  "5eb0a3b18e5a5aa7": "2026-12-27T17:17:30Z",
-  "778b18092dbaf8a2": "2026-12-27T17:17:30Z",
-  "999440e1460ba2fa": "2026-12-27T17:17:30Z",
-  "7411347a322ecedc": "2026-12-27T17:17:30Z",
-  "facd9639623c77a9": "2026-12-27T17:17:30Z",
-  "513b5f0b7047e605": "2026-12-27T17:17:31Z",
-  "df4219721877a2e7": "2026-12-27T17:17:31Z",
-  "c16cb7dcce0ca7c5": "2026-12-27T17:17:31Z",
-  "2729b4f761863448": "2026-12-27T17:17:31Z",
-  "8b8c208d87b6632f": "2026-12-27T17:17:31Z",
-  "4ebc69d7f4fb5126": "2026-12-27T17:17:31Z",
-  "6a16dcc32d6f5146": "2026-12-27T17:17:31Z",
-  "54df51b90e648729": "2026-12-27T17:17:31Z",
-  "0626dded06538972": "2026-12-27T17:17:31Z",
-  "d0a23df61c86d68c": "2026-12-27T17:17:32Z",
-  "3b87cf34cff17f5b": "2026-12-27T17:17:32Z",
-  "b72b371a2ac8e219": "2026-12-27T17:17:32Z",
-  "92ae128b2046b219": "2026-12-27T17:17:32Z",
-  "c71efdab8f939654": "2026-12-27T17:17:32Z",
-  "777ef5689972bc04": "2026-12-27T17:17:32Z",
-  "3a7ae123bc58ebf0": "2026-12-27T17:17:32Z",
-  "88c393cf074bd056": "2026-12-27T17:17:32Z",
-  "5a554e550f5267e0": "2026-12-27T17:17:32Z",
-  "0a45cb2b30fe2697": "2026-12-27T17:17:32Z",
-  "9ace9e8df1cca5a3": "2026-12-27T17:17:32Z",
-  "8f4aaa3a42fc50c4": "2026-12-27T17:17:32Z",
-  "62a6d8272032f954": "2026-12-27T17:17:32Z",
-  "eb14e1523fd15b32": "2026-12-27T17:17:32Z",
-  "42f8f8bd74be2723": "2026-12-27T17:17:34Z",
-  "9027f02aff57088a": "2026-12-27T17:17:34Z",
-  "328164314b7aefce": "2026-12-27T17:17:34Z",
-  "ec69bf38f5103e6a": "2026-12-27T17:17:34Z",
-  "28bdbc38e28dfcc5": "2026-12-27T17:17:34Z",
-  "7587f58a4d36b333": "2026-12-27T17:17:34Z",
-  "9a8b624de1995f2a": "2026-12-27T17:17:34Z",
-  "6d8f48c8eb996dfc": "2026-12-27T17:17:34Z",
-  "49eca4351e375c96": "2026-12-27T17:17:34Z",
-  "135d9442008db405": "2026-12-27T17:17:34Z",
-  "72e809ec7e993c75": "2026-12-27T17:17:34Z",
-  "3c48e3649227a051": "2026-12-27T17:17:34Z",
   "a48fa09dda631319": "2026-12-27T18:17:22Z",
   "03379f1b2df9af94": "2026-12-27T18:17:26Z",
   "041a7865e06a7fee": "2026-12-27T18:17:27Z",
@@ -6456,7 +6402,44 @@
   "7b9ad0ea3679c011": "2026-12-31T16:47:37Z",
   "fd6efd7998f27157": "2026-12-31T16:47:37Z",
   "2c1593c82207e67f": "2026-12-31T16:47:37Z",
-  "c3def43dd99e1c3b": "2026-12-31T16:47:37Z"
+  "c3def43dd99e1c3b": "2026-12-31T16:47:37Z",
+  "2b0bdbf5d9c59442": "2026-12-31T17:17:25Z",
+  "a520ad24f28c69e0": "2026-12-31T17:17:32Z",
+  "dc4907ce8839e323": "2026-12-31T17:17:32Z",
+  "f79f40c513bee5f4": "2026-12-31T17:17:32Z",
+  "c93bc6edb1760e4e": "2026-12-31T17:17:32Z",
+  "f268e8f5886c187e": "2026-12-31T17:17:32Z",
+  "9739af390b16d8f4": "2026-12-31T17:17:32Z",
+  "843a5c2a8b6772ce": "2026-12-31T17:17:32Z",
+  "6475ff30e599ffae": "2026-12-31T17:17:32Z",
+  "4511e644b5b289f2": "2026-12-31T17:17:32Z",
+  "5804569eabf43f65": "2026-12-31T17:17:32Z",
+  "bc37712d69b0cd16": "2026-12-31T17:17:33Z",
+  "36c8bb1fb7ed6565": "2026-12-31T17:17:33Z",
+  "cf8ac48a6016c909": "2026-12-31T17:17:33Z",
+  "3764d4c54b6c57ab": "2026-12-31T17:17:33Z",
+  "a06baecda9c74c84": "2026-12-31T17:17:33Z",
+  "a2946d79b072a2ad": "2026-12-31T17:17:33Z",
+  "df94f6209205cc69": "2026-12-31T17:17:33Z",
+  "96b21428a3cf792c": "2026-12-31T17:17:33Z",
+  "59f3a7810c83b4d0": "2026-12-31T17:17:33Z",
+  "8d479bd3d828c7ec": "2026-12-31T17:17:33Z",
+  "2e63e7d9ccdd12e5": "2026-12-31T17:17:33Z",
+  "de1c39296c29e494": "2026-12-31T17:17:33Z",
+  "6dfb31aa0c16ba15": "2026-12-31T17:17:33Z",
+  "1206ced6c97eea6e": "2026-12-31T17:17:33Z",
+  "3940935a41df5a55": "2026-12-31T17:17:33Z",
+  "98dc9a94794aa019": "2026-12-31T17:17:33Z",
+  "39ff79526a5cd8ab": "2026-12-31T17:17:33Z",
+  "c116301631b95b8c": "2026-12-31T17:17:33Z",
+  "abcef04306aa72db": "2026-12-31T17:17:33Z",
+  "69b4a6203d407aa4": "2026-12-31T17:17:33Z",
+  "c2b0ad074917bc69": "2026-12-31T17:17:35Z",
+  "981ae9970109ceff": "2026-12-31T17:17:35Z",
+  "363b7a1b5bbe94fc": "2026-12-31T17:17:35Z",
+  "adc4e1c4a316af66": "2026-12-31T17:17:35Z",
+  "2be14665fe191b06": "2026-12-31T17:17:35Z",
+  "4f88a98238ab9500": "2026-12-31T17:17:35Z"
  },
  "pool": [
   {
@@ -6506,18 +6489,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "7aa1b6463cb775d5",
-   "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
-   "summary": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks Reuters",
-   "date": "2026-12-31T11:02:19Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "78d0f8af25c2ca3e",
@@ -6616,18 +6587,6 @@
    "region": "brasil"
   },
   {
-   "id": "e4220149e7d1b833",
-   "title": "Caixa participa das negociações para demolição do Estádio Olímpico, do Grêmio, e construção de prédio residencial",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdFRSZ0lNMWxxb2hSLTRENHFGT1l1MHp6WTRuZWg0a2xaQTBXSG5wTVlaNThvd0x2TkdINGwzZHNqUTUzaFh5bVJwWUswaWRZS2UzMTk5Mm9OanEtakp1bktUTEhyZVk5azFqWnV0UVYtOFJXVEg1V0J5Y1dHdTFxTWtMRG9HNE5oV0s2V1JJYzF5UFN4Vm1mMGlodkhrUEg0cHNqV056Rlc3UWhaazlKSC1ZY1lOaFNRVzZ3c09jOGxIRVU3M3NmN3VINy13b1dzYnZJNThvQ2pfb2V0UU43Rlg3WFA0dFA4RHN4RS1VTGfSAf8BQVVfeXFMUEU3aWRUZ3BNUkhmODlzbXREQnRGb3NUWkFzZzczUEVrVU5uY1pWamwyU0tQSzJONmVtMHlBVUZra1B4NXl3Q3l6SkV2Nkt2bXY4dW1pTHZDMUVMTHV6QnRRcUdPOS1SbGxFd09JYVNnQUVHU0tEcDZGbFVaOXdxcUROUmJxZ2VnclBpdmcxS0pzUllLMFJKczFBZ3NJOHpDQVYyN2JXUEFmaTZwQ3NPWnRqSnBHS2N2ZlplUUdQdlk3SzdzWm1DSnBxX0dZVDBZQnE5R2dhRUtYbjE3VHRWcVcyU29PSlR0ZlNGWmt2Vl9Sc0ZseVpObWVUZk13Z3Jj?oc=5",
-   "summary": "Caixa participa das negociações para demolição do Estádio Olímpico, do Grêmio, e construção de prédio residencial Valor Econômico",
-   "date": "2026-12-31T16:10:32Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "acb575b94bf8e62b",
    "title": "Fed injects $20.5B in repo facility ahead of year-end",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
@@ -6640,31 +6599,31 @@
    "region": "mundo"
   },
   {
-   "id": "fd6efd7998f27157",
-   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-   "link": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss",
-   "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
-   "date": "2026-12-31T16:05:31Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "c93bc6edb1760e4e",
+   "title": "Na última sessão do ano, Accioly se despede e CVM começa 2027 com dois a menos na diretoria",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzkwSVJFc3R5Wl9FdWJhSURXUU5BbEdVdk9MRk5VN1psa1hQLW9oMkNKYWJPSExITmVKblcwYTJLNU82Ulo2TEF1Z28wY291WVhwelAtTkJzY3REd3N3dWxIS0pQR1JCQUktcDlIWENHLU5GX1NBdmtjSGZkbXFYYnQzaVVoZ3FzSDM4V2c0bUcwdWxGdUNyT3RJMjRlQU91MFVRTVZPY3BqMmRld3NHdmpyT3QyaF80dDlwejFCMEtGazVta0NHLUZkMFNBV19XVHg5ZTZCRk9xajNuMUHSAewBQVVfeXFMT2I0YWtKSXVsLXlSRlA1Nno4Qm5tcW91SDk5MndCcUNCMFhpeXhCUVh4Ykd1ZnBsUUNMaGhMQ0JMTzVQck1OX085WEIxUDM5TVU0bWEzdzdHV1daOFZxbDVfM3cwZ2ZlSG0wU092c3hiQTBNSTF0Y0VONnN2ZllDWFVldkd0eHUwSEgwWEdpYzNTRlZFbXhVTlJtNU40LUdTQTFHOFdZYmhMbW5jWThLTlFDbENFelFfaUJWMVhxODhjT0FqUW5wY2h1TDY5dVdLbjVVNC1SM1FUUFZsVUl3UThKX1Q0eDJTVzJJRkE?oc=5",
+   "summary": "Na última sessão do ano, Accioly se despede e CVM começa 2027 com dois a menos na diretoria Valor Econômico",
+   "date": "2026-12-31T16:48:29Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
   },
   {
-   "id": "2c1593c82207e67f",
-   "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
-   "summary": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-   "date": "2026-12-31T16:03:24Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
+   "id": "98dc9a94794aa019",
+   "title": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWm95ZEFOSm1McWc2NWNRQnZyM3JXNUM1UWdvVlF5dTVuYS1vN3ZZVTFXOHZLaU5FNlphcDY0bGV0OUR2YUxCQWlNX0NhUm9zRk1sSTZhZkkyemRKV3JaU1lNdTMwLW9qbXpTcjN6NmIzczRIcmJLZ05jNDYzdC05SUx2M2ZBaGczdHRXanA0a1N4Zw?oc=5",
+   "summary": "Average US 30-year mortgage rate rises to 7.25%, the highest level in six weeks AP News",
+   "date": "2026-12-31T17:01:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T16:53:48Z",
+ "ultimo_ciclo": "2026-12-31T17:18:14Z",
  "rejeitados": [
   {
    "em": "2026-12-17T01:20:28Z",
@@ -8424,13 +8383,29 @@
    "fontes": [
     "Valor Econômico"
    ]
+  },
+  {
+   "em": "2026-12-31T17:18:14Z",
+   "titulo": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+   "veredito": "revisor",
+   "fontes": [
+    "Reuters"
+   ],
+   "problemas": [
+    "[grave] corpo_pt[0]: A fonte indica o horário como 14:30 Berlin time; o horário de Brasília não foi mencionado nas fontes.",
+    "[grave] corpo_pt[1]: A fonte não traz informação sobre expectativas de aumento de juros nem sobre reunião de janeiro.",
+    "[grave] corpo_pt[2]: A fonte não menciona datas da reunião do Fed, horário de divulgação da ata, nem a faixa de juros 4,00%‑4,25% nem qualquer sinalização de aperto futuro.",
+    "[grave] corpo_pt[3]: Nenhum desses valores (fechamento do S&P 500, variação anual, rendimento do Treasury) está presente nas fontes.",
+    "[grave] contexto_pt[0]: A fonte não traz dados de PIB nem comparações trimestrais.",
+    "[grave] anote_pt[0].quando: A fonte indica apenas a data (6 de janeiro) da divulgação da ata, sem horário; o horário especificado não tem base nas fontes."
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2026-12",
-  "total": 780,
+  "total": 781,
   "dia": "2026-12-31",
-  "hoje": 29
+  "hoje": 30
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8499,12 +8474,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T17:18:37Z",
-   "titulo": "Indústria de transformação projeta cenário desafiador para 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-20T17:19:05Z",
    "titulo": "Estrategistas projetam S&P 500 em 8.250 pontos para o fim de 2027",
@@ -10843,6 +10812,21 @@
    "titulo": "Petróleo lidera ganhos em 2026 enquanto metais preciosos despencam",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2026-12-31T17:18:14Z",
+   "titulo": "Wall Street foca em emprego e ata do Fed na primeira semana de 2027",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] corpo_pt[0]: A fonte indica o horário como 14:30 Berlin time; o horário de Brasília não foi mencionado nas fontes.",
+    "[grave] corpo_pt[1]: A fonte não traz informação sobre expectativas de aumento de juros nem sobre reunião de janeiro.",
+    "[grave] corpo_pt[2]: A fonte não menciona datas da reunião do Fed, horário de divulgação da ata, nem a faixa de juros 4,00%‑4,25% nem qualquer sinalização de aperto futuro.",
+    "[grave] corpo_pt[3]: Nenhum desses valores (fechamento do S&P 500, variação anual, rendimento do Treasury) está presente nas fontes.",
+    "[grave] contexto_pt[0]: A fonte não traz dados de PIB nem comparações trimestrais.",
+    "[grave] anote_pt[0].quando: A fonte indica apenas a data (6 de janeiro) da divulgação da ata, sem horário; o horário especificado não tem base nas fontes.",
+    "[grave] anote_pt[1].quando: A fonte indica 14:30 horário de Berlim; o horário de Brasília (10:30) não foi mencionado nas fontes.",
+    "motivo: Mesmo após remoção dos trechos não confirmados, o corpo ainda contém informações que não podem ser verificadas nas fontes fornecidas (por exemplo, ausência de dados de fechamento do S&P 500, rendimento do Treasury e detalhes de política monetária). Como o material disponível não sustenta esses pontos, a matéria não pode ser publicada sem fontes adicionais."
+   ]
   }
  ],
  "ralos": {},
@@ -11797,6 +11781,32 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1d3UVpVZzBESDlqQXc3eFY4Wm1YZV9sa3pFU1pKbEh1RlBzeXBOWktwVjg4T2t6bjBTRmZINU81dG5Ud3J3Y0dkTFhQejBWSXpuY3RwZnhzZGdZQjZTdldvV3BZYkVKZjZOdGNyVFBYOHhRc2dsZU1RclNnSFVBYk04ZHE4cTNUTWdURHFWNnFzQ2tpVUtLUWRhWkFUX25vRVlVUXdPN0Vla0Ja?oc=5",
      "resumo": "Ukraine touts 2026 battlefield gains as Russian advance stalls Reuters",
      "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss",
+     "resumo": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
+     "rel": 7,
+     "outras": [
+      "Al Jazeera"
+     ]
+    },
+    {
+     "titulo": "2026 in review: Wars, elections and the year’s biggest stories",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+     "resumo": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+     "resumo": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+     "rel": 6,
      "outras": []
     }
    ],
