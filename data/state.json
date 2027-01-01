@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 215,
-  "com_busca": 12,
+  "chamadas": 230,
+  "com_busca": 14,
   "por": {
    "triagem|groq": [
-    137,
-    1839117,
-    393890
+    142,
+    1906650,
+    408692
    ],
    "triagem|lite": [
     3,
@@ -15,34 +15,34 @@
     6739
    ],
    "mesmo_fato|groq": [
-    14,
-    74101,
-    505
+    17,
+    90014,
+    655
    ],
    "verificar|lite": [
-    14,
-    125704,
-    17532
+    15,
+    136219,
+    19330
    ],
    "redigir|lite": [
-    8,
-    296420,
-    36687
+    9,
+    335729,
+    41153
    ],
    "ampliar|lite": [
-    5,
-    145351,
-    11341
+    6,
+    175734,
+    14383
    ],
    "revisar|cf": [
-    8,
-    281789,
-    9373
+    9,
+    319586,
+    11737
    ],
    "verificar|cf": [
-    8,
-    74867,
-    14190
+    9,
+    85892,
+    16254
    ],
    "redigir|cf": [
     5,
@@ -120,84 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "c7460fd67dc0c928": "2026-12-28T18:47:32Z",
-  "ef1f373e8a22c94b": "2026-12-28T18:47:32Z",
-  "808599e1669839ef": "2026-12-28T18:47:32Z",
-  "34ec247a4a22f8e5": "2026-12-28T18:47:32Z",
-  "c739c559a82b8d4d": "2026-12-28T18:47:32Z",
-  "1e193f92222f148e": "2026-12-28T18:47:33Z",
-  "2bc547558418c758": "2026-12-28T18:47:33Z",
-  "ad2ce9a552094f59": "2026-12-28T18:47:33Z",
-  "18144f2829d3e7c0": "2026-12-28T18:47:33Z",
-  "9c18489190b34251": "2026-12-28T18:47:33Z",
-  "4b4597d5e101d03a": "2026-12-28T18:47:33Z",
-  "c10c570a58efbdf2": "2026-12-28T18:47:33Z",
-  "6cc3a3ffea574b60": "2026-12-28T18:47:33Z",
-  "7c7a69951e768a5a": "2026-12-28T18:47:34Z",
-  "eb38680adecb525e": "2026-12-28T18:47:34Z",
-  "cc51744bc99b3401": "2026-12-28T18:47:34Z",
-  "c03f0f07939ca140": "2026-12-28T18:47:34Z",
-  "d9c3f79a440ea4cb": "2026-12-28T18:47:34Z",
-  "30326cb0332537b4": "2026-12-28T18:47:34Z",
-  "97bd73fa4f570375": "2026-12-28T18:47:34Z",
-  "69f6bb2dbdb23261": "2026-12-28T18:47:34Z",
-  "2462b93d024b9103": "2026-12-28T18:47:34Z",
-  "38f45657648292fa": "2026-12-28T18:47:34Z",
-  "c5ed46ada50b84f6": "2026-12-28T18:47:34Z",
-  "a7456d8e04c8157e": "2026-12-28T18:47:34Z",
-  "44f72de702362c40": "2026-12-28T18:47:34Z",
-  "38f6ce923672d961": "2026-12-28T18:47:34Z",
-  "a07b151b7cac08ce": "2026-12-28T18:47:34Z",
-  "c81d3ea401d7fea6": "2026-12-28T18:47:34Z",
-  "c20f616217b96732": "2026-12-28T18:47:34Z",
-  "ec3e3ad4d0149e4b": "2026-12-28T18:47:34Z",
-  "f29a920fbef243cf": "2026-12-28T18:47:34Z",
-  "b74bf2ed83d1c386": "2026-12-28T18:47:34Z",
-  "624bf4d7811b8aa7": "2026-12-28T18:47:34Z",
-  "ee4003a7cdcb92bd": "2026-12-28T18:47:34Z",
-  "a14a170eca6fd63b": "2026-12-28T18:47:34Z",
-  "9258a833ab662ffb": "2026-12-28T18:47:34Z",
-  "447084a866c71964": "2026-12-28T18:47:34Z",
-  "5bc75e06d2c6d908": "2026-12-28T18:47:34Z",
-  "a75fb5359163bf4c": "2026-12-28T18:47:34Z",
-  "5dfdfffae0480a29": "2026-12-28T18:47:34Z",
-  "72bec4fe75d2fb1f": "2026-12-28T18:47:34Z",
-  "3bfa5d948c78d7be": "2026-12-28T18:47:34Z",
-  "f8d4fa971b3af9bc": "2026-12-28T18:47:35Z",
-  "2a67843aea7e8756": "2026-12-28T18:47:37Z",
-  "9fa89a5e5e0f03b7": "2026-12-28T18:47:37Z",
-  "50fa62b68c5a66a8": "2026-12-28T19:17:22Z",
-  "5ee4df6b41820a1e": "2026-12-28T19:17:22Z",
-  "e036011ad7bb01cf": "2026-12-28T19:17:25Z",
-  "884d49d288876e3a": "2026-12-28T19:17:27Z",
-  "9e7de018d0dea1b5": "2026-12-28T19:17:28Z",
-  "f3bd914b44b56169": "2026-12-28T19:17:28Z",
-  "1285976987448705": "2026-12-28T19:17:28Z",
-  "d2782cc5b6e6e5f5": "2026-12-28T19:17:28Z",
-  "3a200102028c47ee": "2026-12-28T19:17:28Z",
-  "a7036d82d3651c1a": "2026-12-28T19:17:28Z",
-  "48e4265d51ec557d": "2026-12-28T19:17:28Z",
-  "585b384e576bb9c0": "2026-12-28T19:17:29Z",
-  "f06a2ee64a9f8bbc": "2026-12-28T19:17:29Z",
-  "c59b4955dae735bc": "2026-12-28T19:17:29Z",
-  "c119365650a0df6a": "2026-12-28T19:17:29Z",
-  "8dabd20abe51d237": "2026-12-28T19:17:29Z",
-  "69864d1a60d009f1": "2026-12-28T19:17:29Z",
-  "f71b7c024275734e": "2026-12-28T19:17:29Z",
-  "9c96f2e24bbb16df": "2026-12-28T19:17:29Z",
-  "1e6bc9149fd2de5d": "2026-12-28T19:17:29Z",
-  "c8e2b140c61a374e": "2026-12-28T19:17:29Z",
-  "62b95aef38c46f1a": "2026-12-28T19:17:30Z",
-  "28d655039654b85d": "2026-12-28T19:17:30Z",
-  "ef79d0ef02a760e2": "2026-12-28T19:17:30Z",
-  "69d2082e48d7520a": "2026-12-28T19:17:30Z",
-  "4843706559cb34a9": "2026-12-28T19:17:30Z",
-  "bb2e670f9da61b6a": "2026-12-28T19:17:30Z",
-  "89ba2162cec5c527": "2026-12-28T19:17:30Z",
-  "6438a58619d4e183": "2026-12-28T19:17:30Z",
-  "f96a3436883686b6": "2026-12-28T19:17:31Z",
-  "7ca1a42eb681430b": "2026-12-28T19:17:31Z",
-  "ceadba1977c91582": "2026-12-28T19:17:31Z",
   "52d931f98621095a": "2026-12-28T19:47:28Z",
   "5bc21caa1f7ebacf": "2026-12-28T19:47:28Z",
   "c81297f70ff54630": "2026-12-28T19:47:34Z",
@@ -5981,7 +5903,33 @@
   "edc59cf375e70afe": "2027-01-01T18:47:26Z",
   "6ed7cfc8c2da2f72": "2027-01-01T18:47:26Z",
   "25677d7d2af22bc1": "2027-01-01T18:47:27Z",
-  "155d0ce4b682fb35": "2027-01-01T18:47:27Z"
+  "155d0ce4b682fb35": "2027-01-01T18:47:27Z",
+  "c37a8a28eb5469ff": "2027-01-01T19:17:21Z",
+  "7b738182e8b36085": "2027-01-01T19:17:21Z",
+  "36f1ce1da5df0ba3": "2027-01-01T19:17:25Z",
+  "08cc070486ae1722": "2027-01-01T19:17:25Z",
+  "2ec5888e67b1c645": "2027-01-01T19:17:26Z",
+  "e422b962ae00b13e": "2027-01-01T19:17:28Z",
+  "c820175379062d0c": "2027-01-01T19:17:28Z",
+  "770d6780a78a8911": "2027-01-01T19:17:28Z",
+  "ca18db2105c71344": "2027-01-01T19:17:29Z",
+  "6f6f8a2b1fe1655d": "2027-01-01T19:17:29Z",
+  "76c2f89dca095110": "2027-01-01T19:17:30Z",
+  "51cb5081317e0666": "2027-01-01T19:17:30Z",
+  "51845f96a8152f5d": "2027-01-01T19:17:30Z",
+  "66852e437416a803": "2027-01-01T19:17:30Z",
+  "25880431ae9f1c2f": "2027-01-01T19:17:30Z",
+  "236410d8acd28f23": "2027-01-01T19:17:30Z",
+  "9352472a3dd8c70c": "2027-01-01T19:17:30Z",
+  "21573bf1abaab4f1": "2027-01-01T19:17:30Z",
+  "1f47874e24f5297e": "2027-01-01T19:17:30Z",
+  "a0f1246fa6503c2b": "2027-01-01T19:17:30Z",
+  "732ce59f35685f2f": "2027-01-01T19:17:30Z",
+  "e7ce9a024e3944e6": "2027-01-01T19:17:30Z",
+  "707866bd52277998": "2027-01-01T19:17:32Z",
+  "85e3859ab4d1c55f": "2027-01-01T19:17:32Z",
+  "56bedb179caf90db": "2027-01-01T19:17:32Z",
+  "88b3a8ee7786f5d3": "2027-01-01T19:17:32Z"
  },
  "pool": [
   {
@@ -6021,47 +5969,11 @@
    "region": "brasil"
   },
   {
-   "id": "377a327d406c3b55",
-   "title": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
-   "link": "https://www.infomoney.com.br/politica/lula-veta-trecho-na-ldo-que-permitia-a-ex-parlamentares-manter-controle-sobre-emendas/",
-   "summary": "Ao todo, Lula vetou 97 dispositivos da LDO. Os vetos foram publicados em edição extra do Diário Oficial da União (DOU) de quinta-feira, 31 The post Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas appeared first on InfoMoney .",
-   "date": "2027-01-01T18:20:07Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a0a9f56dbb1a3c4b",
-   "title": "Lula veta 97 pontos da LDO 2027 e redesenha regras fiscais",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFdfMmhkNnpmbXJ5VU1GZF9PY01JUjJLSV84RW5nb29rcWNUZVVhX0pYS2hsekRnb1VLeURnQlFaSG93Z3VIZE44TmZpNzJFbHBRRnlyc2NGdFNjeUF0U3RMVm9KeWdXaTQxRDM4SXpkc0ZvOFVCcWs1TVRBWjB5MQ?oc=5",
-   "summary": "Lula veta 97 pontos da LDO 2027 e redesenha regras fiscais SpaceMoney",
-   "date": "2027-01-01T18:34:30Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b23dc6cc3bc97158",
    "title": "Cartão: BC amplia monitoramento do rotativo em janeiro",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUQzUTRFeXN1MUwtczJ4QnpRZEtIbEhySkZHMWdabXFJeDhIdDR1YlRabG9YLVlTMDVqRHVSZXdLTWlZNnZoLXZ4MUhTOXJMNHNVWWVvbzMycFhSUVRFZE1PUDh3aVF1LUVVUmc0V3RpNEtVdUxrNzZZaGNsTEwzZ3pLNVd2YlRhai0zeVlWV1Q0WGR4em0w?oc=5",
    "summary": "Cartão: BC amplia monitoramento do rotativo em janeiro SpaceMoney",
    "date": "2027-01-01T18:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e31e8ee90d1b8c24",
-   "title": "BYD alcança 8,4% do mercado de carros no Brasil em 2026",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQl9OZTNFLVFURzBtdDRjZ2FDMDRleGdxQTJGMkczTGt6LVNmdlVrUnM0MXNtX2hYclZfdjh6c3NudzNtTU9KWUkzMDFOYXNFdTFUUWVVWnREU2tGMHB3bjllY3o3SjRKVU04Q28xVkN5YVBpQ205OGt4emhRSm5VSmlQZGg?oc=5",
-   "summary": "BYD alcança 8,4% do mercado de carros no Brasil em 2026 SpaceMoney",
-   "date": "2027-01-01T18:25:43Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6079,9 +5991,33 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "08cc070486ae1722",
+   "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
+   "summary": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump Getty Images via BBC O secretário de Estado Marco Rubio foi uma das figuras de destaque ao lado do presidente Donald Trump enquanto os dois explicavam e defendiam a decisão dos Estados Unidos de atacar Cuba. Em uma conversa com jornalistas na manhã de segunda-feira (28/12), poucas horas depois do bombardeio de instalações no porto de Havana, Rubio repetiu a justificativa de Trump e disse que era intolerável que um \"regime perigoso\", a cerca de 145 km da Flórida, tivesse armas que, segundo ele, seriam capazes de ameaçar os in",
+   "date": "2027-01-01T18:54:20Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "51845f96a8152f5d",
+   "title": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXFILU1nRG1LM0tTTHJQVTdGdDNyZm5LSm1ZVWtlN01DMGk1c1d0SV9oR0stOURlT1RKTGZHdTNOWEJiVDB4blBSSE1BSUJ5bnoyanZpNjVIUHUxN2g2ME10TmxSNnZ1Q1VPYW5Fa1AtV3ZaTkdsanhaY0lJZUt6Mw?oc=5",
+   "summary": "Fux propõe fim das turmas do STF e voto de 8 para liminares SpaceMoney",
+   "date": "2027-01-01T19:05:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T18:48:44Z",
+ "ultimo_ciclo": "2027-01-01T19:21:44Z",
  "rejeitados": [
   {
    "em": "2026-12-18T09:15:04Z",
@@ -7876,9 +7812,9 @@
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 20,
+  "total": 25,
   "dia": "2027-01-01",
-  "hoje": 20
+  "hoje": 25
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -7947,12 +7883,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T06:18:54Z",
-   "titulo": "Petróleo sobe com incertezas sobre oferta após ataques no Oriente Médio",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T06:19:15Z",
    "titulo": "Bolsas asiáticas avançam após forte alta em Wall Street",
@@ -10385,9 +10315,20 @@
    "titulo": "Banco Central inicia novas regras para controle de crédito rotativo",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2027-01-01T19:20:15Z",
+   "titulo": "Lula veta 97 dispositivos da LDO de 2027 e barra regras fiscais",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] titulo_pt: O termo \"pontos\" não consta na fonte; o material usa \"dispositivos\". O número 97 está correto, mas a nomenclatura diverge do que foi publicado.",
+    "[grave] corpo_pt: A fonte indica apenas \"31\" (quinta‑feira) sem mencionar o mês. Incluir \"de dezembro\" não está confirmado pelo material."
+   ]
   }
  ],
- "ralos": {},
+ "ralos": {
+  "51845f96a8152f5d": 1
+ },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
   "groqf": "2026-12-31T00:00:00+00:00",
@@ -11690,6 +11631,14 @@
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
      "resumo": "Ações europeias superam EUA em 2026, mas dólar limita ganhos SpaceMoney",
      "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro",
+     "fonte": "Guia do Investidor",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5",
+     "resumo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro Guia do Investidor",
+     "rel": 6,
      "outras": []
     }
    ],
