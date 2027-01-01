@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 276,
-  "com_busca": 18,
+  "chamadas": 283,
+  "com_busca": 20,
   "por": {
    "triagem|groq": [
     151,
@@ -10,9 +10,9 @@
     434896
    ],
    "triagem|lite": [
-    9,
-    157917,
-    63763
+    11,
+    200471,
+    87458
    ],
    "mesmo_fato|groq": [
     18,
@@ -25,14 +25,14 @@
     29934
    ],
    "redigir|lite": [
-    12,
-    430033,
-    54867
+    13,
+    465273,
+    59932
    ],
    "ampliar|lite": [
-    8,
-    230823,
-    20316
+    9,
+    258588,
+    23188
    ],
    "revisar|cf": [
     11,
@@ -60,9 +60,9 @@
     186
    ],
    "mesmo_fato|lite": [
-    5,
-    26393,
-    100
+    6,
+    32006,
+    120
    ],
    "mesmo_fato|cf": [
     1,
@@ -130,17 +130,6 @@
   "offset": 196882057
  },
  "seen": {
-  "3b96b30215b6b85a": "2026-12-28T22:17:37Z",
-  "073635d6a85a2fdb": "2026-12-28T22:17:37Z",
-  "8eca94ae4699f46a": "2026-12-28T22:17:37Z",
-  "09f33d96852272a2": "2026-12-28T22:17:38Z",
-  "f3f0c69755fc9acc": "2026-12-28T23:17:23Z",
-  "ba233921a56d4ad5": "2026-12-28T23:17:23Z",
-  "b9b142b523bd6088": "2026-12-28T23:17:27Z",
-  "43b18e6d47d733fa": "2026-12-28T23:17:27Z",
-  "674c62a87db7076f": "2026-12-28T23:17:28Z",
-  "af57387dffbb4b7d": "2026-12-28T23:17:30Z",
-  "0c77ca3d37f01892": "2026-12-28T23:17:30Z",
   "9a250470a8089637": "2026-12-28T23:17:32Z",
   "268681b20e9545c8": "2026-12-28T23:17:32Z",
   "47db7ded6dd574b0": "2026-12-28T23:17:32Z",
@@ -5872,7 +5861,52 @@
   "f8233e434cb95d2c": "2027-01-01T22:17:34Z",
   "fe696531f36f35a3": "2027-01-01T22:17:36Z",
   "9fd82f0a2270a6e1": "2027-01-01T22:17:36Z",
-  "5d36f4aef9133832": "2027-01-01T22:17:36Z"
+  "5d36f4aef9133832": "2027-01-01T22:17:36Z",
+  "afc61d7f2605b1ba": "2027-01-01T23:17:21Z",
+  "da147425a0da572a": "2027-01-01T23:17:21Z",
+  "797c18e8e01e59e5": "2027-01-01T23:17:21Z",
+  "c5c8de688caf1ed8": "2027-01-01T23:17:24Z",
+  "451e621b4914238b": "2027-01-01T23:17:24Z",
+  "d6b05c4abe9c1e96": "2027-01-01T23:17:25Z",
+  "eea1807b56b80665": "2027-01-01T23:17:25Z",
+  "d52e6183c624fa0c": "2027-01-01T23:17:25Z",
+  "7d05046937d136ad": "2027-01-01T23:17:26Z",
+  "cdfd3d13c040505c": "2027-01-01T23:17:26Z",
+  "e6d699283357c3b7": "2027-01-01T23:17:26Z",
+  "f8b3550d034183bb": "2027-01-01T23:17:26Z",
+  "5de27e957fec6db4": "2027-01-01T23:17:26Z",
+  "805528223e6f1b13": "2027-01-01T23:17:26Z",
+  "4a41551289d039ef": "2027-01-01T23:17:26Z",
+  "b792a2068315c75b": "2027-01-01T23:17:26Z",
+  "9754efdc3b897c50": "2027-01-01T23:17:26Z",
+  "06a351d614ecc60a": "2027-01-01T23:17:26Z",
+  "991dd8bb44167166": "2027-01-01T23:17:26Z",
+  "198d857efab1c626": "2027-01-01T23:17:26Z",
+  "9b87e944391c10e2": "2027-01-01T23:17:26Z",
+  "0dffc191c2d567ef": "2027-01-01T23:17:26Z",
+  "ce8a1befdf441766": "2027-01-01T23:17:26Z",
+  "ed69acd2fda71626": "2027-01-01T23:17:26Z",
+  "50ff7cd349c3ce19": "2027-01-01T23:17:26Z",
+  "e18c6eed68087206": "2027-01-01T23:17:26Z",
+  "1747f4467cdf4f08": "2027-01-01T23:17:26Z",
+  "82f135d1f2968342": "2027-01-01T23:17:26Z",
+  "956aca83372808b6": "2027-01-01T23:17:26Z",
+  "c2be56ff020d2c7b": "2027-01-01T23:17:26Z",
+  "58e0ca3dc09ec81b": "2027-01-01T23:17:27Z",
+  "7c57413cb52b2420": "2027-01-01T23:17:27Z",
+  "a6bad643b1abed89": "2027-01-01T23:17:27Z",
+  "4d5bb59e13a10244": "2027-01-01T23:17:27Z",
+  "6996ea07180d8628": "2027-01-01T23:17:27Z",
+  "ba48aa0082d0891a": "2027-01-01T23:17:27Z",
+  "36e73cc6af7f0411": "2027-01-01T23:17:27Z",
+  "e7d402109399bdde": "2027-01-01T23:17:27Z",
+  "3fff7c882c015031": "2027-01-01T23:17:27Z",
+  "df28b2d72c803348": "2027-01-01T23:17:27Z",
+  "110186ea04208ede": "2027-01-01T23:17:27Z",
+  "91c9c7975928d633": "2027-01-01T23:17:27Z",
+  "5bb84ed341b54e9e": "2027-01-01T23:17:29Z",
+  "1901c2b0aa43b24e": "2027-01-01T23:17:29Z",
+  "debe8cc48d5856d8": "2027-01-01T23:17:29Z"
  },
  "pool": [
   {
@@ -5924,40 +5958,68 @@
    "region": "mundo"
   },
   {
-   "id": "812e4b17031c89fd",
-   "title": "Several injured after truck explodes in New York",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-   "date": "2027-01-01T21:49:52Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "afc61d7f2605b1ba",
+   "title": "Israel aciona sirenes de alerta diante da possibilidade de lançamento de mísseis",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-sirenes-alerta.ghtml",
+   "summary": "Sirenes de alerta foram acionadas em todo o território de Israel nesta sexta-feira (1º), diante da possibilidade de lançamento de mísseis contra o país, segundo as Forças Armadas israelenses. De acordo com os militares, a medida é preventiva e tem como objetivo preparar a população para um possível ataque. Avisos com instruções também foram enviados diretamente aos celulares dos moradores. O Comando da Frente Interna orientou a população a permanecer alerta, adotar medidas de preparação e acompanhar as instruções divulgadas pelos canais oficiais. O alerta ocorre em meio a relatos de explosões ",
+   "date": "2027-01-01T23:10:35Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
    "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "797c18e8e01e59e5",
+   "title": "Irã registra explosões na capital Teerã e em demais cidades",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
+   "summary": "Explosões são registradas em Teerã, diz mídia estatal iraniana Explosões foram ouvidas em Teerã, capital do Irã, na madrugada deste sábado (2), informou a TV estatal iraniana. Enquanto isso, a agência de notícias Mehr informou que os sistemas de defesa aérea do país foram ativados logo após as detonações serem registradas na região leste da capital. Até o momento, segundo a agência Reuters, a natureza exata e a causa das explosões em Teerã permanecem incertas. Paralelamente aos relatos na capital, um repórter da TV estatal iraniana afirmou que uma área residencial foi atingida na cidade de Mas",
+   "date": "2027-01-01T22:41:39Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "f8b3550d034183bb",
+   "title": "CMN fixa em R$ 2,25 bi margem de estados e municípios",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0d3Z3BoNDFDaUZmVFBMd3RsUENMQm1pSmFsR2l5dkMzU3JVX005cnpTOHhma0cxWm93WDE1bUl1T0NlaG1uRG45TGtwUTJRWVFsa1hwOVEwMlF4RF95WXpLRE95T0tudGJsWTdXcnRvODBDTW0zQVdjNlB1UFhTdjR6TnVkMi0xT3FOcDlVTm5hb2gyVFQwT3FQN0lBTjM3VlJpQklBb0NUVWs?oc=5",
+   "summary": "CMN fixa em R$ 2,25 bi margem de estados e municípios SpaceMoney",
+   "date": "2027-01-01T22:34:30Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9b87e944391c10e2",
+   "title": "Iran renews threats to hit global economy if US strikes again",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "summary": "Iran renews threats to hit global economy if US strikes again Reuters",
+   "date": "2027-01-01T22:29:08Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   },
   {
-   "id": "f8233e434cb95d2c",
-   "title": "French police investigate new year explosion that injured dozens",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-   "date": "2027-01-01T21:27:54Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "5bb84ed341b54e9e",
+   "title": "Explosions reported in Iranian cities after Trump meets with security aides",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "summary": "Extent of explosions in Tehran and Mashhad not immediately clear Iranian state media reported explosions in Tehran and the city of Mashhad on Friday. The extent of the explosions were not immediately clear. Continue reading...",
+   "date": "2027-01-01T22:58:36Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T22:22:20Z",
+ "ultimo_ciclo": "2027-01-01T23:18:34Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T10:31:30Z",
-   "titulo": "Congresso dos EUA aprova proibição da importação de automóveis chineses; China protesta",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "g1 Economia"
-   ]
-  },
   {
    "em": "2026-12-18T11:23:29Z",
    "titulo": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
@@ -7742,13 +7804,27 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2027-01-01T23:18:31Z",
+   "titulo": "EUA e Israel lançam ataques contra Irã",
+   "veredito": "revisor",
+   "fontes": [
+    "AP News",
+    "Folha Mundo",
+    "Reuters",
+    "Valor Econômico"
+   ],
+   "problemas": [
+    "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 27,
+  "total": 29,
   "dia": "2027-01-01",
-  "hoje": 27
+  "hoje": 29
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -7817,12 +7893,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T09:19:50Z",
-   "titulo": "CVM prepara novas regras para tokens de renda fixa com vigência prevista para 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T10:19:29Z",
    "titulo": "Banco do Japão enfrenta teste político e Coreia do Sul debate mudança de sede",
@@ -10262,6 +10332,14 @@
    "problemas": [
     "[grave] corpo_pt: O sobrenome do deputado está incorreto. O material cita \"Fábio Felix\" (sem acento), mas o rascunho escreveu \"Fábio Félix\"."
    ]
+  },
+  {
+   "em": "2027-01-01T23:18:31Z",
+   "titulo": "EUA e Israel lançam ataques contra o Irã, informam autoridades",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
+   ]
   }
  ],
  "ralos": {
@@ -10269,7 +10347,7 @@
   "241600ba5ab417ea": 2
  },
  "ia_fora": {
-  "cf": "2027-01-01T00:00:00+00:00",
+  "cf": "2027-01-02T00:00:00+00:00",
   "groqf": "2027-01-02T00:00:00+00:00",
   "groq": "2027-01-02T00:00:00+00:00"
  },
@@ -11325,6 +11403,14 @@
      "fonte": "The Guardian World",
      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
      "resumo": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advis",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+     "resumo": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters",
      "rel": 7,
      "outras": []
     }
