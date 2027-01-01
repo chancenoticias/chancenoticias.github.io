@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 177,
+  "chamadas": 187,
   "com_busca": 12,
   "por": {
    "triagem|groq": [
-    111,
-    1491784,
-    319857
+    117,
+    1570303,
+    335128
    ],
    "triagem|lite": [
     3,
@@ -15,14 +15,14 @@
     6739
    ],
    "mesmo_fato|groq": [
-    10,
-    52308,
-    335
+    11,
+    57448,
+    400
    ],
    "verificar|lite": [
-    9,
-    85186,
-    11403
+    12,
+    104161,
+    14267
    ],
    "redigir|lite": [
     7,
@@ -120,9 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "1defafc19e70c6fc": "2026-12-28T16:47:25Z",
-  "de5b8478c4e2a736": "2026-12-28T16:47:25Z",
-  "dd99575a22c001f4": "2026-12-28T16:47:30Z",
   "a36f2b47663c0673": "2026-12-28T16:47:32Z",
   "7345a0cc76351349": "2026-12-28T16:47:33Z",
   "6a1a0df0cc29b6dc": "2026-12-28T16:47:34Z",
@@ -6039,7 +6036,42 @@
   "f0c5592b8e9c1fcd": "2027-01-01T16:17:34Z",
   "9805718d0a2ad6cd": "2027-01-01T16:17:34Z",
   "a0db369c3d051083": "2027-01-01T16:17:34Z",
-  "7d95a6f7658c4a1b": "2027-01-01T16:17:34Z"
+  "7d95a6f7658c4a1b": "2027-01-01T16:17:34Z",
+  "9faa3a8d4f3f593a": "2027-01-01T16:47:26Z",
+  "c6d3c1cd49c0aaff": "2027-01-01T16:47:26Z",
+  "770a0cb88dd41795": "2027-01-01T16:47:28Z",
+  "e11e272590a9abd7": "2027-01-01T16:47:28Z",
+  "e4fc35ab740fb401": "2027-01-01T16:47:28Z",
+  "aba7f746b4e8d92d": "2027-01-01T16:47:28Z",
+  "ab2a32c56d401d35": "2027-01-01T16:47:28Z",
+  "a909868129d82bbd": "2027-01-01T16:47:28Z",
+  "01f19fe1c3c6b399": "2027-01-01T16:47:28Z",
+  "880f107f3ad0f764": "2027-01-01T16:47:28Z",
+  "f230474106433842": "2027-01-01T16:47:28Z",
+  "5442891463de5172": "2027-01-01T16:47:28Z",
+  "09672e4d5b6c867d": "2027-01-01T16:47:29Z",
+  "70387ffcdffb44e5": "2027-01-01T16:47:29Z",
+  "aa176d5bf07436df": "2027-01-01T16:47:29Z",
+  "7c15db1392cc7c6c": "2027-01-01T16:47:29Z",
+  "66d2ff876037351b": "2027-01-01T16:47:29Z",
+  "a50af00ed5b436be": "2027-01-01T16:47:29Z",
+  "afa578b151ea8feb": "2027-01-01T16:47:29Z",
+  "84ccea8180d2e4db": "2027-01-01T16:47:29Z",
+  "0ef0958f9a737184": "2027-01-01T16:47:29Z",
+  "72a1ebcfc0be8386": "2027-01-01T16:47:29Z",
+  "3dd693d67ea9ba58": "2027-01-01T16:47:29Z",
+  "1edad3f2169c8987": "2027-01-01T16:47:29Z",
+  "024b09c9673522cd": "2027-01-01T16:47:29Z",
+  "6e682a935eec12dc": "2027-01-01T16:47:29Z",
+  "1f2ceea74eb0b252": "2027-01-01T16:47:29Z",
+  "90fec42a555be222": "2027-01-01T16:47:29Z",
+  "102ed38b41e05af5": "2027-01-01T16:47:29Z",
+  "0e2d3e5c6fb8690c": "2027-01-01T16:47:29Z",
+  "f6608d2b81d9cc00": "2027-01-01T16:47:29Z",
+  "cdb0999ac6a2e175": "2027-01-01T16:47:29Z",
+  "1a6fc14950bdc9dd": "2027-01-01T16:47:29Z",
+  "400ca9fc139e1a82": "2027-01-01T16:47:29Z",
+  "cf64cb849d748d46": "2027-01-01T16:47:32Z"
  },
  "pool": [
   {
@@ -6079,36 +6111,20 @@
    "region": "brasil"
   },
   {
-   "id": "56b4b6f979882e5c",
-   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-   "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
-   "date": "2027-01-01T15:50:38Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
+   "id": "880f107f3ad0f764",
+   "title": "Resultados eleitorais históricos levam novas figuras ao poder nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUTZWNXhLcnZEMVFhQmZBNFpWbWFWTVhoWFY2dzZBTmQ5NUtiMHk3ZElyLVV2RHlrc3RRRlh1dGk3bnB1QUpPdWhWTVJwVG1oM0pnamlNZTEtVXRaQXdCUkVrVGs5Y2RidjRTMnBtRzh2aG5BbFUyTnNGUGF0WFluUGEzM2dDYkRaOGxEWUZwMDJsUTFVakVvNDNMWUJIT3RZN2hFTndScWJyalJ2b3N5OUVwTVB4WS1MUUVramppTnnSAc8BQVVfeXFMTlY1aldLa1dhWjR5U2JXUDluaFhJUV9ZSjVpTHl3RzczY2VzbHRWbUlOZVlHOFF5WUllbmpXcV95bDdmSEp4MDItVDRyTC1kMzVWcGJqSGFOYndSQ2lhX3lISHFZQVJNTFJMMXp4Vy1PSVY1MTV2MWZMSExyVE5JSWM0akpzd1g4WUtmWHAya3ZhbWpyZ0FOdEFwTDV4Z2h1blpVN2NrYkUtQTdIanZURmJiNlgwLVk2emtrSGQ4a2t4d2tGYmpORllxTUhUMldn?oc=5",
+   "summary": "Resultados eleitorais históricos levam novas figuras ao poder nos EUA Valor Econômico",
+   "date": "2027-01-01T16:19:19Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T16:21:56Z",
+ "ultimo_ciclo": "2027-01-01T16:50:16Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T09:03:43Z",
-   "titulo": "Qualcomm confirms job cuts amid smartphone chip slump",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-18T09:05:14Z",
-   "titulo": "Governo tentou adiar auditorias da CGU sobre falhas em Pé-de-Meia e Cozinha Solidária por risco eleitoral",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Folha Poder"
-   ]
-  },
   {
    "em": "2026-12-18T09:15:04Z",
    "titulo": "Irã usa bilhões em ouro para escapar do “estrangulamento financeiro” de Trump",
@@ -7882,13 +7898,29 @@
    "fontes": [
     "SpaceMoney"
    ]
+  },
+  {
+   "em": "2027-01-01T16:49:28Z",
+   "titulo": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
+  },
+  {
+   "em": "2027-01-01T16:49:31Z",
+   "titulo": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 19,
+  "total": 20,
   "dia": "2027-01-01",
-  "hoje": 19
+  "hoje": 20
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -10398,7 +10430,7 @@
   }
  ],
  "ralos": {
-  "a550f68e41945d57": 1
+  "a550f68e41945d57": 2
  },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
@@ -11678,6 +11710,14 @@
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
      "resumo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 Portal Terra da Luz",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Ações europeias superam EUA em 2026, mas dólar limita ganhos",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
+     "resumo": "Ações europeias superam EUA em 2026, mas dólar limita ganhos SpaceMoney",
+     "rel": 5,
      "outras": []
     }
    ],
