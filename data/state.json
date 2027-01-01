@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 145,
-  "com_busca": 8,
+  "chamadas": 161,
+  "com_busca": 10,
   "por": {
    "triagem|groq": [
-    100,
-    1342132,
-    287476
+    106,
+    1423612,
+    305161
    ],
    "triagem|lite": [
     2,
@@ -15,19 +15,19 @@
     4786
    ],
    "mesmo_fato|groq": [
-    4,
-    21915,
-    80
+    7,
+    37145,
+    185
    ],
    "verificar|lite": [
-    7,
-    66257,
-    8337
+    8,
+    75313,
+    9749
    ],
    "redigir|lite": [
-    5,
-    200920,
-    19830
+    6,
+    239359,
+    25468
    ],
    "ampliar|lite": [
     4,
@@ -35,14 +35,14 @@
     8579
    ],
    "revisar|cf": [
-    6,
-    209470,
-    9185
+    7,
+    246936,
+    9280
    ],
    "verificar|cf": [
-    5,
-    48803,
-    8263
+    7,
+    67183,
+    12079
    ],
    "redigir|cf": [
     5,
@@ -120,38 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "1c6bb45ff0ce556e": "2026-12-28T15:17:30Z",
-  "dfc2032018846442": "2026-12-28T15:17:30Z",
-  "5b799f28bb3fb3ef": "2026-12-28T15:17:30Z",
-  "2b1c43803b429a64": "2026-12-28T15:17:30Z",
-  "a4a83c2d8f6718fb": "2026-12-28T15:17:30Z",
-  "c59bab85d6063917": "2026-12-28T15:17:30Z",
-  "6de6868e4b31bc71": "2026-12-28T15:17:30Z",
-  "0542c3bc92967342": "2026-12-28T15:17:30Z",
-  "818acd3ca1e64d39": "2026-12-28T15:17:30Z",
-  "1502369ef4cb9531": "2026-12-28T15:17:31Z",
-  "aec7c910c1bfa27d": "2026-12-28T15:17:31Z",
-  "fcbbf39635335b59": "2026-12-28T15:17:31Z",
-  "99a5ef835d0299dc": "2026-12-28T15:17:32Z",
-  "90969c44dc2da27d": "2026-12-28T15:17:32Z",
-  "098b9e38eb585a90": "2026-12-28T15:17:32Z",
-  "001932d87db1651a": "2026-12-28T15:17:32Z",
-  "5eb98f782d8a2dc6": "2026-12-28T15:17:32Z",
-  "e3cc5c5b2aa8d27c": "2026-12-28T15:17:32Z",
-  "c959419db0fd2f2e": "2026-12-28T15:17:32Z",
-  "702c96f4ef7a1b29": "2026-12-28T15:17:33Z",
-  "af3b670293cb8e43": "2026-12-28T15:17:33Z",
-  "f6965727d8e5274d": "2026-12-28T15:17:34Z",
-  "0a13a6200f15d3f1": "2026-12-28T15:17:34Z",
-  "8367ed07610c39f2": "2026-12-28T15:17:35Z",
-  "87877baf890610d8": "2026-12-28T15:47:24Z",
-  "9b95a250ca40518a": "2026-12-28T15:47:24Z",
-  "6ed9eeb37cc3cdd5": "2026-12-28T15:47:27Z",
-  "58613485f1201a82": "2026-12-28T15:47:29Z",
-  "6299d5f59c620b3c": "2026-12-28T15:47:29Z",
-  "7a514b90641e9b8e": "2026-12-28T15:47:29Z",
-  "0f2c12e6ce79dfd8": "2026-12-28T15:47:31Z",
-  "4ae1fa7a03901213": "2026-12-28T15:47:31Z",
   "e85511a5dcf27191": "2026-12-28T15:47:32Z",
   "f6882ccc2dce1a3b": "2026-12-28T15:47:32Z",
   "1cd2cb8889cce496": "2026-12-28T15:47:32Z",
@@ -6084,7 +6052,42 @@
   "59cf1dcb6ae87749": "2027-01-01T15:17:30Z",
   "0161445434117326": "2027-01-01T15:17:30Z",
   "d363c539218ea8d1": "2027-01-01T15:17:30Z",
-  "c11d93ba31582234": "2027-01-01T15:17:30Z"
+  "c11d93ba31582234": "2027-01-01T15:17:30Z",
+  "b8032a2942a87342": "2027-01-01T15:47:18Z",
+  "6f93a5f352ae322f": "2027-01-01T15:47:18Z",
+  "99211747c4a69de8": "2027-01-01T15:47:18Z",
+  "4560ff50b6ad6a49": "2027-01-01T15:47:26Z",
+  "98f1ce5f81bde1ab": "2027-01-01T15:47:28Z",
+  "570557d519e0b3f3": "2027-01-01T15:47:28Z",
+  "ddf52ae3d5e4d3ec": "2027-01-01T15:47:28Z",
+  "356dc427709ba726": "2027-01-01T15:47:28Z",
+  "30f10ada1030b16d": "2027-01-01T15:47:28Z",
+  "cc576a0c9e22e314": "2027-01-01T15:47:28Z",
+  "bf37fb222d8b3c91": "2027-01-01T15:47:28Z",
+  "9f03be4056b4f0b7": "2027-01-01T15:47:28Z",
+  "ee475222cd52b3e6": "2027-01-01T15:47:28Z",
+  "509ae9ac6c6ba41d": "2027-01-01T15:47:29Z",
+  "da23439cd2a3582a": "2027-01-01T15:47:29Z",
+  "87774509152143b9": "2027-01-01T15:47:29Z",
+  "d288334ad2269f0d": "2027-01-01T15:47:29Z",
+  "119d22d0936172fa": "2027-01-01T15:47:29Z",
+  "a550f68e41945d57": "2027-01-01T15:47:29Z",
+  "ec99ecfad4393d3c": "2027-01-01T15:47:29Z",
+  "a6644ed9ad02c920": "2027-01-01T15:47:29Z",
+  "f8ebe6eb58dd9ff8": "2027-01-01T15:47:29Z",
+  "1b7eeac22e34f29b": "2027-01-01T15:47:29Z",
+  "36786c0f811e5246": "2027-01-01T15:47:29Z",
+  "8cfc0430d367727c": "2027-01-01T15:47:29Z",
+  "41c9bec77bbc8a8e": "2027-01-01T15:47:29Z",
+  "84c550495ed99dc0": "2027-01-01T15:47:29Z",
+  "6d3204ec9e5ec507": "2027-01-01T15:47:29Z",
+  "7733ffb24d170964": "2027-01-01T15:47:30Z",
+  "e51fe4665dfc9d95": "2027-01-01T15:47:30Z",
+  "45cfb516f509ba8d": "2027-01-01T15:47:31Z",
+  "373e716566ca93a7": "2027-01-01T15:47:31Z",
+  "036cbc52a8fcb01e": "2027-01-01T15:47:31Z",
+  "abcdc15b65a8f087": "2027-01-01T15:47:31Z",
+  "297b78062d696965": "2027-01-01T15:47:31Z"
  },
  "pool": [
   {
@@ -6112,11 +6115,35 @@
    "region": "mundo"
   },
   {
-   "id": "6d4f9bb2bea5db94",
-   "title": "Relatório da PF aponta ocultação de recursos no BMP Money",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZFE2ZzUzRXVpRXhnQ1pRTzZjeDIwaVZXZTFMbVhPZ2tvTDd1clc4S1RTT2pyaDJNTWJsUmxDNDN2WGJDeTR5d24yeGRPRFkzOThZVk9uWFRpUkxscDZpV1FXbnFIUkZjYm43c2s1SWVBajdCenZjWmdB?oc=5",
-   "summary": "Relatório da PF aponta ocultação de recursos no BMP Money SpaceMoney",
-   "date": "2027-01-01T14:32:00Z",
+   "id": "98f1ce5f81bde1ab",
+   "title": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições",
+   "link": "https://www.infomoney.com.br/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
+   "summary": "O presidente americano, Donald Trump, afirmou na noite de Ano-Novo que imagina que a família Castro deixará Cuba The post Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições appeared first on InfoMoney .",
+   "date": "2027-01-01T15:47:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cc576a0c9e22e314",
+   "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0Z4RGJ1VEhUQnpqU2U5aDlNM0lhQ2lWWkdNN1h4MzZzUWZCSWZaUXR0dmRJQ3gyY3IzTUlpYTBzYVRFMDREaEV2MnlDaFp6VW5CMjdWWFZ6elJhWXVmc0x6MVNsazZiQ0dtb2dWVzBTZjRwM2J6YmlZRVdWTGFfQ3k0dEk5ZnZDMHZHa1BpcWEyMzIxT19uOVBoMGtFcGh2eXkzeDY5bDEwa2UxODdYVC1USVdEVk9zT25jczdn0gHMAUFVX3lxTE8ybmpCR05SaG5LanhJbXhDaTRwNkNIa1owQjRvc3lTYk0yUWNEWDFndWNwSFFkTDhXTUZBNWRLTUJOVXZFQlByVFdleEFUZjl3SW9Rd0tjUVRvY1dmZVgxVHU3a3QyNGZCbXZTaEItamhPbGtGa3hqdTdZQWRRYjh2dW5MSFpISkRfNG50bnZsbzkzNnQ0Qko0Z2tqVk9iQmJ2VURaMTJxZThac0FLWGFZdXBSazV4NDhNaWtHbHpCMTBYR3lyd2puUWhXaw?oc=5",
+   "summary": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira Valor Econômico",
+   "date": "2027-01-01T15:27:20Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "87774509152143b9",
+   "title": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1BEMXJTNmduSWdWajJHcGpZaDNvWWgxa3ZSOEVPLThRSDdjS1NvR1VkdFg4QXF0cGFFX2FBTFBzMlMyVGJiNzVIdDVJc3dJUUxfSkZMYjdaZlpoUU1HaWV4N0lkZVM1OWZ3SXpCNWFUNkZQdEVLYVF0OWlNdWNYenlCaDE?oc=5",
+   "summary": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS SpaceMoney",
+   "date": "2027-01-01T15:38:57Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6124,40 +6151,32 @@
    "region": "brasil"
   },
   {
-   "id": "db3000f56f56106c",
-   "title": "Historic election gains put new faces in power as Congress convenes",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
-   "summary": "Historic election gains put new faces in power as Congress convenes Reuters",
-   "date": "2027-01-01T14:42:32Z",
+   "id": "a550f68e41945d57",
+   "title": "Matopiba sob estresse hídrico põe a soja 2026/27 em risco",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xUkZGbDEzSnB3ZExTLWIyTDV2azhjOC1nU01XNFBjSjFWakhnMDBmZFptY0NDR3NGRFViZHg2LTFqRmJfQWdsaXNpYk9CYi12c0pnT3A1SmFDUVlPU01TSVpVU3k2MU9fNnpfNmxnU3I5cEpWZG9mblQ5UQ?oc=5",
+   "summary": "Matopiba sob estresse hídrico põe a soja 2026/27 em risco SpaceMoney",
+   "date": "2027-01-01T15:27:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f8ebe6eb58dd9ff8",
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
+   "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+   "date": "2027-01-01T14:07:09Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "f382961dbfc6601e",
-   "title": "‘Sunshine Saturday’: Britons’ holiday plans clouded by Iran war, AI and climate crisis",
-   "link": "https://www.theguardian.com/business/2027/jan/01/sunshine-saturday-britons-holiday-plans-iran-war-ai-prices",
-   "summary": "Dubai bookings plummet and prices cut for Turkey, Egypt and the Middle East – but almost a quarter of people plan no holiday this year, study finds British holidaymakers will find world events increasingly hard to leave behind this year, industry figures suggest, as the Iran war, the march of AI and the climate crisis influence where they go away. As the travel industry gears up for “Sunshine Saturday”, one of the busiest days of the year for booking trips, experts say Dubai has plummeted in popularity since the war began, while other Middle East resorts cut prices in an attempt lure more visi",
-   "date": "2027-01-01T15:00:22Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T15:22:24Z",
+ "ultimo_ciclo": "2027-01-01T15:52:03Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T08:50:19Z",
-   "titulo": "Italy probes utility Enel over disconnection of non-paying customers",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-18T09:03:22Z",
    "titulo": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
@@ -7940,13 +7959,21 @@
    "fontes": [
     "Reuters"
    ]
+  },
+  {
+   "em": "2027-01-01T15:50:57Z",
+   "titulo": "Restrições dos EUA a chips destinados à China devem virar lei, elevando risco de novas tensões comerciais",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 13,
+  "total": 16,
   "dia": "2027-01-01",
-  "hoje": 13
+  "hoje": 16
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8015,12 +8042,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T01:18:51Z",
-   "titulo": "Bolsas asiáticas fecham em alta, com atenção a inflação e riscos ligados à Nvidia",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T01:19:10Z",
    "titulo": "Dólar recua de máximas, mas mantém sustentação com recesso de fim de ano",
@@ -10453,9 +10474,18 @@
     "[grave] contexto_pt: A parte que indica que a política de correção é baseada em inflação e crescimento econômico não está confirmada pelas fontes.",
     "[grave] contexto_en: A explicação sobre base da política de correção (inflação e crescimento econômico) não tem suporte nas fontes."
    ]
+  },
+  {
+   "em": "2027-01-01T15:50:57Z",
+   "titulo": "EUA: Restrições a chips para a China devem virar lei com Trump",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
- "ralos": {},
+ "ralos": {
+  "cc576a0c9e22e314": 1,
+  "a550f68e41945d57": 1
+ },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
   "groqf": "2026-12-31T00:00:00+00:00",
@@ -11749,6 +11779,14 @@
      "outras": [
       "Valor Econômico"
      ]
+    },
+    {
+     "titulo": "Historic election gains put new faces in power as Congress convenes",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+     "resumo": "Historic election gains put new faces in power as Congress convenes Reuters",
+     "rel": 5,
+     "outras": []
     }
    ]
   }
