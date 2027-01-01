@@ -1,18 +1,18 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 235,
+  "chamadas": 243,
   "com_busca": 14,
   "por": {
    "triagem|groq": [
-    146,
-    1959885,
-    420096
+    151,
+    2027342,
+    434896
    ],
    "triagem|lite": [
-    3,
-    38600,
-    6739
+    4,
+    51226,
+    8774
    ],
    "mesmo_fato|groq": [
     18,
@@ -20,9 +20,9 @@
     720
    ],
    "verificar|lite": [
-    15,
-    136219,
-    19330
+    16,
+    142407,
+    20142
    ],
    "redigir|lite": [
     9,
@@ -58,6 +58,11 @@
     2,
     56586,
     186
+   ],
+   "mesmo_fato|lite": [
+    1,
+    5156,
+    20
    ]
   }
  },
@@ -120,80 +125,6 @@
   "offset": 196882057
  },
  "seen": {
-  "c81297f70ff54630": "2026-12-28T19:47:34Z",
-  "8afccde86302b249": "2026-12-28T19:47:34Z",
-  "5f5f42665650f766": "2026-12-28T19:47:34Z",
-  "f651e79355dc954c": "2026-12-28T19:47:34Z",
-  "03b6b1002847b76e": "2026-12-28T19:47:36Z",
-  "582051e35f2d9f13": "2026-12-28T19:47:36Z",
-  "06362bac1bbe96dd": "2026-12-28T19:47:36Z",
-  "9551fb58708ec3d8": "2026-12-28T19:47:36Z",
-  "b4993f70c713b7ed": "2026-12-28T19:47:36Z",
-  "0e548d7dccf2ce2c": "2026-12-28T19:47:37Z",
-  "36aded997e20ce97": "2026-12-28T19:47:37Z",
-  "76f535aa532ccbe2": "2026-12-28T19:47:37Z",
-  "fd48e976e882c075": "2026-12-28T19:47:37Z",
-  "b15e0f5fc56411e0": "2026-12-28T19:47:37Z",
-  "99ea816f94932859": "2026-12-28T19:47:37Z",
-  "e687f55562e34aa9": "2026-12-28T19:47:37Z",
-  "31c841a205693d8f": "2026-12-28T19:47:37Z",
-  "0a38f35c4b0a83a6": "2026-12-28T19:47:37Z",
-  "7cf5723212abbfdf": "2026-12-28T19:47:37Z",
-  "e432a0313c3d26ed": "2026-12-28T19:47:37Z",
-  "e661c8a4c970c866": "2026-12-28T19:47:38Z",
-  "3c8296eea6766dfe": "2026-12-28T19:47:38Z",
-  "4417b112a0b23e54": "2026-12-28T19:47:38Z",
-  "54e7075e0126217f": "2026-12-28T19:47:38Z",
-  "5e1c6d810b7d77ad": "2026-12-28T19:47:38Z",
-  "4be4570b41888828": "2026-12-28T19:47:38Z",
-  "ee21cd25361e1849": "2026-12-28T19:47:38Z",
-  "6f42dd69c8c14ae4": "2026-12-28T19:47:39Z",
-  "5f61bcd3729321e2": "2026-12-28T19:47:39Z",
-  "968578507f8ec0de": "2026-12-28T19:47:39Z",
-  "b2ae056f78b42209": "2026-12-28T19:47:39Z",
-  "5a874ff2a6e6cbb4": "2026-12-28T19:47:40Z",
-  "477a8ba0e33a8c5d": "2026-12-28T19:47:40Z",
-  "08a02b8bd985b4a8": "2026-12-28T19:47:40Z",
-  "eaf8ec9735250022": "2026-12-28T20:17:23Z",
-  "355c9cfe894874f8": "2026-12-28T20:17:26Z",
-  "d953518d93dd612b": "2026-12-28T20:17:30Z",
-  "24a52e792008c470": "2026-12-28T20:17:30Z",
-  "7b861bb7509727f7": "2026-12-28T20:17:33Z",
-  "0b713e141058ec3a": "2026-12-28T20:17:33Z",
-  "c9aba212b2cbe316": "2026-12-28T20:17:33Z",
-  "4a200644db69000e": "2026-12-28T20:17:33Z",
-  "74c3f4dd5c30c358": "2026-12-28T20:17:33Z",
-  "423f96c057b733cd": "2026-12-28T20:17:33Z",
-  "87b26014c75d08c9": "2026-12-28T20:17:33Z",
-  "1609e1abff1b3afa": "2026-12-28T20:17:33Z",
-  "3f7b207daad87911": "2026-12-28T20:17:33Z",
-  "12163fa0edb1da3b": "2026-12-28T20:17:33Z",
-  "a5cf731cffd9f1d0": "2026-12-28T20:17:34Z",
-  "bd30bb0147f8a4d5": "2026-12-28T20:17:34Z",
-  "710cc2d5a19f4de6": "2026-12-28T20:17:34Z",
-  "b64e068a8f03c941": "2026-12-28T20:17:34Z",
-  "a8b1b73b392b7613": "2026-12-28T20:17:34Z",
-  "3a202170b83ef1cb": "2026-12-28T20:17:34Z",
-  "a0a5a1b51a4a58e9": "2026-12-28T20:17:34Z",
-  "073457ac5ea376fc": "2026-12-28T20:17:34Z",
-  "56989a43a669da19": "2026-12-28T20:17:34Z",
-  "88ea108eb8c9368c": "2026-12-28T20:17:34Z",
-  "6f00cc3da3c7dc00": "2026-12-28T20:17:34Z",
-  "5c1d3c446828ceb2": "2026-12-28T20:17:34Z",
-  "c2374387b75e77e3": "2026-12-28T20:17:34Z",
-  "786c12948a87c3b3": "2026-12-28T20:17:34Z",
-  "13209e456096c9ac": "2026-12-28T20:17:34Z",
-  "4d75b771a000b492": "2026-12-28T20:17:34Z",
-  "770e496cfe29dc79": "2026-12-28T20:17:34Z",
-  "3d737ac08fe7af79": "2026-12-28T20:17:34Z",
-  "09854635b55283b3": "2026-12-28T20:17:34Z",
-  "745f49d75043dd64": "2026-12-28T20:17:34Z",
-  "1728eb2cedd49ff3": "2026-12-28T20:17:34Z",
-  "b20e506e62a45176": "2026-12-28T20:17:34Z",
-  "63a912df6f4e7567": "2026-12-28T20:17:34Z",
-  "1b7beba5670f9add": "2026-12-28T20:17:34Z",
-  "1ac47531d6bd1d99": "2026-12-28T20:17:37Z",
-  "317fe3b1a0137f5e": "2026-12-28T20:17:37Z",
   "b6eb3f2684962591": "2026-12-28T20:47:23Z",
   "4b23e5a949e25b38": "2026-12-28T20:47:23Z",
   "1c3e156bdf5ca2a5": "2026-12-28T20:47:23Z",
@@ -5943,7 +5874,34 @@
   "e00fa8ac76dd50a8": "2027-01-01T19:47:29Z",
   "c61786dbb891ab5c": "2027-01-01T19:47:30Z",
   "43211e277d4f5b36": "2027-01-01T19:47:30Z",
-  "6e393017d0b10fee": "2027-01-01T19:47:30Z"
+  "6e393017d0b10fee": "2027-01-01T19:47:30Z",
+  "fbab68535b05b3d3": "2027-01-01T20:17:39Z",
+  "0fa447a6a6aada6e": "2027-01-01T20:17:39Z",
+  "bd31fee0e7a16a8b": "2027-01-01T20:17:44Z",
+  "4cd1e5e01421bed4": "2027-01-01T20:17:47Z",
+  "b3a55e6caaeb16a5": "2027-01-01T20:17:48Z",
+  "3e2620288e436aa6": "2027-01-01T20:17:48Z",
+  "ef9da43a80f9bcd7": "2027-01-01T20:17:48Z",
+  "457666aeca0d4a35": "2027-01-01T20:17:48Z",
+  "f880adacdbb2175a": "2027-01-01T20:17:48Z",
+  "ae44a08b3a11277d": "2027-01-01T20:17:49Z",
+  "2ab497eb095b9cfe": "2027-01-01T20:17:49Z",
+  "a6cb93b41d638c5d": "2027-01-01T20:17:49Z",
+  "bb37262d47d6f0fd": "2027-01-01T20:17:49Z",
+  "59f06a585f7ec998": "2027-01-01T20:17:49Z",
+  "094ca52cfbc4a881": "2027-01-01T20:17:49Z",
+  "aee8fa9023d44bf6": "2027-01-01T20:17:49Z",
+  "e7e41e561e406199": "2027-01-01T20:17:49Z",
+  "bdf151c5614985bc": "2027-01-01T20:17:49Z",
+  "7bdf3c1e99daf185": "2027-01-01T20:17:49Z",
+  "a4b077297907eec8": "2027-01-01T20:17:49Z",
+  "bcfa035eecb897c2": "2027-01-01T20:17:49Z",
+  "3f60d620ccef4906": "2027-01-01T20:17:49Z",
+  "06f16eaaf9372277": "2027-01-01T20:17:49Z",
+  "c2089071dfc86acc": "2027-01-01T20:17:49Z",
+  "c40118b12ef1fb95": "2027-01-01T20:17:49Z",
+  "271e063be79f9cfb": "2027-01-01T20:17:51Z",
+  "83ff28f5888903f1": "2027-01-01T20:17:51Z"
  },
  "pool": [
   {
@@ -5959,30 +5917,6 @@
    "region": "brasil"
   },
   {
-   "id": "a18a217e2938d7e5",
-   "title": "CMN posterga checagem de desmate no crédito rural",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWNyU1RJTHpiMUt5YmNOY0tTX0FQZHBXYS1LRU9vc2xMaU9oQ1FHVjFqUW9Qdks2MFZId1EwbEs1MHl6UUthZkVZQWxIR2dyUnRDaUh1TWNhZC1zbkNSR1R6aWg1R296N3RFU0FJZmNGdkJOQ0wwRmNDd0ZYbXRpWnpXRGs?oc=5",
-   "summary": "CMN posterga checagem de desmate no crédito rural SpaceMoney",
-   "date": "2027-01-01T18:38:57Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "08cc070486ae1722",
-   "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/rubio-x-vance-o-que-o-ataque-a-cuba-projeta-para-a-sucessao-de-trump.ghtml",
-   "summary": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump Getty Images via BBC O secretário de Estado Marco Rubio foi uma das figuras de destaque ao lado do presidente Donald Trump enquanto os dois explicavam e defendiam a decisão dos Estados Unidos de atacar Cuba. Em uma conversa com jornalistas na manhã de segunda-feira (28/12), poucas horas depois do bombardeio de instalações no porto de Havana, Rubio repetiu a justificativa de Trump e disse que era intolerável que um \"regime perigoso\", a cerca de 145 km da Flórida, tivesse armas que, segundo ele, seriam capazes de ameaçar os in",
-   "date": "2027-01-01T18:54:20Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "51845f96a8152f5d",
    "title": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXFILU1nRG1LM0tTTHJQVTdGdDNyZm5LSm1ZVWtlN01DMGk1c1d0SV9oR0stOURlT1RKTGZHdTNOWEJiVDB4blBSSE1BSUJ5bnoyanZpNjVIUHUxN2g2ME10TmxSNnZ1Q1VPYW5Fa1AtV3ZaTkdsanhaY0lJZUt6Mw?oc=5",
@@ -5995,18 +5929,6 @@
    "region": "brasil"
   },
   {
-   "id": "bfe5160dffc37777",
-   "title": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/cuba-reconhece-programa-de-drones-para-defesa-mas-nega-ameaca-aos-eua.shtml",
-   "summary": "Cuba reconheceu nesta sexta-feira (1º) que fabricava drones militares de caráter defensivo nas instalações bombardeadas pelos Estados Unidos , mas negou representar uma ameaça a Washington. A declaração ocorre em meio à incerteza sobre a possibilidade de novos ataques americanos. Leia mais (01/01/2027 - 16h24)",
-   "date": "2027-01-01T19:24:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "b6e77b64c4570706",
    "title": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVlndVh0TzZLMTVha1ZPVHgtTzdjbGhGYS1FLXhYZXRiLU9VTm0wWHltdkw4bzNSNkM0RnVkN3FkbmYxUU1idS1RVDBsUkpKRDdQVG5fU2hGNV9hRTRiYTlNVTNtRTlFTEEtc3Q5RE9zZEVaVGFEQ2ZYeEdFYmJ1d2FPM3RoTUNmaG5nUE1GY29LNVRVdng2TlZHenhhOFozQks5M2dQSXhpN2hQaXlxN1RqWXNpQ3c2bnotUjR2emJNMzlKYkNHaFplOUhUWkhUSDNzSzZ0TVl1Z9IB6AFBVV95cUxNVnR6cGF2Q0x6OG53VHY2bTc3cHRobHV5UXV0QjctS1VMRDBwY3dscFV3bDJzazZsZTJyemEwVFQ2cFZ1Rm5MUDNVQWk3V214UDB4Nk5qalNDTl9OTGo4Z1QwbUdERkpBTVQwQU9EbnpHb0lJVnpTTjJPVFFicEVhUkc4a2ZFRTc5X0NvelpkdkI0N2hGRE9BNnRjUXNjQS1IT2pLUmZCYkk5NjhlTExPeVlydDlrRnV3VWxyRjR4ZktJaGFwQm1vaDVXb2VkOWRSY3o4Q2NRWTUxcy1NRHpIcnE0LWFDYy11?oc=5",
@@ -6014,18 +5936,6 @@
    "date": "2027-01-01T19:11:44Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "664638d0d1992f21",
-   "title": "Tesla fecha 2026 em queda de 13,3% apesar de mais vendas",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd01nY3RMcWtWUDZzcDBuNkF6dC1yRmFoOGpHa3F0ZXB3VlczZXJDa0hOM3VqWEFiTjFMMUlwX1d6bWdNQ0R6bWRkZHFhZUZXME9PNzBrQktQRjVpY3ExdHBIaDA4RXh0QXNSdUFMN1F2TlBxT25xcEpONDBFWHljX09ReU5fZw?oc=5",
-   "summary": "Tesla fecha 2026 em queda de 13,3% apesar de mais vendas SpaceMoney",
-   "date": "2027-01-01T19:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -6041,18 +5951,22 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "457666aeca0d4a35",
+   "title": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOUdndjlDeTVPQzJpZjVjSXMwRzJkaWV2VlpvRjliblh3RHl3b2FHbEhWQnRBakFFdm9yaTNFX25OQW5VRmY0RU1qQTJzUmR2WVdCTmJFTkswd1RhOGZSSi10SU1Cd0l4bEd5bm5EWFRXeFNwS2JUbm95V3QtNzBzNTNyUEhHTndlV29YVzB0cFg5UGZ1bHlBQ2FMRlE3clltSWdrN1dZb1ZTeVh5YWtqY3hGUmJzYTB5eTZ2UldIQ3V3Z3JOS3A2WjVmS1BFV2pPb3pJ0gHiAUFVX3lxTE9NWjNRMVVYYVFjTlBnZmN0ZkpXYTB1d2M2NkwxOXVfVmlKalIyTmd1MkdRdF8zNm9oaGhrMTJsWDR2c2dQME5zbEVsdDZ0SnlITUdIMThhSDRfSVRLejJyVFFhVVNCcFdRVWhrTmY4STJNTndyOEdVcEd5cVh6ZmxCSGdWYkEzdTVZSmk4SUdYLU40UldVdmhLOThpZzl1RVUyTWxva1BEczlxM3BteHljR1Q2bnNmUVR6SU1MTG9nbkhjdmtYa0xjRWdVMGdlbWZhWWw3NDgwcWd0YkRkU25Lc1E?oc=5",
+   "summary": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag Valor Econômico",
+   "date": "2027-01-01T20:05:57Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T19:49:14Z",
+ "ultimo_ciclo": "2027-01-01T20:20:26Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T09:15:04Z",
-   "titulo": "Irã usa bilhões em ouro para escapar do “estrangulamento financeiro” de Trump",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "InfoMoney"
-   ]
-  },
   {
    "em": "2026-12-18T09:15:11Z",
    "titulo": "Fechamento de 300 lojas da Casas Bahia coloca R$ 7,5 bi em vendas em disputa, diz XP",
@@ -7833,6 +7747,14 @@
    "veredito": "nao_confirmado",
    "fontes": [
     "Reuters"
+   ]
+  },
+  {
+   "em": "2027-01-01T20:20:26Z",
+   "titulo": "CMN posterga checagem de desmate no crédito rural",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "SpaceMoney"
    ]
   }
  ],
@@ -10358,7 +10280,7 @@
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
   "groqf": "2026-12-31T00:00:00+00:00",
-  "groq": "2027-01-01T00:00:00+00:00"
+  "groq": "2027-01-02T00:00:00+00:00"
  },
  "giro": {
   "2026-12-30": {
@@ -11754,6 +11676,14 @@
      "outras": [
       "Folha Poder"
      ]
+    },
+    {
+     "titulo": "Licença-paternidade de 10 dias já vale com custeio da Previdência",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNXQ0OTJhV3JzQk1kcUh4WXYtXy0xNE5UMUg3UXF2YWhJZ0RrRjRNMVNCVThrLVlHSVpweEItZmxjMm9zenRzc3BoQmg5aVF5OW5GZWh2T0xmSEE1clJEMUlVb2xEM1h5VU8yczFlQTl6bmFLZ1dOYWFGUGw?oc=5",
+     "resumo": "Licença-paternidade de 10 dias já vale com custeio da Previdência SpaceMoney",
+     "rel": 6,
+     "outras": []
     }
    ]
   }
