@@ -1,48 +1,48 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 161,
-  "com_busca": 10,
+  "chamadas": 177,
+  "com_busca": 12,
   "por": {
    "triagem|groq": [
-    106,
-    1423612,
-    305161
+    111,
+    1491784,
+    319857
    ],
    "triagem|lite": [
-    2,
-    26036,
-    4786
+    3,
+    38600,
+    6739
    ],
    "mesmo_fato|groq": [
-    7,
-    37145,
-    185
+    10,
+    52308,
+    335
    ],
    "verificar|lite": [
-    8,
-    75313,
-    9749
+    9,
+    85186,
+    11403
    ],
    "redigir|lite": [
-    6,
-    239359,
-    25468
+    7,
+    275192,
+    31140
    ],
    "ampliar|lite": [
-    4,
-    117895,
-    8579
+    5,
+    145351,
+    11341
    ],
    "revisar|cf": [
-    7,
-    246936,
-    9280
+    8,
+    281789,
+    9373
    ],
    "verificar|cf": [
-    7,
-    67183,
-    12079
+    8,
+    74867,
+    14190
    ],
    "redigir|cf": [
     5,
@@ -120,83 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "e85511a5dcf27191": "2026-12-28T15:47:32Z",
-  "f6882ccc2dce1a3b": "2026-12-28T15:47:32Z",
-  "1cd2cb8889cce496": "2026-12-28T15:47:32Z",
-  "f75b7dc723b4cf99": "2026-12-28T15:47:32Z",
-  "d785a98003c30f26": "2026-12-28T15:47:32Z",
-  "b26c3ffb0c60aca4": "2026-12-28T15:47:32Z",
-  "88bad38771a012cc": "2026-12-28T15:47:32Z",
-  "c9dc6f1347b58785": "2026-12-28T15:47:32Z",
-  "aec1bdce97b107e7": "2026-12-28T15:47:32Z",
-  "f4b8388a7264b280": "2026-12-28T15:47:32Z",
-  "db6d802a54d8bf82": "2026-12-28T15:47:32Z",
-  "c9bf48ed096239dc": "2026-12-28T15:47:32Z",
-  "037650622137de80": "2026-12-28T15:47:32Z",
-  "b321cad5ac37f897": "2026-12-28T15:47:32Z",
-  "8b21a3b9f418df24": "2026-12-28T15:47:32Z",
-  "5c381d0dd3e9d5ca": "2026-12-28T15:47:33Z",
-  "1dcb8ef390156822": "2026-12-28T15:47:33Z",
-  "ad774068997eb2a9": "2026-12-28T15:47:33Z",
-  "644daf1968e77ef9": "2026-12-28T15:47:33Z",
-  "88d49a9daa87716f": "2026-12-28T15:47:33Z",
-  "1a7b013ead9856e4": "2026-12-28T15:47:33Z",
-  "40d95eb73213739d": "2026-12-28T15:47:33Z",
-  "192548978424359a": "2026-12-28T15:47:34Z",
-  "fd853ac15821c607": "2026-12-28T15:47:34Z",
-  "9f69de1429f5b23f": "2026-12-28T15:47:34Z",
-  "e459360adddf330b": "2026-12-28T15:47:34Z",
-  "5f6b6d75c9291316": "2026-12-28T15:47:34Z",
-  "d4ff398549d6fdd9": "2026-12-28T15:47:34Z",
-  "61b1582b8436f526": "2026-12-28T15:47:34Z",
-  "96590d72d03df551": "2026-12-28T15:47:34Z",
-  "684eb7fb724e1e9c": "2026-12-28T15:47:34Z",
-  "ac01c650795d886f": "2026-12-28T15:47:34Z",
-  "4a72767ec6dd4457": "2026-12-28T15:47:34Z",
-  "d9a376525258f053": "2026-12-28T15:47:34Z",
-  "7f715988f5c20bbc": "2026-12-28T15:47:34Z",
-  "e000314caeb5b4de": "2026-12-28T15:47:34Z",
-  "29aa499d80c0c620": "2026-12-28T15:47:36Z",
-  "7f3d04043b5d891f": "2026-12-28T15:47:36Z",
-  "a1d109da06b4755f": "2026-12-28T15:47:36Z",
-  "6b97067e4f848079": "2026-12-28T15:47:36Z",
-  "f6b7c0d36089ed30": "2026-12-28T15:47:36Z",
-  "4964fba12d0984a2": "2026-12-28T16:17:24Z",
-  "00745b1ae025f2e6": "2026-12-28T16:17:29Z",
-  "16de4f08b0d7849a": "2026-12-28T16:17:29Z",
-  "0c6a72fce99f92ea": "2026-12-28T16:17:30Z",
-  "98a621cd2c8e3338": "2026-12-28T16:17:30Z",
-  "c936cbaa4e93a581": "2026-12-28T16:17:30Z",
-  "617028b3a4ca554f": "2026-12-28T16:17:30Z",
-  "f4942b6426cb5404": "2026-12-28T16:17:30Z",
-  "e44baaceaa5b49c7": "2026-12-28T16:17:30Z",
-  "dad8d15110980f17": "2026-12-28T16:17:30Z",
-  "32e90a745e073c08": "2026-12-28T16:17:30Z",
-  "8d0184df5c0a8256": "2026-12-28T16:17:31Z",
-  "2590d09955bc94b6": "2026-12-28T16:17:31Z",
-  "f7bf0f041fbc0af0": "2026-12-28T16:17:31Z",
-  "1d454be6b17b7da4": "2026-12-28T16:17:31Z",
-  "e0e5b5480f8528a6": "2026-12-28T16:17:31Z",
-  "8b0595eba72fc8e1": "2026-12-28T16:17:31Z",
-  "5a7b9626d8d5d02b": "2026-12-28T16:17:31Z",
-  "7d1673b138654c82": "2026-12-28T16:17:31Z",
-  "a73e7f04fe8217d1": "2026-12-28T16:17:31Z",
-  "7044a0f9a12212ce": "2026-12-28T16:17:32Z",
-  "805f411aa81d4683": "2026-12-28T16:17:32Z",
-  "0c8c6cedfe6ae77c": "2026-12-28T16:17:32Z",
-  "356fdc2cbbfca462": "2026-12-28T16:17:32Z",
-  "c9503fd96df31ddf": "2026-12-28T16:17:32Z",
-  "92138465ccc81f59": "2026-12-28T16:17:32Z",
-  "71d80d00b4627456": "2026-12-28T16:17:32Z",
-  "3d3668ad29b65273": "2026-12-28T16:17:32Z",
-  "f00888fc6e86fad1": "2026-12-28T16:17:32Z",
-  "aba981e2ec7f47eb": "2026-12-28T16:17:32Z",
-  "551a0d57209feb14": "2026-12-28T16:17:32Z",
-  "6336e0e08f709c2c": "2026-12-28T16:17:32Z",
-  "e0be2d9bab63243a": "2026-12-28T16:17:34Z",
-  "3a0a8f3f7a49f21c": "2026-12-28T16:17:34Z",
-  "1e4d092a1cb1aee5": "2026-12-28T16:17:34Z",
-  "26256b0084f26510": "2026-12-28T16:17:34Z",
   "1defafc19e70c6fc": "2026-12-28T16:47:25Z",
   "de5b8478c4e2a736": "2026-12-28T16:47:25Z",
   "dd99575a22c001f4": "2026-12-28T16:47:30Z",
@@ -6087,7 +6010,36 @@
   "373e716566ca93a7": "2027-01-01T15:47:31Z",
   "036cbc52a8fcb01e": "2027-01-01T15:47:31Z",
   "abcdc15b65a8f087": "2027-01-01T15:47:31Z",
-  "297b78062d696965": "2027-01-01T15:47:31Z"
+  "297b78062d696965": "2027-01-01T15:47:31Z",
+  "0a2ff89fa0e7669f": "2027-01-01T16:17:22Z",
+  "ae4c31f980719473": "2027-01-01T16:17:25Z",
+  "d17ab20fe493c8a6": "2027-01-01T16:17:27Z",
+  "d4aca3f25069f2c9": "2027-01-01T16:17:30Z",
+  "9f646dc4ed1b8ed7": "2027-01-01T16:17:31Z",
+  "eaa9c6540d5b2e22": "2027-01-01T16:17:31Z",
+  "fd8fefd28824fb9b": "2027-01-01T16:17:31Z",
+  "b5cfc16258f3c4a0": "2027-01-01T16:17:31Z",
+  "1222c9bd17b09b48": "2027-01-01T16:17:31Z",
+  "d1e6eada3f2b51be": "2027-01-01T16:17:31Z",
+  "a251ed495e9b5dfa": "2027-01-01T16:17:31Z",
+  "246ab0b246ee089a": "2027-01-01T16:17:31Z",
+  "a0f75d877c6a723c": "2027-01-01T16:17:32Z",
+  "7ecae76b2d93d9a1": "2027-01-01T16:17:32Z",
+  "787d4254ee733bb6": "2027-01-01T16:17:32Z",
+  "f9b5ec5ef455eb89": "2027-01-01T16:17:32Z",
+  "962e5843bea119ff": "2027-01-01T16:17:32Z",
+  "621d7fb13bb370d8": "2027-01-01T16:17:32Z",
+  "08e7cbdad96846d1": "2027-01-01T16:17:32Z",
+  "75e4231de8aa54c3": "2027-01-01T16:17:32Z",
+  "febd5900f8a6078d": "2027-01-01T16:17:32Z",
+  "35a61340ff4fd7ca": "2027-01-01T16:17:32Z",
+  "56b4b6f979882e5c": "2027-01-01T16:17:32Z",
+  "b7788a57397145be": "2027-01-01T16:17:33Z",
+  "eb7bb0a546ac8d28": "2027-01-01T16:17:34Z",
+  "f0c5592b8e9c1fcd": "2027-01-01T16:17:34Z",
+  "9805718d0a2ad6cd": "2027-01-01T16:17:34Z",
+  "a0db369c3d051083": "2027-01-01T16:17:34Z",
+  "7d95a6f7658c4a1b": "2027-01-01T16:17:34Z"
  },
  "pool": [
   {
@@ -6115,42 +6067,6 @@
    "region": "mundo"
   },
   {
-   "id": "98f1ce5f81bde1ab",
-   "title": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições",
-   "link": "https://www.infomoney.com.br/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
-   "summary": "O presidente americano, Donald Trump, afirmou na noite de Ano-Novo que imagina que a família Castro deixará Cuba The post Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições appeared first on InfoMoney .",
-   "date": "2027-01-01T15:47:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "cc576a0c9e22e314",
-   "title": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0Z4RGJ1VEhUQnpqU2U5aDlNM0lhQ2lWWkdNN1h4MzZzUWZCSWZaUXR0dmRJQ3gyY3IzTUlpYTBzYVRFMDREaEV2MnlDaFp6VW5CMjdWWFZ6elJhWXVmc0x6MVNsazZiQ0dtb2dWVzBTZjRwM2J6YmlZRVdWTGFfQ3k0dEk5ZnZDMHZHa1BpcWEyMzIxT19uOVBoMGtFcGh2eXkzeDY5bDEwa2UxODdYVC1USVdEVk9zT25jczdn0gHMAUFVX3lxTE8ybmpCR05SaG5LanhJbXhDaTRwNkNIa1owQjRvc3lTYk0yUWNEWDFndWNwSFFkTDhXTUZBNWRLTUJOVXZFQlByVFdleEFUZjl3SW9Rd0tjUVRvY1dmZVgxVHU3a3QyNGZCbXZTaEItamhPbGtGa3hqdTdZQWRRYjh2dW5MSFpISkRfNG50bnZsbzkzNnQ0Qko0Z2tqVk9iQmJ2VURaMTJxZThac0FLWGFZdXBSazV4NDhNaWtHbHpCMTBYR3lyd2puUWhXaw?oc=5",
-   "summary": "Salário mínimo de R$ 1.743 passa a valer a partir desta sexta-feira Valor Econômico",
-   "date": "2027-01-01T15:27:20Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "87774509152143b9",
-   "title": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1BEMXJTNmduSWdWajJHcGpZaDNvWWgxa3ZSOEVPLThRSDdjS1NvR1VkdFg4QXF0cGFFX2FBTFBzMlMyVGJiNzVIdDVJc3dJUUxfSkZMYjdaZlpoUU1HaWV4N0lkZVM1OWZ3SXpCNWFUNkZQdEVLYVF0OWlNdWNYenlCaDE?oc=5",
-   "summary": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS SpaceMoney",
-   "date": "2027-01-01T15:38:57Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "a550f68e41945d57",
    "title": "Matopiba sob estresse hídrico põe a soja 2026/27 em risco",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xUkZGbDEzSnB3ZExTLWIyTDV2azhjOC1nU01XNFBjSjFWakhnMDBmZFptY0NDR3NGRFViZHg2LTFqRmJfQWdsaXNpYk9CYi12c0pnT3A1SmFDUVlPU01TSVpVU3k2MU9fNnpfNmxnU3I5cEpWZG9mblQ5UQ?oc=5",
@@ -6163,11 +6079,11 @@
    "region": "brasil"
   },
   {
-   "id": "f8ebe6eb58dd9ff8",
-   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-   "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
-   "date": "2027-01-01T14:07:09Z",
+   "id": "56b4b6f979882e5c",
+   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+   "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
+   "date": "2027-01-01T15:50:38Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -6175,17 +6091,8 @@
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T15:52:03Z",
+ "ultimo_ciclo": "2027-01-01T16:21:56Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T09:03:22Z",
-   "titulo": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "BBC World",
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-18T09:03:43Z",
    "titulo": "Qualcomm confirms job cuts amid smartphone chip slump",
@@ -7967,13 +7874,21 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2027-01-01T16:21:56Z",
+   "titulo": "Mover adiado: carros importados podem ficar até 45% mais caros",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "SpaceMoney"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 16,
+  "total": 19,
   "dia": "2027-01-01",
-  "hoje": 16
+  "hoje": 19
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8042,12 +7957,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T01:19:10Z",
-   "titulo": "Dólar recua de máximas, mas mantém sustentação com recesso de fim de ano",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T06:18:34Z",
    "titulo": "Mercados globais podem enfrentar nova onda recorde de emissão de dívida em 2027",
@@ -10480,10 +10389,15 @@
    "titulo": "EUA: Restrições a chips para a China devem virar lei com Trump",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2027-01-01T16:21:07Z",
+   "titulo": "Lula veta regra da LDO de 2027 que pouparia Congresso e Judiciário de cortes",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
  "ralos": {
-  "cc576a0c9e22e314": 1,
   "a550f68e41945d57": 1
  },
  "ia_fora": {
@@ -11494,6 +11408,14 @@
      "resumo": "Doctors Without Borders President Isabelle Defourny has criticised Israel&#039;s appointment to UNICEF&#039;s executive board.",
      "rel": 5,
      "outras": []
+    },
+    {
+     "titulo": "Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/raul-castro-diz-que-cuba-superara-ataque-dos-eua-trump-quer-dialogo-sob-condicoes/",
+     "resumo": "O presidente americano, Donald Trump, afirmou na noite de Ano-Novo que imagina que a família Castro deixará Cuba The post Raúl Castro diz que Cuba superará ataque dos EUA; Trump quer diálogo sob condições appeared first on InfoMoney .",
+     "rel": 5,
+     "outras": []
     }
    ],
    "economia": [
@@ -11749,6 +11671,14 @@
      "resumo": "Investidores retiram US$ 7,29 bi de ETFs de Bitcoin em 2026 SpaceMoney",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
+     "fonte": "Portal Terra da Luz",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
+     "resumo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27 Portal Terra da Luz",
+     "rel": 6,
+     "outras": []
     }
    ],
    "politica": [
@@ -11785,6 +11715,22 @@
      "fonte": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
      "resumo": "Historic election gains put new faces in power as Congress convenes Reuters",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1BEMXJTNmduSWdWajJHcGpZaDNvWWgxa3ZSOEVPLThRSDdjS1NvR1VkdFg4QXF0cGFFX2FBTFBzMlMyVGJiNzVIdDVJc3dJUUxfSkZMYjdaZlpoUU1HaWV4N0lkZVM1OWZ3SXpCNWFUNkZQdEVLYVF0OWlNdWNYenlCaDE?oc=5",
+     "resumo": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS SpaceMoney",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU18yNmJMRGRPSVBHdjRhbHFVV0l1WG1UQzVDSS1aSm9hYnZVSUhQeU9kSEdwemNkMHFKdGViZUxPYmVRU2c4Uk9DTEYzQkNfVjBqX0lmOXZRa1BrTm1TbjlpVWl0U1B4ZGcxMTNrU1lZbDdZa2IyT3NyZ0p5V3BwNnZsLXNtX1c4eGgwLV9GZjdYZFFwZzljbkJxWV9wWWk1UkRvMThjSzV3T3hOdnYwdVR5NndTeUpGUWUtUVFFWFJaeGJjRTI40gHWAUFVX3lxTE5ySl9kN2xUeGJCWmkwQmNxQUFyclM0Q1pEWjFIUWdjNTJyUFlaLUQ3Z1VEbUxYbzBUWDduYUdDekhRSFY0TW1XUzMxSjdrbndOWWZBcDllemJ2NzVGQjAxZnhiLWkwZVcxMmNreld2cEt1d0REV1ltRHNaUUpqaTBoRno1Rl94dW9Gb0Y3alpRTnB4dW9NNFNQUTRfeXlHU2dEVEhIOElla1pzeE5neUE4U2pjUzh5NHhtUk1PRi1MTm5XeGhwTFIwRXcyLVJnelE1T2xkYkE?oc=5",
+     "resumo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário Valor Econômico",
      "rel": 5,
      "outras": []
     }
