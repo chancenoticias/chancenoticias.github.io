@@ -1,18 +1,18 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 82,
+  "chamadas": 94,
   "com_busca": 2,
   "por": {
    "triagem|groq": [
-    69,
-    927438,
-    200299
+    74,
+    993683,
+    215130
    ],
    "triagem|lite": [
-    1,
-    13587,
-    3167
+    3,
+    41224,
+    9220
    ],
    "mesmo_fato|groq": [
     2,
@@ -20,9 +20,9 @@
     40
    ],
    "verificar|lite": [
-    1,
-    14573,
-    1739
+    2,
+    21160,
+    2577
    ],
    "redigir|lite": [
     1,
@@ -40,14 +40,19 @@
     2611
    ],
    "verificar|cf": [
-    2,
-    18884,
-    3295
+    3,
+    25452,
+    5061
    ],
    "redigir|cf": [
+    2,
+    84508,
+    12763
+   ],
+   "revisar|flash": [
     1,
-    46297,
-    9168
+    34187,
+    2391
    ]
   }
  },
@@ -110,29 +115,6 @@
   "offset": 196882057
  },
  "seen": {
-  "4199e1dd12264430": "2026-12-28T12:17:32Z",
-  "1326389b6b166ad8": "2026-12-28T12:17:32Z",
-  "b3646f604cbec9a4": "2026-12-28T12:17:32Z",
-  "ccc267ba55cdcdbf": "2026-12-28T12:17:33Z",
-  "ac5d891c84649104": "2026-12-28T12:17:33Z",
-  "d799cd9aa1f73259": "2026-12-28T12:17:33Z",
-  "a4414d6f70fb5503": "2026-12-28T12:17:33Z",
-  "ab83b07362ac4942": "2026-12-28T12:17:34Z",
-  "b45b8ad55909ec4c": "2026-12-28T12:17:34Z",
-  "2162fd8eb08407b8": "2026-12-28T12:17:34Z",
-  "8673d3ec4855ae03": "2026-12-28T12:17:34Z",
-  "8f17215bab046cfb": "2026-12-28T12:17:34Z",
-  "37790a45d00c0934": "2026-12-28T12:17:34Z",
-  "1379cfd9f7d7ba88": "2026-12-28T12:17:34Z",
-  "73bfe8641d479200": "2026-12-28T12:17:35Z",
-  "e77870a9ddfd2714": "2026-12-28T12:17:35Z",
-  "13bfcf934cd883ce": "2026-12-28T12:17:35Z",
-  "fc4775e7ebaa6060": "2026-12-28T12:17:35Z",
-  "09c4e22843366058": "2026-12-28T12:17:35Z",
-  "94fd8219d53d2502": "2026-12-28T12:17:35Z",
-  "c107fe9fb041c89c": "2026-12-28T12:17:37Z",
-  "fa502ca499fe5e08": "2026-12-28T12:17:37Z",
-  "35654073ee8cb26f": "2026-12-28T12:17:37Z",
   "bc1888b21daaa11b": "2026-12-28T12:47:24Z",
   "b33435b11176c460": "2026-12-28T12:47:27Z",
   "5aef2991282d305c": "2026-12-28T12:47:27Z",
@@ -6272,165 +6254,25 @@
   "1d093f2f9f9a18fe": "2027-01-01T12:17:30Z",
   "bd4e120ba6def0b3": "2027-01-01T12:17:30Z",
   "263d1e218cd4b713": "2027-01-01T12:17:30Z",
-  "0a23f37048cf7a49": "2027-01-01T12:17:30Z"
+  "0a23f37048cf7a49": "2027-01-01T12:17:30Z",
+  "2b5dc1e2a05ffc4f": "2027-01-01T12:42:44Z",
+  "3382cd52fff6e54d": "2027-01-01T12:42:47Z",
+  "08d47823c6b68d16": "2027-01-01T12:42:47Z",
+  "ad970ea7526230fd": "2027-01-01T12:42:48Z",
+  "de012c2180fde595": "2027-01-01T12:42:48Z",
+  "5e321e0fbd142da6": "2027-01-01T12:42:48Z",
+  "095771d47de57aa1": "2027-01-01T12:42:48Z",
+  "c7ebe090e1a34abe": "2027-01-01T12:42:48Z",
+  "97d144fd12e4ccf8": "2027-01-01T12:42:48Z",
+  "0ea03a7bf017503c": "2027-01-01T12:42:48Z",
+  "a3770359db6a15fd": "2027-01-01T12:42:48Z",
+  "cc12375eb8b6b5b1": "2027-01-01T12:42:49Z",
+  "f6bfa43fae1f1de1": "2027-01-01T12:42:50Z",
+  "943c9b2e424cae68": "2027-01-01T12:42:50Z",
+  "49cc5435ae50eb0d": "2027-01-01T12:42:50Z",
+  "1b57f4e5e25f1896": "2027-01-01T12:42:50Z"
  },
  "pool": [
-  {
-   "id": "250edab489e49631",
-   "title": "Putin hails war effort as Russians wish for peace",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-   "date": "2027-01-01T06:01:15Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "5c06a71ac53e1ec1",
-   "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-   "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
-   "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
-   "date": "2027-01-01T04:47:57Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f9661ea5b2edd2df",
-   "title": "ETF de petroleiros sobe mais de 4.300% em 2026",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVZBWWlYTGRraEN0MDhPVFVYTlh0NTQxYWhfaEd3UlJSM1pSbFQwcG1GbTYwTnVNRkgxTmVXSkNFOHVEa0ctS1Uwd0VxMlJJNXJMbmctS2lQbUdOb3Y0WGViQ0t3WGZxZUNlSFFua3QxNTZGUGlCSE5NMzkwMUFJdA?oc=5",
-   "summary": "ETF de petroleiros sobe mais de 4.300% em 2026 SpaceMoney",
-   "date": "2027-01-01T08:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "dd97d186e8c7aeff",
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "link": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-   "date": "2027-01-01T07:10:27Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "84ef51c4e9a2add6",
-   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-   "link": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-   "summary": "Ali al-Zaidi&#039;s efforts to curb Iranian influence are straining relations with the parties that backed his appointment.",
-   "date": "2027-01-01T07:04:16Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "62904601f19ef3fd",
-   "title": "Ministério de Alckmin estreia com 31 facções na mira",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdGx0SWgzVWNYOGp3REUtSTVQc2hiZ2wyaDhMWEFlVG1Vek5WRWViOWlRdTgyYWxDazJyb1UtTURIT3REbWUwX0JMcUItT1VfM2VTeDA0UFF1eXZkdW9KMEtMRUxmdFptc2tvOG9VQURSTGRZMGhwbnkxOE55a01KeGpDTTlkaUFK?oc=5",
-   "summary": "Ministério de Alckmin estreia com 31 facções na mira SpaceMoney",
-   "date": "2027-01-01T10:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1fd0178ce697ef9a",
-   "title": "New Year protests erupt in Berlin over house evictions",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-   "summary": "Protests erupted in Berlin, Germany on New Year&#039;s Eve over the eviction of people from a long-running squatter site.",
-   "date": "2027-01-01T09:57:56Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "f3040c985cc714b0",
-   "title": "Resultado da Mega da Virada: horário, números sorteados e como acompanhar ao vivo",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcGxjelV2LU9fSk1nUWRRWmZFalNMS3dpNldRUXRGWGdYZTAtVElpWlJ1UHF6RUpIZTN4VkxMcl81amFvNzBnakVSSk5NaDM1SzZKRGdSVWstLXZWMjUyTjg3QU55NktKWjE5dnRFcGxzVndYeUV2Sy1vZDlVY3F5czNMcFlOODdmMG5FTXc3MkcwWjM2UUdtOVFqa1MzWG9WaEVycXpia1o0NjdYUDh3UVpfV2d3a3RUTGc0SmMtN3dob0lqWVVjYXhBRFRVQmFILXpYQdIB4wFBVV95cUxPcWxRdjNQWEI4dnFrNFdOQjBtUk1WbkRsaHlCaDIwLVBHTFVGbmI1NEMya09KU19RSGlRX2F0RVRWWW1jVUxvVmVoV3I2aUpxcWNNRDR6SDZtLS1EYzFhUU9Md0liT19oN2xJcUFvUkkzS0ptRFIxZlpjeTh6VlFXTzlxc0hTYnVLb2RER2ZBSUdmSU9QSHBtZFg5SnUtUzR1NmdOR3RYb2wtV0VyaE5qLVRuclQtOTlHbFhab015X2owR1BhUjZZMUlJbVJ6dm9CMWVrZW56LVViQ3pyemFqcC1iYw?oc=5",
-   "summary": "Resultado da Mega da Virada: horário, números sorteados e como acompanhar ao vivo O GLOBO",
-   "date": "2027-01-01T10:09:50Z",
-   "publisher": "O GLOBO",
-   "feed": "Empresas (Google Notícias)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ae2ee39b0344c16a",
-   "title": "Ano de eleições decisivas pode ter profundo impacto na União Europeia",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ano-de-eleicoes-decisivas-pode-ter-profundo-impacto-na-uniao-europeia.ghtml",
-   "summary": "Marine Le Pen repaginou o Reunião Nacional em busca de eleitores mais moderados Stephanie Lecocq/REUTERS A União Europeia (UE) se prepara para um ano de eleições decisivas, com a França no centro das atenções, que poderão mudar a configuração de poder político no bloco e arriscam até mesmo paralisar seu processo decisório. A série de eleições ocorre num momento de ascensão de forças eurocéticas, que criticam a influência de Bruxelas nos países-membros. Uma guinada para a ultradireita poderia comprometer a unidade do bloco e também abalar a confiança no euro. Oito países que respondem por 45% d",
-   "date": "2027-01-01T12:05:13Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "6f54dd218c148d27",
-   "title": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
-   "summary": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos 2042, informou a Casa Branca. A decisão foi tomada depois que parlamentares manifestaram preocupação com questões de segurança nacional e com os empregos no setor, apesar das altas tarifas já aplicadas aos veículos chineses, que, na prática, impedem sua entrada no mercado americano. A medida é uma das ações mais drásticas de Washington em relação à indústri",
-   "date": "2027-01-01T11:14:41Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "a439a0e3b21a57f0",
-   "title": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
-   "link": "https://www.bbc.com/portuguese/articles/cqy775d25yy6o?at_medium=RSS&at_campaign=rss",
-   "summary": "No Reino Unido, qualquer pessoa que completar 18 anos a partir de sexta-feira nunca mais poderá comprar cigarros ou tabaco legalmente.",
-   "date": "2027-01-01T12:15:25Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "e30671035ecb284f",
-   "title": "O que aprendi ao analisar 26 mil arrependimentos de pessoas ao redor do mundo — e as lições para ter um 2027 melhor",
-   "link": "https://www.bbc.com/portuguese/articles/cqdrrgmjnk82o?at_medium=RSS&at_campaign=rss",
-   "summary": "Quando Daniel Pink começou a se perguntar o que fazer com seus próprios arrependimentos, percebeu que precisava investigar essa emoção. Descobriu que ela é 'a mais incompreendida, mas potencialmente a mais valiosa'.",
-   "date": "2027-01-01T11:54:13Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "284c2109899219b0",
-   "title": "Famílias buscam babá com disponibilidade para viajar",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSWNyYk5WT0t2VlMyYnlCdlZncWhxekNENmp3bUNURWlSRm5wLUU0UDRaNV80d0pVM2JQU3FDTDNtMHBXYTNzanEyRXFhNWt3dmV2ZDhIeDB6ZzFMWlZHM01rcTgtc25JTXU0NTZpUkhIYzV4bmtxbUo0S096Zk95VF9laEtXeGhjN1pzYkt4N2NzaVpTRy1uRU5Kc0NWMTI2OXBFQVNKbkpHcEh5S0xTdWkxTFFHNHJ3MlY1ddIBywFBVV95cUxPNGRsY2RzYkdlY0xJNmVZaUFVRjlqSTlfcE11bW50bUh0azhLbnRvczZJeE9HV3dKQXNjWElRRVUwellVNnBleXEtblhFT3FFeTB2RHk5RkdfR0drWVRBWXh4MDBSVnJpRVdTc2ZURUlKclFpekNsRjNDSVRKU1M4dXVweURoVlJEeHQ2QWt4VGFTQWUyTENjVTNveDdKQUNxUldnam1RbjV4X3RMdlppS0JsT0FfWl9tUm4yazR4eXQxZWRGTUhQNGlVcw?oc=5",
-   "summary": "Famílias buscam babá com disponibilidade para viajar Valor Econômico",
-   "date": "2027-01-01T12:00:32Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "8e418ce8ba077d23",
    "title": "Índices de ações em Wall Street encerram ano com menores ganhos desde 2022",
@@ -6442,206 +6284,10 @@
    "tier": "C",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "97025939d913e977",
-   "title": "Vale e Petrobras iniciam 2027 com recomendações de compra",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUdzUnJfd09DMk5HSGFpaUNfbmppMHMwV3czWWY0SU1PeVlqdWd2bDNiTk1EVzNLYUh6TzJobHpqQktNTUc5bjB0Q2x4OEY5dHpsY0VuUHpjRDRuaXhiM19xbnBPbXZDLVZPdUpvUWh1TjZQY09PQ0h1WFMtR0N5SFowVWdZcXZYTXBNZQ?oc=5",
-   "summary": "Vale e Petrobras iniciam 2027 com recomendações de compra SpaceMoney",
-   "date": "2027-01-01T11:42:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5549a2e1906f0b95",
-   "title": "Itaú leva debênture tokenizada a teste de colateral",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2JVLVVHeFNUcUo5Z1h5UHNDYzZCeVhLSnRobFMyRkctTndoSHZ6R3ZjaC1lc0RwakJkMlloVS1NbWM5eW1CdGk3T0hiMC13SUh1MWlsb2ZmcFNaZ1UyVXQ5R3hERkx1Q09qbGNzMHdqZGl6WHdHUmphM2RVelFMN3Z6WUFwUU1rbkk1RjJ6YnZfc2s1eEFCVy12TWdCTmxGQVJOeQ?oc=5",
-   "summary": "Itaú leva debênture tokenizada a teste de colateral SpaceMoney",
-   "date": "2027-01-01T11:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1633bfdd65c532da",
-   "title": "Demanda por ouro tokenizado cresce mesmo com queda do metal",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeDViTW1MdVhmbmdJYWdCOXpEbU56aGhFaVBnUEFjWWx3bVRoZGg0Wl9XQjhkQXRlTlVzRWR5R2FLbWJ1MFVlUkFCQW5ndzRJTjdqbGZfeHRNYnRENG5SSEdTZ1RqUGtlc3l6Y2Q3ZExtQ18tbVJsaE1oNm9kMS1Wb05hdmVoaVBHcmdNSjdn?oc=5",
-   "summary": "Demanda por ouro tokenizado cresce mesmo com queda do metal SpaceMoney",
-   "date": "2027-01-01T11:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "cf20fe05ec371331",
-   "title": "Relay suspende serviços e apura ataque de US$ 10,9 milhões",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0I2Z3ZLQjl0MHhrMjBWYWVGOG9UTGxJOEQ3U3ZNbktnQzNUSHBpdUp5RVFUZFRWUEVhbnpzYi1WZ0hNN2JTaHNpLWJZTmJqdDhnVVk0SDl1VlBXZjEyMXE1RjgyamNvQ2VHSTFJVWk0NDZ0eFhnRmYwSmloQW1xODlOX0pfS1RwdWRoVlhhd2NHTC1lWHVRVUh3WHVxUQ?oc=5",
-   "summary": "Relay suspende serviços e apura ataque de US$ 10,9 milhões SpaceMoney",
-   "date": "2027-01-01T12:03:55Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ae5c7c26ae036416",
-   "title": "Paraty lidera ranking de verão com 60% de ocupação",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05PWk1iTlQtbHMybDFOUzc4bHJ4dms2a3JickVHaXZaYXZqMHVnSl9FaVczTGxoU0h3SzFsNmxUaFdfSGFwMnJvNUR3NWJLWGVjTHRUbzI1VUJuS1NOUnVjMFBwTnktQmdsLXlMdkZPNGUyTHBSQl8yVUdvbm5zbmduRzVSOVhSaWx6VHdVUEFTbURwcTFXS2NaQ044UWNR?oc=5",
-   "summary": "Paraty lidera ranking de verão com 60% de ocupação SpaceMoney",
-   "date": "2027-01-01T11:25:07Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2dd9c5be5326256c",
-   "title": "C-Pro R: meta de 25% é adiada para 30/06/2027",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT19xekY0b1BCa1VEWG9wTmJTSUJSeE1NNDhHSEJRcm51WUo5Vy1aZmZDUUc0STlhOGRVTGV6TGxIeDhqSjZiZXJDZmEwUkJXXzUzQnNzLW5NOGFHTWhiX3dEbHdtQ0xzbzZad2pRRjgxQVlsTmx5eGZ2aXRaNW5EWE5Pd0pmMUZGS2pyVlVNVWQ0TmpY?oc=5",
-   "summary": "C-Pro R: meta de 25% é adiada para 30/06/2027 SpaceMoney",
-   "date": "2027-01-01T11:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4553f5100921d71a",
-   "title": "Dev da Microsoft diz que IA esvaziou o valor da programação",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObWE4UWZiZlZCOUtVRFJaMzlJX0kzRWRpb2EzcmVXUjdqekJzUzJxT3RGUkxwVXdsaEQzLXhTcWNXTlU1TVU2bnVleVRKV21TMjJ1UWp3VHFzbHU5TkdmYS1HT21Ed1JORFRLVUxFTzZjal9WWlpxWEZVQ3hZMEhUSW9ZeVkxSDdmcGc?oc=5",
-   "summary": "Dev da Microsoft diz que IA esvaziou o valor da programação SpaceMoney",
-   "date": "2027-01-01T11:41:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1bcd3a6fbfece0a9",
-   "title": "Muse, da Meta: Idec alerta para riscos à privacidade dos usuários",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xdWc1MV9OTEo4NHlPUFh4SjF3MXZORTN3TFFXQ3NEV1E1QnFRUHVnQXFjTW94SUhDR3BOdk9oaGhvSWJGRVhXd0dQa1cyOXBxR1pFdEVwV2owVlVxYlJiWWxvZjhuNjJEaFgyUHNHd1h2OFNWM0ZSZWthcHA0MG8?oc=5",
-   "summary": "Muse, da Meta: Idec alerta para riscos à privacidade dos usuários SpaceMoney",
-   "date": "2027-01-01T11:46:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "b72257aa175a9433",
-   "title": "Trump-backed Washington golf course wins approval",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ycHZxVXBfWEdKYm11b19fQ3FmbTBwRlRNdW1zZ2JoZDJBbEFTcWlvNFVhbEk5MXJValZXT1VhRF9oTWlkeDJCOFF2cTBGWV9CNjk1bVJkejBvX1ZvUF8wUTJwVVkyU2s?oc=5",
-   "summary": "Trump-backed Washington golf course wins approval Reuters",
-   "date": "2027-01-01T12:02:10Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "9067c12ae88e4cf5",
-   "title": "McCarthy lands Al-Merrikh job after turbulent Kenya exit",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS1ZUUFhfa3BXbjNDUHNyYjNHbUNqV1VwaWRXMTR2UTZHQlM4aVE4T3lqVkhUbmhIOWYzUkpDZWo1S1EwMWlGUnFncEtsLWRacHUzMGRyUzUzOEUyRTZxdU51bkhITzdBeHNzZk5CUFBzb0laa01yR1lfZDBYWk9rTDRVREc1NWFSR09GRmxETDl3WnZWTklJbTJjU2NubDNBWHREOFZYZHFOQQ?oc=5",
-   "summary": "McCarthy lands Al-Merrikh job after turbulent Kenya exit Reuters",
-   "date": "2027-01-01T11:26:58Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "ec0b6eaa61ea466b",
-   "title": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
-   "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "summary": "At least 65 people have been ⁠killed by avalanche that ​buried Gund Gul Sheikh in Indian-administered Kashmir Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help. Continue reading...",
-   "date": "2027-01-01T11:52:54Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c425ecf7cb62b701",
-   "title": "US school group that educates children using AI prepares to open London branch",
-   "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
-   "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading...",
-   "date": "2027-01-01T12:00:19Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "17ac9a28e113c827",
-   "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
-   "link": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
-   "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George’s pickled appendage after paying £5,000 for it at auction. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George’s home bar for 27 years. Continue reading...",
-   "date": "2027-01-01T11:58:39Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "1d093f2f9f9a18fe",
-   "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-   "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-   "summary": "Search and rescue teams continue looking for 13 missing residents, official says.",
-   "date": "2027-01-01T11:50:58Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "0a23f37048cf7a49",
-   "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
-   "link": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
-   "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
-   "date": "2027-01-01T11:15:34Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T12:25:22Z",
+ "ultimo_ciclo": "2027-01-01T12:49:27Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T00:48:54Z",
-   "titulo": "Receita Federal comenta nesta sexta-feira (18/12) a arrecadação do mês de novembro — Ministério da Fazenda",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Governo Federal"
-   ]
-  },
-  {
-   "em": "2026-12-18T01:19:05Z",
-   "titulo": "Estrangeiros tiram R$ 16,7 bi da B3 e vendem em todos os pregões de dezembro",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Canal MyNews"
-   ]
-  },
   {
    "em": "2026-12-18T08:44:54Z",
    "titulo": "Democrata vai investigar doação de subsidiária da JBS à posse de Trump e mira reuniões de Joesley",
@@ -8408,13 +8054,37 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2027-01-01T12:45:34Z",
+   "titulo": "Itaú leva debênture tokenizada a teste de colateral",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "SpaceMoney"
+   ]
+  },
+  {
+   "em": "2027-01-01T12:49:27Z",
+   "titulo": "ETF de petroleiros sobe mais de 4.300% em 2026",
+   "veredito": "revisor",
+   "fontes": [
+    "SpaceMoney"
+   ],
+   "problemas": [
+    "[grave] corpo_pt: O material da SpaceMoney não afirma que o dado se refere ao valor da cota, nem menciona dividendos ou juros sobre capital próprio. Além de não ter base nas fontes, contradiz o quadro 'o_que_nao_se_confirmou_pt', que aponta justamente a dúvida sobre se a variação foi na cota ou retorno total.",
+    "[grave] corpo_en: Afirmação sem respaldo no material fornecido, reproduzindo em inglês a alegação não confirmada sobre cota e proventos.",
+    "[grave] o_que_nao_se_confirmou_pt: A sigla 'BWET' não consta em nenhuma das matérias fornecidas; foi trazida de fontes externas da checagem. Além disso, as diretrizes proíbem que quadros listem apenas o que não foi citado nas fontes.",
+    "[grave] o_que_nao_se_confirmou_en: Menção a 'BWET' sem base no material jornalístico fornecido.",
+    "[grave] por_que_importa_pt: Atribui conclusões, interpretações e efeitos de mercado que não constam em nenhuma declaração ou análise do material da fonte.",
+    "[leve] linha_fina_pt: Uso de adjetivo de valor ('extraordinário'), em desacordo com o princípio de isenção e neutralidade de tom do veículo."
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 4,
+  "total": 5,
   "dia": "2027-01-01",
-  "hoje": 4
+  "hoje": 5
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8483,12 +8153,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-20T23:19:42Z",
-   "titulo": "Indulto de Natal: Governo deve manter restrições a Bolsonaro e condenados pelo 8 de Janeiro",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T00:18:57Z",
    "titulo": "Governo Lula amplia em 60% recursos para rede de cuidados à deficiência",
@@ -10899,6 +10563,20 @@
    "titulo": "LCI e LCA perdem isenção: IR de 5% incide a partir de 1º de janeiro de 2027",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2027-01-01T12:49:27Z",
+   "titulo": "ETF de petroleiros registra alta superior a 4.300% em 2026",
+   "decisao": "barrar",
+   "problemas": [
+    "[grave] corpo_pt: O material da SpaceMoney não afirma que o dado se refere ao valor da cota, nem menciona dividendos ou juros sobre capital próprio. Além de não ter base nas fontes, contradiz o quadro 'o_que_nao_se_confirmou_pt', que aponta justamente a dúvida sobre se a variação foi na cota ou retorno total.",
+    "[grave] corpo_en: Afirmação sem respaldo no material fornecido, reproduzindo em inglês a alegação não confirmada sobre cota e proventos.",
+    "[grave] o_que_nao_se_confirmou_pt: A sigla 'BWET' não consta em nenhuma das matérias fornecidas; foi trazida de fontes externas da checagem. Além disso, as diretrizes proíbem que quadros listem apenas o que não foi citado nas fontes.",
+    "[grave] o_que_nao_se_confirmou_en: Menção a 'BWET' sem base no material jornalístico fornecido.",
+    "[grave] por_que_importa_pt: Atribui conclusões, interpretações e efeitos de mercado que não constam em nenhuma declaração ou análise do material da fonte.",
+    "[leve] linha_fina_pt: Uso de adjetivo de valor ('extraordinário'), em desacordo com o princípio de isenção e neutralidade de tom do veículo.",
+    "motivo: O material da fonte (SpaceMoney) consiste unicamente em um título e resumo de uma linha ('ETF de petroleiros sobe mais de 4.300% em 2026'), sem texto, dados metodológicos ou contexto que permitam sustentar uma matéria factual e verificada sem incorrer em suposições ou invenções."
+   ]
   }
  ],
  "ralos": {},
@@ -12056,6 +11734,14 @@
      "url": "https://g1.globo.com/mundo/noticia/2027/01/01/reino-unido-proibe-venda-de-cigarros.ghtml",
      "resumo": "Integração na Universidade; Projeto 'Livre de Fumar'; Uberlândia; UFU TV Integração/Reprodução O Reino Unido passou a proibir, nesta sexta-feira (1º), a venda de cigarros e outros produtos de tabaco para qualquer pessoa nascida a partir de 1º de janeiro de 2009, mesmo depois de atingir a maioridade.",
      "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+     "fonte": "g1 Mundo",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/01/por-que-trump-assinou-lei-que-proibe-venda-de-carros-chineses-nos-eua-ate-2042.ghtml",
+     "resumo": "Da bicicleta ao carro voador: a revolução na China que atropela o ocidente Reprodução O presidente dos EUA, Donald Trump, sancionou uma lei que proíbe a importação, a fabricação e a venda de carros chineses nos Estados Unidos até pelo menos 2042, informou a Casa Branca. A decisão foi tomada depois q",
+     "rel": 7,
      "outras": []
     }
    ],
