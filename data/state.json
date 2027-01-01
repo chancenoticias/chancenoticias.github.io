@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 20,
+  "chamadas": 30,
   "com_busca": 0,
   "por": {
    "triagem|groq": [
-    20,
-    264970,
-    58751
+    30,
+    400502,
+    88246
    ]
   }
  },
@@ -70,8 +70,6 @@
   "offset": 196882057
  },
  "seen": {
-  "fdbf73574941d2d0": "2026-12-28T06:17:28Z",
-  "631e4f6c1ed40048": "2026-12-28T06:17:28Z",
   "21f29fc20a93302c": "2026-12-28T06:17:30Z",
   "eedaa24dc3cfa003": "2026-12-28T06:17:30Z",
   "431802e12a7fd384": "2026-12-28T06:17:30Z",
@@ -6433,141 +6431,120 @@
   "75bea70008d1f0bb": "2027-01-01T01:17:33Z",
   "4670c852774a32fc": "2027-01-01T01:17:33Z",
   "d6c575f0f591b79c": "2027-01-01T01:17:33Z",
-  "3ba7fa6b4caebdab": "2027-01-01T01:17:33Z"
+  "3ba7fa6b4caebdab": "2027-01-01T01:17:33Z",
+  "9772412fbece1a40": "2027-01-01T06:17:22Z",
+  "1dc065a29a8772ec": "2027-01-01T06:17:22Z",
+  "940489a60279d6e8": "2027-01-01T06:17:22Z",
+  "00982c55cefa6933": "2027-01-01T06:17:22Z",
+  "10c3f10fabae3a2e": "2027-01-01T06:17:22Z",
+  "6400043cdd6d8541": "2027-01-01T06:17:22Z",
+  "72f7e0bf2f936a9a": "2027-01-01T06:17:22Z",
+  "333db515698b05c4": "2027-01-01T06:17:22Z",
+  "131a14715f5b446c": "2027-01-01T06:17:22Z",
+  "69c4ee84f234aca0": "2027-01-01T06:17:22Z",
+  "8dc73a06959bd19a": "2027-01-01T06:17:22Z",
+  "b1089b9b98735d1e": "2027-01-01T06:17:24Z",
+  "646463090d315dea": "2027-01-01T06:17:24Z",
+  "1fe5fdf7295dceb7": "2027-01-01T06:17:24Z",
+  "0aa7944b5695dbc0": "2027-01-01T06:17:25Z",
+  "5e82dec36afbae48": "2027-01-01T06:17:25Z",
+  "825121786209c8a3": "2027-01-01T06:17:25Z",
+  "e79eb5f7cc7fe4d9": "2027-01-01T06:17:25Z",
+  "c1d6997f3cd27bad": "2027-01-01T06:17:25Z",
+  "31aa013d371be9c4": "2027-01-01T06:17:26Z",
+  "5a6bbbf37ea110a2": "2027-01-01T06:17:26Z",
+  "4fd324d7f27a074a": "2027-01-01T06:17:27Z",
+  "5009cfd5417a8800": "2027-01-01T06:17:27Z",
+  "9b1be1b2ce49cdb0": "2027-01-01T06:17:27Z",
+  "c1c24326ea16dad0": "2027-01-01T06:17:27Z",
+  "03f2591d6bf9d766": "2027-01-01T06:17:27Z",
+  "bffa7ffd20e336c8": "2027-01-01T06:17:27Z",
+  "6efbc0db076cbd65": "2027-01-01T06:17:27Z",
+  "349240f60efe7fd7": "2027-01-01T06:17:27Z",
+  "379810e2552ea535": "2027-01-01T06:17:27Z",
+  "ea3d7dda0fcfdcf8": "2027-01-01T06:17:27Z",
+  "fd7057579c36c8d3": "2027-01-01T06:17:27Z",
+  "e0925dad04da0e4e": "2027-01-01T06:17:27Z",
+  "ff3735d046ef13ec": "2027-01-01T06:17:27Z",
+  "f9af460a09a89df1": "2027-01-01T06:17:27Z",
+  "f7ea7aed1897af76": "2027-01-01T06:17:27Z",
+  "857bc6d501886a54": "2027-01-01T06:17:27Z",
+  "588c1f3050dfa4cb": "2027-01-01T06:17:27Z",
+  "1048a491a8edfd93": "2027-01-01T06:17:27Z",
+  "9b4d681cb8a90757": "2027-01-01T06:17:27Z",
+  "6d3379eaa6a4c542": "2027-01-01T06:17:27Z",
+  "d25cdddd0e7e6f70": "2027-01-01T06:17:27Z",
+  "1e13a195bc644dab": "2027-01-01T06:17:27Z",
+  "7bb5b8b146283412": "2027-01-01T06:17:27Z",
+  "f8ab262ed0dc10e3": "2027-01-01T06:17:28Z",
+  "22322e26bde52e6a": "2027-01-01T06:17:28Z",
+  "eb49e42c9f7e6699": "2027-01-01T06:17:28Z",
+  "be3d00c7102bc41f": "2027-01-01T06:17:28Z",
+  "5e364667a05bce41": "2027-01-01T06:17:28Z",
+  "4387376ebee1c5bc": "2027-01-01T06:17:28Z",
+  "fa9e9fc2c776de50": "2027-01-01T06:17:28Z",
+  "ee1036a12d918db8": "2027-01-01T06:17:28Z",
+  "102c2e8c3b32a31b": "2027-01-01T06:17:28Z",
+  "164c4d7cb234304a": "2027-01-01T06:17:28Z",
+  "17843f68893eacac": "2027-01-01T06:17:28Z",
+  "763ece50cace598e": "2027-01-01T06:17:28Z",
+  "0d4dc55d93905415": "2027-01-01T06:17:28Z",
+  "d54e280242ecd10a": "2027-01-01T06:17:28Z",
+  "e82a8894574584a9": "2027-01-01T06:17:28Z",
+  "351ab3d79c37bdeb": "2027-01-01T06:17:28Z",
+  "89e1962bc27914de": "2027-01-01T06:17:28Z",
+  "6b4d9dcf90e827a1": "2027-01-01T06:17:28Z",
+  "9776b6397eea7d3d": "2027-01-01T06:17:28Z",
+  "e4703482ef157887": "2027-01-01T06:17:28Z",
+  "e0137d82e23a5d60": "2027-01-01T06:17:28Z",
+  "d67496e582d18bc1": "2027-01-01T06:17:28Z",
+  "d89456bebb191510": "2027-01-01T06:17:28Z",
+  "a9d310b89659d65f": "2027-01-01T06:17:28Z",
+  "c1d2021a7b8120b1": "2027-01-01T06:17:28Z",
+  "e0884900a67793a6": "2027-01-01T06:17:28Z",
+  "994b2c0c4fa2d0dc": "2027-01-01T06:17:28Z",
+  "7823afd9f66178d6": "2027-01-01T06:17:28Z",
+  "78269cd49c75b996": "2027-01-01T06:17:28Z",
+  "147ce069e4f821bb": "2027-01-01T06:17:28Z",
+  "28b4758336b17cb0": "2027-01-01T06:17:28Z",
+  "c0af765612383a73": "2027-01-01T06:17:28Z",
+  "965b5254066ce469": "2027-01-01T06:17:28Z",
+  "e56d9b60a5136bf6": "2027-01-01T06:17:28Z",
+  "b1a8229ed9556371": "2027-01-01T06:17:28Z",
+  "e18302d55792162e": "2027-01-01T06:17:28Z",
+  "69425d320b3dd917": "2027-01-01T06:17:28Z",
+  "c081991816b80457": "2027-01-01T06:17:28Z",
+  "ca96f6e794b8e65c": "2027-01-01T06:17:29Z",
+  "72d697f951652922": "2027-01-01T06:17:29Z",
+  "e044c17659b4afc6": "2027-01-01T06:17:29Z",
+  "f33bc30257184dfc": "2027-01-01T06:17:29Z",
+  "755a75d505bf2bf2": "2027-01-01T06:17:29Z",
+  "17dae0af1f0b5edc": "2027-01-01T06:17:29Z",
+  "cd0241f9fcbd6043": "2027-01-01T06:17:29Z",
+  "5d9a8ddab743d260": "2027-01-01T06:17:29Z",
+  "a127aa2c7eab2959": "2027-01-01T06:17:29Z",
+  "51592bf72dd0aafd": "2027-01-01T06:17:29Z",
+  "6b5927eb010c613f": "2027-01-01T06:17:29Z",
+  "8c7d81125f5fdda0": "2027-01-01T06:17:29Z",
+  "f694dd97d7497ca2": "2027-01-01T06:17:29Z",
+  "04bb3262a012a693": "2027-01-01T06:17:29Z",
+  "34ac66b1802a1665": "2027-01-01T06:17:29Z",
+  "938bc3343cac03c5": "2027-01-01T06:17:29Z",
+  "250edab489e49631": "2027-01-01T06:17:29Z",
+  "382e4f1702ccd234": "2027-01-01T06:17:29Z",
+  "d3747858a9284506": "2027-01-01T06:17:29Z",
+  "e6a1ae55fd1aa99f": "2027-01-01T06:17:29Z",
+  "e88f52da2ad4d0a2": "2027-01-01T06:17:29Z",
+  "5c06a71ac53e1ec1": "2027-01-01T06:17:29Z",
+  "8dfcec0aec29f300": "2027-01-01T06:17:29Z",
+  "d5653ea4956996be": "2027-01-01T06:17:29Z",
+  "7719453b97bd9182": "2027-01-01T06:17:29Z",
+  "189cef34bf939c00": "2027-01-01T06:17:29Z",
+  "f3b31d0d0f1dd8c1": "2027-01-01T06:17:29Z",
+  "63975b2fbf239524": "2027-01-01T06:17:29Z",
+  "32b2aa975a82a95b": "2027-01-01T06:17:29Z"
  },
  "pool": [
-  {
-   "id": "c535e593578569e4",
-   "title": "Iguatemi capta R$ 500 milhões em CRI a 98,5% do DI",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXRzNFN2S1g1QVdzUUNsMmdjZncxWFNCR2FZd3BPdnZlMy1pZ21IcXZidHAzclRaQ2Q0cWZJRWViMnNmbTNhdXUtNl8yUnRpYXNGWjh0SXVaZ0VHMzFRRk5jTkh1QXRUQXRNTWZja18ySmhscUJrRk9WWlZuam5Ja05kMA?oc=5",
-   "summary": "Iguatemi capta R$ 500 milhões em CRI a 98,5% do DI SpaceMoney",
-   "date": "2026-12-31T19:13:36Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "ee160a478d4529b7",
-   "title": "BC exigirá relatório mensal de risco a partir de julho",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmh4a1NFVzhGVWJlWDlvanRIWVU0VUlRamNlalBVX0VHcXhrU0xnOHlBWElQNy0wSkJCbVZBR3Awd1VRWlY4eTF5bVIyTVB0elZ4aG9CZU55cHNnVVdSeGJ0TXQxQTN3cjFaX3lCbjJmaFFBLWwxbzNlY2l2NGs5NVhB?oc=5",
-   "summary": "BC exigirá relatório mensal de risco a partir de julho SpaceMoney",
-   "date": "2026-12-31T18:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a2e4cbb0e9f92dff",
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-   "date": "2026-12-31T17:51:20Z",
-   "publisher": "BBC World",
-   "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cd71af4238c71950",
-   "title": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm9tdmJmaXMwdTFNTDBvdW5vVFJFd2JJRjFKZzBEUGpULTlzQmZ3WTI2RG5Jd3ZpcmFOUFAyV2hrR2ZrWGFPd21MQlMtWHpKWUZ6NmtFMl9HSXJJMjJiMUtJMDNUazZ0a2loM0VCTGhaUDV0SWJTWmtRcHdmWldUeTFjdmF4cERpZkRuc1kwWnFXSm9jUjFwSFcwUzk1dXlaalFGT19oUGhXQTVzTFNGUFJ3eEY3QQ?oc=5",
-   "summary": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036 www.gov.br",
-   "date": "2026-12-31T22:16:39Z",
-   "publisher": "www.gov.br",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "8c0e85fd8c7c1c09",
-   "title": "Olfar capta R$ 100 milhões com debêntures incentivadas",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ181encwZ1I1azFyVkItendwV1dwc2xSTUxiOU9NbWlRZ28xcll1Ylo0Y2ZWVW53VkJ1TzRJWEY2alZtS0tvRVQ4UnZtNEE2UkFSVWN5TDBGYzBhZm1TVFpLeFVBTDBCRmZaNDZmTVcxT2xDSUQ4cTE0Y191T3ZJQkJ3eVZsTmxBal9vag?oc=5",
-   "summary": "Olfar capta R$ 100 milhões com debêntures incentivadas SpaceMoney",
-   "date": "2026-12-31T19:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1de6c9f24c86214f",
-   "title": "Iochpe-Maxion compra 15% que faltam na Índia por R$ 145,7 mi",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjRFpCMUhiTlFJMnJaSVlFQVZxZ2RPYVVIamREdXlsVXRHSXQwSnFDMDJmVTRSV1J1cDFuWUJHdEtzc2UwNWlrWnpUNHdRQkdvczVVQ3gzUGJSZFNXazJHbjNiQ0xxRGZhOFVpTnhiT3hrUm1Db0lVODFTaGZfTEU?oc=5",
-   "summary": "Iochpe-Maxion compra 15% que faltam na Índia por R$ 145,7 mi SpaceMoney",
-   "date": "2026-12-31T20:13:50Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "30d13027ef6f08cd",
-   "title": "GENIUS Act fixa limite de 200% para stablecoin em transição",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlBSTXVfYXB3YlplYlRaRGtpdGhwYzRCcGpoN1QwQmlVdDluNlhpdGlSTGxuX0V6elBrSm1IWlgyMjZpQUtPR1lyOEJhWjhwNWViczBIN3hZcXRxc2VGR01UZDlWUzNIRXlCVzlfZkRBckVFQklidXlwRVFQNk5FUUM1YXVNY0ZKbGZkbnZFTUh2eGdUQTJpUg?oc=5",
-   "summary": "GENIUS Act fixa limite de 200% para stablecoin em transição SpaceMoney",
-   "date": "2026-12-31T19:05:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4a087da77864a3f6",
-   "title": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91%",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnFCVVdiWnpuUFIySjZDcldjQjRkXzdGXzJ5eGlTLTBqcEtDT1BKT1AwN25Dd1VyZW0wVHdrVEN2YktfNGd4dUsyMXMwc3VKZGF1NmpZOE5DX2o5MGhsN1FpV1pyTnlDMTBRbzVKLTdXazd2S181bzBxcVlpYk1JY1pNRXc2anlOaUozQk5KZzBoSXdUSTd3Y2Y1aGVMRTRmRkE?oc=5",
-   "summary": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91% SpaceMoney",
-   "date": "2026-12-31T18:07:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6081e07a9a361d65",
-   "title": "Restrições da UE ao agro levam Abag a pedir reciprocidade",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BLTMycU9ELWhuOUZZMzJBcUVGS3E2dEViOU5Md0JPYlFPTHZiOGN4ODVLSE0xZnRMM0hhV2pqWDRkTHJIcGtNaEZPZldhSHpCcEIzVGRaSmxObngwN0NSc3lvUkFKOFpFRGI4RnJGcDh2Zw?oc=5",
-   "summary": "Restrições da UE ao agro levam Abag a pedir reciprocidade SpaceMoney",
-   "date": "2026-12-31T19:26:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a2067713096a899a",
-   "title": "Portaria operacionaliza certificação para bonificação rural",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMmdJcWZMSWl4aDJfdV9yZUxoRHlNM0FYRVI3V053R094WnN5YmZZWDZrYWJ4OGIzMUJjSEk4aGNpcWtBYTlxSmFBOEpaU2M5X1Fjd2IzYXpkSm82U2ktQWIxZkRuLVVCaDh5X0w4Q3FNdUt3VFM3bXVUOHNiMVVRZzNrYUp6LVhlRjZ1ajZsOA?oc=5",
-   "summary": "Portaria operacionaliza certificação para bonificação rural SpaceMoney",
-   "date": "2026-12-31T17:53:34Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2a8c277ce58f58b7",
-   "title": "Caixa: apostas da Mega da Virada sofrem com instabilidade",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbzY1QkE4NGIxTmlZSm1LN25vTkFZRkNmX0ZQVVVfZWFoOHVrWlNxOTE2enRkVjdsdkRPQVhsRzVBbUt2QXExLXVvU1N4YXM3bXpyeG9KUUtyZEdsR0ZjaGEyREFjY3l4UWY3d3QtOU81MXJ6WURzR2cyQ3g3dTBCTkVpNl9yM05EMENrZg?oc=5",
-   "summary": "Caixa: apostas da Mega da Virada sofrem com instabilidade SpaceMoney",
-   "date": "2026-12-31T19:47:39Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "d20e68472ae1c360",
    "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
@@ -6615,18 +6592,6 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "ade397af5f391819",
-   "title": "Energy bills rise for millions as new price cap kicks in",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-   "date": "2027-01-01T00:03:35Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
   },
   {
    "id": "768e7aaa5f6b58ec",
@@ -6711,9 +6676,501 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "9772412fbece1a40",
+   "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+   "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+   "summary": "Agora no g1 A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro origens: o avanço da reforma tributária, o reajuste do salário mínimo, uma nova lei para o MEI e o calendário gradual da Reforma da Previdência de 2019. O g1 explica o que muda em cada caso. Veja os detalhes de cada uma nos tópicos abaixo: Contribuição do MEI Limite e dívidas do MEI Simples Nacional Regras de aposentadoria CNPJ técnico Quanto será a contribuição MEI em 2027",
+   "date": "2027-01-01T06:00:00Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1dc065a29a8772ec",
+   "title": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
+   "link": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
+   "summary": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Um porta-voz do Ministério do Comércio chinês declarou que Pequim se opõe firmemente à legislação e prometeu adotar medidas em resposta à decisão de Washington. A China \"se opõe firmemente\" à lei e \"adotará resolutamente contramedidas para salvaguardar a soberania nacional, a segurança e os interesses de desenvolvimento\", afirmou o porta-voz,",
+   "date": "2027-01-01T04:37:12Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "10c3f10fabae3a2e",
+   "title": "Simples Nacional muda em 2027: veja as novas regras para empresas",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/simples-nacional-regras-2027.ghtml",
+   "summary": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Com a reforma tributária, micro e pequenas empresas enquadradas no Simples Nacional passam a seguir novas regras a partir desta sexta-feira (1º). Entre setembro e outubro de 2026, elas puderam escolher como recolher o Imposto sobre Bens e Serviços (IBS) e a Contribuição sobre Bens e Serviços (CBS) no primeiro semestre de 2027, criados pela reforma. Uma nova oportunidade de escolha será aberta em março. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 As novas regras foram aprovadas pelo Comitê Gestor do",
+   "date": "2027-01-01T03:00:00Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "72f7e0bf2f936a9a",
+   "title": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+   "link": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
+   "summary": "Agora no g1 O ano de 2027 começa com uma série de mudanças importantes para quem é Microempreendedor Individual (MEI). Entre os principais pontos estão o reajuste da contribuição mensal, o aumento do teto de faturamento e novas regras ligadas à rotina do regime, incluindo perdão de dívidas e a possibilidade de contratar mais funcionários sem necessidade de sair do enquadramento. 🗒️ Tem alguma sugestão de reportagem? Mande para o g1 Há ainda mudanças que fazem parte da Reforma Tributária, como a entrada do Imposto sobre Bens e Serviços (IBS) e da Contribuição sobre Bens e Serviços (CBS), que su",
+   "date": "2027-01-01T03:00:00Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "333db515698b05c4",
+   "title": "Mega da Virada 2026: que horas será o sorteio nesta sexta-feira?",
+   "link": "https://g1.globo.com/loterias/noticia/2027/01/01/mega-da-virada-2026-que-horas-sera-o-sorteio-nesta-sexta-feira.ghtml",
+   "summary": "Lotérica foi premiada na Mega da Virada de 2023 Arquivo pessoal O sorteio da Mega da Virada 2026 será realizado na sexta-feira, 1º de janeiro de 2027, às 11h (horário de Brasília). O g1 transmite o sorteio ao vivo, no site e no canal do YouTube: Acompanhe o sorteio da Mega da Virada 2026 no site do g1 Acompanhe o sorteio da Mega da Virada 2026 no YouTube do g1 Em sua 18ª edição, o concurso especial de número 3100 tem prêmio estimado pela Caixa Econômica Federal em mais de R$ 1 bilhão. Ainda dá tempo de jogar? As apostas foram encerradas às 22h desta quinta-feira, 31 de dezembro. Já os Bolões D",
+   "date": "2027-01-01T03:00:00Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "69c4ee84f234aca0",
+   "title": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
+   "link": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml",
+   "summary": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O novo salário mínimo, de R$ 1.743 em 2027, passa a valer nesta sexta-feira (1º). O valor representa um aumento de R$ 122, ou 7,52%, em relação aos R$ 1.621 de 2026. Apesar de já entrar em vigor, o novo valor só será refletido nos salários pagos em fevereiro. Com a mudança, benefícios e programas sociais atrelados ao salário mínimo também terão seus valores reajustados. Entre eles, estão: abono salarial PIS/Pasep; benefícios do Instituto Nacional do Seguro Social (INSS); Benefício de Prestação Continuada (BPC); seguro-desemprego; ",
+   "date": "2027-01-01T03:00:00Z",
+   "publisher": "g1 Economia",
+   "feed": "g1 Economia",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "646463090d315dea",
+   "title": "Avalanche deixa dezenas de mortos na Caxemira indiana",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/avalanche-deixa-dezenas-de-mortos-na-caxemira-indiana.ghtml",
+   "summary": "Mais de 65 pessoas morreram devido a uma avalanche de neve e rochas no povoado de Gund Gul Sheikh, no vale de Gurez, na parte da região da Caxemira administrada pela Índia, segundo informações divulgadas nesta quinta-feira (31) por autoridades locais. \"Mais de 65 vidas foram perdidas, e a retirada dos corpos está se mostrando difícil. Tanto a Força Nacional de Resposta a Desastres (NDRF) quanto o Exército participam dos trabalhos de resposta\", afirmou o ministro de Estado Jitendra Singh em um vídeo na rede social X. \"Nossas equipes de resgate retiraram 41 corpos e estão se esforçando para resg",
+   "date": "2027-01-01T02:54:44Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "1fe5fdf7295dceb7",
+   "title": "Explosão é ouvida em cidade no sul do Irã; origem é desconhecida",
+   "link": "https://g1.globo.com/mundo/noticia/2026/12/31/explosao-e-ouvida-em-cidade-no-sul-do-ira-origem-e-desconhecida.ghtml",
+   "summary": "Embarcações no Estreito de Ormuz, perto da praia de Bandar Abbas, Irã, 27 de julho de 2026. Razieh Poudat/ISNA/via WANA (West Asia News Agency) via REUTERS Um som semelhante ao de uma explosão foi ouvido na cidade de Bandar Abbas, no sul do Irã, na madrugada desta sexta-feira (1º), noite de quinta-feira (31) no Brasil, segundo a agência estatal de notícias iraniana Irna. A origem do estrondo não havia sido esclarecida até a última atualização desta reportagem. Em comunicado, o governo da província de Hormozgan afirmou que o aeroporto de Bandar Abbas não foi atingido e negou as informações que ",
+   "date": "2027-01-01T01:43:10Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "0aa7944b5695dbc0",
+   "title": "Seis meses para arrumar a casa",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/braulio-borges/2026/12/seis-meses-para-arrumar-a-casa.shtml",
+   "summary": "Nos últimos dois meses, usei este espaço para defender, sob ângulos diferentes, uma mesma ideia: 2027 precisa ser o ano de um freio de arrumação na economia brasileira, sobretudo na seara fiscal. Com um novo mandato começando, vale uma retrospectiva, até porque ela mostra que esse ajuste não precisa ser recessivo nem doloroso para a maioria. Leia mais (12/31/2026 - 23h15)",
+   "date": "2027-01-01T02:15:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5e82dec36afbae48",
+   "title": "Pessimismo com ano novo é o maior desde 2020, mostra Datafolha",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pessimismo-com-ano-novo-e-o-maior-desde-2020-mostra-datafolha.shtml",
+   "summary": "Nesta virada de 2026 para 2027, o pessimismo do brasileiro quase dobrou, segundo pesquisa Datafolha realizada nos dias 16 e 17 de dezembro. Leia mais (12/31/2026 - 23h00)",
+   "date": "2027-01-01T02:00:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "825121786209c8a3",
+   "title": "Veja tendências para agro, energia, farma, tecnologia e bancos em 2027, segundo 5 especialistas",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/veja-tendencias-para-agro-energia-farma-tecnologia-e-bancos-em-2027-segundo-5-especialistas.shtml",
+   "summary": "Especialistas de cinco setores da economia , ouvidos pela Folha , analisam segmentos e empresas que devem ganhar impulso em 2027. As apostas estão no avanço dos biocombustíveis no agro, na chegada da inteligência artificial no cotidiano, na ampliação do acesso a medicamentos, na garantia de energia com segurança e na corrida por eficiência em bancos e fintechs. Leia mais (12/31/2026 - 23h00)",
+   "date": "2027-01-01T02:00:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e79eb5f7cc7fe4d9",
+   "title": "Elmano de Freitas, no Ceará, enfrenta desafio de se desvincular da imagem de Camilo Santana",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/elmano-de-freitas-no-ceara-enfrenta-desafio-de-se-desvincular-da-imagem-de-camilo-santana.shtml",
+   "summary": "O governador reeleito do Ceará , Elmano de Freitas ( PT ), terá como desafio em seu segundo mandato criar uma identidade própria que vá além do padrinho político Camilo Santana (PT). Diante de um Ciro Gomes ( PSDB ) que tende a se recolher após a derrota nas urnas em primeiro turno, o petista também terá que lidar com o avanço da direita bolsonarista no estado. Leia mais (12/31/2026 - 23h00)",
+   "date": "2027-01-01T02:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c1d6997f3cd27bad",
+   "title": "Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml",
+   "summary": "O governador de São Paulo , Tarcísio de Freitas (Republicanos), começa o mandato que pretende cacifá-lo para a disputa pela Presidência com uma lista de 216 promessas para cumprir nos próximos quatro anos, segundo levantamento feito pela Folha a partir do plano de governo que ele apresentou à Justiça Eleitoral na campanha. Leia mais (12/31/2026 - 23h00)",
+   "date": "2027-01-01T02:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5a6bbbf37ea110a2",
+   "title": "Eleições em 2027 testam avanço da ultradireita na Europa e continuidade de Milei",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/eleicoes-em-2027-testam-avanco-da-ultradireita-na-europa-e-continuidade-de-milei.shtml",
+   "summary": "As eleições de 2027 colocarão à prova a força da ultradireita na Europa , a capacidade de reação das forças progressistas e a coesão da União Europeia . França , Itália , Polônia , Finlândia e Grécia terão disputas nacionais, e cinco estados da Alemanha também irão às urnas. Leia mais (12/31/2026 - 23h00)",
+   "date": "2027-01-01T02:00:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "4fd324d7f27a074a",
+   "title": "Ibovespa seguia em direção a encerrar 2026 no azul",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIczJSRW5LUGtzX3NIX2Z4VzdDTUR6TzJod2VXaW95ODJORlhVZ1NDRGN2RnlXY2ZWaHBSZUFlQzQ5QnhPWl9UM2JQWk1iNUNHd0tXbkdvb3JyTkZRMTJjMmkyQnlGVmw0MUNRZW9UWjEwTTlDNDh6Z1NLcw?oc=5",
+   "summary": "Ibovespa seguia em direção a encerrar 2026 no azul Acia Araçatuba",
+   "date": "2027-01-01T02:13:16Z",
+   "publisher": "Acia Araçatuba",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9b1be1b2ce49cdb0",
+   "title": "27 companhias deixam a B3 em 2026; outras quatro preparam saída em 2027",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTFzRWJEVXdJVXFhVlhfZTZ4ZTJ6MXEyUi1VRmVpOUJqdTlUSHhlNjhscjFiUWFERzZaN1N0NUZ5ZFFDM1B0d21jc2dYLUE2Uy01aWJDUWpZWE5YMTNZa0xJVDV1WklXQUQxY2E4LVp1dHN0WC0yalBkNEZXQTN3UldOYlpfaGdJY2Ztcm4ybFQ4ZmgxQk9iUVRGQVhCYUtmV1NxM2poeUIwU0tJVHJpOFlpaTBvZEZraTdnaFFqZFNOMUp3NTlqQnN3?oc=5",
+   "summary": "27 companhias deixam a B3 em 2026; outras quatro preparam saída em 2027 Tribuna do Sertão",
+   "date": "2027-01-01T01:00:00Z",
+   "publisher": "Tribuna do Sertão",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c1c24326ea16dad0",
+   "title": "HAPV3 - Hapvida - Resultados, Dividendos, Cotação e Indicadores",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00QmZlVkVpNFhxdnJudHA3dUg3al9aVXVnTEZsRnRQU2RRVVQwbVZiSE04SDBfUUhEb2ptc2pMRmZnaWRLMlprRW9qaGhUa3RCQ1E?oc=5",
+   "summary": "HAPV3 - Hapvida - Resultados, Dividendos, Cotação e Indicadores Investidor10",
+   "date": "2027-01-01T03:14:18Z",
+   "publisher": "Investidor10",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "bffa7ffd20e336c8",
+   "title": "Schiff recomenda prata e vê mais perdas no Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTy1GVzBjS29keTZIWUdjNzVEbTA2cjlqeUpJTkIzS1NRbGs5Ty1nYnZ2SE92YlFRQ3AtUjlLeHc3X3lpQ2ZGeHVZY3gxaWNqU0pON2lORENVUlhUZ1RJc2IxR0pOWWhFWHFPb3o0b096NUZiMXp6UDN5MkNWT01DbVhMYzJhbUpobGtFeA?oc=5",
+   "summary": "Schiff recomenda prata e vê mais perdas no Bitcoin SpaceMoney",
+   "date": "2027-01-01T03:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e0925dad04da0e4e",
+   "title": "Salário mínimo de R$ 1.743 reajusta INSS, BPC e PIS/Pasep",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HamY1X0F2VzNacU4zMnNsa2VLQUlvci1TSGdvN1ZlMkJQczIxdXpYZDI2V0ozU0NuU05uZWdzZjl4RVFjVXZUZ1RsZzNkWTE1SEhTMG5ScWVabGd5UmdtWHl0ZjZ2OE9TUjdPQ3ZpTDlkU3JfZ1lkalZR?oc=5",
+   "summary": "Salário mínimo de R$ 1.743 reajusta INSS, BPC e PIS/Pasep SpaceMoney",
+   "date": "2027-01-01T04:39:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ff3735d046ef13ec",
+   "title": "China promete retaliação a lei dos EUA sobre carros até 2042",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEppdEhaaW1LcjlmTHYxSHNTckZxSFY4RDlBR3FyQTF1TXRiWUs5eEJhR3dMWS16Mi1TaGFxUEtZZ3RwZGtyM0V1VFNPQVpoZUJFb2RhVXkwdm0zSDNlNXI2RlVCRURoc3dtV05mLTE0QnhDN3R1aW5LZ0dicjBncDdPRHJrZHVVQ2hEdmRn?oc=5",
+   "summary": "China promete retaliação a lei dos EUA sobre carros até 2042 SpaceMoney",
+   "date": "2027-01-01T05:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1048a491a8edfd93",
+   "title": "Tony Ramos: quase 50 anos sem sair do ar na Globo",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOcFNrY0paM0ZGbFJyejMwZzNENi0yb0JKWHlQY0o1RnoxdkhleUsyQVQwd2oyVzlzdUx1S0p5M1doZXJHTGVsMjRINFpsN20wdnVWa0tXb3RwSTNLU2d6QllzY0lJRzBmNjVOZEFtcXMzQ0hycm04WjRwRWoxOVE?oc=5",
+   "summary": "Tony Ramos: quase 50 anos sem sair do ar na Globo SpaceMoney",
+   "date": "2027-01-01T02:04:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d25cdddd0e7e6f70",
+   "title": "Air fryer Mondial AFN-40-BI: preço atual ronda R$ 250",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0t0M0JKb2pqZ1BfcE1FVklQeWRkcVVnbURhUDVUSTdlbktjS1RQSWZuOW5MTDA2Zktwd1JXSmJxQ2FBbi1wbDluZnc2TTNrRHA2dnVNWkQ1OHlRbk5GUkVySWpWQXZCaXQzUWlBZlpQVlR1WERXMjZQTUlEX3RZcWxsT1QzRDJXYmszRU00c2E2Z3RtZHQ2aXFBRQ?oc=5",
+   "summary": "Air fryer Mondial AFN-40-BI: preço atual ronda R$ 250 SpaceMoney",
+   "date": "2027-01-01T01:45:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1e13a195bc644dab",
+   "title": "One UI 9.5 pode levar playlists do Spotify ao Now Brief",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaXd0QkFyNG53T0pUcUJheksyMi1qUVlnNGZvaVpkdXEtYXhfalJpb01uY0s4QVRGcVJSWDB2eFJ1ZVo3TGh5N0F6VWcyMWk5YnMxdFBTd1l1Rjd2WHZpdW1Zb0pnUTZLQm9NR00xWFZaMGR1dmVwR2NpN3l1OHhhS3RCQms5VTQ?oc=5",
+   "summary": "One UI 9.5 pode levar playlists do Spotify ao Now Brief SpaceMoney",
+   "date": "2027-01-01T02:36:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ca96f6e794b8e65c",
+   "title": "Will I get the £100 energy payment and when will I receive it?",
+   "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+   "summary": "Here is what you need to know about the payment that millions will receive from January.",
+   "date": "2027-01-01T01:36:19Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "72d697f951652922",
+   "title": "Four things to consider as energy prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "date": "2027-01-01T01:34:37Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e044c17659b4afc6",
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "date": "2027-01-01T01:43:18Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f33bc30257184dfc",
+   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+   "date": "2027-01-01T02:52:11Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "755a75d505bf2bf2",
+   "title": "South Africans turn to drones to help tackle sky-high crime rate",
+   "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+   "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+   "date": "2027-01-01T00:38:44Z",
+   "publisher": "BBC World",
+   "feed": "BBC World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "51592bf72dd0aafd",
+   "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+   "summary": "Hawthorn star, 31, died this week after speedboat capsized on the Murray River Warning: This article contains references to an Indigenous Australian who has died Victoria police’s marine investigation unit will lead the inquiry examining the death of AFL player Jarman Impey in a boating incident on the Murray River after Christmas. The investigation will examine the circumstances leading up to his death, a police spokesperson said on Friday. Continue reading...",
+   "date": "2027-01-01T02:26:31Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6b5927eb010c613f",
+   "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+   "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+   "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last year, according to industry figures, the clearest sign yet that the country’s decades-long decline in electricity use has begun to reverse. Continue reading...",
+   "date": "2027-01-01T06:00:13Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8c7d81125f5fdda0",
+   "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+   "link": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+   "summary": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacity Britain’s economic growth and environmental targets could be put at risk if ministers mishandle policies on large datacentres, the head of a new parliamentary committee has said. MP Toby Perkins, the chair of a cross-party committee scrutinising the government’s policy on hyperscale datacentres in England, urged the government not to allow them to be built without first designing careful safeguards. Continue reading...",
+   "date": "2027-01-01T06:00:11Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "34ac66b1802a1665",
+   "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+   "link": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+   "summary": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury. Continue reading...",
+   "date": "2027-01-01T03:16:35Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "938bc3343cac03c5",
+   "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+   "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+   "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid&#039;s reserve team, which plays in the third division.",
+   "date": "2027-01-01T06:02:08Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "250edab489e49631",
+   "title": "Putin hails war effort as Russians wish for peace",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+   "date": "2027-01-01T06:01:15Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e6a1ae55fd1aa99f",
+   "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+   "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+   "date": "2027-01-01T05:17:12Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5c06a71ac53e1ec1",
+   "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+   "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+   "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+   "date": "2027-01-01T04:47:57Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "8dfcec0aec29f300",
+   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+   "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+   "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+   "date": "2027-01-01T02:47:11Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "d5653ea4956996be",
+   "title": "Gaza families live in dire conditions as world ushers in New Year",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+   "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+   "date": "2027-01-01T02:45:44Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f3b31d0d0f1dd8c1",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+   "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+   "date": "2027-01-01T01:34:18Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "63975b2fbf239524",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "summary": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+   "date": "2027-01-01T01:05:39Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "32b2aa975a82a95b",
+   "title": "Betting on the Cuba strike: What we know",
+   "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+   "summary": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+   "date": "2027-01-01T00:58:06Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T01:22:45Z",
+ "ultimo_ciclo": "2027-01-01T06:22:06Z",
  "rejeitados": [
   {
    "em": "2026-12-17T22:20:13Z",
@@ -8567,8 +9024,8 @@
   "TAEE11": true
  },
  "impacto_dia": {
-  "dia": "2026-12-31",
-  "n": 2
+  "dia": "2027-01-01",
+  "n": 0
  },
  "incompletos": {},
  "revisoes": [
@@ -10993,242 +11450,6 @@
   "groq": "2027-01-01T00:00:00+00:00"
  },
  "giro": {
-  "2026-12-29": {
-   "geopolitica": [
-    {
-     "titulo": "Entre protestos e comemorações, ataque dos EUA a Cuba divide opiniões pelo mundo",
-     "fonte": "g1 Mundo",
-     "url": "https://g1.globo.com/mundo/noticia/2026/12/29/entre-protestos-e-comemoracoes-ataque-dos-eua-a-cuba-divide-opinioes-pelo-mundo.ghtml",
-     "resumo": "Na França, manifestantes queimam bandeira dos EUA após ataque a Cuba O ataque dos Estados Unidos contra alvos militares em Cuba provocou protestos nesta segunda-feira (28) em cidades da Europa e da América Latina. Em Miami, nos Estados Unidos, parte da comunidade cubana comemorou a ofensiva, enquant",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Trump anuncia nova ação judicial contra Maduro e o acusa de enviar presos venezuelanos aos EUA",
-     "fonte": "Folha Mundo",
-     "url": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-anuncia-nova-acao-judicial-contra-maduro-e-o-acusa-de-enviar-presos-venezuelanos-aos-eua.shtml",
-     "resumo": "O presidente dos Estados Unidos , Donald Trump , anunciou nesta segunda-feira (28) que seu governo apresentará uma nova ação judicial contra o ditador deposto da Venezuela , Nicolás Maduro , a quem acusou de libertar presos venezuelanos para enviá-los ao território americano. Leia mais (12/28/2026 -",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Thousands of Cubans march in Havana to oppose US attack",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zR05pVGkwYmN1SU5aQ25RanMwaDN2TFhFTlFtT2RPRW10MHU0UVBGcmdLUWF3M1ZQRFNjZU8zNlZGa0RuV0VETkJRYmtnVGVydFN0M05PcTdJaU1jWk93SXlhY0Zqd3c?oc=5",
-     "resumo": "Thousands of Cubans march in Havana to oppose US attack Reuters",
-     "rel": 7,
-     "outras": [
-      "InfoMoney"
-     ]
-    },
-    {
-     "titulo": "Thousands march in Havana to condemn US military strikes",
-     "fonte": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-     "resumo": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-     "fonte": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-     "resumo": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-     "rel": 5,
-     "outras": []
-    },
-    {
-     "titulo": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
-     "fonte": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
-     "resumo": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China AP News",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Britain says it cannot support US strike on Cuba, citing lack of evidence",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ?oc=5",
-     "resumo": "Britain says it cannot support US strike on Cuba, citing lack of evidence Reuters",
-     "rel": 7,
-     "outras": [
-      "Al Jazeera"
-     ]
-    },
-    {
-     "titulo": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-     "fonte": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-     "resumo": "Foreign minister&#039;s yearend speech on US-China relations includes criticism of &#039;arbitrary&#039; US attack on Cuba.",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Airlines suspend flights to Cuba following US military strikes",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
-     "resumo": "Airlines suspend flights to Cuba following US military strikes Reuters",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-     "fonte": "The Guardian World",
-     "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-     "resumo": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident Good morning. On Monday, a few hours after the US targeted Havana with airstrikes, Miguel Díaz-Canel, Cuba’s communist leader, struck a defiant tone as he addressed a crowd weari",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Lula reforça papel de antagonista de Trump, e Brasil vai participar de reunião do Conselho de Segurança da ONU sobre ataque a Cuba",
-     "fonte": "g1 Política",
-     "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-reforca-papel-de-antagonista-de-trump-e-brasil-vai-participar-de-reuniao-do-conselho-de-seguranca-da-onu-sobre-ataque-a-cuba.ghtml",
-     "resumo": "Conselho de Segurança da ONU se reúne hoje para debater ataque dos EUA contra Cuba A crise entre Estados Unidos e Cuba tem servido para o presidente Lula reforçar seu papel de antagonista de Donald Trump na América Latina. E isso deve ficar ainda mais explícito com a participação do Brasil na reuniã",
-     "rel": 5,
-     "outras": [
-      "g1 Mundo"
-     ]
-    }
-   ],
-   "politica": [
-    {
-     "titulo": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
-     "resumo": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role Reuters",
-     "rel": 6,
-     "outras": [
-      "Al Jazeera"
-     ]
-    }
-   ],
-   "economia": [
-    {
-     "titulo": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlrcmhyTXVzdHV5cWRiQm5jaFR1NThtdFl2M20tdjBPRFJHbThUN0R3bFFGU2g2allGSjl2MTI0RkpXODhGUmRPNFplTTQzbkdCNzVOZm9wcy1mLVFSV2c1LXlUTVBYWUFSZWhQTDlaeWVDems2NngzbVBZWFZxeHI1VWg4UGlkcjNqVWEyamdMOFFaZkF2QURZOTBGWlBrVU9MTTFsajRSOWtmRjFyTUFFazNlZkM3?oc=5",
-     "resumo": "South Korea December exports seen rising 87.9% as chip boom endures: Reuters poll Reuters",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "South Korea plans income tax relief to address cost-of-living pressure",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDV3X1I1ejZLWm43dVI4RWl3NWxsR012cl9EdjlpbkJDeVdIX2d1dDZaODVtak0zd2RlSEpLS0M2d1cwT1Zpb1dCOE1HaDBrWThZVm9lZ1dfZXBPNDQ4VU85U0lkTWdMeUt5ODZIelpBZzF4dWNJRy10c0FadDcwMGM5LURxaWlOOWdBTHZwYWdLc1A4MWx0dmpsYjg4SE00MGxXLUdjbDJUT3NEYjF6dUc1MGNMTzJ1ckc2cjBOcw?oc=5",
-     "resumo": "South Korea plans income tax relief to address cost-of-living pressure Reuters",
-     "rel": 6,
-     "outras": []
-    },
-    {
-     "titulo": "Golden Visa em Portugal tem novas regras que podem mudar perfil dos investimentos",
-     "fonte": "InfoMoney",
-     "url": "https://www.infomoney.com.br/minhas-financas/golden-visa-em-portugal-tem-novas-regras-que-podem-mudar-perfil-dos-investimentos/",
-     "resumo": "Mudanças atingem mercado de fundos de cerca de 2 bilhões de euros e podem estimular antecipação de pedidos de residência por investidores brasileiros The post Golden Visa em Portugal tem novas regras que podem mudar perfil dos investimentos appeared first on InfoMoney .",
-     "rel": 6,
-     "outras": []
-    },
-    {
-     "titulo": "Carf julgou R$ 572,1 bilhões em disputas tributárias em 2026",
-     "fonte": "Valor Econômico",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTVNZYUd2VkJZODRuNlZJdVVPZ3dkckhzUmlWRHMzdFN4SkN4QnItRkZLYW1UZjFBcGhIaEVaMjdSSDZ1Y1ZGeVhOR3pSUDhoMTJSNThUYzBSdGh1N1NQV0tEbVRmOF9PZE9wa053cFRkdlJ0dlp2S0hMbjAyQS0wRHRJLVFBTDJPYnBoeXpwRzVVc2JIWV9vNDVpemhMY0ItMGtCT3VVYXViX0tPTTJuNWlsdThYT2lZOVHSAcgBQVVfeXFMTkROTTBWNWhrQWFQYUhVSFVYRmIzd1VFV2xaRzAzU202TUs3RFBKX3c5Sk5DeW1jVUdrYm9Rd2hkU2s3VHFkOTExTUxQMEQxUHlYenFsc0xCdTRfWEdfd3V3ZFJuamNBQXRzeUY0V3hEWHV2djJHN2pYRWRPRU9tOTlQQUFHTllvck5kWGRpVmpMSi04d2VqaWhtX1JKWlZqS1BjRVhhdWZuV0gxRDNseWl5S2REdTlvY2VVaC1MV0pnWDUwNl9TQjA?oc=5",
-     "resumo": "Carf julgou R$ 572,1 bilhões em disputas tributárias em 2026 Valor Econômico",
-     "rel": 6,
-     "outras": [
-      "Valor Econômico"
-     ]
-    },
-    {
-     "titulo": "Em 2026, fusões e aquisições em infraestrutura têm queda",
-     "fonte": "Valor Econômico",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1ZjdnlBWHlrX0VtMGloTTVaOGlMSEJTekFYVkFoZFhGRmJrQWJkUUlVR2RsWVJsRUlQVGI2UHljdmZHV3hJUk9BcFkyTy1DbjZJcTIzNEJ0cE52SzUtSlBldVFRZVFSZlVaTDhRQk5CQVVNejNuZm9Kcno5TDFjTzdCQTFid3FkRlNPRlNIeFV3UlVOMi14SmZmTUV2bEc0ZDF5OEpiTFI4NTd3RGQ5bnVUSdIBwgFBVV95cUxOX18wb2lraEF4OUY2ajVRVUdBQkh4S2hYWU9iWTJuSV9qSWV3anRtaFlJMWpBb0FRMERHUXhiN3Y0dEZZSEc2aTlEbkxUbnlSQm1XbnFreEFPdmJwQ3Q2UTd0LXlkN3ZEbTN2dkd3Y0ZNdzU3SXJ0cXcyVldXeE96TC1kLTgxNGhQX2ZCTEU1ZU5jallaLXNBSFpXM01RV1ItRThpMVZfMk1FTWZmMHJtX0hOTm1pNWZ4Z3NDQ29xcnl3QQ?oc=5",
-     "resumo": "Em 2026, fusões e aquisições em infraestrutura têm queda Valor Econômico",
-     "rel": 6,
-     "outras": []
-    },
-    {
-     "titulo": "O que a OpenAI precisa fazer até abrir o capital em 2027",
-     "fonte": "Valor Econômico",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcDhMSkxXV0VfTDVUUmdMM0ctM1dUMHhRMU51M05SanVVbGNrbGV6NzRxOVBkTHg5NjljUG1ablRZaFlmdGJzcmpQVUV5NzVSWGVRMzFBUm5BSUtZZ0w4N1kwaV9zQ2lMdUZfdnN5dmlFcGp5Wll6bHJUYWk4alM3a2loQ1FDTTBNeXplcEQ5ZnlaSTRvbkRubTEycGhDWEpIWXF3QTI5MWpxeGNzTTdpRlZzdTXSAcMBQVVfeXFMTlFZTWxxZjlWdXNZTGVDcVhfM05wYmJaUkhCWjIwamVvZVBJdHFzMDd3TnpaUC1CVkJtV1dtRFhhWVJ0Q21KODdhRFpld2tCejRWRWFKMngyOFk3QnRmQzVOUDlId2JQVG9PTGttNHpCVjlfMktqWWNVMmZVc2NMR3daVF8tSWhyUlZ4c0M4ME9LTG9FUVMzZW5yWm9KdldqanVvZ1dlVTdFTmZyQTZLeDlqWkVJazZKa2FMSmNmVlU5ZlJF?oc=5",
-     "resumo": "O que a OpenAI precisa fazer até abrir o capital em 2027 Valor Econômico",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Produção de bens de capital cai 27,1% desde 2013, diz Ipea",
-     "fonte": "Valor Econômico",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUFGV3c2bnp2aHFDRkNTTDFtdk1rcXVlTXBXWGFNOXJtWDlaallpQXRpRGlPNlVPRzJHUlRZM1RuSWJPcVVxRWI3YTRTYm9UdTdZLVZGN0dob2F3WXVJSGpTRExsVjVYU3J4MHMwRzlRSklqRmhsaUU5NklTeTVocG1IZ2YxZ2luTDZ0WEZFYnQ4YW9IR0E5UmNDQkQ4eTFSODZ0SFd0Z1VDbzVQc05jeg?oc=5",
-     "resumo": "Produção de bens de capital cai 27,1% desde 2013, diz Ipea Valor Econômico",
-     "rel": 6,
-     "outras": []
-    },
-    {
-     "titulo": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
-     "resumo": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target Reuters",
-     "rel": 7,
-     "outras": []
-    },
-    {
-     "titulo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
-     "fonte": "Agência de Notícias - IBGE",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZ21fOXhPMVJHejBnRlp1eFJIN1Y3VkFmcDI3RWdDM1lpNmpxR1RXUk5oZEM1NTFUcHcxVnRrNklYYU1iQWVKOFQzU01yUjRpQ2labTJqdldJSUVVa0hOeXJtVEdaSV9vdDFSZnl2eVZYMWpjNVl4d0dkQjFrNUlYUE50LXBJbFdhTXhVOVY2TXN1MS1uT2RtMXBGb3lybzdrSU0yT1NyTElKOElKVE91S1N6dTlCS0VOTUhkeUhNOFBHU01TVHhMcUxLZ01YaVhobTk3UWZDN1ozRUd5VWF2UENUQUZ1MXRrbkdqMjd0ZU4wTURQTDZ6ZlI0SVRHYmxENHBvTHpjdUFULW94WTFxcDhNNE9heXk2SVJ1a2NLV2o0ZEJzZS1n?oc=5",
-     "resumo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro Agência de Notícias - IBGE",
-     "rel": 6,
-     "outras": [
-      "Agência de Notícias - IBGE",
-      "g1 Economia",
-      "Folha Mercado"
-     ]
-    },
-    {
-     "titulo": "IGP-M desacelera menos do que o esperado em dezembro e acumula alta de 6,73% no ano",
-     "fonte": "Folha Mercado",
-     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/igp-m-desacelera-menos-do-que-o-esperado-em-dezembro-e-acumula-alta-de-673-no-ano.shtml",
-     "resumo": "O Índice Geral de Preços-Mercado (IGP-M), conhecido como a inflação do aluguel, subiu 0,43% em dezembro, desacelerando menos do que o esperado frente ao mês anterior e acumulando alta de 6,73% no ano, mostraram dados da Fundação Getulio Vargas nesta terça-feira (29). Leia mais (12/29/2026 - 08h54)",
-     "rel": 5,
-     "outras": [
-      "Money Times",
-      "InfoMoney",
-      "InfoMoney"
-     ]
-    },
-    {
-     "titulo": "MDIC abre investigação sobre dumping de exportações da China e dos EUA",
-     "fonte": "InfoMoney",
-     "url": "https://www.infomoney.com.br/economia/mdic-abre-investigacao-sobre-dumping-de-exportacoes-da-china-e-dos-eua/",
-     "resumo": "Investigação irá averiguar suposto tratamento diferenciado a exportação do solvente orgânico acetato de butila The post MDIC abre investigação sobre dumping de exportações da China e dos EUA appeared first on InfoMoney .",
-     "rel": 6,
-     "outras": []
-    },
-    {
-     "titulo": "Inadimplência em empresas atinge maior nível em uma década em meio a juros elevados",
-     "fonte": "Folha Mercado",
-     "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/inadimplencia-em-empresas-atinge-maior-nivel-em-uma-decada-em-meio-a-juros-elevados.shtml",
-     "resumo": "O número de empresas brasileiras inadimplentes é o maior em qualquer momento da última década , à medida que os juros persistentemente elevados pesam sobre a maior economia da América Latina. Leia mais (12/29/2026 - 08h48)",
-     "rel": 6,
-     "outras": []
-    }
-   ],
-   "mercados": [
-    {
-     "titulo": "Invesco: não basta só o diferencial de juros para sustentar o câmbio",
-     "fonte": "Valor Econômico",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObE1ydGFsMmE5ZFJnWVZRSkxUU0poU0thMWxtMUY2ZHctVmJMVURPNTY0YlVZcjNMalVpLWNHZ3lHSEdORmZEUXBQTWhMWWdxX2UyUmpZWWVQMXJqV0ZJWUloS2ZhallFM3EyaGJLYWxBRndEdG56THpYU014NXltR25rVTBnMzVLMnc4NUdDejdra2hST2dmUnNVaVRSUENMbnZkbWVpa043ZkpiUmNxWXBxcWxHUE9RSVJGM2UxMmRxT3o1VHdN0gHWAUFVX3lxTE5HMmJUU0VfeWV0ZDFRYWtsazRNRWxSeF96VzZMTzBpeFVXMzVBZ2l0VGFIWkY2bElVRGtnNWd5cEVQUlR1eF8zOVkwTVZYM2s5bE5vbGN0QnBLQ25JRjB2V0ladFdMMHU0YWh5LXJSZjJOWFQ2aHppVHExb3FGT1lkM2Q5T0hkVUFpVUdlUEhRQkZveXJBTjJOdktXcGx4LUpzUFIwS3l4S1dyM0NNVHMtNzlFX0dnVm5ZMjJwM1lRUE1IRlRNOWNEUlpPTzA3MjVEQ09RWWc?oc=5",
-     "resumo": "Invesco: não basta só o diferencial de juros para sustentar o câmbio Valor Econômico",
-     "rel": 5,
-     "outras": []
-    },
-    {
-     "titulo": "US expands Tesla door handle probe to 3.7 million vehicles",
-     "fonte": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzNHaTA0Z3l5bzByN0hiUFdJQThVQU56c1BCeS01MFZHQWhFY2lJYUlJVjBnX3o4SWptYkNwc3JCMm5Zc3ZaVjA3WUpoOHpFekp1RGxpQUlFWHUzaUZqTEc3NzdpV1FUSV8yNnZ2ako0NGhMYV9naU1VTVpzMjZ5X0J3bklmcFJVa3dQTmJObFFaNk9hRmQ3cGF5OHVIUjRiYW5oTFFlNTNlNnc?oc=5",
-     "resumo": "US expands Tesla door handle probe to 3.7 million vehicles Reuters",
-     "rel": 6,
-     "outras": []
-    }
-   ]
-  },
   "2026-12-30": {
    "geopolitica": [
     {
@@ -12143,6 +12364,88 @@
      "fonte": "InfoMoney",
      "url": "https://www.infomoney.com.br/mercados/apos-ano-dificil-bitcoin-pode-seguir-em-baixa-em-2027-dizem-analistas/",
      "resumo": "Embora se espere que cripto se recupere no próximo ano, metas otimistas de preço para 2027 foram reduzidas drasticamente The post Após ano difícil, bitcoin pode seguir em baixa em 2027, dizem analistas appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": []
+    }
+   ]
+  },
+  "2027-01-01": {
+   "geopolitica": [
+    {
+     "titulo": "China vows countermeasures over US law banning Chinese cars",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+     "resumo": "China vows countermeasures over US law banning Chinese cars Reuters",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+     "fonte": "g1 Mundo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+     "resumo": "O presidente dos Estados Unidos, Donald Trump, anunciou nesta quinta-feira (31) que Lee Zeldin, responsável pela área ambiental de seu governo, também assumirá o cargo de embaixador interino dos Estados Unidos nas Nações Unidas, depois que Trump nomeou o atual representante como secretário de impren",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "resumo": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+     "rel": 6,
+     "outras": []
+    }
+   ],
+   "economia": [
+    {
+     "titulo": "Bolsa Família 2027: veja as datas de pagamento de janeiro e o calendário completo",
+     "fonte": "g1 Economia",
+     "url": "https://g1.globo.com/economia/noticia/2027/01/01/bolsa-familia-2027-veja-as-datas-de-pagamento.ghtml",
+     "resumo": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro A Caixa Econômica Federal inicia os pagamentos do Bolsa Família 2027 no dia 18 de janeiro. Os primeiros a receber serão os beneficiários com Número de Identificação Social (NIS) terminado em 1. (veja o calendário completo ab",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Trump bloqueia carros chineses nos EUA por 15 anos",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa3RpTm1vVFJ4dndJSDZqaTJpeDB2SC1VNlotOFVhX2RKWW1tTDdBel9HNHZGbUd6WHAtWkZEMjk3aGtKaVY0WjRSSHN2YmwtYWxNUm5yRERCQWVlY2lVbFQwZmQ5QmthREZsQVlrRmx4NGdWZDJCLVVucTVTMW5YZDlSb3V1R2pIcXhoLS1TRQ?oc=5",
+     "resumo": "Trump bloqueia carros chineses nos EUA por 15 anos SpaceMoney",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Aposentadoria fica mais difícil em 2027? Entenda as novas regras e como calcular o benefício",
+     "fonte": "g1 Economia",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/aposentadoria-entenda-como-calcular.ghtml",
+     "resumo": "Previdência Social Marco Favero/ Agencia RBS Quem pretende se aposentar em 2027 precisa ficar atento às mudanças nas regras do Instituto Nacional do Seguro Social (INSS). A partir de 1º de janeiro, algumas modalidades de aposentadoria passam a exigir idade mínima ou pontuação maior, conforme as regr",
+     "rel": 5,
+     "outras": [
+      "SpaceMoney"
+     ]
+    },
+    {
+     "titulo": "Bolsa Família começa em 18/1 com repasses em 4 dias",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYOEczd1hLNTJ1TnBDMEljZl9TbWJvaWxZZHlLYTdnSy04TEJ0VVZ1WlZIaVd0ZjVWcVhySGVaeHMzaHRCaDBEUkJwbFFrUXZ0N0pHSG0yM1hDanBwVVVyS0Q3Z3VkOEJxbF9UWmN6QkF0VzdQOUt4NA?oc=5",
+     "resumo": "Bolsa Família começa em 18/1 com repasses em 4 dias SpaceMoney",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+     "fonte": "The Guardian World",
+     "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+     "resumo": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generation The UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in a landmark moment for public health, becoming only the second country in the world to launch a generat",
+     "rel": 5,
+     "outras": []
+    }
+   ],
+   "mercados": [
+    {
+     "titulo": "Hashdex lista ETF STRH11 na B3 com proventos mensais e proteção cambial a investidores",
+     "fonte": "Brasil Inovador",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWFDcHFPbThCZkxEOURwUnBhQWtoX0tFOGswZHEtYnktcnVoMUI5cmx1eUd0a3R5WEVab0o2bjRZZFZwRWtabDFvX0VPeHBYT3BrRnViNlZwemVJR3dSTnZmY0o2ajBiWlBrZmR5OEhaY0lRRnFtcWd4UDNJMFhGdlVwamtkZ2FrN0NfczRWd3pPdEdHRzh1c0lxSkcyT09VbXdDc3ZCRlljQzlyMkJiRXRyZFR2My05?oc=5",
+     "resumo": "Hashdex lista ETF STRH11 na B3 com proventos mensais e proteção cambial a investidores Brasil Inovador",
      "rel": 6,
      "outras": []
     }
