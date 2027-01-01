@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 258,
+  "chamadas": 262,
   "com_busca": 16,
   "por": {
    "triagem|groq": [
@@ -10,9 +10,9 @@
     434896
    ],
    "triagem|lite": [
-    6,
-    96004,
-    32436
+    7,
+    114117,
+    38910
    ],
    "mesmo_fato|groq": [
     18,
@@ -20,9 +20,9 @@
     720
    ],
    "verificar|lite": [
-    19,
-    172447,
-    25176
+    21,
+    190418,
+    28018
    ],
    "redigir|lite": [
     11,
@@ -60,9 +60,9 @@
     186
    ],
    "mesmo_fato|lite": [
-    4,
-    20959,
-    80
+    5,
+    26393,
+    100
    ]
   }
  },
@@ -5877,7 +5877,19 @@
   "680d53a7d0113607": "2027-01-01T21:09:54Z",
   "53e8fe7504a73b0d": "2027-01-01T21:09:54Z",
   "169add63b2b2acca": "2027-01-01T21:09:54Z",
-  "94430611c7272fdf": "2027-01-01T21:09:55Z"
+  "94430611c7272fdf": "2027-01-01T21:09:55Z",
+  "083b994ccaefc4e2": "2027-01-01T21:17:29Z",
+  "2955a42849aeb946": "2027-01-01T21:17:30Z",
+  "3e46b581ace8b84f": "2027-01-01T21:17:31Z",
+  "3cea20ea6231228e": "2027-01-01T21:17:31Z",
+  "1bcb0f47507394fb": "2027-01-01T21:17:31Z",
+  "e23ecd37db216448": "2027-01-01T21:17:31Z",
+  "daeed0d204347e18": "2027-01-01T21:17:31Z",
+  "3f35b4b9148d89b3": "2027-01-01T21:17:32Z",
+  "08d2ad8f25bca917": "2027-01-01T21:17:32Z",
+  "b8e87307e4378a99": "2027-01-01T21:17:32Z",
+  "ff56751b63ed4385": "2027-01-01T21:17:32Z",
+  "36bcad0fe8e5e6ee": "2027-01-01T21:17:32Z"
  },
  "pool": [
   {
@@ -5901,18 +5913,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "3a2f74937505f3d7",
-   "title": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
-   "link": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
-   "summary": "Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .",
-   "date": "2027-01-01T20:36:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -5953,7 +5953,7 @@
    "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T21:11:03Z",
+ "ultimo_ciclo": "2027-01-01T21:17:59Z",
  "rejeitados": [
   {
    "em": "2026-12-18T10:30:15Z",
@@ -10266,7 +10266,8 @@
  ],
  "ralos": {
   "51845f96a8152f5d": 1,
-  "b6e77b64c4570706": 1
+  "b6e77b64c4570706": 2,
+  "241600ba5ab417ea": 1
  },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
