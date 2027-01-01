@@ -1,83 +1,13 @@
 {
  "uso_ia": {
-  "dia": "2026-12-31",
-  "chamadas": 229,
-  "com_busca": 28,
+  "dia": "2027-01-01",
+  "chamadas": 10,
+  "com_busca": 0,
   "por": {
    "triagem|groq": [
-    15,
-    196568,
-    45897
-   ],
-   "redigir|cf": [
-    6,
-    113067,
-    22130
-   ],
-   "triagem|cf": [
-    5,
-    64416,
-    14991
-   ],
-   "verificar|cf": [
-    4,
-    37712,
-    7799
-   ],
-   "revisar|cf": [
-    3,
-    114094,
-    10842
-   ],
-   "triagem|lite": [
-    44,
-    857059,
-    560632
-   ],
-   "verificar|lite": [
-    33,
-    342519,
-    51372
-   ],
-   "redigir|lite": [
-    31,
-    1164408,
-    156251
-   ],
-   "ampliar|lite": [
-    11,
-    286018,
-    31857
-   ],
-   "mesmo_fato|cf": [
-    1,
-    5155,
-    20
-   ],
-   "revisar|groqf": [
-    12,
-    169644,
-    36057
-   ],
-   "redigir|groqf": [
-    6,
-    52830,
-    13778
-   ],
-   "mesmo_fato|lite": [
-    8,
-    39961,
-    160
-   ],
-   "revisar|flash": [
-    12,
-    410208,
-    16849
-   ],
-   "revisar|lite": [
-    3,
-    107949,
-    279
+    10,
+    132486,
+    28807
    ]
   }
  },
@@ -140,45 +70,6 @@
   "offset": 196882057
  },
  "seen": {
-  "0f76d6e6fd6ccd5b": "2026-12-27T23:17:29Z",
-  "814a41d342f2f7ee": "2026-12-27T23:17:29Z",
-  "497643855f6b4da4": "2026-12-27T23:17:29Z",
-  "ad35f52148f055dc": "2026-12-27T23:17:29Z",
-  "9e0abee60c4cac70": "2026-12-27T23:17:29Z",
-  "d729972ec565f554": "2026-12-27T23:17:30Z",
-  "039255b1d26a4f46": "2026-12-27T23:17:30Z",
-  "897ddec054c20be5": "2026-12-27T23:17:31Z",
-  "d6299e6a3d227065": "2026-12-27T23:17:31Z",
-  "42cee22186cf94eb": "2026-12-27T23:17:31Z",
-  "2496cdaf28b3bc42": "2026-12-27T23:17:31Z",
-  "ddd6b07f8090b4b5": "2026-12-27T23:17:31Z",
-  "02f708ae7f4afdbf": "2026-12-27T23:17:31Z",
-  "db546afa6f534246": "2026-12-27T23:17:31Z",
-  "38ae8b9f81ad847d": "2026-12-27T23:17:31Z",
-  "677f9e7d26a2ca2c": "2026-12-27T23:17:31Z",
-  "a68c5f2662307d7a": "2026-12-27T23:17:31Z",
-  "45e98b197fef23be": "2026-12-27T23:17:31Z",
-  "01127be38dbe1ef5": "2026-12-27T23:17:31Z",
-  "9bf1d2f26281a681": "2026-12-27T23:17:31Z",
-  "f3edc97cd63d799b": "2026-12-27T23:17:31Z",
-  "06410b5d015b6275": "2026-12-27T23:17:31Z",
-  "4c7ea98ed2fcc5c6": "2026-12-27T23:17:31Z",
-  "d56113edff254c62": "2026-12-27T23:17:31Z",
-  "9a7ee7f9d7fa7640": "2026-12-27T23:17:31Z",
-  "e6a53ddfe9fa60e9": "2026-12-27T23:17:31Z",
-  "7dc2184d7c9b5eb0": "2026-12-27T23:17:31Z",
-  "33d9e946dfc415e5": "2026-12-27T23:17:31Z",
-  "679c225c0e513e77": "2026-12-27T23:17:31Z",
-  "fd10f212e182fd1e": "2026-12-27T23:17:31Z",
-  "d1c463363b8edcc0": "2026-12-27T23:17:31Z",
-  "658f4a2409820d43": "2026-12-27T23:17:31Z",
-  "8d1bb781131bda81": "2026-12-27T23:17:31Z",
-  "4515f9ee7d05e39e": "2026-12-27T23:17:31Z",
-  "3a2e15d3a099b14d": "2026-12-27T23:17:31Z",
-  "1909838076663d36": "2026-12-27T23:17:31Z",
-  "b1ad0dcdb65ea0dd": "2026-12-27T23:17:33Z",
-  "cd576ba723ac5d67": "2026-12-27T23:17:33Z",
-  "3691d801fb85b2e5": "2026-12-27T23:17:33Z",
   "9376c01c1caf7b71": "2026-12-28T00:17:45Z",
   "2093db83fadd624b": "2026-12-28T00:17:45Z",
   "05e420513fedcb05": "2026-12-28T00:17:45Z",
@@ -6517,21 +6408,75 @@
   "b363f7157ff9ce8d": "2026-12-31T23:17:25Z",
   "089220222a3be604": "2026-12-31T23:17:25Z",
   "647a591401b88a26": "2026-12-31T23:17:27Z",
-  "b1ff2501edfc2a10": "2026-12-31T23:17:27Z"
+  "b1ff2501edfc2a10": "2026-12-31T23:17:27Z",
+  "d20e68472ae1c360": "2027-01-01T00:17:22Z",
+  "da893799e33816ed": "2027-01-01T00:17:28Z",
+  "fc0981e25413f030": "2027-01-01T00:17:28Z",
+  "b666eb213d0adcd4": "2027-01-01T00:17:28Z",
+  "da23d02f0402c2e7": "2027-01-01T00:17:29Z",
+  "74f563fe5d390442": "2027-01-01T00:17:30Z",
+  "af026d15f0d8dfaa": "2027-01-01T00:17:30Z",
+  "a40872feda44b42c": "2027-01-01T00:17:30Z",
+  "e7a42a47844bf164": "2027-01-01T00:17:30Z",
+  "87ac777d3ec0038b": "2027-01-01T00:17:30Z",
+  "fa4b5c5918f54ab8": "2027-01-01T00:17:30Z",
+  "4c488ecc576cfe3a": "2027-01-01T00:17:30Z",
+  "d305a2ca09207f82": "2027-01-01T00:17:30Z",
+  "8f5fa39725711d91": "2027-01-01T00:17:30Z",
+  "6f8bb6647ca355d0": "2027-01-01T00:17:30Z",
+  "a70391ea8dffae70": "2027-01-01T00:17:30Z",
+  "7b0b570945ad021f": "2027-01-01T00:17:30Z",
+  "486d5907973a46cc": "2027-01-01T00:17:30Z",
+  "2a629a065b4cc42c": "2027-01-01T00:17:30Z",
+  "c26d6b9e967e28aa": "2027-01-01T00:17:30Z",
+  "f3f4d374c97e7066": "2027-01-01T00:17:30Z",
+  "258bcb30399ea017": "2027-01-01T00:17:30Z",
+  "7df1a2f94e5c1e32": "2027-01-01T00:17:30Z",
+  "6a619d3dc0d6abab": "2027-01-01T00:17:30Z",
+  "3f226f70b6cda86b": "2027-01-01T00:17:30Z",
+  "47ae0a1fac89a8d8": "2027-01-01T00:17:30Z",
+  "e0e64fb43db55a2c": "2027-01-01T00:17:30Z",
+  "b6fb949260ae7f37": "2027-01-01T00:17:30Z",
+  "3469cf214b3037d1": "2027-01-01T00:17:30Z",
+  "77ec9de32da50f44": "2027-01-01T00:17:30Z",
+  "096dac3b46fed287": "2027-01-01T00:17:30Z",
+  "9e510f3b3f3f2db3": "2027-01-01T00:17:30Z",
+  "7b856e03b2d0195a": "2027-01-01T00:17:30Z",
+  "4d148335c0d46583": "2027-01-01T00:17:30Z",
+  "c8b18ac8f9a14dc7": "2027-01-01T00:17:30Z",
+  "a320b764c6901b8a": "2027-01-01T00:17:30Z",
+  "911648f5e4f8c4fc": "2027-01-01T00:17:30Z",
+  "c7c975467ee0046f": "2027-01-01T00:17:30Z",
+  "d1f215787a761413": "2027-01-01T00:17:30Z",
+  "3bfc305b61807474": "2027-01-01T00:17:30Z",
+  "c7852d0e3a051d61": "2027-01-01T00:17:30Z",
+  "6a2190376ce08688": "2027-01-01T00:17:30Z",
+  "fbb42e3929e15165": "2027-01-01T00:17:30Z",
+  "fa42ce6c261e6492": "2027-01-01T00:17:30Z",
+  "4363362b5fc50a5b": "2027-01-01T00:17:30Z",
+  "2f236a2c12d81d1f": "2027-01-01T00:17:30Z",
+  "828a94f5d24feafd": "2027-01-01T00:17:30Z",
+  "845ae91b59ee470b": "2027-01-01T00:17:30Z",
+  "9c68a798d12ee083": "2027-01-01T00:17:30Z",
+  "859b80e88402a44b": "2027-01-01T00:17:30Z",
+  "04b3a57fb8a7be95": "2027-01-01T00:17:30Z",
+  "115dfcc772c9752c": "2027-01-01T00:17:30Z",
+  "bc6907d35226a23b": "2027-01-01T00:17:30Z",
+  "14164a1d43d6183a": "2027-01-01T00:17:30Z",
+  "f78956da22b10fa3": "2027-01-01T00:17:30Z",
+  "d0c18992457374ea": "2027-01-01T00:17:30Z",
+  "6bcf637391ba8065": "2027-01-01T00:17:32Z",
+  "ade397af5f391819": "2027-01-01T00:17:32Z",
+  "f98e7f950aeffa0b": "2027-01-01T00:17:32Z",
+  "8020f86b46e27ef9": "2027-01-01T00:17:32Z",
+  "633d09bfccd6d267": "2027-01-01T00:17:32Z",
+  "9e69d61f50024248": "2027-01-01T00:17:32Z",
+  "94155a41a0524e55": "2027-01-01T00:17:33Z",
+  "cc9654d36856acdb": "2027-01-01T00:17:33Z",
+  "87a8158abe55e502": "2027-01-01T00:17:33Z",
+  "986330f993f6c014": "2027-01-01T00:17:33Z"
  },
  "pool": [
-  {
-   "id": "8dd571177b26fe39",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following the US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US citizens had been stranded after the first direct US military action against Cuba since the failed Bay of Pigs invasion in 1961. Continue reading...",
-   "date": "2026-12-31T20:27:00Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
   {
    "id": "fdb2d9ba41d10761",
    "title": "'History shall judge': Macron defends his record in last New Year speech",
@@ -6543,42 +6488,6 @@
    "tier": "A",
    "lang": "en",
    "region": "mundo"
-  },
-  {
-   "id": "e15eb4b685dd6b30",
-   "title": "Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump",
-   "link": "https://www.infomoney.com.br/mundo/inteligencia-dos-eua-nao-constatou-que-cuba-tenha-misseis-citados-por-trump/",
-   "summary": "Fontes confiáveis do próprio governo dos EUA apontam para a falta de evidências The post Inteligência dos EUA não constatou que Cuba tenha mísseis citados por Trump appeared first on InfoMoney .",
-   "date": "2026-12-31T22:09:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f34e47253eb32774",
-   "title": "COPAPA tem segunda emissão de debêntures de R$ 145 milhões",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnROYjRqZjZJTnhXLUVOMTJiMWtLaTJBb2lqOW93blQ0eE56UnFRQVNXT2FBY2ZnU2EtSEV2cnE0STNha2lGVU5PS0JaSEh3WWhRbUNhdWxuSTljR013T1ZPRW5YX2ZQWkdiVG9UT21INnY2VTJUTkl6YjVoUXA0Wl9NbW1qR2dwV3lvMGxYX1VYRVdHQnp5Vg?oc=5",
-   "summary": "COPAPA tem segunda emissão de debêntures de R$ 145 milhões SpaceMoney",
-   "date": "2026-12-31T20:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7b8ff6d19eec892a",
-   "title": "HGRU11 pagará R$ 0,95 por cota a cotistas em 15 de janeiro",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkZmYVhrNEZJT1ozTnpmczZzdGNCckhlTno3Zmo3R2JGbVl6RG5jWGt5X045N0xXV3ZNR3kwTHI1UEV0cGc4RmotVS1vM050S2wxaDBlSFpjcElqSTlDWHlMbzBxTE5GN3BvMHM0VTZvb3hxSHhXUkNZeWZMZDBmOURod3ZKVHZVNFplNkdESVdnV0xnRTJmRm8yekxpbFdwRUhBaQ?oc=5",
-   "summary": "HGRU11 pagará R$ 0,95 por cota a cotistas em 15 de janeiro SpaceMoney",
-   "date": "2026-12-31T22:13:46Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
   },
   {
    "id": "108773c42ef381b2",
@@ -6629,18 +6538,6 @@
    "region": "mundo"
   },
   {
-   "id": "4028e7d93c92fac7",
-   "title": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaGR4V1lMdUxQRS1aYlN2Y0dLRy1mOXdHNmdSYjZ1LTg4RFN2WWhIVzBOZG10Y0QwTW9TYUFPRzdwaldxSklwS2lSTEZabGNjYkd6QWYyMnphdnBkMU13aEU0SkRlYXhzRE5wZWZ0R1Bua3lzN2tOenNkNnhXcG9tSlVGVXc4RnJlaFN1RWR0VnRYUnczMWlUeG9ic3hoRml0MnNUM2ltR19wRXVPdVViMm9sM3J1YzVEbkZWeldTaFR5NXlxcTVKOGUzMETSAdsBQVVfeXFMT3ZyQ29JYUpZMHFOT1c0ek1vd2RsLXJMOV9KTDd4cS1FNnIwa3NVZ0s5VWxfNzZmTjdKLWczTFR4REQxYThaX0RiSE1fakJ6eHlnckwyQVJUV1ktS1F3RnZYVmVTSGd6d05kcF9qN2tfdXBhSU1JbEs0VDNLamdxV0NhSnpELVdLTW1yQlptVW5VNUR1aV9PZ1hIdG9EeG52U2FUbm1MWnZld3lVNThuV1RxNllPUmgyb25oQ2ZlNWVyTHk0eEtmMzJrZW9wSnIyS09tcWJ6MzNjSGdj?oc=5",
-   "summary": "Após polêmica, Viana posta foto com Marina e diz que manterá política ambiental Valor Econômico",
-   "date": "2026-12-31T22:42:44Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "cd71af4238c71950",
    "title": "Governo do Brasil aprova o Plano Decenal de Expansão de Energia 2036",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdm9tdmJmaXMwdTFNTDBvdW5vVFJFd2JJRjFKZzBEUGpULTlzQmZ3WTI2RG5Jd3ZpcmFOUFAyV2hrR2ZrWGFPd21MQlMtWHpKWUZ6NmtFMl9HSXJJMjJiMUtJMDNUazZ0a2loM0VCTGhaUDV0SWJTWmtRcHdmWldUeTFjdmF4cERpZkRuc1kwWnFXSm9jUjFwSFcwUzk1dXlaalFGT19oUGhXQTVzTFNGUFJ3eEY3QQ?oc=5",
@@ -6649,18 +6546,6 @@
    "publisher": "www.gov.br",
    "feed": "Governo federal/BC/IBGE (via Google News)",
    "tier": "A",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "fcca286fa116f2a2",
-   "title": "LiuGong leva ao BC nomes para banco em Campinas",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90Q1BHSjJSSXZ6bkVQQkZuNDdrWmsxdVhzLXh6YzdRalQ0N2xtMFF3UmpESWFUaEdqSjhNRlBPdjY5RXI1UEJBUmptSmJEMndLM04ydjQzOEhPMmJjUGxISFJfemQtcVU1WWNGUk1Rc0hINUFmbWotUE93?oc=5",
-   "summary": "LiuGong leva ao BC nomes para banco em Campinas SpaceMoney",
-   "date": "2026-12-31T22:39:02Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6713,35 +6598,11 @@
    "region": "brasil"
   },
   {
-   "id": "9233f97ff69e637f",
-   "title": "Eldorado FIDC oferta cotas seniores de até R$ 30 milhões",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZno4SEZrTmRtNXFiU293TEljRVVzQm44TGpxZ01FSk5GRXphV2E2TmhtRnZBN2lHNzYtdU1kdHhnbnVqbWg5bWd2RG9YZmMtbGZWaXRYbGxRX1ozZkxMdGZITWVxRzVmMXdZbXFqbTRtZjdJWm5taXU1ekhxNFRSWjR4cHAtd0wtNXJEZEhnOTJjWTRRNFM4QmxhWFQyT3N1eXhRVE1aOFMzY0NyaXJv?oc=5",
-   "summary": "Eldorado FIDC oferta cotas seniores de até R$ 30 milhões SpaceMoney",
-   "date": "2026-12-31T20:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "4a087da77864a3f6",
    "title": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91%",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRnFCVVdiWnpuUFIySjZDcldjQjRkXzdGXzJ5eGlTLTBqcEtDT1BKT1AwN25Dd1VyZW0wVHdrVEN2YktfNGd4dUsyMXMwc3VKZGF1NmpZOE5DX2o5MGhsN1FpV1pyTnlDMTBRbzVKLTdXazd2S181bzBxcVlpYk1JY1pNRXc2anlOaUozQk5KZzBoSXdUSTd3Y2Y1aGVMRTRmRkE?oc=5",
    "summary": "HSML11 paga R$ 0,75 por cota; yield mensal de 0,91% SpaceMoney",
    "date": "2026-12-31T18:07:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1d9ddb7d4693479a",
-   "title": "Viúva de Lito Sousa grava vídeo sobre saudade no fim de ano",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTnpHSlBkeHhnUllKZE1INHlkNVl0T0ZoZFZZU1hLM1c3Z2tUaWZOY1Nxek1NRWhQcHRtZkpwekFwQzRrQ2EtYUhtaDRfRXYwOHViUDlpaE02YVFZLXZvdVA1VldzdFNac2pZekNXelhvMXQtZkQ0ZTFMMmNMMmJOb045UFl5aFZoQXhITll3?oc=5",
-   "summary": "Viúva de Lito Sousa grava vídeo sobre saudade no fim de ano SpaceMoney",
-   "date": "2026-12-31T22:09:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6785,18 +6646,6 @@
    "region": "brasil"
   },
   {
-   "id": "63168be24cc3a0b1",
-   "title": "Google Assistente e ChatGPT Atlas: apps encerrados em 2026",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TNEtfYzVTUERSWjdzYV83WWFLaTdhRWNocC1YbzhuUVUzcGJtaHNYUU1Ta1QtTWJXRk85N2hBOTF0clZyY3ZNaVlYYUpGTjc4X255NnlsQkFvLVpRNW9oNlZidzkyMzl4Uk1yY3JzVGdKb1kxWjJVQ08xUQ?oc=5",
-   "summary": "Google Assistente e ChatGPT Atlas: apps encerrados em 2026 SpaceMoney",
-   "date": "2026-12-31T22:45:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "6081e07a9a361d65",
    "title": "Restrições da UE ao agro levam Abag a pedir reciprocidade",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BLTMycU9ELWhuOUZZMzJBcUVGS3E2dEViOU5Md0JPYlFPTHZiOGN4ODVLSE0xZnRMM0hhV2pqWDRkTHJIcGtNaEZPZldhSHpCcEIzVGRaSmxObngwN0NSc3lvUkFKOFpFRGI4RnJGcDh2Zw?oc=5",
@@ -6833,28 +6682,188 @@
    "region": "brasil"
   },
   {
-   "id": "3b078f898da90a96",
-   "title": "Chief Justice Roberts says risks for judges have spiked but security needs have been met",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVG5DaW83UXJZc1FfTGJnRnJvd2dTTlF0THZPaTdOcEd2aUlnNVZOdFRHdWp4dlVsT3RBWG1BUDhZOFhFbnBycUxPcUZIVkt2eDJ5V3NkYzBYUTJWWjVlenJGaU05WDFGYVBxeEptZVpCdEJxOHFyR0tMdFctbHZPYlF1c2FIbFZrRW1DV0g2VjNDdmtGX2VLN0hrRWtiV3VIQVBPeA?oc=5",
-   "summary": "Chief Justice Roberts says risks for judges have spiked but security needs have been met AP News",
-   "date": "2026-12-31T23:07:00Z",
-   "publisher": "AP News",
-   "feed": "AP (via Google News)",
+   "id": "d20e68472ae1c360",
+   "title": "Fux propõe acabar com Turmas do STF, limitar decisões individuais de ministros e mudança nas regras de julgamentos",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/31/fux-propoe-acabar-com-turmas-do-stf-limitar-decisoes-individuais-de-ministros-e-mudanca-nas-regras-de-julgamentos.ghtml",
+   "summary": "O ministro Luiz Fux, do Supremo Tribunal Federal (STF), apresentou uma proposta de reforma do Regimento Interno da Corte para limitar decisões individuais dos ministros, extinguir as Turmas e estabelecer novas regras para a distribuição de processos e investigações. O texto também prevê que decisões do Plenário tenham, em regra, o apoio de pelo menos seis dos onze ministros. Para conceder medidas liminares, a exigência será maior: oito votos, com exceções previstas na legislação. A proposta foi encaminhada ao presidente do STF, Edson Fachin, para enviar aos demais integrantes da corte. A inici",
+   "date": "2027-01-01T00:05:37Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "fc0981e25413f030",
+   "title": "Fonteles diz que recebeu ‘chamado’ para justificar troca do governo do Piauí pelo MEC",
+   "link": "https://www.infomoney.com.br/politica/fonteles-diz-que-recebeu-chamado-para-justificar-troca-do-governo-do-piaui-pelo-mec/",
+   "summary": "Governo foi reeleito com mais de 70% dos votos, mas aceitou convite de Lula para integrar ministério The post Fonteles diz que recebeu &#8216;chamado&#8217; para justificar troca do governo do Piauí pelo MEC appeared first on InfoMoney .",
+   "date": "2026-12-31T23:20:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b666eb213d0adcd4",
+   "title": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHdmSG5sSHQ2RGk0T2VjaVdMdG0tQVlabkg1WS0wZkNweDQzRUhGdTRuN2VlLWFkdVlTVWo4bGVZQll5MklLS2NRTndLazNUX1pUUHhjYVhIWGdaQ3JfajRmYmhKWExQWFhSQzM5a1BQTEFnQXEwRU5UTVB5eHpscjRzSmVjejRSSUxqXzhPNXhzeUpsYV9hWHlYSEp4VkpZdWwzTFJEN2NSbE9iZFlITE9UZ1R4QjZiYWdtdG1wVFdyVlFKbXFjdFcxdlR6ZkpJTl9hV3J2LWprUE93cU5ESlpmYk1CRGUwVXN2c9IB-wFBVV95cUxON005OGUxTFJWT2xXNXFBdGpOa2d2OEtraVFTVmdhZjFBSXM5VDlOcXRiT1NYcEh2SFR1VmNOUWd3eXV5YU1kTkM3QTY0T2hTM2NmUF9GMEp6b0RFZHREWTdtdHZUNlJhb253ako1emNCVF9KeHVqcVJveC15UWx2RkpESEpqUHEwUWxQUEhQaGpQeG5rTlc1SGhZdnJJVm0zcDdfZnlic18xUVRZMVVMbmZ6b0Q4ME1rWi1abGZueU5rMndEVmdmalRWX1FwMkdSeFo4SnlBNkRIOFh4aHVyb0hIMjJWRmJGdUlUcnI4TkRGWlkyOVM2QkNpUQ?oc=5",
+   "summary": "Senacon, Aneel e Procons cobram concessionárias do RJ e RS pelas interrupções no fornecimento de energia Valor Econômico",
+   "date": "2026-12-31T23:48:46Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "af026d15f0d8dfaa",
+   "title": "Google confirma roubo de código do Gemini no Natal",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5Qk9pYmRieTY0QkhaNDBIcFlKVzcwamZoUjBlczhaQWxDT3I0c3pGRTFKeHMwMEt4VVg1NnVrZWhMQ2hBbDVValEyUzJNeXNkZHAwYi1NazdWX2ExamwteTBfX1ptYlcycXBHSlhxeENlUQ?oc=5",
+   "summary": "Google confirma roubo de código do Gemini no Natal SpaceMoney",
+   "date": "2027-01-01T00:14:08Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "e7a42a47844bf164",
+   "title": "Antonio Damásio morre aos 82; teoria unia emoção e decisão",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGaW9FZk9weU1VNTBESXA4SDJ2ek9vQ0M4T3gtX0JjMWRlV2xfMy02OFo0bjRBZTI1a0xYQU1sRFlBN1RySkUzZjlyaFpJRDZSN1NJa2RYMjBGVFVMck13NmNxa29FSVJCdkNLU2swS1F4M3Ywb3NvcENLN3I?oc=5",
+   "summary": "Antonio Damásio morre aos 82; teoria unia emoção e decisão SpaceMoney",
+   "date": "2026-12-31T23:48:45Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "fa4b5c5918f54ab8",
+   "title": "Embraer 175 perde sistemas em voo e desvia para San Jose",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdTNVRS0yZjNpSnBLUDM0MkEwU3I1Y2JZYmY0RkhtQ0JhTXNDaUZ6MDJfYnYxV3hpQ01VQW5WZ0lRSGVmc1RnVlRWV1F5Vk9Tb2thaFVVM2hZdE5rMzRNTjNfRFlGN1FFTFdQekVsLTljOFlaMjhzSXY4dThRbDlCTHpRLW1aeUk?oc=5",
+   "summary": "Embraer 175 perde sistemas em voo e desvia para San Jose SpaceMoney",
+   "date": "2027-01-01T00:08:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "4c488ecc576cfe3a",
+   "title": "Tempestade de Ano-Novo leva chuva forte e neve à Califórnia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzg1dlVjMWdGNzBlSGwwQnNCVjRzbGlvWEFodG1xblZPeDJNR2lRNFVBSUJhVGxPTjNxY0JOYW8zS3o1aUlSQ3VsN3FlUWV1NnNvMENYcWI2Vi1VMjNNSnhhSXlYYmx6ZzFIbUhMNDFtZ1pBTkR4SlY3NDVCaXhIbDEtVG5GUQ?oc=5",
+   "summary": "Tempestade de Ano-Novo leva chuva forte e neve à Califórnia SpaceMoney",
+   "date": "2027-01-01T00:05:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d305a2ca09207f82",
+   "title": "Castlevania e Forza Horizon 6: os destaques de games de 2026",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa2hSV0JEM3dEZGg5UFNuWW5BRzUxLVN6ZnMtcExIZ3FzVHdRTzIycWFVUm5rdHNFMDYzTnFnc3ktZkxURjUtUlBtNHZEcmJwLThaaDlqVC16YnNLVzg2cUoyWTdkQWtuZUxkTGR6MWVRb2Ytb2tubm53dWRkT0tjdU93WmU5WjM2Rkl6RjVqQWljd0hKOVRkQWVmcw?oc=5",
+   "summary": "Castlevania e Forza Horizon 6: os destaques de games de 2026 SpaceMoney",
+   "date": "2026-12-31T23:45:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b6fb949260ae7f37",
+   "title": "Fire reported at Pemex pipeline in Mexico's Coahuila state, local media says",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0Nrek5PdzFUVHFkTU9rOVBxbE9GWlpnY2pHLTJLNGtfUE1kbTlGV1BZQlVOMHNmVTNKUmt5Z2VhaFpVbGtodUtURVBfa09oS0M5aU9LX0tDbVdXWEhycjdYRGdGYU13azBhQjNlM21XRXQ3Ylh5VFZQcE1GS2RfU3lacmljZnRhcGJOUGF4MnF6S3RUZDZsbHFVUm4zNl85X1hlTTFRUG5VajBjUXVrU3FpeDNUbEJFSTZrMw?oc=5",
+   "summary": "Fire reported at Pemex pipeline in Mexico's Coahuila state, local media says Reuters",
+   "date": "2026-12-31T23:10:57Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
    "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "911648f5e4f8c4fc",
+   "title": "Chief Justice Roberts urges 'mutual respect' among branches of US government",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkF1Zi14b3FBTk5BdGtTRjVEd1hpTnY1dUZWbmxOTkFEdUhWdThDM2k0X0NFOFdVYk5DUFc0UlZ5NVlwVnMtaVlfSHdGWm55cXRpWU9zRlZ1US1MSXNvcm5Bb3h3ZjhnYlo1Z0cyWW40UW1WQlBsN2dFU05kYkpOa1FQc0lNRU9jb1oyYUxQOHZ5Q0x5a2ZGVzdrTnJZcmYtZF95YnhKTTVtV0o1VGduR0NoN0RTYjY4ampLMlZNcWQ0dw?oc=5",
+   "summary": "Chief Justice Roberts urges 'mutual respect' among branches of US government Reuters",
+   "date": "2026-12-31T23:06:40Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "6bcf637391ba8065",
+   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "date": "2027-01-01T00:15:13Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "ade397af5f391819",
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "date": "2027-01-01T00:03:35Z",
+   "publisher": "BBC Business",
+   "feed": "BBC Business",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "633d09bfccd6d267",
+   "title": "New Traitors contestants include professional poker player and wrestler",
+   "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+   "summary": "Cast of BBC show’s fifth series, which starts on New Year’s Day, also includes a farmer and a metal fabricator who is deaf A professional poker player, a farmer and a wrestler are among the 23 contestants taking part in the fifth series of the BBC’s hit show The Traitors , which starts on New Year’s Day. The Traitors has been an overwhelming success for the BBC since it first aired in 2022, establishing itself as one of the most watched programmes on British television. Continue reading...",
+   "date": "2027-01-01T00:01:04Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "9e69d61f50024248",
+   "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+   "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+   "summary": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap rise Andy Burnham has said his government has “done the talking” as he put tackling the cost of living crisis at the heart of his plans for 2027. In his first new year message as prime minister, Burnham pointed to a £100 payment towards the energy bills of 20m households, but made no mention of the 26% rise in the energy price cap taking effect on New Year’s Day. Continue reading...",
+   "date": "2026-12-31T23:30:03Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "986330f993f6c014",
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "link": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+   "summary": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+   "date": "2026-12-31T23:45:46Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2026-12-31T23:20:30Z",
+ "ultimo_ciclo": "2027-01-01T00:22:38Z",
  "rejeitados": [
-  {
-   "em": "2026-12-17T21:25:00Z",
-   "titulo": "Juros futuros têm queda forte com melhor sentimento por risco no Brasil e no exterior | Finanças",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-17T22:20:13Z",
    "titulo": "Trump impulsiona Wall Street, e Dow Jones fecha na máxima do dia",
@@ -8640,10 +8649,10 @@
   }
  ],
  "uso_busca": {
-  "mes": "2026-12",
-  "total": 800,
-  "dia": "2026-12-31",
-  "hoje": 49
+  "mes": "2027-01",
+  "total": 0,
+  "dia": "2027-01-01",
+  "hoje": 0
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -11990,6 +11999,30 @@
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRkxZOU5TRmV2OE0zRTYwQlZ0SGItSmhSc1lyeU1UTVV6Yi1ybElBLWp4RzVMeGxSUDhDdlN3TzE3a1V2dmdtU2hWeXVKZHhWQURZam93SHp2ZmtKZ1hQVDZDR1ZCLVBNWUpsOTJCXzhqU3pDc2lQa0tHU3RWRFp1dUdYX216dzRUaVFqcDQ4eU5yMU8tTllmOHdSZElFdEZ5ejNDUWhyeWFHZFMtRkZkRnRTUWpIOGxwWERuaTkyLWQtZ9IB0AFBVV95cUxNOWZMX3VOY1FnT0hYWWctTUNOUzFVLUVGR1dsSElNNGRjbWswQ3V5M1o5clBabmpCM3c1WjhGeG9rZVRnVVNRelF2Z2RYZTBlQVAtX2FuYW9Zb3g4LVFyaVJKVnctbzBsdVVEMkpsaUtKUGdJUXdIblNNS3NOamhiQ2EyNWNOOVNJZTFqSHl6dEdUeTdsMkRnSXd4NG9VTEY5VVpBRHVySXhVeFRMVVFPMHA4bDhVQ25uTUdQbHczM3pLV2F1emZ4Wk95R2EyMlIx?oc=5",
      "resumo": "Vorcaro tem alta e voltará para a Papudinha após internação em Brasília Valor Econômico",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+     "resumo": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Trump eleva tarifa sobre carros canadenses para 35%",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56NjNqeEk5VVlhQ0c3SHlBU1phS2ZHVURDZGZnSmJ1dnpXN1lJcDEzOU1yMml0LXpYMnB2Qm9weDEtcDNreVNQcGFLWHVNZVdQSFNXY2VwaS11cWFFcnJMV01YYXFmQ2puaW5TOTJtYm1TVXE3Q3NWV0llSmlXUQ?oc=5",
+     "resumo": "Trump eleva tarifa sobre carros canadenses para 35% SpaceMoney",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "fonte": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "resumo": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+     "rel": 7,
      "outras": []
     }
    ],
