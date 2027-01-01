@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 196,
+  "chamadas": 210,
   "com_busca": 12,
   "por": {
    "triagem|groq": [
-    125,
-    1678900,
-    358916
+    132,
+    1773743,
+    379991
    ],
    "triagem|lite": [
     3,
@@ -15,19 +15,19 @@
     6739
    ],
    "mesmo_fato|groq": [
-    12,
-    62305,
-    465
+    14,
+    74101,
+    505
    ],
    "verificar|lite": [
-    12,
-    104161,
-    14267
+    14,
+    125704,
+    17532
    ],
    "redigir|lite": [
-    7,
-    275192,
-    31140
+    8,
+    296420,
+    36687
    ],
    "ampliar|lite": [
     5,
@@ -55,9 +55,9 @@
     2391
    ],
    "revisar|lite": [
-    1,
-    37702,
-    93
+    2,
+    56586,
+    186
    ]
   }
  },
@@ -120,53 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "5e34735670921566": "2026-12-28T17:47:33Z",
-  "11b26c8501e1bced": "2026-12-28T17:47:35Z",
-  "0e3ccc01baabb28c": "2026-12-28T17:47:36Z",
-  "32c7f3f3ce6ef313": "2026-12-28T17:47:36Z",
-  "ce5d14b8288da736": "2026-12-28T17:47:37Z",
-  "59f4461cd68cc604": "2026-12-28T17:47:37Z",
-  "34a3689ece3b7627": "2026-12-28T17:47:37Z",
-  "4324532b8d7a9ef3": "2026-12-28T17:47:37Z",
-  "4a119f6393996a4d": "2026-12-28T17:47:37Z",
-  "cf64740871c5d89c": "2026-12-28T17:47:37Z",
-  "5c258ecb72aec33b": "2026-12-28T17:47:37Z",
-  "de365292f8c483bd": "2026-12-28T17:47:37Z",
-  "a54b5f36ccb10b2a": "2026-12-28T17:47:37Z",
-  "f835dc1ced07550e": "2026-12-28T17:47:37Z",
-  "ef7460e2bf539d73": "2026-12-28T17:47:37Z",
-  "e2d198e2b8c8de77": "2026-12-28T17:47:37Z",
-  "a32c1216ffd9f4f1": "2026-12-28T17:47:37Z",
-  "f138ed41dbe88aef": "2026-12-28T17:47:37Z",
-  "bf531bf466b7ad9d": "2026-12-28T17:47:37Z",
-  "8eacf3dfb592994f": "2026-12-28T17:47:37Z",
-  "0f1c7dd6f7cbc9dd": "2026-12-28T17:47:37Z",
-  "3a239e9b86831f53": "2026-12-28T17:47:37Z",
-  "7bce123d0a1bb752": "2026-12-28T17:47:37Z",
-  "7c5fb14e6a0e5962": "2026-12-28T17:47:37Z",
-  "055c241250af1e8c": "2026-12-28T17:47:37Z",
-  "68241b2f94178d10": "2026-12-28T17:47:37Z",
-  "6dc08a7d8f0901a8": "2026-12-28T17:47:38Z",
-  "f261f3161cdfd77d": "2026-12-28T17:47:38Z",
-  "0bf7eae7ddc9a5b6": "2026-12-28T17:47:38Z",
-  "0e69b5947ea4f1da": "2026-12-28T17:47:38Z",
-  "94016d5918e6463c": "2026-12-28T17:47:38Z",
-  "579edd2bc712de62": "2026-12-28T17:47:38Z",
-  "9d0d1bc55e114572": "2026-12-28T17:47:38Z",
-  "ca423904438b3abc": "2026-12-28T17:47:38Z",
-  "5e309cb582f7fc66": "2026-12-28T17:47:38Z",
-  "ed9e394604eb0190": "2026-12-28T17:47:38Z",
-  "6438bf55f15e1d9d": "2026-12-28T17:47:38Z",
-  "02659b6277ef8cc6": "2026-12-28T17:47:38Z",
-  "7a006ff3a7f1dfca": "2026-12-28T17:47:38Z",
-  "5a71d211b74712c1": "2026-12-28T17:47:38Z",
-  "1ea84f58677c106d": "2026-12-28T17:47:38Z",
-  "7ecfb57409fed5f3": "2026-12-28T17:47:38Z",
-  "e1d0428d025ece40": "2026-12-28T17:47:38Z",
-  "566b1b7aea37332e": "2026-12-28T17:47:38Z",
-  "e9fb17646c4711c6": "2026-12-28T17:47:39Z",
-  "43477436079384d6": "2026-12-28T17:47:39Z",
-  "6b7f8817b79a68f6": "2026-12-28T17:47:40Z",
   "9530783494de4429": "2026-12-28T18:17:37Z",
   "bca85a45101daff5": "2026-12-28T18:17:40Z",
   "0923755d5fa17270": "2026-12-28T18:17:40Z",
@@ -6002,7 +5955,46 @@
   "a97fed93f81705c3": "2027-01-01T17:47:33Z",
   "6fcca62ff033e137": "2027-01-01T17:47:33Z",
   "713a43538bb5774b": "2027-01-01T17:47:33Z",
-  "c72b7d12c142e252": "2027-01-01T17:47:33Z"
+  "c72b7d12c142e252": "2027-01-01T17:47:33Z",
+  "5eb6911b31dc750b": "2027-01-01T18:17:16Z",
+  "18c1073d0cba1c92": "2027-01-01T18:17:16Z",
+  "095f400031484cb1": "2027-01-01T18:17:16Z",
+  "a67c378aaa330623": "2027-01-01T18:17:16Z",
+  "fd2f96246420cf42": "2027-01-01T18:17:21Z",
+  "9dafac2f528e0f29": "2027-01-01T18:17:22Z",
+  "607abbf6e6950719": "2027-01-01T18:17:22Z",
+  "2e997a077b39aef1": "2027-01-01T18:17:22Z",
+  "30afe0b371301683": "2027-01-01T18:17:23Z",
+  "81c594f076d6b43f": "2027-01-01T18:17:23Z",
+  "b8e81c8278194a95": "2027-01-01T18:17:23Z",
+  "eafc5347a7a266cb": "2027-01-01T18:17:23Z",
+  "7d538b1a7af2030c": "2027-01-01T18:17:23Z",
+  "211f8a500253d0dc": "2027-01-01T18:17:23Z",
+  "0864921590e0c161": "2027-01-01T18:17:23Z",
+  "82bfbd93bb7c9c86": "2027-01-01T18:17:23Z",
+  "44873b88aea69d27": "2027-01-01T18:17:24Z",
+  "da37f15b4d6b00f9": "2027-01-01T18:17:24Z",
+  "592c870516714e2d": "2027-01-01T18:17:24Z",
+  "39e64ce4993607e6": "2027-01-01T18:17:24Z",
+  "67aed7c33f8782d1": "2027-01-01T18:17:24Z",
+  "8a9ae830d3e1b1dd": "2027-01-01T18:17:24Z",
+  "f2cc335eb794feb4": "2027-01-01T18:17:24Z",
+  "57a02e1948c84319": "2027-01-01T18:17:24Z",
+  "05f02682bb5f9f45": "2027-01-01T18:17:24Z",
+  "e468cbd1075d397f": "2027-01-01T18:17:24Z",
+  "2a4ef65fa66b0027": "2027-01-01T18:17:24Z",
+  "1fa0f9c946e457be": "2027-01-01T18:17:24Z",
+  "cfd936a7bb65b376": "2027-01-01T18:17:24Z",
+  "bf9ab23dbd020ce5": "2027-01-01T18:17:24Z",
+  "c9723df7004728ce": "2027-01-01T18:17:24Z",
+  "9721aa6d1d96943f": "2027-01-01T18:17:24Z",
+  "b9d9d3f275119ed2": "2027-01-01T18:17:24Z",
+  "7c3e878db3c102f9": "2027-01-01T18:17:24Z",
+  "ca129d796942357b": "2027-01-01T18:17:24Z",
+  "39bdfa261296590a": "2027-01-01T18:17:24Z",
+  "2f9d3486ad265242": "2027-01-01T18:17:26Z",
+  "2b7d78c409ba3d60": "2027-01-01T18:17:26Z",
+  "58b4fca39bfeee0f": "2027-01-01T18:17:26Z"
  },
  "pool": [
   {
@@ -6030,43 +6022,91 @@
    "region": "mundo"
   },
   {
-   "id": "1283cabff35681c0",
-   "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
-   "link": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss",
-   "summary": "No episódio do bombardeio americano a Cuba chamou atenção o protagonismo do secretário de Estado americano, Marco Rubio, e a ausência do vice-presidente, JD Vance, que meses antes esteve no centro das discussões da guerra contra o Irã. Essa dinâmica reflete o desafio enfrentado por ambos enquanto avaliam uma possível candidatura à Presidência dos EUA em 2028.",
-   "date": "2027-01-01T17:41:58Z",
-   "publisher": "BBC News Brasil",
-   "feed": "BBC News Brasil",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "d5ecf74a4335bd46",
-   "title": "Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA",
-   "link": "https://www.infomoney.com.br/mundo/cuba-e-nicaragua-dependem-da-china-para-drones-diz-inteligencia-dos-eua/",
-   "summary": "Os ​dois países, segundo a avaliação, ​também contam com outros parceiros, como a ‌Rússia The post Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA appeared first on InfoMoney .",
-   "date": "2027-01-01T17:35:30Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
+   "id": "095f400031484cb1",
+   "title": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+   "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor",
+   "summary": "A Fundação Oswaldo Cruz (Fiocruz) alerta para os efeitos em cascata da combinação entre ondas de calor persistentes, interrupções no fornecimento de energia elétrica e desabastecimento de água sobre a saúde da população. O impacto na infraestrutura urbana e no funcionamento dos serviços públicos, com base em dados do município do Rio de Janeiro, também são analisados. Segundo o estudo, a média diária de unidades consumidoras afetadas por interrupções de energia elétrica na capital fluminense passou de 6.065, ao longo de 2026, para 12.776 em dezembro. Entre os dias 21 e 28 deste mês, este númer",
+   "date": "2027-01-01T17:14:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
    "lang": "pt",
    "region": "brasil"
   },
   {
-   "id": "3d3c7e343f04ef4d",
-   "title": "Executivos de Wall Street embolsam US$ 3,2 bilhões em meio à guerra por talentos",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEFjcUlNZWlOaUpFTHRVcnZVSWFpQVExcTFJR3B6dWh4dHdqRjJHbVZnVVRIVGdXQk9UaG9DZlFSM2V4U3ppaDNMTVlqYlFGWk5FMzhNdlktMlNzMWo2NjJlVGNMOENVZ1hsWm85YjRLZHVObl9nZ2dmZFJpSkJIOW9icFBqcG03MlVvd0h2d016R3RSUE1rbkpUdDhuamhlazBxN1VvRHdHSVpuZzNHQWNUVklOb3pwdEFsYzhWRWdaQV9oWFFhRWtNb3BObUx0OWfSAeABQVVfeXFMTUJoTnhhUVpMNWFKNHZ2aS02enpwczFmN3Q3SXZkcmJFemVNYk9rMVJtSllLRzJVU056RXhCc2lRNTlkNkhkVmZIWVEzaFFPWkZPZzZkOW1lZDhBSzBMTUQtUjVvQjAyTzNPWmhZN01IX0JzYzhYX1N0aGNVMDgyUXBqZEM1aEtrcWJoV3RlRjdFUTBxMG5ORDBUd0xjVkFvR3doWlZtdElFWm1iOEcxZWJPel9kd013Sk5BMm9yUmRvN280ek13azdiQ1NHbE96WWpjN01mVks2ZER3ZmptZ2w?oc=5",
-   "summary": "Executivos de Wall Street embolsam US$ 3,2 bilhões em meio à guerra por talentos Valor Econômico",
-   "date": "2027-01-01T17:40:01Z",
+   "id": "0864921590e0c161",
+   "title": "José Sarney recebe alta da UTI",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVtakw1SkVUcHNXaS1wTXpoLWhwdFBscHZGNXB3TEM0aHpOQmVHem9jLU83bUoyMkl1U2JKT0VqVnZQSlliOFdPTWdubW1SVG1DOEctT1JpVHhTcU05QnJiRXp1Um5Jd1dIRG45VmRlMVozbFJReHpjSFNRUmRwU2lDbVJETDhRMkl2Ny1MLXbSAZ8BQVVfeXFMT1dNZTVvRXotRkFhX2RZNmFsRkNpY2lkUU1ETFZXbHJSME4wV01CaXFSck9ORENYOWQ4dmdFdkRoWlpuc1hMSE5NZndsVVVSc0lvekw3TEc0dmRSMVdraWc2dGFTcFphVVpmM3pVWTJFeGdBdnlSbnZXZk5YNzAxT2pfUF84WXZlWXJEQzZlWWVwbFcybTVwQmJ3NEtRRl9v?oc=5",
+   "summary": "José Sarney recebe alta da UTI Valor Econômico",
+   "date": "2027-01-01T17:47:13Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "44873b88aea69d27",
+   "title": "Quinto halving do Bitcoin é previsto para abril de 2028",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOVk1MWhTTHlCbUU1cjRqdzdMOWotZ3NKQlhIY1hfS2tXcldLSmdXalhWMURJbjdTRThISmdLRDRIVk02MnFHMmlVNE9VMEI3eWZXVjB5NEN4UmdhTkUybldPbEdpQWN6QnhIXzNVLXFUd2NSWHRmOEROU1NpR1BiRi1jcTg0Ui1femowQmlaZFg?oc=5",
+   "summary": "Quinto halving do Bitcoin é previsto para abril de 2028 SpaceMoney",
+   "date": "2027-01-01T17:42:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "da37f15b4d6b00f9",
+   "title": "Dólar fecha a R$ 5,73 no último pregão de 2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tYjZwMkRSc19VdlRyQmZHdXBvVXdKdGhWUGhyVjYtODVUbllmU2h1RnZiR2F2NGJ0SXl3NmxvVjc3dEhob0lDamZMdnBrMlE5QUFMSFppQ285bFRhMnNxbjFmeGI2TE54ZS1LNWRkdVpkMWx6RHc?oc=5",
+   "summary": "Dólar fecha a R$ 5,73 no último pregão de 2026 BNT - Boca no Trombone",
+   "date": "2027-01-01T17:48:00Z",
+   "publisher": "BNT - Boca no Trombone",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "39e64ce4993607e6",
+   "title": "Nova York estreia regras de segurança para IA com prazos curtos",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMTVMNHl1RkJqdnJZOWhUY1V4QjhhUzJFQnFiNGwyZzJpRkUwZjgwR3RKMTRlYUthbDctMzc5djNJUjI3SWI2Ulh6bEJIeThlWVUtV1pOZ1RNQTJhME9iaTg0eGNMSnIwcG1qOUYzS0ZFODhqLUZUZ2VCZEtiRTB2N3BMVF91QQ?oc=5",
+   "summary": "Nova York estreia regras de segurança para IA com prazos curtos SpaceMoney",
+   "date": "2027-01-01T17:48:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "57a02e1948c84319",
+   "title": "China quer poder desligar e até destruir IA de alto risco",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fclJIWFV0YXBkeC0yMXFXZC1oMHJ0ZDk0TXVhU2UtMHdBakdtLURONzA1SEVJdHRQVWd5T0RzVHFJUmtXVjNWU0xwdlJCWlZaWWlWQ0lwLVZnRnpfdl9qS2lfQkN2YU9xb2JGSzdWY1NyRzZlUTJnVVhwMUpFQQ?oc=5",
+   "summary": "China quer poder desligar e até destruir IA de alto risco SpaceMoney",
+   "date": "2027-01-01T17:41:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cfd936a7bb65b376",
+   "title": "US strikes stir hopes among Cuban exiles of recovering lost property",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3dmYWh5alhsck9BYmtlVjVrYldJTkE1UTRIY002N2pVRF9PeElOZmRReHluLTF1Y0w1Ulc1XzVMa25DYlkyZkhNSzJZSk5tdWZuU2l6d0hXZHJOR2had1FaVmh5RGhaWFQyd2N2a29YaTJSUDYyMloxeUtlU2p1SnFtUXctM2R1Qy1McHdiNU1ZQ0hGcUVGUWp4UjQ2c2hHMHNqNlN0OC0yYlktcWg4VTNaR2l5NzQ?oc=5",
+   "summary": "US strikes stir hopes among Cuban exiles of recovering lost property Reuters",
+   "date": "2027-01-01T16:59:25Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T17:49:17Z",
+ "ultimo_ciclo": "2027-01-01T18:22:58Z",
  "rejeitados": [
   {
    "em": "2026-12-18T09:15:04Z",
@@ -7932,12 +7972,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T06:18:34Z",
-   "titulo": "Mercados globais podem enfrentar nova onda recorde de emissão de dívida em 2027",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T06:18:54Z",
    "titulo": "Petróleo sobe com incertezas sobre oferta após ataques no Oriente Médio",
@@ -10370,9 +10404,17 @@
    "titulo": "Lula veta regra da LDO de 2027 que pouparia Congresso e Judiciário de cortes",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2027-01-01T18:22:20Z",
+   "titulo": "Banco Central inicia novas regras para controle de crédito rotativo",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
- "ralos": {},
+ "ralos": {
+  "0864921590e0c161": 1
+ },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
   "groqf": "2026-12-31T00:00:00+00:00",
@@ -11738,6 +11780,16 @@
      "resumo": "Delegado aposentado da PF será número 2 de Alckmin no Ministério da Segurança Pública Valor Econômico",
      "rel": 5,
      "outras": []
+    },
+    {
+     "titulo": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
+     "resumo": "As turmas são formadas por cinco ministros cada e funcionam como colegiados internos do tribunal, sendo responsáveis por parte dos processos que chegam à Corte The post Fux propõe acabar com turmas do STF e limitar decisões individuais appeared first on InfoMoney .",
+     "rel": 6,
+     "outras": [
+      "Folha Poder"
+     ]
     }
    ]
   }

@@ -103420,5 +103420,123 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "banco-central-inicia-novas-regras-para-c-b8e81c",
+  "slug": "banco-central-inicia-novas-regras-para-controle-de-credito-rotativo-b8e81c",
+  "publicado_em": "2027-01-01T18:22:20Z",
+  "atualizado_em": "2027-01-01T18:22:20Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "regulacao",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": null,
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Banco Central inicia novas regras para controle de crédito rotativo",
+   "linha_fina": "Medida publicada em novembro passa a exigir consolidação de dados de endividamento pelas instituições financeiras a partir desta sexta-feira.",
+   "corpo": [
+    "As instituições financeiras e de pagamento passam a cumprir novas obrigações para o monitoramento do uso do crédito rotativo do cartão a partir desta sexta-feira. A determinação faz parte de uma resolução editada pelo Banco Central em novembro, integrada a um pacote voltado para conter o superendividamento das famílias.",
+    "Nesta primeira etapa, o regulador exige que os bancos considerem informações consolidadas sobre as operações de crédito dos clientes, abrangendo o uso do rotativo em diferentes empresas do sistema financeiro. O objetivo é viabilizar uma avaliação mais ampla do endividamento e identificar consumidores que recorrem com frequência a essa modalidade de financiamento.",
+    "Para realizar tal mapeamento, as instituições poderão utilizar dados de contas pós-pagas e de crédito provenientes do Sistema Financeiro Nacional, do Sistema de Pagamentos Brasileiro, do Sistema de Informações de Créditos e de informações compartilhadas por meio do Open Finance, além de outras bases legais.",
+    "Como etapa seguinte do cronograma, fixada para 1º de julho, o Banco Central determinará a restrição de limites para clientes que se enquadrarem em critérios específicos de uso recorrente do rotativo. A regra alcançará pessoas físicas e jurídicas que tenham financiado o saldo de três ou mais faturas vencidas nos seis meses anteriores, em meses distintos."
+   ],
+   "por_que_importa": "O endurecimento no acompanhamento e nos limites do crédito rotativo busca mitigar riscos sistêmicos de inadimplência e inadimplência prolongada, alterando a dinâmica de concessão de crédito para o consumo no sistema financeiro.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [
+    {
+     "quando": "2027-07-01T00:00:00-03:00",
+     "texto": "01/07 - Entrada em vigor da regra de impedimento de aumento e previsão de redução gradual de limites de crédito rotativo para clientes com uso recorrente."
+    }
+   ],
+   "entenda": [
+    "O crédito rotativo é a modalidade de financiamento acionada automaticamente quando o consumidor paga menos que o valor integral da fatura do cartão até o vencimento."
+   ],
+   "contexto": [
+    "O calendário regulatório divide-se em duas datas principais: 1º de janeiro, com o início da consolidação de dados entre instituições, e 1º de julho, quando entra em vigor o impedimento de aumento e a redução gradual de limites para usuários recorrentes do rotativo.",
+    "A restrição prevista para julho permanecerá ativa até que o cliente realize o pagamento integral de seis faturas consecutivas ou quite por completo o saldo financiado nessa modalidade."
+   ]
+  },
+  "en": {
+   "titulo": "Central Bank implements new credit card rules",
+   "linha_fina": "Financial institutions must consolidate customer debt data starting this Friday under a regulatory package.",
+   "corpo": [
+    "Financial and payment institutions begin complying with new obligations to monitor revolving credit card usage starting this Friday. The requirement is part of a resolution issued by the Central Bank in November, integrated into a package aimed at curbing household over-indebtedness.",
+    "In this initial phase, the regulator requires banks to consider consolidated information on customer credit operations, covering revolving credit usage across different financial institutions. The goal is to enable a broader assessment of indebtedness and identify consumers who frequently rely on this financing modality.",
+    "To perform this mapping, institutions may use data from post-paid accounts and credit operations originating from the National Financial System, the Brazilian Payment System, the Credit Information System, and data shared through Open Finance, alongside other legal databases.",
+    "As the next step in the schedule, set for July 1, the Central Bank will mandate restrictions on credit limits for clients who meet specific criteria for recurrent revolving credit usage. The rule will reach individuals and legal entities that have financed the balance of three or more overdue bills in the previous six months, in distinct months."
+   ],
+   "por_que_importa": "The tighter monitoring and limits on revolving credit aim to mitigate systemic risks of default, altering the dynamics of consumer credit granting within the financial system.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [
+    {
+     "quando": "2027-07-01T00:00:00-03:00",
+     "texto": "July 1 - Effective date for the rule preventing limit increases and providing gradual reductions for recurrent revolving credit users."
+    }
+   ],
+   "entenda": [
+    "Revolving credit is the financing modality automatically triggered when a consumer pays less than the full statement balance by the due date."
+   ],
+   "contexto": [
+    "The regulatory calendar divides into two main dates: January 1, marking the beginning of cross-institution data consolidation, and July 1, when limits restriction rules take effect for recurrent users.",
+    "The restriction scheduled for July will remain active until the client fully pays six consecutive bills or settles the entire revolving balance."
+   ]
+  },
+  "chapeu": {
+   "pt": "Crédito",
+   "en": "Credit"
+  },
+  "empresa": null,
+  "tags": [
+   "banco-central",
+   "cartao-de-credito",
+   "credito-rotativo",
+   "endividamento",
+   "regulacao"
+  ],
+  "entidades": [
+   "Banco Central"
+  ],
+  "foto": {
+   "id": "banco-central-brasil",
+   "arquivo": "banco-central-brasil.jpg",
+   "temas": [
+    "economia",
+    "mercados"
+   ],
+   "descricao": "Sede do Banco Central do Brasil, em Brasília (fachada)",
+   "credito": "Foto: Senado Federal / Wikimedia Commons (CC BY 2.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Edif%C3%ADcio_sede_do_Banco_Central_do_Brasil_(16607833736).jpg"
+  },
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+    "url": "https://www.infomoney.com.br/minhas-financas/cartoes-de-credito-terao-novas-regras-a-partir-de-janeiro/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlRXQjF1NmlRdUlHbk42QUpXNW5NQlptMjBBQkU1NXhfSkM0c0FCU0k4RWFFejVKY1VoN1pWMXI1b3BUbWtGTVczcUNSSkRiQUE0dzRFZW5UbGl4b0ZZVnF2cXFTdHhpUzR0WUJ3TGo4ZXVITExWRXVJXy1QSS1KbEs3V2FrcmpJLUVTX054allPd2x3RUdNbWc0ZEhWeDRYSzAzRUZmbFdjZ2huU1FNY1ZLbw?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Rádio Metrópole",
+    "titulo": "Novas regras para cartão de crédito entram em vigor em janeiro e preveem redução de limites em julho",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa0wzdkU3dlc0RlhiS3Z2dXk2N3BpQWZ1RWJ1UVU4VXBKcmN2MGZaRndoSDE5TnhTcWpURDh1azk4RTZxWngxV2FmQ0c4cVRjSW1OTk1VaV9LZ25Dd0kyaTdkbUczblpJTzZNSkNoTTlkRVJPWExVWVBYMW5YbHVFTXpReVhSQ1VaZUdDQVV1c1ZLejB5UlpFNW5wZzVmSjctNDdpcG9XUHAyWi1lZm02R3ZWZVJZNU0talp3MHZVSFg5QTZaUEZKUnZpMDA0bklyZS1tNlgwUkkxWEVxQUJYcFRmRQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
