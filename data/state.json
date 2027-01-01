@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 262,
-  "com_busca": 16,
+  "chamadas": 276,
+  "com_busca": 18,
   "por": {
    "triagem|groq": [
     151,
@@ -10,9 +10,9 @@
     434896
    ],
    "triagem|lite": [
-    7,
-    114117,
-    38910
+    9,
+    157917,
+    63763
    ],
    "mesmo_fato|groq": [
     18,
@@ -20,34 +20,34 @@
     720
    ],
    "verificar|lite": [
-    21,
-    190418,
-    28018
+    22,
+    201896,
+    29934
    ],
    "redigir|lite": [
-    11,
-    397267,
-    49113
+    12,
+    430033,
+    54867
    ],
    "ampliar|lite": [
-    7,
-    206793,
-    17410
+    8,
+    230823,
+    20316
    ],
    "revisar|cf": [
-    9,
-    319586,
-    11737
+    11,
+    370813,
+    14877
    ],
    "verificar|cf": [
-    9,
-    85892,
-    16254
+    12,
+    114338,
+    23333
    ],
    "redigir|cf": [
-    5,
-    131148,
-    23749
+    6,
+    151933,
+    29758
    ],
    "revisar|flash": [
     2,
@@ -63,6 +63,11 @@
     5,
     26393,
     100
+   ],
+   "mesmo_fato|cf": [
+    1,
+    6284,
+    20
    ]
   }
  },
@@ -125,83 +130,6 @@
   "offset": 196882057
  },
  "seen": {
-  "decc2ba5719b3726": "2026-12-28T21:17:35Z",
-  "c13bc55ebb5b327a": "2026-12-28T21:17:36Z",
-  "8bf747083617bf5c": "2026-12-28T21:17:36Z",
-  "14fd62f33f1259c7": "2026-12-28T21:17:36Z",
-  "544f77a7f07e8562": "2026-12-28T21:17:36Z",
-  "b235b7da7953e1a8": "2026-12-28T22:17:26Z",
-  "4f53710df50c4985": "2026-12-28T22:17:26Z",
-  "b07b22596424e3e4": "2026-12-28T22:17:28Z",
-  "5d8d08497a074e30": "2026-12-28T22:17:30Z",
-  "1c9e6185b57d8dd1": "2026-12-28T22:17:31Z",
-  "4af172889b9c4e96": "2026-12-28T22:17:32Z",
-  "0df3cd82bd1541fc": "2026-12-28T22:17:32Z",
-  "c18810beef328e34": "2026-12-28T22:17:32Z",
-  "afa46fa78af0c435": "2026-12-28T22:17:32Z",
-  "aa8acaf59b89be1f": "2026-12-28T22:17:32Z",
-  "0a5a33b8945b884f": "2026-12-28T22:17:32Z",
-  "9e803f6cfe81b781": "2026-12-28T22:17:32Z",
-  "84d6be3d4d89b076": "2026-12-28T22:17:32Z",
-  "9958b291cba69e6b": "2026-12-28T22:17:32Z",
-  "5e7a41eb35075436": "2026-12-28T22:17:32Z",
-  "064f83770baa26dc": "2026-12-28T22:17:32Z",
-  "5ded1161b53bdb51": "2026-12-28T22:17:32Z",
-  "c0103bbe04cf15b2": "2026-12-28T22:17:32Z",
-  "25ef62ce881e2d1f": "2026-12-28T22:17:32Z",
-  "3c3c2327028974f2": "2026-12-28T22:17:33Z",
-  "1c20843ad28a91cf": "2026-12-28T22:17:33Z",
-  "117ed975a07260f1": "2026-12-28T22:17:33Z",
-  "2ffd896b8fc5669f": "2026-12-28T22:17:33Z",
-  "ddbf0ba52d7af621": "2026-12-28T22:17:33Z",
-  "a071f497094d7aef": "2026-12-28T22:17:33Z",
-  "688e92a9fe967dbe": "2026-12-28T22:17:33Z",
-  "d272f913c90d09ea": "2026-12-28T22:17:33Z",
-  "e0a6aa28f7e53351": "2026-12-28T22:17:33Z",
-  "e8b504a54799fc70": "2026-12-28T22:17:33Z",
-  "ac281dd0cd97a352": "2026-12-28T22:17:33Z",
-  "b412af67e8d8b71c": "2026-12-28T22:17:33Z",
-  "b88eff16f00debb9": "2026-12-28T22:17:33Z",
-  "6c70ddfc78025978": "2026-12-28T22:17:33Z",
-  "b9f58cf87cad4406": "2026-12-28T22:17:33Z",
-  "7af01509e75137c6": "2026-12-28T22:17:33Z",
-  "ad57525c45180353": "2026-12-28T22:17:33Z",
-  "9656b281d4373a5e": "2026-12-28T22:17:33Z",
-  "a972d7247f0a68e0": "2026-12-28T22:17:33Z",
-  "7990d57247cc632f": "2026-12-28T22:17:33Z",
-  "928ffa7480aedbb5": "2026-12-28T22:17:33Z",
-  "4cf380ad28ea0334": "2026-12-28T22:17:33Z",
-  "f217c800cf75e369": "2026-12-28T22:17:33Z",
-  "d58467525074dfdc": "2026-12-28T22:17:33Z",
-  "5e08bc42669fc1a9": "2026-12-28T22:17:33Z",
-  "16910bcd19cff800": "2026-12-28T22:17:33Z",
-  "22ae6a62065c6b4c": "2026-12-28T22:17:33Z",
-  "eceff533a59303b5": "2026-12-28T22:17:33Z",
-  "6df1632d31a71f6e": "2026-12-28T22:17:33Z",
-  "fb1155e52a180951": "2026-12-28T22:17:33Z",
-  "382fd777bd070939": "2026-12-28T22:17:33Z",
-  "27c225fe2fe0380e": "2026-12-28T22:17:33Z",
-  "3dc5e9a9b07f9286": "2026-12-28T22:17:33Z",
-  "e153aeab5df84484": "2026-12-28T22:17:33Z",
-  "aef0cf03c294288f": "2026-12-28T22:17:33Z",
-  "7248b072a88c4fb2": "2026-12-28T22:17:33Z",
-  "d96471481f2f26c4": "2026-12-28T22:17:33Z",
-  "62f77912cc9960b6": "2026-12-28T22:17:33Z",
-  "d1cf14e03a2d9648": "2026-12-28T22:17:33Z",
-  "ca7b6821b32f5d42": "2026-12-28T22:17:34Z",
-  "ba49ae754b6ad824": "2026-12-28T22:17:34Z",
-  "82a2d5a846ec6c23": "2026-12-28T22:17:34Z",
-  "abcd49348fa5cc15": "2026-12-28T22:17:34Z",
-  "e2fa100bceae490e": "2026-12-28T22:17:34Z",
-  "8f4201f15e4061e7": "2026-12-28T22:17:34Z",
-  "af87832ce0edbc49": "2026-12-28T22:17:34Z",
-  "69a2ed48164a1064": "2026-12-28T22:17:34Z",
-  "70755f9e3d61a69b": "2026-12-28T22:17:34Z",
-  "b31f4a78c2faffd2": "2026-12-28T22:17:34Z",
-  "8e6d9e4dd2c23807": "2026-12-28T22:17:34Z",
-  "8bd66c7a45356675": "2026-12-28T22:17:34Z",
-  "68c76355198c7158": "2026-12-28T22:17:34Z",
-  "a53a8f53d8f2c088": "2026-12-28T22:17:35Z",
   "3b96b30215b6b85a": "2026-12-28T22:17:37Z",
   "073635d6a85a2fdb": "2026-12-28T22:17:37Z",
   "8eca94ae4699f46a": "2026-12-28T22:17:37Z",
@@ -5889,51 +5817,70 @@
   "08d2ad8f25bca917": "2027-01-01T21:17:32Z",
   "b8e87307e4378a99": "2027-01-01T21:17:32Z",
   "ff56751b63ed4385": "2027-01-01T21:17:32Z",
-  "36bcad0fe8e5e6ee": "2027-01-01T21:17:32Z"
+  "36bcad0fe8e5e6ee": "2027-01-01T21:17:32Z",
+  "7c87bc319bf27975": "2027-01-01T22:17:21Z",
+  "512e1d11d41ca21e": "2027-01-01T22:17:27Z",
+  "4e364fc0b121a248": "2027-01-01T22:17:28Z",
+  "1e7e1a8b95b7c996": "2027-01-01T22:17:30Z",
+  "c935f0b036356daf": "2027-01-01T22:17:30Z",
+  "07c8856198e3bc1d": "2027-01-01T22:17:30Z",
+  "77ec15257ddc7999": "2027-01-01T22:17:31Z",
+  "1515cf0ebb42a850": "2027-01-01T22:17:31Z",
+  "100b1da5c7b0d9a4": "2027-01-01T22:17:31Z",
+  "514e3029463f27e6": "2027-01-01T22:17:32Z",
+  "b4dd192e26c41d3d": "2027-01-01T22:17:32Z",
+  "3b9df901e7b7a1b9": "2027-01-01T22:17:32Z",
+  "97fc8206d6703627": "2027-01-01T22:17:32Z",
+  "21303b67eb87a06c": "2027-01-01T22:17:32Z",
+  "d84a949cf59d86bd": "2027-01-01T22:17:32Z",
+  "02201ddbc069d302": "2027-01-01T22:17:32Z",
+  "16e1e7b32c11d876": "2027-01-01T22:17:32Z",
+  "729f086b40484fe3": "2027-01-01T22:17:32Z",
+  "806b18a8fdc2da52": "2027-01-01T22:17:32Z",
+  "5642e36e856f5a58": "2027-01-01T22:17:32Z",
+  "a090b2cc4ee64b7c": "2027-01-01T22:17:32Z",
+  "6fa3257a2b77434d": "2027-01-01T22:17:32Z",
+  "da2884e126abd56d": "2027-01-01T22:17:32Z",
+  "ab94ec2eec4b2365": "2027-01-01T22:17:32Z",
+  "932ccd31ce77b38e": "2027-01-01T22:17:32Z",
+  "184f680feda657f4": "2027-01-01T22:17:32Z",
+  "66822804d617117f": "2027-01-01T22:17:32Z",
+  "afd1a61006154fec": "2027-01-01T22:17:32Z",
+  "034c3d353386bb53": "2027-01-01T22:17:32Z",
+  "2c8b208e01b35d6a": "2027-01-01T22:17:32Z",
+  "78f6554a93183761": "2027-01-01T22:17:32Z",
+  "2af46fb9dd381f08": "2027-01-01T22:17:32Z",
+  "2f97561e3f703f4c": "2027-01-01T22:17:32Z",
+  "28ad37f80b420e3d": "2027-01-01T22:17:32Z",
+  "4c8d35e12a36a92e": "2027-01-01T22:17:32Z",
+  "67349ec223ed407d": "2027-01-01T22:17:32Z",
+  "227e392391403fca": "2027-01-01T22:17:32Z",
+  "c05c6936bca76435": "2027-01-01T22:17:32Z",
+  "6799613e9aabdd2f": "2027-01-01T22:17:32Z",
+  "54d45f2b86a0fdbc": "2027-01-01T22:17:32Z",
+  "29ed8458b75be7a2": "2027-01-01T22:17:32Z",
+  "b4b118dd4e045d36": "2027-01-01T22:17:32Z",
+  "9de521f356a485c3": "2027-01-01T22:17:32Z",
+  "930127727adc56b8": "2027-01-01T22:17:32Z",
+  "1be1650ef201ae43": "2027-01-01T22:17:32Z",
+  "b60550392a87cc12": "2027-01-01T22:17:32Z",
+  "95fee147e0344bf2": "2027-01-01T22:17:33Z",
+  "48f6f1464294c485": "2027-01-01T22:17:33Z",
+  "d8783deaea09b194": "2027-01-01T22:17:33Z",
+  "812e4b17031c89fd": "2027-01-01T22:17:34Z",
+  "30998ff896a4644d": "2027-01-01T22:17:34Z",
+  "f8233e434cb95d2c": "2027-01-01T22:17:34Z",
+  "fe696531f36f35a3": "2027-01-01T22:17:36Z",
+  "9fd82f0a2270a6e1": "2027-01-01T22:17:36Z",
+  "5d36f4aef9133832": "2027-01-01T22:17:36Z"
  },
  "pool": [
-  {
-   "id": "51845f96a8152f5d",
-   "title": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSXFILU1nRG1LM0tTTHJQVTdGdDNyZm5LSm1ZVWtlN01DMGk1c1d0SV9oR0stOURlT1RKTGZHdTNOWEJiVDB4blBSSE1BSUJ5bnoyanZpNjVIUHUxN2g2ME10TmxSNnZ1Q1VPYW5Fa1AtV3ZaTkdsanhaY0lJZUt6Mw?oc=5",
-   "summary": "Fux propõe fim das turmas do STF e voto de 8 para liminares SpaceMoney",
-   "date": "2027-01-01T19:05:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "b6e77b64c4570706",
    "title": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVlndVh0TzZLMTVha1ZPVHgtTzdjbGhGYS1FLXhYZXRiLU9VTm0wWHltdkw4bzNSNkM0RnVkN3FkbmYxUU1idS1RVDBsUkpKRDdQVG5fU2hGNV9hRTRiYTlNVTNtRTlFTEEtc3Q5RE9zZEVaVGFEQ2ZYeEdFYmJ1d2FPM3RoTUNmaG5nUE1GY29LNVRVdng2TlZHenhhOFozQks5M2dQSXhpN2hQaXlxN1RqWXNpQ3c2bnotUjR2emJNMzlKYkNHaFplOUhUWkhUSDNzSzZ0TVl1Z9IB6AFBVV95cUxNVnR6cGF2Q0x6OG53VHY2bTc3cHRobHV5UXV0QjctS1VMRDBwY3dscFV3bDJzazZsZTJyemEwVFQ2cFZ1Rm5MUDNVQWk3V214UDB4Nk5qalNDTl9OTGo4Z1QwbUdERkpBTVQwQU9EbnpHb0lJVnpTTjJPVFFicEVhUkc4a2ZFRTc5X0NvelpkdkI0N2hGRE9BNnRjUXNjQS1IT2pLUmZCYkk5NjhlTExPeVlydDlrRnV3VWxyRjR4ZktJaGFwQm1vaDVXb2VkOWRSY3o4Q2NRWTUxcy1NRHpIcnE0LWFDYy11?oc=5",
    "summary": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste Valor Econômico",
    "date": "2027-01-01T19:11:44Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "224b46ac1685dd23",
-   "title": "Secretária sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
-   "summary": "Novo ministro da Justiça, o advogado Marco Aurélio Carvalho, queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo. Leia mais (01/01/2027 - 18h00)",
-   "date": "2027-01-01T21:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c893ac01b8665b79",
-   "title": "Vitórias eleitorais históricas levam novos rostos ao poder com início dos trabalhos do Congresso dos EUA",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGVZNHE4ODNUaU5WTjJpTGZvelgxWlhlajl1dktXSDdnSXFfbjAzdXQzczdFaVpaMWlURFhsb0tPalFpWW56cEU1ZXc2bmczcXdzaGZKcGxmMjdWcUZjY1hPWXVRSmVQUk5BMDdHRUJMZkVGckNjTjlUcEZjZUtud3IwMWNMTU91bEU5dWJXRDM2Y252QmpGRl9EVlhORTRORUE1ZXg3Nmp0bUFqN3ZaRC1Va0hBclJmOHhkelk5Qi1wbk93ZnIzWFdYQXBUUTMtQXFLU0N6QjRyWXdpVS1rRDc3Mlh0NkRkWmN3edIB-wFBVV95cUxOTGQ0RHM3OFVyR2RmUDU5SDR4eGE1TW5zXzRBTjZHYS1Fem45QlJPMHk3Tk9Hd2lCeWFCX2ZUdmd2ejNoZjdFSWV3WUg5LW5HZnVQN1BHSlZqanlEbkNPQjE3a2dYakNfazlZdndTM09CYllockRVZUZrazNhU0JOcmtYd0EtRVVKX3o0eWIyRFB2dmY1aTlxbkxqTlNyR0h3MEQxMzBFN3l2TnlKYmVRZEVrOVJVd0tNRTBYMVZvSGhHM0xCZDczMy1SWW5rVXNpV1h1RlFFQ0VMOWtTM2xEZFU5eVA5VjhKUUVmeGtxSGNBbUgyYVRacTh3UQ?oc=5",
-   "summary": "Vitórias eleitorais históricas levam novos rostos ao poder com início dos trabalhos do Congresso dos EUA Valor Econômico",
-   "date": "2027-01-01T21:02:29Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
@@ -5951,26 +5898,58 @@
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
+  },
+  {
+   "id": "512e1d11d41ca21e",
+   "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
+   "summary": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada nesta sexta-feira (1º) pelo jornal \"Wall Street Journal\", que citou autoridades norte-americanas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Segundo o WSJ, os preparativos ocorrem enquanto o governo Trump envia uma série de amplas exigências aos líderes da ilha desde o ataque realizado na segunda-f",
+   "date": "2027-01-01T21:15:53Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "1e7e1a8b95b7c996",
+   "title": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
+   "summary": "O governo dos Estados Unidos está deslocando equipamentos militares para preparar uma possível segunda rodada de ataques contra Cuba caso o presidente Donald Trump autorize a operação, segundo autoridades americanas ouvidas pelo jornal Wall Street Journal . Leia mais (01/01/2027 - 18h56)",
+   "date": "2027-01-01T21:56:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "812e4b17031c89fd",
+   "title": "Several injured after truck explodes in New York",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+   "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+   "date": "2027-01-01T21:49:52Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f8233e434cb95d2c",
+   "title": "French police investigate new year explosion that injured dozens",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+   "date": "2027-01-01T21:27:54Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T21:17:59Z",
+ "ultimo_ciclo": "2027-01-01T22:22:20Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T10:30:15Z",
-   "titulo": "Ukrainian attacks kill four in Russian-controlled Luhansk and Zaporizhzhia regions, Moscow-installed governors say",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
-  {
-   "em": "2026-12-18T10:30:17Z",
-   "titulo": "Ukraine strikes the Kerch Bridge in Crimea again, a Russia-appointed official says",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "AP News"
-   ]
-  },
   {
    "em": "2026-12-18T10:31:30Z",
    "titulo": "Congresso dos EUA aprova proibição da importação de automóveis chineses; China protesta",
@@ -7747,19 +7726,35 @@
    "fontes": [
     "Folha Mercado"
    ]
+  },
+  {
+   "em": "2027-01-01T22:19:16Z",
+   "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Portal Terra da Luz"
+   ]
+  },
+  {
+   "em": "2027-01-01T22:22:17Z",
+   "titulo": "BRB segue com Pix fora do ar pelo 3º dia seguido após ocorrência de segurança",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 26,
+  "total": 27,
   "dia": "2027-01-01",
-  "hoje": 26
+  "hoje": 27
  },
  "tavily_validado": true,
  "chat_id_avisado": [
   830797372
  ],
- "empresas_janela": "2027-01-01-12",
+ "empresas_janela": "2027-01-01-19",
  "fechamento_dia": "2026-12-30",
  "editor_conectado": true,
  "tickers_ok": {
@@ -7822,18 +7817,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T09:18:48Z",
-   "titulo": "Economia desacelera e projeções para o PIB de 2027 entram no radar",
-   "decisao": "publicar",
-   "problemas": []
-  },
-  {
-   "em": "2026-12-21T09:19:22Z",
-   "titulo": "Receita Federal abre concurso público com 146 vagas e salários de até R$ 22,9 mil",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T09:19:50Z",
    "titulo": "CVM prepara novas regras para tokens de renda fixa com vigência prevista para 2027",
@@ -10262,12 +10245,28 @@
    "titulo": "INSS: Reajuste de benefícios acima do piso sai no dia 12",
    "decisao": "publicar",
    "problemas": []
+  },
+  {
+   "em": "2027-01-01T22:18:46Z",
+   "titulo": "STF: Edson Fachin propõe mudanças no regimento para conter decisões individuais",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] anote_pt: A data específica 31 de março de 2027 não consta nas fontes. As fontes indicam apenas que a decisão será tomada entre a segunda quinzena de fevereiro e o fim de março, sem especificar um dia exato.",
+    "[grave] anote_en: A data específica 31 de março de 2027 não está confirmada nas fontes; elas apenas mencionam um intervalo entre a segunda quinzena de fevereiro e o fim de março."
+   ]
+  },
+  {
+   "em": "2027-01-01T22:22:17Z",
+   "titulo": "BRB mantém Pix de envio indisponível por terceiro dia consecutivo",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O sobrenome do deputado está incorreto. O material cita \"Fábio Felix\" (sem acento), mas o rascunho escreveu \"Fábio Félix\"."
+   ]
   }
  ],
  "ralos": {
-  "51845f96a8152f5d": 1,
   "b6e77b64c4570706": 2,
-  "241600ba5ab417ea": 1
+  "241600ba5ab417ea": 2
  },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
@@ -11709,6 +11708,14 @@
      "fonte": "g1 Política",
      "url": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
      "resumo": "Presidente Luiz Inácio Lula da Silva (PT) no Palácio do Planalto. Ricardo Stuckert A posse do presidente Luiz Inácio Lula da Silva (PT), na terça-feira (5), em Brasília, já tem presença confirmada de 170 delegações, entre representantes de 133 países e 37 organismos internacionais. Entre os organism",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Secretária sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga",
+     "fonte": "Folha Poder",
+     "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
+     "resumo": "Novo ministro da Justiça, o advogado Marco Aurélio Carvalho, queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo. Leia mais (01/01/2027 - 18h00)",
      "rel": 6,
      "outras": []
     }
