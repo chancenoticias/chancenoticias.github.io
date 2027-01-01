@@ -1,0 +1,84 @@
+{
+ "data": "2027-01-01",
+ "dia_semana": "sexta",
+ "hora": "07:50",
+ "tabela": [
+  {
+   "simbolo": "^BVSP",
+   "nome_pt": "Ibovespa · fechamento anterior",
+   "nome_en": "Ibovespa · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "168.104",
+   "pct": "-0,07%",
+   "sobe": false,
+   "situacao": "fechado"
+  },
+  {
+   "simbolo": "USDBRL",
+   "nome_pt": "Dólar à vista · fechamento anterior",
+   "nome_en": "USD/BRL (spot) · previous close",
+   "grupo_pt": "Brasil",
+   "grupo_en": "Brazil",
+   "valor": "≈ R$ 5,72",
+   "pct": "alta",
+   "pct_en": "up",
+   "sobe": true,
+   "situacao": "fechado"
+  }
+ ],
+ "agenda_oficial": [],
+ "manchetes_agenda": [
+  {
+   "fonte": "Investidor10",
+   "titulo": "CXSE3 - Caixa Seguridade - Resultados, Dividendos, Cotação e Indicadores",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qQldoTzFaU05QMVdtV2tmNG5RN21SdGNzR2F2R0NHblZyeHBCR0FLQmVVOGJkZzkxTVAxRnRXLVZJbkxBaHp2S1ZQdE54RTlPNFE?oc=5"
+  },
+  {
+   "fonte": "www.tmgm.com",
+   "titulo": "Dólar australiano encontra apoio na China, mas apostas em alta dos juros pelo Fed contêm os compradores",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaE9tNWgtWnhtWVliRGgtajVYXzc5ck5tWVAwY2NIQWJNUzdrU3hDQTBpQVJVM0RNel8wUWx6LU9WM2szUmxjakRBMDFhUmNBLVRjQmRzVHg0RU9wd013WFhYeWd6cU9DVjBoWTUtS3pWXzV3bDIyTjE1bkUyaDNVeURoY2ZvVzlLMUdabHJMeTZDcEp0TldVQlY4WVVwUFFZQW1YS0V4aEhCdG1POG9qTXotRUw2ZEE2NGhiZ09mdENyM01pOTZHOC1tMzgyUmt3ZkF1YkNRZHNhRWM?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "SpaceNow ao vivo (01/01): Ibovespa, dólar, bolsas e cripto hoje",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpRW1uR2xpVzBQRXJrczZUNXFNclQ0aGhLRGpUU19EVUVOUWFpeklyc0k3RzR0eFEyMmo4YlpQZlRyVXVoZWY0STV2cG1ka0FBb2x2QnoxUlhwVVBpZVNSOXFZbGRROXN3dDc1Y1lOZVY4T2drZFE?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Ultrapar lidera altas do Ibovespa com 58,84% em 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMUprcnZLdm42MWltYWJYN0QtV0p2TDRrNkl5V1A3d1Ffb0I5SmtXU1J2TzZHNkRiQ0lnTERwUlEzcVdmRkNndFpUc3lHb2pVQUdnUFpnd21wSTBnLTFlRF9YZHVTTUpXbDhoS1AwUENaMnhzaEpwN2ZHeXBhWjNOdG1lbi1fbjNuS0E?oc=5"
+  },
+  {
+   "fonte": "SpaceMoney",
+   "titulo": "Leão XIV pede educação de jovens em celebração no Vaticano",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGpDNm83a1p5ZGU4ZVNRck0yQnlGWFQwa1FvX1FXR2NFaUFkWHRjZHlhVGtJaTI2V2std3BVR091R2NHdUMya3I3alRSanVOcjhzM2haU2lRUzY0bEY2dDBFUThyV3ZROHJXNzBtbUJrbkxlVjBkcDVaSklIdTlBVnZ0VWhyT1BPU2FMT2lwcmk?oc=5"
+  },
+  {
+   "fonte": "Forex.com",
+   "titulo": "US dollar forecast: Fed set to deliver a dovish rate hike?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTFBM2FOUFZOcXZDckczNlJ1dFh3Y3RqcXdwNXU4VldMN29ZSkNQWHdBQTRXR29mNDI1anRJbFdRV2NUMjc1RTQwbkRxbE5RbVhKQXg4MjFNSy0wOGhPRzNfSUlLekFZTXpPNGNIQ1JLVjVoODY5ZGRzOTIyUDdGdVpmM3RGMjVQMzMzTjFMSTl6eVI1YWN6SU9fZ2wySUVRM1ZiNkpB?oc=5"
+  },
+  {
+   "fonte": "Yahoo! Finance Canada",
+   "titulo": "Economic Events Calendar for:",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFY3bzZaWjl3Zzh4T3FBakQ0elZYWFkyOF9JeXA3d2VMWTBnYnFmMlVXRnRNMGlXZUI3X0EtWG9DN2dtSUJCd0NiMUh4cEN0RWItWUJ3eWhYS054QnRnSWFYMFM5Q3hWb2x1WjRBSWdhT2FobEhERzNIN0FXdW4xbFpWd2VJVmNqYzh1T1Q3YVFPdE5OOVE?oc=5"
+  },
+  {
+   "fonte": "Newsquawk",
+   "titulo": "Daily Economic Releases - 4th January 2027",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPalRnVEdhaDh3VkhtUnhlX2dKMjZ3NGNuRm1NT2VEM1pDVmFLWVVQbl9sNmwxZXVhaTB0RmU0d2J0UEtfdDRJRHNnQ1Q4dXdCZVI5OFNucFo5bXQwd0ZWSEx0Vko1eVV6NzRZYjJUWkxkUDJPQXpyMnVFOTR6akl5S3U3TmM?oc=5"
+  },
+  {
+   "fonte": "Forex.com",
+   "titulo": "GBP/USD, DAX Forecast: Two trades to watch",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRTFZWWtnZVJhLXVfaGFnX3FHTVRqbEZucDJOVFNEV2hTMC1JWktjMjluMVZCSjBibUpVaU1ZSHhDWjhRMzN4N2VHeE5IVG4xazlvSFZ2am81VjNuR1dveW5IZjBCbk5QeEhpa0tuYUNqWDBxSXpQME91aS1RdFRkWGJlVGl5OEUwY2dYYWpNc0NnTHF1VU9PYU13?oc=5"
+  },
+  {
+   "fonte": "Forex.com",
+   "titulo": "S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1REYkgzbVczbXB4bmQwaUxpUUlPYV9iRGllQXNPd3oxR2ZTZHNUZGxCS3htY2RyZWRMU05pNE5GeGRRSG11cURMQlVTUzY0TVQtejNsS2RqMDh3djc4SHloUk9zOXZZSXdJYm1pQmotLTJITkFiM0IyOXNzVTVtZExLR3J4bW14VE1nWWx3ODBHM2FtWHAweWtFTVdGREZ1OUs4Y1VqVzhfVzNNbml5V3VZcjJDYl9Fcmp2dW9sdjNjcWgxN3hONkJB?oc=5"
+  }
+ ],
+ "destaques": []
+}
