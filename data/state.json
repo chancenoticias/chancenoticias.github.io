@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 192,
+  "chamadas": 196,
   "com_busca": 12,
   "por": {
    "triagem|groq": [
-    121,
-    1624835,
-    346867
+    125,
+    1678900,
+    358916
    ],
    "triagem|lite": [
     3,
@@ -120,8 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "aeacb59eb7bd3aa6": "2026-12-28T17:47:28Z",
-  "a69bf6f97cff013d": "2026-12-28T17:47:31Z",
   "5e34735670921566": "2026-12-28T17:47:33Z",
   "11b26c8501e1bced": "2026-12-28T17:47:35Z",
   "0e3ccc01baabb28c": "2026-12-28T17:47:36Z",
@@ -5979,7 +5977,32 @@
   "f9820db4bf99c7d4": "2027-01-01T17:17:33Z",
   "8d60ee47b77b12ac": "2027-01-01T17:17:33Z",
   "23844ff5e6ad06bb": "2027-01-01T17:17:33Z",
-  "73799a65b54891a8": "2027-01-01T17:17:33Z"
+  "73799a65b54891a8": "2027-01-01T17:17:33Z",
+  "563dba35f2023b3f": "2027-01-01T17:47:21Z",
+  "a46161d9d60d9f95": "2027-01-01T17:47:29Z",
+  "1283cabff35681c0": "2027-01-01T17:47:29Z",
+  "d5ecf74a4335bd46": "2027-01-01T17:47:29Z",
+  "87d8061fe5002937": "2027-01-01T17:47:29Z",
+  "11072a471424122e": "2027-01-01T17:47:29Z",
+  "81f3e410a7456a93": "2027-01-01T17:47:30Z",
+  "1d44369b9a8b253c": "2027-01-01T17:47:30Z",
+  "9ba8fa13e98a8908": "2027-01-01T17:47:30Z",
+  "3d3c7e343f04ef4d": "2027-01-01T17:47:30Z",
+  "d9586a42917ee3d5": "2027-01-01T17:47:30Z",
+  "7d38ef6c7e7ee10c": "2027-01-01T17:47:30Z",
+  "0b903da3407fd1a6": "2027-01-01T17:47:31Z",
+  "c2d156a941c481c0": "2027-01-01T17:47:31Z",
+  "b233a0bb0ed61b95": "2027-01-01T17:47:31Z",
+  "c9ab87460736c6a4": "2027-01-01T17:47:31Z",
+  "6166cffb7f0d1d52": "2027-01-01T17:47:31Z",
+  "ad908511c472429c": "2027-01-01T17:47:31Z",
+  "6d5e4f80ef83e953": "2027-01-01T17:47:32Z",
+  "3629c79350d7bed3": "2027-01-01T17:47:33Z",
+  "f3cebf9bb4d1386e": "2027-01-01T17:47:33Z",
+  "a97fed93f81705c3": "2027-01-01T17:47:33Z",
+  "6fcca62ff033e137": "2027-01-01T17:47:33Z",
+  "713a43538bb5774b": "2027-01-01T17:47:33Z",
+  "c72b7d12c142e252": "2027-01-01T17:47:33Z"
  },
  "pool": [
   {
@@ -5995,18 +6018,6 @@
    "region": "brasil"
   },
   {
-   "id": "81a70d7dc3aa9da8",
-   "title": "Canada tariffs, British tobacco ban and AI hacks - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0tYWG1rSExfSEY2M3pjVmsxV2pTY2RtNWRlY1VVekxLYXgzdHRBbWI4RkVLcy16aExsOW03VFhVcXZFcWhGYzVnZXNOMHNHTmZVT2w4UUhieFY1dERRaHVjSDlDdzZtMW04TWIwVFEzenMzb3c3M1ZiVWF0cTkyNHVIVk1acFNDbmsw?oc=5",
-   "summary": "Canada tariffs, British tobacco ban and AI hacks - Reuters Reuters",
-   "date": "2027-01-01T15:41:00Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "23844ff5e6ad06bb",
    "title": "Israeli tanks advance in southern Syria on first day of 2027",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
@@ -6017,9 +6028,45 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "1283cabff35681c0",
+   "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+   "link": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss",
+   "summary": "No episódio do bombardeio americano a Cuba chamou atenção o protagonismo do secretário de Estado americano, Marco Rubio, e a ausência do vice-presidente, JD Vance, que meses antes esteve no centro das discussões da guerra contra o Irã. Essa dinâmica reflete o desafio enfrentado por ambos enquanto avaliam uma possível candidatura à Presidência dos EUA em 2028.",
+   "date": "2027-01-01T17:41:58Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "d5ecf74a4335bd46",
+   "title": "Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA",
+   "link": "https://www.infomoney.com.br/mundo/cuba-e-nicaragua-dependem-da-china-para-drones-diz-inteligencia-dos-eua/",
+   "summary": "Os ​dois países, segundo a avaliação, ​também contam com outros parceiros, como a ‌Rússia The post Cuba e Nicarágua dependem da China para drones, diz inteligência dos EUA appeared first on InfoMoney .",
+   "date": "2027-01-01T17:35:30Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "3d3c7e343f04ef4d",
+   "title": "Executivos de Wall Street embolsam US$ 3,2 bilhões em meio à guerra por talentos",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMEFjcUlNZWlOaUpFTHRVcnZVSWFpQVExcTFJR3B6dWh4dHdqRjJHbVZnVVRIVGdXQk9UaG9DZlFSM2V4U3ppaDNMTVlqYlFGWk5FMzhNdlktMlNzMWo2NjJlVGNMOENVZ1hsWm85YjRLZHVObl9nZ2dmZFJpSkJIOW9icFBqcG03MlVvd0h2d016R3RSUE1rbkpUdDhuamhlazBxN1VvRHdHSVpuZzNHQWNUVklOb3pwdEFsYzhWRWdaQV9oWFFhRWtNb3BObUx0OWfSAeABQVVfeXFMTUJoTnhhUVpMNWFKNHZ2aS02enpwczFmN3Q3SXZkcmJFemVNYk9rMVJtSllLRzJVU056RXhCc2lRNTlkNkhkVmZIWVEzaFFPWkZPZzZkOW1lZDhBSzBMTUQtUjVvQjAyTzNPWmhZN01IX0JzYzhYX1N0aGNVMDgyUXBqZEM1aEtrcWJoV3RlRjdFUTBxMG5ORDBUd0xjVkFvR3doWlZtdElFWm1iOEcxZWJPel9kd013Sk5BMm9yUmRvN280ek13azdiQ1NHbE96WWpjN01mVks2ZER3ZmptZ2w?oc=5",
+   "summary": "Executivos de Wall Street embolsam US$ 3,2 bilhões em meio à guerra por talentos Valor Econômico",
+   "date": "2027-01-01T17:40:01Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T17:19:02Z",
+ "ultimo_ciclo": "2027-01-01T17:49:17Z",
  "rejeitados": [
   {
    "em": "2026-12-18T09:15:04Z",
