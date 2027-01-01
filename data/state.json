@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 121,
+  "chamadas": 130,
   "com_busca": 6,
   "por": {
    "triagem|groq": [
-    90,
-    1207285,
-    258253
+    94,
+    1261194,
+    270256
    ],
    "triagem|lite": [
     2,
@@ -20,14 +20,14 @@
     80
    ],
    "verificar|lite": [
-    4,
-    39481,
-    4841
+    6,
+    54613,
+    6880
    ],
    "redigir|lite": [
-    3,
-    124305,
-    11264
+    4,
+    166563,
+    15102
    ],
    "ampliar|lite": [
     3,
@@ -53,6 +53,11 @@
     1,
     34187,
     2391
+   ],
+   "revisar|lite": [
+    1,
+    37702,
+    93
    ]
   }
  },
@@ -115,69 +120,6 @@
   "offset": 196882057
  },
  "seen": {
-  "a43f81386264639b": "2026-12-28T14:17:29Z",
-  "4ae73dce971c567a": "2026-12-28T14:17:29Z",
-  "2d77f9667a4f0ae4": "2026-12-28T14:17:29Z",
-  "b2270536b37368a9": "2026-12-28T14:17:30Z",
-  "cb8d7ec92c17cd49": "2026-12-28T14:17:30Z",
-  "a8d6ae8b9f662637": "2026-12-28T14:17:31Z",
-  "6b455e2218673a28": "2026-12-28T14:17:31Z",
-  "48be963f27c399b8": "2026-12-28T14:17:31Z",
-  "19d14f6d696a7370": "2026-12-28T14:17:32Z",
-  "19e29f53fd9a3440": "2026-12-28T14:17:32Z",
-  "0653a16909fcd000": "2026-12-28T14:17:32Z",
-  "0176c3977e0fe281": "2026-12-28T14:17:32Z",
-  "eb5a1f10c26a7fc6": "2026-12-28T14:17:32Z",
-  "aec94a59d60d7bf0": "2026-12-28T14:17:32Z",
-  "f86d5ae68ba3cf27": "2026-12-28T14:17:32Z",
-  "0b30a23b46a25706": "2026-12-28T14:17:32Z",
-  "2872743da263c9f3": "2026-12-28T14:17:32Z",
-  "a4f042d921e633a6": "2026-12-28T14:17:32Z",
-  "5183369519a6e567": "2026-12-28T14:17:32Z",
-  "d2075828d4cd2d75": "2026-12-28T14:17:32Z",
-  "3bd9be6d09c3f920": "2026-12-28T14:17:32Z",
-  "ea406beb272e4f0b": "2026-12-28T14:17:32Z",
-  "8a7fd9fa23f184ea": "2026-12-28T14:17:32Z",
-  "2a88fcf78039c336": "2026-12-28T14:17:32Z",
-  "eeb6bf6744a0ff56": "2026-12-28T14:17:32Z",
-  "a7798b99133ec9f0": "2026-12-28T14:17:32Z",
-  "3f02d97c91d4fb63": "2026-12-28T14:17:33Z",
-  "381a5e9161c7d380": "2026-12-28T14:17:33Z",
-  "46ec908e55fa12ba": "2026-12-28T14:17:33Z",
-  "357d676b61b9322c": "2026-12-28T14:17:33Z",
-  "f38790f0f436efb6": "2026-12-28T14:17:33Z",
-  "9c1a8b7e44d46933": "2026-12-28T14:17:33Z",
-  "5f1d381a644b3294": "2026-12-28T14:17:33Z",
-  "d19ece8f414c5d88": "2026-12-28T14:17:33Z",
-  "300a0810ed882934": "2026-12-28T14:17:33Z",
-  "87e139cc041b00d6": "2026-12-28T14:17:33Z",
-  "135adeb5451033bd": "2026-12-28T14:17:33Z",
-  "d1c46d90aa9b2c13": "2026-12-28T14:17:33Z",
-  "f4771bcaef7e9008": "2026-12-28T14:17:33Z",
-  "b6d89be5501248ad": "2026-12-28T14:17:33Z",
-  "e126c6924c5a04f6": "2026-12-28T14:17:33Z",
-  "aaf2bc85be00f954": "2026-12-28T14:17:33Z",
-  "1513570c12aa30fb": "2026-12-28T14:17:33Z",
-  "de7d45d0863a5c0a": "2026-12-28T14:17:33Z",
-  "2cfd82377a677e6a": "2026-12-28T14:17:33Z",
-  "a4ca6c561831732b": "2026-12-28T14:17:33Z",
-  "96f6e05dae2ad4fa": "2026-12-28T14:17:34Z",
-  "c34c1e6bfa3bc767": "2026-12-28T14:17:34Z",
-  "aaaa2f8f25cb4007": "2026-12-28T14:17:34Z",
-  "369490abaa10ea71": "2026-12-28T14:17:34Z",
-  "d56e5d7e18575e41": "2026-12-28T14:17:34Z",
-  "0a718084ae2c7554": "2026-12-28T14:17:34Z",
-  "68888ef9ec6fe268": "2026-12-28T14:17:34Z",
-  "2df23dfe80bd66e3": "2026-12-28T14:17:34Z",
-  "fc3ca0dab964f3e6": "2026-12-28T14:17:34Z",
-  "40460d961d01e170": "2026-12-28T14:17:34Z",
-  "421d829834d0307b": "2026-12-28T14:17:34Z",
-  "f4b4e94d44b62293": "2026-12-28T14:17:36Z",
-  "351fff8460b7a3fc": "2026-12-28T14:17:36Z",
-  "b6d3259fa7a300ff": "2026-12-28T14:17:36Z",
-  "9f8eedb2a9ca2f5b": "2026-12-28T14:17:36Z",
-  "4718b098506672bb": "2026-12-28T14:17:36Z",
-  "54b71255bdfb4d85": "2026-12-28T14:17:36Z",
   "95be3fd872b63b68": "2026-12-28T14:50:17Z",
   "ac7ea6ca67298bd7": "2026-12-28T14:50:21Z",
   "dc5871241779a86e": "2026-12-28T14:50:21Z",
@@ -6150,7 +6092,33 @@
   "2395f1777a1d1bdf": "2027-01-01T14:17:27Z",
   "8d42e3738ef9cea0": "2027-01-01T14:17:28Z",
   "63b390673cf8927d": "2027-01-01T14:17:28Z",
-  "2748280c01cde0da": "2027-01-01T14:17:28Z"
+  "2748280c01cde0da": "2027-01-01T14:17:28Z",
+  "6ce49433d666c669": "2027-01-01T14:47:26Z",
+  "fe0e45412d72c04a": "2027-01-01T14:47:30Z",
+  "8124103449c5c1b0": "2027-01-01T14:47:32Z",
+  "470062744fbef676": "2027-01-01T14:47:32Z",
+  "feba549737ecd0d8": "2027-01-01T14:47:32Z",
+  "10bc91c25fc7faf7": "2027-01-01T14:47:33Z",
+  "6834cd7cc0a9eafa": "2027-01-01T14:47:33Z",
+  "ec0855513de5121a": "2027-01-01T14:47:33Z",
+  "a560000dfc07b309": "2027-01-01T14:47:33Z",
+  "6d4f9bb2bea5db94": "2027-01-01T14:47:33Z",
+  "3ae1be5d0bcf8781": "2027-01-01T14:47:33Z",
+  "7d4df32542c52d42": "2027-01-01T14:47:33Z",
+  "07d5794557e6b7b1": "2027-01-01T14:47:33Z",
+  "01da7dd9b67905ac": "2027-01-01T14:47:33Z",
+  "102c9e66c3476675": "2027-01-01T14:47:33Z",
+  "720d0c3ba7482f33": "2027-01-01T14:47:33Z",
+  "34f017d6f70f2de3": "2027-01-01T14:47:33Z",
+  "56ac824caf7ea824": "2027-01-01T14:47:33Z",
+  "1a4595bf9b19eb5b": "2027-01-01T14:47:34Z",
+  "0a607e3e76c7f1b4": "2027-01-01T14:47:34Z",
+  "02bb7b1c3f73aba7": "2027-01-01T14:47:35Z",
+  "1ed5dbef9a93e5ec": "2027-01-01T14:47:35Z",
+  "47de9aa4f1d56a45": "2027-01-01T14:47:35Z",
+  "f9a914f6df5bcf6b": "2027-01-01T14:47:35Z",
+  "5cc433e592a9e197": "2027-01-01T14:47:35Z",
+  "979883e1a506823c": "2027-01-01T14:47:35Z"
  },
  "pool": [
   {
@@ -6176,18 +6144,22 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "6d4f9bb2bea5db94",
+   "title": "Relatório da PF aponta ocultação de recursos no BMP Money",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wZFE2ZzUzRXVpRXhnQ1pRTzZjeDIwaVZXZTFMbVhPZ2tvTDd1clc4S1RTT2pyaDJNTWJsUmxDNDN2WGJDeTR5d24yeGRPRFkzOThZVk9uWFRpUkxscDZpV1FXbnFIUkZjYm43c2s1SWVBajdCenZjWmdB?oc=5",
+   "summary": "Relatório da PF aponta ocultação de recursos no BMP Money SpaceMoney",
+   "date": "2027-01-01T14:32:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T14:19:14Z",
+ "ultimo_ciclo": "2027-01-01T14:51:13Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T08:49:42Z",
-   "titulo": "German producer prices rise at fastest pace in over three years in November",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-18T08:50:19Z",
    "titulo": "Italy probes utility Enel over disconnection of non-paying customers",
@@ -7970,13 +7942,21 @@
    "fontes": [
     "SpaceMoney"
    ]
+  },
+  {
+   "em": "2027-01-01T14:48:24Z",
+   "titulo": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Reuters"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 9,
+  "total": 11,
   "dia": "2027-01-01",
-  "hoje": 9
+  "hoje": 11
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8045,12 +8025,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T00:19:51Z",
-   "titulo": "Governos locais de Nova York processam Trump por renomear Lago Ontário",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T01:18:06Z",
    "titulo": "Navios são atingidos por projéteis perto do Estreito de Ormuz",
@@ -10478,6 +10452,12 @@
     "[grave] corpo_pt: O material da fonte confirma a definição de regras e o valor de até R$ 3 bilhões, mas não detalha as condições ou parâmetros de utilização do crédito. Essa afirmação apresenta detalhes não confirmados.",
     "[grave] corpo_en: A fonte não fornece detalhes sobre as condições ou parâmetros de uso da linha de crédito. A frase apresenta informações não confirmadas."
    ]
+  },
+  {
+   "em": "2027-01-01T14:51:13Z",
+   "titulo": "Petrobras reduz em 20,9% o preço do querosene de aviação para distribuidoras",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
  "ralos": {},
@@ -11651,6 +11631,46 @@
      "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2027/01/gigantes-da-ia-terao-de-relatar-rapidamente-falhas-de-seguranca-sob-novas-leis-estaduais-dos-eua.shtml",
      "resumo": "As principais empresas de inteligência artificial do mundo terão de comunicar falhas graves de segurança aos órgãos reguladores estaduais dos EUA em até 72 horas a partir desta sexta-feira (1º), quando entraram em vigor, em Nova York e Illinois, novas leis rigorosas voltadas aos desenvolvedores de m",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Novos CRIs e CRAs pagam 5% de IR na fonte desde hoje",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcEhmMzU3alBYbm1GQUR5WUtfRmFYVzJETE16cnVFN3EwUTRodkVaeXRjcDllX0VCaTRSR1VGcVVPU0lTTWlrWVdwOTNWNG43MGdMOXJ3MHVxWkJFbmpKT000RHNUUWxWcmZ6dC1PSzQzWUpxUXpEdmJCNDRxa241M3R3UDUzMXc5emRoM0xuVQ?oc=5",
+     "resumo": "Novos CRIs e CRAs pagam 5% de IR na fonte desde hoje SpaceMoney",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "21% dos brasileiros esperam 2027 pior, diz Datafolha",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0VRTWlkMmJOSG9DTVd0OGdGU1BUMC1KWHJPWV9zQi1SeTRra2Q3d1JreXRjYzJiQnVGb2RMOWdBcndRRmFvM3hxZXdYZ3puLXNkd1FzTjRDelZGcmpyNmRsRUxoczRRSVhwYjgxbHc0dmp4YV84T1BOcy10X3AtSzNvdlJXZTM0SDRlQ1hqaHJyeVk3MTZzSVdpeUpWR3dPRFBKSQ?oc=5",
+     "resumo": "21% dos brasileiros esperam 2027 pior, diz Datafolha SpaceMoney",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "EPE projeta demanda de 168,2 bilhões de litros em 2027",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lbkZNYnExTGZrVkJuU0piRmRMMkVaZlhPeTBpbkpqcnN1amU5cGc3azdlaW0wN2Y2VUNFRjktUlRNT3Uwd2VxY0VVM0FyczlQTDd6N1hVdXJPTmN4WkFTUGw3OENJWVBFZUJYYjZ2eHkzSUVXaFhHZWNpVQ?oc=5",
+     "resumo": "EPE projeta demanda de 168,2 bilhões de litros em 2027 SpaceMoney",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+     "fonte": "The Guardian World",
+     "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+     "resumo": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encoura",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+     "resumo": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada&#039;s struggling car plants.",
+     "rel": 7,
      "outras": []
     }
    ],

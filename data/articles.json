@@ -102979,5 +102979,118 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "petrobras-reduz-em-20-9-o-preco-do-quero-10bc91",
+  "slug": "petrobras-reduz-em-20-9-o-preco-do-querosene-de-aviacao-para-distribui-10bc91",
+  "publicado_em": "2027-01-01T14:51:13Z",
+  "atualizado_em": "2027-01-01T14:51:13Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 7,
+  "canal_impacto": "acoes_empresa",
+  "seu_bolso": false,
+  "tipo": "fato_simples",
+  "formato": "padrao",
+  "veredito": "confirmado",
+  "origem_unica": false,
+  "origem": "Agência Petrobras de Notícias",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Petrobras reduz em 20,9% o preço do querosene de aviação para distribuidoras",
+   "linha_fina": "Ajuste na venda de QAV entra em vigor no início de janeiro e repõe parte da queda após sucessivas altas impulsionadas por conflitos internacionais.",
+   "corpo": [
+    "A Petrobras informou nesta sexta-feira (1) que reduziu em 20,9% o preço médio de venda do querosene de aviação (QAV) para as distribuidoras. A medida representa uma diminuição de R$ 1,41 por litro em relação aos valores praticados no mês anterior.",
+    "Os reajustes do QAV ocorrem mensalmente, conforme previsto em contratos. Segundo a companhia, a queda sucede um período de sucessivos aumentos motivados por tensões geopolíticas no Oriente Médio e pelo conflito entre Rússia e Ucrânia, fatores que elevaram as cotações internacionais do petróleo.",
+    "A Petrobras também comunicou que os volumes de QAV solicitados pelas distribuidoras para o mês de janeiro já estão confirmados, o que assegura o abastecimento regular nos polos de atendimento. As distribuidoras são as responsáveis por adquirir o combustível da estatal e definir o preço final repassado às companhias aéreas."
+   ],
+   "por_que_importa": "O querosene de aviação representa um dos principais custos operacionais das companhias aéreas, influenciando a formação das tarifas de passagens e a malha de voos ofertada ao mercado.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Querosene de aviação (QAV): combustível específico utilizado em turbinas de aeronaves, cujo preço oscila conforme o mercado internacional de petróleo e a taxa de câmbio.",
+    "Distribuidoras de combustíveis: empresas que compram os derivados refinados a granel da Petrobras para transportá-los, armazená-los e revendê-los às companhias aéreas."
+   ],
+   "contexto": [
+    "O QAV é um dos itens de maior peso nos custos das empresas aéreas e sofre forte influência das cotações internacionais do petróleo e do câmbio.",
+    "Ajustes anteriores no combustível foram pressionados por escaladas de conflitos globais ao longo de 2026."
+   ]
+  },
+  "en": {
+   "titulo": "Petrobras cuts aviation kerosene price by 20.9% for distributors",
+   "linha_fina": "The reduction takes effect in early January, following a sequence of price hikes driven by geopolitical tensions abroad.",
+   "corpo": [
+    "Petrobras announced on Friday a 20.9% reduction in the average selling price of aviation kerosene (QAV) to fuel distributors. The adjustment represents a decrease of R$ 1.41 per liter compared to the previous month.",
+    "QAV price adjustments take place at the beginning of each month, as stipulated in contracts. According to the company, the decrease follows successive price increases driven by growing geopolitical tensions in the Middle East and between Russia and Ukraine.",
+    "Petrobras also stated that the QAV volumes requested by distributors for January are confirmed, ensuring regular supply across service hubs. Fuel distributors purchase the product from Petrobras and determine the final pricing for airlines."
+   ],
+   "por_que_importa": "Aviation kerosene is a major operating cost for airlines, directly impacting ticket prices and route planning.",
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [
+    "Aviation kerosene (QAV): specialized fuel used in aircraft turbines, with prices fluctuating based on international oil markets and exchange rates."
+   ],
+   "contexto": [
+    "QAV represents a significant share of airline expenses and is heavily sensitive to global crude oil benchmarks and currency movements."
+   ]
+  },
+  "chapeu": {
+   "pt": "PETR4 · Preços de Combustíveis",
+   "en": "PETR4 · Fuel Prices"
+  },
+  "empresa": "PETR4",
+  "tags": [
+   "petrobras",
+   "petroleo",
+   "combustiveis",
+   "aviacao",
+   "economia"
+  ],
+  "entidades": [
+   "Petrobras"
+  ],
+  "foto": {
+   "id": "navio-petroleiro",
+   "arquivo": "navio-petroleiro.jpg",
+   "temas": [
+    "mercados",
+    "economia",
+    "geopolitica"
+   ],
+   "descricao": "Navio petroleiro em alto-mar (petróleo, transporte marítimo)",
+   "credito": "Foto: ITookSomePhotos / Wikimedia Commons (CC BY-SA 4.0)",
+   "fonte": "https://commons.wikimedia.org/wiki/File:Solomon_Sea_(oil_tanker),_in_the_Solent,_England.jpg"
+  },
+  "fontes": [
+   {
+    "nome": "Money Times",
+    "titulo": "Petrobras anuncia redução de 20,9% no preço do QAV para distribuidoras",
+    "url": "https://www.moneytimes.com.br/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTlZlQWtHVmNwUHhpY0tJYlpKUUNhOWRWdUFhNnczMWxqNzRCb1FCOXU0azVuSjZXYlRzTXptQ08yaDZseFB5VE5yX2FWeUJESnJhVnpYOVJjeDlKSjJWc2Y5Q21TSjhHRHg3dFZSdzEyMkFrNzBJaElobUdiVGt0Z01DSWVxMHhmSXFOY1JFZ1RZQnZfODdrTmhEWnVESU9sbXgtTTN3S3U1ZHJ3MjlMaEp3Y0k1WWRaQS1JX1A5Y3JlN01kZUhUTjJuOTJmSV9UNmI2ZTRILUJVUEt10gHrAUFVX3lxTE9IeVAxYlBNUjJUbDBDOHJZOGx6RnE5TEZvN0JFY2pIaFFTQXRYcW1fa0RUM0xYVFZYZDl4dkU4SDZRSWNaMVpta3h3MXlINERvbEFZZURzZEd4UGhtb2g0RkxRbmMwaEFITXlMNm1ZbTFJQ1ExX1pacXBMTFZ3dkpkYjN6TVNieDJpM1Q1Q2Z4cXVTOVRad0tVNmVYdjBKQUJCa1ZuUjNHdUlfY0M1OVNjaFVYUHBKeFBFc182OU1hN2xjb2pNeEhKd2hTOWdOeDU2YkFxblo4Njh1a3RNbWQyNWwySkExTFV5b1k?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "UOL Notícias",
+    "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEludWdld01pejVLcWhGV0tzRkY5QWtjcDVtWjhYaGpqMG1Fd0JKZUlHbFR2TEk3T3UzYmY4ZDROTmtFRjFzcnFndUdveGNBcTVIV3JuNWZiby1fZjE2S2ZkSXhOUzFOWjJqc3B1U1BaTi1DOXhOWGpSSFFtMFMxMk9vMnp5YlRkYVhaME51aHZpRjFYWHFvd0tUTGlacm1LSkx5bEJIaWtMck11emlJZ244SGhraWc5ODhoS0JzM21PaEJSLVI4TzN1MERHclU?oc=5",
+    "tipo": "checagem"
+   },
+   {
+    "nome": "Agência Petrobras de Notícias",
+    "titulo": "Novos preços de venda de Querosene de Aviação da Petrobras para as distribuidoras, a partir de 1º de janeiro de 2027",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUURZN2hDMFo4N0t6TkRCWUh2S2hKOHNhZHdLeVhBWGMtRDl4TzJ2WldiVGVuZ0pzRGFxbDlXclRIMXNpSFctYkVETURIZmtRZ1BfRWZuUmFXdjZaT1AxX1VuUXV0eEt4OTRwVHFFSEVKR1h0QWhyS1JKdnhtcU5SZFF4cmxqUnNPaDZjZUFNV0gxYlZhN25Dc1BKODltM2VjTEZRbHFsOUdmaUI5Qlh3eE55Um5rN0t4TFU5MklZVzA5RkRkSTQxM3daQTFQMzM1aEdfdExxUmx4bWRRVXhRZlVpY01CWXA3NF9TUFRBcWF3RVdwbzVITVhVTGxLajdyQmZXNVRYcFNVQQ?oc=5",
+    "tipo": "checagem"
+   }
+  ],
+  "comentario": null
  }
 ]
