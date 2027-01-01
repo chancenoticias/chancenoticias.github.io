@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 251,
+  "chamadas": 258,
   "com_busca": 16,
   "por": {
    "triagem|groq": [
@@ -10,9 +10,9 @@
     434896
    ],
    "triagem|lite": [
-    5,
-    73572,
-    21577
+    6,
+    96004,
+    32436
    ],
    "mesmo_fato|groq": [
     18,
@@ -20,14 +20,14 @@
     720
    ],
    "verificar|lite": [
-    17,
-    151825,
-    22045
+    19,
+    172447,
+    25176
    ],
    "redigir|lite": [
-    10,
-    377866,
-    45045
+    11,
+    397267,
+    49113
    ],
    "ampliar|lite": [
     7,
@@ -50,9 +50,9 @@
     23749
    ],
    "revisar|flash": [
-    1,
-    34187,
-    2391
+    2,
+    49757,
+    2463
    ],
    "revisar|lite": [
     2,
@@ -60,9 +60,9 @@
     186
    ],
    "mesmo_fato|lite": [
-    2,
-    10339,
-    40
+    4,
+    20959,
+    80
    ]
   }
  },
@@ -125,75 +125,6 @@
   "offset": 196882057
  },
  "seen": {
-  "7fc0341398837126": "2026-12-28T20:47:29Z",
-  "eabc4654bc29e7a1": "2026-12-28T20:47:30Z",
-  "838d26609cfa7297": "2026-12-28T20:47:31Z",
-  "66337f9ee91defdc": "2026-12-28T20:47:31Z",
-  "982877b33d19fddd": "2026-12-28T20:47:32Z",
-  "4e5d2bacfd731d61": "2026-12-28T20:47:32Z",
-  "52bfcb530a5e4075": "2026-12-28T20:47:32Z",
-  "d8c5f5cd70cb23ba": "2026-12-28T20:47:32Z",
-  "ce9c12a99ca7933d": "2026-12-28T20:47:33Z",
-  "595890a033f1751a": "2026-12-28T20:47:33Z",
-  "c30f296fe678169b": "2026-12-28T20:47:33Z",
-  "d4a19b203841c00c": "2026-12-28T20:47:33Z",
-  "5755b8f1ccea9600": "2026-12-28T20:47:33Z",
-  "d4c068047d2527b9": "2026-12-28T20:47:33Z",
-  "11f72aebb33faa46": "2026-12-28T20:47:33Z",
-  "063473602e595e47": "2026-12-28T20:47:34Z",
-  "a8b6f3221840c17d": "2026-12-28T20:47:34Z",
-  "409f485154ee0577": "2026-12-28T20:47:34Z",
-  "079e3a02f6ccdeb1": "2026-12-28T20:47:34Z",
-  "2508f8d7494c247e": "2026-12-28T20:47:34Z",
-  "0f3a556eeab944f3": "2026-12-28T20:47:34Z",
-  "c17b1bc8efbb3e4c": "2026-12-28T20:47:34Z",
-  "b929763d7381cc63": "2026-12-28T20:47:34Z",
-  "7d8793fcaf8ba007": "2026-12-28T20:47:34Z",
-  "dc6f8c38965680c6": "2026-12-28T20:47:34Z",
-  "dd56a98ed891ed71": "2026-12-28T20:47:35Z",
-  "5373c036551fa0fa": "2026-12-28T20:47:35Z",
-  "c212b16e6b618568": "2026-12-28T20:47:35Z",
-  "dfec4d929fd8e9be": "2026-12-28T20:47:35Z",
-  "7ae3555a41238628": "2026-12-28T20:47:35Z",
-  "6a16a59c7b129b8a": "2026-12-28T20:47:35Z",
-  "264ddde9574b44eb": "2026-12-28T20:47:35Z",
-  "35e1dac7107ebdd2": "2026-12-28T20:47:35Z",
-  "39b884a7d6d9c7a4": "2026-12-28T20:47:35Z",
-  "0c4f98ab960111d8": "2026-12-28T20:47:37Z",
-  "76127b905d5058c3": "2026-12-28T20:47:37Z",
-  "0dbb777a2f17264d": "2026-12-28T21:09:11Z",
-  "bb79cbe7a657413e": "2026-12-28T21:09:11Z",
-  "d68ec3ca16f83d0c": "2026-12-28T21:09:13Z",
-  "853c3125b7bb5efd": "2026-12-28T21:09:13Z",
-  "385eb94095cfc95e": "2026-12-28T21:09:15Z",
-  "3d12a3016503ea33": "2026-12-28T21:09:15Z",
-  "5aaf8f86db317fcb": "2026-12-28T21:09:15Z",
-  "fcf928cc352184dc": "2026-12-28T21:09:15Z",
-  "1c79736566013729": "2026-12-28T21:09:15Z",
-  "955d0a88e559fe09": "2026-12-28T21:09:15Z",
-  "30e4948c587c1853": "2026-12-28T21:09:15Z",
-  "8dbbdc1503818392": "2026-12-28T21:09:15Z",
-  "678828cab8bc5aa5": "2026-12-28T21:09:16Z",
-  "6082ef70adad17dd": "2026-12-28T21:09:16Z",
-  "800032b1f6480205": "2026-12-28T21:09:16Z",
-  "b55de8f7b4ae5320": "2026-12-28T21:09:16Z",
-  "d4886c8562e220da": "2026-12-28T21:09:16Z",
-  "e6f13f95737a8da9": "2026-12-28T21:09:16Z",
-  "ed0163e495f4a194": "2026-12-28T21:09:16Z",
-  "ffd22853ab47a82f": "2026-12-28T21:09:16Z",
-  "5154d85711b42155": "2026-12-28T21:09:16Z",
-  "257c33511c96083b": "2026-12-28T21:09:16Z",
-  "1ef333d4f53a97a3": "2026-12-28T21:09:16Z",
-  "7a33bc1432fe8270": "2026-12-28T21:09:17Z",
-  "31696da413ef6d7f": "2026-12-28T21:09:17Z",
-  "4012c6927343e3e1": "2026-12-28T21:09:17Z",
-  "57e88adc98697f23": "2026-12-28T21:09:17Z",
-  "f658e4c92174f4cd": "2026-12-28T21:09:17Z",
-  "fd136319163f0fbd": "2026-12-28T21:09:17Z",
-  "30e452d2cb3f449f": "2026-12-28T21:09:19Z",
-  "f3b43f834e191c1a": "2026-12-28T21:09:19Z",
-  "b2aa08584b66561e": "2026-12-28T21:09:19Z",
-  "0918727ddd1930fc": "2026-12-28T21:09:19Z",
   "decc2ba5719b3726": "2026-12-28T21:17:35Z",
   "c13bc55ebb5b327a": "2026-12-28T21:17:36Z",
   "8bf747083617bf5c": "2026-12-28T21:17:36Z",
@@ -5924,7 +5855,29 @@
   "303c34cabf5e83ba": "2027-01-01T20:47:26Z",
   "a7e4a9dd50e327d0": "2027-01-01T20:47:27Z",
   "79730323f917c2d1": "2027-01-01T20:47:27Z",
-  "bff73eec801992e2": "2027-01-01T20:47:27Z"
+  "bff73eec801992e2": "2027-01-01T20:47:27Z",
+  "ec226778438873a2": "2027-01-01T21:09:47Z",
+  "3baff4a6a6ad4783": "2027-01-01T21:09:47Z",
+  "bbc3acfa7cf7a904": "2027-01-01T21:09:49Z",
+  "bc5a7c5c7a7eac66": "2027-01-01T21:09:50Z",
+  "09e40da215aee4c3": "2027-01-01T21:09:50Z",
+  "224b46ac1685dd23": "2027-01-01T21:09:51Z",
+  "d5278d8603f76e1d": "2027-01-01T21:09:52Z",
+  "c893ac01b8665b79": "2027-01-01T21:09:52Z",
+  "51c25bf7eefb136b": "2027-01-01T21:09:52Z",
+  "d76bd3d9d381deab": "2027-01-01T21:09:53Z",
+  "b1bf017240994d63": "2027-01-01T21:09:53Z",
+  "241600ba5ab417ea": "2027-01-01T21:09:53Z",
+  "1bd57e9c43039ce4": "2027-01-01T21:09:53Z",
+  "f2c55ee8df8df852": "2027-01-01T21:09:53Z",
+  "0382c2092b967f2c": "2027-01-01T21:09:53Z",
+  "fc9560368c3d1bee": "2027-01-01T21:09:54Z",
+  "305851a2094af261": "2027-01-01T21:09:54Z",
+  "3e5d49d134f5e7f5": "2027-01-01T21:09:54Z",
+  "680d53a7d0113607": "2027-01-01T21:09:54Z",
+  "53e8fe7504a73b0d": "2027-01-01T21:09:54Z",
+  "169add63b2b2acca": "2027-01-01T21:09:54Z",
+  "94430611c7272fdf": "2027-01-01T21:09:55Z"
  },
  "pool": [
   {
@@ -5964,28 +5917,44 @@
    "region": "brasil"
   },
   {
-   "id": "79730323f917c2d1",
-   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments include a decision by Britain to withdraw all Foreign Office staff from Iran amid concerns about the security situation in the country. Continue reading...",
-   "date": "2027-01-01T20:35:00Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
+   "id": "224b46ac1685dd23",
+   "title": "Secretária sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
+   "summary": "Novo ministro da Justiça, o advogado Marco Aurélio Carvalho, queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo. Leia mais (01/01/2027 - 18h00)",
+   "date": "2027-01-01T21:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
    "tier": "B",
-   "lang": "en",
-   "region": "mundo"
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c893ac01b8665b79",
+   "title": "Vitórias eleitorais históricas levam novos rostos ao poder com início dos trabalhos do Congresso dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZGVZNHE4ODNUaU5WTjJpTGZvelgxWlhlajl1dktXSDdnSXFfbjAzdXQzczdFaVpaMWlURFhsb0tPalFpWW56cEU1ZXc2bmczcXdzaGZKcGxmMjdWcUZjY1hPWXVRSmVQUk5BMDdHRUJMZkVGckNjTjlUcEZjZUtud3IwMWNMTU91bEU5dWJXRDM2Y252QmpGRl9EVlhORTRORUE1ZXg3Nmp0bUFqN3ZaRC1Va0hBclJmOHhkelk5Qi1wbk93ZnIzWFdYQXBUUTMtQXFLU0N6QjRyWXdpVS1rRDc3Mlh0NkRkWmN3edIB-wFBVV95cUxOTGQ0RHM3OFVyR2RmUDU5SDR4eGE1TW5zXzRBTjZHYS1Fem45QlJPMHk3Tk9Hd2lCeWFCX2ZUdmd2ejNoZjdFSWV3WUg5LW5HZnVQN1BHSlZqanlEbkNPQjE3a2dYakNfazlZdndTM09CYllockRVZUZrazNhU0JOcmtYd0EtRVVKX3o0eWIyRFB2dmY1aTlxbkxqTlNyR0h3MEQxMzBFN3l2TnlKYmVRZEVrOVJVd0tNRTBYMVZvSGhHM0xCZDczMy1SWW5rVXNpV1h1RlFFQ0VMOWtTM2xEZFU5eVA5VjhKUUVmeGtxSGNBbUgyYVRacTh3UQ?oc=5",
+   "summary": "Vitórias eleitorais históricas levam novos rostos ao poder com início dos trabalhos do Congresso dos EUA Valor Econômico",
+   "date": "2027-01-01T21:02:29Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "241600ba5ab417ea",
+   "title": "BYD terá Dolphin GT e picape Mako nacionais em 2027",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zeWtZTEdDRDNxRVZJcm1pdDVsbW5PX1lHN0RYcmU3TngxTzNDWDZiX0E3ektPTmgzRkhKSnE2VjA5VjM3U1Jna2NJVzdENFk0ZkxoQ0ExMWtBYnFCS2xudTFtdXZRb25IcHRRMGEzTkZTaVd0bHNyaw?oc=5",
+   "summary": "BYD terá Dolphin GT e picape Mako nacionais em 2027 SpaceMoney",
+   "date": "2027-01-01T20:50:11Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
   }
  ],
- "ultimo_ciclo": "2027-01-01T20:49:21Z",
+ "ultimo_ciclo": "2027-01-01T21:11:03Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T09:18:48Z",
-   "titulo": "Disputas judiciais e administrativas de 53 companhias somam R$ 1,3 tri",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-18T10:30:15Z",
    "titulo": "Ukrainian attacks kill four in Russian-controlled Luhansk and Zaporizhzhia regions, Moscow-installed governors say",
@@ -7770,6 +7739,14 @@
    "problemas": [
     "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
    ]
+  },
+  {
+   "em": "2027-01-01T21:11:03Z",
+   "titulo": "Reajuste de benefício do INSS acima do mínimo será conhecido no dia 12",
+   "veredito": "fonte_unica",
+   "fontes": [
+    "Folha Mercado"
+   ]
   }
  ],
  "uso_busca": {
@@ -7845,15 +7822,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T06:19:38Z",
-   "titulo": "IPVA 2027: 14 estados e o Distrito Federal divulgam calendários e regras de pagamento",
-   "decisao": "corrigido",
-   "problemas": [
-    "[grave] corpo_pt: O texto lista o Ceará entre os estados que ainda não publicaram seus calendários, mas o parágrafo anterior (e o fato confirmado) afirma que o Ceará já divulgou informações sobre a redução do IPVA 2027, gerando contradição interna.",
-    "[grave] corpo_en: Assim como na versão em português, inclui incorretamente o Ceará na lista de estados que ainda não divulgaram o calendário, contradizendo o parágrafo anterior."
-   ]
-  },
   {
    "em": "2026-12-21T09:18:48Z",
    "titulo": "Economia desacelera e projeções para o PIB de 2027 entram no radar",
@@ -10288,10 +10256,17 @@
    "problemas": [
     "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
    ]
+  },
+  {
+   "em": "2027-01-01T21:11:03Z",
+   "titulo": "INSS: Reajuste de benefícios acima do piso sai no dia 12",
+   "decisao": "publicar",
+   "problemas": []
   }
  ],
  "ralos": {
-  "51845f96a8152f5d": 1
+  "51845f96a8152f5d": 1,
+  "b6e77b64c4570706": 1
  },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
@@ -11344,6 +11319,14 @@
      "resumo": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
      "rel": 7,
      "outras": []
+    },
+    {
+     "titulo": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+     "fonte": "The Guardian World",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "resumo": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advis",
+     "rel": 7,
+     "outras": []
     }
    ],
    "economia": [
@@ -11717,6 +11700,14 @@
      "fonte": "SpaceMoney",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNXQ0OTJhV3JzQk1kcUh4WXYtXy0xNE5UMUg3UXF2YWhJZ0RrRjRNMVNCVThrLVlHSVpweEItZmxjMm9zenRzc3BoQmg5aVF5OW5GZWh2T0xmSEE1clJEMUlVb2xEM1h5VU8yczFlQTl6bmFLZ1dOYWFGUGw?oc=5",
      "resumo": "Licença-paternidade de 10 dias já vale com custeio da Previdência SpaceMoney",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
+     "fonte": "g1 Política",
+     "url": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+     "resumo": "Presidente Luiz Inácio Lula da Silva (PT) no Palácio do Planalto. Ricardo Stuckert A posse do presidente Luiz Inácio Lula da Silva (PT), na terça-feira (5), em Brasília, já tem presença confirmada de 170 delegações, entre representantes de 133 países e 37 organismos internacionais. Entre os organism",
      "rel": 6,
      "outras": []
     }
