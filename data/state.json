@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 243,
-  "com_busca": 14,
+  "chamadas": 251,
+  "com_busca": 16,
   "por": {
    "triagem|groq": [
     151,
@@ -10,9 +10,9 @@
     434896
    ],
    "triagem|lite": [
-    4,
-    51226,
-    8774
+    5,
+    73572,
+    21577
    ],
    "mesmo_fato|groq": [
     18,
@@ -20,19 +20,19 @@
     720
    ],
    "verificar|lite": [
-    16,
-    142407,
-    20142
+    17,
+    151825,
+    22045
    ],
    "redigir|lite": [
-    9,
-    335729,
-    41153
+    10,
+    377866,
+    45045
    ],
    "ampliar|lite": [
-    6,
-    175734,
-    14383
+    7,
+    206793,
+    17410
    ],
    "revisar|cf": [
     9,
@@ -60,9 +60,9 @@
     186
    ],
    "mesmo_fato|lite": [
-    1,
-    5156,
-    20
+    2,
+    10339,
+    40
    ]
   }
  },
@@ -125,10 +125,6 @@
   "offset": 196882057
  },
  "seen": {
-  "b6eb3f2684962591": "2026-12-28T20:47:23Z",
-  "4b23e5a949e25b38": "2026-12-28T20:47:23Z",
-  "1c3e156bdf5ca2a5": "2026-12-28T20:47:23Z",
-  "0aa9cdb1da449b5e": "2026-12-28T20:47:23Z",
   "7fc0341398837126": "2026-12-28T20:47:29Z",
   "eabc4654bc29e7a1": "2026-12-28T20:47:30Z",
   "838d26609cfa7297": "2026-12-28T20:47:31Z",
@@ -5901,21 +5897,36 @@
   "c2089071dfc86acc": "2027-01-01T20:17:49Z",
   "c40118b12ef1fb95": "2027-01-01T20:17:49Z",
   "271e063be79f9cfb": "2027-01-01T20:17:51Z",
-  "83ff28f5888903f1": "2027-01-01T20:17:51Z"
+  "83ff28f5888903f1": "2027-01-01T20:17:51Z",
+  "94e2bae86ba89dd3": "2027-01-01T20:47:18Z",
+  "f582af280eedadea": "2027-01-01T20:47:18Z",
+  "2bc9fc2c3e180a04": "2027-01-01T20:47:21Z",
+  "d6a992a132a68c42": "2027-01-01T20:47:24Z",
+  "3a2f74937505f3d7": "2027-01-01T20:47:24Z",
+  "923f958aa381ee5d": "2027-01-01T20:47:24Z",
+  "a872d54a1e2bc3d5": "2027-01-01T20:47:25Z",
+  "ff5401fc7d0f8e51": "2027-01-01T20:47:25Z",
+  "74a3cb2a8c01bebc": "2027-01-01T20:47:25Z",
+  "d7819adfe8fe1a6e": "2027-01-01T20:47:25Z",
+  "9e378891fede9762": "2027-01-01T20:47:25Z",
+  "f45d74ad6db546a1": "2027-01-01T20:47:25Z",
+  "55cd0921d6d999c6": "2027-01-01T20:47:25Z",
+  "3896e65faf07613a": "2027-01-01T20:47:25Z",
+  "f724bee119f420fd": "2027-01-01T20:47:25Z",
+  "ad63082091322f04": "2027-01-01T20:47:26Z",
+  "5bc2b1e513f942d5": "2027-01-01T20:47:26Z",
+  "08582edbee263060": "2027-01-01T20:47:26Z",
+  "82de6fd538130ccd": "2027-01-01T20:47:26Z",
+  "da8475476011edea": "2027-01-01T20:47:26Z",
+  "a7a425f69d055df7": "2027-01-01T20:47:26Z",
+  "6330d50abeb53686": "2027-01-01T20:47:26Z",
+  "17e862d4e0214f46": "2027-01-01T20:47:26Z",
+  "303c34cabf5e83ba": "2027-01-01T20:47:26Z",
+  "a7e4a9dd50e327d0": "2027-01-01T20:47:27Z",
+  "79730323f917c2d1": "2027-01-01T20:47:27Z",
+  "bff73eec801992e2": "2027-01-01T20:47:27Z"
  },
  "pool": [
-  {
-   "id": "57a02e1948c84319",
-   "title": "China quer poder desligar e até destruir IA de alto risco",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fclJIWFV0YXBkeC0yMXFXZC1oMHJ0ZDk0TXVhU2UtMHdBakdtLURONzA1SEVJdHRQVWd5T0RzVHFJUmtXVjNWU0xwdlJCWlZaWWlWQ0lwLVZnRnpfdl9qS2lfQkN2YU9xb2JGSzdWY1NyRzZlUTJnVVhwMUpFQQ?oc=5",
-   "summary": "China quer poder desligar e até destruir IA de alto risco SpaceMoney",
-   "date": "2027-01-01T17:41:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "51845f96a8152f5d",
    "title": "Fux propõe fim das turmas do STF e voto de 8 para liminares",
@@ -5941,40 +5952,32 @@
    "region": "brasil"
   },
   {
-   "id": "913ae8555925374c",
-   "title": "BC começa a checar dívidas do rotativo entre emissores",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR054YmNPZk9nMTdPR1pKbjJYdjFlbU55clp4cklVVkNsOTRsajdCVEU4bWl0UVFNZWZUQlpFbDlVRVJ4Z3UtNk9QcXRmZ0lrVmNIUjMyb3RqaURSM2lTT2liaXBLaUI3eXl4WjhEV25zNVctcTRXVkJqQVR5ZnlGUlVFR2NoMUsyZUM1T2Rlb01vX1k?oc=5",
-   "summary": "BC começa a checar dívidas do rotativo entre emissores SpaceMoney",
-   "date": "2027-01-01T19:31:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
+   "id": "3a2f74937505f3d7",
+   "title": "Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal",
+   "link": "https://www.infomoney.com.br/mundo/futuro-presidente-da-camara-dos-eua-pede-pausa-no-avanco-da-ia-diz-jornal/",
+   "summary": "Hakeem Jeffries defende frear modelos avançados até que a segurança da população seja prioridade e diz acompanhar temores de bolha, segundo o Financial Times The post Futuro presidente da Câmara dos EUA pede pausa no avanço da IA, diz jornal appeared first on InfoMoney .",
+   "date": "2027-01-01T20:36:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
   {
-   "id": "457666aeca0d4a35",
-   "title": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOUdndjlDeTVPQzJpZjVjSXMwRzJkaWV2VlpvRjliblh3RHl3b2FHbEhWQnRBakFFdm9yaTNFX25OQW5VRmY0RU1qQTJzUmR2WVdCTmJFTkswd1RhOGZSSi10SU1Cd0l4bEd5bm5EWFRXeFNwS2JUbm95V3QtNzBzNTNyUEhHTndlV29YVzB0cFg5UGZ1bHlBQ2FMRlE3clltSWdrN1dZb1ZTeVh5YWtqY3hGUmJzYTB5eTZ2UldIQ3V3Z3JOS3A2WjVmS1BFV2pPb3pJ0gHiAUFVX3lxTE9NWjNRMVVYYVFjTlBnZmN0ZkpXYTB1d2M2NkwxOXVfVmlKalIyTmd1MkdRdF8zNm9oaGhrMTJsWDR2c2dQME5zbEVsdDZ0SnlITUdIMThhSDRfSVRLejJyVFFhVVNCcFdRVWhrTmY4STJNTndyOEdVcEd5cVh6ZmxCSGdWYkEzdTVZSmk4SUdYLU40UldVdmhLOThpZzl1RVUyTWxva1BEczlxM3BteHljR1Q2bnNmUVR6SU1MTG9nbkhjdmtYa0xjRWdVMGdlbWZhWWw3NDgwcWd0YkRkU25Lc1E?oc=5",
-   "summary": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag Valor Econômico",
-   "date": "2027-01-01T20:05:57Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
+   "id": "79730323f917c2d1",
+   "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+   "link": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments include a decision by Britain to withdraw all Foreign Office staff from Iran amid concerns about the security situation in the country. Continue reading...",
+   "date": "2027-01-01T20:35:00Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T20:20:26Z",
+ "ultimo_ciclo": "2027-01-01T20:49:21Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T09:15:11Z",
-   "titulo": "Fechamento de 300 lojas da Casas Bahia coloca R$ 7,5 bi em vendas em disputa, diz XP",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
   {
    "em": "2026-12-18T09:18:48Z",
    "titulo": "Disputas judiciais e administrativas de 53 companhias somam R$ 1,3 tri",
@@ -7756,13 +7759,24 @@
    "fontes": [
     "SpaceMoney"
    ]
+  },
+  {
+   "em": "2027-01-01T20:49:21Z",
+   "titulo": "União recusa ações da Cemig, MGI e Codemge para abater dívida de MG no âmbito do Propag",
+   "veredito": "revisor",
+   "fontes": [
+    "Valor Econômico"
+   ],
+   "problemas": [
+    "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 25,
+  "total": 26,
   "dia": "2027-01-01",
-  "hoje": 25
+  "hoje": 26
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -7831,12 +7845,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T06:19:15Z",
-   "titulo": "Bolsas asiáticas avançam após forte alta em Wall Street",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T06:19:38Z",
    "titulo": "IPVA 2027: 14 estados e o Distrito Federal divulgam calendários e regras de pagamento",
@@ -10272,6 +10280,14 @@
     "[grave] titulo_pt: O termo \"pontos\" não consta na fonte; o material usa \"dispositivos\". O número 97 está correto, mas a nomenclatura diverge do que foi publicado.",
     "[grave] corpo_pt: A fonte indica apenas \"31\" (quinta‑feira) sem mencionar o mês. Incluir \"de dezembro\" não está confirmado pelo material."
    ]
+  },
+  {
+   "em": "2027-01-01T20:49:21Z",
+   "titulo": "Governo federal recusa ações da Cemig, MGI e Codemge para abatimento da dívida de Minas",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
+   ]
   }
  ],
  "ralos": {
@@ -10279,7 +10295,7 @@
  },
  "ia_fora": {
   "cf": "2027-01-01T00:00:00+00:00",
-  "groqf": "2026-12-31T00:00:00+00:00",
+  "groqf": "2027-01-02T00:00:00+00:00",
   "groq": "2027-01-02T00:00:00+00:00"
  },
  "giro": {
@@ -11307,6 +11323,25 @@
      "fonte": "AP News",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
      "resumo": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran AP News",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
+     "fonte": "g1 Mundo",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+     "resumo": "Destroços de base militar bombardeada em Havana Norlys Perez / REUTERS Cuba afirmou na sexta-feira (1º) que os drones fabricados em um complexo militar-industrial atingido por bombas dos EUA destinavam-se estritamente a fins defensivos, enquanto autoridades confirmaram que pelo menos um dos prédios ",
+     "rel": 7,
+     "outras": [
+      "Reuters",
+      "AP News"
+     ]
+    },
+    {
+     "titulo": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+     "resumo": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
      "rel": 7,
      "outras": []
     }
