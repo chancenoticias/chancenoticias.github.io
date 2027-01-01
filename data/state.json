@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 104,
-  "com_busca": 4,
+  "chamadas": 116,
+  "com_busca": 6,
   "por": {
    "triagem|groq": [
-    81,
-    1086260,
-    232693
+    85,
+    1139732,
+    244071
    ],
    "triagem|lite": [
     2,
@@ -15,29 +15,29 @@
     4786
    ],
    "mesmo_fato|groq": [
-    3,
-    16218,
-    60
+    4,
+    21915,
+    80
    ],
    "verificar|lite": [
-    3,
-    30314,
-    3817
+    4,
+    39481,
+    4841
    ],
    "redigir|lite": [
-    2,
-    84272,
-    8380
+    3,
+    124305,
+    11264
    ],
    "ampliar|lite": [
-    2,
-    63603,
-    5346
+    3,
+    92495,
+    6014
    ],
    "revisar|cf": [
-    3,
-    125954,
-    5915
+    4,
+    161012,
+    7326
    ],
    "verificar|cf": [
     4,
@@ -45,9 +45,9 @@
     6099
    ],
    "redigir|cf": [
-    3,
-    98118,
-    16106
+    4,
+    111728,
+    19298
    ],
    "revisar|flash": [
     1,
@@ -115,69 +115,6 @@
   "offset": 196882057
  },
  "seen": {
-  "6db6d25c8151ad22": "2026-12-28T13:17:31Z",
-  "f42dac12e0b0429a": "2026-12-28T13:17:31Z",
-  "834f60982e529ccd": "2026-12-28T13:17:31Z",
-  "b7ead42d1b6a8495": "2026-12-28T13:17:31Z",
-  "4b35427ac4f021ce": "2026-12-28T13:17:31Z",
-  "02abcf408beb86e7": "2026-12-28T13:17:31Z",
-  "3a33beeb866b2140": "2026-12-28T13:17:31Z",
-  "4cd6841e50d5ffd3": "2026-12-28T13:17:31Z",
-  "fac6271b21bf333f": "2026-12-28T13:17:31Z",
-  "a68cac3e334c5e42": "2026-12-28T13:17:31Z",
-  "f5b7bb121f6245ad": "2026-12-28T13:17:31Z",
-  "207b4bc2d7bc103a": "2026-12-28T13:17:31Z",
-  "7da82982f03039f1": "2026-12-28T13:17:31Z",
-  "32b5d10f44cd0e56": "2026-12-28T13:17:31Z",
-  "9620979b8f79c90a": "2026-12-28T13:17:31Z",
-  "9148d969d7268efb": "2026-12-28T13:17:31Z",
-  "0f0cfd967425a07f": "2026-12-28T13:17:31Z",
-  "ff2843998cfacd57": "2026-12-28T13:17:31Z",
-  "d9e1b66c7f242fc0": "2026-12-28T13:17:31Z",
-  "02c9c0d315070cf8": "2026-12-28T13:17:31Z",
-  "022abcae67aacf3f": "2026-12-28T13:17:31Z",
-  "f4ce92d928628750": "2026-12-28T13:17:32Z",
-  "d9e8e3781d7826b5": "2026-12-28T13:17:32Z",
-  "37d99c2e230bf994": "2026-12-28T13:17:32Z",
-  "9958cc00b3b2c4bc": "2026-12-28T13:17:32Z",
-  "bb102951e261de2d": "2026-12-28T13:17:32Z",
-  "0aa968570ab971ec": "2026-12-28T13:17:32Z",
-  "a8a7bfeb008b1265": "2026-12-28T13:17:32Z",
-  "f26b4f4a11c0fcab": "2026-12-28T13:17:32Z",
-  "9ab933ca41c1fcc7": "2026-12-28T13:17:32Z",
-  "727aae316ff392a9": "2026-12-28T13:17:32Z",
-  "d225cada09924369": "2026-12-28T13:17:32Z",
-  "4f00b78cce8b1e21": "2026-12-28T13:17:32Z",
-  "b8837cfda4472af9": "2026-12-28T13:17:32Z",
-  "9689ed73bcaf44a7": "2026-12-28T13:17:32Z",
-  "5e7921d9e3054210": "2026-12-28T13:17:32Z",
-  "41c3e48d8f7065cb": "2026-12-28T13:17:32Z",
-  "ae4d8fdb2facf527": "2026-12-28T13:17:32Z",
-  "393be6105d85da16": "2026-12-28T13:17:32Z",
-  "665d0650b1bf20d8": "2026-12-28T13:17:32Z",
-  "7f46b71ee5551107": "2026-12-28T13:17:32Z",
-  "a27853fd1bc6b007": "2026-12-28T13:17:32Z",
-  "2552cabd69f7d597": "2026-12-28T13:17:32Z",
-  "51123b4a187bd079": "2026-12-28T13:17:32Z",
-  "df72b781fce1ee1d": "2026-12-28T13:17:32Z",
-  "d61f870f642fea53": "2026-12-28T13:17:32Z",
-  "239d87d877edff27": "2026-12-28T13:17:32Z",
-  "b3822a4ac87cc3ea": "2026-12-28T13:17:32Z",
-  "82db5430bdecc172": "2026-12-28T13:17:33Z",
-  "b2eba7a642131b37": "2026-12-28T13:17:33Z",
-  "18358b9d016a0244": "2026-12-28T13:17:33Z",
-  "cd7608e8864a2dfd": "2026-12-28T13:17:33Z",
-  "dbe00819877beaef": "2026-12-28T13:17:33Z",
-  "111577960ab74f41": "2026-12-28T13:17:33Z",
-  "81161925da50be32": "2026-12-28T13:17:33Z",
-  "30359e614c7f46d3": "2026-12-28T13:17:34Z",
-  "6e018c628c1fb1b7": "2026-12-28T13:17:34Z",
-  "c426b3d3d1b887d5": "2026-12-28T13:17:34Z",
-  "0ff12610642e118b": "2026-12-28T13:17:34Z",
-  "2395f1777a1d1bdf": "2026-12-28T13:17:34Z",
-  "92c2d6b3dd159bf2": "2026-12-28T13:17:34Z",
-  "825f361fdedfc38e": "2026-12-28T13:17:34Z",
-  "4f078d6dacb708b3": "2026-12-28T13:17:34Z",
   "4397736b890d8764": "2026-12-28T13:47:30Z",
   "e7c1efd30147c584": "2026-12-28T13:47:30Z",
   "f2b5cfb0d9ad5d9d": "2026-12-28T13:47:31Z",
@@ -6228,7 +6165,30 @@
   "6188552b09c5efa0": "2027-01-01T13:17:28Z",
   "7e469ab254ef09ca": "2027-01-01T13:17:28Z",
   "02eb53c2e05f1598": "2027-01-01T13:17:30Z",
-  "15398b2c13903dc4": "2027-01-01T13:17:30Z"
+  "15398b2c13903dc4": "2027-01-01T13:17:30Z",
+  "d1cbdfe0c0483ed7": "2027-01-01T13:47:16Z",
+  "96f58baf5387123f": "2027-01-01T13:47:22Z",
+  "c18d3376c1d575a4": "2027-01-01T13:47:24Z",
+  "4fa05a3a95d899db": "2027-01-01T13:47:24Z",
+  "9dc403b83845a163": "2027-01-01T13:47:24Z",
+  "27ddb0d6af71d2db": "2027-01-01T13:47:24Z",
+  "3dad83258b84686a": "2027-01-01T13:47:25Z",
+  "73ce5f2a5348ad62": "2027-01-01T13:47:25Z",
+  "b9a74cec78e29f5d": "2027-01-01T13:47:25Z",
+  "8e86e7d5078a1b70": "2027-01-01T13:47:25Z",
+  "530e890d3df0d4fd": "2027-01-01T13:47:25Z",
+  "fd2d7f0d5bd25eb2": "2027-01-01T13:47:25Z",
+  "a58bb95aa986dc50": "2027-01-01T13:47:25Z",
+  "e0c6bbc23d0b4e29": "2027-01-01T13:47:25Z",
+  "7ebba6d6fb343563": "2027-01-01T13:47:25Z",
+  "fc771ea08d4d586f": "2027-01-01T13:47:26Z",
+  "7f104a9c7ba4096c": "2027-01-01T13:47:26Z",
+  "3ac307730b5f0e97": "2027-01-01T13:47:26Z",
+  "5f56ac593b44168d": "2027-01-01T13:47:27Z",
+  "5e46dc99333bf405": "2027-01-01T13:47:27Z",
+  "f97526023dfecb30": "2027-01-01T13:47:27Z",
+  "74905583c3cd5f59": "2027-01-01T13:47:27Z",
+  "6b22f654c56b38fa": "2027-01-01T13:47:27Z"
  },
  "pool": [
   {
@@ -6244,52 +6204,20 @@
    "region": "brasil"
   },
   {
-   "id": "76aa8c0261003d9e",
-   "title": "AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso",
-   "link": "https://www.infomoney.com.br/consumo/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
-   "summary": "Medida provisória que corta a fatia das loterias destinada aos ganhadores só vale para concursos com apostas abertas depois de 10 de dezembro The post AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso appeared first on InfoMoney .",
-   "date": "2027-01-01T12:53:35Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "dd1b7d4fcadf0a3c",
-   "title": "Começam a valer as novas regras para licença-paternidade. Entenda",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVnpqQ003UVMzMEFMVHpIUEhpZ2swVHdxX0stTGdPZ3p1VVFCWGkyaDRGTUJESkhxZVhHLThsbG5GcjJyaUJtc2V1MG5xZU96bU9Xa0o0X3pFYnB5SGpUZ2l5ZE9neExQTmF4SlRnRmJQN3lGYlF2MkdBQUI3RWVUUEdBMVBMTXc5b0JxcXlkZUxYekt5ZGV5YjAzNzhVbl9udTZwcHI2ZE9vMUh4bXhWWHdDWm5PYkFwa0txZTdfZ19zUdIB0AFBVV95cUxNLUlONUltX010eXlVVDA5UEd6R2IzZE1LNV9NalM3bGd1Y2N1ZGFCQ1kzRjQ2enFFVTg4UC1VZEpVMkdJN044bmdBV0NuUHVFV1ZOMDN3ZzFXMkJiUU5nRzJVRmpsTWRFeGloR1F4RmhLR183ODVkcFFzX1NxTG9vc3lVWkNjaGQ4Q2RTWGNRQmxCSkxBLWhvWVh5d0xuWTl5cURnckMyYzkyRjU4d1RLcFNZWGpYWDZLbklTMzVnc3NmY2F6ODgtYkN4akVobEVO?oc=5",
-   "summary": "Começam a valer as novas regras para licença-paternidade. Entenda Valor Econômico",
-   "date": "2027-01-01T13:00:00Z",
+   "id": "4fa05a3a95d899db",
+   "title": "Rússia e Ucrânia trocam acusações de violações da trégua de Ano Novo",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc19ZejRqa00xWTlYWnJ0V2JWanVhYmp2VldfNEswaVpsT25ycUJTNWxaRWlhTW11RTJBbFZ5dXNDTVFoSjUxNGx1dW12eVFCWkhld1lrX3lCbnZZVjVSMDBwQlZQZ1NYcHdmRXYxNUFWTXAxQ1lza0VaZkRQZGtuSXdTTHdxemdjekVyOWYySUlSQUk2U2lhWWlOU3ppYWNZR0Z3c3hyZEpwM2ZrY3RxVEZRVEI4dVnSAcYBQVVfeXFMTTlUNXJybEVIRC15ZkRnNGFPRjFRdWxPNWRaWVhORDRHVF9IMl8yVklMb1hNRERjSUltcW5ET2pOblVNSzA4Ti0tWmpkd0ZRWTdjYng5VXhVbXUzZ1hIMzl0cVdzRXZIa1FyTXRuMVU2TWExWkwyckphQlh5Zy1HNWNzSHF0NXVGZ09HaGh2bjFSS1lzYUpYci0wQ0xUcGpCc0tMU3c1WnJqaHZIcXJuOGxtb3Z6WXhlTEg4U2tyN1M5MmRTUkJB?oc=5",
+   "summary": "Rússia e Ucrânia trocam acusações de violações da trégua de Ano Novo Valor Econômico",
+   "date": "2027-01-01T13:23:18Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
-  },
-  {
-   "id": "e01e64fb62b92a05",
-   "title": "Protests in Indian-administered Kashmir after deadly avalanche",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ3FocC1JUGtnTnVqMkIyblBZWWkxOWdJV0otYTl3WVdSMlhDdTJBZWgzQ0Z4ZGFHR2x0bjFRUWZxNGtMM3JkX1Ric0N6RTZQZWZhLW1pb3Vmb21kNFlQZ242S2hLcU0?oc=5",
-   "summary": "Protests in Indian-administered Kashmir after deadly avalanche Reuters",
-   "date": "2027-01-01T13:04:49Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T13:21:18Z",
+ "ultimo_ciclo": "2027-01-01T13:50:18Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T08:49:37Z",
-   "titulo": "Goldman, Citi shift BoE rate hike bets to February after December surprise",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Reuters"
-   ]
-  },
   {
    "em": "2026-12-18T08:49:42Z",
    "titulo": "German producer prices rise at fastest pace in over three years in November",
@@ -8072,13 +8000,21 @@
    "fontes": [
     "Agência Brasil"
    ]
+  },
+  {
+   "em": "2027-01-01T13:49:52Z",
+   "titulo": "CMN define regras para R$ 3 bi a companhias aéreas",
+   "veredito": "rala",
+   "fontes": [
+    "SpaceMoney"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 7,
+  "total": 9,
   "dia": "2027-01-01",
-  "hoje": 7
+  "hoje": 9
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8143,16 +8079,10 @@
  },
  "impacto_dia": {
   "dia": "2027-01-01",
-  "n": 1
+  "n": 2
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T00:19:15Z",
-   "titulo": "Moody’s altera para negativa a perspectiva da Volkswagen",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T00:19:51Z",
    "titulo": "Governos locais de Nova York processam Trump por renomear Lago Ontário",
@@ -10577,6 +10507,15 @@
     "[grave] por_que_importa_pt: A frase apresenta efeitos econômicos que não são confirmados pelo material.",
     "[grave] por_que_importa_en: Afirmação de efeitos econômicos não sustentada pelas fontes."
    ]
+  },
+  {
+   "em": "2027-01-01T13:49:52Z",
+   "titulo": "CMN define regras para linha de crédito de até R$ 3 bilhões a companhias aéreas",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] corpo_pt: O material da fonte confirma a definição de regras e o valor de até R$ 3 bilhões, mas não detalha as condições ou parâmetros de utilização do crédito. Essa afirmação apresenta detalhes não confirmados.",
+    "[grave] corpo_en: A fonte não fornece detalhes sobre as condições ou parâmetros de uso da linha de crédito. A frase apresenta informações não confirmadas."
+   ]
   }
  ],
  "ralos": {},
@@ -11799,6 +11738,16 @@
      "resumo": "2026 U.S. Senate Election Results AP News",
      "rel": 5,
      "outras": []
+    },
+    {
+     "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+     "fonte": "Agência Brasil",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+     "resumo": "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social (INSS) poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social. O benefício garante renda durante o período de afastamento do trabalho para cuidar do filho, em casos de nasciment",
+     "rel": 5,
+     "outras": [
+      "Valor Econômico"
+     ]
     }
    ]
   }
