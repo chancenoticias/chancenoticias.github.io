@@ -1,13 +1,13 @@
 {
  "uso_ia": {
   "dia": "2027-01-01",
-  "chamadas": 90,
-  "com_busca": 2,
+  "chamadas": 104,
+  "com_busca": 4,
   "por": {
    "triagem|groq": [
-    76,
-    1021386,
-    220531
+    81,
+    1086260,
+    232693
    ],
    "triagem|lite": [
     2,
@@ -15,39 +15,39 @@
     4786
    ],
    "mesmo_fato|groq": [
-    2,
-    10827,
-    40
+    3,
+    16218,
+    60
    ],
    "verificar|lite": [
-    2,
-    21160,
-    2577
+    3,
+    30314,
+    3817
    ],
    "redigir|lite": [
-    1,
-    38883,
-    4876
+    2,
+    84272,
+    8380
    ],
    "ampliar|lite": [
-    1,
-    28720,
-    2531
+    2,
+    63603,
+    5346
    ],
    "revisar|cf": [
-    2,
-    83616,
-    2611
+    3,
+    125954,
+    5915
    ],
    "verificar|cf": [
-    3,
-    25452,
-    5061
+    4,
+    37086,
+    6099
    ],
    "redigir|cf": [
-    2,
-    84508,
-    12763
+    3,
+    98118,
+    16106
    ],
    "revisar|flash": [
     1,
@@ -115,16 +115,6 @@
   "offset": 196882057
  },
  "seen": {
-  "fad65d19d45d9a46": "2026-12-28T13:17:25Z",
-  "a225513d23487108": "2026-12-28T13:17:25Z",
-  "ee17f6761dce3f40": "2026-12-28T13:17:25Z",
-  "41702a354647eb6c": "2026-12-28T13:17:27Z",
-  "2a231bebafaec6ec": "2026-12-28T13:17:27Z",
-  "a46606919d21da62": "2026-12-28T13:17:28Z",
-  "194c06830a7d0e64": "2026-12-28T13:17:28Z",
-  "0fee0d1489385fb4": "2026-12-28T13:17:28Z",
-  "0be9636579dd4be9": "2026-12-28T13:17:29Z",
-  "19cba5afe8f8b50e": "2026-12-28T13:17:29Z",
   "6db6d25c8151ad22": "2026-12-28T13:17:31Z",
   "f42dac12e0b0429a": "2026-12-28T13:17:31Z",
   "834f60982e529ccd": "2026-12-28T13:17:31Z",
@@ -6214,7 +6204,31 @@
   "f6bfa43fae1f1de1": "2027-01-01T12:50:30Z",
   "943c9b2e424cae68": "2027-01-01T12:50:30Z",
   "49cc5435ae50eb0d": "2027-01-01T12:50:30Z",
-  "1b57f4e5e25f1896": "2027-01-01T12:50:30Z"
+  "1b57f4e5e25f1896": "2027-01-01T12:50:30Z",
+  "6c1f505d461935c0": "2027-01-01T13:17:20Z",
+  "0aef5cd9f1458a77": "2027-01-01T13:17:26Z",
+  "76aa8c0261003d9e": "2027-01-01T13:17:26Z",
+  "dd1b7d4fcadf0a3c": "2027-01-01T13:17:27Z",
+  "9cad57308943cf61": "2027-01-01T13:17:27Z",
+  "6a230b85a92f0884": "2027-01-01T13:17:27Z",
+  "962d40890124f9aa": "2027-01-01T13:17:28Z",
+  "4a1bb4ccf72ea704": "2027-01-01T13:17:28Z",
+  "d122f21ff2fd427a": "2027-01-01T13:17:28Z",
+  "fea6815b7104948b": "2027-01-01T13:17:28Z",
+  "ae8c9d6862ab49d0": "2027-01-01T13:17:28Z",
+  "8455369b08a206a6": "2027-01-01T13:17:28Z",
+  "8baca1cb63fd5ab6": "2027-01-01T13:17:28Z",
+  "e01e64fb62b92a05": "2027-01-01T13:17:28Z",
+  "354467583128928a": "2027-01-01T13:17:28Z",
+  "2909b780d5fb84c1": "2027-01-01T13:17:28Z",
+  "202d028e38bb6305": "2027-01-01T13:17:28Z",
+  "657f36dc6e3c1664": "2027-01-01T13:17:28Z",
+  "ecd92ce52bc3189c": "2027-01-01T13:17:28Z",
+  "c76a876c8db9bdf2": "2027-01-01T13:17:28Z",
+  "6188552b09c5efa0": "2027-01-01T13:17:28Z",
+  "7e469ab254ef09ca": "2027-01-01T13:17:28Z",
+  "02eb53c2e05f1598": "2027-01-01T13:17:30Z",
+  "15398b2c13903dc4": "2027-01-01T13:17:30Z"
  },
  "pool": [
   {
@@ -6230,64 +6244,44 @@
    "region": "brasil"
   },
   {
-   "id": "cf20fe05ec371331",
-   "title": "Relay suspende serviços e apura ataque de US$ 10,9 milhões",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU0I2Z3ZLQjl0MHhrMjBWYWVGOG9UTGxJOEQ3U3ZNbktnQzNUSHBpdUp5RVFUZFRWUEVhbnpzYi1WZ0hNN2JTaHNpLWJZTmJqdDhnVVk0SDl1VlBXZjEyMXE1RjgyamNvQ2VHSTFJVWk0NDZ0eFhnRmYwSmloQW1xODlOX0pfS1RwdWRoVlhhd2NHTC1lWHVRVUh3WHVxUQ?oc=5",
-   "summary": "Relay suspende serviços e apura ataque de US$ 10,9 milhões SpaceMoney",
-   "date": "2027-01-01T12:03:55Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
+   "id": "76aa8c0261003d9e",
+   "title": "AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso",
+   "link": "https://www.infomoney.com.br/consumo/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao/",
+   "summary": "Medida provisória que corta a fatia das loterias destinada aos ganhadores só vale para concursos com apostas abertas depois de 10 de dezembro The post AGU e Caixa negam redução do prêmio da Mega da Virada; entenda o caso appeared first on InfoMoney .",
+   "date": "2027-01-01T12:53:35Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "dd1b7d4fcadf0a3c",
+   "title": "Começam a valer as novas regras para licença-paternidade. Entenda",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVnpqQ003UVMzMEFMVHpIUEhpZ2swVHdxX0stTGdPZ3p1VVFCWGkyaDRGTUJESkhxZVhHLThsbG5GcjJyaUJtc2V1MG5xZU96bU9Xa0o0X3pFYnB5SGpUZ2l5ZE9neExQTmF4SlRnRmJQN3lGYlF2MkdBQUI3RWVUUEdBMVBMTXc5b0JxcXlkZUxYekt5ZGV5YjAzNzhVbl9udTZwcHI2ZE9vMUh4bXhWWHdDWm5PYkFwa0txZTdfZ19zUdIB0AFBVV95cUxNLUlONUltX010eXlVVDA5UEd6R2IzZE1LNV9NalM3bGd1Y2N1ZGFCQ1kzRjQ2enFFVTg4UC1VZEpVMkdJN044bmdBV0NuUHVFV1ZOMDN3ZzFXMkJiUU5nRzJVRmpsTWRFeGloR1F4RmhLR183ODVkcFFzX1NxTG9vc3lVWkNjaGQ4Q2RTWGNRQmxCSkxBLWhvWVh5d0xuWTl5cURnckMyYzkyRjU4d1RLcFNZWGpYWDZLbklTMzVnc3NmY2F6ODgtYkN4akVobEVO?oc=5",
+   "summary": "Começam a valer as novas regras para licença-paternidade. Entenda Valor Econômico",
+   "date": "2027-01-01T13:00:00Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
   {
-   "id": "ae5c7c26ae036416",
-   "title": "Paraty lidera ranking de verão com 60% de ocupação",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ05PWk1iTlQtbHMybDFOUzc4bHJ4dms2a3JickVHaXZaYXZqMHVnSl9FaVczTGxoU0h3SzFsNmxUaFdfSGFwMnJvNUR3NWJLWGVjTHRUbzI1VUJuS1NOUnVjMFBwTnktQmdsLXlMdkZPNGUyTHBSQl8yVUdvbm5zbmduRzVSOVhSaWx6VHdVUEFTbURwcTFXS2NaQ044UWNR?oc=5",
-   "summary": "Paraty lidera ranking de verão com 60% de ocupação SpaceMoney",
-   "date": "2027-01-01T11:25:07Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "2dd9c5be5326256c",
-   "title": "C-Pro R: meta de 25% é adiada para 30/06/2027",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT19xekY0b1BCa1VEWG9wTmJTSUJSeE1NNDhHSEJRcm51WUo5Vy1aZmZDUUc0STlhOGRVTGV6TGxIeDhqSjZiZXJDZmEwUkJXXzUzQnNzLW5NOGFHTWhiX3dEbHdtQ0xzbzZad2pRRjgxQVlsTmx5eGZ2aXRaNW5EWE5Pd0pmMUZGS2pyVlVNVWQ0TmpY?oc=5",
-   "summary": "C-Pro R: meta de 25% é adiada para 30/06/2027 SpaceMoney",
-   "date": "2027-01-01T11:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "4553f5100921d71a",
-   "title": "Dev da Microsoft diz que IA esvaziou o valor da programação",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObWE4UWZiZlZCOUtVRFJaMzlJX0kzRWRpb2EzcmVXUjdqekJzUzJxT3RGUkxwVXdsaEQzLXhTcWNXTlU1TVU2bnVleVRKV21TMjJ1UWp3VHFzbHU5TkdmYS1HT21Ed1JORFRLVUxFTzZjal9WWlpxWEZVQ3hZMEhUSW9ZeVkxSDdmcGc?oc=5",
-   "summary": "Dev da Microsoft diz que IA esvaziou o valor da programação SpaceMoney",
-   "date": "2027-01-01T11:41:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
+   "id": "e01e64fb62b92a05",
+   "title": "Protests in Indian-administered Kashmir after deadly avalanche",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xZ3FocC1JUGtnTnVqMkIyblBZWWkxOWdJV0otYTl3WVdSMlhDdTJBZWgzQ0Z4ZGFHR2x0bjFRUWZxNGtMM3JkX1Ric0N6RTZQZWZhLW1pb3Vmb21kNFlQZ242S2hLcU0?oc=5",
+   "summary": "Protests in Indian-administered Kashmir after deadly avalanche Reuters",
+   "date": "2027-01-01T13:04:49Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T12:54:32Z",
+ "ultimo_ciclo": "2027-01-01T13:21:18Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T08:44:54Z",
-   "titulo": "Democrata vai investigar doação de subsidiária da JBS à posse de Trump e mira reuniões de Joesley",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Folha Mercado"
-   ]
-  },
   {
    "em": "2026-12-18T08:49:37Z",
    "titulo": "Goldman, Citi shift BoE rate hike bets to February after December surprise",
@@ -8070,13 +8064,21 @@
     "[grave] por_que_importa_pt: Atribui conclusões, interpretações e efeitos de mercado que não constam em nenhuma declaração ou análise do material da fonte.",
     "[leve] linha_fina_pt: Uso de adjetivo de valor ('extraordinário'), em desacordo com o princípio de isenção e neutralidade de tom do veículo."
    ]
+  },
+  {
+   "em": "2027-01-01T13:20:57Z",
+   "titulo": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+   "veredito": "nao_confirmado",
+   "fontes": [
+    "Agência Brasil"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 5,
+  "total": 7,
   "dia": "2027-01-01",
-  "hoje": 5
+  "hoje": 7
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8141,16 +8143,10 @@
  },
  "impacto_dia": {
   "dia": "2027-01-01",
-  "n": 0
+  "n": 1
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T00:18:57Z",
-   "titulo": "Governo Lula amplia em 60% recursos para rede de cuidados à deficiência",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T00:19:15Z",
    "titulo": "Moody’s altera para negativa a perspectiva da Volkswagen",
@@ -10568,6 +10564,18 @@
     "[grave] por_que_importa_pt: Atribui conclusões, interpretações e efeitos de mercado que não constam em nenhuma declaração ou análise do material da fonte.",
     "[leve] linha_fina_pt: Uso de adjetivo de valor ('extraordinário'), em desacordo com o princípio de isenção e neutralidade de tom do veículo.",
     "motivo: O material da fonte (SpaceMoney) consiste unicamente em um título e resumo de uma linha ('ETF de petroleiros sobe mais de 4.300% em 2026'), sem texto, dados metodológicos ou contexto que permitam sustentar uma matéria factual e verificada sem incorrer em suposições ou invenções."
+   ]
+  },
+  {
+   "em": "2027-01-01T13:20:36Z",
+   "titulo": "CDI lidera investimentos em 2026 com alta de 12,72% e supera poupança e Ibovespa",
+   "decisao": "corrigido",
+   "problemas": [
+    "[grave] linha_fina_pt: A frase atribui causa (taxa básica elevada e volatilidade) ao resultado, mas o material não menciona essa explicação.",
+    "[grave] corpo_pt: A parte \"refletindo o cenário de aperto monetário mantido pelo Banco Central para conter a inflação\" é uma conclusão não presente nas fontes.",
+    "[grave] corpo_pt: Afirmação de causa (direcionou fluxo de capital, limitou apetite) não está sustentada pelas fontes.",
+    "[grave] por_que_importa_pt: A frase apresenta efeitos econômicos que não são confirmados pelo material.",
+    "[grave] por_que_importa_en: Afirmação de efeitos econômicos não sustentada pelas fontes."
    ]
   }
  ],
