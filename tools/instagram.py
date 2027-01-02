@@ -125,6 +125,14 @@ def carregar():
     feitos = json.load(open(LOG)) if os.path.exists(LOG) else []
     postadas = {f["slug"] for f in feitos}
     pend = [c for c in colunas if c["slug"] not in postadas]
+    # Coluna com mais de 3h pode ter sido superada pelos fatos (ex.: 01/01, ataque ao Irã horas depois): não vira Reel.
+    from datetime import datetime, timezone
+    def recente(c):
+        t = datetime.fromisoformat(c["publicado_em"].replace("Z", "+00:00"))
+        return (datetime.now(timezone.utc) - t).total_seconds() < 3 * 3600
+    for c in [c for c in pend if not recente(c)]:
+        feitos.append({"slug": c["slug"], "formato": "pulado_antigo"})
+    pend = [c for c in pend if recente(c)]
     return (pend[0] if pend else None), feitos
 
 

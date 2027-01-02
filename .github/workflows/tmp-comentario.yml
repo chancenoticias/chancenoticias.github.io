@@ -1,0 +1,12 @@
+name: tmp-comentario
+on: workflow_dispatch
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.IG_TOKEN }}
+        run: |
+          curl -s -X POST "https://graph.facebook.com/v21.0/18114173588321365/comments" \
+            --data-urlencode "message=⚠️ Atualização: horas depois desta análise, na noite de 1º/01, Trump anunciou uma nova ofensiva dos EUA contra o Irã, com participação de Israel, e Teerã disse ter respondido. O cenário de desescalada descrito aqui foi superado. A leitura do novo quadro sai na coluna de hoje." \
+            --data-urlencode "access_token=$T" | head -c 300
