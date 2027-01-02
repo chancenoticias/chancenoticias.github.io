@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2027-01-02",
-  "chamadas": 85,
-  "com_busca": 8,
+  "chamadas": 92,
+  "com_busca": 10,
   "por": {
    "triagem|groq": [
     55,
@@ -10,9 +10,9 @@
     162877
    ],
    "redigir|lite": [
-    8,
-    200554,
-    33289
+    9,
+    238547,
+    38335
    ],
    "mesmo_fato|groq": [
     1,
@@ -20,19 +20,19 @@
     20
    ],
    "verificar|lite": [
-    2,
-    23283,
-    4264
+    3,
+    32318,
+    5879
    ],
    "ampliar|lite": [
-    3,
-    116855,
-    8794
+    4,
+    145796,
+    11908
    ],
    "triagem|lite": [
-    6,
-    125608,
-    66333
+    8,
+    172781,
+    96117
    ],
    "mesmo_fato|lite": [
     2,
@@ -100,116 +100,6 @@
   "offset": 196882057
  },
  "seen": {
-  "8769893167c0f762": "2026-12-29T12:17:29Z",
-  "387e70cfa23c494c": "2026-12-29T12:17:30Z",
-  "37ecbc40cceb2a4d": "2026-12-29T12:17:32Z",
-  "8235300071b5e013": "2026-12-29T12:17:32Z",
-  "1df8ad4020409579": "2026-12-29T12:17:32Z",
-  "e3b58cc4d642025e": "2026-12-29T12:17:34Z",
-  "0545a09e9c3f1a53": "2026-12-29T12:17:34Z",
-  "a1df804e0acfb62d": "2026-12-29T12:17:34Z",
-  "c26b13afe78ff518": "2026-12-29T12:17:34Z",
-  "b192c27ebe38792d": "2026-12-29T12:17:34Z",
-  "23c3c6ba308be30f": "2026-12-29T12:17:34Z",
-  "253235c685876401": "2026-12-29T12:17:34Z",
-  "11ea7b1afe59f876": "2026-12-29T12:17:34Z",
-  "044c1124a09fa36c": "2026-12-29T12:17:34Z",
-  "eb4e99e4b4b2809b": "2026-12-29T12:17:34Z",
-  "270ea08912411942": "2026-12-29T12:17:34Z",
-  "4f6eba7bd22b4a27": "2026-12-29T12:17:34Z",
-  "c441d91cc026bade": "2026-12-29T12:17:34Z",
-  "f14455c3d3f4ce9f": "2026-12-29T12:17:34Z",
-  "8cc578c41e600503": "2026-12-29T12:17:34Z",
-  "f42aeb1f75e37f75": "2026-12-29T12:17:34Z",
-  "e9c0d1c0d43180b5": "2026-12-29T12:17:34Z",
-  "0c7eaf69835e8914": "2026-12-29T12:17:35Z",
-  "82cccf8c3b91380c": "2026-12-29T12:17:35Z",
-  "b6b0946b4e617a6b": "2026-12-29T12:17:35Z",
-  "86f91d12072122fb": "2026-12-29T12:17:35Z",
-  "da5ea670f05af546": "2026-12-29T12:17:35Z",
-  "2793387a0eb2f09a": "2026-12-29T12:17:35Z",
-  "7e278f023910883e": "2026-12-29T12:17:35Z",
-  "7fa0aadcc711e789": "2026-12-29T12:17:35Z",
-  "2f545658fad19b96": "2026-12-29T12:17:35Z",
-  "47a88dc9cf67b506": "2026-12-29T12:17:35Z",
-  "aa0fa89885da84f8": "2026-12-29T12:17:35Z",
-  "a29438eee4c30b15": "2026-12-29T12:17:35Z",
-  "abed621baf8563ea": "2026-12-29T12:17:35Z",
-  "44ae4e3c1c953cea": "2026-12-29T12:17:35Z",
-  "dcfbf5f2acfc7168": "2026-12-29T12:17:35Z",
-  "b085551699b4a36f": "2026-12-29T12:17:36Z",
-  "ac7cb48bce6f9e60": "2026-12-29T12:17:36Z",
-  "5f645ffca928609a": "2026-12-29T12:17:36Z",
-  "06e5fad8f72f26eb": "2026-12-29T12:17:36Z",
-  "a8c9422e35474f51": "2026-12-29T12:17:36Z",
-  "02edb24b5ff59473": "2026-12-29T12:17:36Z",
-  "3d00cd1da1e1162d": "2026-12-29T12:17:38Z",
-  "9f4744ed84892a8a": "2026-12-29T12:17:38Z",
-  "5baa042eb042d74b": "2026-12-29T12:17:38Z",
-  "e6f4fb8312e04769": "2026-12-29T12:17:38Z",
-  "0ad22ecb96147ff9": "2026-12-29T12:17:38Z",
-  "69bf8e04cf8c6cda": "2026-12-29T12:17:38Z",
-  "d977d751a1313a68": "2026-12-29T12:47:22Z",
-  "23c581930b9c17ff": "2026-12-29T12:47:26Z",
-  "349522cbe2400457": "2026-12-29T12:47:26Z",
-  "9a4e7a3d9fa62b11": "2026-12-29T12:47:26Z",
-  "15ba5b2e2e27d5cc": "2026-12-29T12:47:27Z",
-  "add9dd5404c198a3": "2026-12-29T12:47:29Z",
-  "e99039d97d355da0": "2026-12-29T12:47:29Z",
-  "d2d87caae83c4688": "2026-12-29T12:47:29Z",
-  "1594fecfe39fc833": "2026-12-29T12:47:29Z",
-  "c1cd08698eee530a": "2026-12-29T12:47:29Z",
-  "270a20095f95fc01": "2026-12-29T12:47:29Z",
-  "ba91ef4d82653fa5": "2026-12-29T12:47:29Z",
-  "cabdc0a955a85313": "2026-12-29T12:47:29Z",
-  "1ce6cd978d7fa356": "2026-12-29T12:47:29Z",
-  "751d5866bd4d2fb4": "2026-12-29T12:47:29Z",
-  "e29c0c5628fa1162": "2026-12-29T12:47:29Z",
-  "c5c2a00ce243e60f": "2026-12-29T12:47:29Z",
-  "8728afc652968b32": "2026-12-29T12:47:30Z",
-  "c86b8a3dbae02489": "2026-12-29T12:47:30Z",
-  "2b369979a4410c9b": "2026-12-29T12:47:30Z",
-  "7e0d747d06c22dd8": "2026-12-29T12:47:30Z",
-  "5074a100546d710f": "2026-12-29T12:47:30Z",
-  "bc271ffed067b849": "2026-12-29T12:47:31Z",
-  "5b1547831582b52c": "2026-12-29T12:47:31Z",
-  "8c9bed619d37cb50": "2026-12-29T12:47:31Z",
-  "7244617de091ec8b": "2026-12-29T12:47:31Z",
-  "2f9f627ee43210b8": "2026-12-29T12:47:31Z",
-  "2444c704026437ac": "2026-12-29T12:47:31Z",
-  "2dffbe12caa05faa": "2026-12-29T12:47:31Z",
-  "3fee6adb786485af": "2026-12-29T12:47:31Z",
-  "22eed6019aeb6660": "2026-12-29T12:47:31Z",
-  "7dca254bf43de065": "2026-12-29T12:47:31Z",
-  "0283f54aaf215f58": "2026-12-29T12:47:31Z",
-  "3231630d1d2d28ce": "2026-12-29T12:47:31Z",
-  "9caf730d937bf40b": "2026-12-29T12:47:31Z",
-  "972896644e09de2e": "2026-12-29T12:47:31Z",
-  "6176e8f63dca9510": "2026-12-29T12:47:31Z",
-  "c71a3c03dc40a409": "2026-12-29T12:47:31Z",
-  "d657af3309f82a3e": "2026-12-29T12:47:31Z",
-  "6c51079893e14264": "2026-12-29T12:47:31Z",
-  "01fdcdbce500d074": "2026-12-29T12:47:31Z",
-  "39471f8701846c1e": "2026-12-29T12:47:32Z",
-  "c6dba45d606da164": "2026-12-29T12:47:32Z",
-  "6dd1e58c491add7b": "2026-12-29T12:47:32Z",
-  "8511c78ad36c6ba1": "2026-12-29T12:47:32Z",
-  "f46837737a75d46b": "2026-12-29T13:17:22Z",
-  "3e2f5176593eff33": "2026-12-29T13:17:25Z",
-  "170ea00582cb6105": "2026-12-29T13:17:26Z",
-  "cc89b2e904bbba0a": "2026-12-29T13:17:28Z",
-  "b6f86eb80eff6539": "2026-12-29T13:17:28Z",
-  "3c0a18b55b3e2aca": "2026-12-29T13:17:28Z",
-  "dd81137185559f45": "2026-12-29T13:17:29Z",
-  "2bb9701bedb28be0": "2026-12-29T13:17:29Z",
-  "df695d78bbefcebc": "2026-12-29T13:17:29Z",
-  "b3022d5419cf316f": "2026-12-29T13:17:29Z",
-  "6d540bb00656f544": "2026-12-29T13:17:29Z",
-  "719497225705635a": "2026-12-29T13:17:29Z",
-  "df9342440aad801b": "2026-12-29T13:17:29Z",
-  "c94f409c133429a1": "2026-12-29T13:17:29Z",
-  "a8d1cfa8d9d7d2a8": "2026-12-29T13:17:29Z",
-  "56632564c3f9c36d": "2026-12-29T13:17:29Z",
   "eb4627bf7c72f9d1": "2026-12-29T13:17:30Z",
   "533923bc2a813db2": "2026-12-29T13:17:30Z",
   "872eb90ec10f7ed4": "2026-12-29T13:17:30Z",
@@ -5623,21 +5513,57 @@
   "7cd51ecf19c1c5fa": "2027-01-02T12:17:27Z",
   "f645c2b198dad3ca": "2027-01-02T12:17:27Z",
   "b08c32290424f41d": "2027-01-02T12:17:27Z",
-  "4866fa4e9487c3b8": "2027-01-02T12:17:27Z"
+  "4866fa4e9487c3b8": "2027-01-02T12:17:27Z",
+  "5199af01056f9357": "2027-01-02T13:17:17Z",
+  "31939f8ea8f8888e": "2027-01-02T13:17:17Z",
+  "ff262aad200b2bcd": "2027-01-02T13:17:21Z",
+  "b7b3d4f708318bda": "2027-01-02T13:17:22Z",
+  "4bedaebe41a4b3ba": "2027-01-02T13:17:24Z",
+  "46f0d353f2dc6995": "2027-01-02T13:17:25Z",
+  "c353b9ab29977655": "2027-01-02T13:17:25Z",
+  "91f03a95ad7f6a93": "2027-01-02T13:17:26Z",
+  "91c07cb4e187a11e": "2027-01-02T13:17:26Z",
+  "cea95b99673ddc60": "2027-01-02T13:17:26Z",
+  "9d647b7213fdb4bc": "2027-01-02T13:17:26Z",
+  "55f32539a39e09a8": "2027-01-02T13:17:26Z",
+  "8405c0cac17b623f": "2027-01-02T13:17:26Z",
+  "f023ce1d36269d1d": "2027-01-02T13:17:26Z",
+  "e1ea0de534109ac0": "2027-01-02T13:17:26Z",
+  "8639b6b7e427debe": "2027-01-02T13:17:27Z",
+  "2a3ab71d9098c952": "2027-01-02T13:17:27Z",
+  "e8b77ed573f3654b": "2027-01-02T13:17:27Z",
+  "d26532ea7fdaceb7": "2027-01-02T13:17:27Z",
+  "f6a223112efaa3c8": "2027-01-02T13:17:27Z",
+  "8be52552dc7907e7": "2027-01-02T13:17:27Z",
+  "a2335860b0d485f3": "2027-01-02T13:17:27Z",
+  "33f4833c89cd1966": "2027-01-02T13:17:27Z",
+  "d31a42375e6fe748": "2027-01-02T13:17:27Z",
+  "fd4583bea593b2fa": "2027-01-02T13:17:27Z",
+  "2e624b98da60ce7b": "2027-01-02T13:17:27Z",
+  "1027fbdf15336e2a": "2027-01-02T13:17:27Z",
+  "3df91df5652f516f": "2027-01-02T13:17:27Z",
+  "98744a736e4ca609": "2027-01-02T13:17:27Z",
+  "a4f5f09ed16d4348": "2027-01-02T13:17:27Z",
+  "0c6f2cb559275349": "2027-01-02T13:17:27Z",
+  "b331253def1f5512": "2027-01-02T13:17:27Z",
+  "8e626a40ee0e0b70": "2027-01-02T13:17:27Z",
+  "6811434009b82c62": "2027-01-02T13:17:27Z",
+  "2e1fe3f610a10fc5": "2027-01-02T13:17:27Z",
+  "4f1ec9974a7587aa": "2027-01-02T13:17:27Z",
+  "e1efb28b8a8fda05": "2027-01-02T13:17:27Z",
+  "e220227e684a9e06": "2027-01-02T13:17:27Z",
+  "9cd004567db01c5d": "2027-01-02T13:17:27Z",
+  "26b63d2fcb1048be": "2027-01-02T13:17:27Z",
+  "777b7ce408c2261e": "2027-01-02T13:17:27Z",
+  "a8dc8caa3ff0b317": "2027-01-02T13:17:27Z",
+  "a06b910d570161c9": "2027-01-02T13:17:27Z",
+  "47268d5cbd1ee17e": "2027-01-02T13:17:27Z",
+  "b0a5a07ae29c39d0": "2027-01-02T13:17:29Z",
+  "e47527fadf8e31c1": "2027-01-02T13:17:29Z",
+  "f42bc4a2a027feb1": "2027-01-02T13:17:29Z",
+  "abf16765d608d33a": "2027-01-02T13:17:29Z"
  },
  "pool": [
-  {
-   "id": "bafce94f1cfb3b84",
-   "title": "EUA usam GBU-43 em nova ofensiva e Irã responde com mísseis",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQclRNS1htQjRQUE42cGIxWDhfUVZiaVFwTnFoc1l1QzlfSWtwbWpteUpqQ3BnamoyYm96aTUzX3c3cmJTR2t0ZFo3NU9CZmQ3R0FrcjRFWjdKTXRUVWhWeU5EcUdCLVl6SFpKaTV0dXFjTllWOVg0M0xUaEJ2QjM0aS1tb1ZkQ0lydGY1eE9kaEFCOGs?oc=5",
-   "summary": "EUA usam GBU-43 em nova ofensiva e Irã responde com mísseis SpaceMoney",
-   "date": "2027-01-02T05:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "22cfd8cd2d5ea284",
    "title": "Isenção para R$ 5 mil, dividendos e IRPFM: como será a declaração do IR 2027",
@@ -5699,30 +5625,6 @@
    "region": "mundo"
   },
   {
-   "id": "c33e5952675b3c17",
-   "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-   "link": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-   "date": "2027-01-02T05:59:33Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "db14e2d2ea87bf5d",
-   "title": "Fim da escala 6×1: o que muda na jornada de trabalho em 2027",
-   "link": "https://www.infomoney.com.br/politica/fim-da-escala-6x1-o-que-muda-na-jornada-de-trabalho-em-2027/",
-   "summary": "Emenda Constitucional altera a jornada de trabalho em até 4 horas; entenda o cronograma de mudanças The post Fim da escala 6&#215;1: o que muda na jornada de trabalho em 2027 appeared first on InfoMoney .",
-   "date": "2027-01-02T10:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "072bff62d67119a3",
    "title": "Imposto de Renda 2027: isenção de R$ 5 mil estreia",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnE4Z2tIRXpWRW9BMDQ0anlsTG1VMXJfZ0pLV2tVNjI1Q3pmMk9NZFEyYnl1Zk04bnhRNndaX2VCbmFIVlRvdzlsUndNY01ZTVUwNVVUNkVJSUJicDd1cnJGclBIYXQwRDNvWE9BckliaXpzdmVjUktQNGlkOS13akt1VGtZbXhnbjBEUkdqVQ?oc=5",
@@ -5747,18 +5649,6 @@
    "region": "brasil"
   },
   {
-   "id": "201de6595ea6dbcc",
-   "title": "Escala 6×1 acaba: jornada cai a 42h e a 40h em dez/2027",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWUp2NE1YRTJBUzEtTHk2dUFMVGNNRXVlZXpOb0loWmJ2TkxKNmU1QWFoaHJtM0xsOVF4YWt4eHA3ZFVuOWxlTVFyQ2xSMWhjalJNQUFwZE5Gb2NoaklJYTR6eElUT3YwVUpGSW5JaFI5XzdvYUNVcHFDaXhlTlhLeU5TblhDbmpaa0pUVjhjVnppcHc?oc=5",
-   "summary": "Escala 6×1 acaba: jornada cai a 42h e a 40h em dez/2027 SpaceMoney",
-   "date": "2027-01-02T10:26:33Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c629c42c0b539f21",
    "title": "Trump diz que 159 locais foram atingidos no Irã e divulga mapa da ofensiva",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-159-locais-foram-atingidos-no-ira-e-divulga-mapa-da-ofensiva.shtml",
@@ -5766,18 +5656,6 @@
    "date": "2027-01-02T11:18:00Z",
    "publisher": "Folha Mundo",
    "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "23b91780945570f7",
-   "title": "EUA documentaram 19 tentativas de assassinato do Irã contra Trump e autoridades americanas; VEJA",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-documentaram-19-tentativas-de-assassinato-ira-contra-trump-e-autoridades.ghtml",
-   "summary": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee A Casa Branca divulgou neste sábado (2) um documento de Inteligência que afirma que o presidente Donald Trump e outras autoridades de alto escalão do governo dos Estados Unidos teriam sido alvos de diversas tentativas de assassinato pelo Irã. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp \"Teerã está conduzindo uma série de conspirações letais, que vêm aumentando",
-   "date": "2027-01-02T12:08:36Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
    "tier": "B",
    "lang": "pt",
    "region": "mundo"
@@ -5819,18 +5697,6 @@
    "region": "mundo"
   },
   {
-   "id": "8203b28eba933945",
-   "title": "A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar",
-   "link": "https://www.infomoney.com.br/mundo/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar/",
-   "summary": "Os democratas assumem o controle da Câmara e do Senado dos Estados Unidos neste domingo, 3, após terem saído vitoriosos nas eleições de meio de mandato, em novembro The post A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar appeared first on InfoMoney .",
-   "date": "2027-01-02T12:11:31Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "95960e8f56e2ef45",
    "title": "Ataques de EUA e Israel ao Irã e reação de Teerã marcam escalada significativa da guerra",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzhGLXlLeklrZDFSekgtUG5nMnM2cHIwZTg1Z09xb1pDRkVFRUx3NTFhTGlQM3kwb1pvQzRJVXBYbERPcjFGXy0tOWJ4amNMUXgxTGc2VS16dDZ1VWE1aHZrY19pVlJTR1BQekRDdGFUQTZxWndqdXdWbldRSjVtbGhrZVBWT3IteVN4dzhENGh0OFlrRkZvRDByTTFiR3FtVzU5LVF1T3NsV1RNX0lBNEN2VEtPOFdNbWdsUXEtZW9IMUhDOW1pV0gwdUswQ0JMOHl4SmN30gHkAUFVX3lxTE45UTUwRXhsd1ZOMGJsZWNVX3dJN2dEYjRuMGtPa1RsbkFuZTVreXVsdzZEbG04bzNtLXBldjdYcjF1a2RsSGJIYUloYnFmTmFfUGctSkhzZ282Q2U5dlNPd1BKem9EZjkyemNBR25zeVZ0U2hNMWRYM2tBOFFrUUpoRF91QTFxNm82MzBNYWFaNGxpdGlMdDYtcmx0Nmw1R0RaSkNfbVlRWnN5V1I2dTUzMXZDalQyOEpnWWNFR3Jfd2hxQ0ktYm5pMWl5YS1EZzJCc19USmtMa1ctZmdveWlsOERZSA?oc=5",
@@ -5855,18 +5721,6 @@
    "region": "brasil"
   },
   {
-   "id": "f645c2b198dad3ca",
-   "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-   "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-   "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
-   "date": "2027-01-02T12:08:01Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4866fa4e9487c3b8",
    "title": "Iran’s top security official vows retaliation",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
@@ -5877,18 +5731,178 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "5199af01056f9357",
+   "title": "Nova regra muda destinação da poupança para imóveis",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-regra-muda-destinacao-da-poupanca-para-imoveis",
+   "summary": "A partir deste ano, entra em vigor um novo modelo de destinação dos recursos captados em depósitos de poupança para o financiamento imobiliário . A mudança foi estabelecida por uma resolução do Conselho Monetário Nacional (CMN) de outubro de 2025 e altera a forma como os bancos contabilizam operações para cumprir as exigências do Sistema Brasileiro de Poupança e Empréstimo (SBPE). A mudança faz parte de um pacote para destravar o crédito imobiliário no país, anunciado há dois anos. O novo modelo reestrutura o uso da poupança para ampliar a oferta de crédito, especialmente para a classe média .",
+   "date": "2027-01-02T12:15:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "ff262aad200b2bcd",
+   "title": "Guerra de liminares: Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
+   "link": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
+   "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda não há uma data para o encontro. 🔎A Comissão de Regimento é formada pelos ministros Luiz Fux (presidente), Alexandre de Moraes e Kassio Nunes Marques. O colegiado é responsável por emitir pareceres sobre as propostas de alteração nas regras internas. Após as manifestações, as sugestões deverão ser aprovadas pela maioria dos membros da Cort",
+   "date": "2027-01-02T12:47:58Z",
+   "publisher": "g1 Política",
+   "feed": "g1 Política",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b7b3d4f708318bda",
+   "title": "Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ataques-dos-eua-e-israel-ao-ira-paises-pedem-fim-da-escalada.ghtml",
+   "summary": "Trump diz ter atingido 159 locais no Irã A retomada de ataques dos Estados Unidos e Israel contra o Irã, que provocou uma onda de contra-ataques aéreos iranianos em toda a região, gerou uma onda de reações pelo mundo. A guerra entre os países já dura 10 meses. Desde o retorno dos ataques, o número de mortos já passa de 150, sendo 97 delas penas no Irã, e quase 700 pessoas ficaram feridas em pelo menos seis países da região. Líderes mundiais alertam para o de perigo do aumento da violência na região, pedem uma desescalada do conflito e fazem críticas gerais aos ataques. A China condenou os ataq",
+   "date": "2027-01-02T13:10:43Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "4bedaebe41a4b3ba",
+   "title": "Ataques dos EUA afetam transporte aéreo em países do Oriente Médio, com voos cancelados",
+   "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/ataques-dos-eua-afetam-transporte-aereo-em-paises-do-oriente-medio-com-voos-cancelados.shtml",
+   "summary": "O transporte aéreo no Oriente Médio sofreu fortes transtornos neste sábado (2), quando uma onda de ataques dos EUA e de Israel contra o Irã forçou o fechamento parcial do espaço aéreo da região em um dos períodos de viagem mais movimentados do ano. Leia mais (01/02/2027 - 09h35)",
+   "date": "2027-01-02T12:35:00Z",
+   "publisher": "Folha Mercado",
+   "feed": "Folha Mercado",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "c353b9ab29977655",
+   "title": "O que sabemos sobre os mais recentes ataques dos EUA e de Israel ao Irã",
+   "link": "https://www.bbc.com/portuguese/articles/cjzxxy20gkgno?at_medium=RSS&at_campaign=rss",
+   "summary": "Os EUA afirmam ter lançado a 'Mãe de Todas as Bombas' sobre o Irã, considerada sua munição não nuclear mais poderosa.",
+   "date": "2027-01-02T12:42:02Z",
+   "publisher": "BBC News Brasil",
+   "feed": "BBC News Brasil",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "91f03a95ad7f6a93",
+   "title": "Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas",
+   "link": "https://www.infomoney.com.br/mundo/ataques-ao-ira-travam-ormuz-de-novo-e-portos-do-golfo-suspendem-cargas/",
+   "summary": "As Forças Armadas dos EUA suspenderam o apoio de segurança a embarcações que buscam atravessar o estreito The post Ataques ao Irã travam Ormuz de novo e portos do Golfo suspendem cargas appeared first on InfoMoney .",
+   "date": "2027-01-02T12:20:49Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "91c07cb4e187a11e",
+   "title": "Portos no Oriente Médio ordenam que embarcações deixem a região após ameaças do Irã",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1ZwSXpiNTNiazJWSVU4dGhBMkZpdVhscTdaUm9xMG5WeGZOZFYweENDMVR0c1pTQktnZFBNUTFhT0F6bkdlQkNDenVhZVdPWkxXZlZ0Sm5jOEJ0VUx1RC1uNWg5TGNDY2RYR05idzVLa3lmZngwSTRGY3NybFZ1dUE3cWdRRUlQcmFMejZqT2tDQmxGUzdzeGhNTm9mUmtVVEtWeEg2QTlwLUZJUnZGU2JNdmdhVXQ3Nm1jdDBDaUl2Z3ZLSDlvQ2FRNNIB2gFBVV95cUxOaVBJZkd2cGlfMVdSRkQzcXlTT3NWTDFhbVRMb1BmQmpxM0FJOWZISDNqYVJ5eTNFMXgtdk1WVDFLUnhUY2xia05COVBmTFE4QWJlWDMzQXJCbnVVdFNjNW9wUlhYejlKLWpRdEtvLWJ4clRaaGpYS2luMDZESkRTTjRWT0F6MEppdWRvZDhEUkRvZ2tJaFAzRkcxSDliTXhWWGxCc3poVzhmVTJVZm5ma2tycHZiRTZBemFweGYxSkJZcldsdzNnbS0tLWctdU55Qk9WN2lCdnZUdw?oc=5",
+   "summary": "Portos no Oriente Médio ordenam que embarcações deixem a região após ameaças do Irã Valor Econômico",
+   "date": "2027-01-02T12:25:36Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cea95b99673ddc60",
+   "title": "Caos no transporte aéreo se espalha pelo Oriente Médio após retomada das hostilidades entre EUA e Irã",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNUJIa0d5clNCTERjVkp6cUVjb3V1WWJuNkNiOFlPT21xZXNnNTlTVkhlM1plNmstV1BSbG1KdnFLcWdsb28wd0ZNY0NtWUZLM0FlTG81TG5HQWdIZzRzQmJYbTNKbVctWm8tNmJodk1JU2dhNllObnFheVMwaU90MWdzbEtKMFZjeVhheE1rTG02MXpTcjN6dDA4d1l2TGRYdEZMNmxFMVcybFZ4dUFCamt1VThDR2Rya1dwSlFfNmVsZ0RiUTFyblRMZW1mUlc0SkgwTW45cWdkTzBvbnlpVmpoOXZlNEU?oc=5",
+   "summary": "Caos no transporte aéreo se espalha pelo Oriente Médio após retomada das hostilidades entre EUA e Irã Valor Econômico",
+   "date": "2027-01-02T12:43:21Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "9d647b7213fdb4bc",
+   "title": "Presidente do STF propõe reunião de Comissão para buscar consenso sobre propostas de mudança do regimento",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVGFZajZEenZLNkJNbDktOU85X2xQa24zdFJCSlF4X3lSaGpRLXpWUEVkMHAwTnBSdDdlaDNpTnhUNkNqdFFBTEtQWEJGQ01jX0JRNmgxWVdPNDBoUEliMGNfOWN3Vi1sUk0xV0NpM1YxT2JRZ2FnZW5xU1dSeFFyZWhXbVA2QThoUFRUT1M4QmRfMW4wNEczZ1hPRXIyTjhiWUFsbDhjOXVFUzRrUnBwVlpYeC1KbDJJSUZETlJNLTMwSUs3WkNKTnZtV2ZaZFpsdlRoVnFNekhCX0h3Nl8xYlNhMlJkZTlueWlUY2pkTjDSAf8BQVVfeXFMTUFld2hNWl9GNkJaekk0R0dCQVg4TXBRaThUUWdRVG1SNVJGYTVHd1NQZ0ZRMXBrWkJKTG9hX2pPM0s5WUNyUVdJWVJ4MFlrNVlzQkRPTUFPNk5xeWJpVUVHS3FnVmpxTm8zYTFOM1VRbVBWV2NaNXRIa09BWk15R2d4NmFWcnMzbWIxZ1BJUnUxU0tDQnotT3N6QnhEYm9QMGM5dU5lVFBRLWFuN1dkU0dFT1hLbnFrUm0wYTMzREp2RXBiT2hDLVZVdXFIMUxBS3NTc3VTa01DTGlla2d2NzRmaEs4TzRVOWFmQlBNdkNKRVkxWGFHWmxhOWEyMktz?oc=5",
+   "summary": "Presidente do STF propõe reunião de Comissão para buscar consenso sobre propostas de mudança do regimento Valor Econômico",
+   "date": "2027-01-02T12:49:01Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8be52552dc7907e7",
+   "title": "Bolsa Família 2027: pagamentos ficam em quatro dias úteis",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGc1YVN4SzBFdkZNSDJoMzJHam5vc1l5dkszdU40dldwVTdDV3RqQThKNHdpX0lBR19FSlpBRTJpS1NoejEzSkVhVG9DVHhpMFdiSkE4Z3Ricm1oZDcxbjJhekcxZzFFZ1V1Ry1RYXpzQml2a0lzcUV4dmx2WGgwRXZ6Q3ZGTU0?oc=5",
+   "summary": "Bolsa Família 2027: pagamentos ficam em quatro dias úteis SpaceMoney",
+   "date": "2027-01-02T13:05:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "1027fbdf15336e2a",
+   "title": "Middle East ports order vessels to leave after Iran threats",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+   "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
+   "date": "2027-01-02T12:19:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e1efb28b8a8fda05",
+   "title": "Airlines cancel flights after US-Israeli strikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
+   "summary": "Airlines cancel flights after US-Israeli strikes on Iran Reuters",
+   "date": "2027-01-02T12:16:52Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b0a5a07ae29c39d0",
+   "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+   "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+   "summary": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027 The Bank of England is facing the biggest challenge to its credibility among the world’s leading central banks, former senior policymakers at Threadneedle Street have warned. Four former officials at the UK central bank told the Guardian it was facing the toughest test of its inflation-fighting credentials among G7 institutions as the conflict in the Middle East rattles the global economy",
+   "date": "2027-01-02T13:00:48Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e47527fadf8e31c1",
+   "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
+   "link": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e?mod=mw_rss_topstories",
+   "summary": "AI is giving companies reason to hire fewer workers, with Anthropic saying half of all entry-level white-collar jobs could be displaced by 2030.",
+   "date": "2027-01-02T13:00:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-02T12:18:34Z",
+ "ultimo_ciclo": "2027-01-02T13:18:41Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T16:55:26Z",
-   "titulo": "Tarifas de energia elétrica subiram, em média, 9,3% em 2026, aponta Aneel",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-18T19:21:11Z",
    "titulo": "Felipe Salto deve ser indicado como secretário do Tesouro, dizem fontes",
@@ -7696,13 +7710,24 @@
    "problemas": [
     "revisor indisponível: nenhuma IA disponível"
    ]
+  },
+  {
+   "em": "2027-01-02T13:18:41Z",
+   "titulo": "EUA usam GBU-43 em nova ofensiva e Irã responde com mísseis",
+   "veredito": "revisor",
+   "fontes": [
+    "SpaceMoney"
+   ],
+   "problemas": [
+    "revisor indisponível: nenhuma IA disponível"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 36,
+  "total": 37,
   "dia": "2027-01-02",
-  "hoje": 7
+  "hoje": 8
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -7771,15 +7796,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T11:26:21Z",
-   "titulo": "Casas Bahia registra prejuízo de R$ 4,48 bi no 3º trimestre de 2026",
-   "decisao": "corrigido",
-   "problemas": [
-    "[grave] corpo_pt: O valor R$ 1,889 bilhão não consta no material; o número correto informado nas fontes é R$ 1,89 bilhão.",
-    "[grave] corpo_en: O valor R$1.889 billion não consta no material; o número correto informado nas fontes é R$1.89 billion."
-   ]
-  },
   {
    "em": "2026-12-21T12:36:00Z",
    "titulo": "Grupo Casas Bahia registra prejuízo de R$ 4,48 bilhões no terceiro trimestre",
@@ -10220,6 +10236,14 @@
    "problemas": [
     "revisor indisponível: nenhuma IA disponível"
    ]
+  },
+  {
+   "em": "2027-01-02T13:18:41Z",
+   "titulo": "EUA realizam novos ataques contra o Irã e avaliam nova ofensiva de grande escala",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: nenhuma IA disponível"
+   ]
   }
  ],
  "ralos": {},
@@ -11738,6 +11762,22 @@
      "url": "https://www.infomoney.com.br/minhas-financas/ipva-2027-quais-veiculos-tem-isencao-do-imposto/",
      "resumo": "Além da regra nacional dos 20 anos, estados oferecem benefícios específicos para carros e motos The post IPVA 2027: quais veículos têm isenção do imposto? appeared first on InfoMoney .",
      "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/a-dois-dias-da-maioria-no-congresso-democratas-dizem-que-a-guerra-precisa-acabar/",
+     "resumo": "Os democratas assumem o controle da Câmara e do Senado dos Estados Unidos neste domingo, 3, após terem saído vitoriosos nas eleições de meio de mandato, em novembro The post A dois dias da maioria no Congresso, Democratas dizem que a guerra precisa acabar appeared first on InfoMoney .",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Schumer exige fim imediato da guerra dos EUA contra o Irã",
+     "fonte": "SpaceMoney",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORlNrSE1kdUdtUmxqTFNqc2x4eU5uT0paRjJhTW1reUZ2SUl1d1llalFvZEo2MkgyclgzNGQ1NXdVZE1mSzFsQzVaWFBDVjN2Sl95X0FrODAzaF9LMTdDZHlJZlJmUk1wa3VoczRKd1RmWHUyNlV6ZlNTYlpTNTJZd3BTQTFzc28tQmhoNkNWYjVCWWV1c3p2UFJuOUxzaDVMaFBpX1hDQzNLZw?oc=5",
+     "resumo": "Schumer exige fim imediato da guerra dos EUA contra o Irã SpaceMoney",
+     "rel": 6,
      "outras": []
     }
    ]
