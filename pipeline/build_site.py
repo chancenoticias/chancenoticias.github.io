@@ -383,7 +383,11 @@ def build(artigos, max_home=80):
     from datetime import timedelta
     agora = now_utc()
     corte = iso(agora - timedelta(hours=12))
-    cand = [a for a in artigos if a["publicado_em"] >= corte and a.get("formato") not in ("fechamento", "abertura", "giro") and (a.get("relevancia") or 0) >= 7]
+    fora = ("fechamento", "abertura", "giro")
+    cand = [a for a in artigos if a["publicado_em"] >= corte and a.get("formato") not in fora and (a.get("relevancia") or 0) >= 7]
+    if len(cand) < 3:  # pouco volume: amplia para 24 h e relevância 6, para o resumo não sair vazio ou magro
+        corte24 = iso(agora - timedelta(hours=24))
+        cand = [a for a in artigos if a["publicado_em"] >= corte24 and a.get("formato") not in fora and (a.get("relevancia") or 0) >= 6]
     cand = sorted(cand, key=lambda a: (-(a.get("relevancia") or 0), a["publicado_em"]))[:6]
     brt = agora - timedelta(hours=3)
     turno = "manhã" if brt.hour < 12 else ("tarde" if brt.hour < 18 else "noite")
@@ -393,6 +397,8 @@ def build(artigos, max_home=80):
         curto = a["slug"].rsplit("-", 1)[-1]
         linhas += [f"{ICONE.get(a['tema'], '▪️')} *{a['pt']['titulo']}*", f"chancenoticias.com.br/n/{curto}", ""]
     linhas += ["Todas as notícias: chancenoticias.com.br"]
+    if not cand:
+        linhas = ["(Sem destaques novos agora. Não publique este resumo; tente mais tarde.)"]
     render("whatsapp.html", "whatsapp.html", "pt", "", resumo="\n".join(linhas), n=min(len(cand), 5))
 
     for a in artigos[:400]:
