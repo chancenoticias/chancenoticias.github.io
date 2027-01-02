@@ -1,7 +1,7 @@
 {
  "uso_ia": {
   "dia": "2027-01-02",
-  "chamadas": 102,
+  "chamadas": 105,
   "com_busca": 12,
   "por": {
    "triagem|groq": [
@@ -30,9 +30,9 @@
     14946
    ],
    "triagem|lite": [
-    10,
-    221617,
-    127436
+    12,
+    270727,
+    160628
    ],
    "mesmo_fato|lite": [
     3,
@@ -100,29 +100,6 @@
   "offset": 196882057
  },
  "seen": {
-  "60d9902deab2c765": "2026-12-29T15:17:34Z",
-  "30099fc277e82e09": "2026-12-29T15:17:34Z",
-  "94d268e5a8d3fd85": "2026-12-29T15:17:34Z",
-  "7a5e71108657005c": "2026-12-29T15:17:34Z",
-  "391834eeb7ba342e": "2026-12-29T15:17:34Z",
-  "a739f9cacb281d31": "2026-12-29T15:17:34Z",
-  "6b9bf90595a8e468": "2026-12-29T15:17:34Z",
-  "8642bd7a62b9125d": "2026-12-29T15:17:34Z",
-  "47401c09445e1504": "2026-12-29T15:17:34Z",
-  "116cc869beee2b9e": "2026-12-29T15:17:34Z",
-  "efca92f18dfc7821": "2026-12-29T15:17:34Z",
-  "2080462eb259c3e6": "2026-12-29T15:17:34Z",
-  "70433e59230edcd5": "2026-12-29T15:17:34Z",
-  "1034891c9015617e": "2026-12-29T15:17:34Z",
-  "2df95ff69df58c21": "2026-12-29T15:17:34Z",
-  "54e689f7902c060c": "2026-12-29T15:17:35Z",
-  "2d106459eafc9b02": "2026-12-29T15:17:35Z",
-  "7d6654d682de34f7": "2026-12-29T15:17:36Z",
-  "9e969a13ed990b27": "2026-12-29T15:17:37Z",
-  "075d5709e37b6a5c": "2026-12-29T15:17:37Z",
-  "d4167025cd201b0b": "2026-12-29T15:17:39Z",
-  "798b336a8a72ee6b": "2026-12-29T15:17:39Z",
-  "4e92f88b4b349222": "2026-12-29T15:17:39Z",
   "fff4daff6496b72a": "2026-12-29T15:47:47Z",
   "c40c7324ee73eec0": "2026-12-29T15:47:51Z",
   "38b2e8de7fd13c5d": "2026-12-29T15:47:56Z",
@@ -5492,7 +5469,22 @@
   "19f63f9b26ddad63": "2027-01-02T15:17:31Z",
   "505d2204c1600509": "2027-01-02T15:17:31Z",
   "1ca0eaa6c5b62f39": "2027-01-02T15:17:31Z",
-  "cc3949190c915828": "2027-01-02T15:17:31Z"
+  "cc3949190c915828": "2027-01-02T15:17:31Z",
+  "a40a233288a9223c": "2027-01-02T15:28:27Z",
+  "1da39c3a97a751ba": "2027-01-02T15:28:27Z",
+  "5ae40c6cc7ddccd9": "2027-01-02T15:28:32Z",
+  "d4485e7b0723ad0e": "2027-01-02T15:28:33Z",
+  "64e1b5f3595c0a8d": "2027-01-02T15:28:33Z",
+  "416f3e29b6ed4707": "2027-01-02T15:28:33Z",
+  "59975f60ce03da87": "2027-01-02T15:28:33Z",
+  "7e509e762efe960f": "2027-01-02T15:28:33Z",
+  "d30545ca3e821eac": "2027-01-02T15:28:34Z",
+  "35d16e697e13b8e9": "2027-01-02T15:28:34Z",
+  "8d5b896cac0f4a55": "2027-01-02T15:28:34Z",
+  "546dd33193879353": "2027-01-02T15:28:34Z",
+  "206377fcf6266d03": "2027-01-02T15:28:34Z",
+  "e6af4740a1c3b46c": "2027-01-02T15:28:35Z",
+  "fcb3c7fe0199b208": "2027-01-02T15:28:35Z"
  },
  "pool": [
   {
@@ -5504,18 +5496,6 @@
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "eaed40d7e6f093c2",
-   "title": "Relatório dos EUA aponta Brasil como alvo do Irã",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnJmVi1uZjNZbXR5YzNRaDByYmlyTHpLU2o1R21vOVd6ZDBCRkgtOTU3Z28yemZocUhRNnFOdVJhREQtZGdUaWRMNlRqS1NBODcyS3ZMTG8zc0ZtendRRnBsRkdIR0hGcUhiSjJZNjVXdXV2d19ZMkd6SDd2VDhUdzd2V3c2dVU5RW16OThLRk05X01wQnE4?oc=5",
-   "summary": "Relatório dos EUA aponta Brasil como alvo do Irã SpaceMoney",
-   "date": "2027-01-02T07:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
    "lang": "pt",
    "region": "brasil"
   },
@@ -5652,18 +5632,6 @@
    "region": "brasil"
   },
   {
-   "id": "ff262aad200b2bcd",
-   "title": "Guerra de liminares: Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
-   "link": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
-   "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda não há uma data para o encontro. 🔎A Comissão de Regimento é formada pelos ministros Luiz Fux (presidente), Alexandre de Moraes e Kassio Nunes Marques. O colegiado é responsável por emitir pareceres sobre as propostas de alteração nas regras internas. Após as manifestações, as sugestões deverão ser aprovadas pela maioria dos membros da Cort",
-   "date": "2027-01-02T12:47:58Z",
-   "publisher": "g1 Política",
-   "feed": "g1 Política",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "b7b3d4f708318bda",
    "title": "Ataques dos EUA e Israel ao Irã provocam reações pelo mundo; países pedem fim da escalada",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/02/ataques-dos-eua-e-israel-ao-ira-paises-pedem-fim-da-escalada.ghtml",
@@ -5753,18 +5721,6 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
    "summary": "Middle East ports order vessels to leave after Iran threats Reuters",
    "date": "2027-01-02T12:19:43Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "e1efb28b8a8fda05",
-   "title": "Airlines cancel flights after US-Israeli strikes on Iran",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
-   "summary": "Airlines cancel flights after US-Israeli strikes on Iran Reuters",
-   "date": "2027-01-02T12:16:52Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -6036,18 +5992,6 @@
    "region": "brasil"
   },
   {
-   "id": "97ce8c8fe9eb5e48",
-   "title": "Smoke rises from US embassy compound in Iraq after reported strikes",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlNjamdBeUhiS2dEakZWSXdpTkxNMUJSc3NQYzlWejFZQVh3VndlV1NhX0l0YUFpRExrc3VMNndLMUREeDlxQ2syTDZZUnd0c2dLT050bEhKSmFlbjBsaTFfQXZqMkFid0g0WC1iOEJYdlBwc0UtODF2cld5RG9va0R3OFg?oc=5",
-   "summary": "Smoke rises from US embassy compound in Iraq after reported strikes Reuters",
-   "date": "2027-01-02T12:20:37Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "d6d12505463d2274",
    "title": "Jobs and housing construction data dominate the first week of 2026 in business",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVDd3blEyWE9FbmFkUi0ySmVUelZ4TW1qY2QtUWJsbWdNakx2bm52UW5OakdFNmFMLTdENHN6MktsTmlCT0J2Zm1GT1ljSklpNFAza1VxOWZ5Q0Nkc2x1MGl3LXI5RnBpenJHY2ZJY1EzMmtkX09ZMDhUZmxqd3FISjVZZFJDelBpRmJKcmFfYmlGUlF1MFlwUWFST09yMUc1RlBzZg?oc=5",
@@ -6103,18 +6047,6 @@
    "date": "2027-01-02T14:15:00Z",
    "publisher": "MarketWatch",
    "feed": "MarketWatch",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "86d597e823c73927",
-   "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
-   "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
-   "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
-   "date": "2027-01-02T14:03:11Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -6360,18 +6292,6 @@
    "region": "brasil"
   },
   {
-   "id": "ecfc2851553d5d36",
-   "title": "Inmet alerta para tempestades em ao menos 24 Estados neste sábado",
-   "link": "https://www.infomoney.com.br/brasil/inmet-alerta-para-tempestades-em-ao-menos-24-estados-neste-sabado/",
-   "summary": "Enquanto parte do País está sob alerta para tempestades, o Inmet mantém um aviso vermelho, que indica grande perigo, para uma onda de calor em áreas do Amazonas, do Pará, de Roraima e do Amapá The post Inmet alerta para tempestades em ao menos 24 Estados neste sábado appeared first on InfoMoney .",
-   "date": "2027-01-02T13:54:26Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "c06121b44274cd8a",
    "title": "Rússia e China condenam ataques de EUA e Israel ao Irã; UE vê ameaça à paz e estabilidade global",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeXJQOFV5RVgzM0JKLUlGbjFFdnJFV2VGRUZnQzFmOEQwV1l5eUJGTzlVZ3JNTm54amNxeEVsTnpZN0JWQTNCZ3ZFNkhmU3RNbFRsOVRXMEJkbC04dXZpOV9TZnpoM0hCUjM1T1ZNQzluN211aW5xTWV3aUVKUFVzLXE5Yld1cGpmTWlfc0M1U1pkWXVWNUszSFExTUlFczVseHFadm5SSDFmRHdwMy1ua0NLVFMyWmw2eEhlbGlrLWJsYk8xZ014M1YwRWFMNVVNSlhxQWVlbll4VHRz0gHrAUFVX3lxTE5VeGJibmVaVGJxMVhCVjhrVVFmQkJDWnlUYnFFWkxyYzlQM0Y2dFZWOE5yUW1QZUtzeVNEcUxPQ1ZzaE8yNTk3ZlBIYUloS3AwdGRFYUhNRlFWdDR0YVM0eXBlMy1BU3QxeldSMkxDVUU3Rm85OGx6dnBvUDZXZ1diNHhvbzFTN2NOdW1zTWVKOVlwNWtpb2c1SFpqTHo3amVPZ0hfWXUzSmRjTFhZT0ZMTG5ibFN5dmtCT1liX2FQMHd3TVhWS19qUG53SGR6REVYaWF5aEdNZk5nT19wek9Hd1dzWnJJRXdjOUk?oc=5",
@@ -6420,18 +6340,6 @@
    "region": "brasil"
   },
   {
-   "id": "cf36ceb9c624f641",
-   "title": "Análise: Recrudescimento da guerra no Irã desafia Trabuco antes da posse",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ3NJSEdFUE0tZGNXRlQ4czAyWG5md0xKUmdLN3ZZeFhwaXhPYjE4bHNtOWQ0THRfOUVWR2VveHU2SHY3SnpOcjdlVUVRY1FVU3F3c3RweFR4OUpFNGhPeXZQQmkycVJ0Nk9fRzZ2akFpVkY3VjZvZUZVWEw5dDA1akNIUHFmYkFNaTNmb1J5ZHRsYlNrQm5QTWlTUmJhcktQODY3VW9CSnhNRXpIczlGSTZNM0RzNFdlZWlYLUNHTFJqN19fMkHSAdQBQVVfeXFMTWVwdS1jRHhGdnBNUTYzY19JcUdpYVFVeXc3ODlXdkd6dUNHRThlejk1WEd6NzB0c2tlNS1mY3dNRG9yYlZlZDUwZ3V2NnVuWWN5QVVtQmR3bTB0U2ExNXhUYWlBa285SzREekgzNmk4YnlHSWJFajRRdlByVHJnOVBnTGFnSDlGTFhVTTlKMWJoTHRkUzBVc2Y3b3VDdGd1WmhBeWFOdzI1WDBaSVJNWlpiaWdYeDg3b3VocEh2c2pDZUZnVUpEcUVEQk5Zam51SkpHZzU?oc=5",
-   "summary": "Análise: Recrudescimento da guerra no Irã desafia Trabuco antes da posse Valor Econômico",
-   "date": "2027-01-02T15:04:09Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "0675696a737ff19c",
    "title": "ANÁLISE: Busca por legado, Epstein, política interna... As razões que levam Trump a apostar na guerra",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSWw1dDNWOFJzWU1xZzQwY3kzcFRmTlJoWW9yNm9jdG0wUzhDMzFZTHczU3JOODE3LUpERFhMVHJIN0QtNWlMQVRKVU5kVFRxUTVyUDdIYjRsYk43R1JKV1c4WldCaklqdG56SGNrRlJsVlQxdVhCVWJqelpWUkJvbkR2YjFPb21BR2NqdUlvZG03UnpqSUtTOGVnTUpWNE9wVHpDRDNFNWxWQVlDZnRITEJEVHpqVWhvRGtBQ19FVkJTalBDY3dqRGJXc014VWFiVjdIY2hVUGowYy1jUjZJYdIB7wFBVV95cUxQSkFaRzR6Ri14X05oQUNlN0lNZ0FRbEl6bUxKa1VyMzEyTzFSajVVeDlVY2ROVjZkNHdrV2tWWVN4dGRvd0hTQXcwbEdmWVBRMG85T2xFcHEwTEZPNEg1M3E4S1NrZGVTaUo2ZzhENkpPbHFMZ0NCcHBTQXdmZUg0M2VKaDhLU1MzcUhtQmx6QWtvTFJOMXNITjhpQ2xqNWtKR1ZXZmlWT2dZOXA4aFAwZXdZVE5UcWEtU0U1dGN5MlhJN1QwQjFlQzI3dTBjUWVPSkJIYmVUXzFsN0hoS0dCSGVWQlBuTzhwYXdqb0VFSQ?oc=5",
@@ -6452,18 +6360,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a1e4b527f72ae409",
-   "title": "PE Histórico Antes de ser elevada à categoria de município, Araripina era distrito de Ouricuri e tinha",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xZTU5c2hfWVlPMWdkTVRqNkJISHQ2a2oxejVJYjRiaENlSDhnM1d6cVdkejI2ZTdaTnloQ1lkcEY0Y2VIeUtiUHFURTFFajRtRS1yVXJnNjlibEhvRXhxNEJzOXd2VWZ0SUlid3NWYWhQY2N0c3k2bEp6Zko?oc=5",
-   "summary": "PE Histórico Antes de ser elevada à categoria de município, Araripina era distrito de Ouricuri e tinha IBGE | Biblioteca",
-   "date": "2027-01-02T13:36:35Z",
-   "publisher": "IBGE | Biblioteca",
-   "feed": "Governo federal/BC/IBGE (via Google News)",
-   "tier": "A",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6528,35 +6424,11 @@
    "region": "brasil"
   },
   {
-   "id": "4f84e669ba04b5c2",
-   "title": "El-Erian alerta para risco de recessão global",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjFkd0hHRmh4S2VhWW9jYi11S3cwb3k3Sy1TTG1VWTV2TUJ0czA4cmhxMjZpT2dDR2x0SWxmN1NOUzZrXzdJMV9kSW80VTFLVm5lWE44VDNSWmkzYkJjd21XWlBpWDZZeXJBYzFnWFRCbXk0enkyTG1uS2xZcU1lMHFKc1UxM2p3elBFaFNsbThNQQ?oc=5",
-   "summary": "El-Erian alerta para risco de recessão global SpaceMoney",
-   "date": "2027-01-02T14:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "59550a4c89edb307",
    "title": "Dezembro tem US$ 1,54 bilhão em saídas de ETFs de Bitcoin",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUlR5MlRUMHYzSDI4aUZpdjRrX245SXRKWlFLRWRHbEEyYkhNYXB5NVB4S2pSWFg5dFc5SFNoVXRsdDFWWVEweng0NTlWX2haYW45WF9TYlJyMXZqNXhybTc0QXNHVnlONUZOWU5KVDlxaTBKZDdIUEpjWEs0ejNNY2IwWFY?oc=5",
    "summary": "Dezembro tem US$ 1,54 bilhão em saídas de ETFs de Bitcoin SpaceMoney",
    "date": "2027-01-02T14:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "a776c5c9abdc644f",
-   "title": "Pools de privacidade em risco e licenças MiCA na Letônia",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGdkOGFsY1l1dWNvc1Z0WW9pOWJZVXFkUmtxWVg2SVZnTUZaU0w0bHFnTDRvNlVuRDdIWkFQX0Y3T3R6WE9qTUZqUjVVdDdyRGxPVmdFcWxfRExjcmpCRWxGbUNRREh4SEZPMnJQbktLSGd3QUxJM0VISTFWeFJVYVA1ZFI5M0hTZzYwNld1MGdCcjRPTWpLYXln?oc=5",
-   "summary": "Pools de privacidade em risco e licenças MiCA na Letônia SpaceMoney",
-   "date": "2027-01-02T14:58:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6605,18 +6477,6 @@
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnh2UGVyVy16djg2dVVUZXNOY2QtNGtTeE1GVVc2MlcyT0hqWXp3Tjc2REg2a3ZVRlp0MzRYZnJobjhzSHo2OFhwc0NLR2xtakM4WlR1WUNyWUdfcUdzUXN0UVI2Qjh5dzRaVEswNHVQSk40WmU1UTlaMlBkMHVPbkM1ZFo2Ul9JcmEtSXVEWHZBMUVSOWxJ?oc=5",
    "summary": "Debate sobre desaceleração da IA tem respostas distintas SpaceMoney",
    "date": "2027-01-02T14:17:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "905cd84d446cb835",
-   "title": "Inmet alerta 24 Estados para tempestades e onda de calor",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2lNWk5PaEZjSEdzcU43OTZ0cnFmb2RpWUVMSFlPazNfZ1VULWZUdlVWOW5NME1XRkxKbGRldThNTlZ6RFJNUkZWdkEzZXl5MXdyRHFialpWbGxVREwwdmhKUkg5NTNMbFhtak9vcFVZSEttelJvZ1JuS1JSU2U5VWdkRnVrMmFqQkk0Q3NoT0R3UTg?oc=5",
-   "summary": "Inmet alerta 24 Estados para tempestades e onda de calor SpaceMoney",
-   "date": "2027-01-02T14:21:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6744,18 +6604,6 @@
    "region": "mundo"
   },
   {
-   "id": "e07ed40b99d67d66",
-   "title": "Against Colorado, Oklahoma State eyes rare win in conference opener",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTE9hYnM2ZjJEUU5zVkUweTVYZUFTVkEweHVWQTdVM1JzWnFTRVhPNWZkTGZ1Nko2cy1IMXg0U045b1M2SXFQQ2d6RzNuTmFNV2xza0NIaTQ5dU13cmE4NVlZdXdFUXVkQWwxOW9idjRJcnJENHNnQWFIQUR0cExuU3NVUGN5dmkxQjFCYi1oaFhOUXBNS1NpYk9MWllrMktVU0xCMHU2STZXZXJucUlpLUpHMXFMS0QxU2lCTEJySQ?oc=5",
-   "summary": "Against Colorado, Oklahoma State eyes rare win in conference opener Reuters",
-   "date": "2027-01-02T14:57:30Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "249888bc4a700fc3",
    "title": "Cyprus intercepts aerial threats amid Iran conflict, orders evacuation near UK air base",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRklHQVB5MXVZcWpPXy0tN0FJVkY4djdBdEdheEoxWEpNTnFjQ2xvYnJORnZHUHJNZVJaNHJiOGN5STYxRng5R3dvS3dBZkhqYUs5Q0NtMnBmM2J5OHNXUHE3M19mNmlCM0s4bUM2R0cxd3Z5al9UZ2F0cjh2LV9OQktjbEFQWnJnNlJwdWhXS0g4cmVkNHNBYlVfc3BXSnlIN0plSk1sYnBTV2RIdTBFN3MxTDlOT1ZLYnBtZkRrRHdqeHdMTVV5QUNHaw?oc=5",
@@ -6785,18 +6633,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbUdHTktSM19ia2RrbVlCNmo4eHFKYzNHcjk4YzRzSlBvXzZWcFZxNHBQNXdSamxOUTlKNDA4eGZMR2xUT3ViN3gzSENtX0pjYWVsdVowVWl1M2R1RnM3WDlkY0ZyZzRSZmxQdFlMaG5UUTJKQnJ0Ql9oN0hPeTBJMVRjZWpPOGNpczRDNkZiZnZfdWR5azhacW1iLU5iQ1A1MGZiSQ?oc=5",
    "summary": "Matthew Tkachuk, Panthers set to tangle with Canadiens Reuters",
    "date": "2027-01-02T14:32:22Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "8513f7bb298bfd84",
-   "title": "Predators put point streak on line against streaking Hurricanes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3hRUE1zZEJsZlY3NXJ1UFJPZkZ1MVB0OVJwbnV4Z0RzaERXWllyMmFhTkZ2RGE3T3htVjdUTWg2dWNfWEk1eVU0T0RzQkFHVGxxdDh6SVVVOGdzcF9vcy1QYjRDQ3loQ0RpZ1g4bEJGd3Izd3VuczU0Z0JtMzREa0RZNGZJN1NDTUN5b2x6UUJtMjdXNm40eWExa2hfYTZmS1NaZXdVV0Q4bDdOSzdhWkJB?oc=5",
-   "summary": "Predators put point streak on line against streaking Hurricanes Reuters",
-   "date": "2027-01-02T14:53:55Z",
    "publisher": "Reuters",
    "feed": "Reuters (via Google News)",
    "tier": "A",
@@ -6852,18 +6688,6 @@
    "region": "mundo"
   },
   {
-   "id": "9c2862fe3fac059d",
-   "title": "Surge in heating oil prices after strikes on Iran",
-   "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
-   "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
-   "date": "2027-01-02T14:39:18Z",
-   "publisher": "BBC Business",
-   "feed": "BBC Business",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "f5f5c0116eacc00d",
    "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
    "link": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
@@ -6881,18 +6705,6 @@
    "link": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
    "summary": "US embassies and military bases among targets in countries including Saudi Arabia, Oman and Bahrain US-Israel attacks on Iran – latest updates A huge wave of US-Israeli strikes on Iran has prompted a fierce backlash with at least eight countries in the Middle East targeted in retaliatory drone and missile attacks. The joint strikes against Iran in the early hours of Saturday are a significant escalation in the conflict after a months-long lull in the war. Continue reading...",
    "date": "2027-01-02T14:56:23Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "540d7bb1796c0ccd",
-   "title": "Scores of Middle East flights cancelled after renewal of attacks on Iran by US and Israel",
-   "link": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
-   "summary": "Travel to and within region hit by resumption of hostilities with airports facing significant levels of disruption US and Israel attack Iran – latest updates The fresh wave of US and Israeli attacks on Iran has caused significant transport disruption in the Middle East at one of the busiest times of year for the region. Airlines have cancelled flights to and within the region, and some of the Gulf’s largest airports are facing disturbance after the 10-month conflict erupted once again . Continue reading...",
-   "date": "2027-01-02T14:38:38Z",
    "publisher": "The Guardian World",
    "feed": "The Guardian World",
    "tier": "B",
@@ -6924,18 +6736,6 @@
    "region": "mundo"
   },
   {
-   "id": "d38117f5913870db",
-   "title": "Israeli strike on vehicle in Gaza City kills two Palestinian",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-01-clip-palestinians-killed-in-gazacity?traffic_source=rss",
-   "summary": "An Israeli strike targeted a vehicle at the al-Sina&#039;a intersection in western Gaza City. Palestinian media reported.",
-   "date": "2027-01-02T14:48:11Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "9fde12bd5e5ad6b6",
    "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
    "link": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
@@ -6948,55 +6748,127 @@
    "region": "mundo"
   },
   {
-   "id": "19f63f9b26ddad63",
-   "title": "Iraq’s US embassy targeted in Iranian drone attacks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
-   "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
-   "date": "2027-01-02T14:35:18Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
+   "id": "a40a233288a9223c",
+   "title": "Primeiro eclipse de 2027 acontece em 6 de fevereiro; veja o calendário",
+   "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/primeiro-eclipse-de-2027-acontece-em-6-de-fevereiro-veja-o-calendario",
+   "summary": "O ano de 2027 terá cinco eclipses, sendo três da Lua e dois solares: um deles, total. A previsão é da Nasa, a agência espacial americana . Eclipse é um fenômeno astronômico que acontece quando um corpo celeste atravessa a sombra de outro. Notícias relacionadas: 2026 em imagens: veja fotos que marcaram o ano . Acidente com lanchas deixa pelo menos dois mortos em Búzios (RJ). Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro. No caso da Terra e da Lua, há eclipse solar quando a Lua fica entre o Sol e a Terra, projetando sua sombra sobre o planeta e bloqueando total ou parcialm",
+   "date": "2027-01-02T14:42:00Z",
+   "publisher": "Agência Brasil",
+   "feed": "Agência Brasil",
+   "tier": "A",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "5ae40c6cc7ddccd9",
+   "title": "Lula distribui as cartas, mas esconde o jogo da sucessão",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2027/01/lula-distribui-as-cartas-mas-esconde-o-jogo-da-sucessao.shtml",
+   "summary": "Conhecido por não deixar que viceje a grama da concorrência ao seu redor, Luiz Inácio da Silva ( PT ) plantou um matagal de possibilidades em torno de si, na composição do ministério do último mandato. Leia mais (01/02/2027 - 12h20)",
+   "date": "2027-01-02T15:20:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
    "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d4485e7b0723ad0e",
+   "title": "BRB segue com Pix fora do ar pelo 4º dia após ocorrência de segurança",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQenltOHpPcGg3eHVZd2FTZVZpXzhFOUF3Nmt2cW1FRHl2dmMwNGFDeHBocG9Tb0l3eDhmWjd1eDROTVdkSWxKY09wRjZZZTBQMEpLaFBtZUFhWmliVmRSR3p4MWVta2hOa3p6U3VxaDZsUEFncUlBaDhCcW1hd3g5RDNSVTdMWkU0bmtzU1NIZE15MzdnVjFDeGItTzdwUHQzb1RNOWRqUEtOU1hNMGQ3VWFEd3IycldoV0U0NzJtZ0xOdE9OLUHSAdQBQVVfeXFMT3IxQ3lpM2lURTE0NUVDQzQ5RU9NMDBUSjdSSzJTYmE5aVZTR2V1Q0dNRjVJcmg0bmRWaVVRcW1DX1h4Tko5REUtOTFmNGpCajd4ejdCNmdlOGFnb3Uyb0RsM3dHWmV0Nkl5ejdoSDFJbEFiOFFGYncwYlZjbGJKX2JXYmw4LTFLdmxxUVU1b01UTVNDMnBlQkhPQUI0WmlYTFlTMmthRjgwU05VMFdQSHJsU1phZUt5Qm16RUc0TlpwdEtXVy1VOFEwUlBDZ2Z1VGRLRTg?oc=5",
+   "summary": "BRB segue com Pix fora do ar pelo 4º dia após ocorrência de segurança Valor Econômico",
+   "date": "2027-01-02T15:15:01Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "64e1b5f3595c0a8d",
+   "title": "Tesla bate recorde anual de vendas e reverte dois anos consecutivos de queda",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlJrMDVRZmJVUXUtRjFWeGg4T1B1TkdfY2x6bkVzQURFRkN0OU15bTN0bWFKUUJlRS14aDJVb05NVzRLUG0tTXN3aFljYVpjRjYwQnBMRjVwWmNnLXRxWkswdHhpSl9kUm9hNkVRaW9mNUZaMGNfbk5qbXVrVm8xUHh4Mmhsa0tOaXRza3J0cndVQ2M3a0RlbGJFYkUzTzNfS1ZKOWdGamFNYktKZm9iWDhRYzhBY1E1NE00QkJXZEx3djBBSnMxTWhJNXJBeWfSAd4BQVVfeXFMUExhcHF5WnlqM3VYZ0JDZUZSVjRHbkFuTmtsVXdRNkZFMERyUGtabm9HaUVRVlduX21HM1pONVNtT1hGWkhZZzRxV1AzdHhSUHE0NEdYbEZkNG50bUtHeUo1NzhjRmVFdktfdVM5US1uZWk5b01GSC1HSG9xVnd5bXZlVkxWeUhRMXUwN1ZXbWV4ZkhXOHFJd1NnSjNXTXg5al9ucE9GTlNKSUhoaU1ZYjBaS0loaDA0R2Vld1RhODBBSWJGQU5HTnhSakpJcW1FVkJONzhtT3ZNQUlFNjR3?oc=5",
+   "summary": "Tesla bate recorde anual de vendas e reverte dois anos consecutivos de queda Valor Econômico",
+   "date": "2027-01-02T15:11:25Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "416f3e29b6ed4707",
+   "title": "Trump acusa democratas de apoiar o Irã e promete guerra ‘até atingir objetivos militares’",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWmdENFYwNm0tMzBfcWtreHBfa1Nrcnd4azR1R2NBbFp0VzIyYzZkLU1JOTBwYmhrUGI5LWxiMGdxVHRKSW1vRi1IdUZOd2tKN0R5Z09zOXU0eEJTYS1PY0ZZYk9YdnZ1NXFBbnVXZEtBckNYbzhKOTR1MGhXU3Fob3REcWhLZjhOMzgtTlAyWXVILWRXWGFmZGlCcHhEcVdKZmZwSGtWYmRIMHNqc1ppZWtvSFExOG12VzZZaWtJVWRKUXVvM28zcDU2TjRzcXduaUdoLWhSc9IB5gFBVV95cUxPb2xqdVZPNnhGSE1Va19iZlNmenUtUW5kTEt1Z0RScUJ3a2NOdEdRSzE0dVlGQW1NdDV3MklObkswaTN0MVVPazdyZGdTSk1GWnFPUUYzWU1XaEg2T3lQOWdoTlI0cThJZkM2WWQtWElBN0tJWW03VmhSamRxRWtvZmVuY2F4SFM4MVpGc3pPRlpRVGZ0by1xcFZ4bGgtQTBFalQ0QWJBZDg5SFNWNHNtTWJPeGI1Mjh3Um93NHlRd2kxNE56Q3luc1ZFcjFMelFUZk1PU0JBejloTWl6QVFsZzJOSEVQUQ?oc=5",
+   "summary": "Trump acusa democratas de apoiar o Irã e promete guerra ‘até atingir objetivos militares’ Valor Econômico",
+   "date": "2027-01-02T15:21:41Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d30545ca3e821eac",
+   "title": "BRB terá PDV e corte de gastos, diz governadora do DF",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdW1mT2M1R1V1V09JRUN4dXc1eEhBSG56dEVYQnMxZXBxOGVVSzRkM0p6Skw4eUo5a0d3VTZlTEF3b05Ub2xjRDlEcGd1aklWSmFhM1Jmc3AxMG1qYzZ5WXgyTkw1NTZobGNzZlI0ZkdwR2JrUDZvNGtGTkdGS3dEcTBlOWo?oc=5",
+   "summary": "BRB terá PDV e corte de gastos, diz governadora do DF SpaceMoney",
+   "date": "2027-01-02T15:25:55Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "35d16e697e13b8e9",
+   "title": "UE alerta que escalada no Oriente Médio ameaça a paz global",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM044MUVhOGdlTWZhYTJpTDBWOTNVRGFBc3pKVlhQdEdtOUVHTDM1bkFTc0VNVFRqemJYYXVWaFd5V2RNLWMtTWczODVKSGxMekZkSEc4WDVwenRkOGNyeFR1STNtVWRYX0VzaGd5R2Z0RTZ4VHhjbmRqeXpDa0xhb3k0MHdVZ3E2M3NzT2Q4WVZMNjJpX053?oc=5",
+   "summary": "UE alerta que escalada no Oriente Médio ameaça a paz global SpaceMoney",
+   "date": "2027-01-02T15:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8d5b896cac0f4a55",
+   "title": "PepsiCo, Inc. (PEP.O) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kbkMwTDdIZzFuS3NZUTNPMkkxeTRDcjBTY2VGMjZBS056VWZtT1RWOGNhandzVnA1Z2c3NnM4MjdZVlR2MUo5U1FzbTFEWHVVRTUtNVA5S3JKMV9M?oc=5",
+   "summary": "PepsiCo, Inc. (PEP.O) | Stock Price & Latest News Reuters",
+   "date": "2027-01-02T14:27:06Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   },
   {
-   "id": "505d2204c1600509",
-   "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
-   "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
-   "date": "2027-01-02T14:29:26Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
+   "id": "206377fcf6266d03",
+   "title": "No rest for Wild in encounter vs. Blues",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1BDTUtuTS1UOG95X3MxMXBIX2hHNzAwOHdZRF9iY045NENxc2pBMGZmTjFxZ0dVRkdXMVEwajFHdFpxdE1TZm9PNlIwNFNxR1BTVnVKb29JVVZJSGs4anUwYTJ6T3pGZ2hHazNqTkZHUGRkN3dGWlh6ZEN4ZDJRMmZsTlYzYjdaTE9F?oc=5",
+   "summary": "No rest for Wild in encounter vs. Blues Reuters",
+   "date": "2027-01-02T15:15:24Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   },
   {
-   "id": "1ca0eaa6c5b62f39",
-   "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
-   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
-   "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
-   "date": "2027-01-02T14:25:09Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "cc3949190c915828",
-   "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
-   "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
-   "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
-   "date": "2027-01-02T14:25:03Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
+   "id": "fcb3c7fe0199b208",
+   "title": "Draco Evolution AI ETF (DRAI.N) | Stock Price & Latest News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBDUHhocXJiN1hMaGlhOXpocTVNUjhPd20zZ2xNaWNXOTV5S3hOWk4wU1FSR21GM0lHaXZEV0MwNThvVU9CYzlxV1NWNjdENXYwaVZHYXhQRUg?oc=5",
+   "summary": "Draco Evolution AI ETF (DRAI.N) | Stock Price & Latest News Reuters",
+   "date": "2027-01-02T13:05:45Z",
+   "publisher": "Reuters",
+   "feed": "Reuters Markets (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-02T15:19:09Z",
+ "ultimo_ciclo": "2027-01-02T15:30:53Z",
  "rejeitados": [
   {
    "em": "2026-12-18T19:21:11Z",
