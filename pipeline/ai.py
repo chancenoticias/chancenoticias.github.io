@@ -32,6 +32,7 @@ class Gemini:
         self.uso = uso
         self._ultima = 0.0
         self.groq_key = os.environ.get("GROQ_API_KEY", "")
+        self.or_key = os.environ.get("OPENROUTER_API_KEY", "")
         self.cf_token = os.environ.get("CF_AI_TOKEN", "")
         self.cf_conta = os.environ.get("CF_ACCOUNT_ID", "")
         self.cf_modelo = os.environ.get("CF_AI_MODEL", "@cf/openai/gpt-oss-120b")
@@ -52,10 +53,10 @@ class Gemini:
         # gh41 = GPT-4.1 e gh4o = GPT-4o (GitHub Models, ~50 pedidos/dia cada); gh41m = GPT-4.1 mini (~150/dia).
         # O GitHub Models é grátis pelo próprio token do GitHub Actions, mas aceita só ~8 mil tokens de entrada.
         # ml = Mistral Large e ms = Mistral Small (plano grátis Experiment: contexto grande, ~1 pedido/s)
-        "revisar":   ["flash", "ml", "lite", "cf", "gh41", "groqf"],   # qualidade acima de tudo
+        "revisar":   ["flash", "or", "ml", "lite", "cf", "gh41", "groqf"],   # qualidade acima de tudo
         "realidade": ["flash", "lite"],                               # busca do Google só existe no Gemini
-        "redigir":   ["lite", "ml", "cf", "gh41m", "groqf"],
-        "ampliar":   ["lite", "ml", "cf"],
+        "redigir":   ["lite", "ml", "cf", "or", "gh41m", "groqf"],
+        "ampliar":   ["lite", "ml", "cf", "or"],
         "atualizar": ["lite", "ml", "cf", "groqf"],
         "verificar": ["lite", "ms", "cf", "groq"],
         "triagem":   ["ms", "groq", "lite", "cf"],                    # classificação: Mistral Small poupa os demais
@@ -75,7 +76,7 @@ class Gemini:
     def _marcar_fora(self, prov, erro):
         from datetime import timedelta
         e = str(erro).lower()
-        diaria = ("exceeded your current quota" in e and "per minute" not in e and "perminute" not in e and "[cota por minuto]" not in e) or "per day" in e or "daily" in e or "neurons" in e
+        diaria = ("exceeded your current quota" in e and "per minute" not in e and "perminute" not in e and "[cota por minuto]" not in e) or "per day" in e or "per-day" in e or "daily" in e or "neurons" in e
         if diaria:
             agora = now_utc()
             # Gemini renova à meia-noite do Pacífico (~08h UTC); Cloudflare e Groq à meia-noite UTC
@@ -100,7 +101,7 @@ class Gemini:
     def _configurado(self, p):
         return {"flash": bool(self.key), "lite": bool(self.key), "cf": bool(self.cf_token and self.cf_conta),
                 "groq": bool(self.groq_key), "groqf": bool(self.groq_key),
-                "ml": bool(self.mistral_key), "ms": bool(self.mistral_key)}.get(p, bool(self.gh_token))
+                "ml": bool(self.mistral_key), "ms": bool(self.mistral_key), "or": bool(self.or_key)}.get(p, bool(self.gh_token))
 
     PEQUENOS = ("groq", "groqf", "gh41", "gh41m", "gh4o")  # aceitam pouca entrada: material precisa ir enxuto
 
@@ -198,6 +199,8 @@ class Gemini:
                     r = (self._ask_cf(prompt, system, want_json, temperature), [])
                 elif prov in ("ml", "ms"):
                     r = (self._ask_mistral(prompt, system, want_json, temperature, prov), [])
+                elif prov == "or":
+                    r = (self._ask_openrouter(prompt, system, want_json, temperature), [])
                 elif prov in self.GH_MODELOS:
                     r = (self._ask_gh(prompt, system, want_json, temperature, prov), [])
                 else:  # groq (qualquer modelo, tarefas curtas) ou groqf (só os fortes, para redigir e revisar)
@@ -259,6 +262,52 @@ class Gemini:
         return self._groq_lista
 
     FORTES_GROQ = ("gpt-oss-120b", "kimi-k2", "llama-3.3-70b", "qwen3-32b")
+
+    # OpenRouter: só modelos ":free" (50 pedidos/dia na conta, 20/min). Ordem de preferência por qualidade.
+    PREF_OR = ("deepseek", "qwen3", "kimi", "glm", "gpt-oss-120b", "llama-4", "llama-3.3-70b", "gemma-3-27b", "mistral")
+
+    def _or_modelos(self):
+        if getattr(self, "_or_lista", None) is None:
+            lista = []
+            try:
+                r = requests.get("https://openrouter.ai/api/v1/models", timeout=30)
+                ids = [m["id"] for m in r.json().get("data", []) if m["id"].endswith(":free")]
+                for pref in self.PREF_OR:
+                    lista += [i for i in ids if pref in i and i not in lista and "vl" not in i and "coder" not in i]
+            except Exception as e:
+                log("OpenRouter: lista de modelos indisponível:", str(e)[:100])
+            self._or_lista = lista[:3]
+            log("OpenRouter: modelos grátis em uso:", ", ".join(self._or_lista) or "roteador openrouter/free")
+        return self._or_lista
+
+    def _ask_openrouter(self, prompt, system, want_json, temperature):
+        msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+        mods = self._or_modelos()
+        body = {"messages": msgs, "temperature": temperature, "max_tokens": 8192}
+        if mods:
+            body["models"] = mods  # o próprio OpenRouter tenta o seguinte se um falhar
+        else:
+            body["model"] = "openrouter/free"
+        try:
+            r = requests.post("https://openrouter.ai/api/v1/chat/completions", json=body, timeout=180,
+                              headers={"Authorization": f"Bearer {self.or_key}", "X-Title": "Chance Noticias",
+                                       "HTTP-Referer": "https://chancenoticias.com.br"})
+        except requests.exceptions.RequestException as e:
+            raise AIUnavailable(f"OpenRouter sem resposta: {e.__class__.__name__}")
+        if r.status_code != 200:
+            raise AIUnavailable(f"OpenRouter HTTP {r.status_code}: {r.text[:300]}")
+        self.uso["chamadas"] += 1
+        try:
+            d = r.json()
+            if "error" in d:
+                raise AIUnavailable(f"OpenRouter: {str(d['error'])[:300]}")
+            text = d["choices"][0]["message"]["content"] or ""
+        except AIUnavailable:
+            raise
+        except Exception:
+            raise AIUnavailable(f"OpenRouter: resposta em formato inesperado: {r.text[:200]}")
+        log("OpenRouter respondeu com", d.get("model", "?"))
+        return extract_json(text) if want_json else text
 
     def _ask_groq(self, prompt, system, want_json, temperature, forte=False):
         """Tenta o modelo principal do Groq e, se o pedido passar do limite por minuto (413/429) ou o modelo
