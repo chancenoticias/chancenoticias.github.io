@@ -262,6 +262,13 @@ def _token_cf(v):
     return m.group(1) if m else ""
 
 
+def marco_coluna(iso):
+    """Data e hora de Brasília em que a análise foi fechada (ex.: 01/01/27, 18h09)."""
+    from datetime import datetime, timedelta
+    t = datetime.fromisoformat(iso.replace("Z", "+00:00")) - timedelta(hours=3)
+    return {"pt": t.strftime("%d/%m/%y, %Hh%M"), "en": t.strftime("%b %d, %Y, %H:%M") + " (Brasília)"}
+
+
 def build(artigos, max_home=80):
     site_url = os.environ.get("SITE_URL", "").rstrip("/") + "/"
     adsense = os.environ.get("ADSENSE_CLIENT", "")
@@ -360,6 +367,7 @@ def build(artigos, max_home=80):
     for c in colunas:
         if c.get("status") == "publicada":
             outras = [o for o in publicadas if o is not c][:5]
+            c["marco"] = marco_coluna(c["publicado_em"])
             render("opiniao.html", c["url"]["pt"], "pt", "../", c=c, outras=outras, rascunho=False)
             render("opiniao.html", c["url"]["en"], "en", "../../", c=c, outras=outras, rascunho=False)
         else:

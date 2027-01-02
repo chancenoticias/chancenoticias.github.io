@@ -208,7 +208,9 @@ def gerar(c):
     os.makedirs("static/ig", exist_ok=True)
     caminho = f"static/ig/{c['slug']}.jpg"
     bg.save(caminho, quality=90)
-    partes, cab = [p["titulo"].upper(), "", p.get("linha_fina", ""), "",
+    from datetime import datetime, timedelta
+    _t = datetime.fromisoformat(c["publicado_em"].replace("Z", "+00:00")) - timedelta(hours=3)
+    partes, cab = [p["titulo"].upper(), "", f"🕒 Análise de {_t.strftime('%d/%m/%y, %Hh%M')}: até esse momento, esta é a nossa leitura.", "", p.get("linha_fina", ""), "",
                    "📌 Siga @chancenoticias: análise geopolítica todo dia às 19h40.", ""], None
     for par in p["corpo"]:
         if par.startswith("## "):
