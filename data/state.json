@@ -1,8 +1,8 @@
 {
  "uso_ia": {
   "dia": "2027-01-02",
-  "chamadas": 70,
-  "com_busca": 4,
+  "chamadas": 78,
+  "com_busca": 6,
   "por": {
    "triagem|groq": [
     55,
@@ -10,9 +10,9 @@
     162877
    ],
    "redigir|lite": [
-    6,
-    99972,
-    23130
+    7,
+    146652,
+    27468
    ],
    "mesmo_fato|groq": [
     1,
@@ -20,19 +20,24 @@
     20
    ],
    "verificar|lite": [
-    1,
-    8508,
-    1665
+    2,
+    23283,
+    4264
    ],
    "ampliar|lite": [
-    1,
-    34501,
-    2729
+    2,
+    70223,
+    5861
    ],
    "triagem|lite": [
-    2,
-    27616,
-    6224
+    4,
+    76513,
+    36203
+   ],
+   "mesmo_fato|lite": [
+    1,
+    4880,
+    20
    ]
   }
  },
@@ -5600,21 +5605,37 @@
   "74c69e453201d5a7": "2027-01-02T11:17:55Z",
   "b6f56f833d476b16": "2027-01-02T11:17:55Z",
   "e71eaf2efb06883d": "2027-01-02T11:17:55Z",
-  "e933cc84edc5325e": "2027-01-02T11:17:55Z"
+  "e933cc84edc5325e": "2027-01-02T11:17:55Z",
+  "905792628ecd0082": "2027-01-02T11:39:09Z",
+  "91144bd3cb0d22dd": "2027-01-02T11:39:11Z",
+  "c629c42c0b539f21": "2027-01-02T11:39:13Z",
+  "4c67da43e2528cb3": "2027-01-02T11:39:14Z",
+  "21eb29e45c3707f0": "2027-01-02T11:39:14Z",
+  "a2a85da70a219c2e": "2027-01-02T11:39:14Z",
+  "49c1e211c282bca3": "2027-01-02T11:39:15Z",
+  "747704eefd380399": "2027-01-02T11:39:15Z",
+  "ccb9477329cf0c63": "2027-01-02T11:39:15Z",
+  "6add1c698d6ccaf2": "2027-01-02T11:39:15Z",
+  "8db0cdffea5606f7": "2027-01-02T11:39:15Z",
+  "72adf2afbb36de11": "2027-01-02T11:39:15Z",
+  "a9b20bd716355fde": "2027-01-02T11:39:15Z",
+  "7d4fdfdbc4676148": "2027-01-02T11:39:15Z",
+  "8519e1b7dcea8533": "2027-01-02T11:39:15Z",
+  "be47e3a5b2598749": "2027-01-02T11:39:16Z",
+  "46f99d55ffbce6ea": "2027-01-02T11:39:16Z",
+  "c3a9a2a53048e18c": "2027-01-02T11:39:16Z",
+  "25e507ec6d08e9b5": "2027-01-02T11:39:16Z",
+  "a49ad5715379dc82": "2027-01-02T11:39:16Z",
+  "cc493e9b7d93f95d": "2027-01-02T11:39:16Z",
+  "f715de9c34fa2796": "2027-01-02T11:39:16Z",
+  "71f051e6fb39dc3f": "2027-01-02T11:39:16Z",
+  "4783396164c3e1e2": "2027-01-02T11:39:16Z",
+  "4bac051afc870eb2": "2027-01-02T11:39:16Z",
+  "7ff13cc93822155d": "2027-01-02T11:39:16Z",
+  "5f489fd89c00e3e4": "2027-01-02T11:39:17Z",
+  "5e273736c9015b54": "2027-01-02T11:39:17Z"
  },
  "pool": [
-  {
-   "id": "b17f2eb25947c9c5",
-   "title": "EUA restringem acesso da China a chips de IA após escândalo na Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSi1STVZaOUxjM2doZDM0VDlQanJ2NWRnTWdibV8wOWt5b3kwNHNpdlhKLXNvX3N1RUFDajFkWWxkZXFkWk9rejJ1ZUNUbElkZ091X0lYZ2RrTXUxbF8wSTR1X2NsdGkxbVAtdl9TSzZ1eTRJcXBCVmdHTVhqbFRaU0ZvN2k4VHZVMzFIZDNPeGhudG9KR0drVlpvaG91TGhWMDR6MmlTa2dxUmdVMnZoT0I0MXdkODNQdS1UMHFSWdIBzgFBVV95cUxOa1Y0WWlVd0dZVE15NjczMXY2dEVtQXpoTl80OWFpdDFTZjRIOHNHVTVuX3lob0d1YUFjNG4tMWhReGYzcmNSbEpIOVVHc1hnT2ZIc3YyaDNLWXh2OTVXNXZ4VUowYVlmTmJ3UnEtZjlGWVhHcjR4TGZqYTl5VnVGN0w2bE9GeDZYMzVJd0tBRFJCQnhtdkN1LUJSdVdYWGU3bExrZ2paZklDOW90YkY5WGxSV2c4am5tbWFhZEFlWHRPUkk3VUNTM24tX3NuUQ?oc=5",
-   "summary": "EUA restringem acesso da China a chips de IA após escândalo na Nvidia Valor Econômico",
-   "date": "2027-01-02T05:55:55Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "87afe893315a5f87",
    "title": "B3 reabre negociações em 4 de janeiro com Focus às 11h30",
@@ -5633,30 +5654,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjJuR3lwWDE4U1RkN25hSUk1X2N5alRmTFhqYmp2Y3FGNmJKRndxWGFFaFZweW44aFhwV0RXcFI1ZnRVVVIzVU02ZlYwZXVBb2lndGNLSkpraGU5ZG5NXzdhb0g2RVl3NmpUaWw1bVVPMnJyWGN2LTB6RkI2RVAwcHNaZkEtVEZnZWdSc2Fnb04?oc=5",
    "summary": "Tom Lee prevê Fed mais brando e alta de ações e cripto SpaceMoney",
    "date": "2027-01-02T05:37:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f294218c4bf60b5f",
-   "title": "Emendas parlamentares somam R$ 46,12 bilhões em 2026",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdExibkJnVU4yYVk4NjVhRHFHajZxaUdjdDRiYXd0VXp4UnNrVjYyM0drbUhGNWlYcWoySmVzaVd1b3FVQjB2UldZMzVLNkVqcWlxTldFMk10dXBVbEpXaXk0a0tJSlpWajBhRjh2a1ZwQ0NsTFRnc3hTMUV3ckhqYU01M1dzTXdyNDFvWGZJTDdIdw?oc=5",
-   "summary": "Emendas parlamentares somam R$ 46,12 bilhões em 2026 SpaceMoney",
-   "date": "2027-01-02T03:25:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "7c0a2dda014dfca2",
-   "title": "Pixel 11 fica até US$ 350 mais caro nos EUA",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QakF5OW9RZktPTTJaalU1c200UXBISUVHZW9SNzNsdDV3Y2NvMU5VenJobklmd1h0ZXE3dlA0d1RySmctcTFINGc1Q2hEVFJYY1hDV25nNUJKOF9tS091ZlJqWXJ5X3FlaC1wQnNlVzNuYUpRMVpqX0hqenM?oc=5",
-   "summary": "Pixel 11 fica até US$ 350 mais caro nos EUA SpaceMoney",
-   "date": "2027-01-02T03:36:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -5700,58 +5697,10 @@
    "region": "mundo"
   },
   {
-   "id": "981c7a74c7db3100",
-   "title": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
-   "link": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
-   "summary": "GWM Tank 300 Flex Carlos Cereijo/g1 Carros refletem os gostos e as preferências de seus proprietários, sobretudo nos segmentos de preços mais altos. Desfilar com um jipão pela cidade é dizer ao mundo, mesmo que de forma indireta, que o motorista gosta de aventura. O GWM Tank 300 PHEV Flex combina um motor elétrico com um 2.0 turbo que pode rodar com etanol ou gasolina. E a possibilidade de abastecer com os dois combustíveis não mudou a personalidade do modelo. ✅ Clique aqui para seguir o canal do g1 Carros no WhatsApp A reportagem do g1 testou o SUV tanto nas ruas estreitas da capital paulista",
-   "date": "2027-01-02T07:00:00Z",
-   "publisher": "g1 Economia",
-   "feed": "g1 Economia",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "88b1c9bd7b74b28f",
-   "title": "EUA acusam Irã de preparar ataques contra autoridades do governo Trump",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/eua-acusam-ira-de-preparar-ataques-contra-autoridades-do-governo-trump.ghtml",
-   "summary": "O presidente dos EUA, Donald Trump, discursa em um evento para sancionar a Lei Major Richard Star de Assistência aos Veteranos Americanos em Mar-a-Lago, Palm Beach, Flórida, EUA, em 28 de dezembro de 2026 REUTERS/Eric Lee O diretor de Inteligência Nacional dos Estados Unidos, Jay Clayton, e o diretor da CIA, John Ratcliffe, afirmaram neste sábado (2), em declaração conjunta, que o governo \"dedicou recursos substanciais\" para preparação de ataques letais contra autoridades americanas, seus familiares e militares dos Estados Unidos. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Seg",
-   "date": "2027-01-02T06:35:25Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "0df285bda0770814",
-   "title": "Agência nuclear da ONU busca informações após ataque a instalação no Irã",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/agencia-nuclear-da-onu-monitora-situacao-apos-ataque-a-instalacao-no-ira.ghtml",
-   "summary": "EUA usam 'mãe de todas as bombas' contra o Irã A Agência Internacional de Energia Atômica (AIEA), órgão de vigilância nuclear da ONU, afirmou neste sábado (2) que está buscando informações das autoridades iranianas sobre a segurança nuclear local, e ainda não recebeu resposta. A agência afirmou estar monitorando de perto a situação e ter tomado conhecimento de uma declaração da Organização de Energia Atômica do Irã relatando um ataque à instalação nuclear de Fordow. Segundo a organização iraniana, a instalação nuclear foi atacada pelos EUA e por Israel nesta sexta-feira (1º). Ainda de acordo c",
-   "date": "2027-01-02T06:23:12Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "a721abf90fcba567",
    "title": "Um papel do Tesouro chegou a subir 25% em 2026, mas perdeu até da poupança; veja qual",
    "link": "https://www.infomoney.com.br/onde-investir/um-papel-do-tesouro-chegou-a-subir-25-em-2026-mas-perdeu-ate-da-poupanca-veja-qual/",
    "summary": "Eleição levou título da euforia ao prejuízo em três semanas; ranking mostra quanto rendeu cada título e quais superaram o CDI The post Um papel do Tesouro chegou a subir 25% em 2026, mas perdeu até da poupança; veja qual appeared first on InfoMoney .",
-   "date": "2027-01-02T08:00:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "85bb67bc85180c86",
-   "title": "Esqueceu a senha do Gov.br? Veja como recuperar o acesso à sua conta",
-   "link": "https://www.infomoney.com.br/brasil/esqueceu-a-senha-do-gov-br-como-recuperar-acesso-conta/",
-   "summary": "Reconhecimento facial, validação bancária e código por SMS estão entre as alternativas para recuperar o acesso à conta The post Esqueceu a senha do Gov.br? Veja como recuperar o acesso à sua conta appeared first on InfoMoney .",
    "date": "2027-01-02T08:00:00Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
@@ -5772,47 +5721,11 @@
    "region": "brasil"
   },
   {
-   "id": "51b487c67551b631",
-   "title": "O que diz o relatório de inteligência dos EUA para legitimar a ofensiva contra o Irã",
-   "link": "https://www.infomoney.com.br/mundo/casa-branca-relatorio-inteligencia-operacoes-ira/",
-   "summary": "Documento do Centro Nacional de Contraterrorismo, aprovado para divulgação em 31 de dezembro, acusa Teerã de ampliar planos contra autoridades, bases e interesses dos EUA e aliados e modela cenários de armas químicas e biológicas em Tel Aviv The post O que diz o relatório de inteligência dos EUA para legitimar a ofensiva contra o Irã appeared first on InfoMoney .",
-   "date": "2027-01-02T07:15:00Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "92671c785179cdad",
-   "title": "Fordow atacada: o que se sabe sobre o risco de contaminação radioativa no Irã",
-   "link": "https://www.infomoney.com.br/mercados/aiea-ataque-fordow-ira-informacoes/",
-   "summary": "Agência da ONU diz que ainda não recebeu resposta do regulador nuclear iraniano e registra declaração de Teerã de que não há risco de contaminação para a população no entorno de Fordow The post Fordow atacada: o que se sabe sobre o risco de contaminação radioativa no Irã appeared first on InfoMoney .",
-   "date": "2027-01-02T06:42:16Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "eaed40d7e6f093c2",
    "title": "Relatório dos EUA aponta Brasil como alvo do Irã",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUnJmVi1uZjNZbXR5YzNRaDByYmlyTHpLU2o1R21vOVd6ZDBCRkgtOTU3Z28yemZocUhRNnFOdVJhREQtZGdUaWRMNlRqS1NBODcyS3ZMTG8zc0ZtendRRnBsRkdIR0hGcUhiSjJZNjVXdXV2d19ZMkd6SDd2VDhUdzd2V3c2dVU5RW16OThLRk05X01wQnE4?oc=5",
    "summary": "Relatório dos EUA aponta Brasil como alvo do Irã SpaceMoney",
    "date": "2027-01-02T07:19:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "59ab4b8458aa4a41",
-   "title": "AIEA busca resposta do Irã sobre risco em Fordow",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOXk3TDhiM2hHUkhQbkY5Q3p0b0V5UWJHc1RWNkN0MjlwT2ZpVE5UOEhZeG42eU5oaHhFa3NTTlNQZTBWQXYxaTFBMTBKLXhtRmowS0JILTVacE5ZaW51dzk0TVNrSExHMWU3QXZpZmxJQjU5YVdFclRSOTZwcmFqUHZNU0JpanVVWUI4?oc=5",
-   "summary": "AIEA busca resposta do Irã sobre risco em Fordow SpaceMoney",
-   "date": "2027-01-02T07:26:52Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -5851,18 +5764,6 @@
    "date": "2027-01-02T06:01:22Z",
    "publisher": "BBC World",
    "feed": "BBC World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "941fd9932b6e7d8e",
-   "title": "Nationwide lobbies UK to let building societies sell potentially risky products to businesses",
-   "link": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
-   "summary": "Exclusive: Executives said being able to offer commodity hedging products would help level playing field with banks Nationwide has been lobbying the government for changes to UK laws that would allow building societies to start selling potentially risky investment banking products to business customers. It is understood that executives have told officials that being able to offer commodity hedging products – which are typically sold by investment banks to protect businesses from price fluctuations – will help level the playing field against UK bank rivals. Continue reading...",
-   "date": "2027-01-02T09:00:43Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
    "tier": "B",
    "lang": "en",
    "region": "mundo"
@@ -5940,35 +5841,11 @@
    "region": "mundo"
   },
   {
-   "id": "4a78d1d770fbc859",
-   "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-   "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-   "summary": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
-   "date": "2027-01-02T07:00:26Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "ccc7d987da4783ac",
    "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
    "link": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
    "summary": "China and Russia&#039;s reluctance to challenge Washington is giving Trump a free hand in Latin America.",
    "date": "2027-01-02T07:00:06Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "c33b9f84840868c7",
-   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-   "link": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-   "date": "2027-01-02T06:01:19Z",
    "publisher": "Al Jazeera",
    "feed": "Al Jazeera",
    "tier": "B",
@@ -6012,59 +5889,11 @@
    "region": "brasil"
   },
   {
-   "id": "b951bf31d4fe814a",
-   "title": "Filmes publicitários de fim de ano: Apple, Caixa e B3",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb2UyUTQ2bVZacEF1dk5Sd1htVmctUmhMcnUzN3FJVy02NXZ6ZkdEcUw1QUhyeDl5YWJrV2gzT0NnUDdCbmlnMzFNRDY3UUlzYWlNOHVja0JmY1I0d2Z1TC1nM0VsTUttLURNRmROWlVlRjd3Mk01aFZjLTVwc0U1cXhsRjJ3RjQ?oc=5",
-   "summary": "Filmes publicitários de fim de ano: Apple, Caixa e B3 Live Marketing News",
-   "date": "2027-01-02T09:29:00Z",
-   "publisher": "Live Marketing News",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "072bff62d67119a3",
    "title": "Imposto de Renda 2027: isenção de R$ 5 mil estreia",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbnE4Z2tIRXpWRW9BMDQ0anlsTG1VMXJfZ0pLV2tVNjI1Q3pmMk9NZFEyYnl1Zk04bnhRNndaX2VCbmFIVlRvdzlsUndNY01ZTVUwNVVUNkVJSUJicDd1cnJGclBIYXQwRDNvWE9BckliaXpzdmVjUktQNGlkOS13akt1VGtZbXhnbjBEUkdqVQ?oc=5",
    "summary": "Imposto de Renda 2027: isenção de R$ 5 mil estreia SpaceMoney",
    "date": "2027-01-02T09:20:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "5d754aeaf9f9fd92",
-   "title": "Cavernas de Mogao: acervo foi lacrado entre 1002 e 1022",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWVlTSi12SmptT0oxcm5IVzNGSWhnZFBlMzdNWXE0R3JCUG5vSE5ZQ1RDZElNcWxyOXhmRmlYOGF2bWJZUDZsdmFCZW8wZ05OZXV3QTdxOW90dTl4V0xxXzNyaWlPbms4MTU5UEVUenU1Zzk2aWFMVWplMTYxbXlXSlYtZnI?oc=5",
-   "summary": "Cavernas de Mogao: acervo foi lacrado entre 1002 e 1022 SpaceMoney",
-   "date": "2027-01-02T10:01:33Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "6e1ebbb58fcaae52",
-   "title": "Praia Grande hoje: chuva à tarde e à noite, sol entre nuvens",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGhPSWxudlZVa3dSQ0Zxa09aT1pQMHR4c1B6V08tcnZVNUVaNXBUY3VvX2JnLWYzM0taUm91b0NmZndDZkhTNDVVbWNYWHRRZ3NtWUFGeDRmNURxQnpGWG92MzVsWlhacF9mNHdpdU95X2tRZHJWQlIzeF9mSnJqQg?oc=5",
-   "summary": "Praia Grande hoje: chuva à tarde e à noite, sol entre nuvens SpaceMoney",
-   "date": "2027-01-02T10:06:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "1004d0227c6c1eef",
-   "title": "Avião da JetBlue pousa de nariz na Flórida e deixa feridos",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQTJVNWtBUjY1NDY4SlpWR3Y3OFloYTFzMEFnYkZZc3hhYUk5WlE3dXZ1MnlvTTkzWjVLZzVGYms3NlBraEtKcXltcXpJUmlHZ3FkQ0xnZE1xQlEzTllMYmVYTEN2UDV5MFdtVlNDUFFYYXYwT2JlTDN0dkpoa2w2bDNB?oc=5",
-   "summary": "Avião da JetBlue pousa de nariz na Flórida e deixa feridos SpaceMoney",
-   "date": "2027-01-02T10:09:22Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6084,54 +5913,6 @@
    "region": "brasil"
   },
   {
-   "id": "eabe2d85c6b07cc6",
-   "title": "SpaceX pede 605 satélites para conectar a Lua",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2MwNmg2ZHhsc19KXzhpMkpBSDFUVWNvUlU4Nm1zQUNMVzhZY2NrRFIzWXRzZkZvUXI1akFEVXBYZ1hGZUd6cUxjMmppMWIzWW1wclhfQ0hzVXF5QU5qZm4zX1ZpNE1QMm5ZQlpFMGRjUHpNQy1ST3FRdGVaVEI1X1JQdExCOTJaRk1V?oc=5",
-   "summary": "SpaceX pede 605 satélites para conectar a Lua SpaceMoney",
-   "date": "2027-01-02T09:42:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "bff70f44e0b7bc51",
-   "title": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
-   "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
-   "summary": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show Drivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows. As the 12 days of Christmas count down, evidence has emerged that lords may indeed be leaping the red lights and ladies dancing past the speed limit. Continue reading...",
-   "date": "2027-01-02T10:00:46Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "bc3e4108a9980ae3",
-   "title": "Colombia’s president says strike on drug trafficking group kills 31",
-   "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
-   "date": "2027-01-02T09:48:13Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "6a481fc7b9d6001f",
-   "title": "Brighton vs Manchester United LIVE: Premier League",
-   "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
-   "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-   "date": "2027-01-02T09:32:50Z",
-   "publisher": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "tier": "B",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "8eecc4f2ea45dd77",
    "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
@@ -6141,18 +5922,6 @@
    "feed": "Al Jazeera",
    "tier": "B",
    "lang": "en",
-   "region": "mundo"
-  },
-  {
-   "id": "2ad044d882152a2d",
-   "title": "Manifestante joga tinta vermelha no quadro 'A Noite Estrelada', de Van Gogh, em Nova York",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/manifestante-joga-tinta-vermelha-no-quadro-a-noite-estrelada-de-van-gogh-em-nova-york.ghtml",
-   "summary": "Manifestante vandaliza obra de Van Gogh em NY Reprodução/X/@Voirak Um manifestante foi preso após jogar tinta vermelha contra o quadro \"A Noite Estrelada\", do pintor holandês Vincent van Gogh, no Museu de Arte Moderna (MoMA), em Nova York, nos Estados Unidos, nesta sexta-feira (1º). O homem protestava contra o apoio militar dos Estados Unidos a Israel, segundo o jornal \"The New York Times\". Céu de ‘A Noite Estrelada’, de Van Gogh, pode ter sido real, diz estudo Vídeos publicados nas redes sociais mostram o manifestante jogando tinta vermelha contra a pintura. Em seguida, ele se dirige aos visi",
-   "date": "2027-01-02T10:49:50Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
    "region": "mundo"
   },
   {
@@ -6168,42 +5937,6 @@
    "region": "mundo"
   },
   {
-   "id": "729963e8e6cf5582",
-   "title": "Escolas de negócios recorrem a professores-palhaços",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa0xZOUVmelJ3Nmlub0x6WHYyUTMxTVg5Ymx3TF9iX2xESno4NUV1TTVpbjQzeVMtUUNhc0ZkUjlidHptb0drelQ4enoyRThSbTVMbm42V0E2STVlaHdydEVHbGFjX012b1IxblkzcDRLSkwwd0hldU1aMElrSWRLOEpYRDEtdF9FMTdycnluM0duSW5ibUpZMGt4aXVYTFQzelItWVM4NWhKa3plcEHSAbwBQVVfeXFMTjNhaVlhUzdzZ0hhQVJ3RWYzTHJ1UTM4NmhvRS1tTGVKT2MxNm1DeG84UU1aN0laMmhqYWl0WjF1RFJsN3ZBSTJqZ0xKZGp6Q3NoOUhHdUdsVGt3R3RvQmliNkQwUlptX2VoMlJoQWNCVWVOWDMyRDZvRmNwMVNaNHhnVUhVT3BJVTEyMDRJci1IYkpJaVpkQ2NrZ1B3NEZkOWpDTHJJR3BBdzFpSVBuU3lHQ0lCNjNzb19aQXI?oc=5",
-   "summary": "Escolas de negócios recorrem a professores-palhaços Valor Econômico",
-   "date": "2027-01-02T10:15:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "25fa0cb89593ab7a",
-   "title": "Historiador narra em detalhes a trajetória dos Doces Bárbaros",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbk5rX1A2d09XeXd6ZWF3Y1ZZV1plREswU3pEUk1WcTQ2UWx6MkduSnloTFVmZ1JmT3NUSDQ4VldrbDFHSFE0UTdSWnFvYlRMUGY4WDdVZl9sajR4RnBHMzM5a01kOG9KQmNfQ0pac1ZuZTh3S1B1b2RCdkc3TGMtNjUwRVRiMVdndWNTaXVXbmFVLXBRWVBPSDctTlVEQ0pXQ2NBTjlmNjRjUmFDc2loOThUTTRKQdIBxAFBVV95cUxPWDZKTkQ1TWhuVmlTNVVTVGNHVEhGT0MwUVNXTFIxTXpIdkJ3dlFicmpxZGdnSnB6Q25HVGNiUks4ZkRWRUZ1ckx5bV9wd2R2YS1sV0Z4cTRnYWkxU01JVWRaT21JaU8wNV91dHl3aGJwLXVyb0xPU0FYQTVDTGVlT1kzQU9GUnlIQVJTRjJreXJacFRsQjRoTlVxZ3hhb3BFS1hxS0tuUnNCVzhXMUtKRmw3cHZDLUM0YTlvU08tRThJMXRM?oc=5",
-   "summary": "Historiador narra em detalhes a trajetória dos Doces Bárbaros Valor Econômico",
-   "date": "2027-01-02T11:00:01Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "193a2643b80ae47f",
-   "title": "Jornalista Michael Pollan investiga por que a consciência ainda escapa aos cientistas",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNamoxeWV1R1BiSHVwb0xkM1U1WkpYR09rdlR0b2ZkaFhhQ21GbEo4X3otR210SDBZc3JmUDlTUFBtaFl0eHJ4VEthRGhadmQ4OC1VV0Uxa0UwS1hTcjJMSjROWG9lTWxlVmhyVEpJX0JpMGUzRVVTUlBhSVpEZzFiNEJEY2pPLVQyMy1EOUVlQ3U0ekh4UUh2bnRCQVdqdG1zOFZsbk1Ba1RoeXk1MDdtamI2a2VVRUEzX2VieTkxSkxoWTlZYklwS0RTbDZtUHZOcEF0WUx30gHkAUFVX3lxTE12OUdod0JIYURIcEF3T3RodEdfX3FBSXozbHVFTEQ3ckQ0ZWw4UlFxc29CNTFyMGEwUjF3RjlYOFdvZnY2MzRfbENab1Z5NDdsWEFTcXF6RFNXNVJSUHd6TGZIZTJVb2hWbGNoYlN1TDdrSVo1Z2NmZGNianYyeVo2MEpoZl9WSjdpREkyYS11X3JyVTl6ZmtjcTE2aDA1ZnVScGtCeERaa2pMUlhzaVVXdVpGOGV5SnpWd1FQc0dnLVRobU5IdDE4Y05tX0hSYzhmV00xN3dQN21IU0NUTVRGU2JMQQ?oc=5",
-   "summary": "Jornalista Michael Pollan investiga por que a consciência ainda escapa aos cientistas Valor Econômico",
-   "date": "2027-01-02T11:00:00Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "922bfa19bfb6449d",
    "title": "Allianz: susto do mercado com as eleições limita potencial de recuperação do real",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWYybmZHSXZSTllsMWJ5djRDbkkyVUxYX2xIQjFoUDNfYTFYS2t4V18ycEg2YUdHWnpvbFJJeW5iR2V5U3gxcWpPNlE2RnRGeHNTQnZPLXR2UlM3ZG9qeERQQjBSM3VaLVh6Y2hFaW5mcVA2VjA3Y0lPTUFpaU5maEJjdEt6aDA4SE16Tk1nanVXWjhNd0JSd1BZcklNdndiOVlLUG5zMDNHbHFLSm9OSnFfRXFfdWZjc2xpUDMtVy1Ic2E1d2NTMkFFV2pad1E2U3RUbUR2RGHSAecBQVVfeXFMTjFsVGpFeGtmaG15bE9lZVM5VnhCMWFHYVVrMHhXNmdhdDFOVDFmS2VhMklOeGtCV3BWRmlIcVJBaFJqWDVKdmlObXNiRkkybUN5VzFqcE5fTmM2ay1qbGk4OWQ3R3hwb0pfcVRucHV0UXhjenFnR3pCbHl6NTdxUl9yRUp3bG5oal9SQVZEVWJxbW9lbG53QzhIUjRxMFBOMF9RbjB0RF8xQ3JuNUVUeXM1M3BiMXBGWUNVREJEeDZ4RVdQWkVHR3kxQVdaZVFCOFo4TEQxM2k0ay1KLUdXUklLZUg3b1Z3?oc=5",
@@ -6212,18 +5945,6 @@
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
    "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "bfabf7264d56fee1",
-   "title": "Calendário de feriados de 2027: veja quais folgas podem ser prolongadas",
-   "link": "https://www.moneytimes.com.br/calendario-de-feriados-de-2027-veja-quais-folgas-podem-ser-prolongadas-mlem/",
-   "summary": "Após um ano recheado de feriados prolongados, 2027 também conta com possibilidades para emendar os descansos. O primeiro do ano, como sempre, é o Dia da Confraternização Universal, comemorado no 1º de janeiro (sexta-feira). A nível nacional, o ano conta com 13 feriados, segundo a Anbima. Alguns estados contam com folgas extras particulares que podem [&#8230;]",
-   "date": "2027-01-02T11:00:00Z",
-   "publisher": "Money Times",
-   "feed": "Money Times",
-   "tier": "C",
    "lang": "pt",
    "region": "brasil"
   },
@@ -6252,11 +5973,47 @@
    "region": "brasil"
   },
   {
-   "id": "6af4e7eb66e6e9cf",
-   "title": "Avançar sinal em emergência médica rende multa de R$ 293",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2dCY25uREFlNjR5aTRiMjFPbkxWbk4xOEo3NnBQa3IyVXJxaXhqb3kzRHpXMnZTRXAwLTMzQVZoQzdob0ZaUHFoaTZ0N09KQklkNHMyQUstOFlqM3JQT1ZPWFlieGpKT29sbjVfdlpxNlJoMFRVRmRDcnJEamtnU0lZbjF5cGV4UmxqR1FEMzBWckJMWXBGSG1zRWVxeHB2SUE?oc=5",
-   "summary": "Avançar sinal em emergência médica rende multa de R$ 293 SpaceMoney",
-   "date": "2027-01-02T10:51:02Z",
+   "id": "c629c42c0b539f21",
+   "title": "Trump diz que 159 locais foram atingidos no Irã e divulga mapa da ofensiva",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/trump-diz-que-159-locais-foram-atingidos-no-ira-e-divulga-mapa-da-ofensiva.shtml",
+   "summary": "O presidente dos Estados Unidos , Donald Trump , divulgou neste sábado (2) um mapa que supostamente indica todos os 159 locais do Irã atingidos pela renovada ofensiva contra o país persa, iniciada na noite desta sexta-feira (1º), no horário de Brasília. Leia mais (01/02/2027 - 08h18)",
+   "date": "2027-01-02T11:18:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "4c67da43e2528cb3",
+   "title": "Bancos redirecionam gastos de tecnologia para segurança cibernética",
+   "link": "https://www.infomoney.com.br/business/bancos-redirecionam-gastos-de-tecnologia-para-seguranca-cibernetica/",
+   "summary": "Alguns executivos do setor financeiro estão redirecionando gastos e recursos de tecnologia para a segurança cibernética, enquanto reguladores intensificam a fiscalização The post Bancos redirecionam gastos de tecnologia para segurança cibernética appeared first on InfoMoney .",
+   "date": "2027-01-02T11:30:00Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "747704eefd380399",
+   "title": "EUA e Israel lançam novos ataques aéreos contra o Irã após meses de pausa nos combates",
+   "link": "https://www.moneytimes.com.br/eua-e-israel-lancam-novos-ataques-aereos-contra-o-ira-apos-meses-de-pausa-nos-combates-mlem/",
+   "summary": "Estados Unidos e Israel atacaram alvos no Irã nesta sexta-feira (1º), em uma retomada significativa das hostilidades militares após meses de negociações em impasse sobre o Estreito de Ormuz e o programa nuclear de Teerã. “Esta noite, os Estados Unidos atacaram a República Islâmica do Irã com mísseis, aeronaves e drones, em um ataque como [&#8230;]",
+   "date": "2027-01-02T11:18:28Z",
+   "publisher": "Money Times",
+   "feed": "Money Times",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "8db0cdffea5606f7",
+   "title": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXhCam5jVzJYa3ZYVTBqNjAwX2JPNEFwZERkbFczRTFFdWJUVjVoYlExbGdwc21LMmRneGN4Rk05ZTIzNEptaG1XZTZWYmpyMU5pZ1U2UG1DSGsyajBMdkdfTjdyY1YwaFE2SVdlcTZZa213VVlGbXhRSm1ab281Ui1TX05Td0tMQUJ4cHVKR3o0YjZHVUVv?oc=5",
+   "summary": "FIIs ou renda fixa em 2027: Selic a 12,75% define a função SpaceMoney",
+   "date": "2027-01-02T11:19:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6264,11 +6021,11 @@
    "region": "brasil"
   },
   {
-   "id": "0d680780d3c50064",
-   "title": "Le Pen lidera França e quer rever repasse à UE",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzZFYmV2eVkzT3FEQkJjbUh2UzBpcFprd0l6V0JHVUx4YjBwRWtQVENTVHBGTkVtQXoyYTdpcWVaeEJEQVQ4UEJJRmtUOWtuZWdBQkZUNzhYX083UWNzQ0htQXI3TFJlSGdmZzVxNHFlZEJOUDcza2ozSHhEWXBKSTE5TktUV2xmMVBCMkFTNFVCQldObFVzOA?oc=5",
-   "summary": "Le Pen lidera França e quer rever repasse à UE SpaceMoney",
-   "date": "2027-01-02T10:20:00Z",
+   "id": "72adf2afbb36de11",
+   "title": "IPVA 2027: isenção alcança carros de 2007 e motos de 170 cc",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnlYR194LXFkLVpsSWpCbUJ6aktWWmw4cVFLYkZMNnhieHBoU29hZEJoNUZQZWZzUDRCQ0lUVE5nbVZnbEdCNXZXZW1Rb1otUWxEX2trNTVJanFwMGFNZlZGdElBN0F3c0VYUEhnbGNCSjBTVV9RMEx0UXM0d1U5NlRoT0swMC1SVWh4dVgzNDRiX1c3eHBZbjNxUQ?oc=5",
+   "summary": "IPVA 2027: isenção alcança carros de 2007 e motos de 170 cc SpaceMoney",
+   "date": "2027-01-02T11:20:00Z",
    "publisher": "SpaceMoney",
    "feed": "Pregão B3 (via Google News)",
    "tier": "B",
@@ -6276,52 +6033,20 @@
    "region": "brasil"
   },
   {
-   "id": "2545fc3dbc8d6327",
-   "title": "Mato Grosso terá até 34°C em oito municípios na segunda",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RG9qRmdKMDdZQUl1UGtSMXBxOVphSjRpZVhnOE1NOW9GZjFJMVVnaWpMQy1ETVQyU3d0RE1CYml3cEdqc0lCdlU2STREVld1SjRuYUFkSEhKaVVNSHBlQVY3cXctWlZpZjVyQkl3UEd4dF9CYnFz?oc=5",
-   "summary": "Mato Grosso terá até 34°C em oito municípios na segunda SpaceMoney",
-   "date": "2027-01-02T10:26:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "c2f0c9544fb615f3",
-   "title": "Falha elétrica na Copasa afeta água em 198 bairros de BH",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVzJXUDJpTER3NlMtdG0yYnhXeXZORktNeThBU1hObjlYd2xwV0pIdWNaenZmOWdSZnVXRGxLNDhLaXRJMHV1RXR5c0NvWWtTNjBkbk9Zc2VIT29PMjlNTk1nYV94Xy1HWFF2MkR5OHJxcTJHakFIRGpTSGVRVXp4TDZoSXU?oc=5",
-   "summary": "Falha elétrica na Copasa afeta água em 198 bairros de BH SpaceMoney",
-   "date": "2027-01-02T11:17:00Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "e71eaf2efb06883d",
-   "title": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
-   "link": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
-   "summary": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations Doctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and ultimately whole organs for infants and babies born with life-threatening heart defects. The radical approach aims to end the repeated operations that children with severe congenital heart problems need as they grow, by repairing or replacing defective parts of the organ with lab-made heart tissue that adapts and grows with them. Continue reading...",
-   "date": "2027-01-02T11:00:46Z",
-   "publisher": "The Guardian World",
-   "feed": "The Guardian World",
-   "tier": "B",
+   "id": "7d4fdfdbc4676148",
+   "title": "IAEA says Iran's Isfahan nuclear complex was hit in attacks",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcU9tTmxUT0VkOTBCR3dQODJGV3RVUno2Q284WkhZdkdTMnlFLWV4X3hnc3FjRzdQSm8wT3hxd0kxODcwYWNBU2RVdWJKTVZURFFhNy01MXhWSUdtMmc5MW5rLTFMQ3Y5RHptNWxnR0pzNlZYSXBwT0NfcVh5aFBXMVBVcHNSWUFwZkMxUWlQdmw4WlY1T2RHVmJBY3VZNy1zLUpOeWtSRDlfd21NN3c?oc=5",
+   "summary": "IAEA says Iran's Isfahan nuclear complex was hit in attacks Reuters",
+   "date": "2027-01-02T11:27:37Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
    "lang": "en",
    "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-02T11:23:32Z",
+ "ultimo_ciclo": "2027-01-02T11:40:29Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T13:22:13Z",
-   "titulo": "Fluxo cambial está negativo em US$ 626 milhões em dezembro até dia 15",
-   "veredito": "fonte_unica",
-   "fontes": [
-    "Valor Econômico"
-   ]
-  },
   {
    "em": "2026-12-18T16:50:29Z",
    "titulo": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC",
@@ -8121,13 +7846,24 @@
    "problemas": [
     "revisor indisponível: nenhuma IA disponível"
    ]
+  },
+  {
+   "em": "2027-01-02T11:40:29Z",
+   "titulo": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+   "veredito": "revisor",
+   "fontes": [
+    "g1 Economia"
+   ],
+   "problemas": [
+    "revisor indisponível: nenhuma IA disponível"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 32,
+  "total": 34,
   "dia": "2027-01-02",
-  "hoje": 3
+  "hoje": 5
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -8196,12 +7932,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T10:20:37Z",
-   "titulo": "Kakao Pay e Coinbase firmam parceria para stablecoin atrelada ao won",
-   "decisao": "publicar",
-   "problemas": []
-  },
   {
    "em": "2026-12-21T11:18:35Z",
    "titulo": "Ibovespa fecha estável na última semana do ano e dólar recua a R$ 5,65",
@@ -10644,6 +10374,14 @@
    "problemas": [
     "revisor indisponível: nenhuma IA disponível"
    ]
+  },
+  {
+   "em": "2027-01-02T11:40:29Z",
+   "titulo": "Ataques de EUA e Israel ao Irã elevam temor de petróleo a US$ 100",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: nenhuma IA disponível"
+   ]
   }
  ],
  "ralos": {},
@@ -12069,6 +11807,30 @@
      "resumo": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
      "rel": 5,
      "outras": []
+    },
+    {
+     "titulo": "Países relatam mortes após retomada de ataques de EUA e Israel contra o Irã",
+     "fonte": "g1 Mundo",
+     "url": "https://g1.globo.com/mundo/noticia/2027/01/02/paises-relatam-mortes-apos-retomada-de-ataques-de-eua-e-israel-contra-o-ira.ghtml",
+     "resumo": "Israel diz que ataque ao Irã tem como alvo destruir o programa nuclear iraniano pelo menos quatro países relataram mortes após Estados Unidos e Israel retomarem na sexta-feira (1) os ataques de larga escala contra o Irã. Há também centenas de feridos, de acordo com as autoridades locais. Iraque Até ",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Irã pede reunião de emergência do Conselho de Segurança da ONU após ataques dos EUA e de Israel",
+     "fonte": "Money Times",
+     "url": "https://www.moneytimes.com.br/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataques-dos-eua-e-de-israel/",
+     "resumo": "O Irã pediu neste sábado (2) a convocação de uma reunião de emergência do Conselho de Segurança da Organização das Nações Unidas (ONU) após os novos ataques dos Estados Unidos e de Israel, na sexta-feira (1º). &#8220;O Irã solicitou uma reunião de emergência para discutir essa agressão e essa flagra",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "O que diz o relatório de inteligência dos EUA para legitimar a ofensiva contra o Irã",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/casa-branca-relatorio-inteligencia-operacoes-ira/",
+     "resumo": "Documento do Centro Nacional de Contraterrorismo, aprovado para divulgação em 31 de dezembro, acusa Teerã de ampliar planos contra autoridades, bases e interesses dos EUA e aliados e modela cenários de armas químicas e biológicas em Tel Aviv The post O que diz o relatório de inteligência dos EUA par",
+     "rel": 7,
+     "outras": []
     }
    ],
    "economia": [
@@ -12108,6 +11870,14 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUVPb3dHVkRRR255cTkzZm5mVzJ3VnhoczJoM1dmVWFndVdNbEZLSXpvYVNLYUoyaWdPTlR5ODdub1ctTU10SFp2S21sOEdjWGxRelhxZkR5YUJvdEF2aDBOM2ZScW5lY1VHOWNXUjR5dV9FanFNTWpVeFpOTHI1STkxLWt6YVVqVmE5QS1JdlZfbERrZnY5a0xaUjBpVk5odWRuWA?oc=5",
      "resumo": "CNH do Brasil permite vender carro sem reconhecer firma SpaceMoney",
      "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "EUA restringem acesso da China a chips de IA após escândalo na Nvidia",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSi1STVZaOUxjM2doZDM0VDlQanJ2NWRnTWdibV8wOWt5b3kwNHNpdlhKLXNvX3N1RUFDajFkWWxkZXFkWk9rejJ1ZUNUbElkZ091X0lYZ2RrTXUxbF8wSTR1X2NsdGkxbVAtdl9TSzZ1eTRJcXBCVmdHTVhqbFRaU0ZvN2k4VHZVMzFIZDNPeGhudG9KR0drVlpvaG91TGhWMDR6MmlTa2dxUmdVMnZoT0I0MXdkODNQdS1UMHFSWdIBzgFBVV95cUxOa1Y0WWlVd0dZVE15NjczMXY2dEVtQXpoTl80OWFpdDFTZjRIOHNHVTVuX3lob0d1YUFjNG4tMWhReGYzcmNSbEpIOVVHc1hnT2ZIc3YyaDNLWXh2OTVXNXZ4VUowYVlmTmJ3UnEtZjlGWVhHcjR4TGZqYTl5VnVGN0w2bE9GeDZYMzVJd0tBRFJCQnhtdkN1LUJSdVdYWGU3bExrZ2paZklDOW90YkY5WGxSV2c4am5tbWFhZEFlWHRPUkk3VUNTM24tX3NuUQ?oc=5",
+     "resumo": "EUA restringem acesso da China a chips de IA após escândalo na Nvidia Valor Econômico",
+     "rel": 7,
      "outras": []
     }
    ],
