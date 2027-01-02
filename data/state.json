@@ -1,73 +1,18 @@
 {
  "uso_ia": {
-  "dia": "2027-01-01",
-  "chamadas": 283,
-  "com_busca": 20,
+  "dia": "2027-01-02",
+  "chamadas": 12,
+  "com_busca": 0,
   "por": {
    "triagem|groq": [
-    151,
-    2027342,
-    434896
-   ],
-   "triagem|lite": [
-    11,
-    200471,
-    87458
-   ],
-   "mesmo_fato|groq": [
-    18,
-    96434,
-    720
-   ],
-   "verificar|lite": [
-    22,
-    201896,
-    29934
+    8,
+    108923,
+    22396
    ],
    "redigir|lite": [
-    13,
-    465273,
-    59932
-   ],
-   "ampliar|lite": [
-    9,
-    258588,
-    23188
-   ],
-   "revisar|cf": [
-    11,
-    370813,
-    14877
-   ],
-   "verificar|cf": [
-    12,
-    114338,
-    23333
-   ],
-   "redigir|cf": [
-    6,
-    151933,
-    29758
-   ],
-   "revisar|flash": [
-    2,
-    49757,
-    2463
-   ],
-   "revisar|lite": [
-    2,
-    56586,
-    186
-   ],
-   "mesmo_fato|lite": [
-    6,
-    32006,
-    120
-   ],
-   "mesmo_fato|cf": [
-    1,
-    6284,
-    20
+    4,
+    27618,
+    11695
    ]
   }
  },
@@ -130,143 +75,6 @@
   "offset": 196882057
  },
  "seen": {
-  "9a250470a8089637": "2026-12-28T23:17:32Z",
-  "268681b20e9545c8": "2026-12-28T23:17:32Z",
-  "47db7ded6dd574b0": "2026-12-28T23:17:32Z",
-  "81d2267d774f9b2e": "2026-12-28T23:17:32Z",
-  "f1b883c4afa66081": "2026-12-28T23:17:32Z",
-  "8b5ea7e3bda3224a": "2026-12-28T23:17:32Z",
-  "c7f3b873f56790ef": "2026-12-28T23:17:32Z",
-  "0b548d9c9b5a9a77": "2026-12-28T23:17:33Z",
-  "19ed1c59553da614": "2026-12-28T23:17:33Z",
-  "31b207662838be2e": "2026-12-28T23:17:33Z",
-  "fa2fd60fd4070e0e": "2026-12-28T23:17:33Z",
-  "0f61c8e60bd1f7e7": "2026-12-28T23:17:33Z",
-  "edefbe1a7d202d4f": "2026-12-28T23:17:33Z",
-  "9f9ae795a1d31cef": "2026-12-28T23:17:33Z",
-  "44865411a8393a36": "2026-12-28T23:17:33Z",
-  "54047ae065008556": "2026-12-28T23:17:33Z",
-  "47f93efa13dd29e5": "2026-12-28T23:17:33Z",
-  "cff5e8df9c79c36e": "2026-12-28T23:17:33Z",
-  "57ece1e002f97176": "2026-12-28T23:17:33Z",
-  "fcc0f967c5523d0d": "2026-12-28T23:17:34Z",
-  "3eb4f7c08069749c": "2026-12-28T23:17:34Z",
-  "018e59a0cff4006a": "2026-12-28T23:17:34Z",
-  "2c1f2c4ddce46fa3": "2026-12-28T23:17:34Z",
-  "00602db5c8b0d9bd": "2026-12-28T23:17:34Z",
-  "922e64f20563d803": "2026-12-28T23:17:34Z",
-  "5f7eeafc86fc0434": "2026-12-28T23:17:34Z",
-  "f9e4cac113ae8693": "2026-12-28T23:17:34Z",
-  "d1d0d1bfc060add9": "2026-12-28T23:17:34Z",
-  "0f03ec0343de7e16": "2026-12-28T23:17:34Z",
-  "a3378b824c95885f": "2026-12-28T23:17:34Z",
-  "9fa5d91ec936d983": "2026-12-28T23:17:34Z",
-  "000cf2128b4a30ba": "2026-12-28T23:17:34Z",
-  "c17062c692b7e686": "2026-12-28T23:17:34Z",
-  "97d895bcb72a1aaf": "2026-12-28T23:17:34Z",
-  "8d548ba2468d2c9d": "2026-12-28T23:17:34Z",
-  "011ca7f4dd76c2a3": "2026-12-28T23:17:34Z",
-  "0db9f8eb3ffffbd9": "2026-12-28T23:17:34Z",
-  "bca52f23f9ba152c": "2026-12-28T23:17:34Z",
-  "1a6ce7b6f9794ff6": "2026-12-28T23:17:34Z",
-  "65e7815e8c3019de": "2026-12-28T23:17:34Z",
-  "22bf517ec1a3f591": "2026-12-28T23:17:34Z",
-  "9859e071c15ca32c": "2026-12-28T23:17:34Z",
-  "805e4f248a27d0eb": "2026-12-28T23:17:34Z",
-  "6a4dd5c5424fab49": "2026-12-28T23:17:34Z",
-  "855cd5b30698efe9": "2026-12-28T23:17:34Z",
-  "98f3857865846ff5": "2026-12-28T23:17:35Z",
-  "6bfec72d8b0a4758": "2026-12-28T23:17:35Z",
-  "3072fb1926f27f98": "2026-12-28T23:17:35Z",
-  "3eb8c0ac25194e09": "2026-12-28T23:17:35Z",
-  "7812f331d1dd7b67": "2026-12-28T23:17:35Z",
-  "e56c8581786b8392": "2026-12-28T23:17:35Z",
-  "87b81d0f3158df69": "2026-12-28T23:17:35Z",
-  "0af3661b5babaa67": "2026-12-28T23:17:35Z",
-  "e4f4a42109921d37": "2026-12-28T23:17:35Z",
-  "7dc586f1123d628e": "2026-12-28T23:17:35Z",
-  "5fe5c748c422cf53": "2026-12-28T23:17:35Z",
-  "c09046bd5c97b1ce": "2026-12-28T23:17:35Z",
-  "53540d07bc2856b6": "2026-12-28T23:17:35Z",
-  "a8c3dc7d12c996db": "2026-12-28T23:17:35Z",
-  "fab042f142bb0307": "2026-12-28T23:17:35Z",
-  "789abf3fea22a556": "2026-12-28T23:17:35Z",
-  "883501cf9f020d4d": "2026-12-28T23:17:35Z",
-  "02d1c105573672ab": "2026-12-28T23:17:35Z",
-  "618da09948ac9d94": "2026-12-28T23:17:35Z",
-  "fbe16e77ac15d466": "2026-12-28T23:17:35Z",
-  "8895f59b3e301737": "2026-12-28T23:17:35Z",
-  "ce0a2a6fc2f4141f": "2026-12-28T23:17:35Z",
-  "3436ab8ff0e863ae": "2026-12-28T23:17:35Z",
-  "a34b92f5e1c51401": "2026-12-28T23:17:35Z",
-  "3c2e12c6d20c3824": "2026-12-28T23:17:35Z",
-  "83f1b2980bb9a266": "2026-12-28T23:17:35Z",
-  "f2d164d941a027d4": "2026-12-28T23:17:35Z",
-  "6cac29173efaa7dd": "2026-12-28T23:17:35Z",
-  "43aa65b14855b0d0": "2026-12-28T23:17:35Z",
-  "ef7d59bc935d20ab": "2026-12-28T23:17:35Z",
-  "206b8fc0d6e0e469": "2026-12-28T23:17:37Z",
-  "f43f9cb470956012": "2026-12-28T23:17:37Z",
-  "892e04a12f57e232": "2026-12-28T23:17:37Z",
-  "221a1d99d0ed8448": "2026-12-28T23:17:37Z",
-  "4eb7c70d9487cbc0": "2026-12-28T23:17:37Z",
-  "f8871035395411f8": "2026-12-28T23:17:37Z",
-  "aafe55b719107a3b": "2026-12-28T23:17:37Z",
-  "9023e96d5dd69fed": "2026-12-29T00:17:26Z",
-  "4270b2fb42bfc260": "2026-12-29T00:17:26Z",
-  "cfa4b876fcda2501": "2026-12-29T00:17:26Z",
-  "534977a5fdad978b": "2026-12-29T00:17:26Z",
-  "783d1829098e9bab": "2026-12-29T00:17:26Z",
-  "530fd036b5a92b8d": "2026-12-29T00:17:30Z",
-  "594ba2f770462919": "2026-12-29T00:17:31Z",
-  "378dad4c99442511": "2026-12-29T00:17:32Z",
-  "2b27431b202e396a": "2026-12-29T00:17:33Z",
-  "3341f438497647c9": "2026-12-29T00:17:33Z",
-  "287c833d2ba78690": "2026-12-29T00:17:34Z",
-  "6f43ded4eb31ae53": "2026-12-29T00:17:34Z",
-  "4a786707e439694e": "2026-12-29T00:17:34Z",
-  "6a826e11e3046432": "2026-12-29T00:17:34Z",
-  "6bb94a9accec71e4": "2026-12-29T00:17:34Z",
-  "4e1533a70250f85d": "2026-12-29T00:17:35Z",
-  "39b174cd6c5e2f90": "2026-12-29T00:17:35Z",
-  "498cbc8bac2ca37c": "2026-12-29T00:17:35Z",
-  "57d7fcb1f30a5cd1": "2026-12-29T00:17:35Z",
-  "124a83faa50b22a8": "2026-12-29T00:17:35Z",
-  "f99cfc619823c81e": "2026-12-29T00:17:35Z",
-  "a9683ddb0205ca1c": "2026-12-29T00:17:35Z",
-  "78f84b6cfa24bbbc": "2026-12-29T00:17:35Z",
-  "6cb824a04a43976e": "2026-12-29T00:17:35Z",
-  "13317ee3708bae31": "2026-12-29T00:17:35Z",
-  "f845fe2e8a274ecc": "2026-12-29T00:17:35Z",
-  "08650fae8b382f07": "2026-12-29T00:17:35Z",
-  "c9a0e04361c48a8f": "2026-12-29T00:17:35Z",
-  "ba1319b28454f122": "2026-12-29T00:17:35Z",
-  "fe489ddffba7abb6": "2026-12-29T00:17:35Z",
-  "703f70d569343d1e": "2026-12-29T00:17:35Z",
-  "1c2f5997b4a4bd08": "2026-12-29T00:17:35Z",
-  "66ee4a1eac5e0a8a": "2026-12-29T00:17:35Z",
-  "a63a4ba6ae514044": "2026-12-29T00:17:35Z",
-  "e0a7e048d4f09a6a": "2026-12-29T00:17:35Z",
-  "5fb3e1e221c6b6c5": "2026-12-29T00:17:35Z",
-  "0f21174e18e5add8": "2026-12-29T00:17:35Z",
-  "efacb146cf823955": "2026-12-29T00:17:35Z",
-  "5a63917aec50fe35": "2026-12-29T00:17:35Z",
-  "2f5a149befcf348d": "2026-12-29T00:17:36Z",
-  "276c00e14273df50": "2026-12-29T00:17:36Z",
-  "e31a2e6c40ac41c6": "2026-12-29T00:17:36Z",
-  "d8caed21ccd504a0": "2026-12-29T00:17:36Z",
-  "d29ec45befc2c029": "2026-12-29T00:17:36Z",
-  "7d5900fe487769fe": "2026-12-29T00:17:36Z",
-  "6142f76112687c7b": "2026-12-29T00:17:36Z",
-  "2fa1b6beb1281fe4": "2026-12-29T00:17:36Z",
-  "67940987ffb6f6eb": "2026-12-29T00:17:36Z",
-  "27f23a7359a680fe": "2026-12-29T00:17:36Z",
-  "f4b3accf2aa61907": "2026-12-29T00:17:36Z",
-  "7b44cbdf18404f5e": "2026-12-29T00:17:36Z",
-  "3070628baf5d5603": "2026-12-29T00:17:37Z",
-  "72884ff634cf7779": "2026-12-29T00:17:37Z",
-  "41703000ef04f89b": "2026-12-29T00:17:38Z",
-  "4dfa1fc05b6c8378": "2026-12-29T00:17:38Z",
   "7c721d5b93bbd520": "2026-12-29T01:17:31Z",
   "91e54106fef9baad": "2026-12-29T01:17:34Z",
   "7ca03e9dd8fcae6b": "2026-12-29T01:17:34Z",
@@ -5906,7 +5714,59 @@
   "91c9c7975928d633": "2027-01-01T23:17:27Z",
   "5bb84ed341b54e9e": "2027-01-01T23:17:29Z",
   "1901c2b0aa43b24e": "2027-01-01T23:17:29Z",
-  "debe8cc48d5856d8": "2027-01-01T23:17:29Z"
+  "debe8cc48d5856d8": "2027-01-01T23:17:29Z",
+  "7004842b0802a525": "2027-01-02T00:17:43Z",
+  "bbe2f4d7dc435a66": "2027-01-02T00:17:43Z",
+  "6176b3b3c93aba6b": "2027-01-02T00:17:43Z",
+  "e6eef3778ec819ad": "2027-01-02T00:17:45Z",
+  "40655b915b98b338": "2027-01-02T00:17:46Z",
+  "bd4e30f3a7e5c2be": "2027-01-02T00:17:46Z",
+  "e849bb0b3318e5f3": "2027-01-02T00:17:47Z",
+  "b133af3f035379ae": "2027-01-02T00:17:47Z",
+  "1a484d2be3490755": "2027-01-02T00:17:47Z",
+  "f9a3d9be4aaae6a9": "2027-01-02T00:17:47Z",
+  "e6f01b4628b0019c": "2027-01-02T00:17:47Z",
+  "67b661e074614183": "2027-01-02T00:17:47Z",
+  "495ba6abeb8fff98": "2027-01-02T00:17:47Z",
+  "b5e7e56d6fedf4fa": "2027-01-02T00:17:47Z",
+  "cac9934fc1559934": "2027-01-02T00:17:47Z",
+  "265a7f10c8427e53": "2027-01-02T00:17:47Z",
+  "7f7220a3f82e9944": "2027-01-02T00:17:47Z",
+  "170847deabc5009b": "2027-01-02T00:17:47Z",
+  "cb90fa4278388106": "2027-01-02T00:17:47Z",
+  "d97a73fdda46a109": "2027-01-02T00:17:47Z",
+  "edb8f5e4e37831f3": "2027-01-02T00:17:48Z",
+  "1511e14cabf91fcc": "2027-01-02T00:17:48Z",
+  "21fb6721a141f618": "2027-01-02T00:17:48Z",
+  "c7469cf35f9c3034": "2027-01-02T00:17:48Z",
+  "2ccc46e596a6cfb0": "2027-01-02T00:17:48Z",
+  "0023f56484990621": "2027-01-02T00:17:48Z",
+  "f1f307259bdac839": "2027-01-02T00:17:48Z",
+  "0b932abcba0c4c12": "2027-01-02T00:17:48Z",
+  "f26949e6093571ab": "2027-01-02T00:17:48Z",
+  "11d8fa71f39ecbc4": "2027-01-02T00:17:48Z",
+  "0a2d5037fb7c0eb4": "2027-01-02T00:17:48Z",
+  "83d31fb32d15e514": "2027-01-02T00:17:48Z",
+  "f3562f5de3cf04c8": "2027-01-02T00:17:48Z",
+  "414e7b42b8740f50": "2027-01-02T00:17:48Z",
+  "00211d2dbc0e358d": "2027-01-02T00:17:48Z",
+  "e3ab7cbadc3846b6": "2027-01-02T00:17:48Z",
+  "923bf5f8524d10c2": "2027-01-02T00:17:48Z",
+  "bd59f452d32a9c2c": "2027-01-02T00:17:48Z",
+  "4cf30dc196c8b31a": "2027-01-02T00:17:48Z",
+  "c95c940150450be7": "2027-01-02T00:17:48Z",
+  "caa1b58028a45848": "2027-01-02T00:17:48Z",
+  "5dc10b5802f8f6c7": "2027-01-02T00:17:48Z",
+  "f0ca7159739dde4c": "2027-01-02T00:17:48Z",
+  "56c7ed1b05335d3b": "2027-01-02T00:17:48Z",
+  "2674d9dd7410422b": "2027-01-02T00:17:48Z",
+  "a18c2badedc87d78": "2027-01-02T00:17:48Z",
+  "e17e96c09f32a1b6": "2027-01-02T00:17:48Z",
+  "f247b8fef8561205": "2027-01-02T00:17:50Z",
+  "48ac70c1c111ec65": "2027-01-02T00:17:50Z",
+  "f2224ab3d19299e5": "2027-01-02T00:17:50Z",
+  "da899d9f3a29e17b": "2027-01-02T00:17:50Z",
+  "0e73b417719db275": "2027-01-02T00:17:50Z"
  },
  "pool": [
   {
@@ -5917,18 +5777,6 @@
    "date": "2027-01-01T19:11:44Z",
    "publisher": "Valor Econômico",
    "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "241600ba5ab417ea",
-   "title": "BYD terá Dolphin GT e picape Mako nacionais em 2027",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zeWtZTEdDRDNxRVZJcm1pdDVsbW5PX1lHN0RYcmU3TngxTzNDWDZiX0E3ektPTmgzRkhKSnE2VjA5VjM3U1Jna2NJVzdENFk0ZkxoQ0ExMWtBYnFCS2xudTFtdXZRb25IcHRRMGEzTkZTaVd0bHNyaw?oc=5",
-   "summary": "BYD terá Dolphin GT e picape Mako nacionais em 2027 SpaceMoney",
-   "date": "2027-01-01T20:50:11Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
    "tier": "B",
    "lang": "pt",
    "region": "brasil"
@@ -5958,18 +5806,6 @@
    "region": "mundo"
   },
   {
-   "id": "afc61d7f2605b1ba",
-   "title": "Israel aciona sirenes de alerta diante da possibilidade de lançamento de mísseis",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-sirenes-alerta.ghtml",
-   "summary": "Sirenes de alerta foram acionadas em todo o território de Israel nesta sexta-feira (1º), diante da possibilidade de lançamento de mísseis contra o país, segundo as Forças Armadas israelenses. De acordo com os militares, a medida é preventiva e tem como objetivo preparar a população para um possível ataque. Avisos com instruções também foram enviados diretamente aos celulares dos moradores. O Comando da Frente Interna orientou a população a permanecer alerta, adotar medidas de preparação e acompanhar as instruções divulgadas pelos canais oficiais. O alerta ocorre em meio a relatos de explosões ",
-   "date": "2027-01-01T23:10:35Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
    "id": "797c18e8e01e59e5",
    "title": "Irã registra explosões na capital Teerã e em demais cidades",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
@@ -5979,30 +5815,6 @@
    "feed": "g1 Mundo",
    "tier": "B",
    "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "f8b3550d034183bb",
-   "title": "CMN fixa em R$ 2,25 bi margem de estados e municípios",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT0d3Z3BoNDFDaUZmVFBMd3RsUENMQm1pSmFsR2l5dkMzU3JVX005cnpTOHhma0cxWm93WDE1bUl1T0NlaG1uRG45TGtwUTJRWVFsa1hwOVEwMlF4RF95WXpLRE95T0tudGJsWTdXcnRvODBDTW0zQVdjNlB1UFhTdjR6TnVkMi0xT3FOcDlVTm5hb2gyVFQwT3FQN0lBTjM3VlJpQklBb0NUVWs?oc=5",
-   "summary": "CMN fixa em R$ 2,25 bi margem de estados e municípios SpaceMoney",
-   "date": "2027-01-01T22:34:30Z",
-   "publisher": "SpaceMoney",
-   "feed": "Pregão B3 (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "9b87e944391c10e2",
-   "title": "Iran renews threats to hit global economy if US strikes again",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "summary": "Iran renews threats to hit global economy if US strikes again Reuters",
-   "date": "2027-01-01T22:29:08Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
    "region": "mundo"
   },
   {
@@ -6016,9 +5828,225 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "7004842b0802a525",
+   "title": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã",
+   "link": "https://g1.globo.com/mundo/ao-vivo/eua-ataque-ira.ghtml",
+   "summary": "SIGA: EUA e Israel retomam ataques de larga escala contra o Irã Teerã e demais cidades iranianas registraram bombardeio. Exército israelense afirma ter detectado mísseis iranianos no território. Estados Unidos e Israel retomaram nesta sexta-feira (1) ataques conjuntos de larga escala contra o Irã.. Em um comunicado oficial, o presidente americano, Donald Trump, confirmou o lançamento de uma ofensiva militar, envolvendo mísseis, aviões e drones.. A ofensiva também foi confirmada pelos israelenses. Segundo o Exército de Israel, os ataques iniciais atingiram alvos estratégicos nas regiões central",
+   "date": "2027-01-01T23:57:36Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "bbe2f4d7dc435a66",
+   "title": "Israel diz que ataques miraram comando militar do Irã e bases de lançamento de mísseis",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/israel-diz-que-os-ataques-miraram-comandantes-militares-do-ira-e-bases-de-lancamentos-de-misseis.ghtml",
+   "summary": "Forças Armadas israelenses confirmam ataque contra Irã Reprodução/X Um porta-voz das forças armadas de Israel confirmou, em um comunicado por vídeo, a coautoria dos ataques desta sexta-feira (1) contra o Irã. Segundo as Forças de Defesa de Israel, os ataques inauguram a \"Operação Aliança Verdadeira\", que tem como alvo ativos militares em todo o Irã, incluindo comandantes militares, locais de lançamento de mísseis e sistemas de defesa aérea nas regiões central e oeste do país. A operação tem como objetivo degradar o programa nuclear iraniano, interromper os esforços para reconstruí-lo e enfraqu",
+   "date": "2027-01-01T23:46:45Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "6176b3b3c93aba6b",
+   "title": "Trump confirma ataque dos EUA ao Irã: 'Ofensiva como poucas vezes se viu na era militar moderna'",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/trump-ataque-eua-ira.ghtml",
+   "summary": "Correspondente em Israel mostra mísseis sendo interceptados no país O presidente dos Estados Unidos, Donald Trump, confirmou nesta sexta-feira (1º) que o país realizou ataques com mísseis, aeronaves e drones contra o Irã. Em comunicado, o republicano também ameaçou destruir a infraestrutura energética e outros setores da economia iraniana caso Teerã ataque instalações de energia na região. 📱Favorite o g1 no Google e acompanhe as principais notícias do dia Trump classificou a operação como uma ofensiva \"como poucas vezes se viu na era militar moderna\". Disse ainda que os ataques deveriam ter si",
+   "date": "2027-01-01T23:20:34Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "e6eef3778ec819ad",
+   "title": "EUA querem Delcy Rodríguez como mediadora em diálogo com Cuba",
+   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/eua-querem-delcy-rodriguez-como-mediadora-em-dialogo-com-cuba.shtml",
+   "summary": "Os Estados Unidos querem que a presidente da Venezuela , Delcy Rodríguez , seja a mediadora de um possível diálogo que o governo Trump pretende iniciar com Cuba após os bombardeios realizados na última segunda-feira (28). Leia mais (01/01/2027 - 21h00)",
+   "date": "2027-01-02T00:00:00Z",
+   "publisher": "Folha Poder",
+   "feed": "Folha Poder",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "40655b915b98b338",
+   "title": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
+   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml",
+   "summary": "O presidente dos Estados Unidos , Donald Trump , anunciou nesta sexta-feira (1º) a retomada dos bombardeios contra o Irã , horas depois de afirmar que não havia uma ofensiva iminente contra a República Islâmica, e disse que irá aniquilar diversos elementos do país em caso de retaliação. Leia mais (01/01/2027 - 21h13)",
+   "date": "2027-01-02T00:13:00Z",
+   "publisher": "Folha Mundo",
+   "feed": "Folha Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "b133af3f035379ae",
+   "title": "Novo ataque de Israel ao Irã teria como alvo o líder supremo Mojtaba Khamenei",
+   "link": "https://www.infomoney.com.br/mundo/novo-ataque-de-israel-ao-ira-teria-como-alvo-o-lider-supremo-mojtaba-khamenei/",
+   "summary": "Axios e CNN apontam Mojtaba Khamenei entre os alvos, mas não há informação sobre o estado dele The post Novo ataque de Israel ao Irã teria como alvo o líder supremo Mojtaba Khamenei appeared first on InfoMoney .",
+   "date": "2027-01-02T00:09:35Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f9a3d9be4aaae6a9",
+   "title": "EUA se preparam para uma possível segunda rodada de ataques em Cuba, segundo WSJ",
+   "link": "https://www.infomoney.com.br/mundo/eua-se-preparam-para-uma-possivel-segunda-rodada-de-ataques-em-cuba-segundo-wsj/",
+   "summary": "A Reuters não ​conseguiu ⁠confirmar a reportagem ⁠imediatamente The post EUA se preparam para uma possível segunda rodada de ataques em Cuba, segundo WSJ appeared first on InfoMoney .",
+   "date": "2027-01-01T23:53:36Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "495ba6abeb8fff98",
+   "title": "EUA e Israel retomam ataques ao Irã; explosões atingem Teerã e outras cidades",
+   "link": "https://www.infomoney.com.br/mundo/eua-e-israel-retomam-ataques-ao-ira-explosoes-atingem-teera-e-outras-cidades/",
+   "summary": "Irã responde com mísseis contra Israel; líder supremo, Mojtaba Khamenei, foi alvo, dizem fontes, e destino dele é desconhecido The post EUA e Israel retomam ataques ao Irã; explosões atingem Teerã e outras cidades appeared first on InfoMoney .",
+   "date": "2027-01-01T23:29:33Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "b5e7e56d6fedf4fa",
+   "title": "Trump confirma retomada de ataques dos EUA e Israel contra o Irã",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYmFWMlZNNjdzRVRlX0lHdWVBT3NkdUtRS3V1VV9ZQlhiQWRFTy1FMmFVZTUwRkZxSDdobUszSXg1VVhxWW1CazVMLXJ4VDJLYUpZV2xYTHEzTlJDZDVFWnZlZThmTTBYOEYzaGlOVVVLcVlTb1JPWU00b1FveFJhU2Nfb1hObEpQZThMMnBNT1JaLURfQWFSdzhJMjFOcnhtNkotbnFUS3R4Z003V0dQdjA5bFlmUVBzaW5z0gHKAUFVX3lxTE56R3hSenk3WWhlbFV2Rkc0Wkl2OE4waGxiYjVhbTFTQ055Ymd3dGdoOE9NNHNFTnAwZGE2YXBJaEdnWlBCTF9aelhxc05OcHI0SnFxMGM0cF9CZVNIQW4xNjdvMEJLY1NOZTBmWTVtQXBYRmNSNmpmdUVMOUNDUzNQMGpQQ0d3anNkMUEyZzFna2VPcU1BUTVOaHRCTHhDSGs1WlVmNzVLb0pzWjNTTS13eUFxc09QNmctWUQ3d1dwUm9zOGFEZFR5UHc?oc=5",
+   "summary": "Trump confirma retomada de ataques dos EUA e Israel contra o Irã Valor Econômico",
+   "date": "2027-01-01T23:59:55Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "cac9934fc1559934",
+   "title": "Ataques conjuntos de EUA e Israel contra o Irã foram retomados, diz funcionário de Washington",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUy1PM1dYWnNpaUhBNkhsejJHNFhlbGwwb1JuWnNuSUtyZHNaUXdFTDgteVJ5R01ycVBwUVVSU0dNU1dfYUxQUTV0NFhoSTR5cmdaVm9hMk5jVTdGZndRVDZMa2lJNkwyS3J0c2N0bTRWczRkUDJRQVJhWmdDWDd4U3NPelZHSDRUTzFsdk91TFN0ZDduUHhwZDFhNUQ1RHNUdDZaSDF6Rld1T3dIT3pVc09SX3VsTElvRVV0S0dodVNYTWYtZ1cwakxLUFJLcHdyLU5NVS1yTGk5dS0xcEHSAewBQVVfeXFMTU1ZdTUzV2pOVWUtRlltWk9tZ0gybW5fLUVJUGkyQnJzTHYwOU00b3AxeHoyOFV5MzMxTDJ0U2hnbnl1Q0tCZHc1bHd0NlU4MmtKSDJRNVhCMTBfWHBRa2tZd21IUzlsYWVkMGkyMTZLb1MxSGVtR0EycFpYYms1SzBZd2UxUlN2TVE2M0dlWVM1aUt2VWphNDhRcjVqVHpiWHNvbDM5dkRnbE9JR2IzTENHM3pOUlJMTlJINDBSYUNlSlUzTW1UMUlYTFFGbW9JYi1DbFJKanZCVThZcnlYeV9kM0FKUVJ3ekxfQTQ?oc=5",
+   "summary": "Ataques conjuntos de EUA e Israel contra o Irã foram retomados, diz funcionário de Washington Valor Econômico",
+   "date": "2027-01-01T23:28:19Z",
+   "publisher": "Valor Econômico",
+   "feed": "Valor (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "f1f307259bdac839",
+   "title": "Israel e EUA retomam ataques ao Irã; explosões em Teerã",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmFjb0dsOXAzZ1hzdktNQVV3MUZpRHBXMVhxQ1BFMXBQNUY2VnlPQVV5SGkzOElFVm1Wd055Mi1tY3M1alNOLTlFTks0blFMZTJaUE9IZGJORFVYUzdtbzhrQVlqYTRqUlgxUkVMWXgzMmt4MnJSNl9PT0xpREdxQ01TcjFISDUzSzJZdk9xZWk?oc=5",
+   "summary": "Israel e EUA retomam ataques ao Irã; explosões em Teerã SpaceMoney",
+   "date": "2027-01-02T00:04:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "0b932abcba0c4c12",
+   "title": "Trump says US struck Iran in missile, aerial and drone attack",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+   "summary": "Trump says US struck Iran in missile, aerial and drone attack Reuters",
+   "date": "2027-01-01T23:31:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f26949e6093571ab",
+   "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+   "summary": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports Reuters",
+   "date": "2027-01-01T23:19:46Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "e3ab7cbadc3846b6",
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
+   "summary": "JetBlue flight lands in Florida with nose gear up Reuters",
+   "date": "2027-01-01T23:51:39Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "4cf30dc196c8b31a",
+   "title": "Live updates: US and Israel launch heavy strikes on Iran",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaY0ZldWVKY2JSMW5hZmNMa0RxWnI2NTJwYTBwT0V1TWVjSjNpc1hKdThoWmZFeEVVYzhhanFoZ0ttWWFEc2Q2aWd2cUN1WUEwQV93ZXl5S3phZVFBNVNpbVpWUWhkSEVhb25WTXpJYjh3X0k2MHc?oc=5",
+   "summary": "Live updates: US and Israel launch heavy strikes on Iran AP News",
+   "date": "2027-01-01T23:48:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "f247b8fef8561205",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email New York Democrat and the incoming House majority leader, Hakeem Jeffries, provided a timetable for “binding legislation” from House Democrats “to end the reckless and costly war of choice in Iran”. “Early. Next. Week. We will deploy every tool available to stop this endless war that has skyrocketed costs on everyday Americans,” he posted on X a few minutes ago. Continue reading...",
+   "date": "2027-01-02T00:03:45Z",
+   "publisher": "The Guardian World",
+   "feed": "The Guardian World",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "48ac70c1c111ec65",
+   "title": "Trump says US and Israel have resumed strikes on Iran",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+   "summary": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+   "date": "2027-01-01T23:42:40Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "0e73b417719db275",
+   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+   "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+   "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+   "date": "2027-01-01T23:14:56Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-01T23:18:34Z",
+ "ultimo_ciclo": "2027-01-02T00:22:12Z",
  "rejeitados": [
   {
    "em": "2026-12-18T11:23:29Z",
@@ -7823,8 +7851,8 @@
  "uso_busca": {
   "mes": "2027-01",
   "total": 29,
-  "dia": "2027-01-01",
-  "hoje": 29
+  "dia": "2027-01-02",
+  "hoje": 0
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -10343,8 +10371,7 @@
   }
  ],
  "ralos": {
-  "b6e77b64c4570706": 2,
-  "241600ba5ab417ea": 2
+  "b6e77b64c4570706": 2
  },
  "ia_fora": {
   "cf": "2027-01-02T00:00:00+00:00",
@@ -11413,6 +11440,46 @@
      "resumo": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports Reuters",
      "rel": 7,
      "outras": []
+    },
+    {
+     "titulo": "EUA voltam a bombardear o Irã e Trump fala em 'algo raramente visto na era militar moderna'",
+     "fonte": "BBC News Brasil",
+     "url": "https://www.bbc.com/portuguese/articles/cmd662n1wq4eo?at_medium=RSS&at_campaign=rss",
+     "resumo": "Mídia estatal iraniana relata que explosões foram ouvidas por todo o país, inclusive na capital, Teerã.",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Irã lança mísseis em resposta a ataques, e Israel aciona defesa aérea",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/ira-lanca-misseis-em-resposta-a-ataques-e-israel-aciona-defesa-aerea/",
+     "resumo": "Exército israelense diz que trabalha para interceptar os mísseis; em Mashhad, no Irã, moradores são retirados dos escombros The post Irã lança mísseis em resposta a ataques, e Israel aciona defesa aérea appeared first on InfoMoney .",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Trump ameaça “obliterar” setor de energia do Irã se país atacar instalações na região",
+     "fonte": "InfoMoney",
+     "url": "https://www.infomoney.com.br/mundo/trump-ameaca-obliterar-setor-de-energia-do-ira-se-pais-atacar-instalacoes-na-regiao/",
+     "resumo": "Em declaração após novos bombardeios, presidente dos EUA diz que tinha \"dever absoluto de agir\" e que Teerã nunca terá arma nuclear; leia a íntegra The post Trump ameaça &#8220;obliterar&#8221; setor de energia do Irã se país atacar instalações na região appeared first on InfoMoney .",
+     "rel": 7,
+     "outras": []
+    },
+    {
+     "titulo": "Iran renews threats to hit global economy if US strikes again",
+     "fonte": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+     "resumo": "Iran renews threats to hit global economy if US strikes again Reuters",
+     "rel": 5,
+     "outras": []
+    },
+    {
+     "titulo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+     "fonte": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+     "resumo": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+     "rel": 7,
+     "outras": []
     }
    ],
    "economia": [
@@ -11700,6 +11767,14 @@
      "resumo": "CVM multa empresa e três pessoas em R$ 94,6 milhões SpaceMoney",
      "rel": 6,
      "outras": []
+    },
+    {
+     "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
+     "fonte": "BNT - Boca no Trombone",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5",
+     "resumo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança BNT - Boca no Trombone",
+     "rel": 6,
+     "outras": []
     }
    ],
    "politica": [
@@ -11808,6 +11883,6 @@
    ]
   }
  },
- "giro_feito": "2026-12-31",
+ "giro_feito": "2027-01-01",
  "abertura_dia": "2026-12-31"
 }

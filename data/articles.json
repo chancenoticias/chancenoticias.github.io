@@ -103710,5 +103710,533 @@
    }
   ],
   "comentario": null
+ },
+ {
+  "id": "giro-geopolitica-2027-01-01",
+  "slug": "giro-de-geopolitica-2027-01-01",
+  "publicado_em": "2027-01-02T00:21:54Z",
+  "atualizado_em": "2027-01-02T00:21:54Z",
+  "tema": "geopolitica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de geopolítica: o que mais foi notícia hoje (01/01)",
+   "linha_fina": "Confira as principais notícias e atualizações da geopolítica mundial nesta edição do Giro de Geopolítica do Chance.",
+   "corpo": [
+    "Donald Trump ameaçou obliterar o setor de energia do Irã caso o país ataque instalações na região, após declarar que tinha o dever absoluto de agir e que Teerã nunca terá armas nucleares. (InfoMoney)",
+    "Intensa atividade diplomática ocorre em meio a temores de novos ataques militares dos EUA ao Irã, com a Grã-Bretanha retirando equipe diplomática e Israel em alerta máximo enquanto Teerã realiza conversas. (The Guardian World)",
+    "A Ucrânia afirmou que a Rússia matou seis pessoas em violação ao cessar-fogo estabelecido. (Reuters)",
+    "Cuba abriu visitação à base militar bombardeada por bombas dos EUA em Havana e negou a produção de drones de ataque, afirmando que eram estritamente defensivos. (g1 Mundo)",
+    "Mike Waltz assumiu o cargo de secretário de imprensa da Casa Branca enquanto Donald Trump avalia uma possível escalada em Cuba e no Irã. (AP News)",
+    "As forças de paz da ONU iniciaram a retirada do Líbano após o término de seu mandato. (Al Jazeera)",
+    "Donald Trump acionou uma lei anticomunista da era da Guerra Fria para mirar em laços com Cuba, determinando que o procurador-geral aplique a legislação de 1954. (Al Jazeera)",
+    "A China prometeu contramedidas em resposta à lei dos Estados Unidos que proíbe carros chineses. (Reuters)",
+    "Alertas de mísseis foram emitidos em toda a Ucrânia após o fim do cessar-fogo de Ano Novo, com ambas as partes acusando violações. (Al Jazeera)",
+    "Burnham realizou reunião sobre o Irã enquanto o governo do Reino Unido evacuou diplomatas, conforme relatado pela Bloomberg News. (Reuters)",
+    "Ataques israelenses mataram nove pessoas em Gaza, de acordo com autoridades de saúde palestinas. (Reuters)",
+    "Donald Trump nomeou Lee Zeldin como embaixador interino dos EUA na ONU, cumulativamente com suas funções na área ambiental do governo. (g1 Mundo)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Geopolitics roundup: other stories of the day (Jan 01)",
+   "linha_fina": "Check out the top news and global geopolitics updates in today's edition of Chance's Geopolitics Roundup.",
+   "corpo": [
+    "Donald Trump threatened to obliterate Iran's energy sector if the country attacks regional facilities, after stating he had an absolute duty to act and that Tehran will never possess a nuclear weapon. (InfoMoney)",
+    "A flurry of diplomatic activity unfolds amid fears of new US military strikes on Iran, with Britain withdrawing diplomatic staff and Israel on high alert while Tehran holds talks. (The Guardian World)",
+    "Ukraine stated that Russia killed six people in violation of the established ceasefire. (Reuters)",
+    "Cuba opened a visit to a military base bombed by US strikes in Havana and denied producing attack drones, stating they were strictly defensive. (g1 Mundo)",
+    "Mike Waltz became the White House press secretary as Donald Trump weighs a potential escalation in Cuba and Iran. (AP News)",
+    "UN peacekeepers began their withdrawal from Lebanon after their mandate ended. (Al Jazeera)",
+    "Donald Trump triggered a Cold War-era anti-communist law to target ties to Cuba, determining that the attorney general will apply the 1954 legislation. (Al Jazeera)",
+    "China vowed countermeasures in response to the US law banning Chinese cars. (Reuters)",
+    "Missile alerts were issued across Ukraine after the New Year ceasefire ended, with both sides accusing each other of violations. (Al Jazeera)",
+    "Burnham held a meeting on Iran as the UK government evacuated diplomats, as reported by Bloomberg News. (Reuters)",
+    "Israeli strikes killed nine people in Gaza, according to Palestinian health officials. (Reuters)",
+    "Donald Trump appointed Lee Zeldin as acting US ambassador to the UN, in addition to his duties in the administration's environmental area. (g1 Mundo)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "geopolitica",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "InfoMoney",
+    "titulo": "Trump ameaça “obliterar” setor de energia do Irã se país atacar instalações na região",
+    "url": "https://www.infomoney.com.br/mundo/trump-ameaca-obliterar-setor-de-energia-do-ira-se-pais-atacar-instalacoes-na-regiao/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+    "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Russia kills six in violation of ceasefire, Ukraine says",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Cuba abre visita à base bombardeada pelos EUA e nega produção de drones de ataque",
+    "url": "https://g1.globo.com/mundo/noticia/2027/01/01/cuba-abre-visita-a-base-bombardeada-pelos-eua-e-nega-producao-de-drones-de-ataque.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+    "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+    "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "China vows countermeasures over US law banning Chinese cars",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Al Jazeera",
+    "titulo": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+    "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Israeli strikes kill nine in Gaza, Palestinian health officials say",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Mundo",
+    "titulo": "Trump nomeia Lee Zeldin como embaixador interino dos EUA na ONU",
+    "url": "https://g1.globo.com/mundo/noticia/2026/12/31/trump-nomeia-lee-zeldin-como-embaixador-interino-dos-eua-na-onu.ghtml",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "giro-economia-2027-01-01",
+  "slug": "giro-de-economia-2027-01-01",
+  "publicado_em": "2027-01-02T00:21:59Z",
+  "atualizado_em": "2027-01-02T00:21:59Z",
+  "tema": "economia",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de economia: o que mais foi notícia hoje (01/01)",
+   "linha_fina": "Confira os principais destaques e movimentações do cenário econômico global e nacional recentes.",
+   "corpo": [
+    "O ano de 2027 começa com mudanças para o MEI, incluindo reajuste na contribuição mensal e aumento do teto de faturamento. (g1 Economia)",
+    "O novo salário mínimo de R$ 1.743 entra em vigor, representando um aumento de 7,52% em relação ao ano anterior. (g1 Economia)",
+    "O Reino Unido lança tarifas sobre importações de alto carbono para equiparar a concorrência para as empresas domésticas. (The Guardian World)",
+    "A compra estrangeira de títulos indianos saltou 65% em 2026, com a inclusão em índices sendo fundamental para 2027. (Reuters)",
+    "A China divulgou um projeto de lei sobre inteligência artificial exigindo controles rígidos para conter riscos extremos. (Money Times)",
+    "A Reuters publicou o monitor de desinformação com atualizações recentes sobre o tema. (Reuters)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Economy roundup: other stories of the day (Jan 01)",
+   "linha_fina": "Check out the main highlights and developments in the recent global and national economic landscape.",
+   "corpo": [
+    "The year 2027 starts with changes for individual microentrepreneurs, including an adjustment to the monthly contribution and an increase in the revenue ceiling. (g1 Economia)",
+    "The new minimum wage of R$ 1,743 comes into force, representing a 7.52% increase compared to the previous year. (g1 Economia)",
+    "The UK launches tariffs on high-carbon imports to level the playing field for domestic firms. (The Guardian World)",
+    "Foreign buying of Indian bonds jumped 65% in 2026, with index inclusion being key for 2027. (Reuters)",
+    "China released an artificial intelligence bill requiring strict controls to contain extreme risks. (Money Times)",
+    "Reuters published the misinformation monitor with recent updates on the subject. (Reuters)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "economia",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "g1 Economia",
+    "titulo": "MEI 2027: entenda perdão de dívidas, aumento do teto, concessão de R$ 5 mil, tributos e contribuição maior",
+    "url": "https://g1.globo.com/empreendedorismo/noticia/2027/01/01/mei-2027-dividas-teto-pix-contribuicao.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Economia",
+    "titulo": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
+    "url": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "The Guardian World",
+    "titulo": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+    "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Money Times",
+    "titulo": "China divulga projeto de lei sobre IA e pede controles rígidos para conter ‘riscos extremos’",
+    "url": "https://www.moneytimes.com.br/china-pede-controles-rigidos-sobre-ia-para-conter-riscos-extremos-em-novo-projeto-de-lei-mazv/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Reuters Misinformation Monitor",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOal9TUVM0dExPWEg2b21XaG81bVRHUldzOEI4WWkwMlVPeW1kOWJBOVl3X2hWYTJ6WEs2OGJwWjMwcGdDbFdZcXhFWUJiWGd2UEFySFdvckw1MllHYl9ZSUU4RVl1UmNHZE5JaEVNN3dSdXFCV3RmS1RtU21qNEk0d2o3Rlp6U0pGY3d4NF9ZOXdma1Fndm1TREMta1VSTFJJWEtuVnB0QkFtLVVhVjNxbVQ0cnhzajZhZXFYOHlGejlTLWZBVzFWdTU3a25MOHhvX3lfY1F6UHdNOFh2ZUhaSWhkeVBzczBybjVDN1hZandXT29scWJ5bTB6eGtNbnA0RXRwS1p6VlZibm11UEk2Y0dGaGNaMXhFMnd3WUxpS3RmSEk?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "giro-mercados-2027-01-01",
+  "slug": "giro-de-mercados-2027-01-01",
+  "publicado_em": "2027-01-02T00:22:06Z",
+  "atualizado_em": "2027-01-02T00:22:06Z",
+  "tema": "mercados",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de mercados: o que mais foi notícia hoje (01/01)",
+   "linha_fina": "Confira agora os principais destaques e movimentações que agitam o cenário financeiro e os mercados hoje.",
+   "corpo": [
+    "A B3 reabre na segunda-feira com o boletim Focus e o IPCA no radar dos investidores, em meio a um mês repleto de reuniões importantes. (Portal Terra da Luz)",
+    "A isenção fiscal chega ao fim para novas LCI e LCA, enquanto papéis emitidos até o final de dezembro mantêm o benefício. (InfoMoney)",
+    "O CDI registrou rentabilidade de 12,72% em 2026, superando o desempenho do Ibovespa e da caderneta de poupança. (BNT - Boca no Trombone)",
+    "Investidores realizaram retiradas de US$ 7,29 bilhões de ETFs de Bitcoin ao longo do ano de 2026. (SpaceMoney)",
+    "Um fundo de índice voltado para o setor de petroleiros apresentou alta superior a 4.300% durante o ano de 2026. (SpaceMoney)",
+    "As ações da Europa superaram os Estados Unidos em 2026, embora a valorização do dólar tenha limitado os ganhos. (SpaceMoney)",
+    "A Hashdex efetuou a listagem do ETF STRH11 na B3, oferecendo proventos mensais e proteção cambial aos investidores. (Brasil Inovador)",
+    "O comportamento dos juros futuros ao longo de uma década revela aspectos importantes sobre o Brasil e os desafios para 2027. (CNN Brasil)",
+    "A B3 retoma suas atividades com o relatório Focus logo após a abertura, com a divulgação do IPCA marcada para o dia 12 de janeiro. (Guia do Investidor)",
+    "A CVM aplicou multas que totalizam R$ 94,6 milhões a uma empresa e a três pessoas físicas. (SpaceMoney)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Markets roundup: other stories of the day (Jan 01)",
+   "linha_fina": "Check out the main highlights and movements shaking up the financial landscape and markets today.",
+   "corpo": [
+    "B3 reopens on Monday with the Focus report and IPCA on investors' radar, amid a month full of important meetings. (Portal Terra da Luz)",
+    "Tax exemption comes to an end for new LCI and LCA, while papers issued until the end of December keep the benefit. (InfoMoney)",
+    "The CDI recorded a 12.72% yield in 2026, outperforming the performance of Ibovespa and savings accounts. (BNT - Boca no Trombone)",
+    "Investors withdrew $7.29 billion from Bitcoin ETFs throughout the year 2026. (SpaceMoney)",
+    "An exchange-traded fund focused on the tanker sector showed a surge of over 4,300% during the year 2026. (SpaceMoney)",
+    "European stocks outperformed the US in 2026, although the appreciation of the dollar limited gains. (SpaceMoney)",
+    "Hashdex listed the STRH11 ETF on B3, offering monthly dividends and exchange-rate protection to investors. (Brasil Inovador)",
+    "The behavior of future interest rates over a decade reveals important aspects about Brazil and the challenges for 2027. (CNN Brasil)",
+    "B3 resumes its activities with the Focus report right after opening, with the release of the IPCA scheduled for January 12. (Guia do Investidor)",
+    "CVM applied fines totaling R$ 94.6 million to a company and three individuals. (SpaceMoney)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "mercados",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Portal Terra da Luz",
+    "titulo": "Mercado: B3 reabre segunda com Focus e IPCA no radar Bolsa ficou fechada no dia 31 e no feriado desta sexta (1º) e volta na segunda (4), às 10h; janeiro tem IPCA no dia 12 e reuniões do Copom e do Fed nos dias 26 e 27",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU0lQdTVTaVEwU3czZlpTaFRhNTJGZlJyaHlxUW5vUThIc3kyaVIweF90VU9TcVhwem5fVUVCeDI0TDJpalRNWGNpLTBqdnI5dWhyMDdCaEVhN0x1YXcxVlNncUE1M1RxM1l6TlFBTHZuQjVHSnRKMnZyYmx1NXZPR251cEtNbXdST2Jub0JhZTJNT3Rad1VZQW93?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Isenção acaba para novas LCI e LCA; veja como fica o imposto da renda fixa em 2027",
+    "url": "https://www.infomoney.com.br/onde-investir/isencao-acaba-para-novas-lci-e-lca-veja-como-fica-o-imposto-da-renda-fixa-em-2027/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "BNT - Boca no Trombone",
+    "titulo": "CDI rende 12,72% em 2026 e supera Ibovespa e poupança",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OVmkxMkJtNV9ycXJSUzk3STJNZDliZTBGbjFWeEJGVEJaT0F3TFFSSC15emE3MzNtMElaWEV1RkVPLXRJRTMzY3BPNjA0aTlzb1hNX1JFcElDaTVTYTVtQk05UHg2R0pVN2dnc04tbm1OS3F0WmhqVHlBZ19UMnc?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Investidores retiram US$ 7,29 bi de ETFs de Bitcoin em 2026",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYVdGQVlLaEhwZ2ZGSHNTUUszRjR1UElNRlhQMXpDVVBKSlFidUQxWFgwSlBHbU5hbDF6MXpqRTZod0N4cEx4Yi1ndTlPTTZiLTRTd2NCb0lDU3U4OVMtX0RUNVdvTEF0WngyWlROM1RGY0lTd0tsNXBGUi1FbDNFUS13?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "ETF de petroleiros sobe mais de 4.300% em 2026",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcVZBWWlYTGRraEN0MDhPVFVYTlh0NTQxYWhfaEd3UlJSM1pSbFQwcG1GbTYwTnVNRkgxTmVXSkNFOHVEa0ctS1Uwd0VxMlJJNXJMbmctS2lQbUdOb3Y0WGViQ0t3WGZxZUNlSFFua3QxNTZGUGlCSE5NMzkwMUFJdA?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Ações europeias superam EUA em 2026, mas dólar limita ganhos",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTFsMFV3dW16YmN4YzlqX2xJb2FQUDNfMGt4UUZ2YzZHbW9CdDJlVExrRXVva0RBdnhaeVFjRklBdDNWOS13dkxlUWFNQnNaNFhjUGhybTgtNHp2RVNVUkFNY3p5dkZoZVpMNFROZWZyNXE5NXFLblRvbWNlN1k2MmdwamhIclVMVWRB?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Brasil Inovador",
+    "titulo": "Hashdex lista ETF STRH11 na B3 com proventos mensais e proteção cambial a investidores",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWFDcHFPbThCZkxEOURwUnBhQWtoX0tFOGswZHEtYnktcnVoMUI5cmx1eUd0a3R5WEVab0o2bjRZZFZwRWtabDFvX0VPeHBYT3BrRnViNlZwemVJR3dSTnZmY0o2ajBiWlBrZmR5OEhaY0lRRnFtcWd4UDNJMFhGdlVwamtkZ2FrN0NfczRWd3pPdEdHRzh1c0lxSkcyT09VbXdDc3ZCRlljQzlyMkJiRXRyZFR2My05?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "CNN Brasil",
+    "titulo": "O que 10 anos de juros futuros contam sobre o Brasil e os desafios de 2027",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9yczBqbGFFLTIxYmJISTdyTF9PVnQtTnpaZ1RFOU1wcnhVUENRNnBzX0F3V3JVODA3Q2UzY0NWWUhBREVIeWc1UDd2SkdnUmRrcFJhanMtbjRfZ2VteHp0b0NwTGg2WFZwOUNQNVVYaUZBWU1vajlQSm5kWFZVcVdEWl9kbjN3c3NBZ2ctNWd0YWVuNU5pSm0yRWNMODh3ejItbTVUQjAtb2N5M2F4SzBfVG9vODVWTDBwVXltNV9XQ0FLQlVOZHdXNlFKMHRSOXRIWjAtM3pGdjRXNy1IUnV1U0tzbGtW?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Guia do Investidor",
+    "titulo": "B3 reabre com Focus após abertura; IPCA sai em 12 de janeiro",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVnRpWTRidUJ0MHloN1k2OEpZY2N6WGpfd0lCVHBXWEhlcVJNa0k4M29LeWtjYUZBUkZJQlNnZFlEd3BTR19heENYVnRRZzRMSHZPcE1SSmVPSHI0cDZuSnZlWnEyNjJJQmxPaG0zNVQ2b2FLekREV2tWa1B2OEMzTGU3aXM3cGJmcGtMcXRQc3Y?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "CVM multa empresa e três pessoas em R$ 94,6 milhões",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcGR2MGRBVnE3T25tcFMwcHk1SS1BRzFuMmFpLWRqRXJHUnFSSHFiNWkwWF9WQlBaSFFFbkwtQUh4N01acXotSTM3aTJ1aEtoUXZualRDTmRXY21uN0daTGNEcjNicm1PSE1NZkFGQXVmZkpCa1ZCS3JpTWdZWkZSVW5IVVBPQThZdzNYMy0yWXduVXdHR290WUR2S1VfSG5TQk5DdkNNUjU4V21m?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
+ },
+ {
+  "id": "giro-politica-2027-01-01",
+  "slug": "giro-de-politica-2027-01-01",
+  "publicado_em": "2027-01-02T00:22:12Z",
+  "atualizado_em": "2027-01-02T00:22:12Z",
+  "tema": "politica",
+  "regiao": "brasil",
+  "relevancia": 6,
+  "tipo": "fato_simples",
+  "formato": "giro",
+  "veredito": "resumo",
+  "nivel_checagem": 1,
+  "pt": {
+   "titulo": "Giro de política: o que mais foi notícia hoje (01/01)",
+   "linha_fina": "Confira os principais destaques e movimentações do cenário político atual.",
+   "corpo": [
+    "Resultados eleitorais históricos levam novas figuras ao poder nos EUA. (Valor Econômico)",
+    "As regras da aposentadoria do INSS mudam a partir desta sexta-feira, 1º de janeiro de 2027, atingindo quem já estava no mercado de trabalho quando a reforma da Previdência foi publicada, em novembro de 2019. (Folha Mercado)",
+    "Fux propõe acabar com turmas do STF e limitar decisões individuais, sendo que as turmas são formadas por cinco ministros cada e funcionam como colegiados internos responsáveis por parte dos processos. (InfoMoney)",
+    "Licença-paternidade de 10 dias já vale com custeio da Previdência. (SpaceMoney)",
+    "A posse do presidente Luiz Inácio Lula da Silva, na terça-feira, em Brasília, já tem presença confirmada de 170 delegações, entre representantes de 133 países e 37 organismos internacionais. (g1 Política)",
+    "O novo ministro da Justiça queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo, mas ela recusou o convite e indicou uma aliada para assumir a vaga. (Folha Poder)",
+    "Resultados das eleições para o Senado dos EUA em 2026. (AP News)",
+    "A partir desta sexta-feira, 1º de janeiro, segurados do Instituto Nacional do Seguro Social poderão pedir o salário-paternidade pelos canais de atendimento da Previdência Social para garantir renda durante o afastamento para cuidar do filho. (Agência Brasil)",
+    "Ganhos eleitorais históricos colocam novas figuras no poder enquanto o Congresso se reúne. (Reuters)",
+    "O BNDES aprovou R$ 144 milhões para aterros da CRVR no RS. (SpaceMoney)",
+    "Fux propõe acabar com Turmas no STF e submeter todas as decisões ao plenário. (Valor Econômico)",
+    "Um delegado aposentado da PF será o número 2 de Alckmin no Ministério da Segurança Pública. (Valor Econômico)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "en": {
+   "titulo": "Politics roundup: other stories of the day (Jan 01)",
+   "linha_fina": "Check out the main highlights and developments in the current political landscape.",
+   "corpo": [
+    "Historic election results bring new figures to power in the US. (Valor Econômico)",
+    "INSS retirement rules change starting this Friday, January 1, 2027, affecting those already in the labor market when the pension reform was published in November 2019. (Folha Mercado)",
+    "Fux proposes ending STF panels and limiting individual decisions, with the panels formed by five justices each functioning as internal collegiate bodies responsible for some of the cases. (InfoMoney)",
+    "A 10-day paternity leave is already valid with funding from Social Security. (SpaceMoney)",
+    "The inauguration of President Luiz Inácio Lula da Silva on Tuesday in Brasília has already confirmed the presence of 170 delegations, including representatives from 133 countries and 37 international organizations. (g1 Política)",
+    "The new Minister of Justice wanted to keep the current National Secretary for Drug Policies, Marta Machado, in office, but she declined the invitation and indicated an ally to take over. (Folha Poder)",
+    "2026 U.S. Senate Election Results. (AP News)",
+    "Starting this Friday, January 1, Social Security insured individuals can apply for paternity pay through customer service channels to guarantee income during leave to care for a child. (Agência Brasil)",
+    "Historic election gains put new faces in power as Congress convenes. (Reuters)",
+    "BNDES approved R$ 144 million for CRVR landfills in RS. (SpaceMoney)",
+    "Fux proposes ending panels in the STF and submitting all decisions to the full court. (Valor Econômico)",
+    "A retired Federal Police detective will be Alckmin's number 2 at the Ministry of Public Security. (Valor Econômico)"
+   ],
+   "por_que_importa": null,
+   "o_que_nao_se_confirmou": [],
+   "sabemos": [],
+   "em_aberto": [],
+   "anote": [],
+   "entenda": [],
+   "contexto": []
+  },
+  "chapeu": {
+   "pt": "Giro do dia",
+   "en": "Roundup"
+  },
+  "tags": [
+   "politica",
+   "giro"
+  ],
+  "entidades": [],
+  "foto": null,
+  "fontes": [
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Resultados eleitorais históricos levam novas figuras ao poder nos EUA",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUTZWNXhLcnZEMVFhQmZBNFpWbWFWTVhoWFY2dzZBTmQ5NUtiMHk3ZElyLVV2RHlrc3RRRlh1dGk3bnB1QUpPdWhWTVJwVG1oM0pnamlNZTEtVXRaQXdCUkVrVGs5Y2RidjRTMnBtRzh2aG5BbFUyTnNGUGF0WFluUGEzM2dDYkRaOGxEWUZwMDJsUTFVakVvNDNMWUJIT3RZN2hFTndScWJyalJ2b3N5OUVwTVB4WS1MUUVramppTnnSAc8BQVVfeXFMTlY1aldLa1dhWjR5U2JXUDluaFhJUV9ZSjVpTHl3RzczY2VzbHRWbUlOZVlHOFF5WUllbmpXcV95bDdmSEp4MDItVDRyTC1kMzVWcGJqSGFOYndSQ2lhX3lISHFZQVJNTFJMMXp4Vy1PSVY1MTV2MWZMSExyVE5JSWM0akpzd1g4WUtmWHAya3ZhbWpyZ0FOdEFwTDV4Z2h1blpVN2NrYkUtQTdIanZURmJiNlgwLVk2emtrSGQ4a2t4d2tGYmpORllxTUhUMldn?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Mercado",
+    "titulo": "Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027",
+    "url": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/regras-da-aposentadoria-do-inss-mudam-a-partir-desta-sexta-1o-veja-quem-consegue-o-beneficio-em-2027.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "InfoMoney",
+    "titulo": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+    "url": "https://www.infomoney.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "Licença-paternidade de 10 dias já vale com custeio da Previdência",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QNXQ0OTJhV3JzQk1kcUh4WXYtXy0xNE5UMUg3UXF2YWhJZ0RrRjRNMVNCVThrLVlHSVpweEItZmxjMm9zenRzc3BoQmg5aVF5OW5GZWh2T0xmSEE1clJEMUlVb2xEM1h5VU8yczFlQTl6bmFLZ1dOYWFGUGw?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "g1 Política",
+    "titulo": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
+    "url": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Folha Poder",
+    "titulo": "Secretária sobre drogas recusa convite para permanecer no cargo e indica aliada, que assumirá vaga",
+    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "AP News",
+    "titulo": "2026 U.S. Senate Election Results",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUhlZzZ2V1lhd2pzVExlRFNUOVV5M0N6VHB5a2FuNFU2NDNaV0dSTV9hUVZTZHZCeVRjeWRWMnh0NUVIRW1vbmhfNFRsSVRqSWIwM21iUmMxTE4zYzhocm81ajd4U0x2R0R0Q1Bn?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Agência Brasil",
+    "titulo": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-paternidade-pode-ser-pedido-partir-desta-sexta-entenda",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Reuters",
+    "titulo": "Historic election gains put new faces in power as Congress convenes",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "SpaceMoney",
+    "titulo": "BNDES aprova R$ 144 milhões para aterros da CRVR no RS",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd1BEMXJTNmduSWdWajJHcGpZaDNvWWgxa3ZSOEVPLThRSDdjS1NvR1VkdFg4QXF0cGFFX2FBTFBzMlMyVGJiNzVIdDVJc3dJUUxfSkZMYjdaZlpoUU1HaWV4N0lkZVM1OWZ3SXpCNWFUNkZQdEVLYVF0OWlNdWNYenlCaDE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Fux propõe acabar com Turmas no STF e submeter todas decisões ao plenário",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU18yNmJMRGRPSVBHdjRhbHFVV0l1WG1UQzVDSS1aSm9hYnZVSUhQeU9kSEdwemNkMHFKdGViZUxPYmVRU2c4Uk9DTEYzQkNfVjBqX0lmOXZRa1BrTm1TbjlpVWl0U1B4ZGcxMTNrU1lZbDdZa2IyT3NyZ0p5V3BwNnZsLXNtX1c4eGgwLV9GZjdYZFFwZzljbkJxWV9wWWk1UkRvMThjSzV3T3hOdnYwdVR5NndTeUpGUWUtUVFFWFJaeGJjRTI40gHWAUFVX3lxTE5ySl9kN2xUeGJCWmkwQmNxQUFyclM0Q1pEWjFIUWdjNTJyUFlaLUQ3Z1VEbUxYbzBUWDduYUdDekhRSFY0TW1XUzMxSjdrbndOWWZBcDllemJ2NzVGQjAxZnhiLWkwZVcxMmNreld2cEt1d0REV1ltRHNaUUpqaTBoRno1Rl94dW9Gb0Y3alpRTnB4dW9NNFNQUTRfeXlHU2dEVEhIOElla1pzeE5neUE4U2pjUzh5NHhtUk1PRi1MTm5XeGhwTFIwRXcyLVJnelE1T2xkYkE?oc=5",
+    "tipo": "noticia"
+   },
+   {
+    "nome": "Valor Econômico",
+    "titulo": "Delegado aposentado da PF será número 2 de Alckmin no Ministério da Segurança Pública",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUXBqT1pwbjd2N0cwOHo1YnVEZmJkMnROX3RBcnFrSjgwb2ZVMFowdVJaZllLcVF6bmlQakl3djh0RnJpRTB0bE94SWNBN0FOZ0k4S2l0Y1p4RFBUOUp1QkdkQ3NFYUhvNVRXbUZlem8wV09ldU1yMW5hNVRucGZYNHhHa0laVmtYaXBOUUZFME5pYzF2bXNqZUZSQjlkeDhfMEdZcmtPN2paOHdQalJyZVc2bV9HUGY2VnVHWFRleDU0RFRYdUFzSlhiaXk1V05tbjhTNtIB4wFBVV95cUxNcXNUUU85TTk4aUhlTXZyeGtXdFRIZlFUTUJfU0llRU16VVB1ZWM5YTBTRVRicDQ4ZjN5UVdEOEREdGtCc1lYUVpkRDJBdG1sVHNTWHpjSjhKdWpGRmtNaFA4QUVqNVV3b0RkODZ4N2Z0ajRGY3k4TE9LMVJXU3JGSFhJQXpxSkZaS0dRSEp2V3lLU1pyRkRNTFdaVGc0MHdEbDZrTkt0aEhMRHlvNE1wYWdHS0ViWFUwcEsyMnBDOTVRVmZHX09IWldvak1QX05OUFBWeHBEWDdhOTNULWl5Q3Vjbw?oc=5",
+    "tipo": "noticia"
+   }
+  ],
+  "comentario": null
  }
 ]
