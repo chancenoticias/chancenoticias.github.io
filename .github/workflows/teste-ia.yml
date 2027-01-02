@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q -r requirements.txt
-      - run: python tools/teste_ia.py
+      - run: PYTHONPATH=. python tools/teste_ia.py
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
