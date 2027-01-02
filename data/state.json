@@ -1,18 +1,28 @@
 {
  "uso_ia": {
   "dia": "2027-01-02",
-  "chamadas": 12,
-  "com_busca": 0,
+  "chamadas": 26,
+  "com_busca": 2,
   "por": {
    "triagem|groq": [
-    8,
-    108923,
-    22396
+    17,
+    231347,
+    47358
    ],
    "redigir|lite": [
-    4,
-    27618,
-    11695
+    5,
+    58176,
+    17732
+   ],
+   "mesmo_fato|groq": [
+    1,
+    5400,
+    20
+   ],
+   "verificar|lite": [
+    1,
+    8508,
+    1665
    ]
   }
  },
@@ -75,71 +85,6 @@
   "offset": 196882057
  },
  "seen": {
-  "7c721d5b93bbd520": "2026-12-29T01:17:31Z",
-  "91e54106fef9baad": "2026-12-29T01:17:34Z",
-  "7ca03e9dd8fcae6b": "2026-12-29T01:17:34Z",
-  "84b446ca52e65cf1": "2026-12-29T01:17:34Z",
-  "b05b72286806797b": "2026-12-29T01:17:34Z",
-  "8d13faa4ffa3033b": "2026-12-29T01:17:34Z",
-  "a68a35b6d2512db0": "2026-12-29T01:17:34Z",
-  "389c2f050796f92a": "2026-12-29T01:17:35Z",
-  "a9dccce850386f27": "2026-12-29T01:17:35Z",
-  "7629a0a26ad9b907": "2026-12-29T01:17:35Z",
-  "0b8db6ddd99f7f49": "2026-12-29T01:17:35Z",
-  "37656bffe8029e94": "2026-12-29T01:17:35Z",
-  "9f0d1329ce9384a9": "2026-12-29T01:17:35Z",
-  "1aa0708da968f0a6": "2026-12-29T01:17:35Z",
-  "c240619056514ab9": "2026-12-29T01:17:35Z",
-  "3d143c7df6c4fe1f": "2026-12-29T01:17:35Z",
-  "ca36dab7859c9321": "2026-12-29T01:17:35Z",
-  "fd8f0398f1ee15c3": "2026-12-29T01:17:35Z",
-  "2d11e964d57ce670": "2026-12-29T01:17:35Z",
-  "979679294534c4bf": "2026-12-29T01:17:35Z",
-  "99de64d4db71b023": "2026-12-29T01:17:35Z",
-  "c3668c3860647ecc": "2026-12-29T01:17:35Z",
-  "5a0fb78620e15c52": "2026-12-29T01:17:36Z",
-  "5668c7ec7d5fa31c": "2026-12-29T01:17:36Z",
-  "77d6993b9201a8e2": "2026-12-29T01:17:36Z",
-  "19e7685120ec664b": "2026-12-29T01:17:36Z",
-  "7e107b9799ad7bd2": "2026-12-29T01:17:36Z",
-  "247d97c43350e6af": "2026-12-29T01:17:36Z",
-  "c0ac02ba9f918853": "2026-12-29T01:17:36Z",
-  "1e9b0eb448424534": "2026-12-29T01:17:36Z",
-  "453a57afae765490": "2026-12-29T01:17:36Z",
-  "9a2792f20ccf558d": "2026-12-29T01:17:36Z",
-  "7b6d06ff0f6a3d5f": "2026-12-29T01:17:36Z",
-  "fb96502383530902": "2026-12-29T01:17:36Z",
-  "367a22669f6daa23": "2026-12-29T01:17:36Z",
-  "f521423befd3328e": "2026-12-29T01:17:36Z",
-  "1bb87ba3922b246a": "2026-12-29T01:17:36Z",
-  "41a70716a1ef3054": "2026-12-29T01:17:36Z",
-  "00996710e1b72046": "2026-12-29T01:17:36Z",
-  "eef4eccbbe85e1d7": "2026-12-29T01:17:36Z",
-  "c19d8c17c42adf32": "2026-12-29T01:17:36Z",
-  "c160bd03956076d3": "2026-12-29T01:17:36Z",
-  "203d984a002cb127": "2026-12-29T01:17:36Z",
-  "faf3c7e3a78d85e1": "2026-12-29T01:17:36Z",
-  "745f6a9bbf875694": "2026-12-29T01:17:36Z",
-  "1e0400d716e3bfb2": "2026-12-29T01:17:36Z",
-  "c0f2dd8675520af3": "2026-12-29T01:17:36Z",
-  "2d06f00177704613": "2026-12-29T01:17:36Z",
-  "698995f1738ff7e1": "2026-12-29T01:17:36Z",
-  "183f12175df18085": "2026-12-29T01:17:36Z",
-  "c59b4fdd5b9dfdf1": "2026-12-29T01:17:36Z",
-  "a164d1bdbea734f4": "2026-12-29T01:17:36Z",
-  "aa2b4c6bb3c5ae0b": "2026-12-29T01:17:36Z",
-  "1b42156900409fca": "2026-12-29T01:17:36Z",
-  "dd3b7d4c84215b9c": "2026-12-29T01:17:36Z",
-  "ffa5c3b02cff0f01": "2026-12-29T01:17:36Z",
-  "dbd5e1a655a01e23": "2026-12-29T01:17:36Z",
-  "b53a704e93175669": "2026-12-29T01:17:36Z",
-  "38401a2e3b8158aa": "2026-12-29T01:17:36Z",
-  "9c639e95d2e9f693": "2026-12-29T01:17:37Z",
-  "52e5775be2839e58": "2026-12-29T01:17:37Z",
-  "2ca7c1d84ad39e14": "2026-12-29T01:17:37Z",
-  "d0bb4917e4c25623": "2026-12-29T01:17:37Z",
-  "f2806cd9776982ac": "2026-12-29T01:17:37Z",
-  "ec304b4d68d85c77": "2026-12-29T01:17:37Z",
   "251246d39b1e32a6": "2026-12-29T06:17:22Z",
   "d343d136f38cbcd2": "2026-12-29T06:17:22Z",
   "a6f8fa1854ff6844": "2026-12-29T06:17:25Z",
@@ -5766,51 +5711,65 @@
   "48ac70c1c111ec65": "2027-01-02T00:17:50Z",
   "f2224ab3d19299e5": "2027-01-02T00:17:50Z",
   "da899d9f3a29e17b": "2027-01-02T00:17:50Z",
-  "0e73b417719db275": "2027-01-02T00:17:50Z"
+  "0e73b417719db275": "2027-01-02T00:17:50Z",
+  "d5ed6f3d9dbb9623": "2027-01-02T01:17:39Z",
+  "f429920aa69591ea": "2027-01-02T01:17:41Z",
+  "4b203cc2d87ce531": "2027-01-02T01:17:41Z",
+  "7aa5154d489748b4": "2027-01-02T01:17:41Z",
+  "fc07a85e07c47a7e": "2027-01-02T01:17:41Z",
+  "5d8c2c1d08c5ecb0": "2027-01-02T01:17:42Z",
+  "efb6c35d4b4903a3": "2027-01-02T01:17:42Z",
+  "0aab2e1b089638b0": "2027-01-02T01:17:42Z",
+  "b86e52ce8ff94dfe": "2027-01-02T01:17:42Z",
+  "da092f637506da2f": "2027-01-02T01:17:43Z",
+  "4ed53d319d397379": "2027-01-02T01:17:43Z",
+  "b79928e127392265": "2027-01-02T01:17:43Z",
+  "98987703a309907f": "2027-01-02T01:17:43Z",
+  "a14387c17a38f7c6": "2027-01-02T01:17:43Z",
+  "22543f0e7b4a1653": "2027-01-02T01:17:43Z",
+  "59793bcb3b9ba8b5": "2027-01-02T01:17:43Z",
+  "df9726f06b93ff28": "2027-01-02T01:17:43Z",
+  "425c640d04988149": "2027-01-02T01:17:43Z",
+  "53c9e596da31dd02": "2027-01-02T01:17:43Z",
+  "612884d3097d2246": "2027-01-02T01:17:43Z",
+  "6078b6e06f323bee": "2027-01-02T01:17:43Z",
+  "d04a671b1a3c9e55": "2027-01-02T01:17:43Z",
+  "cabb0935b209d4d4": "2027-01-02T01:17:43Z",
+  "201568df5cc27880": "2027-01-02T01:17:43Z",
+  "edaafeca01b5ae6d": "2027-01-02T01:17:43Z",
+  "abd8d895ce7329ee": "2027-01-02T01:17:43Z",
+  "6777fed24b593cbe": "2027-01-02T01:17:43Z",
+  "54c78d1364ad7ee6": "2027-01-02T01:17:43Z",
+  "3abe8da18982c4fc": "2027-01-02T01:17:43Z",
+  "940e5acbf65ed5fe": "2027-01-02T01:17:43Z",
+  "0464b11d1134c6db": "2027-01-02T01:17:43Z",
+  "a7943c02202f75b5": "2027-01-02T01:17:43Z",
+  "dd0d257bbc05067b": "2027-01-02T01:17:43Z",
+  "7cb3263b1ce46ebf": "2027-01-02T01:17:43Z",
+  "43cc5ab14d1da8ba": "2027-01-02T01:17:43Z",
+  "dae33239e69129b3": "2027-01-02T01:17:43Z",
+  "a78f0b5094282495": "2027-01-02T01:17:43Z",
+  "a3c46b4d8b47e0ff": "2027-01-02T01:17:43Z",
+  "a14618849d5290eb": "2027-01-02T01:17:43Z",
+  "2efff79b69a1ef3e": "2027-01-02T01:17:43Z",
+  "3f5784b66698f791": "2027-01-02T01:17:43Z",
+  "230764cad384d211": "2027-01-02T01:17:44Z",
+  "9d396f7ed6566289": "2027-01-02T01:17:44Z",
+  "16045da452a23466": "2027-01-02T01:17:44Z",
+  "d7f364073d77d32e": "2027-01-02T01:17:44Z",
+  "945256e179368839": "2027-01-02T01:17:44Z",
+  "5178acfc957b8cb1": "2027-01-02T01:17:44Z",
+  "056aea1532aa772b": "2027-01-02T01:17:44Z",
+  "258c9fcee13c8dc0": "2027-01-02T01:17:44Z",
+  "b66063ef195ff620": "2027-01-02T01:17:44Z"
  },
  "pool": [
-  {
-   "id": "b6e77b64c4570706",
-   "title": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVlndVh0TzZLMTVha1ZPVHgtTzdjbGhGYS1FLXhYZXRiLU9VTm0wWHltdkw4bzNSNkM0RnVkN3FkbmYxUU1idS1RVDBsUkpKRDdQVG5fU2hGNV9hRTRiYTlNVTNtRTlFTEEtc3Q5RE9zZEVaVGFEQ2ZYeEdFYmJ1d2FPM3RoTUNmaG5nUE1GY29LNVRVdng2TlZHenhhOFozQks5M2dQSXhpN2hQaXlxN1RqWXNpQ3c2bnotUjR2emJNMzlKYkNHaFplOUhUWkhUSDNzSzZ0TVl1Z9IB6AFBVV95cUxNVnR6cGF2Q0x6OG53VHY2bTc3cHRobHV5UXV0QjctS1VMRDBwY3dscFV3bDJzazZsZTJyemEwVFQ2cFZ1Rm5MUDNVQWk3V214UDB4Nk5qalNDTl9OTGo4Z1QwbUdERkpBTVQwQU9EbnpHb0lJVnpTTjJPVFFicEVhUkc4a2ZFRTc5X0NvelpkdkI0N2hGRE9BNnRjUXNjQS1IT2pLUmZCYkk5NjhlTExPeVlydDlrRnV3VWxyRjR4ZktJaGFwQm1vaDVXb2VkOWRSY3o4Q2NRWTUxcy1NRHpIcnE0LWFDYy11?oc=5",
-   "summary": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste Valor Econômico",
-   "date": "2027-01-01T19:11:44Z",
-   "publisher": "Valor Econômico",
-   "feed": "Valor (via Google News)",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
   {
    "id": "512e1d11d41ca21e",
    "title": "EUA se preparam para novos ataques a Cuba, diz jornal",
    "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml",
    "summary": "Soldados e veículos militares posicionados em Havana, capital de Cuba, em 31 de dezembro de 2026. Norlys Perez / Reuters Os Estados Unidos se preparam para uma possível segunda rodada de ataques contra Cuba e renovaram amplas exigências aos líderes da ilha. A informação foi revelada nesta sexta-feira (1º) pelo jornal \"Wall Street Journal\", que citou autoridades norte-americanas. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Segundo o WSJ, os preparativos ocorrem enquanto o governo Trump envia uma série de amplas exigências aos líderes da ilha desde o ataque realizado na segunda-f",
    "date": "2027-01-01T21:15:53Z",
-   "publisher": "g1 Mundo",
-   "feed": "g1 Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "1e7e1a8b95b7c996",
-   "title": "EUA deslocam equipamentos militares para possível novo ataque a Cuba, diz jornal",
-   "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/eua-deslocam-equipamentos-militares-para-possivel-novo-ataque-a-cuba-diz-jornal.shtml",
-   "summary": "O governo dos Estados Unidos está deslocando equipamentos militares para preparar uma possível segunda rodada de ataques contra Cuba caso o presidente Donald Trump autorize a operação, segundo autoridades americanas ouvidas pelo jornal Wall Street Journal . Leia mais (01/01/2027 - 18h56)",
-   "date": "2027-01-01T21:56:00Z",
-   "publisher": "Folha Mundo",
-   "feed": "Folha Mundo",
-   "tier": "B",
-   "lang": "pt",
-   "region": "mundo"
-  },
-  {
-   "id": "797c18e8e01e59e5",
-   "title": "Irã registra explosões na capital Teerã e em demais cidades",
-   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/explosoes-sao-registradas-em-teera-diz-midia-estatal-iraniana.ghtml",
-   "summary": "Explosões são registradas em Teerã, diz mídia estatal iraniana Explosões foram ouvidas em Teerã, capital do Irã, na madrugada deste sábado (2), informou a TV estatal iraniana. Enquanto isso, a agência de notícias Mehr informou que os sistemas de defesa aérea do país foram ativados logo após as detonações serem registradas na região leste da capital. Até o momento, segundo a agência Reuters, a natureza exata e a causa das explosões em Teerã permanecem incertas. Paralelamente aos relatos na capital, um repórter da TV estatal iraniana afirmou que uma área residencial foi atingida na cidade de Mas",
-   "date": "2027-01-01T22:41:39Z",
    "publisher": "g1 Mundo",
    "feed": "g1 Mundo",
    "tier": "B",
@@ -5866,18 +5825,6 @@
    "region": "mundo"
   },
   {
-   "id": "e6eef3778ec819ad",
-   "title": "EUA querem Delcy Rodríguez como mediadora em diálogo com Cuba",
-   "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/eua-querem-delcy-rodriguez-como-mediadora-em-dialogo-com-cuba.shtml",
-   "summary": "Os Estados Unidos querem que a presidente da Venezuela , Delcy Rodríguez , seja a mediadora de um possível diálogo que o governo Trump pretende iniciar com Cuba após os bombardeios realizados na última segunda-feira (28). Leia mais (01/01/2027 - 21h00)",
-   "date": "2027-01-02T00:00:00Z",
-   "publisher": "Folha Poder",
-   "feed": "Folha Poder",
-   "tier": "B",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
    "id": "40655b915b98b338",
    "title": "Ataque ao Irã tem proporção raramente vista na era militar moderna, diz Trump",
    "link": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ataque-ao-ira-tem-proporcao-raramente-vista-na-era-militar-moderna-diz-trump.shtml",
@@ -5895,18 +5842,6 @@
    "link": "https://www.infomoney.com.br/mundo/novo-ataque-de-israel-ao-ira-teria-como-alvo-o-lider-supremo-mojtaba-khamenei/",
    "summary": "Axios e CNN apontam Mojtaba Khamenei entre os alvos, mas não há informação sobre o estado dele The post Novo ataque de Israel ao Irã teria como alvo o líder supremo Mojtaba Khamenei appeared first on InfoMoney .",
    "date": "2027-01-02T00:09:35Z",
-   "publisher": "InfoMoney",
-   "feed": "InfoMoney",
-   "tier": "C",
-   "lang": "pt",
-   "region": "brasil"
-  },
-  {
-   "id": "f9a3d9be4aaae6a9",
-   "title": "EUA se preparam para uma possível segunda rodada de ataques em Cuba, segundo WSJ",
-   "link": "https://www.infomoney.com.br/mundo/eua-se-preparam-para-uma-possivel-segunda-rodada-de-ataques-em-cuba-segundo-wsj/",
-   "summary": "A Reuters não ​conseguiu ⁠confirmar a reportagem ⁠imediatamente The post EUA se preparam para uma possível segunda rodada de ataques em Cuba, segundo WSJ appeared first on InfoMoney .",
-   "date": "2027-01-01T23:53:36Z",
    "publisher": "InfoMoney",
    "feed": "InfoMoney",
    "tier": "C",
@@ -5986,18 +5921,6 @@
    "region": "mundo"
   },
   {
-   "id": "e3ab7cbadc3846b6",
-   "title": "JetBlue flight lands in Florida with nose gear up",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
-   "summary": "JetBlue flight lands in Florida with nose gear up Reuters",
-   "date": "2027-01-01T23:51:39Z",
-   "publisher": "Reuters",
-   "feed": "Reuters (via Google News)",
-   "tier": "A",
-   "lang": "en",
-   "region": "mundo"
-  },
-  {
    "id": "4cf30dc196c8b31a",
    "title": "Live updates: US and Israel launch heavy strikes on Iran",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaY0ZldWVKY2JSMW5hZmNMa0RxWnI2NTJwYTBwT0V1TWVjSjNpc1hKdThoWmZFeEVVYzhhanFoZ0ttWWFEc2Q2aWd2cUN1WUEwQV93ZXl5S3phZVFBNVNpbVpWUWhkSEVhb25WTXpJYjh3X0k2MHc?oc=5",
@@ -6044,18 +5967,142 @@
    "tier": "B",
    "lang": "en",
    "region": "mundo"
+  },
+  {
+   "id": "d5ed6f3d9dbb9623",
+   "title": "Irã diz já ter começado resposta 'esmagadora' contra ataques de Israel e EUA",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/01/ira-diz-ja-ter-comecado-resposta-esmagadora-contra-ataques-de-israel-e-eua.ghtml",
+   "summary": "O alto comando militar conjunto do Irã confirmou, por meio de comunicado, que os Estados Unidos e Israel realizaram ataques contra alvos em território iraniano. Em reação à ofensiva, o comando militar informou que as Forças Armadas do país já iniciaram uma resposta classificada como \"esmagadora e decisiva\" contra os ataques norte-americanos e israelenses. ✅ Siga o canal de notícias internacionais do g1 no WhatsApp Diante da escalada militar, a Aviação Civil do Irã anunciou a suspensão imediata de todos os voos no Aeroporto Internacional Imam Khomeini, o principal do país, localizado em Teerã. ",
+   "date": "2027-01-02T00:16:27Z",
+   "publisher": "g1 Mundo",
+   "feed": "g1 Mundo",
+   "tier": "B",
+   "lang": "pt",
+   "region": "mundo"
+  },
+  {
+   "id": "fc07a85e07c47a7e",
+   "title": "Quem é Mojtaba Khamenei, líder supremo do Irã que teria sido alvo de ataque de Israel",
+   "link": "https://www.infomoney.com.br/mundo/quem-e-mojtaba-khamenei-lider-supremo-do-ira-que-foi-alvo-de-ataque-de-israel/",
+   "summary": "Filho de Ali Khamenei, clérigo de 57 anos assumiu em meio à guerra, nunca apareceu em público no cargo e tem destino desconhecido após os bombardeios The post Quem é Mojtaba Khamenei, líder supremo do Irã que teria sido alvo de ataque de Israel appeared first on InfoMoney .",
+   "date": "2027-01-02T00:18:04Z",
+   "publisher": "InfoMoney",
+   "feed": "InfoMoney",
+   "tier": "C",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "da092f637506da2f",
+   "title": "M. Dias Branco completa 20 anos na B3 e mostra como empresa familiar de Fortaleza se tornou gigante nacional",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVXZ2LXVrVGVJeDNLSlJ0TUVSWGF1SEJiLU9HaU8tMGdEcjJVUjAtNFVmV1RlbWpvOFh3cmlWM3NfNGd0Q1lQQ0t4VE9SaDB1WnZRRW5iRklyWmVSb2FuLVRCbDdlQUtVQkxtWVJTZjN4X2VXemw2ZHB4LXdGODlDZjdaN2hob0hGQ0lkNllaTTZSVEZuM2h5azBxTmJZOHVmcTlGcGk0aVZvckJ6X2pTdTBrNlpiNGRhY2Z3TXZZVDNtdlFGNnRsYzNFLVpiMnFGZnE0cE1Ebi1vbTlyOTZGMVRMTFRaN3RGZC1ib2JB?oc=5",
+   "summary": "M. Dias Branco completa 20 anos na B3 e mostra como empresa familiar de Fortaleza se tornou gigante nacional OpiniãoCE",
+   "date": "2027-01-02T01:02:41Z",
+   "publisher": "OpiniãoCE",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "98987703a309907f",
+   "title": "Mojtaba Khamenei, o líder do Irã alvo de Israel",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcXRWV2pndVZUc3pjNEtUWTMxRFJVVk5oWGtyNnBuMWgtMUdBTWVuUEYyeXpua3F4aDd1SjhUMV9QQzlxZFdGREhCTld5RlpWanc3dXh3V2lhVDZ1SXBvYzlmWFRVaXRsRDUzMEVZcXYwTkdpcFBfeUxENDFGWVFqZWpWbGtQa1RVTEFkSWM4LUg?oc=5",
+   "summary": "Mojtaba Khamenei, o líder do Irã alvo de Israel SpaceMoney",
+   "date": "2027-01-02T00:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "a14387c17a38f7c6",
+   "title": "Bitcoin recua mais de 4% com ataques dos EUA e Israel ao Irã",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTFBMHZVUUZxTUw0TGVCSUFMMVhjd3E2M0UySDdjc3dMSGt2RW52LXNxMzhGdzlUNDlUY3pkenhJT2RCSTFnc0hNdTV3R2VsckJnNF83Y1RWQUFoeTAzQTh6TUZFYW0tclh6dWVGcjB0V0VGZENVQnFMbEd3R1dkaWt6R1kzeEZtOVczSnpxVzNWWDVKdUMyQnZ3?oc=5",
+   "summary": "Bitcoin recua mais de 4% com ataques dos EUA e Israel ao Irã SpaceMoney",
+   "date": "2027-01-02T00:37:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "22543f0e7b4a1653",
+   "title": "Israel tenta matar líder supremo do Irã em novo ataque",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczJmWGdTdEVyd0p5U1RXNExEM2ZqWkNxb29iWGMtU1picEpHLXoyZWtjQUZua2hYN1ZuczcxZkJqZVhqQmRwX05fUWVUUmt2cmtKeVdLX3A2eHZFeVlkeFNWOWlndUZXUTl4enpjNm5zcXR1bjNEVl9zUUNZRFoyS0xDVjBSd3JGRDR1VldWcmhyNERjd2ltOTJ2d21ySWpwVndR?oc=5",
+   "summary": "Israel tenta matar líder supremo do Irã em novo ataque SpaceMoney",
+   "date": "2027-01-02T00:20:00Z",
+   "publisher": "SpaceMoney",
+   "feed": "Pregão B3 (via Google News)",
+   "tier": "B",
+   "lang": "pt",
+   "region": "brasil"
+  },
+  {
+   "id": "d04a671b1a3c9e55",
+   "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+   "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
+   "date": "2027-01-02T01:03:43Z",
+   "publisher": "Reuters",
+   "feed": "Reuters (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "2efff79b69a1ef3e",
+   "title": "US and Israel launch new joint strikes against Iran, in photos",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDBTVlUwQzBzbk80dG9vNXNkVzViTm82aGdYZGVzMk9XZTMtWkVFcmZJN1hPa2RBN3phQ1F5U1JIR0tDc3FRU2x0TXd6VXBnOEhyNVh6TjFCYzhHUXJvNHI1THNkRTNENnc3WGVCM3VHaTh1aGVHazFyQWloZTZVREYxekswVGpPZTlOMWJDZW0tSnQ2TUFSLUVOZDFLdVIzQjdTNE8zUm5Ra2E5RUJwX0oxYUZ2djBw?oc=5",
+   "summary": "US and Israel launch new joint strikes against Iran, in photos AP News",
+   "date": "2027-01-02T01:05:00Z",
+   "publisher": "AP News",
+   "feed": "AP (via Google News)",
+   "tier": "A",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "5178acfc957b8cb1",
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "date": "2027-01-02T00:57:00Z",
+   "publisher": "MarketWatch",
+   "feed": "MarketWatch",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "258c9fcee13c8dc0",
+   "title": "Explosions reported in Tel Aviv and Jerusalem",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "date": "2027-01-02T00:24:43Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
+  },
+  {
+   "id": "b66063ef195ff620",
+   "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+   "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+   "summary": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+   "date": "2027-01-02T00:00:00Z",
+   "publisher": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "tier": "B",
+   "lang": "en",
+   "region": "mundo"
   }
  ],
- "ultimo_ciclo": "2027-01-02T00:22:12Z",
+ "ultimo_ciclo": "2027-01-02T01:22:38Z",
  "rejeitados": [
-  {
-   "em": "2026-12-18T11:23:29Z",
-   "titulo": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-   "veredito": "nao_confirmado",
-   "fontes": [
-    "Al Jazeera"
-   ]
-  },
   {
    "em": "2026-12-18T12:18:05Z",
    "titulo": "Fundo imobiliário eleva aluguel de galpão locado à Heineken; veja os detalhes",
@@ -7846,13 +7893,24 @@
    "problemas": [
     "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
    ]
+  },
+  {
+   "em": "2027-01-02T01:22:35Z",
+   "titulo": "Petróleo sobe 48% em 2026 e guerra com Irã ainda dita preço",
+   "veredito": "revisor",
+   "fontes": [
+    "SpaceMoney"
+   ],
+   "problemas": [
+    "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
+   ]
   }
  ],
  "uso_busca": {
   "mes": "2027-01",
-  "total": 29,
+  "total": 30,
   "dia": "2027-01-02",
-  "hoje": 0
+  "hoje": 1
  },
  "tavily_validado": true,
  "chat_id_avisado": [
@@ -7921,15 +7979,6 @@
  },
  "incompletos": {},
  "revisoes": [
-  {
-   "em": "2026-12-21T10:19:29Z",
-   "titulo": "Banco do Japão enfrenta teste político e Coreia do Sul debate mudança de sede",
-   "decisao": "corrigido",
-   "problemas": [
-    "[grave] corpo_pt: O texto apresenta como projeção de economistas um evento de 18 de dezembro, sendo que a data atual do rascunho é 21/12/2026. A fonte indica que a pesquisa e a expectativa de alta para 1,5% em 18 de dezembro referem-se a um fato já passado, e o texto trata como se fosse uma expectativa futura ou com data incorreta em relação ao presente (21/12/2026).",
-    "[grave] corpo_en: Mesmo problema da versão em português: data de 18 de dezembro tratada como expectativa futura em uma data atual de 21/12/2026."
-   ]
-  },
   {
    "em": "2026-12-21T10:20:07Z",
    "titulo": "STF encerra o ano sob crise interna e sinaliza risco de atrito com o Senado",
@@ -10368,14 +10417,20 @@
    "problemas": [
     "revisor indisponível: cf: Cloudflare HTTP 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 "
    ]
+  },
+  {
+   "em": "2027-01-02T01:22:35Z",
+   "titulo": "Petróleo sobe 48% em 2026 com conflito no Oriente Médio",
+   "decisao": "barrar",
+   "problemas": [
+    "revisor indisponível: groqf: Groq HTTP 429 (openai/gpt-oss-120b): {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in o"
+   ]
   }
  ],
- "ralos": {
-  "b6e77b64c4570706": 2
- },
+ "ralos": {},
  "ia_fora": {
-  "cf": "2027-01-02T00:00:00+00:00",
-  "groqf": "2027-01-02T00:00:00+00:00",
+  "cf": "2027-01-03T00:00:00+00:00",
+  "groqf": "2027-01-03T00:00:00+00:00",
   "groq": "2027-01-02T00:00:00+00:00"
  },
  "giro": {
@@ -11877,6 +11932,14 @@
      "fonte": "Folha Poder",
      "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/secretaria-sobre-drogas-recusa-convite-para-permanecer-no-cargo-e-indica-aliada-que-assumira-vaga.shtml",
      "resumo": "Novo ministro da Justiça, o advogado Marco Aurélio Carvalho, queria manter a atual Secretária Nacional de Política sobre Drogas, Marta Machado, no cargo. Leia mais (01/01/2027 - 18h00)",
+     "rel": 6,
+     "outras": []
+    },
+    {
+     "titulo": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste",
+     "fonte": "Valor Econômico",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVlndVh0TzZLMTVha1ZPVHgtTzdjbGhGYS1FLXhYZXRiLU9VTm0wWHltdkw4bzNSNkM0RnVkN3FkbmYxUU1idS1RVDBsUkpKRDdQVG5fU2hGNV9hRTRiYTlNVTNtRTlFTEEtc3Q5RE9zZEVaVGFEQ2ZYeEdFYmJ1d2FPM3RoTUNmaG5nUE1GY29LNVRVdng2TlZHenhhOFozQks5M2dQSXhpN2hQaXlxN1RqWXNpQ3c2bnotUjR2emJNMzlKYkNHaFplOUhUWkhUSDNzSzZ0TVl1Z9IB6AFBVV95cUxNVnR6cGF2Q0x6OG53VHY2bTc3cHRobHV5UXV0QjctS1VMRDBwY3dscFV3bDJzazZsZTJyemEwVFQ2cFZ1Rm5MUDNVQWk3V214UDB4Nk5qalNDTl9OTGo4Z1QwbUdERkpBTVQwQU9EbnpHb0lJVnpTTjJPVFFicEVhUkc4a2ZFRTc5X0NvelpkdkI0N2hGRE9BNnRjUXNjQS1IT2pLUmZCYkk5NjhlTExPeVlydDlrRnV3VWxyRjR4ZktJaGFwQm1vaDVXb2VkOWRSY3o4Q2NRWTUxcy1NRHpIcnE0LWFDYy11?oc=5",
+     "resumo": "Avaliação de ministérios permite oferta de 29 blocos marítimos de petróleo no Nordeste Valor Econômico",
      "rel": 6,
      "outras": []
     }
